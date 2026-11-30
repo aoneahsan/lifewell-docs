@@ -1,0 +1,59 @@
+{
+  "$schema": "seo-pending-tracker",
+  "description": "Resumable tracker of pending SEO/AEO work for this repo, filled from the daily Google Search Console, Bing Webmaster Tools and Yandex Webmaster audit. The first sub-task with status 'pending' or 'in_progress' is the next thing to work on.",
+  "module": "seo-pending",
+  "repo": "aoneahsan/lifewell-docs",
+  "createdAt": "2026-11-30",
+  "lastUpdated": "2026-11-30",
+  "priority": "urgent",
+  "sourceIssues": [
+    "aoneahsan/lifewell-docs#1"
+  ],
+  "masterTracker": "aoneahsan/projects-finalization-record#1",
+  "userDecisions": {
+    "scope": "Production pages only. Owner wants every end-user page crawlable, in the sitemap and indexed, with JSON-LD and llms.txt kept current.",
+    "aiCrawlers": "Keep GPTBot, OAI-SearchBot, ClaudeBot, PerplexityBot, Google-Extended and Bingbot allowed in robots.txt."
+  },
+  "knownRisks": [
+    "Some items may already be fixed by a deploy after the report date: check the live page first, and if it is fixed just mark the sub-task complete with the evidence."
+  ],
+  "phases": [
+    {
+      "id": "phase01",
+      "title": "Tasks (aoneahsan/lifewell-docs#1)",
+      "status": "pending",
+      "subTasks": [
+        {
+          "id": "phase01.1",
+          "title": "2. Not indexed by Google (app site + docs)",
+          "status": "pending",
+          "note": "Google crawled/discovered these but chose not to index them. On a new, low-authority subdomain this is a quality + authority signal, not a crawl bug. Fixes in code: (1) make the home and top pages say something no sister site says (real screenshots, specific use cases, FAQs with real answers); (2) cut or `noindex` boilerplate pages that repeat across our ~30 sites (generic white-label, compare stubs, legal copies) so crawl budget goes to unique pages; (3) link product ⇄ docs ⇄ aoneahsan.com portfolio page both ways, with descriptive anchor text; (4) keep `lastmod` honest so changed pages get recrawled. Source: aoneahsan/lifewell-docs#1, reported 2026-11-26.",
+          "awaitingUser": false
+        }
+      ]
+    },
+    {
+      "id": "phase02",
+      "title": "lifewell-docs.aoneahsan.com (aoneahsan/lifewell-docs#1)",
+      "status": "pending",
+      "subTasks": [
+        {
+          "id": "phase02.1",
+          "title": "2. Duplicate without user-selected canonical: `/blog/rss.xml`. Add a self-referencing canonical (or point to the main URL).",
+          "status": "pending",
+          "note": "Source: aoneahsan/lifewell-docs#1, reported 2026-11-27.",
+          "awaitingUser": false
+        },
+        {
+          "id": "phase02.2",
+          "title": "3. 4 other content pages not indexed (full list below). For each: make sure it says something no sister site says, link to it from at least 2 related pages with descriptive anchor text, and keep its lastmod honest.",
+          "status": "pending",
+          "note": "<details><summary>Discovered - currently not indexed (1)</summary> Source: aoneahsan/lifewell-docs#1, reported 2026-11-27.",
+          "awaitingUser": false
+        }
+      ]
+    }
+  ],
+  "runHistory": [],
+  "resumeInstructions": "1) git pull. 2) Find the first pending sub-task here. 3) Check the live URL; fix it if still broken. 4) Run the project's typecheck/lint/build, deploy, and re-check the live HTML (view-source, not the rendered DOM). 5) Mark the sub-task complete with a one-line note of what changed, tick the matching checkbox in the source issue and comment there with the evidence. 6) When every sub-task is complete, close the source issue(s). One commit per session."
+}
