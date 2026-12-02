@@ -65,16 +65,6 @@ const config: Config = {
     // `/sitemap` and `/feed` for people, and `/feed.xml` beside `/sitemap.xml` for machines.
     sitePages({blogPath: BLOG_PATH}),
     [
-      '@docusaurus/plugin-ideal-image',
-      {
-        quality: 80,
-        max: 1280,
-        min: 640,
-        steps: 3,
-        disableInDev: false,
-      },
-    ],
-    [
       // The 2.x documentation lived under /docs/**. 3.0.0 moved the docs to the
       // site root (see `routeBasePath` below), so every old address is redirected
       // rather than 404ed. A page whose 2.x subject no longer exists — the

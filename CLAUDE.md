@@ -1,6 +1,6 @@
 # LifeWell Docs — CLAUDE.md
 
-<!-- fleet:node-26-13-1 v1 --> Node 26.13.1 LTS (.nvmrc), packages latest — 2026-11-16
+<!-- fleet:node-26-14-0 v1 --> Node 26.14.0 (.nvmrc), packages latest — 2026-12-02
 
 **Mirror of `CLAUDE.md`** — byte-identical except this header.
 
@@ -12,7 +12,7 @@
 | Context tracker | `/home/ahsan/Documents/01-code/docs/tracking/project-context-budget-tracker.json` |
 |---|---|
 
-**Last Updated:** 2026-11-27. These public pages describe the LifeWell
+**Last Updated:** 2026-12-02. These public pages describe the LifeWell
 3.31.0 web rebuild. For current product work, run `cd ../lifewell && yarn status`
 and read `../STATUS.md`. The sitemap submission remains an owner task;
 the docs build alone does not complete it.
@@ -75,15 +75,16 @@ wellness app", OD-25). Built with **Docusaurus 3**. This repo is **documentation
 ## Commands
 
 ```bash
-yarn install
-yarn typecheck      # tsc
-yarn build          # docusaurus build (Rspack via @docusaurus/faster)
+yarn install --immutable
+yarn typecheck:clean # strict TypeScript 7 without incremental cache
+yarn lint            # Biome, warnings fail
+yarn build           # ten-locale Docusaurus build and SEO contract
 yarn serve          # inspect the real build; never `yarn start`
 ```
 
 ## Do / Don't (project-specific)
 
-- Never run `yarn start` or any dev/preview server; one-shot `yarn typecheck` / `yarn build` only.
+- Never run `yarn start` or any dev/preview server; one-shot `yarn gates` runs typecheck, lint and build.
 - No automated tests (a docs site).
 - **The voice is the app's, and it is binding** — second person · **no contractions** · **zero exclamation
   marks** · en-GB · sentence case headings · em dash welcome. It was measured from the 61 approved click-dummy
