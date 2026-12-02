@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunklifewell_docs=self.webpackChunklifewell_docs||[]).push([["5743"],{22194(e,l,s){s.d(l,{createTreemapServices:()=>c.d});var c=s(81048);s(80184)}}]);
