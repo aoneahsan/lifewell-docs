@@ -141,28 +141,30 @@
 
 - [Zaions کی مصنوعات](https://lifewell-docs.aoneahsan.com/ur/ecosystem): Ahsan Mahmood کی Zaions میں بنائی ہوئی دوسری مصنوعات اور ہر ایک تک پہنچنے کا واضح راستہ۔
 - [Ahsan Mahmood کی تخلیق](https://lifewell-docs.aoneahsan.com/ur/about-developer): Ahsan Mahmood نے LifeWell کیوں بنایا، یہ یہاں تک کیسے پہنچا، اور Zaions کے ساتھ ان کا کام کہاں دیکھا جا سکتا ہے۔
-- [اپنے منتخب لوگوں کے لیے AchatAI](https://lifewell-docs.aoneahsan.com/ur/ecosystem/achat): کسی کا فون نمبر مانگے بغیر اس تک پہنچیں۔
-- [قابلِ واپسی کالوں کے لیے CallVault](https://lifewell-docs.aoneahsan.com/ur/ecosystem/callvault): ایسی کال جسے آپ بعد میں ڈھونڈ کر سن سکیں۔
-- [لاگ اِن کے لیے Capacitor Auth Manager](https://lifewell-docs.aoneahsan.com/ur/ecosystem/capacitor-auth-manager): ویب اور مقامی ایپس کے لیے Google لاگ اِن کی ایک مشترک درخواست۔
-- [آپ کے اگلے ریزیومے کے لیے ClearHire](https://lifewell-docs.aoneahsan.com/ur/ecosystem/clearhire): اپنی ملازمت کی تاریخ کو منظم ریزیومے میں ڈھالیں۔
-- [خوراک سے متعلق سوال کے لیے Eat This](https://lifewell-docs.aoneahsan.com/ur/ecosystem/eatthis): غذائی جز، کیفیت یا دن کے وقت کے حساب سے خوراک ڈھونڈیں۔
-- [WooCommerce اسٹور کے لیے Empora](https://lifewell-docs.aoneahsan.com/ur/ecosystem/empora): اپنے اسٹور کی ضرورت کے مطابق WooCommerce ماڈیول چنیں۔
-- [HabitForge اور نظر آنے والی رسی](https://lifewell-docs.aoneahsan.com/ur/ecosystem/habitforge): ہر اندراج ایک ایسی رسی بناتا ہے جو نظر آتی ہے۔
-- [لیب کے کام کے لیے LabFlow](https://lifewell-docs.aoneahsan.com/ur/ecosystem/labflow): لیب کا آرڈر، نمونہ اور نتیجہ ساتھ رکھیں۔
-- [linux-cleanup اور واضح راستے](https://lifewell-docs.aoneahsan.com/ur/ecosystem/linux-cleanup): Linux کی صفائی سے پہلے ہر متاثر ہونے والا راستہ دیکھیں۔
-- [حذف سے پہلے macleanup](https://lifewell-docs.aoneahsan.com/ur/ecosystem/macleanup): فیصلہ کرنے سے پہلے macOS کی مجوزہ صفائی دیکھیں۔
-- [ایپ کی ریلیز کے لیے Native Update](https://lifewell-docs.aoneahsan.com/ur/ecosystem/native-update): ہر اسٹور ریلیز کا انتظار کیے بغیر Capacitor بنڈل پہنچائیں۔
-- [کسی ایپ کو آف لائن رکھنے کے لیے NetCage](https://lifewell-docs.aoneahsan.com/ur/ecosystem/netcage): چنیں کہ کون سی Android ایپس نیٹ ورک استعمال کر سکیں۔
-- [ہفتہ بہ ہفتہ PregnancyPal](https://lifewell-docs.aoneahsan.com/ur/ecosystem/pregnancypal): حمل کے بدلتے ہفتوں کی باتیں ایک جگہ رکھیں۔
-- [کھیل میں وقفہ آئے تو RentParty](https://lifewell-docs.aoneahsan.com/ur/ecosystem/rentparty): جائیداد کا کھیل روکیں، ملکیتیں اپنی جگہ رہیں گی۔
-- [آپ کے اپنے فون سے SMS App](https://lifewell-docs.aoneahsan.com/ur/ecosystem/smsapp): اپنے Android آلے سے پیغامات کا مجموعہ بھیجیں۔
-- [ایپ کی بنیاد میں Strata Storage](https://lifewell-docs.aoneahsan.com/ur/ecosystem/strata-storage): ایپ کے کئی ذخیرہ مقامات کے لیے ایک ہی طریقہ۔
-- [قرآن سیکھنے کے لیے Tilawah](https://lifewell-docs.aoneahsan.com/ur/ecosystem/tilawah): تجوید یا تفسیر کے سبق پر اپنی رفتار سے واپس آئیں۔
-- [آپ کے بانٹے ہوئے روابط کے لیے Trizlink](https://lifewell-docs.aoneahsan.com/ur/ecosystem/trizlink): مختصر روابط اور تعارفی صفحہ ایک جگہ رکھیں۔
-- [ویب ویڈیوز کے لیے Video Controls Plus](https://lifewell-docs.aoneahsan.com/ur/ecosystem/video-controls-plus): HTML5 ویڈیو کی رفتار بدلیں۔
-- [ان پڑاؤ کے لیے Waylock جو رہنے چاہییں](https://lifewell-docs.aoneahsan.com/ur/ecosystem/waylock): ڈرائیور کے راستے میں منتخب پڑاؤ اپنی جگہ رکھیں۔
-- [ڈسک صاف کرنے سے پہلے windowsweep](https://lifewell-docs.aoneahsan.com/ur/ecosystem/windowsweep): کچھ حذف کرنے سے پہلے Windows کی صفائی کی فہرست پڑھیں۔
-- [اس وقت کے کام کے لیے ZTools](https://lifewell-docs.aoneahsan.com/ur/ecosystem/ztools): ضروری چھوٹا ٹول ڈھونڈیں اور براؤزر میں چلائیں۔
+- [کھیل میں وقفہ آئے تو RentParty](https://lifewell-docs.aoneahsan.com/ur/ecosystem/rentparty): یہ وہ ہے جسے تب شروع کریں جب دوست ایسا جائیداد کا کھیل چاہیں جو راؤنڈ کے بیچ رک سکے اور بعد میں پھر چلے۔
+- [ایپ کی ریلیز کے لیے Native Update](https://lifewell-docs.aoneahsan.com/ur/ecosystem/native-update): یہ وہ ہے جسے Capacitor ٹیم تب اٹھاتی ہے جب کوئی درستی اسٹور ریویو کا انتظار نہیں کر سکتی۔
+- [جو آپ بنوانا چاہیں، اس کے لیے Ahsan Mahmood](https://lifewell-docs.aoneahsan.com/ur/ecosystem/aoneahsan-portfolio): یہ وہ ہے جو آپ کو ایک شخص تک لے جاتا ہے: Ahsan Mahmood، جن کے ہر کام کے ساتھ تیس دن تک بغیر معاوضہ بگ ٹھیک کیے جاتے ہیں۔
+- [لیب کے کام کے لیے LabFlow](https://lifewell-docs.aoneahsan.com/ur/ecosystem/labflow): یہ وہ ہے جس پر ایک تشخیصی لیب چلتی ہے جب ہر نمونے کو آرڈر سے جاری شدہ نتیجے تک ایک ہی نظام میں جانا ہو۔
+- [ویب ویڈیوز کے لیے Video Controls Plus](https://lifewell-docs.aoneahsan.com/ur/ecosystem/video-controls-plus): یہ وہ ہے جسے تب انسٹال کریں جب کسی ویڈیو کو آہستہ کرنا، دہرانا اور ٹھیک وقت پر نوٹس لگانا ہو۔
+- [اس وقت کے کام کے لیے ZTools](https://lifewell-docs.aoneahsan.com/ur/ecosystem/ztools): یہ وہ ہے جسے بُک مارک کریں جب جلدی کا کنورٹر چاہیے اور جاننا ہو کہ آپ کا متن براؤزر سے باہر جاتا ہے یا نہیں۔
+- [ڈسک صاف کرنے سے پہلے windowsweep](https://lifewell-docs.aoneahsan.com/ur/ecosystem/windowsweep): یہ وہ ہے جسے تب چلائیں جب Windows مشین نے خاموشی سے ڈسک کی جگہ کھو دی ہو اور پہلے ہر راستے کا نام چاہیے۔
+- [اپنے منتخب لوگوں کے لیے AchatAI](https://lifewell-docs.aoneahsan.com/ur/ecosystem/achat): یہ وہ ہے جسے آپ تب کھولتے ہیں جب کسی سے بات کرنی ہو مگر اسے اپنا فون نمبر نہ دینا ہو۔
+- [آپ کے اگلے ریزیومے کے لیے ClearHire](https://lifewell-docs.aoneahsan.com/ur/ecosystem/clearhire): یہ وہ ہے جس کی طرف ریکروٹر کو بھیجیں جب آپ چاہیں کہ پرانا آجر آپ کے عہدے اور تاریخوں کی تصدیق کرے۔
+- [کسی ایپ کو آف لائن رکھنے کے لیے NetCage](https://lifewell-docs.aoneahsan.com/ur/ecosystem/netcage): یہ وہ ہے جس کی طرف آپ تب جاتے ہیں جب صرف ایک Android ایپ کا انٹرنیٹ بند ہونا ہو اور کچھ نہیں۔
+- [HabitForge اور نظر آنے والی رسی](https://lifewell-docs.aoneahsan.com/ur/ecosystem/habitforge): یہ وہ ہے جسے کھلا رکھیں تاکہ ایک نظر میں دکھے کہ آپ کہاں جمے رہے اور کہاں رک گئے۔
+- [WooCommerce اسٹور کے لیے Empora](https://lifewell-docs.aoneahsan.com/ur/ecosystem/empora): یہ وہ ہے جسے WooCommerce دکان کا مالک ایک ہی پلگ اِن سے دکان کے ماڈیول چلانے کے لیے لگاتا ہے۔
+- [آپ کے بانٹے ہوئے روابط کے لیے Trizlink](https://lifewell-docs.aoneahsan.com/ur/ecosystem/trizlink): یہ وہ ہے جسے تب استعمال کریں جب چھپا ہوا QR کوڈ، جس صفحے کی طرف جاتا ہے اس کے بدلنے کے بعد بھی کام کرتا رہے۔
+- [قابلِ واپسی کالوں کے لیے CallVault](https://lifewell-docs.aoneahsan.com/ur/ecosystem/callvault): یہ وہ ہے جس کی ضرورت تب پڑتی ہے جب Android پر ریکارڈ کی گئی کوئی کال نوٹس سمیت دوبارہ ڈھونڈنی ہو۔
+- [ہفتہ بہ ہفتہ PregnancyPal](https://lifewell-docs.aoneahsan.com/ur/ecosystem/pregnancypal): یہ وہ ہے جسے حمل کا ہر نیا ہفتہ آنے پر کھولیں، اس مرحلے کی ورزش اور غذا آپ کے لاگ کے ساتھ۔
+- [قرآن سیکھنے کے لیے Tilawah](https://lifewell-docs.aoneahsan.com/ur/ecosystem/tilawah): یہ وہ ہے جسے تب کھولیں جب اپنی رفتار سے تجوید سیکھنی ہو اور براہِ راست تلاوت کے لیے استاد بک کرنا ہو۔
+- [حذف سے پہلے macleanup](https://lifewell-docs.aoneahsan.com/ur/ecosystem/macleanup): یہ وہ ہے جسے تب چلائیں جب Mac میں جگہ کم ہو اور کسی فائل کو چھونے سے پہلے ڈرائی رن چاہیے۔
+- [linux-cleanup اور واضح راستے](https://lifewell-docs.aoneahsan.com/ur/ecosystem/linux-cleanup): یہ وہ ہے جسے تب چلائیں جب Linux ڈسک کیش سے بھر رہی ہو اور کچھ بھی ہٹنے سے پہلے فہرست چاہیے۔
+- [ان پڑاؤ کے لیے Waylock جو رہنے چاہییں](https://lifewell-docs.aoneahsan.com/ur/ecosystem/waylock): یہ وہ ہے جس کی جانچ کئی پڑاؤ والے دن کو صحیح ترتیب سے پورا کرنے کے لیے ہو رہی ہے؛ یہ اندرونی جانچ میں ہے، ابھی عوامی انسٹال نہیں۔
+- [لاگ اِن کے لیے Capacitor Auth Manager](https://lifewell-docs.aoneahsan.com/ur/ecosystem/capacitor-auth-manager): یہ وہ ہے جسے Capacitor ڈویلپر شامل کرتا ہے تاکہ ایک ہی Google سائن اِن براؤزر بلڈ اور دونوں فون بلڈز میں چلے۔
+- [خوراک سے متعلق سوال کے لیے Eat This](https://lifewell-docs.aoneahsan.com/ur/ecosystem/eatthis): یہ وہ ہے جس سے پوچھیں جب معلوم ہو کہ کون سا غذائی جز کم ہے اور اسے دینے والی غذائیں چاہییں۔
+- [ٹیم کے پرانے تھریڈز کے لیے SlackVault](https://lifewell-docs.aoneahsan.com/ur/ecosystem/slackvault): یہ وہ ہے جس کا ایک ہی پلان ہے، قیمت 0 ڈالر: Slack ٹیم اپنا سرکاری ایکسپورٹ اس میں لائے، پھر ایک چینل یا سب کچھ فائل میں محفوظ کر لے۔
+- [آپ کے اپنے فون سے SMS App](https://lifewell-docs.aoneahsan.com/ur/ecosystem/smsapp): یہ وہ ہے جسے تب استعمال کریں جب ایک پیغام آپ کے اپنے Android فون سے پاکستانی موبائل نمبروں کی لمبی فہرست تک پہنچنا ہو۔
+- [ایپ کی بنیاد میں Strata Storage](https://lifewell-docs.aoneahsan.com/ur/ecosystem/strata-storage): یہ وہ ہے جسے ویب یا Capacitor ڈویلپر تب لگاتا ہے جب لوکل ڈیٹا ہر پلیٹ فارم پر ایک ہی انٹرفیس کے پیچھے رہنا ہو۔
 
 ## بلاگ
 

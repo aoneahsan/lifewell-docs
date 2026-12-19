@@ -141,28 +141,30 @@
 
 - [Zaionsの製品](https://lifewell-docs.aoneahsan.com/ja/ecosystem): Ahsan MahmoodがZaionsで作るほかの製品と、その訪問先を紹介します。
 - [Ahsan Mahmoodが開発](https://lifewell-docs.aoneahsan.com/ja/about-developer): Ahsan MahmoodがLifeWellを作った理由、これまでの歩み、Zaionsでの仕事をご紹介します。
-- [選んだ相手と話すためのAchatAI](https://lifewell-docs.aoneahsan.com/ja/ecosystem/achat): 電話番号を聞かずに、話したい人を見つけられます。
-- [探したい通話を残すCallVault](https://lifewell-docs.aoneahsan.com/ja/ecosystem/callvault): あとで見つけて聴き直せる通話記録。
-- [ログインを実装するCapacitor Auth Manager](https://lifewell-docs.aoneahsan.com/ja/ecosystem/capacitor-auth-manager): ウェブとネイティブアプリで共通のGoogleログイン。
-- [次の履歴書を作るClearHire](https://lifewell-docs.aoneahsan.com/ja/ecosystem/clearhire): 職歴を整理し、履歴書にまとめられます。
-- [食べ物について考えるEat This](https://lifewell-docs.aoneahsan.com/ja/ecosystem/eatthis): 栄養素、体調、時間帯から食べ物を探せます。
-- [WooCommerceストアのためのEmpora](https://lifewell-docs.aoneahsan.com/ja/ecosystem/empora): お店に必要なWooCommerceの機能を選べます。
-- [続けた形が見えるHabitForge](https://lifewell-docs.aoneahsan.com/ja/ecosystem/habitforge): 日々の確認が、目に見えるロープになります。
-- [検査室の流れを支えるLabFlow](https://lifewell-docs.aoneahsan.com/ja/ecosystem/labflow): 検査依頼と検体、結果を一緒に管理します。
-- [対象を確認できるlinux-cleanup](https://lifewell-docs.aoneahsan.com/ja/ecosystem/linux-cleanup): Linuxの整理を始める前に、対象のパスを確認できます。
-- [削除前に確認できるmacleanup](https://lifewell-docs.aoneahsan.com/ja/ecosystem/macleanup): 削除を選ぶ前に、macOSの整理内容を確認できます。
-- [アプリ更新のためのNative Update](https://lifewell-docs.aoneahsan.com/ja/ecosystem/native-update): ストアの次回リリースを待たずに、Capacitorのバンドルを届けられます。
-- [通信を止めたいアプリのためのNetCage](https://lifewell-docs.aoneahsan.com/ja/ecosystem/netcage): Androidアプリごとにネットワーク接続を選べます。
-- [週ごとに使うPregnancyPal](https://lifewell-docs.aoneahsan.com/ja/ecosystem/pregnancypal): 妊娠中の変化する週を、一緒に記録できます。
-- [続きから遊べるRentParty](https://lifewell-docs.aoneahsan.com/ja/ecosystem/rentparty): 不動産ゲームを中断しても、権利書はそのまま残ります。
-- [自分の端末から送るSMS App](https://lifewell-docs.aoneahsan.com/ja/ecosystem/smsapp): 登録したAndroid端末からメッセージをまとめて送れます。
-- [アプリを支えるStrata Storage](https://lifewell-docs.aoneahsan.com/ja/ecosystem/strata-storage): アプリの複数の保存先を、1つの方法で扱えます。
-- [クルアーンを学ぶTilawah](https://lifewell-docs.aoneahsan.com/ja/ecosystem/tilawah): タジュウィードやタフスィールの授業に、自分のペースで戻れます。
-- [共有するリンクのためのTrizlink](https://lifewell-docs.aoneahsan.com/ja/ecosystem/trizlink): 短いリンクとプロフィール用ページを一緒に管理できます。
-- [ウェブ動画のためのVideo Controls Plus](https://lifewell-docs.aoneahsan.com/ja/ecosystem/video-controls-plus): HTML5動画の再生ペースを変えられます。
-- [大切な立ち寄り先を守るWaylock](https://lifewell-docs.aoneahsan.com/ja/ecosystem/waylock): 運転ルートで、動かしたくない立ち寄り先を固定できます。
-- [ディスク整理の前に使うwindowsweep](https://lifewell-docs.aoneahsan.com/ja/ecosystem/windowsweep): 何かを削除する前に、Windowsの整理対象を確認できます。
-- [今必要な小さなツールのためのZTools](https://lifewell-docs.aoneahsan.com/ja/ecosystem/ztools): 必要なツールを見つけ、ブラウザーで使えます。
+- [続きから遊べるRentParty](https://lifewell-docs.aoneahsan.com/ja/ecosystem/rentparty): 途中で止めて後から続けられる不動産ゲームを友だちと遊びたいときに始めるのが、これです。
+- [アプリ更新のためのNative Update](https://lifewell-docs.aoneahsan.com/ja/ecosystem/native-update): ストアの審査を待てない修正があるとき、Capacitor のチームが手に取るのが、これです。
+- [作ってほしいものがあるときのAhsan Mahmood](https://lifewell-docs.aoneahsan.com/ja/ecosystem/aoneahsan-portfolio): 頼める開発者を探しているときに開くのが、これです。Ahsan Mahmoodの仕事には、30日間の無償バグ修正が必ず付きます。
+- [検査室の流れを支えるLabFlow](https://lifewell-docs.aoneahsan.com/ja/ecosystem/labflow): すべての検体を依頼から結果の報告まで 1 つのシステムで運ぶ必要がある検査室が使うのが、これです。
+- [ウェブ動画のためのVideo Controls Plus](https://lifewell-docs.aoneahsan.com/ja/ecosystem/video-controls-plus): 動画をゆっくりにしたり、繰り返したり、正確な時刻にメモを付けたりしたいときに入れるのが、これです。
+- [今必要な小さなツールのためのZTools](https://lifewell-docs.aoneahsan.com/ja/ecosystem/ztools): 手早く変換したいとき、入力がブラウザの外に出るかどうかも知りたいならブックマークしておくのが、これです。
+- [ディスク整理の前に使うwindowsweep](https://lifewell-docs.aoneahsan.com/ja/ecosystem/windowsweep): Windows のディスクがいつの間にか減っていて、まずすべてのパスを確かめたいときに実行するのが、これです。
+- [選んだ相手と話すためのAchatAI](https://lifewell-docs.aoneahsan.com/ja/ecosystem/achat): 電話番号を教えずに誰かと話したいときに開くのが、これです。
+- [次の履歴書を作るClearHire](https://lifewell-docs.aoneahsan.com/ja/ecosystem/clearhire): 以前の勤務先に役職と期間を保証してほしいとき、採用担当者に見せるのが、これです。
+- [通信を止めたいアプリのためのNetCage](https://lifewell-docs.aoneahsan.com/ja/ecosystem/netcage): ひとつの Android アプリだけインターネットから切り離し、ほかはそのままにしたいときに使うのが、これです。
+- [続けた形が見えるHabitForge](https://lifewell-docs.aoneahsan.com/ja/ecosystem/habitforge): どこで続けられて、どこで止まったかを一目で見たいときに開いておくのが、これです。
+- [WooCommerceストアのためのEmpora](https://lifewell-docs.aoneahsan.com/ja/ecosystem/empora): WooCommerce のストアオーナーが、ひとつのプラグインからストアのモジュールを有効にするために入れるのが、これです。
+- [共有するリンクのためのTrizlink](https://lifewell-docs.aoneahsan.com/ja/ecosystem/trizlink): 印刷した QR コードを、リンク先のページが変わったあとも使い続けたいときに使うのが、これです。
+- [探したい通話を残すCallVault](https://lifewell-docs.aoneahsan.com/ja/ecosystem/callvault): Android で録音した通話を、メモごとまた見つけ出したいときに必要なのが、これです。
+- [週ごとに使うPregnancyPal](https://lifewell-docs.aoneahsan.com/ja/ecosystem/pregnancypal): 妊娠の週が進むたびに開き、その時期の運動と食事を記録の横で見られるのが、これです。
+- [クルアーンを学ぶTilawah](https://lifewell-docs.aoneahsan.com/ja/ecosystem/tilawah): 自分のペースでタジュウィードを学び、ライブの読誦を先生と予約したいときに開くのが、これです。
+- [削除前に確認できるmacleanup](https://lifewell-docs.aoneahsan.com/ja/ecosystem/macleanup): Mac の空きが足りず、ファイルにひとつも触れる前にドライランしたいときに実行するのが、これです。
+- [対象を確認できるlinux-cleanup](https://lifewell-docs.aoneahsan.com/ja/ecosystem/linux-cleanup): Linux のディスクがキャッシュでいっぱいになり、何かを消す前に一覧を見たいときに実行するのが、これです。
+- [大切な立ち寄り先を守るWaylock](https://lifewell-docs.aoneahsan.com/ja/ecosystem/waylock): 立ち寄り先の多い 1 日を正しい順で回るために試されているのが、これです。いまは内部テスト中で、一般向けのインストールはまだありません。
+- [ログインを実装するCapacitor Auth Manager](https://lifewell-docs.aoneahsan.com/ja/ecosystem/capacitor-auth-manager): ブラウザ版と 2 つのスマホ版でひとつの Google サインインを動かしたい Capacitor 開発者が加えるのが、これです。
+- [食べ物について考えるEat This](https://lifewell-docs.aoneahsan.com/ja/ecosystem/eatthis): 足りない栄養素が分かっていて、それを含む食べ物を知りたいときに聞くのが、これです。
+- [チームの古いスレッドを残すSlackVault](https://lifewell-docs.aoneahsan.com/ja/ecosystem/slackvault): Slack公式のエクスポートを取り込み、チャンネル1つまたは全体をファイルに残したいチームが使うのが、これです。プランは0ドルの1つだけです。
+- [自分の端末から送るSMS App](https://lifewell-docs.aoneahsan.com/ja/ecosystem/smsapp): 自分の Android から、パキスタンの携帯番号の長いリストにひとつのメッセージを届けたいときに使うのが、これです。
+- [アプリを支えるStrata Storage](https://lifewell-docs.aoneahsan.com/ja/ecosystem/strata-storage): ローカルデータをどのプラットフォームでもひとつのインターフェースの裏に置きたい Web や Capacitor の開発者が入れるのが、これです。
 
 ## ブログ
 

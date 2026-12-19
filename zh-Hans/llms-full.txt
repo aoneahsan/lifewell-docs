@@ -141,28 +141,30 @@
 
 - [Zaions 的产品](https://lifewell-docs.aoneahsan.com/zh-Hans/ecosystem): Ahsan Mahmood 在 Zaions 开发的其他产品，并提供清晰的访问入口。
 - [由 Ahsan Mahmood 创建](https://lifewell-docs.aoneahsan.com/zh-Hans/about-developer): 了解 Ahsan Mahmood 为何创建 LifeWell、项目走到今天的重要节点，以及他在 Zaions 的其他作品。
-- [AchatAI：联系您选择的人](https://lifewell-docs.aoneahsan.com/zh-Hans/ecosystem/achat): 无需电话号码，也能找到想联系的人。
-- [CallVault：留住值得回听的通话](https://lifewell-docs.aoneahsan.com/zh-Hans/ecosystem/callvault): 把通话留下，日后还能找到并回听。
-- [Capacitor Auth Manager：应用登录](https://lifewell-docs.aoneahsan.com/zh-Hans/ecosystem/capacitor-auth-manager): 网页和原生应用共用一次 Google 登录调用。
-- [ClearHire：准备下一份简历](https://lifewell-docs.aoneahsan.com/zh-Hans/ecosystem/clearhire): 把工作经历整理成结构清晰的简历。
-- [Eat This：从饮食问题出发](https://lifewell-docs.aoneahsan.com/zh-Hans/ecosystem/eatthis): 按营养、身体感受或用餐时间找食物。
-- [Empora：管理 WooCommerce 店铺](https://lifewell-docs.aoneahsan.com/zh-Hans/ecosystem/empora): 按店铺需要启用 WooCommerce 模块。
-- [HabitForge：看得见的绳索](https://lifewell-docs.aoneahsan.com/zh-Hans/ecosystem/habitforge): 每次打卡，都能看见绳索的变化。
-- [LabFlow：贯穿检验流程](https://lifewell-docs.aoneahsan.com/zh-Hans/ecosystem/labflow): 让检验申请、样本和结果保持关联。
-- [linux-cleanup：先列出路径](https://lifewell-docs.aoneahsan.com/zh-Hans/ecosystem/linux-cleanup): 清理 Linux 前，先看清会触及哪些路径。
-- [macleanup：删除之前先查看](https://lifewell-docs.aoneahsan.com/zh-Hans/ecosystem/macleanup): 先预览 macOS 清理内容，再决定是否执行。
-- [Native Update：交付应用更新](https://lifewell-docs.aoneahsan.com/zh-Hans/ecosystem/native-update): 不必每次等应用商店发布，也能交付 Capacitor 应用资源包。
-- [NetCage：让指定应用保持离线](https://lifewell-docs.aoneahsan.com/zh-Hans/ecosystem/netcage): 自行决定哪些 Android 应用能联网。
-- [PregnancyPal：按周记录孕期](https://lifewell-docs.aoneahsan.com/zh-Hans/ecosystem/pregnancypal): 把孕期每一周的变化记在一起。
-- [RentParty：随时暂停，再接着玩](https://lifewell-docs.aoneahsan.com/zh-Hans/ecosystem/rentparty): 暂停地产游戏，地契仍留在原位。
-- [SMS App：用自己的手机发短信](https://lifewell-docs.aoneahsan.com/zh-Hans/ecosystem/smsapp): 从您的 Android 设备批量发送短信。
-- [Strata Storage：应用的存储接口](https://lifewell-docs.aoneahsan.com/zh-Hans/ecosystem/strata-storage): 用一个接口管理应用的多种存储位置。
-- [Tilawah：学习古兰经](https://lifewell-docs.aoneahsan.com/zh-Hans/ecosystem/tilawah): 按自己的节奏继续 Tajweed 或 Tafseer 课程。
-- [Trizlink：整理您分享的链接](https://lifewell-docs.aoneahsan.com/zh-Hans/ecosystem/trizlink): 把短链接和个人简介页放在一起。
-- [Video Controls Plus：掌控网页视频](https://lifewell-docs.aoneahsan.com/zh-Hans/ecosystem/video-controls-plus): 调整 HTML5 视频的播放节奏。
-- [Waylock：保留必须经过的停靠点](https://lifewell-docs.aoneahsan.com/zh-Hans/ecosystem/waylock): 把司机路线上的指定停靠点固定下来。
-- [windowsweep：清理磁盘前先预览](https://lifewell-docs.aoneahsan.com/zh-Hans/ecosystem/windowsweep): 删除前先看清 Windows 清理清单。
-- [ZTools：随手用的小工具](https://lifewell-docs.aoneahsan.com/zh-Hans/ecosystem/ztools): 在浏览器中找到并使用需要的小工具。
+- [RentParty：随时暂停，再接着玩](https://lifewell-docs.aoneahsan.com/zh-Hans/ecosystem/rentparty): 朋友们想玩一局能在回合中途暂停、之后再接着玩的房产游戏时,开的就是它。
+- [Native Update：交付应用更新](https://lifewell-docs.aoneahsan.com/zh-Hans/ecosystem/native-update): 当修复等不及商店审核时,Capacitor 团队用的就是它。
+- [Ahsan Mahmood：为您开发所需](https://lifewell-docs.aoneahsan.com/zh-Hans/ecosystem/aoneahsan-portfolio): 想找一位开发者时，点开的就是它：Ahsan Mahmood 的每个项目都附带三十天免费修复缺陷。
+- [LabFlow：贯穿检验流程](https://lifewell-docs.aoneahsan.com/zh-Hans/ecosystem/labflow): 当每个样本都要在一个系统里从申请走到发布结果时,检验实验室靠的就是它。
+- [Video Controls Plus：掌控网页视频](https://lifewell-docs.aoneahsan.com/zh-Hans/ecosystem/video-controls-plus): 当视频需要放慢、循环播放并在精确时间点加笔记时,装的就是它。
+- [ZTools：随手用的小工具](https://lifewell-docs.aoneahsan.com/zh-Hans/ecosystem/ztools): 需要一个快速转换工具,又想知道文字是否离开浏览器时,就把它加入书签。
+- [windowsweep：清理磁盘前先预览](https://lifewell-docs.aoneahsan.com/zh-Hans/ecosystem/windowsweep): Windows 电脑悄悄丢了磁盘空间、又想先看到每条路径时,运行的就是它。
+- [AchatAI：联系您选择的人](https://lifewell-docs.aoneahsan.com/zh-Hans/ecosystem/achat): 想和别人聊天又不想给出电话号码时,就打开它。
+- [ClearHire：准备下一份简历](https://lifewell-docs.aoneahsan.com/zh-Hans/ecosystem/clearhire): 想让前雇主为你的职位和日期作证时,把招聘方指向的就是它。
+- [NetCage：让指定应用保持离线](https://lifewell-docs.aoneahsan.com/zh-Hans/ecosystem/netcage): 只想让某一个 Android 应用断网、其他都不受影响时,找的就是它。
+- [HabitForge：看得见的绳索](https://lifewell-docs.aoneahsan.com/zh-Hans/ecosystem/habitforge): 想一眼看出自己在哪里坚持了、在哪里停下了,就让它一直开着。
+- [Empora：管理 WooCommerce 店铺](https://lifewell-docs.aoneahsan.com/zh-Hans/ecosystem/empora): WooCommerce 店主想在一个插件里开启店铺模块时,装的就是它。
+- [Trizlink：整理您分享的链接](https://lifewell-docs.aoneahsan.com/zh-Hans/ecosystem/trizlink): 印出来的二维码在目标页面改变后仍要继续可用时,用的就是它。
+- [CallVault：留住值得回听的通话](https://lifewell-docs.aoneahsan.com/zh-Hans/ecosystem/callvault): 需要把在 Android 上录下的某通电话连同笔记一起重新找出来时,用的就是它。
+- [PregnancyPal：按周记录孕期](https://lifewell-docs.aoneahsan.com/zh-Hans/ecosystem/pregnancypal): 每到孕期新的一周就打开它,该阶段的运动和饮食就在你的记录旁边。
+- [Tilawah：学习古兰经](https://lifewell-docs.aoneahsan.com/zh-Hans/ecosystem/tilawah): 想按自己的节奏学习泰吉威德、并预约老师进行直播诵读时,打开的就是它。
+- [macleanup：删除之前先查看](https://lifewell-docs.aoneahsan.com/zh-Hans/ecosystem/macleanup): Mac 空间不足、想在动任何文件之前先试运行时,运行的就是它。
+- [linux-cleanup：先列出路径](https://lifewell-docs.aoneahsan.com/zh-Hans/ecosystem/linux-cleanup): Linux 磁盘被缓存塞满、又想在删除前先看清单时,运行的就是它。
+- [Waylock：保留必须经过的停靠点](https://lifewell-docs.aoneahsan.com/zh-Hans/ecosystem/waylock): 它正在为一天之内按正确顺序跑完许多停靠点进行测试;目前处于内部测试,还没有公开安装。
+- [Capacitor Auth Manager：应用登录](https://lifewell-docs.aoneahsan.com/zh-Hans/ecosystem/capacitor-auth-manager): Capacitor 开发者想让一次 Google 登录在浏览器版本和两个手机版本中都能用时,加的就是它。
+- [Eat This：从饮食问题出发](https://lifewell-docs.aoneahsan.com/zh-Hans/ecosystem/eatthis): 知道自己缺哪种营养素、想找含有它的食物时,问的就是它。
+- [SlackVault：留住团队的旧讨论串](https://lifewell-docs.aoneahsan.com/zh-Hans/ecosystem/slackvault): 团队想导入 Slack 官方导出文件，再把单个频道或全部内容存成文件时，用的就是它；只有一个套餐，价格 0 美元。
+- [SMS App：用自己的手机发短信](https://lifewell-docs.aoneahsan.com/zh-Hans/ecosystem/smsapp): 需要用自己的 Android 手机把一条消息发给一长串巴基斯坦手机号码时,用的就是它。
+- [Strata Storage：应用的存储接口](https://lifewell-docs.aoneahsan.com/zh-Hans/ecosystem/strata-storage): 网页或 Capacitor 开发者想让本地数据在每个平台都走同一个接口时,装的就是它。
 
 ## 博客
 

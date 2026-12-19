@@ -141,28 +141,30 @@
 
 - [Productos de Zaions](https://lifewell-docs.aoneahsan.com/es/ecosystem): Los otros productos que Ahsan Mahmood crea en Zaions, con una ruta clara para visitar cada uno.
 - [Creado por Ahsan Mahmood](https://lifewell-docs.aoneahsan.com/es/about-developer): Por qué Ahsan Mahmood creó LifeWell, los hitos que lo trajeron hasta aquí y dónde encontrar su trabajo con Zaions.
-- [AchatAI para las personas que eliges](https://lifewell-docs.aoneahsan.com/es/ecosystem/achat): Encuentra a alguien sin pedirle su número.
-- [CallVault para las llamadas que quieres conservar](https://lifewell-docs.aoneahsan.com/es/ecosystem/callvault): Una llamada que puedes encontrar y escuchar después.
-- [Capacitor Auth Manager para iniciar sesión](https://lifewell-docs.aoneahsan.com/es/ecosystem/capacitor-auth-manager): Una sola llamada para iniciar sesión con Google en la web y en aplicaciones nativas.
-- [ClearHire para tu próximo currículum](https://lifewell-docs.aoneahsan.com/es/ecosystem/clearhire): Convierte tu historial laboral en un currículum estructurado.
-- [Eat This cuando la pregunta es qué comer](https://lifewell-docs.aoneahsan.com/es/ecosystem/eatthis): Busca alimentos por nutriente, por cómo te sientes o por momento del día.
-- [Empora para una tienda WooCommerce](https://lifewell-docs.aoneahsan.com/es/ecosystem/empora): Elige los módulos que necesita tu tienda WooCommerce.
-- [HabitForge y la cuerda visible](https://lifewell-docs.aoneahsan.com/es/ecosystem/habitforge): Cada registro va formando una cuerda que puedes ver.
-- [LabFlow y el recorrido por el laboratorio](https://lifewell-docs.aoneahsan.com/es/ecosystem/labflow): Mantén cada orden de laboratorio junto a su muestra y resultado.
-- [linux-cleanup y las rutas identificadas](https://lifewell-docs.aoneahsan.com/es/ecosystem/linux-cleanup): Revisa cada ruta antes de que linux-cleanup la modifique.
-- [macleanup antes de borrar](https://lifewell-docs.aoneahsan.com/es/ecosystem/macleanup): Previsualiza la limpieza de macOS antes de elegirla.
-- [Native Update para publicar aplicaciones](https://lifewell-docs.aoneahsan.com/es/ecosystem/native-update): Entrega un paquete de Capacitor sin esperar a una publicación en la tienda.
-- [NetCage para una aplicación que debe permanecer sin conexión](https://lifewell-docs.aoneahsan.com/es/ecosystem/netcage): Elige qué aplicaciones Android pueden usar la red.
-- [PregnancyPal, semana a semana](https://lifewell-docs.aoneahsan.com/es/ecosystem/pregnancypal): Reúne las semanas cambiantes del embarazo.
-- [RentParty cuando hay que pausar la partida](https://lifewell-docs.aoneahsan.com/es/ecosystem/rentparty): Pausa una partida de propiedades y conserva los títulos en su lugar.
-- [SMS App desde tu propio teléfono](https://lifewell-docs.aoneahsan.com/es/ecosystem/smsapp): Envía un lote de mensajes desde tu dispositivo Android.
-- [Strata Storage debajo de la aplicación](https://lifewell-docs.aoneahsan.com/es/ecosystem/strata-storage): Una interfaz para los distintos lugares donde una aplicación guarda información.
-- [Tilawah para aprender el Corán](https://lifewell-docs.aoneahsan.com/es/ecosystem/tilawah): Retoma una lección de Tajweed o Tafseer a tu ritmo.
-- [Trizlink para los enlaces que compartes](https://lifewell-docs.aoneahsan.com/es/ecosystem/trizlink): Reúne enlaces cortos y una página de perfil.
-- [Video Controls Plus para videos en la web](https://lifewell-docs.aoneahsan.com/es/ecosystem/video-controls-plus): Cambia el ritmo de un video HTML5.
-- [Waylock para las paradas que deben quedarse](https://lifewell-docs.aoneahsan.com/es/ecosystem/waylock): Mantén las paradas elegidas en su lugar durante una ruta.
-- [windowsweep antes de limpiar el disco](https://lifewell-docs.aoneahsan.com/es/ecosystem/windowsweep): Lee la lista de limpieza de Windows antes de borrar nada.
-- [ZTools para la tarea pequeña de ahora](https://lifewell-docs.aoneahsan.com/es/ecosystem/ztools): Encuentra una herramienta y úsala en tu navegador.
+- [RentParty cuando hay que pausar la partida](https://lifewell-docs.aoneahsan.com/es/ecosystem/rentparty): Es el que pones cuando tus amigos quieren un juego de propiedades que se pueda parar a mitad de ronda y retomar después.
+- [Native Update para publicar aplicaciones](https://lifewell-docs.aoneahsan.com/es/ecosystem/native-update): Es el que usa un equipo de Capacitor cuando una corrección no puede esperar la revisión de la tienda.
+- [Ahsan Mahmood, para lo que quieras construir](https://lifewell-docs.aoneahsan.com/es/ecosystem/aoneahsan-portfolio): Es la que te lleva a una persona: Ahsan Mahmood, que incluye en cada trabajo treinta días de corrección de errores sin costo.
+- [LabFlow y el recorrido por el laboratorio](https://lifewell-docs.aoneahsan.com/es/ecosystem/labflow): Es el sistema con el que trabaja un laboratorio de diagnóstico cuando cada muestra debe ir de la orden al resultado liberado en un solo lugar.
+- [Video Controls Plus para videos en la web](https://lifewell-docs.aoneahsan.com/es/ecosystem/video-controls-plus): Es la que instalas cuando un video necesita ir más lento, repetirse y llevar notas en momentos exactos.
+- [ZTools para la tarea pequeña de ahora](https://lifewell-docs.aoneahsan.com/es/ecosystem/ztools): Es la que guardas en favoritos cuando necesitas un conversor rápido y saber si tu texto sale del navegador.
+- [windowsweep antes de limpiar el disco](https://lifewell-docs.aoneahsan.com/es/ecosystem/windowsweep): Es el que ejecutas cuando un equipo con Windows perdió espacio en silencio y quieres ver cada ruta nombrada primero.
+- [AchatAI para las personas que eliges](https://lifewell-docs.aoneahsan.com/es/ecosystem/achat): Es la que abres cuando quieres hablar con alguien sin darle tu número de teléfono.
+- [ClearHire para tu próximo currículum](https://lifewell-docs.aoneahsan.com/es/ecosystem/clearhire): Es la que muestras a un reclutador cuando quieres que un antiguo empleador respalde tu cargo y tus fechas.
+- [NetCage para una aplicación que debe permanecer sin conexión](https://lifewell-docs.aoneahsan.com/es/ecosystem/netcage): Es la que usas cuando una sola app de Android debe quedarse sin internet y nada más.
+- [HabitForge y la cuerda visible](https://lifewell-docs.aoneahsan.com/es/ecosystem/habitforge): Es la que conviene tener abierta para ver de un vistazo dónde seguiste y dónde paraste.
+- [Empora para una tienda WooCommerce](https://lifewell-docs.aoneahsan.com/es/ecosystem/empora): Es el que instala el dueño de una tienda WooCommerce para activar los módulos de la tienda desde un solo plugin.
+- [Trizlink para los enlaces que compartes](https://lifewell-docs.aoneahsan.com/es/ecosystem/trizlink): Es el que usas cuando un código QR impreso debe seguir funcionando después de que cambie la página a la que apunta.
+- [CallVault para las llamadas que quieres conservar](https://lifewell-docs.aoneahsan.com/es/ecosystem/callvault): Es la que necesitas cuando una llamada que grabaste en Android tiene que volver a encontrarse, con sus notas.
+- [PregnancyPal, semana a semana](https://lifewell-docs.aoneahsan.com/es/ecosystem/pregnancypal): Es la que abres cuando llega cada semana del embarazo, con el ejercicio y la comida de esa etapa junto a tu registro.
+- [Tilawah para aprender el Corán](https://lifewell-docs.aoneahsan.com/es/ecosystem/tilawah): Es la que abres cuando quieres aprender Tajweed a tu ritmo y reservar un maestro para recitar en vivo.
+- [macleanup antes de borrar](https://lifewell-docs.aoneahsan.com/es/ecosystem/macleanup): Es el que ejecutas cuando a tu Mac le falta espacio y quieres una prueba en seco antes de tocar un solo archivo.
+- [linux-cleanup y las rutas identificadas](https://lifewell-docs.aoneahsan.com/es/ecosystem/linux-cleanup): Es el que ejecutas cuando tu disco de Linux se llena de cachés y quieres la lista antes de que se borre nada.
+- [Waylock para las paradas que deben quedarse](https://lifewell-docs.aoneahsan.com/es/ecosystem/waylock): Es la que se está probando para un día de muchas paradas en el orden correcto; está en pruebas internas, todavía sin instalación pública.
+- [Capacitor Auth Manager para iniciar sesión](https://lifewell-docs.aoneahsan.com/es/ecosystem/capacitor-auth-manager): Es la que un desarrollador de Capacitor agrega para que un solo inicio con Google funcione en la versión web y en las dos versiones móviles.
+- [Eat This cuando la pregunta es qué comer](https://lifewell-docs.aoneahsan.com/es/ecosystem/eatthis): Es la que consultas cuando sabes qué nutriente te falta y quieres los alimentos que lo tienen.
+- [SlackVault para los hilos antiguos de un equipo](https://lifewell-docs.aoneahsan.com/es/ecosystem/slackvault): Es la que tiene un único plan de 0 dólares: un equipo de Slack incorpora su exportación oficial y luego guarda un canal, o todo, en un archivo.
+- [SMS App desde tu propio teléfono](https://lifewell-docs.aoneahsan.com/es/ecosystem/smsapp): Es la que usas cuando un mensaje tiene que llegar a una larga lista de números móviles de Pakistán desde tu propio teléfono Android.
+- [Strata Storage debajo de la aplicación](https://lifewell-docs.aoneahsan.com/es/ecosystem/strata-storage): Es el que instala un desarrollador web o de Capacitor cuando los datos locales deben estar tras una sola interfaz en cada plataforma.
 
 ## Blog
 
