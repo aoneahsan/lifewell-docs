@@ -1,5 +1,5 @@
 {
-  "card": "Livrez une mise à jour Capacitor sans attendre une nouvelle version en boutique.",
+  "card": "C’est celui qu’une équipe Capacitor sort quand un correctif ne peut pas attendre la revue du store.",
   "title": "Native Update, pour publier une application",
   "intro": "Native Update aide une application Capacitor à livrer un ensemble de fichiers compatible aux personnes qui l’utilisent. Les mises à jour de la boutique suivent leur propre chemin à côté de ce processus.",
   "sections": [

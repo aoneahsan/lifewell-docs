@@ -1,5 +1,5 @@
 {
-  "card": "ウェブとネイティブアプリで共通のGoogleログイン。",
+  "card": "ブラウザ版と 2 つのスマホ版でひとつの Google サインインを動かしたい Capacitor 開発者が加えるのが、これです。",
   "title": "ログインを実装するCapacitor Auth Manager",
   "intro": "Capacitor Auth Managerは、ウェブ、Android、iOSのアプリ開発者に共通のGoogleログイン呼び出しを提供します。現在対応するプロバイダーの範囲は限定されています。",
   "sections": [

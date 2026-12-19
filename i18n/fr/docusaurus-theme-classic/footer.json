@@ -63,6 +63,10 @@
     "message": "À propos du développeur",
     "description": "The label of footer link with label=About the developer linking to /about-developer"
   },
+  "link.item.label.The LifeWell project page": {
+    "message": "La page du projet LifeWell",
+    "description": "The label of footer link with label=The LifeWell project page linking to https://aoneahsan.com/projects/com.aoneahsan.lifewell"
+  },
   "link.item.label.Changelog": {
     "message": "Historique des versions",
     "description": "The label of footer link with label=Changelog linking to /about/changelog"

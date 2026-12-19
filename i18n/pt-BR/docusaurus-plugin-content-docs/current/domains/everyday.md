@@ -16,6 +16,8 @@ A semana comum. Talvez não pareça a área mais interessante, mas costuma ser a
 
 Veja [Calendário e compromissos](../features/calendar-and-appointments.md).
 
+Para ver essas datas no aplicativo de calendário que você já usa, crie um [feed de calendário somente leitura](../developers/calendar-feeds.md).
+
 ## Notas
 
 `/notes` guarda notas escritas em pastas. Dois detalhes importam:
@@ -28,6 +30,8 @@ Veja [Calendário e compromissos](../features/calendar-and-appointments.md).
 ## Lugares salvos
 
 Um lugar de que você quer se lembrar, com o que quiser registrar sobre ele. Os lugares aparecem em `/maps` e na exportação.
+
+[Como funcionam os mapas e os lugares salvos](../features/maps.md) explica cada visualização.
 
 ## Lembretes
 

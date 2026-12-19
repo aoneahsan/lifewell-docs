@@ -16,6 +16,8 @@ sidebar_position: 4
 
 参阅[日历与预约](../features/calendar-and-appointments.md)。
 
+想在你已经使用的日历应用里看到这些日期，可以设置[只读日历订阅源](../developers/calendar-feeds.md)。
+
 ## 笔记
 
 `/notes` 按文件夹保存笔记。有两点值得知道：
@@ -28,6 +30,8 @@ sidebar_position: 4
 ## 收藏地点
 
 保存一个值得记住的地点，以及您想记住的细节。收藏地点会出现在 `/maps` 和导出文件中。
+
+每个视图的说明见[地图与已保存地点的工作方式](../features/maps.md)。
 
 ## 提醒
 

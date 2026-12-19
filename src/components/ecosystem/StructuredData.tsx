@@ -1,12 +1,17 @@
 import Head from '@docusaurus/Head';
 import useBaseUrl from '@docusaurus/useBaseUrl';
 import {translate} from '@docusaurus/Translate';
-import {products, type EcosystemProduct} from './data';
+import {isDeveloperPage, products, type EcosystemProduct} from '@site/src/data/ecosystemRoster';
 import {ecosystemWords} from './words';
 import ownerProfile from '@site/src/data/owner-profile.json';
 
 const DOCS_URL = 'https://lifewell-docs.aoneahsan.com';
 const person = {'@id': `${ownerProfile.person.url}/#person`};
+
+/** A product is an application; the portfolio is the owner's own site, so it is his profile page. */
+const itemNode = (item: EcosystemProduct): Record<string, unknown> => isDeveloperPage(item.id)
+  ? {'@type': 'ProfilePage', name: item.name, url: item.liveUrl, mainEntity: person}
+  : {'@type': 'SoftwareApplication', name: item.name, url: item.liveUrl, creator: person};
 
 /** Adds page-specific structured data to Docusaurus' static HTML. */
 export default function StructuredData({type, product, description}: {
@@ -22,14 +27,13 @@ export default function StructuredData({type, product, description}: {
       '@context': 'https://schema.org', '@type': 'ItemList', name: words.title,
       itemListElement: products.map((item, index) => ({
         '@type': 'ListItem', position: index + 1,
-        item: {'@type': 'SoftwareApplication', name: item.name, url: item.liveUrl, creator: person},
+        item: itemNode(item),
       })),
     };
   } else if (type === 'detail' && product) {
     data = {
       '@context': 'https://schema.org', '@graph': [
-        {'@type': 'SoftwareApplication', name: product.name, url: product.liveUrl,
-          description, creator: person},
+        {...itemNode(product), description},
         {'@type': 'BreadcrumbList', itemListElement: [
           {'@type': 'ListItem', position: 1, name: words.title, item: ecosystemUrl},
           {'@type': 'ListItem', position: 2, name: product.name, item: `${ecosystemUrl}/${product.id}`},

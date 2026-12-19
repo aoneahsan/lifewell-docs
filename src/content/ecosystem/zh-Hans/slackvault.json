@@ -1,0 +1,30 @@
+{
+  "card": "团队想导入 Slack 官方导出文件，再把单个频道或全部内容存成文件时，用的就是它；只有一个套餐，价格 0 美元。",
+  "title": "SlackVault：留住团队的旧讨论串",
+  "intro": "SlackVault 为团队保留一份仍能读取到的 Slack 消息副本。副本存放在归团队所有的 Firebase 项目中。",
+  "sections": [
+    {
+      "heading": "会保存什么？",
+      "body": "您的 Slack 套餐仍能返回的消息、讨论串和表情回应。您也可以导入 Slack 官方导出文件。"
+    },
+    {
+      "heading": "多久运行一次？",
+      "body": "保持浏览器打开，它每 15 分钟同步一次。中断后的第一次同步会补上期间的消息。"
+    },
+    {
+      "heading": "它能在 Slack 中做什么？",
+      "body": "只能读取。它申请的权限都不允许发布、编辑或删除。"
+    },
+    {
+      "heading": "它与 LifeWell 如何配合？",
+      "body": "LifeWell 用您自己的话记下别人告诉您的事。SlackVault 保存团队成员写给彼此的内容，并可导出为 JSON、CSV、HTML 或 Markdown。"
+    }
+  ],
+  "facts": [
+    "slackvault-1",
+    "slackvault-2",
+    "slackvault-3",
+    "slackvault-4",
+    "slackvault-5"
+  ]
+}

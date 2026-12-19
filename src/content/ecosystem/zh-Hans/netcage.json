@@ -1,5 +1,5 @@
 {
-  "card": "自行决定哪些 Android 应用能联网。",
+  "card": "只想让某一个 Android 应用断网、其他都不受影响时,找的就是它。",
   "title": "NetCage：让指定应用保持离线",
   "intro": "NetCage 可阻止选定的 Android 应用使用 Wi-Fi、移动数据或两者，同时让手机上的其他应用继续联网。",
   "sections": [

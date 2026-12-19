@@ -1,5 +1,5 @@
 {
-  "card": "不必每次等应用商店发布，也能交付 Capacitor 应用资源包。",
+  "card": "当修复等不及商店审核时,Capacitor 团队用的就是它。",
   "title": "Native Update：交付应用更新",
   "intro": "Native Update 帮助 Capacitor 应用向用户交付受支持的资源包更新。应用商店更新则通过另一条流程处理。",
   "sections": [

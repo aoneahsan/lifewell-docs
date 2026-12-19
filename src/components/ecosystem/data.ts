@@ -1,9 +1,6 @@
-import roster from '@site/src/data/ecosystem.json';
 import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
+import {products, type EcosystemProduct} from '@site/src/data/ecosystemRoster';
 
-export const CURRENT_PRODUCT_ID = 'lifewell';
-export const products = roster.products.filter((product) => product.showcase && product.id !== CURRENT_PRODUCT_ID);
-export type EcosystemProduct = (typeof products)[number];
 export type ProductId = EcosystemProduct['id'];
 export type ProductCopy = {
   card: string;

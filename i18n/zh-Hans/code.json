@@ -648,59 +648,173 @@
   "home.description": {
     "message": "LifeWell 公共文档。它把家人、朋友、回忆和计划留在同一个地方，身心健康的内容围绕在旁。适用于网页和 Android。"
   },
-  "home.feature.people.title": {
-    "message": "先从您生活中的人开始"
+  "home.start.intro.label": {
+    "message": "LifeWell 是什么"
   },
-  "home.feature.people.description": {
-    "message": "从您自己开始，加入重要的人。回忆、日常和分享与他们相连，健康、心灵和人生阶段围绕在旁。七个领域中有六个可以关闭；关闭后菜单不再显示，但记录不会删除。"
+  "home.start.intro.line": {
+    "message": "围绕你的七个领域,一页看完。"
   },
-  "home.feature.people.cta": {
-    "message": "了解七个领域"
+  "home.start.web.label": {
+    "message": "在网页上使用"
   },
-  "home.feature.export.title": {
-    "message": "您的记录，也能由您带走"
+  "home.start.web.line": {
+    "message": "任何当前的浏览器,一次 Google 登录,无需安装。"
   },
-  "home.feature.export.description": {
-    "message": "在设备上导出所有内容为 JSON、CSV 或 PDF，无需交给服务器生成。文件格式逐字段说明，所有方案（包括 Free）都可导出。"
+  "home.start.android.label": {
+    "message": "在 Android 上安装"
   },
-  "home.feature.export.cta": {
-    "message": "查看导出格式"
+  "home.start.android.line": {
+    "message": "同一份记录,来自 Google Play。"
   },
-  "home.feature.offline.title": {
-    "message": "仅支持部分离线快速记录"
+  "home.start.firstRun.label": {
+    "message": "第一次使用"
   },
-  "home.feature.offline.description": {
-    "message": "启用离线记录后，饮水、心情和步数可以在断网时暂存在此设备。其他更改需要网络连接；在其他设备上依赖这些记录前，请确认它们已同步。"
+  "home.start.firstRun.line": {
+    "message": "五个简短步骤,大多可以跳过。"
   },
-  "home.feature.offline.cta": {
-    "message": "了解离线时能做什么"
+  "home.popular.people.label": {
+    "message": "人"
   },
-  "home.feature.photos.title": {
-    "message": "照片留在您自己的 Drive 中"
+  "home.popular.people.line": {
+    "message": "你、对你重要的人,以及家庭和工作关系树。"
   },
-  "home.feature.photos.description": {
-    "message": "LifeWell 向 Google 请求的权限，只能访问它自己创建的文件。我们保存文件的引用，而不是文件本身。"
+  "home.popular.memories.label": {
+    "message": "回忆"
   },
-  "home.feature.photos.cta": {
-    "message": "记录保存在哪里"
+  "home.popular.memories.line": {
+    "message": "照片、相册和说明,文件存放在你自己的 Google 云端硬盘。"
   },
-  "home.feature.no_score.title": {
-    "message": "没有连续打卡，没有评分，也没有排名"
+  "home.popular.everyday.label": {
+    "message": "日常"
   },
-  "home.feature.no_score.description": {
-    "message": "这里不会要求您保持连续打卡，也不会用数字给您打分。记录留有空白，仍然是一份记录；安静的周日也只是一个周日。"
+  "home.popular.everyday.line": {
+    "message": "日历、预约、笔记、提醒和购物清单。"
   },
-  "home.feature.no_score.cta": {
-    "message": "了解 LifeWell 是什么"
+  "home.popular.sharing.label": {
+    "message": "共享"
   },
-  "home.feature.honest.title": {
-    "message": "了解各平台能做什么"
+  "home.popular.sharing.line": {
+    "message": "链接包含什么、谁能看到,以及如何结束共享。"
   },
-  "home.feature.honest.description": {
-    "message": "LifeWell 网页版、Android 应用和浏览器助手的功能各有不同。Android 提醒需要设备通知权限；浏览器助手仍待商店发布，且目前没有 iOS 应用。更新日志记录已发布的功能。"
+  "home.popular.export.label": {
+    "message": "导出副本"
   },
-  "home.feature.honest.cta": {
-    "message": "阅读更新日志"
+  "home.popular.export.line": {
+    "message": "JSON、CSV 或 PDF 摘要,每张表最多 5,000 行。"
+  },
+  "home.popular.delete.label": {
+    "message": "删除你的记录"
+  },
+  "home.popular.delete.line": {
+    "message": "整个账号,或只删一个领域而保留其余。"
+  },
+  "home.popular.where.label": {
+    "message": "你的记录存放在哪里"
+  },
+  "home.popular.where.line": {
+    "message": "数据库、你的 Google 云端硬盘和设备,一一写明。"
+  },
+  "home.popular.privacy.label": {
+    "message": "隐私与安全"
+  },
+  "home.popular.privacy.line": {
+    "message": "哪些内容会离开你的设备,以及 LifeWell 不作的声明。"
+  },
+  "home.popular.offline.label": {
+    "message": "离线与同步"
+  },
+  "home.popular.offline.line": {
+    "message": "没有网络时仍能用的功能,以及要等网络恢复的功能。"
+  },
+  "home.popular.plans.label": {
+    "message": "方案"
+  },
+  "home.popular.plans.line": {
+    "message": "免费、Pro 和 Family,以美元计价。"
+  },
+  "home.popular.feeds.label": {
+    "message": "日历订阅"
+  },
+  "home.popular.feeds.line": {
+    "message": "适用于 Google 日历、Apple 日历或 Outlook 的只读订阅。"
+  },
+  "home.popular.compare.label": {
+    "message": "从其他应用迁移"
+  },
+  "home.popular.compare.line": {
+    "message": "注明日期的指南,适用于人们离开的家谱、整理和健康记录产品。"
+  },
+  "home.faq.account.q": {
+    "message": "阅读这些指南需要账号吗?"
+  },
+  "home.faq.account.a": {
+    "message": "不需要。这里的每个页面都是公开的。只有使用 LifeWell 本身才需要账号,也就是在网页或 Android 应用中用 Google 登录。"
+  },
+  "home.faq.health.q": {
+    "message": "LifeWell 是健康追踪应用吗?"
+  },
+  "home.faq.health.a": {
+    "message": "不是。它从你和你生活中的人开始。健康是七个领域之一,需要时才用,LifeWell 不做任何诊断,也不提供医疗建议。"
+  },
+  "home.faq.cost.q": {
+    "message": "LifeWell 多少钱?"
+  },
+  "home.faq.cost.a": {
+    "message": "免费方案永久有效。Pro 和 Family 是以美元计价的付费方案,可按月或按年付费,方案指南列出了每个方案包含的内容。"
+  },
+  "home.faq.export.q": {
+    "message": "我能把记录导出吗?"
+  },
+  "home.faq.export.a": {
+    "message": "可以。把选定日期范围导出为 JSON 或 CSV,或生成 PDF 摘要。每次导出每张表最多 5,000 行,所以较长的历史可能需要导出不止一次。"
+  },
+  "home.faq.iphone.q": {
+    "message": "有 iPhone 应用吗?"
+  },
+  "home.faq.iphone.a": {
+    "message": "没有。LifeWell 可在当前的网页浏览器中运行,也可作为 Google Play 上的 Android 应用使用。"
+  },
+  "home.faq.mistake.q": {
+    "message": "在哪里报告指南中的错误?"
+  },
+  "home.faq.mistake.a": {
+    "message": "通过 LifeWell 网站的联系页面来信。每篇指南还链接到它在 GitHub 上的源文件,可以在那里修改文字。"
+  },
+  "home.intro.title": {
+    "message": "这些指南是做什么的"
+  },
+  "home.intro.p1": {
+    "message": "这里是 LifeWell 的公开指南。LifeWell 是一款网页和 Android 应用,把你生活中的人和时刻放在一个地方。它从你和对你重要的人开始,为每个人建一个页面,并把照片、笔记和预约与它们所属的人和日子放在一起。健康、心理和人生阶段围绕在旁,供需要的人使用。"
+  },
+  "home.intro.p2": {
+    "message": "这些指南面向三类读者。如果你是新用户,它们会带你从登录走到添加第一个人、记下第一段回忆。如果你已经在记录,它们会解释七个领域中的每一个、共享链接实际显示什么,以及导出和删除如何运作,包括各项限制。如果你开发软件,开发者页面介绍日历订阅、API、Webhook 和 MCP 服务器。"
+  },
+  "home.intro.p3": {
+    "message": "阅读这里不需要账号。每篇指南都会说明 LifeWell 能做什么、不能做什么,并标明最后修改日期。如果指南和应用不一致,以应用为准,是指南错了。"
+  },
+  "home.links.app": {
+    "message": "前往 LifeWell 应用"
+  },
+  "home.links.plans": {
+    "message": "LifeWell 方案和价格"
+  },
+  "home.links.project": {
+    "message": "LifeWell 项目页面"
+  },
+  "home.start.title": {
+    "message": "从这里开始"
+  },
+  "home.popular.title": {
+    "message": "热门指南"
+  },
+  "home.faq.title": {
+    "message": "关于这些文档的问题"
+  },
+  "home.updated": {
+    "message": "最后更新:"
+  },
+  "home.updated.end": {
+    "message": "。"
   },
   "about.schema.name": {
     "message": "LifeWell 开发者简介"
@@ -821,6 +935,9 @@
   },
   "ecosystem.category.web_app": {
     "message": "网页应用"
+  },
+  "ecosystem.category.developer": {
+    "message": "开发者"
   },
   "ecosystem.category.mobile_app": {
     "message": "移动应用"

@@ -648,59 +648,173 @@
   "home.description": {
     "message": "LifeWellの公開ドキュメントです。家族、友人、思い出、予定を1か所に残し、その周りに日々の健康も置けます。ウェブとAndroidに対応しています。"
   },
-  "home.feature.people.title": {
-    "message": "まずは大切な人から"
+  "home.start.intro.label": {
+    "message": "LifeWell とは"
   },
-  "home.feature.people.description": {
-    "message": "自分のページを作り、大切な人を加えるところから始まります。思い出、日々のこと、共有がその人たちと結び付き、健康、心、人生の段階が周りに並びます。7つの領域のうち6つはオフにできます。オフにしてもメニューから消えるだけで、記録は削除されません。"
+  "home.start.intro.line": {
+    "message": "あなたを囲む 7 つの領域を 1 ページで。"
   },
-  "home.feature.people.cta": {
-    "message": "7つの領域について読む"
+  "home.start.web.label": {
+    "message": "Web で使う"
   },
-  "home.feature.export.title": {
-    "message": "自分の記録を、取り出せる形で"
+  "home.start.web.line": {
+    "message": "最新のブラウザと Google サインインだけ。インストールは不要です。"
   },
-  "home.feature.export.description": {
-    "message": "期間を選んでJSONまたはCSVで記録をエクスポートしたり、PDFの概要を作ったりできます。各テーブルの上限は1回のエクスポートにつき5,000行です。無料プランを含むすべてのプランで使えます。"
+  "home.start.android.label": {
+    "message": "Android にインストール"
   },
-  "home.feature.export.cta": {
-    "message": "エクスポート形式を読む"
+  "home.start.android.line": {
+    "message": "同じ記録を Google Play から。"
   },
-  "home.feature.offline.title": {
-    "message": "対応する簡単な記録をオフラインで残す"
+  "home.start.firstRun.label": {
+    "message": "初回の起動"
   },
-  "home.feature.offline.description": {
-    "message": "オフライン記録を有効にすると、通信がない間も水分、気分、歩数の入力をこの端末で待機させられます。ほかの変更には通信が必要です。別の端末で頼る前に、待機中の入力が同期されたか確認してください。"
+  "home.start.firstRun.line": {
+    "message": "短い 5 つのステップ。ほとんどは飛ばせます。"
   },
-  "home.feature.offline.cta": {
-    "message": "オフラインでできること"
+  "home.popular.people.label": {
+    "message": "人"
   },
-  "home.feature.photos.title": {
-    "message": "写真は自分のDriveに"
+  "home.popular.people.line": {
+    "message": "あなた、大切な人、そして家族と仕事のツリー。"
   },
-  "home.feature.photos.description": {
-    "message": "LifeWellがGoogleに求める権限は、LifeWellが作成したファイルだけに及びます。私たちが保持するのはファイル自体ではなく、その参照情報です。"
+  "home.popular.memories.label": {
+    "message": "思い出"
   },
-  "home.feature.photos.cta": {
-    "message": "記録の保存先を読む"
+  "home.popular.memories.line": {
+    "message": "写真、アルバム、キャプション。ファイルはあなた自身の Google ドライブに。"
   },
-  "home.feature.no_score.title": {
-    "message": "連続記録も点数も順位もありません"
+  "home.popular.everyday.label": {
+    "message": "日々のこと"
   },
-  "home.feature.no_score.description": {
-    "message": "LifeWellは連続記録を数えず、数字であなたを評価しません。間の空いた記録も記録です。何もしない日曜日は、ただ静かな日曜日です。"
+  "home.popular.everyday.line": {
+    "message": "カレンダー、予約、メモ、リマインダー、買い物リスト。"
   },
-  "home.feature.no_score.cta": {
-    "message": "LifeWellとは"
+  "home.popular.sharing.label": {
+    "message": "共有"
   },
-  "home.feature.honest.title": {
-    "message": "利用できる機能を確認"
+  "home.popular.sharing.line": {
+    "message": "リンクで伝わるもの、見られる人、終わらせ方。"
   },
-  "home.feature.honest.description": {
-    "message": "LifeWellのウェブアプリ、Androidアプリ、ブラウザー拡張機能にはそれぞれ異なる機能があります。Androidのリマインダーには端末の許可が必要です。拡張機能はストア公開待ちで、iOSアプリはありません。公開済みの内容は更新履歴で確認できます。"
+  "home.popular.export.label": {
+    "message": "コピーを書き出す"
   },
-  "home.feature.honest.cta": {
-    "message": "更新履歴を読む"
+  "home.popular.export.line": {
+    "message": "JSON、CSV、または PDF の要約。1 テーブルあたり 5,000 行まで。"
+  },
+  "home.popular.delete.label": {
+    "message": "記録を削除する"
+  },
+  "home.popular.delete.line": {
+    "message": "アカウント全体、または 1 つの領域だけを消して残りは保つ。"
+  },
+  "home.popular.where.label": {
+    "message": "記録の置き場所"
+  },
+  "home.popular.where.line": {
+    "message": "データベース、あなたの Google ドライブ、端末を、はっきり示します。"
+  },
+  "home.popular.privacy.label": {
+    "message": "プライバシーとセキュリティ"
+  },
+  "home.popular.privacy.line": {
+    "message": "端末の外に出るものと、LifeWell が主張しないこと。"
+  },
+  "home.popular.offline.label": {
+    "message": "オフラインと同期"
+  },
+  "home.popular.offline.line": {
+    "message": "接続なしで動くものと、接続を待つもの。"
+  },
+  "home.popular.plans.label": {
+    "message": "プラン"
+  },
+  "home.popular.plans.line": {
+    "message": "Free、Pro、Family。料金は米ドルです。"
+  },
+  "home.popular.feeds.label": {
+    "message": "カレンダーフィード"
+  },
+  "home.popular.feeds.line": {
+    "message": "Google カレンダー、Apple カレンダー、Outlook 向けの読み取り専用フィード。"
+  },
+  "home.popular.compare.label": {
+    "message": "ほかのアプリからの移行"
+  },
+  "home.popular.compare.line": {
+    "message": "家系図、整理ツール、健康記録の製品から移る人のための、日付つきのガイド。"
+  },
+  "home.faq.account.q": {
+    "message": "ガイドを読むのにアカウントは必要ですか?"
+  },
+  "home.faq.account.a": {
+    "message": "いいえ。ここのページはすべて公開されています。アカウントが必要なのは LifeWell そのものを使うときだけで、Web または Android アプリでの Google サインインです。"
+  },
+  "home.faq.health.q": {
+    "message": "LifeWell は健康管理アプリですか?"
+  },
+  "home.faq.health.a": {
+    "message": "いいえ。あなたとあなたの周りの人から始まります。健康は 7 つの領域のひとつで、必要なら使えます。LifeWell は診断も医学的な助言もしません。"
+  },
+  "home.faq.cost.q": {
+    "message": "LifeWell の料金は?"
+  },
+  "home.faq.cost.a": {
+    "message": "Free はずっと無料です。Pro と Family は米ドル建ての有料プランで、月払いか年払いを選べます。各プランの内容はプランのガイドにあります。"
+  },
+  "home.faq.export.q": {
+    "message": "記録を持ち出せますか?"
+  },
+  "home.faq.export.a": {
+    "message": "はい。期間を選んで JSON か CSV で書き出すか、PDF の要約を作れます。1 回の書き出しは 1 テーブルあたり 5,000 行までなので、長い履歴は複数回に分ける必要があるかもしれません。"
+  },
+  "home.faq.iphone.q": {
+    "message": "iPhone アプリはありますか?"
+  },
+  "home.faq.iphone.a": {
+    "message": "いいえ。LifeWell は最新の Web ブラウザと、Google Play の Android アプリで動きます。"
+  },
+  "home.faq.mistake.q": {
+    "message": "ガイドの誤りはどこに報告すればよいですか?"
+  },
+  "home.faq.mistake.a": {
+    "message": "LifeWell サイトのお問い合わせページから連絡してください。各ガイドには GitHub 上のソースへのリンクもあり、そこで本文を編集できます。"
+  },
+  "home.intro.title": {
+    "message": "このガイドについて"
+  },
+  "home.intro.p1": {
+    "message": "LifeWell の公開ガイドです。LifeWell は、あなたの人生の人と瞬間をひとつの場所にまとめる、Web と Android のアプリです。まずあなた自身と大切な人から始まり、一人ひとりにページを用意し、写真、メモ、予約を、それが属する人と日と一緒に残します。心身の調子や人生の節目は、必要な人のためにその周りにあります。"
+  },
+  "home.intro.p2": {
+    "message": "ガイドは 3 種類の読者に向けて書かれています。初めての方には、サインインから最初の人、最初の思い出までを案内します。すでに記録をつけている方には、7 つの領域それぞれ、共有リンクで実際に見えるもの、書き出しと削除の仕組みを制限も含めて説明します。ソフトウェアを作る方には、開発者向けページでカレンダーフィード、API、Webhook、MCP サーバーを扱います。"
+  },
+  "home.intro.p3": {
+    "message": "ここを読むのにアカウントは要りません。どのガイドも LifeWell ができることと、できないことを書き、最終更新日を示しています。ガイドとアプリの内容が食い違うときは、アプリが正しく、ガイドが間違っています。"
+  },
+  "home.links.app": {
+    "message": "LifeWell アプリへ"
+  },
+  "home.links.plans": {
+    "message": "LifeWell のプランと料金"
+  },
+  "home.links.project": {
+    "message": "LifeWell のプロジェクトページ"
+  },
+  "home.start.title": {
+    "message": "まずはここから"
+  },
+  "home.popular.title": {
+    "message": "よく読まれるガイド"
+  },
+  "home.faq.title": {
+    "message": "このドキュメントについての質問"
+  },
+  "home.updated": {
+    "message": "最終更新日:"
+  },
+  "home.updated.end": {
+    "message": "。"
   },
   "about.schema.name": {
     "message": "LifeWellの開発者について"
@@ -821,6 +935,9 @@
   },
   "ecosystem.category.web_app": {
     "message": "ウェブアプリ"
+  },
+  "ecosystem.category.developer": {
+    "message": "開発者"
   },
   "ecosystem.category.mobile_app": {
     "message": "モバイルアプリ"

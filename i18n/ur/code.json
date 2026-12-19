@@ -557,59 +557,173 @@
   "home.description": {
     "message": "LifeWell کی عوامی دستاویزات۔ یہ خاندان، دوست، یادیں اور منصوبے ایک جگہ رکھتا ہے، اور ان کے گرد فلاح و بہبود کے اندراجات بھی۔ ویب اور Android پر دستیاب۔"
   },
-  "home.feature.people.title": {
-    "message": "آپ کی زندگی کے لوگ پہلے"
-  },
-  "home.feature.people.description": {
-    "message": "آپ خود سے شروع کرتے ہیں اور اپنے اہم لوگوں کو شامل کرتے ہیں۔ یادیں، روزمرہ زندگی اور اشتراک ان کے ساتھ ہیں؛ صحت، ذہن اور زندگی کے مراحل ان کے گرد ہیں۔ سات میں سے چھ شعبے بند کیے جا سکتے ہیں۔ بند کرنے سے صرف مینو میں ان کا نام چھپتا ہے، کوئی چیز حذف نہیں ہوتی۔"
-  },
-  "home.feature.people.cta": {
-    "message": "سات شعبوں کے بارے میں پڑھیں"
-  },
-  "home.feature.export.title": {
-    "message": "آپ کا ریکارڈ، اسے اپنے ساتھ لے جانے کا راستہ"
-  },
-  "home.feature.export.description": {
-    "message": "تاریخوں کی حد چنیں اور ریکارڈ کا ڈیٹا JSON یا CSV میں برآمد کریں، یا PDF خلاصہ بنائیں۔ ہر برآمد میں ایک ٹیبل کی حد 5,000 قطاریں ہے۔ مفت منصوبے سمیت ہر منصوبے میں برآمد دستیاب ہے۔"
-  },
-  "home.feature.export.cta": {
-    "message": "برآمد کا فارمیٹ پڑھیں"
-  },
-  "home.feature.offline.title": {
-    "message": "کچھ فوری اندراجات آف لائن رکھیں"
-  },
-  "home.feature.offline.description": {
-    "message": "آف لائن اندراج فعال ہو تو پانی، مزاج اور قدموں کے اندراج اس ڈیوائس پر قطار میں رہ سکتے ہیں۔ دیگر تبدیلیوں کے لیے رابطہ چاہیے؛ دوسری ڈیوائس پر ان اندراجات پر بھروسا کرنے سے پہلے تصدیق کریں کہ ہم آہنگی مکمل ہو گئی ہے۔"
-  },
-  "home.feature.offline.cta": {
-    "message": "آف لائن کیا کام کرتا ہے"
-  },
-  "home.feature.photos.title": {
-    "message": "تصاویر آپ کی اپنی Drive میں رہتی ہیں"
-  },
-  "home.feature.photos.description": {
-    "message": "LifeWell Google سے صرف اپنی بنائی ہوئی فائلوں تک رسائی مانگتا ہے۔ ہمارے پاس فائل کے بجائے اس کا حوالہ ہوتا ہے۔"
-  },
-  "home.feature.photos.cta": {
-    "message": "آپ کا ریکارڈ کہاں رہتا ہے"
-  },
-  "home.feature.no_score.title": {
-    "message": "نہ مسلسل دنوں کی گنتی، نہ اسکور، نہ درجہ"
-  },
-  "home.feature.no_score.description": {
-    "message": "یہاں نہ مسلسل اندراجات کی گنتی ہے، نہ کسی عدد پر آپ کی جانچ۔ خلا والا ریکارڈ بھی ریکارڈ ہے، اور خاموش اتوار محض ایک خاموش اتوار ہے۔"
-  },
-  "home.feature.no_score.cta": {
+  "home.start.intro.label": {
     "message": "LifeWell کیا ہے"
   },
-  "home.feature.honest.title": {
-    "message": "ہر پلیٹ فارم پر دستیاب سہولتیں جانیں"
+  "home.start.intro.line": {
+    "message": "آپ کے اردگرد کے سات شعبے، ایک صفحے پر۔"
   },
-  "home.feature.honest.description": {
-    "message": "LifeWell کی ویب ایپ، Android ایپ اور براؤزر ساتھی کی سہولتیں مختلف ہیں۔ Android یاددہانیوں کے لیے ڈیوائس کی اطلاع کی اجازت درکار ہے؛ ایکسٹینشن کی اسٹور پر اشاعت ابھی باقی ہے اور iOS ایپ موجود نہیں۔ تبدیلیوں کے ریکارڈ میں جاری شدہ سہولتیں درج ہیں۔"
+  "home.start.web.label": {
+    "message": "ویب پر استعمال کریں"
   },
-  "home.feature.honest.cta": {
-    "message": "تبدیلیوں کی فہرست پڑھیں"
+  "home.start.web.line": {
+    "message": "کوئی بھی موجودہ براؤزر، ایک Google سائن اِن، کچھ انسٹال نہیں کرنا۔"
+  },
+  "home.start.android.label": {
+    "message": "Android پر انسٹال کریں"
+  },
+  "home.start.android.line": {
+    "message": "وہی ریکارڈ، Google Play سے۔"
+  },
+  "home.start.firstRun.label": {
+    "message": "پہلی بار کھولنا"
+  },
+  "home.start.firstRun.line": {
+    "message": "پانچ مختصر قدم، زیادہ تر چھوڑے جا سکتے ہیں۔"
+  },
+  "home.popular.people.label": {
+    "message": "لوگ"
+  },
+  "home.popular.people.line": {
+    "message": "آپ، آپ کے اہم لوگ، اور خاندان اور کام کے شجرے۔"
+  },
+  "home.popular.memories.label": {
+    "message": "یادیں"
+  },
+  "home.popular.memories.line": {
+    "message": "تصاویر، البم اور کیپشن، فائلیں آپ کی اپنی Google Drive میں۔"
+  },
+  "home.popular.everyday.label": {
+    "message": "روزمرہ"
+  },
+  "home.popular.everyday.line": {
+    "message": "کیلنڈر، اپائنٹمنٹس، نوٹس، یاد دہانیاں اور خریداری کی فہرست۔"
+  },
+  "home.popular.sharing.label": {
+    "message": "شیئرنگ"
+  },
+  "home.popular.sharing.line": {
+    "message": "لنک میں کیا جاتا ہے، اسے کون دیکھتا ہے اور اسے کیسے ختم کریں۔"
+  },
+  "home.popular.export.label": {
+    "message": "کاپی ایکسپورٹ کریں"
+  },
+  "home.popular.export.line": {
+    "message": "JSON، CSV یا PDF خلاصہ، ہر ٹیبل میں 5,000 قطاروں تک۔"
+  },
+  "home.popular.delete.label": {
+    "message": "اپنا ریکارڈ حذف کریں"
+  },
+  "home.popular.delete.line": {
+    "message": "پورا اکاؤنٹ، یا ایک شعبہ جبکہ باقی رہے۔"
+  },
+  "home.popular.where.label": {
+    "message": "آپ کا ریکارڈ کہاں رہتا ہے"
+  },
+  "home.popular.where.line": {
+    "message": "ڈیٹابیس، آپ کی Google Drive اور ڈیوائس، صاف ناموں کے ساتھ۔"
+  },
+  "home.popular.privacy.label": {
+    "message": "رازداری اور حفاظت"
+  },
+  "home.popular.privacy.line": {
+    "message": "کیا آپ کی ڈیوائس سے باہر جاتا ہے، اور کون سے دعوے LifeWell نہیں کرتی۔"
+  },
+  "home.popular.offline.label": {
+    "message": "آف لائن اور سنک"
+  },
+  "home.popular.offline.line": {
+    "message": "کنکشن کے بغیر کیا چلتا رہتا ہے، اور کیا اس کا انتظار کرتا ہے۔"
+  },
+  "home.popular.plans.label": {
+    "message": "پلانز"
+  },
+  "home.popular.plans.line": {
+    "message": "Free، Pro اور Family، امریکی ڈالر میں قیمت۔"
+  },
+  "home.popular.feeds.label": {
+    "message": "کیلنڈر فیڈز"
+  },
+  "home.popular.feeds.line": {
+    "message": "Google Calendar، Apple Calendar یا Outlook کے لیے صرف پڑھنے والی فیڈ۔"
+  },
+  "home.popular.compare.label": {
+    "message": "کسی اور ایپ سے آنا"
+  },
+  "home.popular.compare.line": {
+    "message": "شجرۂ نسب، آرگنائزر اور صحت کے ریکارڈ کی ان مصنوعات کے لیے تاریخ والے رہنما جنہیں لوگ چھوڑتے ہیں۔"
+  },
+  "home.faq.account.q": {
+    "message": "کیا یہ رہنما پڑھنے کے لیے اکاؤنٹ چاہیے؟"
+  },
+  "home.faq.account.a": {
+    "message": "نہیں۔ یہاں ہر صفحہ عوامی ہے۔ اکاؤنٹ صرف LifeWell استعمال کرنے کے لیے چاہیے، اور وہ ویب پر یا Android ایپ میں Google سائن اِن ہے۔"
+  },
+  "home.faq.health.q": {
+    "message": "کیا LifeWell صحت کا ٹریکر ہے؟"
+  },
+  "home.faq.health.a": {
+    "message": "نہیں۔ یہ آپ سے اور آپ کی زندگی کے لوگوں سے شروع ہوتی ہے۔ صحت سات شعبوں میں سے ایک ہے، چاہیں تو موجود ہے، اور LifeWell کوئی تشخیص یا طبی مشورہ نہیں دیتی۔"
+  },
+  "home.faq.cost.q": {
+    "message": "LifeWell کی قیمت کیا ہے؟"
+  },
+  "home.faq.cost.a": {
+    "message": "Free مستقل ہے۔ Pro اور Family ادائیگی والے پلان ہیں، امریکی ڈالر میں، ماہانہ یا سالانہ، اور پلانز کا رہنما بتاتا ہے کہ ہر ایک میں کیا شامل ہے۔"
+  },
+  "home.faq.export.q": {
+    "message": "کیا میں اپنا ریکارڈ باہر لے جا سکتا ہوں؟"
+  },
+  "home.faq.export.a": {
+    "message": "جی ہاں۔ چنی ہوئی تاریخوں کی حد JSON یا CSV میں ایکسپورٹ کریں، یا PDF خلاصہ بنائیں۔ ہر ایکسپورٹ میں ہر ٹیبل 5,000 قطاروں تک محدود ہے، اس لیے لمبی تاریخ کے لیے ایک سے زیادہ ایکسپورٹ درکار ہو سکتے ہیں۔"
+  },
+  "home.faq.iphone.q": {
+    "message": "کیا iPhone ایپ ہے؟"
+  },
+  "home.faq.iphone.a": {
+    "message": "نہیں۔ LifeWell کسی موجودہ ویب براؤزر میں اور Google Play پر Android ایپ کے طور پر چلتی ہے۔"
+  },
+  "home.faq.mistake.q": {
+    "message": "رہنما میں غلطی کی اطلاع کہاں دوں؟"
+  },
+  "home.faq.mistake.a": {
+    "message": "LifeWell سائٹ کے رابطہ صفحے سے لکھیں۔ ہر رہنما GitHub پر اپنے ماخذ سے بھی جڑا ہے، جہاں متن میں ترمیم ہو سکتی ہے۔"
+  },
+  "home.intro.title": {
+    "message": "یہ رہنما کس لیے ہیں"
+  },
+  "home.intro.p1": {
+    "message": "یہ LifeWell کے عوامی رہنما ہیں۔ LifeWell ویب اور Android پر ایک ایپ ہے جو آپ کی زندگی کے لوگوں اور لمحوں کو ایک جگہ رکھتی ہے۔ یہ آپ سے اور آپ کے اہم لوگوں سے شروع ہوتی ہے، ہر ایک کو ایک صفحہ دیتی ہے، اور تصاویر، نوٹس اور اپائنٹمنٹس ان لوگوں اور دنوں کے ساتھ رکھتی ہے جن سے ان کا تعلق ہے۔ صحت، ذہن اور زندگی کے مراحل اس کے اردگرد ہیں، جسے چاہییں اس کے لیے۔"
+  },
+  "home.intro.p2": {
+    "message": "رہنما تین طرح کے قارئین کے لیے لکھے گئے ہیں۔ اگر آپ نئے ہیں تو یہ آپ کو سائن اِن سے پہلے شخص اور پہلی یاد تک لے جاتے ہیں۔ اگر آپ پہلے سے ریکارڈ رکھتے ہیں تو یہ ساتوں شعبے، مشترکہ لنک اصل میں کیا دکھاتا ہے، اور ایکسپورٹ اور حذف کیسے کام کرتے ہیں، حدود سمیت، سمجھاتے ہیں۔ اگر آپ سافٹ ویئر بناتے ہیں تو ڈویلپر صفحات کیلنڈر فیڈز، API، ویب ہُکس اور MCP سرور بیان کرتے ہیں۔"
+  },
+  "home.intro.p3": {
+    "message": "یہاں کچھ بھی پڑھنے کے لیے اکاؤنٹ کی ضرورت نہیں۔ ہر رہنما بتاتا ہے کہ LifeWell کیا کرتی ہے اور کیا نہیں کرتی، اور ہر ایک پر اس کی آخری تبدیلی کی تاریخ ہے۔ جب رہنما اور ایپ میں فرق ہو تو ایپ درست ہے اور رہنما غلط۔"
+  },
+  "home.links.app": {
+    "message": "LifeWell ایپ پر جائیں"
+  },
+  "home.links.plans": {
+    "message": "LifeWell کے پلان اور قیمتیں"
+  },
+  "home.links.project": {
+    "message": "LifeWell پروجیکٹ کا صفحہ"
+  },
+  "home.start.title": {
+    "message": "یہاں سے شروع کریں"
+  },
+  "home.popular.title": {
+    "message": "مقبول رہنما"
+  },
+  "home.faq.title": {
+    "message": "ان دستاویزات کے بارے میں سوالات"
+  },
+  "home.updated": {
+    "message": "آخری اپ ڈیٹ:"
+  },
+  "home.updated.end": {
+    "message": "۔"
   },
   "about.schema.name": {
     "message": "LifeWell کے ڈویلپر کا تعارف"
@@ -730,6 +844,9 @@
   },
   "ecosystem.category.web_app": {
     "message": "ویب ایپ"
+  },
+  "ecosystem.category.developer": {
+    "message": "ڈویلپر"
   },
   "ecosystem.category.mobile_app": {
     "message": "موبائل ایپ"

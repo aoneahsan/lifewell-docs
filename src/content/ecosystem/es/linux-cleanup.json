@@ -1,5 +1,5 @@
 {
-  "card": "Revisa cada ruta antes de que linux-cleanup la modifique.",
+  "card": "Es el que ejecutas cuando tu disco de Linux se llena de cachés y quieres la lista antes de que se borre nada.",
   "title": "linux-cleanup y las rutas identificadas",
   "intro": "linux-cleanup empieza por nombrar las rutas que podría tocar. La simulación te da tiempo para leer la lista antes de hacer cambios.",
   "sections": [

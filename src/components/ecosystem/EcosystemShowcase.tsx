@@ -2,7 +2,7 @@ import {useEffect, useRef, useState} from 'react';
 import Link from '@docusaurus/Link';
 import {Button} from 'react-aria-components';
 import ProductCard from './ProductCard';
-import {products} from './data';
+import {mainProducts} from '@site/src/data/ecosystemRoster';
 import {ecosystemWords} from './words';
 
 /** Carousel rendered once by the shared Docusaurus footer. */
@@ -46,7 +46,7 @@ export default function EcosystemShowcase() {
   const stopped = paused || hovered || focused || hidden || offscreen || reducedMotion;
   useEffect(() => {
     if (stopped) return;
-    const timer = window.setInterval(() => setIndex((current) => (current + 1) % products.length), 10_000);
+    const timer = window.setInterval(() => setIndex((current) => (current + 1) % mainProducts.length), 10_000);
     return () => window.clearInterval(timer);
   }, [stopped]);
 
@@ -72,16 +72,16 @@ export default function EcosystemShowcase() {
           <Link to="/ecosystem" className="eco-action eco-action--quiet">{words.all}</Link>
         </div>
         <ul className="eco-track" ref={trackRef} aria-live={stopped ? 'polite' : 'off'}>
-          {products.map((product) => (
+          {mainProducts.map((product) => (
             <li key={product.id} className="eco-slide">
               <ProductCard product={product} compact />
             </li>
           ))}
         </ul>
         <div className="eco-carousel-controls">
-          <Button aria-label={words.previous} className="eco-control" data-eco-arrow onPress={() => setIndex((current) => (current - 1 + products.length) % products.length)}>←</Button>
-          <span aria-live="off">{words.count(index + 1, products.length)}</span>
-          <Button aria-label={words.next} className="eco-control" data-eco-arrow onPress={() => setIndex((current) => (current + 1) % products.length)}>→</Button>
+          <Button aria-label={words.previous} className="eco-control" data-eco-arrow onPress={() => setIndex((current) => (current - 1 + mainProducts.length) % mainProducts.length)}>←</Button>
+          <span aria-live="off">{words.count(index + 1, mainProducts.length)}</span>
+          <Button aria-label={words.next} className="eco-control" data-eco-arrow onPress={() => setIndex((current) => (current + 1) % mainProducts.length)}>→</Button>
           <Button className="eco-control eco-control--pause" onPress={() => setPaused((value) => !value)}
             aria-label={paused ? words.play : words.pause} aria-pressed={paused}>
             {paused ? words.playLabel : words.pauseLabel}

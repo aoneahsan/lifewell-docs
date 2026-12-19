@@ -1,0 +1,31 @@
+{
+  "card": "It's the one that leads to a person: Ahsan Mahmood, whose every job comes with thirty days of bug fixes at no charge.",
+  "title": "Ahsan Mahmood, for work you want built",
+  "intro": "Ahsan Mahmood is a full-stack developer in Lahore, Pakistan, and LifeWell is one of his products. His site, aoneahsan.com, shows the others and the services he offers to clients worldwide.",
+  "sections": [
+    {
+      "heading": "What can you look at first?",
+      "body": "Start with his products: 29 are live, and each one is his own work from design to release. You will find them on the web, on Google Play and in three browser extension stores. His npm account adds 25 packages."
+    },
+    {
+      "heading": "How does he build for several platforms?",
+      "body": "From one React and TypeScript codebase, which becomes a web app, an Android app and a browser extension."
+    },
+    {
+      "heading": "What do you receive as a client?",
+      "body": "All of the code with the history of every change, and a README written so that another developer can take over. Bug fixes are free for thirty days. A small feature with clear limits starts at $800; any other work is quoted once you have talked it through on a call."
+    },
+    {
+      "heading": "How does his site relate to LifeWell?",
+      "body": "The page about the developer in these docs tells why he made LifeWell. His own site is about the work he can do for you."
+    }
+  ],
+  "facts": [
+    "aoneahsan-portfolio-1",
+    "aoneahsan-portfolio-2",
+    "aoneahsan-portfolio-3",
+    "aoneahsan-portfolio-4",
+    "aoneahsan-portfolio-5",
+    "aoneahsan-portfolio-6"
+  ]
+}

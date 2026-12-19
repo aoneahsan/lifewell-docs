@@ -1,4 +1,5 @@
 import {translate} from '@docusaurus/Translate';
+import {isDeveloperPage, type EcosystemProduct} from '@site/src/data/ecosystemRoster';
 
 /** Shared navigation and action copy for the LifeWell ecosystem pages. */
 export function ecosystemWords() {
@@ -36,6 +37,7 @@ export function ecosystemWords() {
     count: (index: number, total: number) => translate({id: 'ecosystem.count', message: '{index} of {total}'}, {index, total}),
     categories: {
       'web-app': translate({id: 'ecosystem.category.web_app', message: 'Web app'}),
+      developer: translate({id: 'ecosystem.category.developer', message: 'Developer'}),
       'mobile-app': translate({id: 'ecosystem.category.mobile_app', message: 'Mobile app'}),
       package: translate({id: 'ecosystem.category.package', message: 'Package'}),
       'wordpress-plugin-saas': translate({id: 'ecosystem.category.wordpress_plugin_saas', message: 'WordPress plugin and web app'}),
@@ -51,8 +53,9 @@ export function ecosystemWords() {
   };
 }
 
-/** Translate the roster's stable category code. */
-export function ecosystemCategory(category: string): string {
+/** Translate the roster's stable category code; the portfolio is labelled as the person it belongs to. */
+export function ecosystemCategory(product: EcosystemProduct): string {
+  const category = isDeveloperPage(product.id) ? 'developer' : product.category;
   const labels = ecosystemWords().categories;
   const label = labels[category as keyof typeof labels];
   if (!label) throw new Error(`Unknown ecosystem category: ${category}`);

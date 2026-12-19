@@ -1,5 +1,5 @@
 {
-  "card": "Une seule interface pour plusieurs espaces de stockage d’application.",
+  "card": "C’est celui qu’un développeur web ou Capacitor installe quand les données locales doivent passer par une seule interface sur chaque plateforme.",
   "title": "Strata Storage sous l’application",
   "intro": "Strata Storage fournit aux développeurs une API commune pour plusieurs couches de stockage, du navigateur au stockage natif.",
   "sections": [

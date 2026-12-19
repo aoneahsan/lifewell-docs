@@ -35,3 +35,5 @@ sidebar_position: 1
 ## この機能がしないこと
 
 Google Calendar、Outlookなど外部のカレンダーには接続しません。そこから読み取ることも、書き込むこともありません。LifeWellに登録した予定はLifeWellの中にあります。
+
+できるのは、そうしたカレンダーから購読することです。[LifeWellの読み取り専用カレンダーフィード](../developers/calendar-feeds.md)はあなたの日付をそこに表示し、逆方向には何も戻りません。

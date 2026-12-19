@@ -1,0 +1,31 @@
+{
+  "card": "想找一位开发者时，点开的就是它：Ahsan Mahmood 的每个项目都附带三十天免费修复缺陷。",
+  "title": "Ahsan Mahmood：为您开发所需",
+  "intro": "Ahsan Mahmood 是巴基斯坦拉合尔的一位全栈开发者，LifeWell 是他的产品之一。他的网站 aoneahsan.com 展示了其他产品，以及他为世界各地客户提供的服务。",
+  "sections": [
+    {
+      "heading": "可以先看什么？",
+      "body": "先看他的产品：29 款已经上线，从设计到发布都出自他本人。您可以在网页、Google Play 和三家浏览器扩展商店找到它们。他的 npm 账号下还有 25 个软件包。"
+    },
+    {
+      "heading": "他如何面向多个平台开发？",
+      "body": "用同一套 React 和 TypeScript 代码，生成网页应用、Android 应用和浏览器扩展。"
+    },
+    {
+      "heading": "作为客户，您会收到什么？",
+      "body": "全部代码和每次改动的历史，以及一份写给接手开发者的 README。三十天内修复缺陷不收费。范围清楚的小功能 800 美元起；其他工作在通话谈清后报价。"
+    },
+    {
+      "heading": "他的网站与 LifeWell 有什么关系？",
+      "body": "本文档中介绍开发者的页面讲述他为何做 LifeWell。他自己的网站讲的是他能为您做的工作。"
+    }
+  ],
+  "facts": [
+    "aoneahsan-portfolio-1",
+    "aoneahsan-portfolio-2",
+    "aoneahsan-portfolio-3",
+    "aoneahsan-portfolio-4",
+    "aoneahsan-portfolio-5",
+    "aoneahsan-portfolio-6"
+  ]
+}

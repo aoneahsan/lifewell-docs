@@ -40,3 +40,5 @@ Ce dernier lien a une conséquence à connaître : supprimer l’espace Proche
 
 
 `/maps/memories` montre les liens entre un souvenir, sa date, le nom du lieu et les autres enregistrements associés. Le lieu est le nom que vous avez saisi, pas des coordonnées déduites de la photo par LifeWell. Cette vue lit les mêmes enregistrements, sans créer de copie géographique.
+
+Pour voir comment un souvenir se relie à ses personnes, à sa date et à son lieu, lisez [Cartes et lieux](../features/maps.md).

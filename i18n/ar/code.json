@@ -648,59 +648,173 @@
   "home.description": {
     "message": "التوثيق العام لـLifeWell، الذي يجمع الأشخاص واللحظات في حياتك: العائلة والأصدقاء والذكريات والخطط، مع جوانب العافية المحيطة بها. للويب وAndroid."
   },
-  "home.feature.people.title": {
-    "message": "الأشخاص في حياتك أولاً"
-  },
-  "home.feature.people.description": {
-    "message": "تبدأ بنفسك ثم تضيف من يهمونك. تحيط بهم الذكريات والأيام العادية والمشاركة، ثم الصحة والذهن ومراحل الحياة. يمكن إيقاف ستة من المجالات السبعة؛ الإيقاف يخفي المجال من القائمة ولا يحذف بياناته."
-  },
-  "home.feature.people.cta": {
-    "message": "اقرأ عن المجالات السبعة"
-  },
-  "home.feature.export.title": {
-    "message": "سجلك وطريقة لإخراجه"
-  },
-  "home.feature.export.description": {
-    "message": "صدّر كل شيء بصيغة JSON أو CSV أو PDF، مع إنشاء الملف على جهازك بدلاً من الخادم. صيغة الملف موثقة حقلاً حقلاً، والتصدير متاح في كل الخطط بما فيها المجانية."
-  },
-  "home.feature.export.cta": {
-    "message": "اقرأ عن صيغة التصدير"
-  },
-  "home.feature.offline.title": {
-    "message": "احتفظ ببعض التسجيلات السريعة دون اتصال"
-  },
-  "home.feature.offline.description": {
-    "message": "عند تفعيل التسجيل دون اتصال، يمكن إبقاء إدخالات الماء والمزاج والخطوات في قائمة انتظار على هذا الجهاز. تحتاج التغييرات الأخرى إلى اتصال؛ تأكد من اكتمال المزامنة قبل الاعتماد على هذه الإدخالات في جهاز آخر."
-  },
-  "home.feature.offline.cta": {
-    "message": "ما الذي يعمل دون اتصال"
-  },
-  "home.feature.photos.title": {
-    "message": "تبقى الصور في Drive الخاص بك"
-  },
-  "home.feature.photos.description": {
-    "message": "يطلب LifeWell من Google إذناً يقتصر على الملفات التي أنشأها. نحتفظ بمرجع إلى الملف، لا بالملف نفسه."
-  },
-  "home.feature.photos.cta": {
-    "message": "أين يعيش سجلك"
-  },
-  "home.feature.no_score.title": {
-    "message": "لا سلسلة متواصلة، ولا درجة، ولا ترتيب"
-  },
-  "home.feature.no_score.description": {
-    "message": "لا يحسب التطبيق سلسلة متواصلة ولا يقيّمك برقم. يبقى السجل سجلاً ولو كانت فيه فجوات، ويوم الأحد الهادئ مجرد يوم أحد هادئ."
-  },
-  "home.feature.no_score.cta": {
+  "home.start.intro.label": {
     "message": "ما هو LifeWell"
   },
-  "home.feature.honest.title": {
-    "message": "اعرف ما يتوفر على كل منصة"
+  "home.start.intro.line": {
+    "message": "المجالات السبعة من حولك، في صفحة واحدة."
   },
-  "home.feature.honest.description": {
-    "message": "تختلف إمكانات تطبيق LifeWell على الويب وAndroid وإضافة المتصفح. تحتاج تذكيرات Android إلى إذن إشعارات الجهاز؛ ولم تُنشر الإضافة في المتجر بعد، ولا يوجد تطبيق iOS. يسجل سجل التغييرات ما نُشر بالفعل."
+  "home.start.web.label": {
+    "message": "استخدمه على الويب"
   },
-  "home.feature.honest.cta": {
-    "message": "اقرأ سجل التغييرات"
+  "home.start.web.line": {
+    "message": "أي متصفح حديث، وتسجيل دخول بحساب Google، ولا شيء لتثبيته."
+  },
+  "home.start.android.label": {
+    "message": "ثبّته على Android"
+  },
+  "home.start.android.line": {
+    "message": "السجل نفسه، من Google Play."
+  },
+  "home.start.firstRun.label": {
+    "message": "التشغيل الأول"
+  },
+  "home.start.firstRun.line": {
+    "message": "خمس خطوات قصيرة، يمكن تخطي معظمها."
+  },
+  "home.popular.people.label": {
+    "message": "الأشخاص"
+  },
+  "home.popular.people.line": {
+    "message": "أنت، والأشخاص المهمون لك، وشجرتا العائلة والعمل."
+  },
+  "home.popular.memories.label": {
+    "message": "الذكريات"
+  },
+  "home.popular.memories.line": {
+    "message": "الصور والألبومات والتعليقات، والملفات في Google Drive الخاص بك."
+  },
+  "home.popular.everyday.label": {
+    "message": "اليوميات"
+  },
+  "home.popular.everyday.line": {
+    "message": "التقويم والمواعيد والملاحظات والتذكيرات وقائمة التسوق."
+  },
+  "home.popular.sharing.label": {
+    "message": "المشاركة"
+  },
+  "home.popular.sharing.line": {
+    "message": "ما يحمله الرابط، ومن يراه، وكيف تنهيه."
+  },
+  "home.popular.export.label": {
+    "message": "تصدير نسخة"
+  },
+  "home.popular.export.line": {
+    "message": "JSON أو CSV أو ملخص PDF، بحد أقصى 5,000 صف لكل جدول."
+  },
+  "home.popular.delete.label": {
+    "message": "حذف سجلك"
+  },
+  "home.popular.delete.line": {
+    "message": "الحساب كله، أو مجال واحد مع بقاء الباقي."
+  },
+  "home.popular.where.label": {
+    "message": "أين يوجد سجلك"
+  },
+  "home.popular.where.line": {
+    "message": "قاعدة البيانات وGoogle Drive الخاص بك والجهاز، بأسمائها الواضحة."
+  },
+  "home.popular.privacy.label": {
+    "message": "الخصوصية والأمان"
+  },
+  "home.popular.privacy.line": {
+    "message": "ما يغادر جهازك، والادعاءات التي لا يقدّمها LifeWell."
+  },
+  "home.popular.offline.label": {
+    "message": "دون اتصال والمزامنة"
+  },
+  "home.popular.offline.line": {
+    "message": "ما يستمر في العمل دون اتصال، وما ينتظره."
+  },
+  "home.popular.plans.label": {
+    "message": "الخطط"
+  },
+  "home.popular.plans.line": {
+    "message": "المجانية وPro وFamily، بأسعار بالدولار الأمريكي."
+  },
+  "home.popular.feeds.label": {
+    "message": "موجزات التقويم"
+  },
+  "home.popular.feeds.line": {
+    "message": "موجز للقراءة فقط لتقويم Google أو تقويم Apple أو Outlook."
+  },
+  "home.popular.compare.label": {
+    "message": "الانتقال من تطبيق آخر"
+  },
+  "home.popular.compare.line": {
+    "message": "أدلة مؤرخة لمنتجات شجرة العائلة والتنظيم والسجل الصحي التي يتركها الناس."
+  },
+  "home.faq.account.q": {
+    "message": "هل أحتاج إلى حساب لقراءة هذه الأدلة؟"
+  },
+  "home.faq.account.a": {
+    "message": "لا. كل صفحة هنا عامة. تحتاج إلى حساب فقط لاستخدام LifeWell نفسه، وهو تسجيل دخول بحساب Google على الويب أو في تطبيق Android."
+  },
+  "home.faq.health.q": {
+    "message": "هل LifeWell تطبيق لتتبع الصحة؟"
+  },
+  "home.faq.health.a": {
+    "message": "لا. يبدأ بك وبالأشخاص في حياتك. الصحة مجال واحد من سبعة، متاح إن أردته، ولا يشخّص LifeWell أي شيء ولا يقدّم نصيحة طبية."
+  },
+  "home.faq.cost.q": {
+    "message": "كم يكلّف LifeWell؟"
+  },
+  "home.faq.cost.a": {
+    "message": "الخطة المجانية دائمة. Pro وFamily خطتان مدفوعتان بأسعار بالدولار الأمريكي، شهرياً أو سنوياً، ودليل الخطط يسرد ما تتضمنه كل منهما."
+  },
+  "home.faq.export.q": {
+    "message": "هل يمكنني إخراج سجلي؟"
+  },
+  "home.faq.export.a": {
+    "message": "نعم. صدّر فترة زمنية تختارها بصيغة JSON أو CSV، أو أنشئ ملخص PDF. كل جدول محدود بـ 5,000 صف في كل تصدير، لذلك قد يحتاج تاريخ طويل إلى أكثر من تصدير."
+  },
+  "home.faq.iphone.q": {
+    "message": "هل يوجد تطبيق لـ iPhone؟"
+  },
+  "home.faq.iphone.a": {
+    "message": "لا. يعمل LifeWell في متصفح ويب حديث وكتطبيق Android على Google Play."
+  },
+  "home.faq.mistake.q": {
+    "message": "أين أبلّغ عن خطأ في دليل؟"
+  },
+  "home.faq.mistake.a": {
+    "message": "اكتب عبر صفحة التواصل في موقع LifeWell. كما يرتبط كل دليل بمصدره على GitHub، حيث يمكن تعديل النص."
+  },
+  "home.intro.title": {
+    "message": "ما الغرض من هذه الأدلة"
+  },
+  "home.intro.p1": {
+    "message": "هذه هي الأدلة العامة لـ LifeWell، وهو تطبيق على الويب وAndroid يحفظ الأشخاص واللحظات في حياتك في مكان واحد. يبدأ LifeWell بك وبالأشخاص المهمين لك، ويعطي كلاً منهم صفحة، ويحفظ الصور والملاحظات والمواعيد مع الأشخاص والأيام التي تخصها. وتحيط بذلك العافية والحالة النفسية ومراحل الحياة لمن يريدها."
+  },
+  "home.intro.p2": {
+    "message": "كُتبت الأدلة لثلاثة أنواع من القرّاء. إن كنت جديداً، فهي تأخذك من تسجيل الدخول إلى أول شخص وأول ذكرى. وإن كنت تحتفظ بسجل بالفعل، فهي تشرح كل مجال من المجالات السبعة، وما الذي يعرضه الرابط المشترك فعلاً، وكيف يعمل التصدير والحذف، بما في ذلك الحدود. وإن كنت تبني برمجيات، فصفحات المطوّرين تغطي موجزات التقويم والواجهة البرمجية وخطافات الويب وخادم MCP."
+  },
+  "home.intro.p3": {
+    "message": "لا شيء هنا يحتاج إلى حساب. كل دليل يقول ما يفعله LifeWell وما لا يفعله، ويعرض تاريخ آخر تغيير له. وحين يختلف دليل مع التطبيق، فالتطبيق هو الصحيح والدليل هو المخطئ."
+  },
+  "home.links.app": {
+    "message": "اذهب إلى تطبيق LifeWell"
+  },
+  "home.links.plans": {
+    "message": "خطط LifeWell وأسعارها"
+  },
+  "home.links.project": {
+    "message": "صفحة مشروع LifeWell"
+  },
+  "home.start.title": {
+    "message": "ابدأ من هنا"
+  },
+  "home.popular.title": {
+    "message": "الأدلة الأكثر قراءة"
+  },
+  "home.faq.title": {
+    "message": "أسئلة عن هذا التوثيق"
+  },
+  "home.updated": {
+    "message": "آخر تحديث:"
+  },
+  "home.updated.end": {
+    "message": "."
   },
   "about.schema.name": {
     "message": "عن مطور LifeWell"
@@ -821,6 +935,9 @@
   },
   "ecosystem.category.web_app": {
     "message": "تطبيق ويب"
+  },
+  "ecosystem.category.developer": {
+    "message": "مطوّر"
   },
   "ecosystem.category.mobile_app": {
     "message": "تطبيق جوال"

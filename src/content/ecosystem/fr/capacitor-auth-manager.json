@@ -1,5 +1,5 @@
 {
-  "card": "Un seul appel pour se connecter avec Google sur le Web et dans une application native.",
+  "card": "C’est celui qu’un développeur Capacitor ajoute pour qu’une seule connexion Google marche dans la version navigateur et les deux versions mobiles.",
   "title": "Capacitor Auth Manager, pour la connexion",
   "intro": "Capacitor Auth Manager donne aux équipes qui créent des applications un même appel de connexion avec Google sur le Web, Android et iOS. Les fournisseurs pris en charge sont indiqués sans élargir la promesse.",
   "sections": [

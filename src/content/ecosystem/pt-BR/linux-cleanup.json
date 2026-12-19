@@ -1,5 +1,5 @@
 {
-  "card": "Veja cada caminho antes de limpar arquivos no Linux.",
+  "card": "É o que você roda quando o disco do Linux está enchendo de cache e você quer a lista antes que algo seja apagado.",
   "title": "linux-cleanup e os caminhos identificados",
   "intro": "O linux-cleanup começa mostrando os caminhos que pode alterar. A simulação permite ler a lista antes de executar qualquer remoção.",
   "sections": [

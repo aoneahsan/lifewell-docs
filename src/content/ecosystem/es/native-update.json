@@ -1,5 +1,5 @@
 {
-  "card": "Entrega un paquete de Capacitor sin esperar a una publicación en la tienda.",
+  "card": "Es el que usa un equipo de Capacitor cuando una corrección no puede esperar la revisión de la tienda.",
   "title": "Native Update para publicar aplicaciones",
   "intro": "Native Update permite distribuir actualizaciones compatibles de una aplicación Capacitor. Las actualizaciones de la tienda siguen su propio camino junto a ese flujo.",
   "sections": [

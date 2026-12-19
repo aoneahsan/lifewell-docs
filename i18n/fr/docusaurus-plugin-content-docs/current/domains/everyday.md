@@ -16,6 +16,8 @@ La semaine ordinaire. Ce n’est pas l’espace le plus spectaculaire, mais c’
 
 Voir [Calendrier et rendez-vous](../features/calendar-and-appointments.md).
 
+Pour voir ces dates dans l'application de calendrier que vous utilisez déjà, créez un [flux de calendrier en lecture seule](../developers/calendar-feeds.md).
+
 ## Notes
 
 `/notes` conserve vos notes rédigées dans des dossiers. Deux choses à savoir :
@@ -28,6 +30,8 @@ Voir [Calendrier et rendez-vous](../features/calendar-and-appointments.md).
 ## Lieux enregistrés \{#saved-places}
 
 Un lieu dont vous voulez vous souvenir, avec les détails qui comptent pour vous. Il apparaît sur `/maps` et dans l’exportation.
+
+[Comment fonctionnent les cartes et les lieux enregistrés](../features/maps.md) décrit chaque vue.
 
 ## Rappels \{#reminders}
 

@@ -40,3 +40,5 @@ Essa última ligação tem uma consequência importante: excluir a área Pessoas
 
 
 `/maps/memories` mostra as conexões entre uma lembrança, sua data, o nome do lugar e os registros relacionados. O lugar é o nome que você informou, não coordenadas deduzidas por LifeWell a partir da foto. A página lê os mesmos registros, sem criar outra cópia geográfica.
+
+Para ver como uma memória se liga às pessoas, à data e ao lugar dela, leia [Mapas e lugares](../features/maps.md).

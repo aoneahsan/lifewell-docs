@@ -1,5 +1,5 @@
 {
-  "card": "Mantén cada orden de laboratorio junto a su muestra y resultado.",
+  "card": "Es el sistema con el que trabaja un laboratorio de diagnóstico cuando cada muestra debe ir de la orden al resultado liberado en un solo lugar.",
   "title": "LabFlow y el recorrido por el laboratorio",
   "intro": "LabFlow sigue el trabajo de un laboratorio de diagnóstico desde el paciente y la orden hasta la muestra, el resultado y su publicación. Cada entrega tiene su lugar.",
   "sections": [

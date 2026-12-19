@@ -17,6 +17,8 @@ hacer y resultados que querías recoger. Es lo que suele terminar escrito detrá
 
 Consulta [Calendario y citas](../features/calendar-and-appointments.md).
 
+Para ver estas fechas en la aplicación de calendario que ya usas, crea un [feed de calendario de solo lectura](../developers/calendar-feeds.md).
+
 ## Notas \{#notes}
 
 `/notes` guarda notas escritas en carpetas. Conviene saber dos cosas:
@@ -30,6 +32,8 @@ Consulta [Calendario y citas](../features/calendar-and-appointments.md).
 ## Lugares guardados \{#saved-places}
 
 Un lugar que quieres recordar, con los detalles que te importan. Aparece en `/maps` y en la exportación.
+
+[Cómo funcionan los mapas y los lugares guardados](../features/maps.md) explica cada vista.
 
 ## Recordatorios \{#reminders}
 

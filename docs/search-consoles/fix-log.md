@@ -4,6 +4,29 @@ Fixed path in every repo (`aoneahsan-cccs-search-issue-remediation`). Newest fir
 `docusaurus.config.ts` and skipped by `plugins/i18n-gate.ts`. The audit session retests with the commands under
 **Retest**.
 
+## aoneahsan/lifewell-docs#1 boxes 2 and 3, and projects-finalization-record#2 (A, B) · 2026-12-19
+
+Status: built and rendered locally, **pending deploy**. `yarn seo:contract` reported 2,660 problems on the published
+`gh-pages` build of 2026-12-02 and passes in all ten locales on this one. Planted defects it caught: the home made `hidden`
+(14 problems), the plans link removed (1), the project-page link removed from `/intro/` (1).
+
+| Box | SA | Evidence | Root fix | Contract | Live proof |
+|---|---|---|---|---|---|
+| (A) Docs home is thin | P34 | a hero and three cards | `src/pages/index.tsx`: introduction, Start here, Popular guides, six questions with FAQPage, dated line | en home ≥ 500 words, 4–6 questions all visible, `<time>` | pending deploy |
+| (B) Links to the app, plans and project page | P22 | no body links | `src/pages/index.tsx`; project page in the footer (`docusaurus.config.ts`) | home links; project page visible on every page | pending deploy |
+| (B) More from Zaions lines unique to this host | P22 | each host owes its own wording; 0 of 22 lines match another host's | `src/content/ecosystem/**`, roster re-vendored without local source paths | band visible on every page except `/ecosystem/`; no private path in client JS | pending deploy |
+| SoftwareApplication with real offers | P30 | missing | `src/theme/Layout/index.tsx`, `src/data/plan-offers.json` | Person, Zaions and priced offers on every page | pending deploy |
+| Body 3: `/features/maps/`, `/developers/calendar-feeds/` not indexed | P22 | linked from the sidebar, hardly from the text | a described link to each from two related guides (`domains/memories`, `domains/everyday`, `features/calendar-and-appointments`), ten locales | `onBrokenLinks: 'throw'` | pending deploy |
+| (found on the way) `/features/search/` and `/blog/archive/` missing from all ten sitemaps | — | `**/search/**` matched the guide as well as `/search` | `docusaurus.config.ts` `ignorePatterns` | canonicals equal sitemap URLs | pending deploy |
+| Body 2: `/blog/rss.xml` without a canonical | P33 | RSS is XML, and GitHub Pages sends no custom headers | none possible or needed: a feed is not a ranking page | — | — |
+
+### Pending
+
+| Box | Why not done | Who | Next action |
+|---|---|---|---|
+| Publish to `gh-pages`, live proof, IndexNow | main session's step | main session | publish `build/` |
+| Indexing of the two guides, Validate fix | Google's decision, console work | daily audit | request indexing after the deploy |
+
 ## aoneahsan/lifewell-docs#1 — indexing + AEO fix list · 2026-11-27 · commit `307cab5` (gh-pages `7e10eafb`)
 
 Status: live-verified, google-pending. Built in all 10 locales with zero warnings; `yarn seo:contract` passes in all

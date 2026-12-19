@@ -648,59 +648,173 @@
   "home.description": {
     "message": "Documentation publique de LifeWell, qui réunit les personnes et les moments de votre vie : famille, amis, souvenirs et projets, avec le bien-être autour. Web et Android."
   },
-  "home.feature.people.title": {
-    "message": "Vos proches d’abord"
-  },
-  "home.feature.people.description": {
-    "message": "Commencez par vous, puis ajoutez les personnes qui comptent. Souvenirs, quotidien et partage les accompagnent ; santé, esprit et étapes de la vie les entourent. Vous pouvez désactiver six des sept espaces : leur nom disparaît alors du menu, sans supprimer leur contenu."
-  },
-  "home.feature.people.cta": {
-    "message": "Découvrir les sept espaces"
-  },
-  "home.feature.export.title": {
-    "message": "Votre dossier, que vous pouvez emporter"
-  },
-  "home.feature.export.description": {
-    "message": "Exportez tout en JSON, CSV ou PDF, directement sur votre appareil et sans passer par un serveur. Le format est documenté champ par champ. L’exportation est disponible avec toutes les offres, y compris l’offre gratuite."
-  },
-  "home.feature.export.cta": {
-    "message": "Voir le format d’exportation"
-  },
-  "home.feature.offline.title": {
-    "message": "Gardez certains relevés rapides hors ligne"
-  },
-  "home.feature.offline.description": {
-    "message": "Si la saisie hors ligne est activée, les entrées d’eau, d’humeur et de pas peuvent attendre sur cet appareil. Les autres changements exigent une connexion ; vérifiez que ces entrées sont synchronisées avant de les utiliser sur un autre appareil."
-  },
-  "home.feature.offline.cta": {
-    "message": "Ce qui fonctionne hors ligne"
-  },
-  "home.feature.photos.title": {
-    "message": "Vos photos restent dans votre Drive"
-  },
-  "home.feature.photos.description": {
-    "message": "LifeWell demande à Google une autorisation limitée aux fichiers qu’il a créés. Nous conservons une référence au fichier, pas le fichier lui-même."
-  },
-  "home.feature.photos.cta": {
-    "message": "Où se trouve votre dossier"
-  },
-  "home.feature.no_score.title": {
-    "message": "Ni série, ni score, ni classement"
-  },
-  "home.feature.no_score.description": {
-    "message": "Rien ici ne compte les jours consécutifs et personne ne vous juge sur un chiffre. Un dossier avec des trous reste un dossier. Un dimanche tranquille reste un dimanche tranquille."
-  },
-  "home.feature.no_score.cta": {
+  "home.start.intro.label": {
     "message": "Ce qu’est LifeWell"
   },
-  "home.feature.honest.title": {
-    "message": "Ce qui est disponible sur chaque plateforme"
+  "home.start.intro.line": {
+    "message": "les sept domaines autour de vous, sur une seule page."
   },
-  "home.feature.honest.description": {
-    "message": "L’application web, l’application Android et le compagnon de navigateur LifeWell n’ont pas les mêmes fonctions. Les rappels Android demandent l’autorisation des notifications ; la publication de l’extension dans les boutiques est en attente et il n’existe pas d’application iOS. Le journal des changements indique ce qui est sorti."
+  "home.start.web.label": {
+    "message": "L’utiliser sur le web"
   },
-  "home.feature.honest.cta": {
-    "message": "Lire l’historique des versions"
+  "home.start.web.line": {
+    "message": "n’importe quel navigateur récent, une connexion Google, rien à installer."
+  },
+  "home.start.android.label": {
+    "message": "L’installer sur Android"
+  },
+  "home.start.android.line": {
+    "message": "le même dossier, depuis Google Play."
+  },
+  "home.start.firstRun.label": {
+    "message": "Le premier lancement"
+  },
+  "home.start.firstRun.line": {
+    "message": "cinq étapes courtes, la plupart facultatives."
+  },
+  "home.popular.people.label": {
+    "message": "Personnes"
+  },
+  "home.popular.people.line": {
+    "message": "vous, les personnes qui comptent, et les arbres familial et professionnel."
+  },
+  "home.popular.memories.label": {
+    "message": "Souvenirs"
+  },
+  "home.popular.memories.line": {
+    "message": "photos, albums et légendes, avec les fichiers dans votre propre Google Drive."
+  },
+  "home.popular.everyday.label": {
+    "message": "Quotidien"
+  },
+  "home.popular.everyday.line": {
+    "message": "agenda, rendez-vous, notes, rappels et liste de courses."
+  },
+  "home.popular.sharing.label": {
+    "message": "Partage"
+  },
+  "home.popular.sharing.line": {
+    "message": "ce que contient un lien, qui le voit et comment y mettre fin."
+  },
+  "home.popular.export.label": {
+    "message": "Exporter une copie"
+  },
+  "home.popular.export.line": {
+    "message": "JSON, CSV ou un résumé PDF, limité à 5 000 lignes par table."
+  },
+  "home.popular.delete.label": {
+    "message": "Supprimer votre dossier"
+  },
+  "home.popular.delete.line": {
+    "message": "le compte entier, ou un domaine pendant que le reste demeure."
+  },
+  "home.popular.where.label": {
+    "message": "Où vit votre dossier"
+  },
+  "home.popular.where.line": {
+    "message": "la base de données, votre Google Drive et l’appareil, nommés clairement."
+  },
+  "home.popular.privacy.label": {
+    "message": "Confidentialité et sécurité"
+  },
+  "home.popular.privacy.line": {
+    "message": "ce qui quitte votre appareil, et les affirmations que LifeWell ne fait pas."
+  },
+  "home.popular.offline.label": {
+    "message": "Hors ligne et synchronisation"
+  },
+  "home.popular.offline.line": {
+    "message": "ce qui marche sans connexion, et ce qui l’attend."
+  },
+  "home.popular.plans.label": {
+    "message": "Formules"
+  },
+  "home.popular.plans.line": {
+    "message": "Gratuite, Pro et Famille, aux prix en dollars américains."
+  },
+  "home.popular.feeds.label": {
+    "message": "Flux d’agenda"
+  },
+  "home.popular.feeds.line": {
+    "message": "un flux en lecture seule pour Google Agenda, Apple Calendrier ou Outlook."
+  },
+  "home.popular.compare.label": {
+    "message": "Venir d’une autre application"
+  },
+  "home.popular.compare.line": {
+    "message": "des guides datés pour les produits d’arbre généalogique, d’organisation et de dossier de santé que l’on quitte."
+  },
+  "home.faq.account.q": {
+    "message": "Faut-il un compte pour lire ces guides ?"
+  },
+  "home.faq.account.a": {
+    "message": "Non. Chaque page ici est publique. Il ne faut un compte que pour utiliser LifeWell lui-même, et c’est une connexion Google sur le web ou dans l’application Android."
+  },
+  "home.faq.health.q": {
+    "message": "LifeWell est-il une application de suivi de santé ?"
+  },
+  "home.faq.health.a": {
+    "message": "Non. Il commence par vous et les personnes de votre vie. La santé est l’un des sept domaines, là si vous le voulez, et LifeWell ne pose aucun diagnostic et ne donne pas de conseil médical."
+  },
+  "home.faq.cost.q": {
+    "message": "Combien coûte LifeWell ?"
+  },
+  "home.faq.cost.a": {
+    "message": "La formule Gratuite est permanente. Pro et Famille sont des formules payantes aux prix en dollars américains, au mois ou à l’année, et le guide des formules liste ce que chacune comprend."
+  },
+  "home.faq.export.q": {
+    "message": "Puis-je récupérer mon dossier ?"
+  },
+  "home.faq.export.a": {
+    "message": "Oui. Exportez une période choisie en JSON ou CSV, ou créez un résumé PDF. Chaque table est limitée à 5 000 lignes par export, donc un long historique peut demander plus d’un export."
+  },
+  "home.faq.iphone.q": {
+    "message": "Existe-t-il une application iPhone ?"
+  },
+  "home.faq.iphone.a": {
+    "message": "Non. LifeWell fonctionne dans un navigateur web récent et comme application Android sur Google Play."
+  },
+  "home.faq.mistake.q": {
+    "message": "Où signaler une erreur dans un guide ?"
+  },
+  "home.faq.mistake.a": {
+    "message": "Écrivez via la page de contact du site LifeWell. Chaque guide renvoie aussi à sa propre source sur GitHub, où le texte peut être modifié."
+  },
+  "home.intro.title": {
+    "message": "À quoi servent ces guides"
+  },
+  "home.intro.p1": {
+    "message": "Voici les guides publics de LifeWell, une application sur le web et Android pour garder en un seul endroit les personnes et les moments de votre vie. LifeWell commence par vous et les personnes qui comptent, donne une page à chacune, et garde photos, notes et rendez-vous avec les personnes et les jours auxquels ils appartiennent. Le bien-être, l’esprit et les étapes de la vie s’ajoutent autour pour qui le souhaite."
+  },
+  "home.intro.p2": {
+    "message": "Les guides s’adressent à trois sortes de lecteurs. Si vous débutez, ils vous mènent de la connexion à votre première personne et à votre premier souvenir. Si vous tenez déjà un dossier, ils expliquent chacun des sept domaines, ce que montre vraiment un lien partagé, et comment fonctionnent l’export et la suppression, limites comprises. Si vous développez des logiciels, les pages développeurs couvrent les flux d’agenda, l’API, les webhooks et le serveur MCP."
+  },
+  "home.intro.p3": {
+    "message": "Rien ici ne demande de compte. Chaque guide dit ce que LifeWell fait et aussi ce qu’il ne fait pas, et chacun indique la date de sa dernière modification. Quand un guide et l’application ne disent pas la même chose, c’est l’application qui a raison et le guide qui a tort."
+  },
+  "home.links.app": {
+    "message": "Aller à l’application LifeWell"
+  },
+  "home.links.plans": {
+    "message": "Formules et prix de LifeWell"
+  },
+  "home.links.project": {
+    "message": "La page du projet LifeWell"
+  },
+  "home.start.title": {
+    "message": "Commencer ici"
+  },
+  "home.popular.title": {
+    "message": "Guides les plus lus"
+  },
+  "home.faq.title": {
+    "message": "Questions sur cette documentation"
+  },
+  "home.updated": {
+    "message": "Dernière mise à jour le"
+  },
+  "home.updated.end": {
+    "message": "."
   },
   "about.schema.name": {
     "message": "À propos du développeur de LifeWell"
@@ -821,6 +935,9 @@
   },
   "ecosystem.category.web_app": {
     "message": "Application Web"
+  },
+  "ecosystem.category.developer": {
+    "message": "Développeur"
   },
   "ecosystem.category.mobile_app": {
     "message": "Application mobile"

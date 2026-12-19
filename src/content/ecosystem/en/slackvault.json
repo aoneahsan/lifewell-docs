@@ -1,0 +1,30 @@
+{
+  "card": "It's the one with a single $0 plan: a Slack team can bring in its official export, then save one channel or everything as a file.",
+  "title": "SlackVault for a team's old threads",
+  "intro": "SlackVault gives a team a copy of the Slack messages it can still reach. The copy sits in a Firebase project that belongs to the team.",
+  "sections": [
+    {
+      "heading": "What is saved?",
+      "body": "Messages, threads and reactions, as far as your Slack plan still returns them. You can also import an official Slack export."
+    },
+    {
+      "heading": "How often does it run?",
+      "body": "Leave the browser open and it syncs every 15 minutes. The first sync after a break fills in the messages from that break."
+    },
+    {
+      "heading": "What can it do in Slack?",
+      "body": "Read, and nothing more. None of the permissions it asks for allows posting, editing or deleting."
+    },
+    {
+      "heading": "How does it sit beside LifeWell?",
+      "body": "LifeWell keeps what people told you, in your own words. SlackVault keeps what a team wrote to each other, and you can take it out as JSON, CSV, HTML or Markdown."
+    }
+  ],
+  "facts": [
+    "slackvault-1",
+    "slackvault-2",
+    "slackvault-3",
+    "slackvault-4",
+    "slackvault-5"
+  ]
+}

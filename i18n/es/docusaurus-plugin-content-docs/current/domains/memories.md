@@ -47,3 +47,5 @@ no deja que desaparezcan en un área que no elegiste. Consulta
 
 
 `/maps/memories` muestra las conexiones entre un recuerdo, su fecha, el nombre del lugar y los registros relacionados. El lugar es el nombre que escribiste, no unas coordenadas deducidas por LifeWell de la foto. La vista lee los mismos registros; no crea otra copia geográfica.
+
+Para ver cómo un recuerdo se conecta con sus personas, su fecha y su lugar, lee [Mapas y lugares](../features/maps.md).

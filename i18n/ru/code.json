@@ -557,50 +557,173 @@
   "home.description": {
     "message": "Открытая документация LifeWell — места для людей и моментов вашей жизни: семьи, друзей, воспоминаний и планов, с заботой о самочувствии рядом. Веб и Android."
   },
-  "home.feature.people.title": {
-    "message": "Сначала — люди в вашей жизни"
-  },
-  "home.feature.people.description": {
-    "message": "Начните с себя и добавьте тех, кто вам дорог. Воспоминания, повседневные дела и обмен данными связаны с ними; здоровье, настроение и этапы жизни расположены рядом. Шесть из семи разделов можно отключить: они исчезнут из меню, но данные не будут удалены."
-  },
-  "home.feature.people.cta": {
-    "message": "О семи разделах"
-  },
-  "home.feature.export.title": {
-    "message": "Ваши данные — и способ забрать их"
-  },
-  "home.feature.export.description": {
-    "message": "Выберите период и экспортируйте записи в JSON или CSV либо создайте краткий PDF. Каждая таблица ограничена 5 000 строками за одну выгрузку. Экспорт доступен во всех планах, включая Free."
-  },
-  "home.feature.export.cta": {
-    "message": "Формат экспорта"
-  },
-  "home.feature.offline.cta": {
-    "message": "Что работает без подключения"
-  },
-  "home.feature.photos.title": {
-    "message": "Фотографии остаются в вашем Drive"
-  },
-  "home.feature.photos.description": {
-    "message": "LifeWell запрашивает у Google доступ только к файлам, которые само приложение создало. Мы храним ссылку на файл, а не сам файл."
-  },
-  "home.feature.photos.cta": {
-    "message": "Где хранятся ваши данные"
-  },
-  "home.feature.no_score.title": {
-    "message": "Без серий, оценок и рейтингов"
-  },
-  "home.feature.no_score.description": {
-    "message": "Здесь не считают серии дней и не выставляют оценку по числу. Записи с пропусками остаются записями; тихое воскресенье — просто тихое воскресенье."
-  },
-  "home.feature.no_score.cta": {
+  "home.start.intro.label": {
     "message": "Что такое LifeWell"
   },
-  "home.feature.honest.title": {
-    "message": "Узнайте, что доступно"
+  "home.start.intro.line": {
+    "message": "семь областей вокруг вас на одной странице."
   },
-  "home.feature.honest.cta": {
-    "message": "История изменений"
+  "home.start.web.label": {
+    "message": "В браузере"
+  },
+  "home.start.web.line": {
+    "message": "любой современный браузер, вход через Google, ничего не нужно устанавливать."
+  },
+  "home.start.android.label": {
+    "message": "Установка на Android"
+  },
+  "home.start.android.line": {
+    "message": "та же запись, из Google Play."
+  },
+  "home.start.firstRun.label": {
+    "message": "Первый запуск"
+  },
+  "home.start.firstRun.line": {
+    "message": "пять коротких шагов, большинство можно пропустить."
+  },
+  "home.popular.people.label": {
+    "message": "Люди"
+  },
+  "home.popular.people.line": {
+    "message": "вы, важные для вас люди, семейное и рабочее дерево."
+  },
+  "home.popular.memories.label": {
+    "message": "Воспоминания"
+  },
+  "home.popular.memories.line": {
+    "message": "фотографии, альбомы и подписи, файлы — в вашем собственном Google Drive."
+  },
+  "home.popular.everyday.label": {
+    "message": "Повседневное"
+  },
+  "home.popular.everyday.line": {
+    "message": "календарь, визиты, заметки, напоминания и список покупок."
+  },
+  "home.popular.sharing.label": {
+    "message": "Совместный доступ"
+  },
+  "home.popular.sharing.line": {
+    "message": "что передаёт ссылка, кто её видит и как её закрыть."
+  },
+  "home.popular.export.label": {
+    "message": "Выгрузить копию"
+  },
+  "home.popular.export.line": {
+    "message": "JSON, CSV или сводка в PDF, не больше 5000 строк на таблицу."
+  },
+  "home.popular.delete.label": {
+    "message": "Удалить запись"
+  },
+  "home.popular.delete.line": {
+    "message": "весь аккаунт или одну область, пока остальное остаётся."
+  },
+  "home.popular.where.label": {
+    "message": "Где хранится запись"
+  },
+  "home.popular.where.line": {
+    "message": "база данных, ваш Google Drive и устройство, названные прямо."
+  },
+  "home.popular.privacy.label": {
+    "message": "Конфиденциальность и безопасность"
+  },
+  "home.popular.privacy.line": {
+    "message": "что покидает ваше устройство и каких заявлений LifeWell не делает."
+  },
+  "home.popular.offline.label": {
+    "message": "Офлайн и синхронизация"
+  },
+  "home.popular.offline.line": {
+    "message": "что работает без сети и что её ждёт."
+  },
+  "home.popular.plans.label": {
+    "message": "Тарифы"
+  },
+  "home.popular.plans.line": {
+    "message": "Бесплатный, Pro и Семейный, цены в долларах США."
+  },
+  "home.popular.feeds.label": {
+    "message": "Календарные ленты"
+  },
+  "home.popular.feeds.line": {
+    "message": "лента только для чтения для Google Календаря, Календаря Apple или Outlook."
+  },
+  "home.popular.compare.label": {
+    "message": "Переход из другого приложения"
+  },
+  "home.popular.compare.line": {
+    "message": "датированные руководства по продуктам для родословной, органайзерам и медицинским записям, от которых уходят."
+  },
+  "home.faq.account.q": {
+    "message": "Нужен ли аккаунт, чтобы читать руководства?"
+  },
+  "home.faq.account.a": {
+    "message": "Нет. Все страницы здесь открыты. Аккаунт нужен только для работы в самом LifeWell — это вход через Google в браузере или в приложении для Android."
+  },
+  "home.faq.health.q": {
+    "message": "LifeWell — это трекер здоровья?"
+  },
+  "home.faq.health.a": {
+    "message": "Нет. Он начинается с вас и людей в вашей жизни. Здоровье — одна из семи областей, по желанию, и LifeWell ничего не диагностирует и не даёт медицинских советов."
+  },
+  "home.faq.cost.q": {
+    "message": "Сколько стоит LifeWell?"
+  },
+  "home.faq.cost.a": {
+    "message": "Бесплатный тариф постоянный. Pro и Семейный — платные тарифы с ценами в долларах США, помесячно или за год, а руководство по тарифам перечисляет, что входит в каждый."
+  },
+  "home.faq.export.q": {
+    "message": "Можно ли забрать свою запись?"
+  },
+  "home.faq.export.a": {
+    "message": "Да. Выгрузите выбранный диапазон дат в JSON или CSV или создайте сводку в PDF. В каждой таблице не больше 5000 строк за одну выгрузку, поэтому для долгой истории может понадобиться несколько выгрузок."
+  },
+  "home.faq.iphone.q": {
+    "message": "Есть ли приложение для iPhone?"
+  },
+  "home.faq.iphone.a": {
+    "message": "Нет. LifeWell работает в современном браузере и как приложение для Android в Google Play."
+  },
+  "home.faq.mistake.q": {
+    "message": "Куда сообщить об ошибке в руководстве?"
+  },
+  "home.faq.mistake.a": {
+    "message": "Напишите через страницу контактов на сайте LifeWell. Каждое руководство также ссылается на свой исходный текст на GitHub, где его можно исправить."
+  },
+  "home.intro.title": {
+    "message": "Для чего эти руководства"
+  },
+  "home.intro.p1": {
+    "message": "Это открытые руководства по LifeWell — приложению для браузера и Android, которое хранит в одном месте людей и моменты вашей жизни. LifeWell начинается с вас и важных для вас людей, даёт каждому страницу и хранит фотографии, заметки и визиты вместе с людьми и днями, к которым они относятся. Самочувствие, душевное состояние и этапы жизни располагаются вокруг — для тех, кому это нужно."
+  },
+  "home.intro.p2": {
+    "message": "Руководства написаны для трёх типов читателей. Если вы новичок, они проведут вас от входа до первого человека и первого воспоминания. Если вы уже ведёте запись, они объяснят каждую из семи областей, что на самом деле показывает общая ссылка и как работают выгрузка и удаление, включая ограничения. Если вы разработчик, страницы для разработчиков описывают календарные ленты, API, вебхуки и сервер MCP."
+  },
+  "home.intro.p3": {
+    "message": "Для чтения ничего не нужно, даже аккаунт. Каждое руководство говорит, что LifeWell делает и чего не делает, и показывает дату последнего изменения. Если руководство расходится с приложением, право приложение, а руководство ошибается."
+  },
+  "home.links.app": {
+    "message": "Перейти в приложение LifeWell"
+  },
+  "home.links.plans": {
+    "message": "Тарифы и цены LifeWell"
+  },
+  "home.links.project": {
+    "message": "Страница проекта LifeWell"
+  },
+  "home.start.title": {
+    "message": "С чего начать"
+  },
+  "home.popular.title": {
+    "message": "Популярные руководства"
+  },
+  "home.faq.title": {
+    "message": "Вопросы о документации"
+  },
+  "home.updated": {
+    "message": "Последнее обновление:"
+  },
+  "home.updated.end": {
+    "message": "."
   },
   "about.schema.name": {
     "message": "О разработчике LifeWell"
@@ -722,6 +845,9 @@
   "ecosystem.category.web_app": {
     "message": "Веб-приложение"
   },
+  "ecosystem.category.developer": {
+    "message": "Разработчик"
+  },
   "ecosystem.category.mobile_app": {
     "message": "Мобильное приложение"
   },
@@ -745,14 +871,5 @@
   },
   "site.keywords": {
     "message": "LifeWell, Ahsan Mahmood, aoneahsan, Zaions, семейное древо, люди, воспоминания, семья и друзья, заметки, календарь, самочувствие, приложение Android"
-  },
-  "home.feature.offline.title": {
-    "message": "Записывайте некоторые быстрые показатели без сети"
-  },
-  "home.feature.offline.description": {
-    "message": "Если запись без подключения включена, данные о воде, настроении и шагах могут ждать отправки на этом устройстве. Для других изменений нужна сеть. Прежде чем рассчитывать на эти записи в другом месте, проверьте, что они синхронизировались."
-  },
-  "home.feature.honest.description": {
-    "message": "Веб-приложение, Android-приложение и браузерное дополнение LifeWell имеют разные возможности. Для напоминаний на Android нужно разрешение устройства. Публикация расширения в магазинах ещё ожидается, а приложения iOS нет. В истории изменений отмечено, что уже выпущено."
   }
 }

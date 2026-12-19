@@ -1,5 +1,5 @@
 {
-  "card": "网页和原生应用共用一次 Google 登录调用。",
+  "card": "Capacitor 开发者想让一次 Google 登录在浏览器版本和两个手机版本中都能用时,加的就是它。",
   "title": "Capacitor Auth Manager：应用登录",
   "intro": "Capacitor Auth Manager 为应用开发者提供统一的 Google 登录调用，适用于网页、Android 和 iOS。目前支持的服务商范围很明确。",
   "sections": [

@@ -1,5 +1,5 @@
 {
-  "card": "Gardez les arrêts choisis à leur place sur votre trajet.",
+  "card": "C’est celle qu’on teste pour une journée de nombreux arrêts dans le bon ordre ; elle est en test interne, sans installation publique pour l’instant.",
   "title": "Waylock pour les arrêts à conserver",
   "intro": "Waylock permet à un conducteur de fixer certains arrêts et de réorganiser les autres. Un mauvais embranchement n’efface pas l’itinéraire prévu.",
   "sections": [

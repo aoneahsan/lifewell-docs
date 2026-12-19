@@ -38,3 +38,5 @@ Los eventos del calendario se exportan como **Calendar** y sus listas como **App
 
 No hay conexión con Google Calendar, Outlook ni otro calendario externo. LifeWell no lee ni escribe nada en
 ellos. Una cita de LifeWell permanece en LifeWell.
+
+Lo que sí puedes hacer es suscribirte desde uno de ellos: un [feed de calendario de LifeWell de solo lectura](../developers/calendar-feeds.md) muestra allí tus fechas, y nada vuelve en sentido contrario.

@@ -5,6 +5,7 @@ import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
 import {translate} from '@docusaurus/Translate';
 import OriginalLayout from '@theme-original/Layout';
 import ownerProfile from '@site/src/data/owner-profile.json';
+import planOffers from '@site/src/data/plan-offers.json';
 
 const SITE_URL = 'https://lifewell-docs.aoneahsan.com';
 
@@ -38,8 +39,13 @@ export default function Layout(props: ComponentProps<typeof OriginalLayout>) {
         sameAs: ownerProfile.organization.sameAs,
       },
       {
-        '@type': 'SoftwareApplication', '@id': 'https://lifewell.aoneahsan.com/#software',
+        /* The same node the app emits (`@id` and offers), so both hosts describe one product. Offers are vendored
+           from the app's plan registry (`src/data/plan-offers.json`); never typed here. */
+        '@type': 'SoftwareApplication', '@id': 'https://lifewell.aoneahsan.com/#application',
         name: 'LifeWell', url: 'https://lifewell.aoneahsan.com',
+        applicationCategory: 'LifestyleApplication', operatingSystem: 'Web, Android',
+        image: 'https://lifewell.aoneahsan.com/og-image.png',
+        offers: planOffers.offers,
         description: translate({id: 'home.tagline', message: 'Keep the people and moments of your life in one place — and everything around them.'}),
         logo: {'@type': 'ImageObject', url: `${SITE_URL}/img/logo.svg`},
         creator: {'@id': `${ownerProfile.person.url}/#person`},

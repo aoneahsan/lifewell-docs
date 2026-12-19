@@ -15,6 +15,30 @@ import {existsSync, readdirSync, readFileSync} from 'node:fs';
 import path from 'node:path';
 import {fileURLToPath} from 'node:url';
 import {type Redirect, seoRedirects} from './seo-redirects.ts';
+import {bundleProblems, canonicalOf, siteProblems} from './seo-contract-site.ts';
+
+/**
+ * Ours (followed) versus a third party's (nofollow): the same test as `src/data/linkPolicy.ts`, read here from the
+ * JSON files because Node cannot import that module's bare JSON imports.
+ */
+function ownershipTest(siteDir: string): (href: string) => boolean {
+  const read = (file: string): Record<string, unknown> => JSON.parse(readFileSync(path.join(siteDir, 'src/data', file), 'utf8')) as Record<string, unknown>;
+  const owner = read('owner-profile.json') as {person: {url: string; sameAs: string[]}; organization: {url: string}; ownedHosts: string[]};
+  const roster = read('ecosystem.json') as {products: {liveUrl: string; docsUrl?: string; platforms: Record<string, string>}[]};
+  const hosts = [owner.person.url, owner.organization.url, ...owner.ownedHosts.filter((host) => !/\s/.test(host)).map((host) => `https://${host.replace(/^\*\./, '')}`)].map((url) => new URL(url).hostname.replace(/^www\./, ''));
+  const owned = roster.products.flatMap((product) => [product.liveUrl, product.docsUrl, ...Object.values(product.platforms)]).filter((url): url is string => typeof url === 'string');
+  return (href) => {
+    const url = new URL(href);
+    const host = url.hostname.toLowerCase().replace(/^www\./, '');
+    if (hosts.some((own) => host === own || host.endsWith(`.${own}`))) return true;
+    if (owner.person.sameAs.some((profile) => href === profile || href.startsWith(`${profile.replace(/\/$/, '')}/`))) return true;
+    if (host === 'github.com' && /^\/aoneahsan(\/|$)/.test(url.pathname)) return true;
+    if (host === 'play.google.com' && url.searchParams.get('id')?.startsWith('com.aoneahsan.') === true) return true;
+    if (host === 'mednqghfhaazsikbmtiz.supabase.co' && url.pathname.startsWith('/functions/v1/')) return true;
+    return owned.some((value) => new URL(value).origin === url.origin);
+  };
+}
+let isOwn: (href: string) => boolean = () => true;
 
 const PAGE_EXCEPTIONS = new Set(['404.html', 'search/index.html']);
 
@@ -83,6 +107,7 @@ export function checkLocale({outDir, prefix, siteUrl, redirects, skip}: {
   outDir: string; prefix: string; siteUrl: string; redirects: readonly Redirect[]; skip: ReadonlySet<string>;
 }): string[] {
   const problems: string[] = [];
+  const canonicals = new Set<string>();
   const files = readdirSync(outDir, {withFileTypes: true}).flatMap((entry) => {
     if (entry.isDirectory()) return skip.has(entry.name) ? [] : htmlFiles(path.join(outDir, entry.name), outDir);
     return entry.name.endsWith('.html') ? [entry.name] : [];
@@ -92,9 +117,16 @@ export function checkLocale({outDir, prefix, siteUrl, redirects, skip}: {
     if (!relative.endsWith('index.html') && !PAGE_EXCEPTIONS.has(relative)) {
       problems.push(`${relative}: a page outside <route>/index.html is a 404 for its slashed address`);
     }
-    problems.push(...pageProblems(readFileSync(path.join(outDir, file), 'utf8'), relative, siteUrl));
+    const html = readFileSync(path.join(outDir, file), 'utf8');
+    problems.push(...pageProblems(html, relative, siteUrl));
+    if (PAGE_EXCEPTIONS.has(relative) || isRedirectPage(html)) continue;
+    const route = `/${relative.replace(/index\.html$/, '')}`;
+    problems.push(...siteProblems({html, route, isOwn}).map((problem) => `${relative}: ${problem}`));
+    const canonical = canonicalOf(html);
+    if (canonical?.startsWith(`${siteUrl}${prefix}/`) || canonical === `${siteUrl}${prefix}/`) canonicals.add(canonical);
   }
   const sitemap = path.join(outDir, 'sitemap.xml');
+  const listed = new Set<string>();
   if (existsSync(sitemap)) {
     for (const [, loc = ''] of readFileSync(sitemap, 'utf8').matchAll(/<loc>([^<]+)<\/loc>/g)) {
       if (!loc.startsWith(siteUrl)) continue;
@@ -102,7 +134,10 @@ export function checkLocale({outDir, prefix, siteUrl, redirects, skip}: {
       const route = loc.slice(siteUrl.length);
       const own = route === prefix || route.startsWith(`${prefix}/`) ? route.slice(prefix.length) : null;
       if (own !== null && !/\.[a-z]+$/.test(own) && !existsSync(servedFile(outDir, own))) problems.push(`sitemap: ${loc} has no page in the output`);
+      if (own !== null) listed.add(loc);
     }
+    /* The sitemap lists exactly the pages that declare themselves canonical, and nothing else. */
+    for (const canonical of canonicals) if (!listed.has(canonical)) problems.push(`sitemap: ${canonical} is a canonical page missing from the sitemap`);
   }
   for (const {to, from} of redirects) {
     if (!existsSync(servedFile(outDir, to))) problems.push(`redirect target ${to} has no page`);
@@ -120,11 +155,13 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
   const siteUrl = /const SITE_URL = '([^']+)'/.exec(config)?.[1] ?? '';
   const problems: string[] = [];
   if (!/^\s*trailingSlash: true,/m.test(config)) problems.push('trailingSlash must be true: GitHub Pages 404s the slashed form otherwise');
-  const buildDir = path.join(siteDir, 'build');
+  const buildDir = path.resolve(siteDir, process.argv[2] ?? 'build');
   const i18nDir = path.join(siteDir, 'i18n');
   const locales = existsSync(i18nDir) ? readdirSync(i18nDir).filter((locale) => locale !== 'en') : [];
   const builtLocales = locales.filter((locale) => existsSync(path.join(buildDir, locale, 'index.html')));
   const redirects = seoRedirects(siteDir);
+  isOwn = ownershipTest(siteDir);
+  problems.push(...bundleProblems(buildDir));
   const skip = new Set(locales);
   problems.push(...checkLocale({outDir: buildDir, prefix: '', siteUrl, redirects, skip}));
   for (const locale of builtLocales) {

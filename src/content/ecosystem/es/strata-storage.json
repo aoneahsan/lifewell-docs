@@ -1,5 +1,5 @@
 {
-  "card": "Una interfaz para los distintos lugares donde una aplicación guarda información.",
+  "card": "Es el que instala un desarrollador web o de Capacitor cuando los datos locales deben estar tras una sola interfaz en cada plataforma.",
   "title": "Strata Storage debajo de la aplicación",
   "intro": "Strata Storage ofrece a quienes crean aplicaciones una sola API para varias capas de almacenamiento, desde el navegador hasta el dispositivo nativo.",
   "sections": [

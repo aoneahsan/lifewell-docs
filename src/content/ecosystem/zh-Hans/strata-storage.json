@@ -1,5 +1,5 @@
 {
-  "card": "用一个接口管理应用的多种存储位置。",
+  "card": "网页或 Capacitor 开发者想让本地数据在每个平台都走同一个接口时,装的就是它。",
   "title": "Strata Storage：应用的存储接口",
   "intro": "Strata Storage 为应用开发者提供统一 API，连接从浏览器到原生设备的多种存储层。",
   "sections": [

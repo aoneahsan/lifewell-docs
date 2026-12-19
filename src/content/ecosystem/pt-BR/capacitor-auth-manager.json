@@ -1,5 +1,5 @@
 {
-  "card": "Uma chamada de login com Google para web e aplicativos nativos.",
+  "card": "É o que um desenvolvedor Capacitor adiciona para que um único login com Google funcione na versão de navegador e nas duas versões de celular.",
   "title": "Capacitor Auth Manager para entrar na conta",
   "intro": "O Capacitor Auth Manager oferece a quem desenvolve aplicativos uma chamada de login com Google para web, Android e iOS. O conjunto de provedores disponíveis hoje é limitado e está descrito com clareza.",
   "sections": [

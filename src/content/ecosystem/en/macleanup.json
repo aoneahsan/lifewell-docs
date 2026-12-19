@@ -1,5 +1,5 @@
 {
-  "card": "Preview macOS cleanup before choosing it.",
+  "card": "It's the one to run when your Mac is short of space and you want a dry run before a single file is touched.",
   "title": "macleanup before deletion",
   "intro": "macleanup takes the same cautious approach to a Mac: inspect the proposed cleanup before choosing anything to remove.",
   "sections": [

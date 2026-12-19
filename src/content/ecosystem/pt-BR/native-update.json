@@ -1,5 +1,5 @@
 {
-  "card": "Envie uma atualização do pacote Capacitor sem esperar uma nova versão na loja.",
+  "card": "É o que uma equipe Capacitor usa quando uma correção não pode esperar a revisão da loja.",
   "title": "Native Update para versões de aplicativos",
   "intro": "O Native Update ajuda um aplicativo Capacitor a entregar uma atualização de pacote compatível a quem o usa. As atualizações da loja seguem outro caminho, ao lado desse processo.",
   "sections": [

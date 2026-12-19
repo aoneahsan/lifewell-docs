@@ -1,0 +1,30 @@
+{
+  "card": "Es la que tiene un único plan de 0 dólares: un equipo de Slack incorpora su exportación oficial y luego guarda un canal, o todo, en un archivo.",
+  "title": "SlackVault para los hilos antiguos de un equipo",
+  "intro": "SlackVault le da a un equipo una copia de los mensajes de Slack a los que todavía puede llegar. La copia queda en un proyecto de Firebase que pertenece al equipo.",
+  "sections": [
+    {
+      "heading": "¿Qué se guarda?",
+      "body": "Mensajes, hilos y reacciones, hasta donde tu plan de Slack todavía los devuelve. También puedes importar una exportación oficial de Slack."
+    },
+    {
+      "heading": "¿Cada cuánto se ejecuta?",
+      "body": "Si dejas abierto el navegador, sincroniza cada 15 minutos. La primera sincronización tras una pausa completa los mensajes de ese intervalo."
+    },
+    {
+      "heading": "¿Qué puede hacer en Slack?",
+      "body": "Leer, y nada más. Ninguno de los permisos que pide permite publicar, editar ni borrar."
+    },
+    {
+      "heading": "¿Qué lugar ocupa junto a LifeWell?",
+      "body": "LifeWell guarda lo que te contaron, con tus propias palabras. SlackVault guarda lo que los integrantes de un equipo se escribieron, y puedes sacarlo en JSON, CSV, HTML o Markdown."
+    }
+  ],
+  "facts": [
+    "slackvault-1",
+    "slackvault-2",
+    "slackvault-3",
+    "slackvault-4",
+    "slackvault-5"
+  ]
+}

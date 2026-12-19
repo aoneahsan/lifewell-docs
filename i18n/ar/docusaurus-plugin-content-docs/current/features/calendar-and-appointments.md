@@ -35,3 +35,5 @@ sidebar_position: 1
 ## ما الذي لا يفعله؟ \{#what-this-is-not}
 
 لا يوجد ربط مع Google Calendar أو Outlook أو أي تقويم خارجي. لا يقرأ LifeWell منه شيئاً ولا يكتب فيه. الموعد الموجود في LifeWell يبقى فيه.
+
+ما يمكنك فعله هو الاشتراك من أحدها: يعرض [موجز تقويم LifeWell للقراءة فقط](../developers/calendar-feeds.md) تواريخك هناك، ولا يعود شيء في الاتجاه الآخر.

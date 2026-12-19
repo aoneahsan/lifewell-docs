@@ -1,5 +1,5 @@
 {
-  "card": "See each path before Linux cleanup touches it.",
+  "card": "It's the one to run when your Linux disk is filling with caches and you want the list before anything goes.",
   "title": "linux-cleanup and named paths",
   "intro": "linux-cleanup begins by naming the paths it could touch. The dry-run gives you a chance to read the list first.",
   "sections": [

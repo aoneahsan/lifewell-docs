@@ -1,5 +1,5 @@
 {
-  "card": "Lisez la liste de nettoyage Windows avant toute suppression.",
+  "card": "C’est celui à lancer quand une machine Windows a perdu de l’espace disque sans bruit et que vous voulez chaque chemin nommé d’abord.",
   "title": "windowsweep avant de nettoyer un disque",
   "intro": "windowsweep nomme les chemins qu’il pourrait vider et commence par une simulation. La suppression de fichiers personnels demande un choix délibéré.",
   "sections": [

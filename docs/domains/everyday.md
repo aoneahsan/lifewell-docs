@@ -18,6 +18,8 @@ envelope and lost.
 
 See [Calendar and appointments](../features/calendar-and-appointments.md).
 
+To see these dates in the calendar app you already use, set up a [read-only calendar feed](../developers/calendar-feeds.md).
+
 ## Notes
 
 `/notes` holds written notes, in folders. Two things about them are worth knowing:
@@ -32,6 +34,8 @@ See [Calendar and appointments](../features/calendar-and-appointments.md).
 
 A place you want to remember, with whatever you wanted to remember about it. They appear on `/maps` and in
 the export.
+
+[How maps and saved places work](../features/maps.md) explains each view.
 
 ## Reminders
 

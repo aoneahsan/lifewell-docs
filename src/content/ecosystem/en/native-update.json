@@ -1,5 +1,5 @@
 {
-  "card": "Deliver a Capacitor bundle without waiting for a store release.",
+  "card": "It's the one a Capacitor team reaches for when a fix cannot wait for store review.",
   "title": "Native Update for app releases",
   "intro": "Native Update helps a Capacitor app carry a supported bundle update to the people using it. Store updates have their own path beside that flow.",
   "sections": [

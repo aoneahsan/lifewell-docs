@@ -1,5 +1,5 @@
 {
-  "card": "Choose which Android apps can use the network.",
+  "card": "It's the one you turn to when a single Android app should lose its internet and nothing else should.",
   "title": "NetCage for an app that should stay offline",
   "intro": "NetCage lets you refuse a selected Android app access to Wi-Fi, mobile data or both while the rest of the phone stays online.",
   "sections": [

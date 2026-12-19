@@ -1,5 +1,5 @@
 {
-  "card": "Voyez chaque chemin avant que linux-cleanup y touche.",
+  "card": "C’est celui à lancer quand votre disque Linux se remplit de caches et que vous voulez la liste avant que rien ne parte.",
   "title": "linux-cleanup et les chemins qu’il nomme",
   "intro": "linux-cleanup commence par nommer les chemins qu’il pourrait modifier. La simulation vous laisse lire la liste avant toute suppression.",
   "sections": [

@@ -35,3 +35,5 @@ sidebar_position: 1
 ## 不会做什么
 
 LifeWell 不连接 Google Calendar、Outlook 或其他外部日历。它不会从这些日历读取内容，也不会写入。您在 LifeWell 中记下的预约，只保存在 LifeWell 中。
+
+你可以做的是从这些日历中订阅：[只读的 LifeWell 日历订阅源](../developers/calendar-feeds.md)会在那里显示你的日期，不会有任何内容传回来。

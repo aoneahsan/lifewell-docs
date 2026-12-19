@@ -16,7 +16,7 @@ import type { BlogContent } from '@docusaurus/plugin-content-blog';
 import type { LoadedContent as DocsContent } from '@docusaurus/plugin-content-docs';
 import type { AllContent, LoadContext, Plugin, PluginModule } from '@docusaurus/types';
 import { APPS_LASTMOD } from '../src/data/platforms';
-import roster from '../src/data/ecosystem.json';
+import { products } from '../src/data/ecosystemRoster';
 import {isOwnedDestination} from '../src/data/linkPolicy';
 import {consolidateLocaleSitemaps} from './locale-sitemap';
 import {loadTopicLabels, topicsOf} from './topics';
@@ -298,7 +298,7 @@ function collect(allContent: AllContent, blogPermalink: string, siteDir: string,
   const ecosystemPages: SitePage[] = [
     {permalink: `${base}/ecosystem`, title: word('ecosystem.title'), description: word('ecosystem.meta'), tags: ['Zaions']},
     {permalink: `${base}/about-developer`, title: word('about.title'), description: word('about.description'), tags: ['LifeWell']},
-    ...roster.products.filter((product) => product.showcase && product.id !== 'lifewell').map((product) => {
+    ...products.map((product) => {
       const copy = JSON.parse(readFileSync(path.join(siteDir, 'src', 'content', 'ecosystem', locale, `${product.id}.json`), 'utf8')) as {title: string; card: string};
       return {permalink: `${base}/ecosystem/${product.id}`, title: copy.title, description: copy.card, tags: [product.name]};
     }),

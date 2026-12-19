@@ -4,7 +4,8 @@ import {ToggleButton, ToggleButtonGroup} from 'react-aria-components';
 import ProductCard from './ProductCard';
 import ExternalLink from '@site/src/components/ExternalLink';
 import StructuredData from './StructuredData';
-import {getCopy, products, useEcosystemLocale, type ProductId} from './data';
+import {products, visitNameOf} from '@site/src/data/ecosystemRoster';
+import {getCopy, useEcosystemLocale, type ProductId} from './data';
 import {ecosystemCategory, ecosystemPlatform, ecosystemWords} from './words';
 
 type View = 'grid' | 'list' | 'table';
@@ -60,8 +61,8 @@ export default function EcosystemDirectory() {
           <tbody>{products.map((product) => <tr key={product.id}>
             <th scope="row"><img src={`/ecosystem/${product.id}.svg`} width="40" height="40" alt="" loading="lazy" />{product.name}</th>
             <td>{getCopy(product.id as ProductId, locale).card}</td>
-            <td>{Object.keys(product.platforms).length ? Object.keys(product.platforms).map(ecosystemPlatform).join(' · ') : ecosystemCategory(product.category)}</td>
-            <td><ExternalLink href={product.liveUrl}>{words.visit(product.name)}</ExternalLink><br /><Link to={`/ecosystem/${product.id}`}>{words.details}</Link></td>
+            <td>{Object.keys(product.platforms).length ? Object.keys(product.platforms).map(ecosystemPlatform).join(' · ') : ecosystemCategory(product)}</td>
+            <td><ExternalLink href={product.liveUrl}>{words.visit(visitNameOf(product))}</ExternalLink><br /><Link to={`/ecosystem/${product.id}`}>{words.details}</Link></td>
           </tr>)}</tbody>
         </table></div>}
         <p className="eco-next"><Link to="/about-developer">{words.whoBuilt}</Link></p>

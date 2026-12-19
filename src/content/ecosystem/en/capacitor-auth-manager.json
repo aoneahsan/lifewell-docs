@@ -1,5 +1,5 @@
 {
-  "card": "One Google sign-in call across web and native apps.",
+  "card": "It's the one a Capacitor developer adds so that one Google sign-in works in a browser build and both phone builds.",
   "title": "Capacitor Auth Manager for sign-in",
   "intro": "Capacitor Auth Manager gives app makers one Google sign-in call across web, Android and iOS. The current provider scope is narrow and stated plainly.",
   "sections": [

@@ -1,5 +1,5 @@
 {
-  "card": "Leia a lista de limpeza do Windows antes de remover arquivos.",
+  "card": "É o que você roda quando um computador com Windows perdeu espaço sem avisar e você quer cada caminho nomeado antes.",
   "title": "windowsweep antes de limpar o disco",
   "intro": "O windowsweep informa os caminhos que pode limpar e começa por uma simulação. Arquivos pessoais exigem uma escolha deliberada.",
   "sections": [

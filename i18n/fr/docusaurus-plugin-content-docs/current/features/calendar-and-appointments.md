@@ -35,3 +35,5 @@ Les événements du calendrier sont exportés sous **Calendar**, leurs listes so
 ## Ce que ce calendrier ne fait pas \{#what-this-is-not}
 
 Il n’est connecté ni à Google Calendar, ni à Outlook, ni à un autre calendrier externe. Il ne lit et n’écrit rien dans ces services. Un rendez-vous dans LifeWell reste dans LifeWell.
+
+Vous pouvez en revanche vous abonner depuis l'un d'eux : un [flux de calendrier LifeWell en lecture seule](../developers/calendar-feeds.md) y affiche vos dates, et rien ne revient dans l'autre sens.

@@ -35,3 +35,5 @@ Os eventos da agenda saem como **Calendar** e suas listas como **Appointment not
 ## O que não acontece
 
 Não há conexão com Google Calendar, Outlook ou outra agenda externa. O LifeWell não lê eventos dessas agendas nem grava nelas. Um compromisso criado no LifeWell fica no LifeWell.
+
+O que você pode fazer é assinar a partir de um deles: um [feed de calendário do LifeWell somente leitura](../developers/calendar-feeds.md) mostra suas datas lá, e nada volta no sentido contrário.

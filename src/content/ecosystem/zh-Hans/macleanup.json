@@ -1,5 +1,5 @@
 {
-  "card": "先预览 macOS 清理内容，再决定是否执行。",
+  "card": "Mac 空间不足、想在动任何文件之前先试运行时,运行的就是它。",
   "title": "macleanup：删除之前先查看",
   "intro": "macleanup 清理 Mac 时同样谨慎：先检查拟清理的内容，再选择要移除的项目。",
   "sections": [

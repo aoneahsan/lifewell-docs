@@ -1,5 +1,5 @@
 {
-  "card": "Mantén las paradas elegidas en su lugar durante una ruta.",
+  "card": "Es la que se está probando para un día de muchas paradas en el orden correcto; está en pruebas internas, todavía sin instalación pública.",
   "title": "Waylock para las paradas que deben quedarse",
   "intro": "Waylock te deja fijar algunas paradas de una ruta y reordenar las demás. Un giro equivocado no borra el recorrido que elegiste.",
   "sections": [

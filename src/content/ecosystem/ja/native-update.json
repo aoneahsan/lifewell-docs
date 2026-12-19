@@ -1,5 +1,5 @@
 {
-  "card": "ストアの次回リリースを待たずに、Capacitorのバンドルを届けられます。",
+  "card": "ストアの審査を待てない修正があるとき、Capacitor のチームが手に取るのが、これです。",
   "title": "アプリ更新のためのNative Update",
   "intro": "Native Updateは、対応するCapacitorアプリのバンドル更新を利用者に届けます。ストア経由の更新には別の手順があります。",
   "sections": [

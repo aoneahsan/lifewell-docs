@@ -6,12 +6,16 @@ import {OTHER_PLATFORMS} from './src/data/platforms';
 import {seoRedirects} from './plugins/seo-redirects';
 
 const SITE_URL = 'https://lifewell-docs.aoneahsan.com';
+const LOCALES = ['en', 'zh-Hans', 'hi', 'es', 'ar', 'fr', 'pt-BR', 'ru', 'ja', 'ur'];
 const APP_URL = 'https://lifewell.aoneahsan.com';
 const GITHUB_REPO = 'https://github.com/aoneahsan/lifewell-docs';
 const BLOG_PATH = '/blog';
 // Addresses search engines still request (lifewell-docs#1): the 2.x pages and the retired topic pages.
 // `yarn build` then checks every one of them in the output (plugins/seo-contract.ts).
 const SEO_REDIRECTS = seoRedirects(__dirname);
+
+/** The showcase pages written or reordered on 2026-12-19; the others still read as they did on 2026-11-25. */
+const ROSTER_PAGES_OF_DECEMBER = new Set(['/ecosystem', '/ecosystem/aoneahsan-portfolio', '/ecosystem/slackvault']);
 
 const config: Config = {
   title: 'LifeWell',
@@ -37,7 +41,7 @@ const config: Config = {
 
   i18n: {
     defaultLocale: 'en',
-    locales: ['en', 'zh-Hans', 'hi', 'es', 'ar', 'fr', 'pt-BR', 'ru', 'ja', 'ur'],
+    locales: LOCALES,
     // The product writes en-GB (Story Bible §4): dates read "8 September 2026".
     localeConfigs: {
       en: {htmlLang: 'en-GB', label: 'English'},
@@ -211,7 +215,9 @@ const config: Config = {
           lastmod: 'date',
           changefreq: null,
           priority: null,
-          ignorePatterns: ['**/tags/**', '**/blog/tags/**', '**/blog/archive/**', '**/blog/authors/**', '**/search/**'],
+          // Only `/search` itself, spelled per locale: `**/search/**` also dropped the `/features/search/` guide from all
+          // ten sitemaps. `/blog/archive/` is a public page with its own canonical, so it is listed like any other.
+          ignorePatterns: ['**/tags/**', '**/blog/tags/**', '**/blog/authors/**', '/search/**', ...LOCALES.map((locale) => `/${locale}/search/**`)],
           filename: 'sitemap.xml',
           // A page git cannot date (the blog list, a category index, /sitemap, /feed) takes the newest date it lists.
           createSitemapItems: async ({defaultCreateSitemapItems, ...params}) =>
@@ -219,7 +225,7 @@ const config: Config = {
               const path = withoutLocale(new URL(item.url).pathname);
               // New source pages do not have a git date until the first commit.
               return path === '/about-developer' || path === '/ecosystem' || path.startsWith('/ecosystem/')
-                ? {...item, lastmod: item.lastmod ?? '2026-11-25'}
+                ? {...item, lastmod: item.lastmod ?? (ROSTER_PAGES_OF_DECEMBER.has(path) ? '2026-12-19' : '2026-11-25')}
                 : item;
             }), BLOG_PATH),
         },
@@ -306,6 +312,8 @@ const config: Config = {
             {label: 'About this site', to: '/about/the-developer'},
             {label: 'Products from Zaions', to: '/ecosystem'},
             {label: 'About the developer', to: '/about-developer'},
+            /* The owner's portfolio page for LifeWell, do-follow, on every page in every locale (AMENDMENT 342). */
+            {label: 'The LifeWell project page', href: 'https://aoneahsan.com/projects/com.aoneahsan.lifewell'},
             {label: 'Changelog', to: '/about/changelog'},
             {label: 'GitHub', href: GITHUB_REPO},
           ],

@@ -1,0 +1,73 @@
+{
+  "sourceRepo": "aoneahsan/lifewell",
+  "sourceFile": "src/config/plans.ts (via src/lib/seo/offers-json-ld.ts)",
+  "sourceCommit": "151332f8ac4a80eaff61f49a17498f33e5096ba6",
+  "vendoredOn": "2026-12-19",
+  "offers": {
+    "@type": "AggregateOffer",
+    "priceCurrency": "USD",
+    "lowPrice": "0.00",
+    "highPrice": "26.97",
+    "offerCount": 3,
+    "offers": [
+      {
+        "@type": "Offer",
+        "name": "Free",
+        "url": "https://lifewell.aoneahsan.com/plans",
+        "priceCurrency": "USD",
+        "price": "0.00",
+        "availability": "https://schema.org/InStock",
+        "priceSpecification": {
+          "@type": "UnitPriceSpecification",
+          "priceCurrency": "USD",
+          "price": "0.00",
+          "billingDuration": 1,
+          "billingIncrement": 1,
+          "unitCode": "MON"
+        }
+      },
+      {
+        "@type": "Offer",
+        "name": "Pro",
+        "url": "https://lifewell.aoneahsan.com/plans",
+        "priceCurrency": "USD",
+        "price": "9.99",
+        "availability": "https://schema.org/InStock",
+        "priceSpecification": {
+          "@type": "UnitPriceSpecification",
+          "priceCurrency": "USD",
+          "price": "9.99",
+          "billingDuration": 1,
+          "billingIncrement": 1,
+          "unitCode": "MON"
+        }
+      },
+      {
+        "@type": "Offer",
+        "name": "Family",
+        "url": "https://lifewell.aoneahsan.com/plans",
+        "priceCurrency": "USD",
+        "price": "8.99",
+        "availability": "https://schema.org/InStock",
+        "priceSpecification": {
+          "@type": "UnitPriceSpecification",
+          "priceCurrency": "USD",
+          "price": "8.99",
+          "billingDuration": 1,
+          "billingIncrement": 1,
+          "unitCode": "MON",
+          "referenceQuantity": {
+            "@type": "QuantitativeValue",
+            "value": 1,
+            "unitText": "seat"
+          },
+          "eligibleQuantity": {
+            "@type": "QuantitativeValue",
+            "minValue": 3,
+            "unitText": "seat"
+          }
+        }
+      }
+    ]
+  }
+}

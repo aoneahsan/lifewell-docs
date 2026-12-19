@@ -1,5 +1,5 @@
 {
-  "card": "Lee la lista de limpieza de Windows antes de borrar nada.",
+  "card": "Es el que ejecutas cuando un equipo con Windows perdió espacio en silencio y quieres ver cada ruta nombrada primero.",
   "title": "windowsweep antes de limpiar el disco",
   "intro": "windowsweep nombra las rutas que podría borrar y empieza con una simulación. Los archivos personales requieren una elección deliberada.",
   "sections": [

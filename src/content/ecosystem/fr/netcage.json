@@ -1,5 +1,5 @@
 {
-  "card": "Choisissez quelles applications Android peuvent utiliser le réseau.",
+  "card": "C’est celle vers laquelle vous vous tournez quand une seule app Android doit perdre internet, et rien d’autre.",
   "title": "NetCage, pour une application qui doit rester hors ligne",
   "intro": "NetCage vous permet de refuser à une application Android précise l’accès au Wi-Fi, aux données mobiles ou aux deux, pendant que le reste du téléphone reste connecté.",
   "sections": [

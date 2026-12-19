@@ -1,5 +1,5 @@
 {
-  "card": "Una sola llamada para iniciar sesión con Google en la web y en aplicaciones nativas.",
+  "card": "Es la que un desarrollador de Capacitor agrega para que un solo inicio con Google funcione en la versión web y en las dos versiones móviles.",
   "title": "Capacitor Auth Manager para iniciar sesión",
   "intro": "Capacitor Auth Manager ofrece a quienes desarrollan aplicaciones una sola llamada para iniciar sesión con Google en la web, Android y iOS. Su alcance actual se limita a ese proveedor.",
   "sections": [

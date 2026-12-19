@@ -44,3 +44,6 @@ range on an export narrows them. See
 
 There is no connection to Google Calendar, Outlook or any other external calendar. Nothing is read from one
 and nothing is written to one. An appointment in LifeWell is in LifeWell.
+
+What you can do is subscribe from one of them: a [read-only LifeWell calendar feed](../developers/calendar-feeds.md) shows your dates there, and nothing
+comes back the other way.

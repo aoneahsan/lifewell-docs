@@ -1,5 +1,5 @@
 {
-  "card": "Read the Windows cleanup list before removing anything.",
+  "card": "It's the one to run when a Windows machine has quietly lost disk space and you want each path named first.",
   "title": "windowsweep before a disk cleanup",
   "intro": "windowsweep names the paths it might clear and starts with a dry-run. Personal files need a deliberate choice.",
   "sections": [

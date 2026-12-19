@@ -1,5 +1,5 @@
 {
-  "card": "Keep a lab order with its sample and result.",
+  "card": "It's the one a diagnostic lab runs on when every sample must travel from order to released result in one system.",
   "title": "LabFlow for the path through a lab",
   "intro": "LabFlow follows diagnostic lab work from a patient and order through sample, result and release. Each hand-off has a place.",
   "sections": [
