@@ -12,38 +12,38 @@
 ## Переход на LifeWell
 
 - [Переход на LifeWell из другого приложения](https://lifewell-docs.aoneahsan.com/ru/compare): Пошаговые руководства по переходу на LifeWell из 32 сервисов для семейного дерева, повседневных дел и записей о здоровье. У каждого указана дата проверки.
-- [Переход с FamilySearch на LifeWell](https://lifewell-docs.aoneahsan.com/ru/compare/familysearch): Как перейти с FamilySearch на LifeWell, чем они различаются и сколько стоят. Проверено 26 ноября 2026 г.
-- [Переход с Ancestry на LifeWell](https://lifewell-docs.aoneahsan.com/ru/compare/ancestry): Как перейти с Ancestry на LifeWell, чем они различаются и сколько стоят. Проверено 26 ноября 2026 г.
-- [Переход с MyHeritage на LifeWell](https://lifewell-docs.aoneahsan.com/ru/compare/myheritage): Как перейти с MyHeritage на LifeWell, чем они отличаются и сколько стоят. Проверено 26 ноября 2026 г.
+- [Переход с FamilySearch на LifeWell](https://lifewell-docs.aoneahsan.com/ru/compare/familysearch): Как перейти с FamilySearch на LifeWell, чем они различаются и сколько стоят. Проверено 20 декабря 2026 г.
+- [Переход с Ancestry на LifeWell](https://lifewell-docs.aoneahsan.com/ru/compare/ancestry): Как перейти с Ancestry на LifeWell, чем они различаются и сколько стоят. Проверено 20 декабря 2026 г.
+- [Переход с MyHeritage на LifeWell](https://lifewell-docs.aoneahsan.com/ru/compare/myheritage): Как перейти с MyHeritage на LifeWell, чем они отличаются и сколько стоят. Проверено 20 декабря 2026 г.
 - [Переход с Findmypast на LifeWell](https://lifewell-docs.aoneahsan.com/ru/compare/findmypast): Как перейти с Findmypast на LifeWell, чем они отличаются и сколько стоят. Проверено 26 ноября 2026 г.
-- [Переход с Gramps Web на LifeWell](https://lifewell-docs.aoneahsan.com/ru/compare/gramps-web): Как перейти с Gramps Web на LifeWell, чем они отличаются и сколько стоят. Проверено 26 ноября 2026 г.
-- [Переход с Day One на LifeWell](https://lifewell-docs.aoneahsan.com/ru/compare/day-one): Как перейти с Day One на LifeWell, чем они различаются и сколько стоят. Проверено 26 ноября 2026 г.
-- [Переход со Storyworth на LifeWell](https://lifewell-docs.aoneahsan.com/ru/compare/storyworth): Как перейти со Storyworth на LifeWell, чем они различаются и сколько стоят. Проверено 26 ноября 2026 г.
-- [Переход с Remento на LifeWell](https://lifewell-docs.aoneahsan.com/ru/compare/remento): Как перейти с Remento на LifeWell, чем они различаются и сколько стоят. Проверено 26 ноября 2026 г.
-- [Переход с FamilyAlbum на LifeWell](https://lifewell-docs.aoneahsan.com/ru/compare/familyalbum): Как перейти с FamilyAlbum на LifeWell, чем они различаются и сколько стоят. Проверено 26 ноября 2026 г.
-- [Переход с Journey на LifeWell](https://lifewell-docs.aoneahsan.com/ru/compare/journey): Как перейти с Journey на LifeWell, чем они различаются и сколько стоят. Проверено 26 ноября 2026 г.
-- [Переход с Tinybeans на LifeWell](https://lifewell-docs.aoneahsan.com/ru/compare/tinybeans): Как перейти с Tinybeans на LifeWell, чем они различаются и сколько стоят. Проверено 26 ноября 2026 г.
-- [Переход с Monica на LifeWell](https://lifewell-docs.aoneahsan.com/ru/compare/monica): Как перейти с Monica на LifeWell, чем они отличаются и сколько стоят. Проверено 26 ноября 2026 г.
-- [Переход с Mesh на LifeWell](https://lifewell-docs.aoneahsan.com/ru/compare/mesh): Как перейти с Mesh на LifeWell, чем они отличаются и сколько стоят. Проверено 26 ноября 2026 г.
-- [Переход с Dex на LifeWell](https://lifewell-docs.aoneahsan.com/ru/compare/dex): Как перейти с Dex на LifeWell, чем они различаются и сколько стоят. Проверено 26 ноября 2026 г.
-- [Переход с Covve на LifeWell](https://lifewell-docs.aoneahsan.com/ru/compare/covve): Как перейти с Covve на LifeWell, чем они различаются и сколько стоят. Проверено 26 ноября 2026 г.
-- [Переход с Cloze на LifeWell](https://lifewell-docs.aoneahsan.com/ru/compare/cloze): Как перейти с Cloze на LifeWell, чем они различаются и сколько стоят. Проверено 26 ноября 2026 г.
-- [Переход с Notion на LifeWell](https://lifewell-docs.aoneahsan.com/ru/compare/notion): Как перейти с Notion на LifeWell, чем они различаются и сколько стоят. Проверено 26 ноября 2026 г.
-- [Переход с Evernote на LifeWell](https://lifewell-docs.aoneahsan.com/ru/compare/evernote): Как перейти с Evernote на LifeWell, чем они различаются и сколько стоят. Проверено 26 ноября 2026 г.
-- [Переход с Todoist на LifeWell](https://lifewell-docs.aoneahsan.com/ru/compare/todoist): Как перейти с Todoist на LifeWell, чем они различаются и сколько стоят. Проверено 26 ноября 2026 г.
-- [Переход с TickTick на LifeWell](https://lifewell-docs.aoneahsan.com/ru/compare/ticktick): Как перейти с TickTick на LifeWell, чем они различаются и сколько стоят. Проверено 26 ноября 2026 г.
-- [Переход с Any.do на LifeWell](https://lifewell-docs.aoneahsan.com/ru/compare/any-do): Как перейти с Any.do на LifeWell, чем они различаются и сколько стоят. Проверено 26 ноября 2026 г.
-- [Переход с Obsidian на LifeWell](https://lifewell-docs.aoneahsan.com/ru/compare/obsidian): Как перейти с Obsidian на LifeWell, чем они различаются и сколько стоят. Проверено 26 ноября 2026 г.
-- [Переход с Medisafe на LifeWell](https://lifewell-docs.aoneahsan.com/ru/compare/medisafe): Как перейти с Medisafe на LifeWell, чем они различаются и сколько стоят. Проверено 26 ноября 2026 г.
-- [Переход с MyTherapy на LifeWell](https://lifewell-docs.aoneahsan.com/ru/compare/mytherapy): Как перейти с MyTherapy на LifeWell, чем они различаются и сколько стоят. Проверено 26 ноября 2026 г.
-- [Переход с CareClinic на LifeWell](https://lifewell-docs.aoneahsan.com/ru/compare/careclinic): Как перейти с CareClinic на LifeWell, чем они различаются и сколько стоят. Проверено 26 ноября 2026 г.
-- [Переход с Bearable на LifeWell](https://lifewell-docs.aoneahsan.com/ru/compare/bearable): Как перейти с Bearable на LifeWell, чем они различаются и сколько стоят. Проверено 26 ноября 2026 г.
-- [Переход с Apple Health на LifeWell](https://lifewell-docs.aoneahsan.com/ru/compare/apple-health): Как перейти с Apple Health на LifeWell, чем они различаются и сколько стоят. Проверено 26 ноября 2026 г.
+- [Переход с Gramps Web на LifeWell](https://lifewell-docs.aoneahsan.com/ru/compare/gramps-web): Как перейти с Gramps Web на LifeWell, чем они отличаются и сколько стоят. Проверено 20 декабря 2026 г.
+- [Переход с Day One на LifeWell](https://lifewell-docs.aoneahsan.com/ru/compare/day-one): Как перейти с Day One на LifeWell, чем они различаются и сколько стоят. Проверено 20 декабря 2026 г.
+- [Переход со Storyworth на LifeWell](https://lifewell-docs.aoneahsan.com/ru/compare/storyworth): Как перейти со Storyworth на LifeWell, чем они различаются и сколько стоят. Проверено 20 декабря 2026 г.
+- [Переход с Remento на LifeWell](https://lifewell-docs.aoneahsan.com/ru/compare/remento): Как перейти с Remento на LifeWell, чем они различаются и сколько стоят. Проверено 20 декабря 2026 г.
+- [Переход с FamilyAlbum на LifeWell](https://lifewell-docs.aoneahsan.com/ru/compare/familyalbum): Как перейти с FamilyAlbum на LifeWell, чем они различаются и сколько стоят. Проверено 20 декабря 2026 г.
+- [Переход с Journey на LifeWell](https://lifewell-docs.aoneahsan.com/ru/compare/journey): Как перейти с Journey на LifeWell, чем они различаются и сколько стоят. Проверено 20 декабря 2026 г.
+- [Переход с Tinybeans на LifeWell](https://lifewell-docs.aoneahsan.com/ru/compare/tinybeans): Как перейти с Tinybeans на LifeWell, чем они различаются и сколько стоят. Проверено 20 декабря 2026 г.
+- [Переход с Monica на LifeWell](https://lifewell-docs.aoneahsan.com/ru/compare/monica): Как перейти с Monica на LifeWell, чем они отличаются и сколько стоят. Проверено 20 декабря 2026 г.
+- [Переход с Mesh на LifeWell](https://lifewell-docs.aoneahsan.com/ru/compare/mesh): Как перейти с Mesh на LifeWell, чем они отличаются и сколько стоят. Проверено 20 декабря 2026 г.
+- [Переход с Dex на LifeWell](https://lifewell-docs.aoneahsan.com/ru/compare/dex): Как перейти с Dex на LifeWell, чем они различаются и сколько стоят. Проверено 20 декабря 2026 г.
+- [Переход с Covve на LifeWell](https://lifewell-docs.aoneahsan.com/ru/compare/covve): Как перейти с Covve на LifeWell, чем они различаются и сколько стоят. Проверено 20 декабря 2026 г.
+- [Переход с Cloze на LifeWell](https://lifewell-docs.aoneahsan.com/ru/compare/cloze): Как перейти с Cloze на LifeWell, чем они различаются и сколько стоят. Проверено 20 декабря 2026 г.
+- [Переход с Notion на LifeWell](https://lifewell-docs.aoneahsan.com/ru/compare/notion): Как перейти с Notion на LifeWell, чем они различаются и сколько стоят. Проверено 20 декабря 2026 г.
+- [Переход с Evernote на LifeWell](https://lifewell-docs.aoneahsan.com/ru/compare/evernote): Как перейти с Evernote на LifeWell, чем они различаются и сколько стоят. Проверено 20 декабря 2026 г.
+- [Переход с Todoist на LifeWell](https://lifewell-docs.aoneahsan.com/ru/compare/todoist): Как перейти с Todoist на LifeWell, чем они различаются и сколько стоят. Проверено 20 декабря 2026 г.
+- [Переход с TickTick на LifeWell](https://lifewell-docs.aoneahsan.com/ru/compare/ticktick): Как перейти с TickTick на LifeWell, чем они различаются и сколько стоят. Проверено 20 декабря 2026 г.
+- [Переход с Any.do на LifeWell](https://lifewell-docs.aoneahsan.com/ru/compare/any-do): Как перейти с Any.do на LifeWell, чем они различаются и сколько стоят. Проверено 20 декабря 2026 г.
+- [Переход с Obsidian на LifeWell](https://lifewell-docs.aoneahsan.com/ru/compare/obsidian): Как перейти с Obsidian на LifeWell, чем они различаются и сколько стоят. Проверено 20 декабря 2026 г.
+- [Переход с Medisafe на LifeWell](https://lifewell-docs.aoneahsan.com/ru/compare/medisafe): Как перейти с Medisafe на LifeWell, чем они различаются и сколько стоят. Проверено 20 декабря 2026 г.
+- [Переход с MyTherapy на LifeWell](https://lifewell-docs.aoneahsan.com/ru/compare/mytherapy): Как перейти с MyTherapy на LifeWell, чем они различаются и сколько стоят. Проверено 20 декабря 2026 г.
+- [Переход с CareClinic на LifeWell](https://lifewell-docs.aoneahsan.com/ru/compare/careclinic): Как перейти с CareClinic на LifeWell, чем они различаются и сколько стоят. Проверено 20 декабря 2026 г.
+- [Переход с Bearable на LifeWell](https://lifewell-docs.aoneahsan.com/ru/compare/bearable): Как перейти с Bearable на LifeWell, чем они различаются и сколько стоят. Проверено 20 декабря 2026 г.
+- [Переход с Apple Health на LifeWell](https://lifewell-docs.aoneahsan.com/ru/compare/apple-health): Как перейти с Apple Health на LifeWell, чем они различаются и сколько стоят. Проверено 20 декабря 2026 г.
 - [Переход с MyChart на LifeWell](https://lifewell-docs.aoneahsan.com/ru/compare/mychart): Как перейти с MyChart на LifeWell, чем они различаются и сколько стоят. Проверено 26 ноября 2026 г.
-- [Переход с Withings+ на LifeWell](https://lifewell-docs.aoneahsan.com/ru/compare/withings-plus): Как перейти с Withings+ на LifeWell, чем они отличаются и сколько стоят. Проверено 26 ноября 2026 г.
-- [Переход с Evergreen Life на LifeWell](https://lifewell-docs.aoneahsan.com/ru/compare/evergreen-life): Как перейти с Evergreen Life на LifeWell, чем они отличаются и сколько стоят. Проверено 26 ноября 2026 г.
-- [Переход с Elfie на LifeWell](https://lifewell-docs.aoneahsan.com/ru/compare/elfie): Как перейти с Elfie на LifeWell, чем они различаются и сколько стоят. Проверено 26 ноября 2026 г.
-- [Переход с One Medical на LifeWell](https://lifewell-docs.aoneahsan.com/ru/compare/one-medical): Как перейти с One Medical на LifeWell, чем они различаются и сколько стоят. Проверено 26 ноября 2026 г.
+- [Переход с Withings+ на LifeWell](https://lifewell-docs.aoneahsan.com/ru/compare/withings-plus): Как перейти с Withings+ на LifeWell, чем они отличаются и сколько стоят. Проверено 20 декабря 2026 г.
+- [Переход с Evergreen Life на LifeWell](https://lifewell-docs.aoneahsan.com/ru/compare/evergreen-life): Как перейти с Evergreen Life на LifeWell, чем они отличаются и сколько стоят. Проверено 20 декабря 2026 г.
+- [Переход с Elfie на LifeWell](https://lifewell-docs.aoneahsan.com/ru/compare/elfie): Как перейти с Elfie на LifeWell, чем они различаются и сколько стоят. Проверено 20 декабря 2026 г.
+- [Переход с One Medical на LifeWell](https://lifewell-docs.aoneahsan.com/ru/compare/one-medical): Как перейти с One Medical на LifeWell, чем они различаются и сколько стоят. Проверено 20 декабря 2026 г.
 
 ## Начало работы
 
@@ -141,7 +141,7 @@
 
 - [Продукты Zaions](https://lifewell-docs.aoneahsan.com/ru/ecosystem): Другие продукты Ahsan Mahmood в Zaions и прямые ссылки на каждый из них.
 - [Создатель — Ahsan Mahmood](https://lifewell-docs.aoneahsan.com/ru/about-developer): Почему Ahsan Mahmood создал LifeWell, какие события привели к этому проекту и где найти его работу с Zaions.
-- [RentParty — когда игру нужно прервать](https://lifewell-docs.aoneahsan.com/ru/ecosystem/rentparty): Это то, что запускают, когда друзья хотят игру в недвижимость, которую можно прервать посреди круга и продолжить позже.
+- [Rent Party — когда игру нужно прервать](https://lifewell-docs.aoneahsan.com/ru/ecosystem/rentparty): Это то, что запускают, когда друзья хотят игру в недвижимость, которую можно прервать посреди круга и продолжить позже.
 - [Native Update для выпуска приложений](https://lifewell-docs.aoneahsan.com/ru/ecosystem/native-update): Это то, к чему команда на Capacitor обращается, когда исправление не может ждать проверки в магазине.
 - [Ahsan Mahmood — если вам нужна разработка](https://lifewell-docs.aoneahsan.com/ru/ecosystem/aoneahsan-portfolio): Это то, что ведёт к человеку: у Ahsan Mahmood в каждый заказ входят тридцать дней бесплатного исправления ошибок.
 - [LabFlow — путь через лабораторию](https://lifewell-docs.aoneahsan.com/ru/ecosystem/labflow): Это то, на чём работает диагностическая лаборатория, когда каждый образец должен пройти от заказа до выданного результата в одной системе.

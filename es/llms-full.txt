@@ -12,38 +12,38 @@
 ## Pasar a LifeWell
 
 - [Pasar a LifeWell desde otra aplicación](https://lifewell-docs.aoneahsan.com/es/compare): Guías paso a paso para pasar a LifeWell desde 32 productos de árboles familiares, organización y registros de salud, con la fecha de revisión de cada uno.
-- [Pasar de FamilySearch a LifeWell](https://lifewell-docs.aoneahsan.com/es/compare/familysearch): Cómo pasar de FamilySearch a LifeWell, sus diferencias y precios. Comprobado el 26 de noviembre de 2026.
-- [Pasar de Ancestry a LifeWell](https://lifewell-docs.aoneahsan.com/es/compare/ancestry): Cómo pasar de Ancestry a LifeWell, sus diferencias y precios. Comprobado el 26 de noviembre de 2026.
-- [Pasar de MyHeritage a LifeWell](https://lifewell-docs.aoneahsan.com/es/compare/myheritage): Cómo pasar de MyHeritage a LifeWell, sus diferencias y precios. Comprobado el 26 de noviembre de 2026.
+- [Pasar de FamilySearch a LifeWell](https://lifewell-docs.aoneahsan.com/es/compare/familysearch): Cómo pasar de FamilySearch a LifeWell, sus diferencias y precios. Comprobado el 20 de diciembre de 2026.
+- [Pasar de Ancestry a LifeWell](https://lifewell-docs.aoneahsan.com/es/compare/ancestry): Cómo pasar de Ancestry a LifeWell, sus diferencias y precios. Comprobado el 20 de diciembre de 2026.
+- [Pasar de MyHeritage a LifeWell](https://lifewell-docs.aoneahsan.com/es/compare/myheritage): Cómo pasar de MyHeritage a LifeWell, sus diferencias y precios. Comprobado el 20 de diciembre de 2026.
 - [Pasar de Findmypast a LifeWell](https://lifewell-docs.aoneahsan.com/es/compare/findmypast): Cómo pasar de Findmypast a LifeWell, sus diferencias y precios. Comprobado el 26 de noviembre de 2026.
-- [Pasar de Gramps Web a LifeWell](https://lifewell-docs.aoneahsan.com/es/compare/gramps-web): Cómo pasar de Gramps Web a LifeWell, sus diferencias y precios. Comprobado el 26 de noviembre de 2026.
-- [Pasar de Day One a LifeWell](https://lifewell-docs.aoneahsan.com/es/compare/day-one): Cómo pasar de Day One a LifeWell, sus diferencias y precios. Comprobado el 26 de noviembre de 2026.
-- [Pasar de Storyworth a LifeWell](https://lifewell-docs.aoneahsan.com/es/compare/storyworth): Cómo pasar de Storyworth a LifeWell, sus diferencias y precios. Comprobado el 26 de noviembre de 2026.
-- [Pasar de Remento a LifeWell](https://lifewell-docs.aoneahsan.com/es/compare/remento): Cómo pasar de Remento a LifeWell, sus diferencias y precios. Comprobado el 26 de noviembre de 2026.
-- [Pasar de FamilyAlbum a LifeWell](https://lifewell-docs.aoneahsan.com/es/compare/familyalbum): Cómo pasar de FamilyAlbum a LifeWell, sus diferencias y precios. Comprobado el 26 de noviembre de 2026.
-- [Pasar de Journey a LifeWell](https://lifewell-docs.aoneahsan.com/es/compare/journey): Cómo pasar de Journey a LifeWell, sus diferencias y precios. Comprobado el 26 de noviembre de 2026.
-- [Pasar de Tinybeans a LifeWell](https://lifewell-docs.aoneahsan.com/es/compare/tinybeans): Cómo pasar de Tinybeans a LifeWell, en qué se diferencian y cuánto cuesta cada uno. Revisado el 26 de noviembre de 2026.
-- [Pasar de Monica a LifeWell](https://lifewell-docs.aoneahsan.com/es/compare/monica): Cómo pasar de Monica a LifeWell, sus diferencias y precios. Comprobado el 26 de noviembre de 2026.
-- [Pasar de Mesh a LifeWell](https://lifewell-docs.aoneahsan.com/es/compare/mesh): Cómo pasar de Mesh a LifeWell, sus diferencias y precios. Comprobado el 26 de noviembre de 2026.
-- [Pasar de Dex a LifeWell](https://lifewell-docs.aoneahsan.com/es/compare/dex): Cómo pasar de Dex a LifeWell, sus diferencias y precios. Comprobado el 26 de noviembre de 2026.
-- [Pasar de Covve a LifeWell](https://lifewell-docs.aoneahsan.com/es/compare/covve): Cómo pasar de Covve a LifeWell, sus diferencias y precios. Comprobado el 26 de noviembre de 2026.
-- [Pasar de Cloze a LifeWell](https://lifewell-docs.aoneahsan.com/es/compare/cloze): Cómo pasar de Cloze a LifeWell, sus diferencias y precios. Comprobado el 26 de noviembre de 2026.
-- [Pasar de Notion a LifeWell](https://lifewell-docs.aoneahsan.com/es/compare/notion): Cómo pasar de Notion a LifeWell, sus diferencias y precios. Comprobado el 26 de noviembre de 2026.
-- [Pasar de Evernote a LifeWell](https://lifewell-docs.aoneahsan.com/es/compare/evernote): Cómo pasar de Evernote a LifeWell, sus diferencias y precios. Comprobado el 26 de noviembre de 2026.
-- [Pasar de Todoist a LifeWell](https://lifewell-docs.aoneahsan.com/es/compare/todoist): Cómo pasar de Todoist a LifeWell, sus diferencias y precios. Comprobado el 26 de noviembre de 2026.
-- [Pasar de TickTick a LifeWell](https://lifewell-docs.aoneahsan.com/es/compare/ticktick): Cómo pasar de TickTick a LifeWell, sus diferencias y precios. Comprobado el 26 de noviembre de 2026.
-- [Pasar de Any.do a LifeWell](https://lifewell-docs.aoneahsan.com/es/compare/any-do): Cómo pasar de Any.do a LifeWell, sus diferencias y precios. Comprobado el 26 de noviembre de 2026.
-- [Pasar de Obsidian a LifeWell](https://lifewell-docs.aoneahsan.com/es/compare/obsidian): Cómo pasar de Obsidian a LifeWell, sus diferencias y precios. Comprobado el 26 de noviembre de 2026.
-- [Pasar de Medisafe a LifeWell](https://lifewell-docs.aoneahsan.com/es/compare/medisafe): Cómo pasar de Medisafe a LifeWell, en qué se diferencian y cuánto cuesta cada uno. Revisado el 26 de noviembre de 2026.
-- [Pasar de MyTherapy a LifeWell](https://lifewell-docs.aoneahsan.com/es/compare/mytherapy): Cómo pasar de MyTherapy a LifeWell, sus diferencias y precios. Comprobado el 26 de noviembre de 2026.
-- [Pasar de CareClinic a LifeWell](https://lifewell-docs.aoneahsan.com/es/compare/careclinic): Cómo pasar de CareClinic a LifeWell, sus diferencias y precios. Comprobado el 26 de noviembre de 2026.
-- [Pasar de Bearable a LifeWell](https://lifewell-docs.aoneahsan.com/es/compare/bearable): Cómo pasar de Bearable a LifeWell, sus diferencias y precios. Comprobado el 26 de noviembre de 2026.
-- [Pasar de Apple Health a LifeWell](https://lifewell-docs.aoneahsan.com/es/compare/apple-health): Cómo pasar de Apple Health a LifeWell, sus diferencias y precios. Comprobado el 26 de noviembre de 2026.
+- [Pasar de Gramps Web a LifeWell](https://lifewell-docs.aoneahsan.com/es/compare/gramps-web): Cómo pasar de Gramps Web a LifeWell, sus diferencias y precios. Comprobado el 20 de diciembre de 2026.
+- [Pasar de Day One a LifeWell](https://lifewell-docs.aoneahsan.com/es/compare/day-one): Cómo pasar de Day One a LifeWell, sus diferencias y precios. Comprobado el 20 de diciembre de 2026.
+- [Pasar de Storyworth a LifeWell](https://lifewell-docs.aoneahsan.com/es/compare/storyworth): Cómo pasar de Storyworth a LifeWell, sus diferencias y precios. Comprobado el 20 de diciembre de 2026.
+- [Pasar de Remento a LifeWell](https://lifewell-docs.aoneahsan.com/es/compare/remento): Cómo pasar de Remento a LifeWell, sus diferencias y precios. Comprobado el 20 de diciembre de 2026.
+- [Pasar de FamilyAlbum a LifeWell](https://lifewell-docs.aoneahsan.com/es/compare/familyalbum): Cómo pasar de FamilyAlbum a LifeWell, sus diferencias y precios. Comprobado el 20 de diciembre de 2026.
+- [Pasar de Journey a LifeWell](https://lifewell-docs.aoneahsan.com/es/compare/journey): Cómo pasar de Journey a LifeWell, sus diferencias y precios. Comprobado el 20 de diciembre de 2026.
+- [Pasar de Tinybeans a LifeWell](https://lifewell-docs.aoneahsan.com/es/compare/tinybeans): Cómo pasar de Tinybeans a LifeWell, en qué se diferencian y cuánto cuesta cada uno. Revisado el 20 de diciembre de 2026.
+- [Pasar de Monica a LifeWell](https://lifewell-docs.aoneahsan.com/es/compare/monica): Cómo pasar de Monica a LifeWell, sus diferencias y precios. Comprobado el 20 de diciembre de 2026.
+- [Pasar de Mesh a LifeWell](https://lifewell-docs.aoneahsan.com/es/compare/mesh): Cómo pasar de Mesh a LifeWell, sus diferencias y precios. Comprobado el 20 de diciembre de 2026.
+- [Pasar de Dex a LifeWell](https://lifewell-docs.aoneahsan.com/es/compare/dex): Cómo pasar de Dex a LifeWell, sus diferencias y precios. Comprobado el 20 de diciembre de 2026.
+- [Pasar de Covve a LifeWell](https://lifewell-docs.aoneahsan.com/es/compare/covve): Cómo pasar de Covve a LifeWell, sus diferencias y precios. Comprobado el 20 de diciembre de 2026.
+- [Pasar de Cloze a LifeWell](https://lifewell-docs.aoneahsan.com/es/compare/cloze): Cómo pasar de Cloze a LifeWell, sus diferencias y precios. Comprobado el 20 de diciembre de 2026.
+- [Pasar de Notion a LifeWell](https://lifewell-docs.aoneahsan.com/es/compare/notion): Cómo pasar de Notion a LifeWell, sus diferencias y precios. Comprobado el 20 de diciembre de 2026.
+- [Pasar de Evernote a LifeWell](https://lifewell-docs.aoneahsan.com/es/compare/evernote): Cómo pasar de Evernote a LifeWell, sus diferencias y precios. Comprobado el 20 de diciembre de 2026.
+- [Pasar de Todoist a LifeWell](https://lifewell-docs.aoneahsan.com/es/compare/todoist): Cómo pasar de Todoist a LifeWell, sus diferencias y precios. Comprobado el 20 de diciembre de 2026.
+- [Pasar de TickTick a LifeWell](https://lifewell-docs.aoneahsan.com/es/compare/ticktick): Cómo pasar de TickTick a LifeWell, sus diferencias y precios. Comprobado el 20 de diciembre de 2026.
+- [Pasar de Any.do a LifeWell](https://lifewell-docs.aoneahsan.com/es/compare/any-do): Cómo pasar de Any.do a LifeWell, sus diferencias y precios. Comprobado el 20 de diciembre de 2026.
+- [Pasar de Obsidian a LifeWell](https://lifewell-docs.aoneahsan.com/es/compare/obsidian): Cómo pasar de Obsidian a LifeWell, sus diferencias y precios. Comprobado el 20 de diciembre de 2026.
+- [Pasar de Medisafe a LifeWell](https://lifewell-docs.aoneahsan.com/es/compare/medisafe): Cómo pasar de Medisafe a LifeWell, en qué se diferencian y cuánto cuesta cada uno. Revisado el 20 de diciembre de 2026.
+- [Pasar de MyTherapy a LifeWell](https://lifewell-docs.aoneahsan.com/es/compare/mytherapy): Cómo pasar de MyTherapy a LifeWell, sus diferencias y precios. Comprobado el 20 de diciembre de 2026.
+- [Pasar de CareClinic a LifeWell](https://lifewell-docs.aoneahsan.com/es/compare/careclinic): Cómo pasar de CareClinic a LifeWell, sus diferencias y precios. Comprobado el 20 de diciembre de 2026.
+- [Pasar de Bearable a LifeWell](https://lifewell-docs.aoneahsan.com/es/compare/bearable): Cómo pasar de Bearable a LifeWell, sus diferencias y precios. Comprobado el 20 de diciembre de 2026.
+- [Pasar de Apple Health a LifeWell](https://lifewell-docs.aoneahsan.com/es/compare/apple-health): Cómo pasar de Apple Health a LifeWell, sus diferencias y precios. Comprobado el 20 de diciembre de 2026.
 - [Pasar de MyChart a LifeWell](https://lifewell-docs.aoneahsan.com/es/compare/mychart): Cómo pasar de MyChart a LifeWell, en qué se diferencian y cuánto cuesta cada uno. Revisado el 26 de noviembre de 2026.
-- [Pasar de Withings+ a LifeWell](https://lifewell-docs.aoneahsan.com/es/compare/withings-plus): Cómo pasar de Withings+ a LifeWell, sus diferencias y precios. Comprobado el 26 de noviembre de 2026.
-- [Pasar de Evergreen Life a LifeWell](https://lifewell-docs.aoneahsan.com/es/compare/evergreen-life): Cómo pasar de Evergreen Life a LifeWell, sus diferencias y precios. Comprobado el 26 de noviembre de 2026.
-- [Pasar de Elfie a LifeWell](https://lifewell-docs.aoneahsan.com/es/compare/elfie): Cómo pasar de Elfie a LifeWell, sus diferencias y precios. Comprobado el 26 de noviembre de 2026.
-- [Pasar de One Medical a LifeWell](https://lifewell-docs.aoneahsan.com/es/compare/one-medical): Cómo pasar de One Medical a LifeWell, sus diferencias y precios. Comprobado el 26 de noviembre de 2026.
+- [Pasar de Withings+ a LifeWell](https://lifewell-docs.aoneahsan.com/es/compare/withings-plus): Cómo pasar de Withings+ a LifeWell, sus diferencias y precios. Comprobado el 20 de diciembre de 2026.
+- [Pasar de Evergreen Life a LifeWell](https://lifewell-docs.aoneahsan.com/es/compare/evergreen-life): Cómo pasar de Evergreen Life a LifeWell, sus diferencias y precios. Comprobado el 20 de diciembre de 2026.
+- [Pasar de Elfie a LifeWell](https://lifewell-docs.aoneahsan.com/es/compare/elfie): Cómo pasar de Elfie a LifeWell, sus diferencias y precios. Comprobado el 20 de diciembre de 2026.
+- [Pasar de One Medical a LifeWell](https://lifewell-docs.aoneahsan.com/es/compare/one-medical): Cómo pasar de One Medical a LifeWell, sus diferencias y precios. Comprobado el 20 de diciembre de 2026.
 
 ## Empieza aquí
 
@@ -141,7 +141,7 @@
 
 - [Productos de Zaions](https://lifewell-docs.aoneahsan.com/es/ecosystem): Los otros productos que Ahsan Mahmood crea en Zaions, con una ruta clara para visitar cada uno.
 - [Creado por Ahsan Mahmood](https://lifewell-docs.aoneahsan.com/es/about-developer): Por qué Ahsan Mahmood creó LifeWell, los hitos que lo trajeron hasta aquí y dónde encontrar su trabajo con Zaions.
-- [RentParty cuando hay que pausar la partida](https://lifewell-docs.aoneahsan.com/es/ecosystem/rentparty): Es el que pones cuando tus amigos quieren un juego de propiedades que se pueda parar a mitad de ronda y retomar después.
+- [Rent Party cuando hay que pausar la partida](https://lifewell-docs.aoneahsan.com/es/ecosystem/rentparty): Es el que pones cuando tus amigos quieren un juego de propiedades que se pueda parar a mitad de ronda y retomar después.
 - [Native Update para publicar aplicaciones](https://lifewell-docs.aoneahsan.com/es/ecosystem/native-update): Es el que usa un equipo de Capacitor cuando una corrección no puede esperar la revisión de la tienda.
 - [Ahsan Mahmood, para lo que quieras construir](https://lifewell-docs.aoneahsan.com/es/ecosystem/aoneahsan-portfolio): Es la que te lleva a una persona: Ahsan Mahmood, que incluye en cada trabajo treinta días de corrección de errores sin costo.
 - [LabFlow y el recorrido por el laboratorio](https://lifewell-docs.aoneahsan.com/es/ecosystem/labflow): Es el sistema con el que trabaja un laboratorio de diagnóstico cuando cada muestra debe ir de la orden al resultado liberado en un solo lugar.

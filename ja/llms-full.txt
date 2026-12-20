@@ -12,38 +12,38 @@
 ## LifeWellへの移行
 
 - [ほかのアプリからLifeWellへ移る](https://lifewell-docs.aoneahsan.com/ja/compare): 家系図、予定管理、健康記録の32製品からLifeWellへ移るための手順。各ガイドに確認日を記載しています。
-- [FamilySearchからLifeWellへ移る](https://lifewell-docs.aoneahsan.com/ja/compare/familysearch): FamilySearchからLifeWellへ移る方法、両者の違いと費用。2026-11-26確認。
-- [AncestryからLifeWellへ移る](https://lifewell-docs.aoneahsan.com/ja/compare/ancestry): AncestryからLifeWellへ移る方法、両者の違いと費用。2026-11-26確認。
-- [MyHeritageからLifeWellへ移る](https://lifewell-docs.aoneahsan.com/ja/compare/myheritage): MyHeritageからLifeWellへ移る方法、両者の違いと費用。2026-11-26確認。
+- [FamilySearchからLifeWellへ移る](https://lifewell-docs.aoneahsan.com/ja/compare/familysearch): FamilySearchからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。
+- [AncestryからLifeWellへ移る](https://lifewell-docs.aoneahsan.com/ja/compare/ancestry): AncestryからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。
+- [MyHeritageからLifeWellへ移る](https://lifewell-docs.aoneahsan.com/ja/compare/myheritage): MyHeritageからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。
 - [FindmypastからLifeWellへ移る](https://lifewell-docs.aoneahsan.com/ja/compare/findmypast): FindmypastからLifeWellへ移る方法、両者の違いと費用。2026-11-26確認。
-- [Gramps WebからLifeWellへ移る](https://lifewell-docs.aoneahsan.com/ja/compare/gramps-web): Gramps WebからLifeWellへ移る方法、両者の違いと費用。2026-11-26確認。
-- [Day OneからLifeWellへ移る](https://lifewell-docs.aoneahsan.com/ja/compare/day-one): Day OneからLifeWellへ移る方法、両者の違いと費用。2026-11-26確認。
-- [StoryworthからLifeWellへ移る](https://lifewell-docs.aoneahsan.com/ja/compare/storyworth): StoryworthからLifeWellへ移る方法、両者の違いと費用。2026-11-26確認。
-- [RementoからLifeWellへ移る](https://lifewell-docs.aoneahsan.com/ja/compare/remento): RementoからLifeWellへ移る方法、両者の違いと費用。2026-11-26確認。
-- [FamilyAlbumからLifeWellへ移る](https://lifewell-docs.aoneahsan.com/ja/compare/familyalbum): FamilyAlbumからLifeWellへ移る方法、両者の違いと費用。2026-11-26確認。
-- [JourneyからLifeWellへ移る](https://lifewell-docs.aoneahsan.com/ja/compare/journey): JourneyからLifeWellへ移る方法、両者の違いと費用。2026-11-26確認。
-- [TinybeansからLifeWellへ移る](https://lifewell-docs.aoneahsan.com/ja/compare/tinybeans): TinybeansからLifeWellへ移る方法、両者の違いと費用。2026-11-26確認。
-- [MonicaからLifeWellへ移る](https://lifewell-docs.aoneahsan.com/ja/compare/monica): MonicaからLifeWellへ移る方法、両者の違いと費用。2026-11-26確認。
-- [MeshからLifeWellへ移る](https://lifewell-docs.aoneahsan.com/ja/compare/mesh): MeshからLifeWellへ移る方法、両者の違いと費用。2026-11-26確認。
-- [DexからLifeWellへ移る](https://lifewell-docs.aoneahsan.com/ja/compare/dex): DexからLifeWellへ移る方法、両者の違いと費用。2026-11-26確認。
-- [CovveからLifeWellへ移る](https://lifewell-docs.aoneahsan.com/ja/compare/covve): CovveからLifeWellへ移る方法、両者の違いと費用。2026-11-26確認。
-- [ClozeからLifeWellへ移る](https://lifewell-docs.aoneahsan.com/ja/compare/cloze): ClozeからLifeWellへ移る方法、両者の違いと費用。2026-11-26確認。
-- [NotionからLifeWellへ移る](https://lifewell-docs.aoneahsan.com/ja/compare/notion): NotionからLifeWellへ移る方法、両者の違いと費用。2026-11-26確認。
-- [EvernoteからLifeWellへ移る](https://lifewell-docs.aoneahsan.com/ja/compare/evernote): EvernoteからLifeWellへ移る方法、両者の違いと費用。2026-11-26確認。
-- [TodoistからLifeWellへ移る](https://lifewell-docs.aoneahsan.com/ja/compare/todoist): TodoistからLifeWellへ移る方法、両者の違いと費用。2026-11-26確認。
-- [TickTickからLifeWellへ移る](https://lifewell-docs.aoneahsan.com/ja/compare/ticktick): TickTickからLifeWellへ移る方法、両者の違いと費用。2026-11-26確認。
-- [Any.doからLifeWellへ移る](https://lifewell-docs.aoneahsan.com/ja/compare/any-do): Any.doからLifeWellへ移る方法、両者の違いと費用。2026-11-26確認。
-- [ObsidianからLifeWellへ移る](https://lifewell-docs.aoneahsan.com/ja/compare/obsidian): ObsidianからLifeWellへ移る方法、両者の違いと費用。2026-11-26確認。
-- [MedisafeからLifeWellへ移る](https://lifewell-docs.aoneahsan.com/ja/compare/medisafe): MedisafeからLifeWellへ移る方法、両者の違いと費用。2026-11-26確認。
-- [MyTherapyからLifeWellへ移る](https://lifewell-docs.aoneahsan.com/ja/compare/mytherapy): MyTherapyからLifeWellへ移る方法、両者の違いと費用。2026-11-26確認。
-- [CareClinicからLifeWellへ移る](https://lifewell-docs.aoneahsan.com/ja/compare/careclinic): CareClinicからLifeWellへ移る方法、両者の違いと費用。2026-11-26確認。
-- [BearableからLifeWellへ移る](https://lifewell-docs.aoneahsan.com/ja/compare/bearable): BearableからLifeWellへ移る方法、両者の違いと費用。2026-11-26確認。
-- [Apple HealthからLifeWellへ移る](https://lifewell-docs.aoneahsan.com/ja/compare/apple-health): Apple HealthからLifeWellへ移る方法、両者の違いと費用。2026-11-26確認。
+- [Gramps WebからLifeWellへ移る](https://lifewell-docs.aoneahsan.com/ja/compare/gramps-web): Gramps WebからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。
+- [Day OneからLifeWellへ移る](https://lifewell-docs.aoneahsan.com/ja/compare/day-one): Day OneからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。
+- [StoryworthからLifeWellへ移る](https://lifewell-docs.aoneahsan.com/ja/compare/storyworth): StoryworthからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。
+- [RementoからLifeWellへ移る](https://lifewell-docs.aoneahsan.com/ja/compare/remento): RementoからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。
+- [FamilyAlbumからLifeWellへ移る](https://lifewell-docs.aoneahsan.com/ja/compare/familyalbum): FamilyAlbumからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。
+- [JourneyからLifeWellへ移る](https://lifewell-docs.aoneahsan.com/ja/compare/journey): JourneyからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。
+- [TinybeansからLifeWellへ移る](https://lifewell-docs.aoneahsan.com/ja/compare/tinybeans): TinybeansからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。
+- [MonicaからLifeWellへ移る](https://lifewell-docs.aoneahsan.com/ja/compare/monica): MonicaからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。
+- [MeshからLifeWellへ移る](https://lifewell-docs.aoneahsan.com/ja/compare/mesh): MeshからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。
+- [DexからLifeWellへ移る](https://lifewell-docs.aoneahsan.com/ja/compare/dex): DexからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。
+- [CovveからLifeWellへ移る](https://lifewell-docs.aoneahsan.com/ja/compare/covve): CovveからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。
+- [ClozeからLifeWellへ移る](https://lifewell-docs.aoneahsan.com/ja/compare/cloze): ClozeからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。
+- [NotionからLifeWellへ移る](https://lifewell-docs.aoneahsan.com/ja/compare/notion): NotionからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。
+- [EvernoteからLifeWellへ移る](https://lifewell-docs.aoneahsan.com/ja/compare/evernote): EvernoteからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。
+- [TodoistからLifeWellへ移る](https://lifewell-docs.aoneahsan.com/ja/compare/todoist): TodoistからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。
+- [TickTickからLifeWellへ移る](https://lifewell-docs.aoneahsan.com/ja/compare/ticktick): TickTickからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。
+- [Any.doからLifeWellへ移る](https://lifewell-docs.aoneahsan.com/ja/compare/any-do): Any.doからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。
+- [ObsidianからLifeWellへ移る](https://lifewell-docs.aoneahsan.com/ja/compare/obsidian): ObsidianからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。
+- [MedisafeからLifeWellへ移る](https://lifewell-docs.aoneahsan.com/ja/compare/medisafe): MedisafeからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。
+- [MyTherapyからLifeWellへ移る](https://lifewell-docs.aoneahsan.com/ja/compare/mytherapy): MyTherapyからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。
+- [CareClinicからLifeWellへ移る](https://lifewell-docs.aoneahsan.com/ja/compare/careclinic): CareClinicからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。
+- [BearableからLifeWellへ移る](https://lifewell-docs.aoneahsan.com/ja/compare/bearable): BearableからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。
+- [Apple HealthからLifeWellへ移る](https://lifewell-docs.aoneahsan.com/ja/compare/apple-health): Apple HealthからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。
 - [MyChartからLifeWellへ移る](https://lifewell-docs.aoneahsan.com/ja/compare/mychart): MyChartからLifeWellへ移る方法、両者の違いと費用。2026-11-26確認。
-- [Withings+からLifeWellへ移る](https://lifewell-docs.aoneahsan.com/ja/compare/withings-plus): Withings+からLifeWellへ移る方法、両者の違いと費用。2026-11-26確認。
-- [Evergreen LifeからLifeWellへ移る](https://lifewell-docs.aoneahsan.com/ja/compare/evergreen-life): Evergreen LifeからLifeWellへ移る方法、両者の違いと費用。2026-11-26確認。
-- [ElfieからLifeWellへ移る](https://lifewell-docs.aoneahsan.com/ja/compare/elfie): ElfieからLifeWellへ移る方法、両者の違いと費用。2026-11-26確認。
-- [One MedicalからLifeWellへ移る](https://lifewell-docs.aoneahsan.com/ja/compare/one-medical): One MedicalからLifeWellへ移る方法、両者の違いと費用。2026-11-26確認。
+- [Withings+からLifeWellへ移る](https://lifewell-docs.aoneahsan.com/ja/compare/withings-plus): Withings+からLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。
+- [Evergreen LifeからLifeWellへ移る](https://lifewell-docs.aoneahsan.com/ja/compare/evergreen-life): Evergreen LifeからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。
+- [ElfieからLifeWellへ移る](https://lifewell-docs.aoneahsan.com/ja/compare/elfie): ElfieからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。
+- [One MedicalからLifeWellへ移る](https://lifewell-docs.aoneahsan.com/ja/compare/one-medical): One MedicalからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。
 
 ## はじめに
 
@@ -141,7 +141,7 @@
 
 - [Zaionsの製品](https://lifewell-docs.aoneahsan.com/ja/ecosystem): Ahsan MahmoodがZaionsで作るほかの製品と、その訪問先を紹介します。
 - [Ahsan Mahmoodが開発](https://lifewell-docs.aoneahsan.com/ja/about-developer): Ahsan MahmoodがLifeWellを作った理由、これまでの歩み、Zaionsでの仕事をご紹介します。
-- [続きから遊べるRentParty](https://lifewell-docs.aoneahsan.com/ja/ecosystem/rentparty): 途中で止めて後から続けられる不動産ゲームを友だちと遊びたいときに始めるのが、これです。
+- [続きから遊べるRent Party](https://lifewell-docs.aoneahsan.com/ja/ecosystem/rentparty): 途中で止めて後から続けられる不動産ゲームを友だちと遊びたいときに始めるのが、これです。
 - [アプリ更新のためのNative Update](https://lifewell-docs.aoneahsan.com/ja/ecosystem/native-update): ストアの審査を待てない修正があるとき、Capacitor のチームが手に取るのが、これです。
 - [作ってほしいものがあるときのAhsan Mahmood](https://lifewell-docs.aoneahsan.com/ja/ecosystem/aoneahsan-portfolio): 頼める開発者を探しているときに開くのが、これです。Ahsan Mahmoodの仕事には、30日間の無償バグ修正が必ず付きます。
 - [検査室の流れを支えるLabFlow](https://lifewell-docs.aoneahsan.com/ja/ecosystem/labflow): すべての検体を依頼から結果の報告まで 1 つのシステムで運ぶ必要がある検査室が使うのが、これです。

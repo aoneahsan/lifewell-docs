@@ -12,38 +12,38 @@
 ## Migrar para o LifeWell
 
 - [Migrar para o LifeWell de outro aplicativo](https://lifewell-docs.aoneahsan.com/pt-BR/compare): Guias passo a passo para migrar de 32 produtos de árvore genealógica, organização e saúde, com a data da última conferência.
-- [Migrar do FamilySearch para o LifeWell](https://lifewell-docs.aoneahsan.com/pt-BR/compare/familysearch): Como migrar do FamilySearch para o LifeWell, as diferenças e os preços de cada um. Conferido em 26/11/2026.
-- [Migrar do Ancestry para o LifeWell](https://lifewell-docs.aoneahsan.com/pt-BR/compare/ancestry): Como migrar do Ancestry para o LifeWell, as diferenças e os preços de cada um. Conferido em 26/11/2026.
-- [Migrar do MyHeritage para o LifeWell](https://lifewell-docs.aoneahsan.com/pt-BR/compare/myheritage): Como migrar do MyHeritage para o LifeWell, as diferenças e os preços de cada um. Conferido em 26/11/2026.
+- [Migrar do FamilySearch para o LifeWell](https://lifewell-docs.aoneahsan.com/pt-BR/compare/familysearch): Como migrar do FamilySearch para o LifeWell, as diferenças e os preços de cada um. Conferido em 20/12/2026.
+- [Migrar do Ancestry para o LifeWell](https://lifewell-docs.aoneahsan.com/pt-BR/compare/ancestry): Como migrar do Ancestry para o LifeWell, as diferenças e os preços de cada um. Conferido em 20/12/2026.
+- [Migrar do MyHeritage para o LifeWell](https://lifewell-docs.aoneahsan.com/pt-BR/compare/myheritage): Como migrar do MyHeritage para o LifeWell, as diferenças e os preços de cada um. Conferido em 20/12/2026.
 - [Migrar do Findmypast para o LifeWell](https://lifewell-docs.aoneahsan.com/pt-BR/compare/findmypast): Como migrar do Findmypast para o LifeWell, as diferenças e os preços de cada um. Conferido em 26/11/2026.
-- [Migrar do Gramps Web para o LifeWell](https://lifewell-docs.aoneahsan.com/pt-BR/compare/gramps-web): Como migrar do Gramps Web para o LifeWell, as diferenças e os preços de cada um. Conferido em 26/11/2026.
-- [Migrar do Day One para o LifeWell](https://lifewell-docs.aoneahsan.com/pt-BR/compare/day-one): Como migrar do Day One para o LifeWell, as diferenças e os preços de cada um. Conferido em 26/11/2026.
-- [Migrar do Storyworth para o LifeWell](https://lifewell-docs.aoneahsan.com/pt-BR/compare/storyworth): Como migrar do Storyworth para o LifeWell, as diferenças entre eles e quanto custam. Verificado em 2026-11-26.
-- [Migrar do Remento para o LifeWell](https://lifewell-docs.aoneahsan.com/pt-BR/compare/remento): Como migrar do Remento para o LifeWell, as diferenças e os preços de cada um. Conferido em 26/11/2026.
-- [Migrar do FamilyAlbum para o LifeWell](https://lifewell-docs.aoneahsan.com/pt-BR/compare/familyalbum): Como migrar do FamilyAlbum para o LifeWell, as diferenças e os preços de cada um. Conferido em 26/11/2026.
-- [Migrar do Journey para o LifeWell](https://lifewell-docs.aoneahsan.com/pt-BR/compare/journey): Como migrar do Journey para o LifeWell, as diferenças e os preços de cada um. Conferido em 26/11/2026.
-- [Migrar do Tinybeans para o LifeWell](https://lifewell-docs.aoneahsan.com/pt-BR/compare/tinybeans): Como migrar do Tinybeans para o LifeWell, as diferenças entre eles e quanto custam. Verificado em 2026-11-26.
-- [Migrar do Monica para o LifeWell](https://lifewell-docs.aoneahsan.com/pt-BR/compare/monica): Como migrar do Monica para o LifeWell, as diferenças e os preços de cada um. Conferido em 26/11/2026.
-- [Migrar do Mesh para o LifeWell](https://lifewell-docs.aoneahsan.com/pt-BR/compare/mesh): Como migrar do Mesh para o LifeWell, as diferenças e os preços de cada um. Conferido em 26/11/2026.
-- [Migrar do Dex para o LifeWell](https://lifewell-docs.aoneahsan.com/pt-BR/compare/dex): Como migrar do Dex para o LifeWell, as diferenças e os preços de cada um. Conferido em 26/11/2026.
-- [Migrar do Covve para o LifeWell](https://lifewell-docs.aoneahsan.com/pt-BR/compare/covve): Como migrar do Covve para o LifeWell, as diferenças e os preços de cada um. Conferido em 26/11/2026.
-- [Migrar do Cloze para o LifeWell](https://lifewell-docs.aoneahsan.com/pt-BR/compare/cloze): Como migrar do Cloze para o LifeWell, as diferenças e os preços de cada um. Conferido em 26/11/2026.
-- [Migrar do Notion para o LifeWell](https://lifewell-docs.aoneahsan.com/pt-BR/compare/notion): Como migrar do Notion para o LifeWell, as diferenças e os preços de cada um. Conferido em 26/11/2026.
-- [Migrar do Evernote para o LifeWell](https://lifewell-docs.aoneahsan.com/pt-BR/compare/evernote): Como migrar do Evernote para o LifeWell, as diferenças e os preços de cada um. Conferido em 26/11/2026.
-- [Migrar do Todoist para o LifeWell](https://lifewell-docs.aoneahsan.com/pt-BR/compare/todoist): Como migrar do Todoist para o LifeWell, as diferenças entre eles e quanto custam. Verificado em 2026-11-26.
-- [Migrar do TickTick para o LifeWell](https://lifewell-docs.aoneahsan.com/pt-BR/compare/ticktick): Como migrar do TickTick para o LifeWell, as diferenças entre eles e quanto custam. Verificado em 2026-11-26.
-- [Migrar do Any.do para o LifeWell](https://lifewell-docs.aoneahsan.com/pt-BR/compare/any-do): Como migrar do Any.do para o LifeWell, as diferenças e os preços de cada um. Conferido em 26/11/2026.
-- [Migrar do Obsidian para o LifeWell](https://lifewell-docs.aoneahsan.com/pt-BR/compare/obsidian): Como migrar do Obsidian para o LifeWell, as diferenças e os preços de cada um. Conferido em 26/11/2026.
-- [Migrar do Medisafe para o LifeWell](https://lifewell-docs.aoneahsan.com/pt-BR/compare/medisafe): Como migrar do Medisafe para o LifeWell, as diferenças e os preços de cada um. Conferido em 26/11/2026.
-- [Migrar do MyTherapy para o LifeWell](https://lifewell-docs.aoneahsan.com/pt-BR/compare/mytherapy): Como migrar do MyTherapy para o LifeWell, as diferenças e os preços de cada um. Conferido em 26/11/2026.
-- [Migrar do CareClinic para o LifeWell](https://lifewell-docs.aoneahsan.com/pt-BR/compare/careclinic): Como migrar do CareClinic para o LifeWell, as diferenças e os preços de cada um. Conferido em 26/11/2026.
-- [Migrar do Bearable para o LifeWell](https://lifewell-docs.aoneahsan.com/pt-BR/compare/bearable): Como migrar do Bearable para o LifeWell, as diferenças e os preços de cada um. Conferido em 26/11/2026.
-- [Migrar do Apple Health para o LifeWell](https://lifewell-docs.aoneahsan.com/pt-BR/compare/apple-health): Como migrar do Apple Health para o LifeWell, as diferenças e os preços de cada um. Conferido em 26/11/2026.
+- [Migrar do Gramps Web para o LifeWell](https://lifewell-docs.aoneahsan.com/pt-BR/compare/gramps-web): Como migrar do Gramps Web para o LifeWell, as diferenças e os preços de cada um. Conferido em 20/12/2026.
+- [Migrar do Day One para o LifeWell](https://lifewell-docs.aoneahsan.com/pt-BR/compare/day-one): Como migrar do Day One para o LifeWell, as diferenças e os preços de cada um. Conferido em 20/12/2026.
+- [Migrar do Storyworth para o LifeWell](https://lifewell-docs.aoneahsan.com/pt-BR/compare/storyworth): Como migrar do Storyworth para o LifeWell, as diferenças entre eles e quanto custam. Verificado em 2026-12-20.
+- [Migrar do Remento para o LifeWell](https://lifewell-docs.aoneahsan.com/pt-BR/compare/remento): Como migrar do Remento para o LifeWell, as diferenças e os preços de cada um. Conferido em 20/12/2026.
+- [Migrar do FamilyAlbum para o LifeWell](https://lifewell-docs.aoneahsan.com/pt-BR/compare/familyalbum): Como migrar do FamilyAlbum para o LifeWell, as diferenças e os preços de cada um. Conferido em 20/12/2026.
+- [Migrar do Journey para o LifeWell](https://lifewell-docs.aoneahsan.com/pt-BR/compare/journey): Como migrar do Journey para o LifeWell, as diferenças e os preços de cada um. Conferido em 20/12/2026.
+- [Migrar do Tinybeans para o LifeWell](https://lifewell-docs.aoneahsan.com/pt-BR/compare/tinybeans): Como migrar do Tinybeans para o LifeWell, as diferenças entre eles e quanto custam. Verificado em 2026-12-20.
+- [Migrar do Monica para o LifeWell](https://lifewell-docs.aoneahsan.com/pt-BR/compare/monica): Como migrar do Monica para o LifeWell, as diferenças e os preços de cada um. Conferido em 20/12/2026.
+- [Migrar do Mesh para o LifeWell](https://lifewell-docs.aoneahsan.com/pt-BR/compare/mesh): Como migrar do Mesh para o LifeWell, as diferenças e os preços de cada um. Conferido em 20/12/2026.
+- [Migrar do Dex para o LifeWell](https://lifewell-docs.aoneahsan.com/pt-BR/compare/dex): Como migrar do Dex para o LifeWell, as diferenças e os preços de cada um. Conferido em 20/12/2026.
+- [Migrar do Covve para o LifeWell](https://lifewell-docs.aoneahsan.com/pt-BR/compare/covve): Como migrar do Covve para o LifeWell, as diferenças e os preços de cada um. Conferido em 20/12/2026.
+- [Migrar do Cloze para o LifeWell](https://lifewell-docs.aoneahsan.com/pt-BR/compare/cloze): Como migrar do Cloze para o LifeWell, as diferenças e os preços de cada um. Conferido em 20/12/2026.
+- [Migrar do Notion para o LifeWell](https://lifewell-docs.aoneahsan.com/pt-BR/compare/notion): Como migrar do Notion para o LifeWell, as diferenças e os preços de cada um. Conferido em 20/12/2026.
+- [Migrar do Evernote para o LifeWell](https://lifewell-docs.aoneahsan.com/pt-BR/compare/evernote): Como migrar do Evernote para o LifeWell, as diferenças e os preços de cada um. Conferido em 20/12/2026.
+- [Migrar do Todoist para o LifeWell](https://lifewell-docs.aoneahsan.com/pt-BR/compare/todoist): Como migrar do Todoist para o LifeWell, as diferenças entre eles e quanto custam. Verificado em 2026-12-20.
+- [Migrar do TickTick para o LifeWell](https://lifewell-docs.aoneahsan.com/pt-BR/compare/ticktick): Como migrar do TickTick para o LifeWell, as diferenças entre eles e quanto custam. Verificado em 2026-12-20.
+- [Migrar do Any.do para o LifeWell](https://lifewell-docs.aoneahsan.com/pt-BR/compare/any-do): Como migrar do Any.do para o LifeWell, as diferenças e os preços de cada um. Conferido em 20/12/2026.
+- [Migrar do Obsidian para o LifeWell](https://lifewell-docs.aoneahsan.com/pt-BR/compare/obsidian): Como migrar do Obsidian para o LifeWell, as diferenças e os preços de cada um. Conferido em 20/12/2026.
+- [Migrar do Medisafe para o LifeWell](https://lifewell-docs.aoneahsan.com/pt-BR/compare/medisafe): Como migrar do Medisafe para o LifeWell, as diferenças e os preços de cada um. Conferido em 20/12/2026.
+- [Migrar do MyTherapy para o LifeWell](https://lifewell-docs.aoneahsan.com/pt-BR/compare/mytherapy): Como migrar do MyTherapy para o LifeWell, as diferenças e os preços de cada um. Conferido em 20/12/2026.
+- [Migrar do CareClinic para o LifeWell](https://lifewell-docs.aoneahsan.com/pt-BR/compare/careclinic): Como migrar do CareClinic para o LifeWell, as diferenças e os preços de cada um. Conferido em 20/12/2026.
+- [Migrar do Bearable para o LifeWell](https://lifewell-docs.aoneahsan.com/pt-BR/compare/bearable): Como migrar do Bearable para o LifeWell, as diferenças e os preços de cada um. Conferido em 20/12/2026.
+- [Migrar do Apple Health para o LifeWell](https://lifewell-docs.aoneahsan.com/pt-BR/compare/apple-health): Como migrar do Apple Health para o LifeWell, as diferenças e os preços de cada um. Conferido em 20/12/2026.
 - [Migrar do MyChart para o LifeWell](https://lifewell-docs.aoneahsan.com/pt-BR/compare/mychart): Como migrar do MyChart para o LifeWell, as diferenças e os preços de cada um. Conferido em 26/11/2026.
-- [Migrar do Withings+ para o LifeWell](https://lifewell-docs.aoneahsan.com/pt-BR/compare/withings-plus): Como migrar do Withings+ para o LifeWell, as diferenças entre eles e quanto custam. Verificado em 2026-11-26.
-- [Migrar do Evergreen Life para o LifeWell](https://lifewell-docs.aoneahsan.com/pt-BR/compare/evergreen-life): Como migrar do Evergreen Life para o LifeWell, as diferenças e os preços de cada um. Conferido em 26/11/2026.
-- [Migrar do Elfie para o LifeWell](https://lifewell-docs.aoneahsan.com/pt-BR/compare/elfie): Como migrar do Elfie para o LifeWell, as diferenças e os preços de cada um. Conferido em 26/11/2026.
-- [Migrar do One Medical para o LifeWell](https://lifewell-docs.aoneahsan.com/pt-BR/compare/one-medical): Como migrar do One Medical para o LifeWell, as diferenças e os preços de cada um. Conferido em 26/11/2026.
+- [Migrar do Withings+ para o LifeWell](https://lifewell-docs.aoneahsan.com/pt-BR/compare/withings-plus): Como migrar do Withings+ para o LifeWell, as diferenças entre eles e quanto custam. Verificado em 2026-12-20.
+- [Migrar do Evergreen Life para o LifeWell](https://lifewell-docs.aoneahsan.com/pt-BR/compare/evergreen-life): Como migrar do Evergreen Life para o LifeWell, as diferenças e os preços de cada um. Conferido em 20/12/2026.
+- [Migrar do Elfie para o LifeWell](https://lifewell-docs.aoneahsan.com/pt-BR/compare/elfie): Como migrar do Elfie para o LifeWell, as diferenças e os preços de cada um. Conferido em 20/12/2026.
+- [Migrar do One Medical para o LifeWell](https://lifewell-docs.aoneahsan.com/pt-BR/compare/one-medical): Como migrar do One Medical para o LifeWell, as diferenças e os preços de cada um. Conferido em 20/12/2026.
 
 ## Primeiros passos
 
@@ -141,7 +141,7 @@
 
 - [Produtos da Zaions](https://lifewell-docs.aoneahsan.com/pt-BR/ecosystem): Os outros produtos criados por Ahsan Mahmood na Zaions, com um caminho claro para conhecer cada um.
 - [Criado por Ahsan Mahmood](https://lifewell-docs.aoneahsan.com/pt-BR/about-developer): Por que Ahsan Mahmood criou o LifeWell, os marcos dessa história e onde encontrar seu trabalho com a Zaions.
-- [RentParty quando a partida precisa esperar](https://lifewell-docs.aoneahsan.com/pt-BR/ecosystem/rentparty): É o que você começa quando os amigos querem um jogo de imóveis que dá para parar no meio da rodada e retomar depois.
+- [Rent Party quando a partida precisa esperar](https://lifewell-docs.aoneahsan.com/pt-BR/ecosystem/rentparty): É o que você começa quando os amigos querem um jogo de imóveis que dá para parar no meio da rodada e retomar depois.
 - [Native Update para versões de aplicativos](https://lifewell-docs.aoneahsan.com/pt-BR/ecosystem/native-update): É o que uma equipe Capacitor usa quando uma correção não pode esperar a revisão da loja.
 - [Ahsan Mahmood, para o que você quer desenvolver](https://lifewell-docs.aoneahsan.com/pt-BR/ecosystem/aoneahsan-portfolio): É o que leva você a uma pessoa: Ahsan Mahmood, que inclui em cada trabalho trinta dias de correção de bugs sem custo.
 - [LabFlow para o percurso de um exame](https://lifewell-docs.aoneahsan.com/pt-BR/ecosystem/labflow): É o sistema em que um laboratório de análises roda quando cada amostra precisa ir do pedido ao resultado liberado num só lugar.

@@ -6,7 +6,7 @@ LifeWell keeps the people and moments of your life in one place. Ahsan Mahmood b
 - [Products from Zaions](https://lifewell-docs.aoneahsan.com/ecosystem): the other products from the same maker.
 
 ## Other products
-- [RentParty](https://lifewell-docs.aoneahsan.com/ecosystem/rentparty): Pause a property game and keep the deeds in place. Official site: https://rentparty.aoneahsan.com
+- [Rent Party](https://lifewell-docs.aoneahsan.com/ecosystem/rentparty): Pause a property game and keep the deeds in place. Official site: https://rentparty.aoneahsan.com
 - [Native Update](https://lifewell-docs.aoneahsan.com/ecosystem/native-update): Deliver a Capacitor bundle without waiting for a store release. Official site: https://nativeupdate.aoneahsan.com
 - [Ahsan Mahmood](https://lifewell-docs.aoneahsan.com/ecosystem/aoneahsan-portfolio): Look through his products, then ask him about a job of your own. Official site: https://aoneahsan.com
 - [LabFlow](https://lifewell-docs.aoneahsan.com/ecosystem/labflow): Keep a lab order with its sample and result. Official site: https://labflow.aoneahsan.com

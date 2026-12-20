@@ -12,38 +12,38 @@
 ## الانتقال إلى LifeWell
 
 - [الانتقال إلى LifeWell من تطبيق آخر](https://lifewell-docs.aoneahsan.com/ar/compare): إرشادات خطوة بخطوة للانتقال إلى LifeWell من 32 منتجاً لشجرة العائلة وتنظيم الحياة والسجل الصحي، مع تاريخ التحقق من كل منها.
-- [الانتقال من FamilySearch إلى LifeWell](https://lifewell-docs.aoneahsan.com/ar/compare/familysearch): تدوين عائلتك القريبة من FamilySearch في LifeWell، والفروق والتكلفة. روجعت في 2026-11-26.
-- [الانتقال من Ancestry إلى LifeWell](https://lifewell-docs.aoneahsan.com/ar/compare/ancestry): كيف تنقل ما يخص عائلتك من Ancestry إلى LifeWell، وأوجه الاختلاف والتكلفة. روجعت في 2026-11-26.
-- [الانتقال من MyHeritage إلى LifeWell](https://lifewell-docs.aoneahsan.com/ar/compare/myheritage): نقل الأشخاص المقربين من MyHeritage إلى LifeWell، والفروق والخطط السنوية. روجعت في 2026-11-26.
+- [الانتقال من FamilySearch إلى LifeWell](https://lifewell-docs.aoneahsan.com/ar/compare/familysearch): تدوين عائلتك القريبة من FamilySearch في LifeWell، والفروق والتكلفة. روجعت في 2026-12-20.
+- [الانتقال من Ancestry إلى LifeWell](https://lifewell-docs.aoneahsan.com/ar/compare/ancestry): كيف تنقل ما يخص عائلتك من Ancestry إلى LifeWell، وأوجه الاختلاف والتكلفة. روجعت في 2026-12-20.
+- [الانتقال من MyHeritage إلى LifeWell](https://lifewell-docs.aoneahsan.com/ar/compare/myheritage): نقل الأشخاص المقربين من MyHeritage إلى LifeWell، والفروق والخطط السنوية. روجعت في 2026-12-20.
 - [الانتقال من Findmypast إلى LifeWell](https://lifewell-docs.aoneahsan.com/ar/compare/findmypast): نقل العائلة التي تعرفها من Findmypast إلى LifeWell، والفروق والاشتراكات. روجعت في 2026-11-26.
-- [الانتقال من Gramps Web إلى LifeWell](https://lifewell-docs.aoneahsan.com/ar/compare/gramps-web): نقل جزء من شجرتك من Gramps Web إلى LifeWell، والفروق والتكلفة. روجعت في 2026-11-26.
-- [الانتقال من Day One إلى LifeWell](https://lifewell-docs.aoneahsan.com/ar/compare/day-one): نقل ذكرياتك من Day One إلى LifeWell، والفروق والأسعار. روجعت في 2026-11-26.
-- [الانتقال من Storyworth إلى LifeWell](https://lifewell-docs.aoneahsan.com/ar/compare/storyworth): حفظ قصص Storyworth في LifeWell، والفروق والتكلفة. روجعت في 2026-11-26.
-- [الانتقال من Remento إلى LifeWell](https://lifewell-docs.aoneahsan.com/ar/compare/remento): حفظ قصص Remento بجانب الأشخاص في LifeWell، والفروق والتكلفة. روجعت في 2026-11-26.
-- [الانتقال من FamilyAlbum إلى LifeWell](https://lifewell-docs.aoneahsan.com/ar/compare/familyalbum): نقل صور العائلة من FamilyAlbum إلى LifeWell، والفروق والخطط. روجعت في 2026-11-26.
-- [الانتقال من Journey إلى LifeWell](https://lifewell-docs.aoneahsan.com/ar/compare/journey): نقل الذكريات من Journey إلى LifeWell، والفروق والأسعار. روجعت في 2026-11-26.
-- [الانتقال من Tinybeans إلى LifeWell](https://lifewell-docs.aoneahsan.com/ar/compare/tinybeans): كيف تنتقل من Tinybeans إلى LifeWell، وأين يختلفان، وما تكلفة كل منهما. تم التحقق في 2026-11-26.
-- [الانتقال من Monica إلى LifeWell](https://lifewell-docs.aoneahsan.com/ar/compare/monica): نقل سجلات الأشخاص من Monica إلى LifeWell، والفروق والتكلفة. روجعت في 2026-11-26.
-- [الانتقال من Mesh إلى LifeWell](https://lifewell-docs.aoneahsan.com/ar/compare/mesh): اختيار العائلة والأصدقاء من Mesh لسجل LifeWell، والفروق والأسعار. روجعت في 2026-11-26.
-- [الانتقال من Dex إلى LifeWell](https://lifewell-docs.aoneahsan.com/ar/compare/dex): نقل جهات الاتصال الشخصية من Dex إلى LifeWell، والفروق والأسعار. روجعت في 2026-11-26.
-- [الانتقال من Covve إلى LifeWell](https://lifewell-docs.aoneahsan.com/ar/compare/covve): نقل جهات الاتصال الشخصية من Covve إلى LifeWell، والفروق والأسعار. روجعت في 2026-11-26.
-- [الانتقال من Cloze إلى LifeWell](https://lifewell-docs.aoneahsan.com/ar/compare/cloze): نقل معلومات الأشخاص من Cloze إلى LifeWell، والفروق والأسعار. روجعت في 2026-11-26.
-- [الانتقال من Notion إلى LifeWell](https://lifewell-docs.aoneahsan.com/ar/compare/notion): نقل سجل الأشخاص من Notion إلى LifeWell، والفروق والخطط. روجعت في 2026-11-26.
-- [الانتقال من Evernote إلى LifeWell](https://lifewell-docs.aoneahsan.com/ar/compare/evernote): نقل ملاحظاتك من Evernote إلى LifeWell، والفروق والأسعار. روجعت في 2026-11-26.
-- [الانتقال من Todoist إلى LifeWell](https://lifewell-docs.aoneahsan.com/ar/compare/todoist): استخدام Todoist للمهام وLifeWell للأشخاص ومواعيدهم، والفروق والأسعار. روجعت في 2026-11-26.
-- [الانتقال من TickTick إلى LifeWell](https://lifewell-docs.aoneahsan.com/ar/compare/ticktick): استخدام TickTick بجانب LifeWell، والفروق والأسعار. روجعت في 2026-11-26.
-- [الانتقال من Any.do إلى LifeWell](https://lifewell-docs.aoneahsan.com/ar/compare/any-do): كيف تنتقل من Any.do إلى LifeWell، وأين يختلفان، وما تكلفة كل منهما. تم التحقق في 2026-11-26.
-- [الانتقال من Obsidian إلى LifeWell](https://lifewell-docs.aoneahsan.com/ar/compare/obsidian): نقل ما تحتاجه من Obsidian إلى LifeWell، والفروق والأسعار. روجعت في 2026-11-26.
-- [الانتقال من Medisafe إلى LifeWell](https://lifewell-docs.aoneahsan.com/ar/compare/medisafe): كيف تنتقل من Medisafe إلى LifeWell، وأين يختلفان، وما تكلفة كل منهما. تم التحقق في 2026-11-26.
-- [الانتقال من MyTherapy إلى LifeWell](https://lifewell-docs.aoneahsan.com/ar/compare/mytherapy): نقل سجل الأدوية من MyTherapy إلى LifeWell، والفروق والتكلفة. روجعت في 2026-11-26.
-- [الانتقال من CareClinic إلى LifeWell](https://lifewell-docs.aoneahsan.com/ar/compare/careclinic): كيف تنتقل من CareClinic إلى LifeWell، وأين يختلفان، وما تكلفة كل منهما. تم التحقق في 2026-11-26.
-- [الانتقال من Bearable إلى LifeWell](https://lifewell-docs.aoneahsan.com/ar/compare/bearable): نقل تاريخك من Bearable إلى LifeWell، والفروق والأسعار. روجعت في 2026-11-26.
-- [الانتقال من Apple Health إلى LifeWell](https://lifewell-docs.aoneahsan.com/ar/compare/apple-health): كيفية نقل ما تحتاجه من Apple Health إلى LifeWell، وأوجه الاختلاف والتكلفة. روجعت في 2026-11-26.
+- [الانتقال من Gramps Web إلى LifeWell](https://lifewell-docs.aoneahsan.com/ar/compare/gramps-web): نقل جزء من شجرتك من Gramps Web إلى LifeWell، والفروق والتكلفة. روجعت في 2026-12-20.
+- [الانتقال من Day One إلى LifeWell](https://lifewell-docs.aoneahsan.com/ar/compare/day-one): نقل ذكرياتك من Day One إلى LifeWell، والفروق والأسعار. روجعت في 2026-12-20.
+- [الانتقال من Storyworth إلى LifeWell](https://lifewell-docs.aoneahsan.com/ar/compare/storyworth): حفظ قصص Storyworth في LifeWell، والفروق والتكلفة. روجعت في 2026-12-20.
+- [الانتقال من Remento إلى LifeWell](https://lifewell-docs.aoneahsan.com/ar/compare/remento): حفظ قصص Remento بجانب الأشخاص في LifeWell، والفروق والتكلفة. روجعت في 2026-12-20.
+- [الانتقال من FamilyAlbum إلى LifeWell](https://lifewell-docs.aoneahsan.com/ar/compare/familyalbum): نقل صور العائلة من FamilyAlbum إلى LifeWell، والفروق والخطط. روجعت في 2026-12-20.
+- [الانتقال من Journey إلى LifeWell](https://lifewell-docs.aoneahsan.com/ar/compare/journey): نقل الذكريات من Journey إلى LifeWell، والفروق والأسعار. روجعت في 2026-12-20.
+- [الانتقال من Tinybeans إلى LifeWell](https://lifewell-docs.aoneahsan.com/ar/compare/tinybeans): كيف تنتقل من Tinybeans إلى LifeWell، وأين يختلفان، وما تكلفة كل منهما. تم التحقق في 2026-12-20.
+- [الانتقال من Monica إلى LifeWell](https://lifewell-docs.aoneahsan.com/ar/compare/monica): نقل سجلات الأشخاص من Monica إلى LifeWell، والفروق والتكلفة. روجعت في 2026-12-20.
+- [الانتقال من Mesh إلى LifeWell](https://lifewell-docs.aoneahsan.com/ar/compare/mesh): اختيار العائلة والأصدقاء من Mesh لسجل LifeWell، والفروق والأسعار. روجعت في 2026-12-20.
+- [الانتقال من Dex إلى LifeWell](https://lifewell-docs.aoneahsan.com/ar/compare/dex): نقل جهات الاتصال الشخصية من Dex إلى LifeWell، والفروق والأسعار. روجعت في 2026-12-20.
+- [الانتقال من Covve إلى LifeWell](https://lifewell-docs.aoneahsan.com/ar/compare/covve): نقل جهات الاتصال الشخصية من Covve إلى LifeWell، والفروق والأسعار. روجعت في 2026-12-20.
+- [الانتقال من Cloze إلى LifeWell](https://lifewell-docs.aoneahsan.com/ar/compare/cloze): نقل معلومات الأشخاص من Cloze إلى LifeWell، والفروق والأسعار. روجعت في 2026-12-20.
+- [الانتقال من Notion إلى LifeWell](https://lifewell-docs.aoneahsan.com/ar/compare/notion): نقل سجل الأشخاص من Notion إلى LifeWell، والفروق والخطط. روجعت في 2026-12-20.
+- [الانتقال من Evernote إلى LifeWell](https://lifewell-docs.aoneahsan.com/ar/compare/evernote): نقل ملاحظاتك من Evernote إلى LifeWell، والفروق والأسعار. روجعت في 2026-12-20.
+- [الانتقال من Todoist إلى LifeWell](https://lifewell-docs.aoneahsan.com/ar/compare/todoist): استخدام Todoist للمهام وLifeWell للأشخاص ومواعيدهم، والفروق والأسعار. روجعت في 2026-12-20.
+- [الانتقال من TickTick إلى LifeWell](https://lifewell-docs.aoneahsan.com/ar/compare/ticktick): استخدام TickTick بجانب LifeWell، والفروق والأسعار. روجعت في 2026-12-20.
+- [الانتقال من Any.do إلى LifeWell](https://lifewell-docs.aoneahsan.com/ar/compare/any-do): كيف تنتقل من Any.do إلى LifeWell، وأين يختلفان، وما تكلفة كل منهما. تم التحقق في 2026-12-20.
+- [الانتقال من Obsidian إلى LifeWell](https://lifewell-docs.aoneahsan.com/ar/compare/obsidian): نقل ما تحتاجه من Obsidian إلى LifeWell، والفروق والأسعار. روجعت في 2026-12-20.
+- [الانتقال من Medisafe إلى LifeWell](https://lifewell-docs.aoneahsan.com/ar/compare/medisafe): كيف تنتقل من Medisafe إلى LifeWell، وأين يختلفان، وما تكلفة كل منهما. تم التحقق في 2026-12-20.
+- [الانتقال من MyTherapy إلى LifeWell](https://lifewell-docs.aoneahsan.com/ar/compare/mytherapy): نقل سجل الأدوية من MyTherapy إلى LifeWell، والفروق والتكلفة. روجعت في 2026-12-20.
+- [الانتقال من CareClinic إلى LifeWell](https://lifewell-docs.aoneahsan.com/ar/compare/careclinic): كيف تنتقل من CareClinic إلى LifeWell، وأين يختلفان، وما تكلفة كل منهما. تم التحقق في 2026-12-20.
+- [الانتقال من Bearable إلى LifeWell](https://lifewell-docs.aoneahsan.com/ar/compare/bearable): نقل تاريخك من Bearable إلى LifeWell، والفروق والأسعار. روجعت في 2026-12-20.
+- [الانتقال من Apple Health إلى LifeWell](https://lifewell-docs.aoneahsan.com/ar/compare/apple-health): كيفية نقل ما تحتاجه من Apple Health إلى LifeWell، وأوجه الاختلاف والتكلفة. روجعت في 2026-12-20.
 - [الانتقال من MyChart إلى LifeWell](https://lifewell-docs.aoneahsan.com/ar/compare/mychart): كيف تنتقل من MyChart إلى LifeWell، وأين يختلفان، وما تكلفة كل منهما. تم التحقق في 2026-11-26.
-- [الانتقال من Withings+ إلى LifeWell](https://lifewell-docs.aoneahsan.com/ar/compare/withings-plus): حفظ قراءاتك يدوياً في LifeWell بعد Withings+، والفروق والتكلفة. روجعت في 2026-11-26.
-- [الانتقال من Evergreen Life إلى LifeWell](https://lifewell-docs.aoneahsan.com/ar/compare/evergreen-life): استخدام LifeWell بجانب سجل Evergreen Life، والفروق والتكلفة. روجعت في 2026-11-26.
-- [الانتقال من Elfie إلى LifeWell](https://lifewell-docs.aoneahsan.com/ar/compare/elfie): نقل قراءاتك من Elfie إلى LifeWell، والفروق والتكلفة. روجعت في 2026-11-26.
-- [الانتقال من One Medical إلى LifeWell](https://lifewell-docs.aoneahsan.com/ar/compare/one-medical): حفظ سجل شخصي لزيارات One Medical في LifeWell، والفروق والتكلفة. روجعت في 2026-11-26.
+- [الانتقال من Withings+ إلى LifeWell](https://lifewell-docs.aoneahsan.com/ar/compare/withings-plus): حفظ قراءاتك يدوياً في LifeWell بعد Withings+، والفروق والتكلفة. روجعت في 2026-12-20.
+- [الانتقال من Evergreen Life إلى LifeWell](https://lifewell-docs.aoneahsan.com/ar/compare/evergreen-life): استخدام LifeWell بجانب سجل Evergreen Life، والفروق والتكلفة. روجعت في 2026-12-20.
+- [الانتقال من Elfie إلى LifeWell](https://lifewell-docs.aoneahsan.com/ar/compare/elfie): نقل قراءاتك من Elfie إلى LifeWell، والفروق والتكلفة. روجعت في 2026-12-20.
+- [الانتقال من One Medical إلى LifeWell](https://lifewell-docs.aoneahsan.com/ar/compare/one-medical): حفظ سجل شخصي لزيارات One Medical في LifeWell، والفروق والتكلفة. روجعت في 2026-12-20.
 
 ## ابدأ
 
@@ -141,7 +141,7 @@
 
 - [منتجات Zaions](https://lifewell-docs.aoneahsan.com/ar/ecosystem): المنتجات الأخرى التي يبنيها Ahsan Mahmood في Zaions، مع طريق واضح لزيارة كل منها.
 - [بناه Ahsan Mahmood](https://lifewell-docs.aoneahsan.com/ar/about-developer): لماذا أنشأ Ahsan Mahmood تطبيق LifeWell، وما المحطات التي أوصلته إلى هنا، وأين تجد عمله مع Zaions.
-- [RentParty حين تحتاج اللعبة إلى توقف](https://lifewell-docs.aoneahsan.com/ar/ecosystem/rentparty): هي اللعبة التي تبدؤها حين يريد الأصدقاء لعبة عقارات يمكن إيقافها في منتصف الجولة واستئنافها لاحقاً.
+- [Rent Party حين تحتاج اللعبة إلى توقف](https://lifewell-docs.aoneahsan.com/ar/ecosystem/rentparty): هي اللعبة التي تبدؤها حين يريد الأصدقاء لعبة عقارات يمكن إيقافها في منتصف الجولة واستئنافها لاحقاً.
 - [Native Update لإصدارات التطبيقات](https://lifewell-docs.aoneahsan.com/ar/ecosystem/native-update): هو ما يلجأ إليه فريق Capacitor حين لا يحتمل الإصلاح انتظار مراجعة المتجر.
 - [Ahsan Mahmood لما تريد بناءه](https://lifewell-docs.aoneahsan.com/ar/ecosystem/aoneahsan-portfolio): هو ما يوصلك إلى شخص: Ahsan Mahmood، ومع كل عمل ينجزه ثلاثون يوماً من إصلاح الأخطاء دون مقابل.
 - [LabFlow لمسار العمل في المختبر](https://lifewell-docs.aoneahsan.com/ar/ecosystem/labflow): هو النظام الذي يعمل عليه مختبر تشخيصي حين يجب أن تنتقل كل عينة من الطلب إلى النتيجة الصادرة في نظام واحد.

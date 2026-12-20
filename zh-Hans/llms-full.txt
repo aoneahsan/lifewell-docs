@@ -12,38 +12,38 @@
 ## 迁移到 LifeWell
 
 - [从其他应用转到 LifeWell](https://lifewell-docs.aoneahsan.com/zh-Hans/compare): 从 32 款家族树、日程管理和健康记录产品转到 LifeWell 的逐步指南，每篇都标明核查日期。
-- [从 FamilySearch 转到 LifeWell](https://lifewell-docs.aoneahsan.com/zh-Hans/compare/familysearch): 了解如何从 FamilySearch 转到 LifeWell、两者的区别和费用。核查日期：2026-11-26。
-- [从 Ancestry 转到 LifeWell](https://lifewell-docs.aoneahsan.com/zh-Hans/compare/ancestry): 了解如何从 Ancestry 转到 LifeWell、两者的区别和费用。核查日期：2026-11-26。
-- [从 MyHeritage 转到 LifeWell](https://lifewell-docs.aoneahsan.com/zh-Hans/compare/myheritage): 了解如何从 MyHeritage 转到 LifeWell、两者的区别和费用。核查日期：2026-11-26。
+- [从 FamilySearch 转到 LifeWell](https://lifewell-docs.aoneahsan.com/zh-Hans/compare/familysearch): 了解如何从 FamilySearch 转到 LifeWell、两者的区别和费用。核查日期：2026-12-20。
+- [从 Ancestry 转到 LifeWell](https://lifewell-docs.aoneahsan.com/zh-Hans/compare/ancestry): 了解如何从 Ancestry 转到 LifeWell、两者的区别和费用。核查日期：2026-12-20。
+- [从 MyHeritage 转到 LifeWell](https://lifewell-docs.aoneahsan.com/zh-Hans/compare/myheritage): 了解如何从 MyHeritage 转到 LifeWell、两者的区别和费用。核查日期：2026-12-20。
 - [从 Findmypast 转到 LifeWell](https://lifewell-docs.aoneahsan.com/zh-Hans/compare/findmypast): 了解如何从 Findmypast 转到 LifeWell、两者的区别和费用。核查日期：2026-11-26。
-- [从 Gramps Web 转到 LifeWell](https://lifewell-docs.aoneahsan.com/zh-Hans/compare/gramps-web): 了解如何从 Gramps Web 转到 LifeWell、两者的区别和费用。核查日期：2026-11-26。
-- [从 Day One 转到 LifeWell](https://lifewell-docs.aoneahsan.com/zh-Hans/compare/day-one): 了解如何从 Day One 转到 LifeWell、两者的区别和费用。核查日期：2026-11-26。
-- [从 Storyworth 转到 LifeWell](https://lifewell-docs.aoneahsan.com/zh-Hans/compare/storyworth): 了解如何从 Storyworth 转到 LifeWell、两者的区别和费用。核查日期：2026-11-26。
-- [从 Remento 转到 LifeWell](https://lifewell-docs.aoneahsan.com/zh-Hans/compare/remento): 了解如何从 Remento 转到 LifeWell、两者的区别和费用。核查日期：2026-11-26。
-- [从 FamilyAlbum 转到 LifeWell](https://lifewell-docs.aoneahsan.com/zh-Hans/compare/familyalbum): 了解如何从 FamilyAlbum 转到 LifeWell、两者的区别和费用。核查日期：2026-11-26。
-- [从 Journey 转到 LifeWell](https://lifewell-docs.aoneahsan.com/zh-Hans/compare/journey): 了解如何从 Journey 转到 LifeWell、两者的区别和费用。核查日期：2026-11-26。
-- [从 Tinybeans 转到 LifeWell](https://lifewell-docs.aoneahsan.com/zh-Hans/compare/tinybeans): 了解如何从 Tinybeans 转到 LifeWell、两者的区别和费用。核查日期：2026-11-26。
-- [从 Monica 转到 LifeWell](https://lifewell-docs.aoneahsan.com/zh-Hans/compare/monica): 了解如何从 Monica 转到 LifeWell、两者的区别和费用。核查日期：2026-11-26。
-- [从 Mesh 转到 LifeWell](https://lifewell-docs.aoneahsan.com/zh-Hans/compare/mesh): 了解如何从 Mesh 转到 LifeWell、两者的区别和费用。核查日期：2026-11-26。
-- [从 Dex 转到 LifeWell](https://lifewell-docs.aoneahsan.com/zh-Hans/compare/dex): 了解如何从 Dex 转到 LifeWell、两者的区别和费用。核查日期：2026-11-26。
-- [从 Covve 转到 LifeWell](https://lifewell-docs.aoneahsan.com/zh-Hans/compare/covve): 了解如何从 Covve 转到 LifeWell、两者的区别和费用。核查日期：2026-11-26。
-- [从 Cloze 转到 LifeWell](https://lifewell-docs.aoneahsan.com/zh-Hans/compare/cloze): 了解如何从 Cloze 转到 LifeWell、两者的区别和费用。核查日期：2026-11-26。
-- [从 Notion 转到 LifeWell](https://lifewell-docs.aoneahsan.com/zh-Hans/compare/notion): 了解如何从 Notion 转到 LifeWell、两者的区别和费用。核查日期：2026-11-26。
-- [从 Evernote 转到 LifeWell](https://lifewell-docs.aoneahsan.com/zh-Hans/compare/evernote): 了解如何从 Evernote 转到 LifeWell、两者的区别和费用。核查日期：2026-11-26。
-- [从 Todoist 转到 LifeWell](https://lifewell-docs.aoneahsan.com/zh-Hans/compare/todoist): 了解如何从 Todoist 转到 LifeWell、两者的区别和费用。核查日期：2026-11-26。
-- [从 TickTick 转到 LifeWell](https://lifewell-docs.aoneahsan.com/zh-Hans/compare/ticktick): 了解如何从 TickTick 转到 LifeWell、两者的区别和费用。核查日期：2026-11-26。
-- [从 Any.do 转到 LifeWell](https://lifewell-docs.aoneahsan.com/zh-Hans/compare/any-do): 了解如何从 Any.do 转到 LifeWell、两者的区别和费用。核查日期：2026-11-26。
-- [从 Obsidian 转到 LifeWell](https://lifewell-docs.aoneahsan.com/zh-Hans/compare/obsidian): 了解如何从 Obsidian 转到 LifeWell、两者的区别和费用。核查日期：2026-11-26。
-- [从 Medisafe 转到 LifeWell](https://lifewell-docs.aoneahsan.com/zh-Hans/compare/medisafe): 了解如何从 Medisafe 转到 LifeWell、两者的区别和费用。核查日期：2026-11-26。
-- [从 MyTherapy 转到 LifeWell](https://lifewell-docs.aoneahsan.com/zh-Hans/compare/mytherapy): 了解如何从 MyTherapy 转到 LifeWell、两者的区别和费用。核查日期：2026-11-26。
-- [从 CareClinic 转到 LifeWell](https://lifewell-docs.aoneahsan.com/zh-Hans/compare/careclinic): 了解如何从 CareClinic 转到 LifeWell、两者的区别和费用。核查日期：2026-11-26。
-- [从 Bearable 转到 LifeWell](https://lifewell-docs.aoneahsan.com/zh-Hans/compare/bearable): 了解如何从 Bearable 转到 LifeWell、两者的区别和费用。核查日期：2026-11-26。
-- [从 Apple Health 转到 LifeWell](https://lifewell-docs.aoneahsan.com/zh-Hans/compare/apple-health): 了解如何从 Apple Health 转到 LifeWell、两者的区别和费用。核查日期：2026-11-26。
+- [从 Gramps Web 转到 LifeWell](https://lifewell-docs.aoneahsan.com/zh-Hans/compare/gramps-web): 了解如何从 Gramps Web 转到 LifeWell、两者的区别和费用。核查日期：2026-12-20。
+- [从 Day One 转到 LifeWell](https://lifewell-docs.aoneahsan.com/zh-Hans/compare/day-one): 了解如何从 Day One 转到 LifeWell、两者的区别和费用。核查日期：2026-12-20。
+- [从 Storyworth 转到 LifeWell](https://lifewell-docs.aoneahsan.com/zh-Hans/compare/storyworth): 了解如何从 Storyworth 转到 LifeWell、两者的区别和费用。核查日期：2026-12-20。
+- [从 Remento 转到 LifeWell](https://lifewell-docs.aoneahsan.com/zh-Hans/compare/remento): 了解如何从 Remento 转到 LifeWell、两者的区别和费用。核查日期：2026-12-20。
+- [从 FamilyAlbum 转到 LifeWell](https://lifewell-docs.aoneahsan.com/zh-Hans/compare/familyalbum): 了解如何从 FamilyAlbum 转到 LifeWell、两者的区别和费用。核查日期：2026-12-20。
+- [从 Journey 转到 LifeWell](https://lifewell-docs.aoneahsan.com/zh-Hans/compare/journey): 了解如何从 Journey 转到 LifeWell、两者的区别和费用。核查日期：2026-12-20。
+- [从 Tinybeans 转到 LifeWell](https://lifewell-docs.aoneahsan.com/zh-Hans/compare/tinybeans): 了解如何从 Tinybeans 转到 LifeWell、两者的区别和费用。核查日期：2026-12-20。
+- [从 Monica 转到 LifeWell](https://lifewell-docs.aoneahsan.com/zh-Hans/compare/monica): 了解如何从 Monica 转到 LifeWell、两者的区别和费用。核查日期：2026-12-20。
+- [从 Mesh 转到 LifeWell](https://lifewell-docs.aoneahsan.com/zh-Hans/compare/mesh): 了解如何从 Mesh 转到 LifeWell、两者的区别和费用。核查日期：2026-12-20。
+- [从 Dex 转到 LifeWell](https://lifewell-docs.aoneahsan.com/zh-Hans/compare/dex): 了解如何从 Dex 转到 LifeWell、两者的区别和费用。核查日期：2026-12-20。
+- [从 Covve 转到 LifeWell](https://lifewell-docs.aoneahsan.com/zh-Hans/compare/covve): 了解如何从 Covve 转到 LifeWell、两者的区别和费用。核查日期：2026-12-20。
+- [从 Cloze 转到 LifeWell](https://lifewell-docs.aoneahsan.com/zh-Hans/compare/cloze): 了解如何从 Cloze 转到 LifeWell、两者的区别和费用。核查日期：2026-12-20。
+- [从 Notion 转到 LifeWell](https://lifewell-docs.aoneahsan.com/zh-Hans/compare/notion): 了解如何从 Notion 转到 LifeWell、两者的区别和费用。核查日期：2026-12-20。
+- [从 Evernote 转到 LifeWell](https://lifewell-docs.aoneahsan.com/zh-Hans/compare/evernote): 了解如何从 Evernote 转到 LifeWell、两者的区别和费用。核查日期：2026-12-20。
+- [从 Todoist 转到 LifeWell](https://lifewell-docs.aoneahsan.com/zh-Hans/compare/todoist): 了解如何从 Todoist 转到 LifeWell、两者的区别和费用。核查日期：2026-12-20。
+- [从 TickTick 转到 LifeWell](https://lifewell-docs.aoneahsan.com/zh-Hans/compare/ticktick): 了解如何从 TickTick 转到 LifeWell、两者的区别和费用。核查日期：2026-12-20。
+- [从 Any.do 转到 LifeWell](https://lifewell-docs.aoneahsan.com/zh-Hans/compare/any-do): 了解如何从 Any.do 转到 LifeWell、两者的区别和费用。核查日期：2026-12-20。
+- [从 Obsidian 转到 LifeWell](https://lifewell-docs.aoneahsan.com/zh-Hans/compare/obsidian): 了解如何从 Obsidian 转到 LifeWell、两者的区别和费用。核查日期：2026-12-20。
+- [从 Medisafe 转到 LifeWell](https://lifewell-docs.aoneahsan.com/zh-Hans/compare/medisafe): 了解如何从 Medisafe 转到 LifeWell、两者的区别和费用。核查日期：2026-12-20。
+- [从 MyTherapy 转到 LifeWell](https://lifewell-docs.aoneahsan.com/zh-Hans/compare/mytherapy): 了解如何从 MyTherapy 转到 LifeWell、两者的区别和费用。核查日期：2026-12-20。
+- [从 CareClinic 转到 LifeWell](https://lifewell-docs.aoneahsan.com/zh-Hans/compare/careclinic): 了解如何从 CareClinic 转到 LifeWell、两者的区别和费用。核查日期：2026-12-20。
+- [从 Bearable 转到 LifeWell](https://lifewell-docs.aoneahsan.com/zh-Hans/compare/bearable): 了解如何从 Bearable 转到 LifeWell、两者的区别和费用。核查日期：2026-12-20。
+- [从 Apple Health 转到 LifeWell](https://lifewell-docs.aoneahsan.com/zh-Hans/compare/apple-health): 了解如何从 Apple Health 转到 LifeWell、两者的区别和费用。核查日期：2026-12-20。
 - [从 MyChart 转到 LifeWell](https://lifewell-docs.aoneahsan.com/zh-Hans/compare/mychart): 了解如何从 MyChart 转到 LifeWell、两者的区别和费用。核查日期：2026-11-26。
-- [从 Withings+ 转到 LifeWell](https://lifewell-docs.aoneahsan.com/zh-Hans/compare/withings-plus): 了解如何从 Withings+ 转到 LifeWell、两者的区别和费用。核查日期：2026-11-26。
-- [从 Evergreen Life 转到 LifeWell](https://lifewell-docs.aoneahsan.com/zh-Hans/compare/evergreen-life): 了解如何从 Evergreen Life 转到 LifeWell、两者的区别和费用。核查日期：2026-11-26。
-- [从 Elfie 转到 LifeWell](https://lifewell-docs.aoneahsan.com/zh-Hans/compare/elfie): 了解如何从 Elfie 转到 LifeWell、两者的区别和费用。核查日期：2026-11-26。
-- [从 One Medical 转到 LifeWell](https://lifewell-docs.aoneahsan.com/zh-Hans/compare/one-medical): 了解如何从 One Medical 转到 LifeWell、两者的区别和费用。核查日期：2026-11-26。
+- [从 Withings+ 转到 LifeWell](https://lifewell-docs.aoneahsan.com/zh-Hans/compare/withings-plus): 了解如何从 Withings+ 转到 LifeWell、两者的区别和费用。核查日期：2026-12-20。
+- [从 Evergreen Life 转到 LifeWell](https://lifewell-docs.aoneahsan.com/zh-Hans/compare/evergreen-life): 了解如何从 Evergreen Life 转到 LifeWell、两者的区别和费用。核查日期：2026-12-20。
+- [从 Elfie 转到 LifeWell](https://lifewell-docs.aoneahsan.com/zh-Hans/compare/elfie): 了解如何从 Elfie 转到 LifeWell、两者的区别和费用。核查日期：2026-12-20。
+- [从 One Medical 转到 LifeWell](https://lifewell-docs.aoneahsan.com/zh-Hans/compare/one-medical): 了解如何从 One Medical 转到 LifeWell、两者的区别和费用。核查日期：2026-12-20。
 
 ## 开始使用
 
@@ -141,7 +141,7 @@
 
 - [Zaions 的产品](https://lifewell-docs.aoneahsan.com/zh-Hans/ecosystem): Ahsan Mahmood 在 Zaions 开发的其他产品，并提供清晰的访问入口。
 - [由 Ahsan Mahmood 创建](https://lifewell-docs.aoneahsan.com/zh-Hans/about-developer): 了解 Ahsan Mahmood 为何创建 LifeWell、项目走到今天的重要节点，以及他在 Zaions 的其他作品。
-- [RentParty：随时暂停，再接着玩](https://lifewell-docs.aoneahsan.com/zh-Hans/ecosystem/rentparty): 朋友们想玩一局能在回合中途暂停、之后再接着玩的房产游戏时,开的就是它。
+- [Rent Party：随时暂停，再接着玩](https://lifewell-docs.aoneahsan.com/zh-Hans/ecosystem/rentparty): 朋友们想玩一局能在回合中途暂停、之后再接着玩的房产游戏时,开的就是它。
 - [Native Update：交付应用更新](https://lifewell-docs.aoneahsan.com/zh-Hans/ecosystem/native-update): 当修复等不及商店审核时,Capacitor 团队用的就是它。
 - [Ahsan Mahmood：为您开发所需](https://lifewell-docs.aoneahsan.com/zh-Hans/ecosystem/aoneahsan-portfolio): 想找一位开发者时，点开的就是它：Ahsan Mahmood 的每个项目都附带三十天免费修复缺陷。
 - [LabFlow：贯穿检验流程](https://lifewell-docs.aoneahsan.com/zh-Hans/ecosystem/labflow): 当每个样本都要在一个系统里从申请走到发布结果时,检验实验室靠的就是它。

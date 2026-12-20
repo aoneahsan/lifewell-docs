@@ -12,38 +12,38 @@
 ## LifeWell پر منتقل ہونا
 
 - [دوسری ایپ سے LifeWell پر منتقل ہونا](https://lifewell-docs.aoneahsan.com/ur/compare): خاندانی شجرے، منصوبہ بندی اور صحت کا ریکارڈ رکھنے والی 32 مصنوعات سے LifeWell پر آنے کے مرحلہ وار رہنما صفحات، ہر ایک کے ساتھ جانچ کی تاریخ۔
-- [FamilySearch سے LifeWell پر آنا](https://lifewell-docs.aoneahsan.com/ur/compare/familysearch): FamilySearch سے LifeWell پر خاندانی شجرہ کیسے لائیں، دونوں میں کیا فرق ہے اور قیمت کیا ہے۔ 2026-11-26 کو جانچا گیا۔
-- [Ancestry سے LifeWell کی طرف](https://lifewell-docs.aoneahsan.com/ur/compare/ancestry): Ancestry سے LifeWell پر آنے کا طریقہ، دونوں میں فرق اور قیمتیں۔ 2026-11-26 کو جانچ کی گئی۔
-- [MyHeritage سے LifeWell پر آنا](https://lifewell-docs.aoneahsan.com/ur/compare/myheritage): MyHeritage سے LifeWell پر خاندانی شجرہ کیسے لائیں، دونوں میں کیا فرق ہے اور قیمت کیا ہے۔ 2026-11-26 کو جانچا گیا۔
+- [FamilySearch سے LifeWell پر آنا](https://lifewell-docs.aoneahsan.com/ur/compare/familysearch): FamilySearch سے LifeWell پر خاندانی شجرہ کیسے لائیں، دونوں میں کیا فرق ہے اور قیمت کیا ہے۔ 2026-12-20 کو جانچا گیا۔
+- [Ancestry سے LifeWell کی طرف](https://lifewell-docs.aoneahsan.com/ur/compare/ancestry): Ancestry سے LifeWell پر آنے کا طریقہ، دونوں میں فرق اور قیمتیں۔ 2026-12-20 کو جانچ کی گئی۔
+- [MyHeritage سے LifeWell پر آنا](https://lifewell-docs.aoneahsan.com/ur/compare/myheritage): MyHeritage سے LifeWell پر خاندانی شجرہ کیسے لائیں، دونوں میں کیا فرق ہے اور قیمت کیا ہے۔ 2026-12-20 کو جانچا گیا۔
 - [Findmypast سے LifeWell پر آنا](https://lifewell-docs.aoneahsan.com/ur/compare/findmypast): Findmypast سے LifeWell پر شجرہ کیسے لائیں، دونوں میں کیا فرق ہے اور قیمت کیا ہے۔ 2026-11-26 کو جانچا گیا۔
-- [Gramps Web سے LifeWell پر آنا](https://lifewell-docs.aoneahsan.com/ur/compare/gramps-web): Gramps Web سے LifeWell پر ریکارڈ کیسے لائیں، دونوں میں کیا فرق ہے اور قیمت کیا ہے۔ 2026-11-26 کو جانچا گیا۔
-- [Day One سے LifeWell کی طرف](https://lifewell-docs.aoneahsan.com/ur/compare/day-one): Day One سے LifeWell پر آنے کا طریقہ، فرق اور قیمتیں۔ 2026-11-26 کو جانچ کی گئی۔
-- [Storyworth سے LifeWell پر آنا](https://lifewell-docs.aoneahsan.com/ur/compare/storyworth): Storyworth سے LifeWell پر خاندانی کہانیاں کیسے لائیں، دونوں میں کیا فرق ہے اور قیمت کیا ہے۔ 2026-11-26 کو جانچا گیا۔
-- [Remento سے LifeWell پر آنا](https://lifewell-docs.aoneahsan.com/ur/compare/remento): Remento سے LifeWell پر یادیں کیسے لائیں، دونوں میں کیا فرق ہے اور قیمت کیا ہے۔ 2026-11-26 کو جانچا گیا۔
-- [FamilyAlbum سے LifeWell پر آنا](https://lifewell-docs.aoneahsan.com/ur/compare/familyalbum): FamilyAlbum سے LifeWell پر تصویریں کیسے لائیں، دونوں میں کیا فرق ہے اور قیمت کیا ہے۔ 2026-11-26 کو جانچا گیا۔
-- [Journey سے LifeWell پر آنا](https://lifewell-docs.aoneahsan.com/ur/compare/journey): Journey سے LifeWell پر اندراجات کیسے لائیں، دونوں میں کیا فرق ہے اور قیمت کیا ہے۔ 2026-11-26 کو جانچا گیا۔
-- [Tinybeans سے LifeWell پر آنا](https://lifewell-docs.aoneahsan.com/ur/compare/tinybeans): Tinybeans سے LifeWell پر ریکارڈ کیسے لائیں، دونوں میں کیا فرق ہے اور قیمت کیا ہے۔ 2026-11-26 کو جانچا گیا۔
-- [Monica سے LifeWell کی طرف](https://lifewell-docs.aoneahsan.com/ur/compare/monica): Monica سے LifeWell پر آنے کا طریقہ، فرق اور قیمتیں۔ 2026-11-26 کو جانچ کی گئی۔
-- [Mesh سے LifeWell کی طرف](https://lifewell-docs.aoneahsan.com/ur/compare/mesh): Mesh سے LifeWell پر آنے کا طریقہ، فرق اور قیمتیں۔ 2026-11-26 کو جانچ کی گئی۔
-- [Dex سے LifeWell کی طرف](https://lifewell-docs.aoneahsan.com/ur/compare/dex): Dex سے LifeWell پر آنے کا طریقہ، فرق اور قیمتیں۔ 2026-11-26 کو جانچ کی گئی۔
-- [Covve سے LifeWell کی طرف](https://lifewell-docs.aoneahsan.com/ur/compare/covve): Covve سے LifeWell پر آنے کا طریقہ، فرق اور قیمتیں۔ 2026-11-26 کو جانچ کی گئی۔
-- [Cloze سے LifeWell کی طرف](https://lifewell-docs.aoneahsan.com/ur/compare/cloze): Cloze سے LifeWell پر آنے کا طریقہ، فرق اور قیمتیں۔ 2026-11-26 کو جانچ کی گئی۔
-- [Notion سے LifeWell کی طرف](https://lifewell-docs.aoneahsan.com/ur/compare/notion): Notion سے LifeWell پر آنے کا طریقہ، فرق اور قیمتیں۔ 2026-11-26 کو جانچ کی گئی۔
-- [Evernote سے LifeWell کی طرف](https://lifewell-docs.aoneahsan.com/ur/compare/evernote): Evernote سے LifeWell پر آنے کا طریقہ، فرق اور قیمتیں۔ 2026-11-26 کو جانچ کی گئی۔
-- [Todoist سے LifeWell پر آنا](https://lifewell-docs.aoneahsan.com/ur/compare/todoist): Todoist سے LifeWell پر کیسے آئیں، دونوں میں کیا فرق ہے اور قیمت کیا ہے۔ 2026-11-26 کو جانچا گیا۔
-- [TickTick سے LifeWell کی طرف](https://lifewell-docs.aoneahsan.com/ur/compare/ticktick): TickTick سے LifeWell پر آنے کا طریقہ، فرق اور قیمتیں۔ 2026-11-26 کو جانچ کی گئی۔
-- [Any.do سے LifeWell کی طرف](https://lifewell-docs.aoneahsan.com/ur/compare/any-do): Any.do سے LifeWell پر آنے کا طریقہ، دونوں میں فرق اور قیمتیں۔ 2026-11-26 کو جانچ کی گئی۔
-- [Obsidian سے LifeWell کی طرف](https://lifewell-docs.aoneahsan.com/ur/compare/obsidian): Obsidian سے LifeWell پر آنے کا طریقہ، فرق اور قیمتیں۔ 2026-11-26 کو جانچ کی گئی۔
-- [Medisafe سے LifeWell پر آنا](https://lifewell-docs.aoneahsan.com/ur/compare/medisafe): Medisafe سے LifeWell پر دواؤں کی فہرست کیسے لائیں، دونوں میں کیا فرق ہے اور قیمت کیا ہے۔ 2026-11-26 کو جانچا گیا۔
-- [MyTherapy سے LifeWell کی طرف](https://lifewell-docs.aoneahsan.com/ur/compare/mytherapy): MyTherapy سے LifeWell پر آنے کا طریقہ، فرق اور قیمت۔ 2026-11-26 کو جانچ کی گئی۔
-- [CareClinic سے LifeWell کی طرف](https://lifewell-docs.aoneahsan.com/ur/compare/careclinic): CareClinic سے LifeWell پر آنے کا طریقہ، فرق اور قیمت۔ 2026-11-26 کو جانچ کی گئی۔
-- [Bearable سے LifeWell پر آنا](https://lifewell-docs.aoneahsan.com/ur/compare/bearable): Bearable سے LifeWell پر ریکارڈ کیسے لائیں، دونوں میں کیا فرق ہے اور قیمت کیا ہے۔ 2026-11-26 کو جانچا گیا۔
-- [Apple Health سے LifeWell کی طرف](https://lifewell-docs.aoneahsan.com/ur/compare/apple-health): Apple Health سے LifeWell پر آنے کا طریقہ، دونوں میں فرق اور قیمتیں۔ 2026-11-26 کو جانچ کی گئی۔
+- [Gramps Web سے LifeWell پر آنا](https://lifewell-docs.aoneahsan.com/ur/compare/gramps-web): Gramps Web سے LifeWell پر ریکارڈ کیسے لائیں، دونوں میں کیا فرق ہے اور قیمت کیا ہے۔ 2026-12-20 کو جانچا گیا۔
+- [Day One سے LifeWell کی طرف](https://lifewell-docs.aoneahsan.com/ur/compare/day-one): Day One سے LifeWell پر آنے کا طریقہ، فرق اور قیمتیں۔ 2026-12-20 کو جانچ کی گئی۔
+- [Storyworth سے LifeWell پر آنا](https://lifewell-docs.aoneahsan.com/ur/compare/storyworth): Storyworth سے LifeWell پر خاندانی کہانیاں کیسے لائیں، دونوں میں کیا فرق ہے اور قیمت کیا ہے۔ 2026-12-20 کو جانچا گیا۔
+- [Remento سے LifeWell پر آنا](https://lifewell-docs.aoneahsan.com/ur/compare/remento): Remento سے LifeWell پر یادیں کیسے لائیں، دونوں میں کیا فرق ہے اور قیمت کیا ہے۔ 2026-12-20 کو جانچا گیا۔
+- [FamilyAlbum سے LifeWell پر آنا](https://lifewell-docs.aoneahsan.com/ur/compare/familyalbum): FamilyAlbum سے LifeWell پر تصویریں کیسے لائیں، دونوں میں کیا فرق ہے اور قیمت کیا ہے۔ 2026-12-20 کو جانچا گیا۔
+- [Journey سے LifeWell پر آنا](https://lifewell-docs.aoneahsan.com/ur/compare/journey): Journey سے LifeWell پر اندراجات کیسے لائیں، دونوں میں کیا فرق ہے اور قیمت کیا ہے۔ 2026-12-20 کو جانچا گیا۔
+- [Tinybeans سے LifeWell پر آنا](https://lifewell-docs.aoneahsan.com/ur/compare/tinybeans): Tinybeans سے LifeWell پر ریکارڈ کیسے لائیں، دونوں میں کیا فرق ہے اور قیمت کیا ہے۔ 2026-12-20 کو جانچا گیا۔
+- [Monica سے LifeWell کی طرف](https://lifewell-docs.aoneahsan.com/ur/compare/monica): Monica سے LifeWell پر آنے کا طریقہ، فرق اور قیمتیں۔ 2026-12-20 کو جانچ کی گئی۔
+- [Mesh سے LifeWell کی طرف](https://lifewell-docs.aoneahsan.com/ur/compare/mesh): Mesh سے LifeWell پر آنے کا طریقہ، فرق اور قیمتیں۔ 2026-12-20 کو جانچ کی گئی۔
+- [Dex سے LifeWell کی طرف](https://lifewell-docs.aoneahsan.com/ur/compare/dex): Dex سے LifeWell پر آنے کا طریقہ، فرق اور قیمتیں۔ 2026-12-20 کو جانچ کی گئی۔
+- [Covve سے LifeWell کی طرف](https://lifewell-docs.aoneahsan.com/ur/compare/covve): Covve سے LifeWell پر آنے کا طریقہ، فرق اور قیمتیں۔ 2026-12-20 کو جانچ کی گئی۔
+- [Cloze سے LifeWell کی طرف](https://lifewell-docs.aoneahsan.com/ur/compare/cloze): Cloze سے LifeWell پر آنے کا طریقہ، فرق اور قیمتیں۔ 2026-12-20 کو جانچ کی گئی۔
+- [Notion سے LifeWell کی طرف](https://lifewell-docs.aoneahsan.com/ur/compare/notion): Notion سے LifeWell پر آنے کا طریقہ، فرق اور قیمتیں۔ 2026-12-20 کو جانچ کی گئی۔
+- [Evernote سے LifeWell کی طرف](https://lifewell-docs.aoneahsan.com/ur/compare/evernote): Evernote سے LifeWell پر آنے کا طریقہ، فرق اور قیمتیں۔ 2026-12-20 کو جانچ کی گئی۔
+- [Todoist سے LifeWell پر آنا](https://lifewell-docs.aoneahsan.com/ur/compare/todoist): Todoist سے LifeWell پر کیسے آئیں، دونوں میں کیا فرق ہے اور قیمت کیا ہے۔ 2026-12-20 کو جانچا گیا۔
+- [TickTick سے LifeWell کی طرف](https://lifewell-docs.aoneahsan.com/ur/compare/ticktick): TickTick سے LifeWell پر آنے کا طریقہ، فرق اور قیمتیں۔ 2026-12-20 کو جانچ کی گئی۔
+- [Any.do سے LifeWell کی طرف](https://lifewell-docs.aoneahsan.com/ur/compare/any-do): Any.do سے LifeWell پر آنے کا طریقہ، دونوں میں فرق اور قیمتیں۔ 2026-12-20 کو جانچ کی گئی۔
+- [Obsidian سے LifeWell کی طرف](https://lifewell-docs.aoneahsan.com/ur/compare/obsidian): Obsidian سے LifeWell پر آنے کا طریقہ، فرق اور قیمتیں۔ 2026-12-20 کو جانچ کی گئی۔
+- [Medisafe سے LifeWell پر آنا](https://lifewell-docs.aoneahsan.com/ur/compare/medisafe): Medisafe سے LifeWell پر دواؤں کی فہرست کیسے لائیں، دونوں میں کیا فرق ہے اور قیمت کیا ہے۔ 2026-12-20 کو جانچا گیا۔
+- [MyTherapy سے LifeWell کی طرف](https://lifewell-docs.aoneahsan.com/ur/compare/mytherapy): MyTherapy سے LifeWell پر آنے کا طریقہ، فرق اور قیمت۔ 2026-12-20 کو جانچ کی گئی۔
+- [CareClinic سے LifeWell کی طرف](https://lifewell-docs.aoneahsan.com/ur/compare/careclinic): CareClinic سے LifeWell پر آنے کا طریقہ، فرق اور قیمت۔ 2026-12-20 کو جانچ کی گئی۔
+- [Bearable سے LifeWell پر آنا](https://lifewell-docs.aoneahsan.com/ur/compare/bearable): Bearable سے LifeWell پر ریکارڈ کیسے لائیں، دونوں میں کیا فرق ہے اور قیمت کیا ہے۔ 2026-12-20 کو جانچا گیا۔
+- [Apple Health سے LifeWell کی طرف](https://lifewell-docs.aoneahsan.com/ur/compare/apple-health): Apple Health سے LifeWell پر آنے کا طریقہ، دونوں میں فرق اور قیمتیں۔ 2026-12-20 کو جانچ کی گئی۔
 - [MyChart سے LifeWell پر آنا](https://lifewell-docs.aoneahsan.com/ur/compare/mychart): MyChart سے LifeWell پر ریکارڈ کیسے لائیں، دونوں میں کیا فرق ہے اور قیمت کیا ہے۔ 2026-11-26 کو جانچا گیا۔
-- [Withings+ سے LifeWell کی طرف](https://lifewell-docs.aoneahsan.com/ur/compare/withings-plus): Withings+ سے LifeWell پر آنے کا طریقہ، فرق اور قیمتیں۔ 2026-11-26 کو جانچ کی گئی۔
-- [Evergreen Life سے LifeWell کی طرف](https://lifewell-docs.aoneahsan.com/ur/compare/evergreen-life): Evergreen Life سے LifeWell پر آنے کا طریقہ، فرق اور قیمت۔ 2026-11-26 کو جانچ کی گئی۔
-- [Elfie سے LifeWell پر آنا](https://lifewell-docs.aoneahsan.com/ur/compare/elfie): Elfie سے LifeWell پر ریڈنگز کیسے لائیں، دونوں میں کیا فرق ہے اور قیمت کیا ہے۔ 2026-11-26 کو جانچا گیا۔
-- [One Medical سے LifeWell پر آنا](https://lifewell-docs.aoneahsan.com/ur/compare/one-medical): One Medical کے ساتھ LifeWell میں اپنا ریکارڈ کیسے رکھیں، دونوں میں کیا فرق ہے اور قیمت کیا ہے۔ 2026-11-26 کو جانچا گیا۔
+- [Withings+ سے LifeWell کی طرف](https://lifewell-docs.aoneahsan.com/ur/compare/withings-plus): Withings+ سے LifeWell پر آنے کا طریقہ، فرق اور قیمتیں۔ 2026-12-20 کو جانچ کی گئی۔
+- [Evergreen Life سے LifeWell کی طرف](https://lifewell-docs.aoneahsan.com/ur/compare/evergreen-life): Evergreen Life سے LifeWell پر آنے کا طریقہ، فرق اور قیمت۔ 2026-12-20 کو جانچ کی گئی۔
+- [Elfie سے LifeWell پر آنا](https://lifewell-docs.aoneahsan.com/ur/compare/elfie): Elfie سے LifeWell پر ریڈنگز کیسے لائیں، دونوں میں کیا فرق ہے اور قیمت کیا ہے۔ 2026-12-20 کو جانچا گیا۔
+- [One Medical سے LifeWell پر آنا](https://lifewell-docs.aoneahsan.com/ur/compare/one-medical): One Medical کے ساتھ LifeWell میں اپنا ریکارڈ کیسے رکھیں، دونوں میں کیا فرق ہے اور قیمت کیا ہے۔ 2026-12-20 کو جانچا گیا۔
 
 ## شروع کریں
 
@@ -141,7 +141,7 @@
 
 - [Zaions کی مصنوعات](https://lifewell-docs.aoneahsan.com/ur/ecosystem): Ahsan Mahmood کی Zaions میں بنائی ہوئی دوسری مصنوعات اور ہر ایک تک پہنچنے کا واضح راستہ۔
 - [Ahsan Mahmood کی تخلیق](https://lifewell-docs.aoneahsan.com/ur/about-developer): Ahsan Mahmood نے LifeWell کیوں بنایا، یہ یہاں تک کیسے پہنچا، اور Zaions کے ساتھ ان کا کام کہاں دیکھا جا سکتا ہے۔
-- [کھیل میں وقفہ آئے تو RentParty](https://lifewell-docs.aoneahsan.com/ur/ecosystem/rentparty): یہ وہ ہے جسے تب شروع کریں جب دوست ایسا جائیداد کا کھیل چاہیں جو راؤنڈ کے بیچ رک سکے اور بعد میں پھر چلے۔
+- [کھیل میں وقفہ آئے تو Rent Party](https://lifewell-docs.aoneahsan.com/ur/ecosystem/rentparty): یہ وہ ہے جسے تب شروع کریں جب دوست ایسا جائیداد کا کھیل چاہیں جو راؤنڈ کے بیچ رک سکے اور بعد میں پھر چلے۔
 - [ایپ کی ریلیز کے لیے Native Update](https://lifewell-docs.aoneahsan.com/ur/ecosystem/native-update): یہ وہ ہے جسے Capacitor ٹیم تب اٹھاتی ہے جب کوئی درستی اسٹور ریویو کا انتظار نہیں کر سکتی۔
 - [جو آپ بنوانا چاہیں، اس کے لیے Ahsan Mahmood](https://lifewell-docs.aoneahsan.com/ur/ecosystem/aoneahsan-portfolio): یہ وہ ہے جو آپ کو ایک شخص تک لے جاتا ہے: Ahsan Mahmood، جن کے ہر کام کے ساتھ تیس دن تک بغیر معاوضہ بگ ٹھیک کیے جاتے ہیں۔
 - [لیب کے کام کے لیے LabFlow](https://lifewell-docs.aoneahsan.com/ur/ecosystem/labflow): یہ وہ ہے جس پر ایک تشخیصی لیب چلتی ہے جب ہر نمونے کو آرڈر سے جاری شدہ نتیجے تک ایک ہی نظام میں جانا ہو۔
