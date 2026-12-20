@@ -1,10 +1,10 @@
 ---
 sidebar_position: 24
 title: Medisafe سے LifeWell پر آنا
-description: "Medisafe سے LifeWell پر دواؤں کی فہرست کیسے لائیں، دونوں میں کیا فرق ہے اور قیمت کیا ہے۔ 2026-11-26 کو جانچا گیا۔"
+description: "Medisafe سے LifeWell پر دواؤں کی فہرست کیسے لائیں، دونوں میں کیا فرق ہے اور قیمت کیا ہے۔ 2026-12-20 کو جانچا گیا۔"
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: LifeWell ٹیم
 ---
 
@@ -14,7 +14,7 @@ Medisafe وقت پر دوا لینے اور دیکھ بھال کرنے والے 
 
 LifeWell میں دوائیں ایک وسیع ریکارڈ کا حصہ ہیں، جس میں آپ کی زندگی کے لوگ، یادیں اور ملاقاتیں بھی ہیں۔ اس کی قیمتیں شائع ہیں۔
 
-آخری جانچ 2026-11-26 کو ہوئی۔ ایک صفحے پر دونوں: [LifeWell اور Medisafe](https://lifewell.aoneahsan.com/compare/medisafe)۔
+آخری جانچ 2026-12-20 کو ہوئی۔ ایک صفحے پر دونوں: [LifeWell اور Medisafe](https://lifewell.aoneahsan.com/compare/medisafe)۔
 
 ## دواؤں کی فہرست منتقل کرنا {/* #moving-a-medicine-list */}
 

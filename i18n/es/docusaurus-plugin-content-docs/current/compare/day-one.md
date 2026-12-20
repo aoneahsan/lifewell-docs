@@ -1,10 +1,10 @@
 ---
 sidebar_position: 7
 title: Pasar de Day One a LifeWell
-description: "Cómo pasar de Day One a LifeWell, sus diferencias y precios. Comprobado el 26 de noviembre de 2026."
+description: "Cómo pasar de Day One a LifeWell, sus diferencias y precios. Comprobado el 20 de diciembre de 2026."
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: El equipo de LifeWell
 ---
 
@@ -14,7 +14,7 @@ Day One es un diario cotidiano con cifrado de extremo a extremo, sugerencias par
 
 LifeWell organiza cada recuerdo bajo las personas con quienes se relaciona. Su plan gratuito permite más de una foto.
 
-Comprobado el 26 de noviembre de 2026. Comparación directa: [LifeWell y Day One](https://lifewell.aoneahsan.com/compare/day-one).
+Comprobado el 20 de diciembre de 2026. Comparación directa: [LifeWell y Day One](https://lifewell.aoneahsan.com/compare/day-one).
 
 ## Convertir entradas del diario en recuerdos \{#turning-journal-entries-into-memories}
 

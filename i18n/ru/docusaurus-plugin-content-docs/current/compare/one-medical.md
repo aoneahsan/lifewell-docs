@@ -1,10 +1,10 @@
 ---
 sidebar_position: 33
 title: Переход с One Medical на LifeWell
-description: "Как перейти с One Medical на LifeWell, чем они различаются и сколько стоят. Проверено 26 ноября 2026 г."
+description: "Как перейти с One Medical на LifeWell, чем они различаются и сколько стоят. Проверено 20 декабря 2026 г."
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: Команда LifeWell
 ---
 
@@ -14,7 +14,7 @@ One Medical — сама медицинская клиника: платное �
 
 LifeWell не оказывает медицинскую помощь. Это ваш собственный журнал встреч и здоровья из разных клиник, доступный бесплатно и хранящийся рядом со сведениями о людях вашей жизни.
 
-Последняя проверка: 26 ноября 2026 г. Сравнение с источниками: [LifeWell и One Medical](https://lifewell.aoneahsan.com/compare/one-medical).
+Последняя проверка: 20 декабря 2026 г. Сравнение с источниками: [LifeWell и One Medical](https://lifewell.aoneahsan.com/compare/one-medical).
 
 ## Свои записи о визитах в One Medical
 
@@ -39,7 +39,7 @@ LifeWell не оказывает медицинскую помощь. Это в�
 
 | План | Цена | Источник |
 |---|---|---|
-| Personal Membership | $199 в год; действует до отмены, медицинская помощь оплачивается по страховке отдельно | <a href="https://www.onemedical.com/membership/" target="_blank" rel="noopener noreferrer nofollow">страница подписки</a> |
+| Membership | $99 в год с Amazon Prime или $27 за 3 месяца; приёмы в клинике и по видео оплачиваются отдельно, вами или вашей страховкой | <a href="https://www.onemedical.com/membership/" target="_blank" rel="noopener noreferrer nofollow">страница подписки</a> |
 
 LifeWell бесплатен на плане Free; Pro и Family описаны на [странице планов](https://lifewell.aoneahsan.com/plans).
 

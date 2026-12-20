@@ -1,10 +1,10 @@
 ---
 sidebar_position: 23
 title: Obsidian سے LifeWell کی طرف
-description: "Obsidian سے LifeWell پر آنے کا طریقہ، فرق اور قیمتیں۔ 2026-11-26 کو جانچ کی گئی۔"
+description: "Obsidian سے LifeWell پر آنے کا طریقہ، فرق اور قیمتیں۔ 2026-12-20 کو جانچ کی گئی۔"
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: LifeWell کی ٹیم
 ---
 
@@ -14,7 +14,7 @@ Obsidian نوٹس کو آپ کے اپنے آلے پر سادہ فائلوں کی
 
 LifeWell پہلے سے بنی ہوئی ترتیب دیتا ہے، جسے آپ کو خود ڈیزائن نہیں کرنا پڑتا۔ لوگ، شجرہ، یادداشتیں، صحت اور ملاقاتیں پہلے ہی ایک دوسرے سے جڑی ہوتی ہیں۔
 
-آخری جانچ 2026-11-26 کو ہوئی۔ موازنہ [LifeWell اور Obsidian](https://lifewell.aoneahsan.com/compare/obsidian) پر ہے۔
+آخری جانچ 2026-12-20 کو ہوئی۔ موازنہ [LifeWell اور Obsidian](https://lifewell.aoneahsan.com/compare/obsidian) پر ہے۔
 
 ## فائلوں کے مجموعے سے ریکارڈ تک
 

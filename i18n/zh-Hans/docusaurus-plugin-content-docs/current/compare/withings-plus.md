@@ -1,10 +1,10 @@
 ---
 sidebar_position: 30
 title: 从 Withings+ 转到 LifeWell
-description: "了解如何从 Withings+ 转到 LifeWell、两者的区别和费用。核查日期：2026-11-26。"
+description: "了解如何从 Withings+ 转到 LifeWell、两者的区别和费用。核查日期：2026-12-20。"
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: LifeWell 团队
 ---
 
@@ -14,7 +14,7 @@ Withings+ 配合 Withings 的体重秤和手表使用，把测量结果变成每
 
 LifeWell 适合没有这些硬件、亲手记录数据的人，把健康内容放在生活中的人和回忆旁边。
 
-最后核查：2026-11-26。对比见 [LifeWell 与 Withings+](https://lifewell.aoneahsan.com/compare/withings-plus)。
+最后核查：2026-12-20。对比见 [LifeWell 与 Withings+](https://lifewell.aoneahsan.com/compare/withings-plus)。
 
 ## 不再使用设备时
 

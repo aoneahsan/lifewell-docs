@@ -1,10 +1,10 @@
 ---
 sidebar_position: 6
 title: Gramps WebからLifeWellへ移る
-description: "Gramps WebからLifeWellへ移る方法、両者の違いと費用。2026-11-26確認。"
+description: "Gramps WebからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。"
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: The LifeWell team
 ---
 
@@ -14,7 +14,7 @@ Gramps Webは自分のサーバーで運用する、無料のオープンソー�
 
 LifeWellはサーバーの管理をしたくない人向けです。ホストされたサービスとAndroidアプリがあり、同じ人物に思い出、予定、健康記録を結び付けます。
 
-最終確認日：2026-11-26。出典付きの比較は[LifeWellとGramps Web](https://lifewell.aoneahsan.com/compare/gramps-web)をご覧ください。
+最終確認日：2026-12-20。出典付きの比較は[LifeWellとGramps Web](https://lifewell.aoneahsan.com/compare/gramps-web)をご覧ください。
 
 ## 管理していたサーバーから移る
 

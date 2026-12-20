@@ -1,10 +1,10 @@
 ---
 sidebar_position: 19
 title: Migrar do Evernote para o LifeWell
-description: "Como migrar do Evernote para o LifeWell, as diferenças e os preços de cada um. Conferido em 26/11/2026."
+description: "Como migrar do Evernote para o LifeWell, as diferenças e os preços de cada um. Conferido em 20/12/2026."
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: Equipe LifeWell
 ---
 
@@ -14,7 +14,7 @@ O Evernote serve quando as notas são a atividade principal: cadernos, recortes 
 
 No LifeWell, as notas são parte dos registros sobre pessoas. Memórias, saúde e compromissos ficam junto delas.
 
-Última conferência: 26/11/2026. Veja [LifeWell e Evernote lado a lado](https://lifewell.aoneahsan.com/compare/evernote).
+Última conferência: 20/12/2026. Veja [LifeWell e Evernote lado a lado](https://lifewell.aoneahsan.com/compare/evernote).
 
 ## Dos cadernos para as pessoas
 

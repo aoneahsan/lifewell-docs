@@ -1,10 +1,10 @@
 ---
 sidebar_position: 26
 title: Passer de CareClinic à LifeWell
-description: "Comment passer de CareClinic à LifeWell, ce qui les distingue et ce qu'ils coûtent. Vérifié le 26 novembre 2026."
+description: "Comment passer de CareClinic à LifeWell, ce qui les distingue et ce qu'ils coûtent. Vérifié le 20 décembre 2026."
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: L’équipe LifeWell
 ---
 
@@ -14,7 +14,7 @@ CareClinic sert à suivre une maladie chronique : symptômes, médicaments, an
 
 LifeWell garde un dossier plus simple des médicaments, des résultats et des rendez-vous dans sa formule gratuite, à côté des personnes de votre vie.
 
-Dernière vérification le 26 novembre 2026. Le tableau côte à côte se trouve dans [LifeWell et CareClinic](https://lifewell.aoneahsan.com/compare/careclinic).
+Dernière vérification le 20 décembre 2026. Le tableau côte à côte se trouve dans [LifeWell et CareClinic](https://lifewell.aoneahsan.com/compare/careclinic).
 
 ## Reprendre des informations conservées dans CareClinic \{#moving-records-out-of-careclinic}
 

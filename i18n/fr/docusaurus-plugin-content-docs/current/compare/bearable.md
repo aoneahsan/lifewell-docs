@@ -1,10 +1,10 @@
 ---
 sidebar_position: 27
 title: Passer de Bearable à LifeWell
-description: "Comment passer de Bearable à LifeWell, ce qui les distingue et ce qu'ils coûtent. Vérifié le 26 novembre 2026."
+description: "Comment passer de Bearable à LifeWell, ce qui les distingue et ce qu'ils coûtent. Vérifié le 20 décembre 2026."
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: L’équipe LifeWell
 ---
 
@@ -14,7 +14,7 @@ Bearable montre comment les symptômes, l’humeur, le sommeil et les médicamen
 
 LifeWell conserve le dossier de santé à côté du reste de la vie : les personnes, les souvenirs et les rendez-vous.
 
-Dernière vérification le 26 novembre 2026. Les deux produits sur une page : [LifeWell et Bearable](https://lifewell.aoneahsan.com/compare/bearable).
+Dernière vérification le 20 décembre 2026. Les deux produits sur une page : [LifeWell et Bearable](https://lifewell.aoneahsan.com/compare/bearable).
 
 ## Quitter Bearable sans perdre votre historique \{#leaving-bearable-with-your-history}
 

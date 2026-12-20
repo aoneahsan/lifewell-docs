@@ -1,10 +1,10 @@
 ---
 sidebar_position: 12
 title: Passer de Tinybeans à LifeWell
-description: "Comment passer de Tinybeans à LifeWell, ce qui les distingue et ce qu'ils coûtent. Vérifié le 26 novembre 2026."
+description: "Comment passer de Tinybeans à LifeWell, ce qui les distingue et ce qu'ils coûtent. Vérifié le 20 décembre 2026."
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: L’équipe LifeWell
 ---
 
@@ -14,7 +14,7 @@ Tinybeans est un journal photo privé des journées d’un enfant. Les grands-pa
 
 LifeWell est fait pour accompagner la famille au-delà de l’enfance. Les mêmes personnes peuvent y avoir leur arbre, leurs souvenirs et leurs informations de santé. Les conditions de la formule gratuite y sont détaillées.
 
-Dernière vérification le 26 novembre 2026. Le tableau comparatif se trouve dans l’application : [LifeWell et Tinybeans](https://lifewell.aoneahsan.com/compare/tinybeans).
+Dernière vérification le 20 décembre 2026. Le tableau comparatif se trouve dans l’application : [LifeWell et Tinybeans](https://lifewell.aoneahsan.com/compare/tinybeans).
 
 ## Quand les photos du bébé rejoignent le dossier familial \{#when-the-baby-photos-become-a-family-record}
 

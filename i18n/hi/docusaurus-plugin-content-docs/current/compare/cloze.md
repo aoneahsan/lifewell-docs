@@ -1,10 +1,10 @@
 ---
 sidebar_position: 17
 title: Cloze से LifeWell पर आना
-description: "Cloze से LifeWell पर कैसे आएँ, दोनों में क्या अंतर है और उनकी कीमत क्या है। जाँच की तारीख: 2026-11-26।"
+description: "Cloze से LifeWell पर कैसे आएँ, दोनों में क्या अंतर है और उनकी कीमत क्या है। जाँच की तारीख: 2026-12-20।"
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: LifeWell टीम
 ---
 
@@ -14,7 +14,7 @@ Cloze आपके ईमेल और कैलेंडर को पढ़क
 
 LifeWell में आप रिकॉर्ड खुद लिखते हैं। यह मुफ़्त है, और परिवार की यादें तथा स्वास्थ्य रिकॉर्ड उन्हीं लोगों से जुड़े रहते हैं।
 
-पिछली जाँच 2026-11-26 को हुई थी। स्रोतों सहित दोनों की तुलना देखें: [LifeWell और Cloze](https://lifewell.aoneahsan.com/compare/cloze)।
+पिछली जाँच 2026-12-20 को हुई थी। स्रोतों सहित दोनों की तुलना देखें: [LifeWell और Cloze](https://lifewell.aoneahsan.com/compare/cloze)।
 
 ## Cloze के बाद अपना रिकॉर्ड खुद लिखना
 

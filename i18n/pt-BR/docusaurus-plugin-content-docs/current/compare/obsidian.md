@@ -1,10 +1,10 @@
 ---
 sidebar_position: 23
 title: Migrar do Obsidian para o LifeWell
-description: "Como migrar do Obsidian para o LifeWell, as diferenças e os preços de cada um. Conferido em 26/11/2026."
+description: "Como migrar do Obsidian para o LifeWell, as diferenças e os preços de cada um. Conferido em 20/12/2026."
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: Equipe LifeWell
 ---
 
@@ -14,7 +14,7 @@ O Obsidian guarda notas como arquivos simples no seu dispositivo, gratuitamente 
 
 O LifeWell oferece uma estrutura que você não precisa criar. Pessoas, árvore, memórias, saúde e compromissos já vêm ligados entre si.
 
-Última conferência: 26/11/2026. Veja [LifeWell e Obsidian](https://lifewell.aoneahsan.com/compare/obsidian).
+Última conferência: 20/12/2026. Veja [LifeWell e Obsidian](https://lifewell.aoneahsan.com/compare/obsidian).
 
 ## De um conjunto de notas para registros
 

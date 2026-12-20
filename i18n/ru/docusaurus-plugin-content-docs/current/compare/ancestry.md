@@ -1,10 +1,10 @@
 ---
 sidebar_position: 3
 title: Переход с Ancestry на LifeWell
-description: "Как перейти с Ancestry на LifeWell, чем они различаются и сколько стоят. Проверено 26 ноября 2026 г."
+description: "Как перейти с Ancestry на LifeWell, чем они различаются и сколько стоят. Проверено 20 декабря 2026 г."
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: Команда LifeWell
 ---
 
@@ -14,7 +14,7 @@ Ancestry — платный сервис для исследований. Его
 
 LifeWell совсем не проводит исторических исследований. Он бесплатно хранит сведения о знакомых вам людях вместе с их воспоминаниями и встречами.
 
-Последняя проверка: 26 ноября 2026 г. Каждая строка ниже ссылается на свой источник; полное сравнение — на странице [LifeWell и Ancestry](https://lifewell.aoneahsan.com/compare/ancestry).
+Последняя проверка: 20 декабря 2026 г. Каждая строка ниже ссылается на свой источник; полное сравнение — на странице [LifeWell и Ancestry](https://lifewell.aoneahsan.com/compare/ancestry).
 
 ## От дерева Ancestry к журналу LifeWell
 

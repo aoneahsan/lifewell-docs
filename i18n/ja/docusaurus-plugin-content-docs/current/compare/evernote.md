@@ -1,10 +1,10 @@
 ---
 sidebar_position: 19
 title: EvernoteからLifeWellへ移る
-description: "EvernoteからLifeWellへ移る方法、両者の違いと費用。2026-11-26確認。"
+description: "EvernoteからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。"
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: The LifeWell team
 ---
 
@@ -14,7 +14,7 @@ Evernoteは、ノートが主な目的の人向けです。ノートブック、
 
 LifeWellではメモは人物に関する記録の一部です。思い出、健康、予定をその横に保管します。
 
-最終確認日：2026-11-26。並べた比較は[LifeWellとEvernote](https://lifewell.aoneahsan.com/compare/evernote)をご覧ください。
+最終確認日：2026-12-20。並べた比較は[LifeWellとEvernote](https://lifewell.aoneahsan.com/compare/evernote)をご覧ください。
 
 ## ノートブックから人物へ
 

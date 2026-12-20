@@ -1,10 +1,10 @@
 ---
 sidebar_position: 4
 title: MyHeritage से LifeWell पर आना
-description: "MyHeritage से LifeWell पर कैसे आएँ, दोनों में क्या अंतर है और उनकी कीमत क्या है। जाँच की तारीख: 2026-11-26।"
+description: "MyHeritage से LifeWell पर कैसे आएँ, दोनों में क्या अंतर है और उनकी कीमत क्या है। जाँच की तारीख: 2026-12-20।"
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: LifeWell टीम
 ---
 
@@ -14,7 +14,7 @@ MyHeritage पूर्वजों का बड़ा वंशवृक्ष
 
 LifeWell आज जीवित पीढ़ियों के लिए बना है। उनकी यादें, स्वास्थ्य और मुलाक़ातें वंशवृक्ष के साथ उसी रिकॉर्ड में रहती हैं।
 
-पिछली जाँच 2026-11-26 को हुई थी। उन्हीं तथ्यों के साथ तुलना ऐप पर देखें: [LifeWell और MyHeritage](https://lifewell.aoneahsan.com/compare/myheritage)।
+पिछली जाँच 2026-12-20 को हुई थी। उन्हीं तथ्यों के साथ तुलना ऐप पर देखें: [LifeWell और MyHeritage](https://lifewell.aoneahsan.com/compare/myheritage)।
 
 ## जिन लोगों से आज भी बात होती है, उन्हें जोड़ना
 

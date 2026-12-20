@@ -1,10 +1,10 @@
 ---
 sidebar_position: 2
 title: "الانتقال من FamilySearch إلى LifeWell"
-description: "تدوين عائلتك القريبة من FamilySearch في LifeWell، والفروق والتكلفة. روجعت في 2026-11-26."
+description: "تدوين عائلتك القريبة من FamilySearch في LifeWell، والفروق والتكلفة. روجعت في 2026-12-20."
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: فريق LifeWell
 ---
 
@@ -14,7 +14,7 @@ FamilySearch موقع مجاني غير ربحي لتاريخ العائلات،
 
 LifeWell للعائلة التي ما زلت تستطيع الاتصال بها. تحفظ شجرتها بخصوصية، ومع الأشخاص أنفسهم ذكرياتهم ومواعيدهم وسجلاتهم الصحية.
 
-آخر مراجعة في 2026-11-26. [مقارنة LifeWell وFamilySearch مع المصادر](https://lifewell.aoneahsan.com/compare/familysearch).
+آخر مراجعة في 2026-12-20. [مقارنة LifeWell وFamilySearch مع المصادر](https://lifewell.aoneahsan.com/compare/familysearch).
 
 ## نقل فرعك القريب \{#bringing-your-branch-across}
 

@@ -1,10 +1,10 @@
 ---
 sidebar_position: 14
 title: Passer de Mesh à LifeWell
-description: "Comment passer de Mesh à LifeWell, ce qui les distingue et leurs tarifs. Vérifié le 26 novembre 2026."
+description: "Comment passer de Mesh à LifeWell, ce qui les distingue et leurs tarifs. Vérifié le 20 décembre 2026."
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: L’équipe LifeWell
 ---
 
@@ -14,7 +14,7 @@ Mesh aide à entretenir un vaste réseau professionnel. Il importe les contacts 
 
 LifeWell s’adresse à la famille et aux amis plutôt qu’à un réseau. Souvenirs et informations de santé accompagnent chaque personne, et l’offre gratuite ne demande pas de carte bancaire.
 
-Dernière vérification le 26 novembre 2026. Retrouvez les deux produits côte à côte sur [LifeWell et Mesh](https://lifewell.aoneahsan.com/compare/mesh).
+Dernière vérification le 20 décembre 2026. Retrouvez les deux produits côte à côte sur [LifeWell et Mesh](https://lifewell.aoneahsan.com/compare/mesh).
 
 ## Choisir famille et amis dans Mesh \{#picking-family-and-friends-out-of-mesh}
 

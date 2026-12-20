@@ -1,10 +1,10 @@
 ---
 sidebar_position: 19
 title: 从 Evernote 转到 LifeWell
-description: "了解如何从 Evernote 转到 LifeWell、两者的区别和费用。核查日期：2026-11-26。"
+description: "了解如何从 Evernote 转到 LifeWell、两者的区别和费用。核查日期：2026-12-20。"
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: LifeWell 团队
 ---
 
@@ -14,7 +14,7 @@ last_update:
 
 在 LifeWell 中，笔记是人物记录的一部分，旁边还有回忆、健康记录和预约。
 
-最后核查：2026-11-26。并列对比见 [LifeWell 与 Evernote](https://lifewell.aoneahsan.com/compare/evernote)。
+最后核查：2026-12-20。并列对比见 [LifeWell 与 Evernote](https://lifewell.aoneahsan.com/compare/evernote)。
 
 ## 从笔记本转到人物
 

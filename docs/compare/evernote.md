@@ -1,10 +1,10 @@
 ---
 sidebar_position: 19
 title: Moving from Evernote to LifeWell
-description: "How to move from Evernote to LifeWell, how they differ and what each costs. Checked 2026-11-26."
+description: "How to move from Evernote to LifeWell, how they differ and what each costs. Checked 2026-12-20."
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: The LifeWell team
 ---
 
@@ -14,7 +14,7 @@ Evernote is for when notes are the whole job: notebooks, clipping, scanning and 
 
 In LifeWell, notes are one part of a record about people. Memories, health and appointments are kept beside them.
 
-Last checked 2026-11-26. Both side by side: [LifeWell and Evernote](https://lifewell.aoneahsan.com/compare/evernote).
+Last checked 2026-12-20. Both side by side: [LifeWell and Evernote](https://lifewell.aoneahsan.com/compare/evernote).
 
 ## From notebooks to people
 

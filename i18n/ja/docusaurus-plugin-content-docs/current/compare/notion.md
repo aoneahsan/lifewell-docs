@@ -1,10 +1,10 @@
 ---
 sidebar_position: 18
 title: NotionからLifeWellへ移る
-description: "NotionからLifeWellへ移る方法、両者の違いと費用。2026-11-26確認。"
+description: "NotionからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。"
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: The LifeWell team
 ---
 
@@ -14,7 +14,7 @@ Notionはページ、データベース、カレンダーを自分で組み立�
 
 LifeWellはすでに形ができています。人、思い出、家系図、健康、予定が結び付いており、自分で設計する必要はありません。
 
-最終確認日：2026-11-26。比較は[LifeWellとNotion](https://lifewell.aoneahsan.com/compare/notion)をご覧ください。
+最終確認日：2026-12-20。比較は[LifeWellとNotion](https://lifewell.aoneahsan.com/compare/notion)をご覧ください。
 
 ## Notionのデータベースから移す
 

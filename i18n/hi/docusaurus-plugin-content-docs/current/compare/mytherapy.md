@@ -1,10 +1,10 @@
 ---
 sidebar_position: 25
 title: MyTherapy से LifeWell पर आना
-description: "MyTherapy से LifeWell पर कैसे आएँ, दोनों में क्या अंतर है और उनकी कीमत क्या है। जाँच की तारीख: 2026-11-26।"
+description: "MyTherapy से LifeWell पर कैसे आएँ, दोनों में क्या अंतर है और उनकी कीमत क्या है। जाँच की तारीख: 2026-12-20।"
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: LifeWell टीम
 ---
 
@@ -14,7 +14,7 @@ MyTherapy दवा लेने के मुफ़्त रिमाइंड
 
 LifeWell दवाओं का रिकॉर्ड व्यक्ति के साथ रखता है — उसकी यादों, परिवार के वंशवृक्ष और जीवन की बाकी दर्ज बातों के पास।
 
-पिछली जाँच 2026-11-26 को हुई थी। स्रोतों सहित दोनों की तुलना देखें: [LifeWell और MyTherapy](https://lifewell.aoneahsan.com/compare/mytherapy)।
+पिछली जाँच 2026-12-20 को हुई थी। स्रोतों सहित दोनों की तुलना देखें: [LifeWell और MyTherapy](https://lifewell.aoneahsan.com/compare/mytherapy)।
 
 ## MyTherapy की योजना से LifeWell तक
 

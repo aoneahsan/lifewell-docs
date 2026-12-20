@@ -1,10 +1,10 @@
 ---
 sidebar_position: 8
 title: Passer de Storyworth à LifeWell
-description: "Comment passer de Storyworth à LifeWell, ce qui les distingue et leurs tarifs. Vérifié le 26 novembre 2026."
+description: "Comment passer de Storyworth à LifeWell, ce qui les distingue et leurs tarifs. Vérifié le 20 décembre 2026."
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: L’équipe LifeWell
 ---
 
@@ -14,7 +14,7 @@ Storyworth envoie une question par semaine à un parent ou un grand-parent, par 
 
 LifeWell garde gratuitement les histoires telles que vous les entendez, classées sous le nom de la personne qui les a racontées, aussi longtemps que vous conservez sa fiche.
 
-Dernière vérification le 26 novembre 2026. Retrouvez la comparaison sur [LifeWell et Storyworth](https://lifewell.aoneahsan.com/compare/storyworth).
+Dernière vérification le 20 décembre 2026. Retrouvez la comparaison sur [LifeWell et Storyworth](https://lifewell.aoneahsan.com/compare/storyworth).
 
 ## Garder les histoires après le livre \{#keeping-the-stories-after-the-book}
 

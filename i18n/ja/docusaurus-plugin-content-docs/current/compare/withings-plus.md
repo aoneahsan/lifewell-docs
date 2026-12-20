@@ -1,10 +1,10 @@
 ---
 sidebar_position: 30
 title: Withings+からLifeWellへ移る
-description: "Withings+からLifeWellへ移る方法、両者の違いと費用。2026-11-26確認。"
+description: "Withings+からLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。"
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: The LifeWell team
 ---
 
@@ -14,7 +14,7 @@ Withings+はWithingsの体重計や時計と組み合わせて使います。測
 
 LifeWellは機器を持たず、手動で記録する人向けです。健康を、生活に関わる人や思い出と並べて保管します。
 
-最終確認日：2026-11-26。[LifeWellとWithings+](https://lifewell.aoneahsan.com/compare/withings-plus)で比べられます。
+最終確認日：2026-12-20。[LifeWellとWithings+](https://lifewell.aoneahsan.com/compare/withings-plus)で比べられます。
 
 ## 機器を使わなくなる場合
 

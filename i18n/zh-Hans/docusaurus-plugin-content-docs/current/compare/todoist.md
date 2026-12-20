@@ -1,10 +1,10 @@
 ---
 sidebar_position: 20
 title: 从 Todoist 转到 LifeWell
-description: "了解如何从 Todoist 转到 LifeWell、两者的区别和费用。核查日期：2026-11-26。"
+description: "了解如何从 Todoist 转到 LifeWell、两者的区别和费用。核查日期：2026-12-20。"
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: LifeWell 团队
 ---
 
@@ -14,7 +14,7 @@ Todoist 是待办事项清单，管理今天的任务、项目和提醒，也有
 
 LifeWell 适合记录与人物有关的预约，而这些人物名下还能保存回忆、家族树和健康记录。
 
-最后核查：2026-11-26。附来源的对比见 [LifeWell 与 Todoist](https://lifewell.aoneahsan.com/compare/todoist)。
+最后核查：2026-12-20。附来源的对比见 [LifeWell 与 Todoist](https://lifewell.aoneahsan.com/compare/todoist)。
 
 ## 两款应用一起使用
 

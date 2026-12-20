@@ -1,10 +1,10 @@
 ---
 sidebar_position: 3
 title: Ancestry سے LifeWell کی طرف
-description: "Ancestry سے LifeWell پر آنے کا طریقہ، دونوں میں فرق اور قیمتیں۔ 2026-11-26 کو جانچ کی گئی۔"
+description: "Ancestry سے LifeWell پر آنے کا طریقہ، دونوں میں فرق اور قیمتیں۔ 2026-12-20 کو جانچ کی گئی۔"
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: LifeWell کی ٹیم
 ---
 
@@ -14,7 +14,7 @@ Ancestry خاندانی تاریخ کی تحقیق کی ادا شدہ سروس �
 
 LifeWell تاریخی تحقیق نہیں کرتا۔ یہ ان لوگوں کا مفت ریکارڈ رکھتا ہے جنہیں آپ واقعی جانتے ہیں، ان کی یادداشتوں اور ملاقاتوں سمیت۔
 
-آخری جانچ 2026-11-26 کو ہوئی۔ نیچے ہر قطار کا لنک اس کے ماخذ تک جاتا ہے۔ مکمل موازنہ [LifeWell اور Ancestry](https://lifewell.aoneahsan.com/compare/ancestry) پر ہے۔
+آخری جانچ 2026-12-20 کو ہوئی۔ نیچے ہر قطار کا لنک اس کے ماخذ تک جاتا ہے۔ مکمل موازنہ [LifeWell اور Ancestry](https://lifewell.aoneahsan.com/compare/ancestry) پر ہے۔
 
 ## Ancestry کے شجرے سے LifeWell کے ریکارڈ تک
 

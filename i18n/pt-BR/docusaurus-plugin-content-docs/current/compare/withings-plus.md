@@ -1,10 +1,10 @@
 ---
 sidebar_position: 30
 title: Migrar do Withings+ para o LifeWell
-description: "Como migrar do Withings+ para o LifeWell, as diferenças entre eles e quanto custam. Verificado em 2026-11-26."
+description: "Como migrar do Withings+ para o LifeWell, as diferenças entre eles e quanto custam. Verificado em 2026-12-20."
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: Equipe LifeWell
 ---
 
@@ -14,7 +14,7 @@ O Withings+ complementa as balanças e os relógios da Withings. Ele transforma 
 
 O LifeWell é para quem registra as informações manualmente e não precisa desses aparelhos. Os registros de saúde ficam junto das pessoas e das memórias da sua vida.
 
-Última verificação: 2026-11-26. Compare em [LifeWell e Withings+](https://lifewell.aoneahsan.com/compare/withings-plus).
+Última verificação: 2026-12-20. Compare em [LifeWell e Withings+](https://lifewell.aoneahsan.com/compare/withings-plus).
 
 ## Se você vai deixar de usar os aparelhos
 

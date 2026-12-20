@@ -1,10 +1,10 @@
 ---
 sidebar_position: 10
 title: Passer de FamilyAlbum à LifeWell
-description: "Comment passer de FamilyAlbum à LifeWell, ce qui les distingue et leurs tarifs. Vérifié le 26 novembre 2026."
+description: "Comment passer de FamilyAlbum à LifeWell, ce qui les distingue et leurs tarifs. Vérifié le 20 décembre 2026."
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: L’équipe LifeWell
 ---
 
@@ -14,7 +14,7 @@ FamilyAlbum est un album photo et vidéo gratuit et illimité pour un enfant, or
 
 LifeWell place l’album dans une fiche de toute la famille. L’arbre familial, les notes de santé et les rendez-vous se trouvent à côté des photos.
 
-Dernière vérification le 26 novembre 2026. La comparaison complète : [LifeWell et FamilyAlbum](https://lifewell.aoneahsan.com/compare/familyalbum).
+Dernière vérification le 20 décembre 2026. La comparaison complète : [LifeWell et FamilyAlbum](https://lifewell.aoneahsan.com/compare/familyalbum).
 
 ## Reprendre l’album d’un enfant \{#bringing-a-childs-album-across}
 

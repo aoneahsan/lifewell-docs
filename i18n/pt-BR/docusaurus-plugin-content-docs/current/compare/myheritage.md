@@ -1,10 +1,10 @@
 ---
 sidebar_position: 4
 title: Migrar do MyHeritage para o LifeWell
-description: "Como migrar do MyHeritage para o LifeWell, as diferenças e os preços de cada um. Conferido em 26/11/2026."
+description: "Como migrar do MyHeritage para o LifeWell, as diferenças e os preços de cada um. Conferido em 20/12/2026."
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: Equipe LifeWell
 ---
 
@@ -14,7 +14,7 @@ O MyHeritage monta uma grande árvore de antepassados, gratuita até 250 pessoas
 
 O LifeWell foi feito para as gerações vivas. Memórias, saúde e compromissos dessas pessoas ficam no mesmo registro da árvore.
 
-Última conferência: 26/11/2026. Veja os fatos organizados em [LifeWell e MyHeritage](https://lifewell.aoneahsan.com/compare/myheritage).
+Última conferência: 20/12/2026. Veja os fatos organizados em [LifeWell e MyHeritage](https://lifewell.aoneahsan.com/compare/myheritage).
 
 ## Levar as pessoas com quem você ainda fala
 

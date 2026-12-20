@@ -1,10 +1,10 @@
 ---
 sidebar_position: 23
 title: Obsidian से LifeWell पर आना
-description: "Obsidian से LifeWell पर कैसे आएँ, दोनों में क्या अंतर है और उनकी कीमत क्या है। जाँच की तारीख: 2026-11-26।"
+description: "Obsidian से LifeWell पर कैसे आएँ, दोनों में क्या अंतर है और उनकी कीमत क्या है। जाँच की तारीख: 2026-12-20।"
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: LifeWell टीम
 ---
 
@@ -14,7 +14,7 @@ Obsidian आपके अपने डिवाइस पर नोट्स क
 
 LifeWell आपको पहले से बना ढाँचा देता है। लोग, वंशवृक्ष, यादें, स्वास्थ्य और मुलाक़ातें शुरू से आपस में जुड़ी हैं।
 
-पिछली जाँच 2026-11-26 को हुई थी। तुलना [LifeWell और Obsidian](https://lifewell.aoneahsan.com/compare/obsidian) पर देखें।
+पिछली जाँच 2026-12-20 को हुई थी। तुलना [LifeWell और Obsidian](https://lifewell.aoneahsan.com/compare/obsidian) पर देखें।
 
 ## अपनी फ़ाइलों से एक रिकॉर्ड तक
 

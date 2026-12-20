@@ -1,10 +1,10 @@
 ---
 sidebar_position: 3
 title: Migrar do Ancestry para o LifeWell
-description: "Como migrar do Ancestry para o LifeWell, as diferenças e os preços de cada um. Conferido em 26/11/2026."
+description: "Como migrar do Ancestry para o LifeWell, as diferenças e os preços de cada um. Conferido em 20/12/2026."
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: Equipe LifeWell
 ---
 
@@ -14,7 +14,7 @@ O Ancestry é um serviço pago de pesquisa genealógica. Seu ponto forte é o ar
 
 O LifeWell não faz pesquisa histórica. Ele guarda, gratuitamente, as pessoas que você conhece, com as memórias e os compromissos ligados a elas.
 
-Última conferência: 26/11/2026. Cada linha abaixo aponta para sua fonte. A comparação completa está em [LifeWell e Ancestry](https://lifewell.aoneahsan.com/compare/ancestry).
+Última conferência: 20/12/2026. Cada linha abaixo aponta para sua fonte. A comparação completa está em [LifeWell e Ancestry](https://lifewell.aoneahsan.com/compare/ancestry).
 
 ## Da árvore do Ancestry aos seus registros LifeWell
 

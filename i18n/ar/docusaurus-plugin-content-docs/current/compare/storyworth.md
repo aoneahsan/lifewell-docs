@@ -1,10 +1,10 @@
 ---
 sidebar_position: 8
 title: "الانتقال من Storyworth إلى LifeWell"
-description: "حفظ قصص Storyworth في LifeWell، والفروق والتكلفة. روجعت في 2026-11-26."
+description: "حفظ قصص Storyworth في LifeWell، والفروق والتكلفة. روجعت في 2026-12-20."
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: فريق LifeWell
 ---
 
@@ -14,7 +14,7 @@ last_update:
 
 يحفظ LifeWell القصص عند سماعها، مجاناً وتحت اسم من رواها، طوال احتفاظك بالسجل.
 
-آخر مراجعة في 2026-11-26. [مقارنة LifeWell وStoryworth](https://lifewell.aoneahsan.com/compare/storyworth).
+آخر مراجعة في 2026-12-20. [مقارنة LifeWell وStoryworth](https://lifewell.aoneahsan.com/compare/storyworth).
 
 ## حفظ القصص بعد الكتاب \{#keeping-the-stories-after-the-book}
 

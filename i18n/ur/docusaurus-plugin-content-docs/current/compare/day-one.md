@@ -1,10 +1,10 @@
 ---
 sidebar_position: 7
 title: Day One سے LifeWell کی طرف
-description: "Day One سے LifeWell پر آنے کا طریقہ، فرق اور قیمتیں۔ 2026-11-26 کو جانچ کی گئی۔"
+description: "Day One سے LifeWell پر آنے کا طریقہ، فرق اور قیمتیں۔ 2026-12-20 کو جانچ کی گئی۔"
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: LifeWell کی ٹیم
 ---
 
@@ -14,7 +14,7 @@ Day One روزانہ لکھی جانے والی ڈائری ہے: ایک سرے �
 
 LifeWell یادداشت کو اس سے متعلق لوگوں کے ساتھ رکھتا ہے، اور اس کا مفت منصوبہ ایک تصویر پر محدود نہیں۔
 
-آخری جانچ 2026-11-26 کو ہوئی۔ دونوں ایک صفحے پر: [LifeWell اور Day One](https://lifewell.aoneahsan.com/compare/day-one)۔
+آخری جانچ 2026-12-20 کو ہوئی۔ دونوں ایک صفحے پر: [LifeWell اور Day One](https://lifewell.aoneahsan.com/compare/day-one)۔
 
 ## ڈائری کے اندراجات سے یادداشتیں بنانا
 

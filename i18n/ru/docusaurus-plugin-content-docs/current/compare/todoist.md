@@ -1,10 +1,10 @@
 ---
 sidebar_position: 20
 title: Переход с Todoist на LifeWell
-description: "Как перейти с Todoist на LifeWell, чем они различаются и сколько стоят. Проверено 26 ноября 2026 г."
+description: "Как перейти с Todoist на LifeWell, чем они различаются и сколько стоят. Проверено 20 декабря 2026 г."
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: Команда LifeWell
 ---
 
@@ -14,7 +14,7 @@ Todoist — список дел на сегодня, проектов и нап�
 
 LifeWell хранит встречи, связанные с людьми, а рядом с этими людьми — воспоминания, деревья и сведения о здоровье.
 
-Последняя проверка: 26 ноября 2026 г. Сравнение с источниками: [LifeWell и Todoist](https://lifewell.aoneahsan.com/compare/todoist).
+Последняя проверка: 20 декабря 2026 г. Сравнение с источниками: [LifeWell и Todoist](https://lifewell.aoneahsan.com/compare/todoist).
 
 ## Как пользоваться обоими
 

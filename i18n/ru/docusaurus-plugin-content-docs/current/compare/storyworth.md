@@ -1,10 +1,10 @@
 ---
 sidebar_position: 8
 title: Переход со Storyworth на LifeWell
-description: "Как перейти со Storyworth на LifeWell, чем они различаются и сколько стоят. Проверено 26 ноября 2026 г."
+description: "Как перейти со Storyworth на LifeWell, чем они различаются и сколько стоят. Проверено 20 декабря 2026 г."
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: Команда LifeWell
 ---
 
@@ -14,7 +14,7 @@ Storyworth раз в неделю задаёт родителю или стар�
 
 LifeWell бесплатно хранит истории, когда вы их слышите, рядом с человеком, который их рассказал, столько, сколько вы ведёте журнал.
 
-Последняя проверка: 26 ноября 2026 г. Сравнение: [LifeWell и Storyworth](https://lifewell.aoneahsan.com/compare/storyworth).
+Последняя проверка: 20 декабря 2026 г. Сравнение: [LifeWell и Storyworth](https://lifewell.aoneahsan.com/compare/storyworth).
 
 ## Как сохранить истории после книги
 

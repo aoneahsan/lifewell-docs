@@ -1,10 +1,10 @@
 ---
 sidebar_position: 20
 title: Todoist से LifeWell पर आना
-description: "Todoist से LifeWell पर कैसे आएँ, दोनों में क्या अंतर है और उनकी कीमत क्या है। जाँच की तारीख: 2026-11-26।"
+description: "Todoist से LifeWell पर कैसे आएँ, दोनों में क्या अंतर है और उनकी कीमत क्या है। जाँच की तारीख: 2026-12-20।"
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: LifeWell टीम
 ---
 
@@ -14,7 +14,7 @@ Todoist कामों की सूची है: आज के काम, प
 
 LifeWell लोगों से जुड़ी मुलाक़ातों के लिए है। उन्हीं लोगों के साथ यादें, वंशवृक्ष और स्वास्थ्य रिकॉर्ड रहते हैं।
 
-पिछली जाँच 2026-11-26 को हुई थी। स्रोतों के साथ तुलना देखें: [LifeWell और Todoist](https://lifewell.aoneahsan.com/compare/todoist)।
+पिछली जाँच 2026-12-20 को हुई थी। स्रोतों के साथ तुलना देखें: [LifeWell और Todoist](https://lifewell.aoneahsan.com/compare/todoist)।
 
 ## दोनों साथ चलाना
 

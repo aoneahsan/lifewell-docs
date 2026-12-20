@@ -1,10 +1,10 @@
 ---
 sidebar_position: 7
 title: Переход с Day One на LifeWell
-description: "Как перейти с Day One на LifeWell, чем они различаются и сколько стоят. Проверено 26 ноября 2026 г."
+description: "Как перейти с Day One на LifeWell, чем они различаются и сколько стоят. Проверено 20 декабря 2026 г."
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: Команда LifeWell
 ---
 
@@ -14,7 +14,7 @@ Day One — ежедневный дневник со сквозным шифро
 
 LifeWell связывает воспоминание с людьми, к которым оно относится, а его бесплатный план не ограничивается одной фотографией.
 
-Последняя проверка: 26 ноября 2026 г. Сравнение: [LifeWell и Day One](https://lifewell.aoneahsan.com/compare/day-one).
+Последняя проверка: 20 декабря 2026 г. Сравнение: [LifeWell и Day One](https://lifewell.aoneahsan.com/compare/day-one).
 
 ## От дневниковых записей к воспоминаниям
 

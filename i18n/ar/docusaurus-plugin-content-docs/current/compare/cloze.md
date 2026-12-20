@@ -1,10 +1,10 @@
 ---
 sidebar_position: 17
 title: "الانتقال من Cloze إلى LifeWell"
-description: "نقل معلومات الأشخاص من Cloze إلى LifeWell، والفروق والأسعار. روجعت في 2026-11-26."
+description: "نقل معلومات الأشخاص من Cloze إلى LifeWell، والفروق والأسعار. روجعت في 2026-12-20."
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: فريق LifeWell
 ---
 
@@ -14,7 +14,7 @@ last_update:
 
 في LifeWell تكتب السجل بنفسك. توجد خطة مجانية، وتبقى ذكريات العائلة والسجلات الصحية مع الأشخاص أنفسهم.
 
-آخر مراجعة في 2026-11-26. [مقارنة LifeWell وCloze بالمصادر](https://lifewell.aoneahsan.com/compare/cloze).
+آخر مراجعة في 2026-12-20. [مقارنة LifeWell وCloze بالمصادر](https://lifewell.aoneahsan.com/compare/cloze).
 
 ## تدوين السجل بنفسك بعد Cloze \{#writing-it-yourself-after-cloze}
 

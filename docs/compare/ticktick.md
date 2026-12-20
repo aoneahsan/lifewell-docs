@@ -1,10 +1,10 @@
 ---
 sidebar_position: 21
 title: Moving from TickTick to LifeWell
-description: "How to move from TickTick to LifeWell, how they differ and what each costs. Checked 2026-11-26."
+description: "How to move from TickTick to LifeWell, how they differ and what each costs. Checked 2026-12-20."
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: The LifeWell team
 ---
 
@@ -14,7 +14,7 @@ TickTick puts tasks, habits and a calendar in one app on every platform, free, w
 
 LifeWell's calendar is for the people in it, and those people carry memories, a tree and health records.
 
-Last checked 2026-11-26. Both, row by row: [LifeWell and TickTick](https://lifewell.aoneahsan.com/compare/ticktick).
+Last checked 2026-12-20. Both, row by row: [LifeWell and TickTick](https://lifewell.aoneahsan.com/compare/ticktick).
 
 ## Using TickTick and LifeWell together
 

@@ -1,10 +1,10 @@
 ---
 sidebar_position: 33
 title: "الانتقال من One Medical إلى LifeWell"
-description: "حفظ سجل شخصي لزيارات One Medical في LifeWell، والفروق والتكلفة. روجعت في 2026-11-26."
+description: "حفظ سجل شخصي لزيارات One Medical في LifeWell، والفروق والتكلفة. روجعت في 2026-12-20."
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: فريق LifeWell
 ---
 
@@ -14,7 +14,7 @@ One Medical عيادة بحد ذاتها: عضوية للرعاية الأولي
 
 LifeWell ليس خدمة علاج. إنه سجلك الشخصي المجاني للمواعيد والصحة عبر العيادات، بجانب الأشخاص في حياتك.
 
-آخر مراجعة في 2026-11-26. [مقارنة LifeWell وOne Medical بالمصادر](https://lifewell.aoneahsan.com/compare/one-medical).
+آخر مراجعة في 2026-12-20. [مقارنة LifeWell وOne Medical بالمصادر](https://lifewell.aoneahsan.com/compare/one-medical).
 
 ## حفظ سجل زيارات One Medical بنفسك \{#keeping-your-own-record-of-one-medical-visits}
 
@@ -39,7 +39,7 @@ LifeWell ليس خدمة علاج. إنه سجلك الشخصي المجاني �
 
 | الخطة | السعر | المصدر |
 |---|---|---|
-| Personal Membership | $199 سنوياً حتى الإلغاء؛ تُفوتر الرعاية عبر التأمين بصورة منفصلة | <a href="https://www.onemedical.com/membership/" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
+| Membership | $99 سنوياً مع Amazon Prime، أو $27 لكل 3 أشهر؛ تُفوتر الزيارات في العيادة وعبر الفيديو بصورة منفصلة، عليك أو على تأمينك | <a href="https://www.onemedical.com/membership/" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
 
 LifeWell مجاني في فئته المجانية؛ تظهر Pro وFamily في [صفحة الخطط](https://lifewell.aoneahsan.com/plans).
 

@@ -1,10 +1,10 @@
 ---
 sidebar_position: 25
 title: MyTherapyからLifeWellへ移る
-description: "MyTherapyからLifeWellへ移る方法、両者の違いと費用。2026-11-26確認。"
+description: "MyTherapyからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。"
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: The LifeWell team
 ---
 
@@ -14,7 +14,7 @@ MyTherapyは無料の服薬リマインダーと服薬日記です。製薬会�
 
 LifeWellでは薬の記録をその人に結び付け、思い出、家系図、生活のほかの情報と一緒に保管します。
 
-最終確認日：2026-11-26。出典付きの比較は[LifeWellとMyTherapy](https://lifewell.aoneahsan.com/compare/mytherapy)をご覧ください。
+最終確認日：2026-12-20。出典付きの比較は[LifeWellとMyTherapy](https://lifewell.aoneahsan.com/compare/mytherapy)をご覧ください。
 
 ## MyTherapyの計画からLifeWellへ
 

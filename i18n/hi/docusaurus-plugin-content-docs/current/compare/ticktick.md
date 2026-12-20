@@ -1,10 +1,10 @@
 ---
 sidebar_position: 21
 title: TickTick से LifeWell पर आना
-description: "TickTick से LifeWell पर कैसे आएँ, दोनों में क्या अंतर है और उनकी कीमत क्या है। जाँच की तारीख: 2026-11-26।"
+description: "TickTick से LifeWell पर कैसे आएँ, दोनों में क्या अंतर है और उनकी कीमत क्या है। जाँच की तारीख: 2026-12-20।"
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: LifeWell टीम
 ---
 
@@ -14,7 +14,7 @@ TickTick कामों, आदतों और कैलेंडर को �
 
 LifeWell का कैलेंडर उसमें जुड़े लोगों के लिए है। उन्हीं लोगों के साथ यादें, वंशवृक्ष और स्वास्थ्य रिकॉर्ड भी रहते हैं।
 
-पिछली जाँच 2026-11-26 को हुई थी। पंक्ति-दर-पंक्ति मिलान देखें: [LifeWell और TickTick](https://lifewell.aoneahsan.com/compare/ticktick)।
+पिछली जाँच 2026-12-20 को हुई थी। पंक्ति-दर-पंक्ति मिलान देखें: [LifeWell और TickTick](https://lifewell.aoneahsan.com/compare/ticktick)।
 
 ## TickTick और LifeWell साथ इस्तेमाल करना
 

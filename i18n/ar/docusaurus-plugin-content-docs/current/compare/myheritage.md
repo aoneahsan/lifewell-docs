@@ -1,10 +1,10 @@
 ---
 sidebar_position: 4
 title: "الانتقال من MyHeritage إلى LifeWell"
-description: "نقل الأشخاص المقربين من MyHeritage إلى LifeWell، والفروق والخطط السنوية. روجعت في 2026-11-26."
+description: "نقل الأشخاص المقربين من MyHeritage إلى LifeWell، والفروق والخطط السنوية. روجعت في 2026-12-20."
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: فريق LifeWell
 ---
 
@@ -14,7 +14,7 @@ last_update:
 
 صُمم LifeWell للأجيال التي تعيش الآن؛ ذكرياتهم وصحتهم ومواعيدهم في السجل نفسه مع الشجرة.
 
-آخر مراجعة في 2026-11-26. [مقارنة LifeWell وMyHeritage](https://lifewell.aoneahsan.com/compare/myheritage).
+آخر مراجعة في 2026-12-20. [مقارنة LifeWell وMyHeritage](https://lifewell.aoneahsan.com/compare/myheritage).
 
 ## نقل الأشخاص الذين ما زلت تحدثهم \{#moving-the-people-you-still-talk-to}
 

@@ -1,10 +1,10 @@
 ---
 sidebar_position: 18
 title: Переход с Notion на LifeWell
-description: "Как перейти с Notion на LifeWell, чем они различаются и сколько стоят. Проверено 26 ноября 2026 г."
+description: "Как перейти с Notion на LifeWell, чем они различаются и сколько стоят. Проверено 20 декабря 2026 г."
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: Команда LifeWell
 ---
 
@@ -14,7 +14,7 @@ Notion — рабочее пространство, которое челове�
 
 LifeWell уже устроен. Люди, воспоминания, дерево, здоровье и встречи связаны между собой; проектировать структуру не нужно.
 
-Последняя проверка: 26 ноября 2026 г. Сравнение в приложении: [LifeWell и Notion](https://lifewell.aoneahsan.com/compare/notion).
+Последняя проверка: 20 декабря 2026 г. Сравнение в приложении: [LifeWell и Notion](https://lifewell.aoneahsan.com/compare/notion).
 
 ## Из базы Notion
 

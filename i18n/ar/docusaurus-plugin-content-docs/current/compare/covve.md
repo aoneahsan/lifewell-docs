@@ -1,10 +1,10 @@
 ---
 sidebar_position: 16
 title: "الانتقال من Covve إلى LifeWell"
-description: "نقل جهات الاتصال الشخصية من Covve إلى LifeWell، والفروق والأسعار. روجعت في 2026-11-26."
+description: "نقل جهات الاتصال الشخصية من Covve إلى LifeWell، والفروق والأسعار. روجعت في 2026-12-20."
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: فريق LifeWell
 ---
 
@@ -14,7 +14,7 @@ last_update:
 
 LifeWell للأشخاص الذين ليسوا عملاء محتملين: العائلة والأصدقاء، مع ذكرياتهم وشجرتهم وصحتهم في سجل مجاني واحد.
 
-آخر مراجعة في 2026-11-26. [المقارنة الكاملة بين LifeWell وCovve](https://lifewell.aoneahsan.com/compare/covve).
+آخر مراجعة في 2026-12-20. [المقارنة الكاملة بين LifeWell وCovve](https://lifewell.aoneahsan.com/compare/covve).
 
 ## إخراج جهات الاتصال الشخصية من Covve \{#taking-the-personal-contacts-out-of-covve}
 

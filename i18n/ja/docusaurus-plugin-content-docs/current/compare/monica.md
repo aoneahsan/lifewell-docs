@@ -1,10 +1,10 @@
 ---
 sidebar_position: 13
 title: MonicaからLifeWellへ移る
-description: "MonicaからLifeWellへ移る方法、両者の違いと費用。2026-11-26確認。"
+description: "MonicaからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。"
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: The LifeWell team
 ---
 
@@ -14,7 +14,7 @@ Monicaはオープンソースの個人向けCRMです。自分のサーバー�
 
 LifeWellはAndroidとWebですぐ使えるホスト型アプリです。同じ人物に、思い出、家系図、健康記録を結び付けます。
 
-最終確認日：2026-11-26。出典付きの比較は[LifeWellとMonica](https://lifewell.aoneahsan.com/compare/monica)をご覧ください。
+最終確認日：2026-12-20。出典付きの比較は[LifeWellとMonica](https://lifewell.aoneahsan.com/compare/monica)をご覧ください。
 
 ## Monicaから人物を移す
 

@@ -1,10 +1,10 @@
 ---
 sidebar_position: 17
 title: Migrar do Cloze para o LifeWell
-description: "Como migrar do Cloze para o LifeWell, as diferenças e os preços de cada um. Conferido em 26/11/2026."
+description: "Como migrar do Cloze para o LifeWell, as diferenças e os preços de cada um. Conferido em 20/12/2026."
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: Equipe LifeWell
 ---
 
@@ -14,7 +14,7 @@ O Cloze lê seus e-mails e calendário e monta um histórico de contatos, com le
 
 O LifeWell funciona de outro modo. Você escreve os registros, o uso básico é gratuito, e as memórias familiares e informações de saúde ficam ligadas às mesmas pessoas.
 
-Última conferência: 26/11/2026. Veja os dois com fontes em [LifeWell e Cloze](https://lifewell.aoneahsan.com/compare/cloze).
+Última conferência: 20/12/2026. Veja os dois com fontes em [LifeWell e Cloze](https://lifewell.aoneahsan.com/compare/cloze).
 
 ## Fazer seus próprios registros depois do Cloze
 

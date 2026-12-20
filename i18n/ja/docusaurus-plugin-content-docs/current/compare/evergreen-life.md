@@ -1,10 +1,10 @@
 ---
 sidebar_position: 31
 title: Evergreen LifeからLifeWellへ移る
-description: "Evergreen LifeからLifeWellへ移る方法、両者の違いと費用。2026-11-26確認。"
+description: "Evergreen LifeからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。"
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: The LifeWell team
 ---
 
@@ -14,7 +14,7 @@ Evergreen Lifeは、イングランドのかかりつけ医に登録している
 
 LifeWellはイングランド以外に住む人や、自分で記録を書き、大切な人それぞれの情報を思い出や家系図とともに置きたい人に向いています。
 
-最終確認日：2026-11-26。項目ごとの比較は[LifeWellとEvergreen Life](https://lifewell.aoneahsan.com/compare/evergreen-life)をご覧ください。
+最終確認日：2026-12-20。項目ごとの比較は[LifeWellとEvergreen Life](https://lifewell.aoneahsan.com/compare/evergreen-life)をご覧ください。
 
 ## かかりつけ医の記録と併用する
 

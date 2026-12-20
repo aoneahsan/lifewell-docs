@@ -1,10 +1,10 @@
 ---
 sidebar_position: 13
 title: Passer de Monica à LifeWell
-description: "Comment passer de Monica à LifeWell, ce qui les distingue et leurs tarifs. Vérifié le 26 novembre 2026."
+description: "Comment passer de Monica à LifeWell, ce qui les distingue et leurs tarifs. Vérifié le 20 décembre 2026."
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: L’équipe LifeWell
 ---
 
@@ -14,7 +14,7 @@ Monica est un gestionnaire de relations personnelles libre, gratuit sur votre pr
 
 LifeWell est une application hébergée que vous pouvez utiliser dès maintenant, sur Android ou sur le web. Elle associe souvenirs, arbre familial et dossiers de santé aux mêmes personnes.
 
-Dernière vérification le 26 novembre 2026. Les deux produits et leurs sources : [LifeWell et Monica](https://lifewell.aoneahsan.com/compare/monica).
+Dernière vérification le 20 décembre 2026. Les deux produits et leurs sources : [LifeWell et Monica](https://lifewell.aoneahsan.com/compare/monica).
 
 ## Reprendre vos proches depuis Monica \{#moving-your-people-out-of-monica}
 

@@ -1,10 +1,10 @@
 ---
 sidebar_position: 33
 title: One Medical سے LifeWell پر آنا
-description: "One Medical کے ساتھ LifeWell میں اپنا ریکارڈ کیسے رکھیں، دونوں میں کیا فرق ہے اور قیمت کیا ہے۔ 2026-11-26 کو جانچا گیا۔"
+description: "One Medical کے ساتھ LifeWell میں اپنا ریکارڈ کیسے رکھیں، دونوں میں کیا فرق ہے اور قیمت کیا ہے۔ 2026-12-20 کو جانچا گیا۔"
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: LifeWell ٹیم
 ---
 
@@ -14,7 +14,7 @@ One Medical خود ڈاکٹر کی خدمت ہے: امریکہ میں بنیاد
 
 LifeWell طبی نگہداشت نہیں۔ یہ مختلف کلینکس کی ملاقاتوں اور صحت کا آپ کا اپنا مفت ریکارڈ ہے، جو آپ کی زندگی کے لوگوں کے ساتھ رہتا ہے۔
 
-آخری جانچ 2026-11-26 کو ہوئی۔ ماخذ کے ساتھ دونوں مصنوعات: [LifeWell اور One Medical](https://lifewell.aoneahsan.com/compare/one-medical)۔
+آخری جانچ 2026-12-20 کو ہوئی۔ ماخذ کے ساتھ دونوں مصنوعات: [LifeWell اور One Medical](https://lifewell.aoneahsan.com/compare/one-medical)۔
 
 ## One Medical کے دوروں کا اپنا ریکارڈ رکھنا {/* #keeping-your-own-record-of-one-medical-visits */}
 
@@ -39,7 +39,7 @@ One Medical کے رکنیت والے صفحے پر ہر شخص کا الگ ری�
 
 | پلان | قیمت | ماخذ |
 |---|---|---|
-| Personal Membership | $199 سالانہ (منسوخ ہونے تک جاری؛ طبی نگہداشت کا بل بیمے کے ذریعے الگ) | <a href="https://www.onemedical.com/membership/" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
+| Membership | $99 سالانہ (Amazon Prime کے ساتھ، یا 3 ماہ کے $27؛ کلینک اور ویڈیو ملاقاتوں کا بل آپ سے یا آپ کے بیمے سے الگ) | <a href="https://www.onemedical.com/membership/" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
 
 LifeWell کا Free پلان مفت ہے؛ Pro اور Family کی قیمتیں [پلانز کے صفحے](https://lifewell.aoneahsan.com/plans) پر ہیں۔
 

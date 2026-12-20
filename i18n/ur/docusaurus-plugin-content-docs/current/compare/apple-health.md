@@ -1,10 +1,10 @@
 ---
 sidebar_position: 28
 title: Apple Health سے LifeWell کی طرف
-description: "Apple Health سے LifeWell پر آنے کا طریقہ، دونوں میں فرق اور قیمتیں۔ 2026-11-26 کو جانچ کی گئی۔"
+description: "Apple Health سے LifeWell پر آنے کا طریقہ، دونوں میں فرق اور قیمتیں۔ 2026-12-20 کو جانچ کی گئی۔"
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: LifeWell کی ٹیم
 ---
 
@@ -14,7 +14,7 @@ Apple Health، iPhone اور iPad پر چلتا ہے۔ Apple Watch کے ساتھ
 
 LifeWell اینڈرائیڈ یا ویب استعمال کرنے والے اس شخص کے لیے ہے جو صحت کا ریکارڈ اپنی زندگی کے لوگوں، یادداشتوں اور ملاقاتوں کے ساتھ رکھنا چاہتا ہو۔
 
-آخری جانچ 2026-11-26 کو ہوئی۔ ماخذوں سمیت موازنہ: [LifeWell اور Apple Health](https://lifewell.aoneahsan.com/compare/apple-health)۔
+آخری جانچ 2026-12-20 کو ہوئی۔ ماخذوں سمیت موازنہ: [LifeWell اور Apple Health](https://lifewell.aoneahsan.com/compare/apple-health)۔
 
 ## iPhone کے ریکارڈ سے LifeWell تک
 

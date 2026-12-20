@@ -1,10 +1,10 @@
 ---
 sidebar_position: 24
 title: Migrar do Medisafe para o LifeWell
-description: "Como migrar do Medisafe para o LifeWell, as diferenças e os preços de cada um. Conferido em 26/11/2026."
+description: "Como migrar do Medisafe para o LifeWell, as diferenças e os preços de cada um. Conferido em 20/12/2026."
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: Equipe LifeWell
 ---
 
@@ -14,7 +14,7 @@ O Medisafe foi criado para ajudar a tomar medicamentos no horário, com notifica
 
 No LifeWell, medicamentos são uma página dentro de registros mais amplos sobre pessoas, memórias e compromissos da sua vida. Os preços são públicos.
 
-Última conferência: 26/11/2026. Veja [Medisafe e LifeWell lado a lado](https://lifewell.aoneahsan.com/compare/medisafe).
+Última conferência: 20/12/2026. Veja [Medisafe e LifeWell lado a lado](https://lifewell.aoneahsan.com/compare/medisafe).
 
 ## Transferir uma lista de medicamentos
 

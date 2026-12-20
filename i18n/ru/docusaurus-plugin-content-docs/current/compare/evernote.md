@@ -1,10 +1,10 @@
 ---
 sidebar_position: 19
 title: Переход с Evernote на LifeWell
-description: "Как перейти с Evernote на LifeWell, чем они различаются и сколько стоят. Проверено 26 ноября 2026 г."
+description: "Как перейти с Evernote на LifeWell, чем они различаются и сколько стоят. Проверено 20 декабря 2026 г."
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: Команда LifeWell
 ---
 
@@ -14,7 +14,7 @@ Evernote подходит, когда главная задача — замет
 
 В LifeWell заметки — одна часть журнала о людях. Рядом с ними находятся воспоминания, сведения о здоровье и встречи.
 
-Последняя проверка: 26 ноября 2026 г. Сравнение: [LifeWell и Evernote](https://lifewell.aoneahsan.com/compare/evernote).
+Последняя проверка: 20 декабря 2026 г. Сравнение: [LifeWell и Evernote](https://lifewell.aoneahsan.com/compare/evernote).
 
 ## От блокнотов к людям
 

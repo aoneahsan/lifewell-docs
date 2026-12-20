@@ -1,10 +1,10 @@
 ---
 sidebar_position: 2
 title: FamilySearchからLifeWellへ移る
-description: "FamilySearchからLifeWellへ移る方法、両者の違いと費用。2026-11-26確認。"
+description: "FamilySearchからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。"
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: The LifeWell team
 ---
 
@@ -14,7 +14,7 @@ FamilySearchは非営利で運営される無料の家族史サイトです。�
 
 LifeWellは、今も電話をかけられる家族のためのものです。家系図を非公開で保管し、同じ人たちに思い出、予定、健康記録を結び付けます。
 
-最終確認日：2026-11-26。出典付きの比較は[LifeWellとFamilySearch](https://lifewell.aoneahsan.com/compare/familysearch)をご覧ください。
+最終確認日：2026-12-20。出典付きの比較は[LifeWellとFamilySearch](https://lifewell.aoneahsan.com/compare/familysearch)をご覧ください。
 
 ## 自分につながる家族を移す
 

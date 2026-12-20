@@ -1,10 +1,10 @@
 ---
 sidebar_position: 21
 title: TickTick سے LifeWell کی طرف
-description: "TickTick سے LifeWell پر آنے کا طریقہ، فرق اور قیمتیں۔ 2026-11-26 کو جانچ کی گئی۔"
+description: "TickTick سے LifeWell پر آنے کا طریقہ، فرق اور قیمتیں۔ 2026-12-20 کو جانچ کی گئی۔"
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: LifeWell کی ٹیم
 ---
 
@@ -14,7 +14,7 @@ TickTick کام، عادتیں اور کیلنڈر ہر پلیٹ فارم پر �
 
 LifeWell کا کیلنڈر اس میں درج لوگوں کے لیے ہے، اور انہی لوگوں کے ساتھ یادداشتیں، شجرہ اور صحت کا ریکارڈ بھی رہتا ہے۔
 
-آخری جانچ 2026-11-26 کو ہوئی۔ قطار بہ قطار موازنہ: [LifeWell اور TickTick](https://lifewell.aoneahsan.com/compare/ticktick)۔
+آخری جانچ 2026-12-20 کو ہوئی۔ قطار بہ قطار موازنہ: [LifeWell اور TickTick](https://lifewell.aoneahsan.com/compare/ticktick)۔
 
 ## TickTick اور LifeWell کو ساتھ استعمال کرنا
 

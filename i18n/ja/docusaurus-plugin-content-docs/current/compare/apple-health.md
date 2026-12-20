@@ -1,10 +1,10 @@
 ---
 sidebar_position: 28
 title: Apple HealthからLifeWellへ移る
-description: "Apple HealthからLifeWellへ移る方法、両者の違いと費用。2026-11-26確認。"
+description: "Apple HealthからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。"
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: The LifeWell team
 ---
 
@@ -14,7 +14,7 @@ Apple HealthはiPhoneとiPadで使います。Apple Watchがあれば、心拍�
 
 LifeWellは、AndroidやWebで健康記録を、人生に関わる人、思い出、予定と一緒に保管したい人向けです。
 
-最終確認日：2026-11-26。出典付きの比較は[LifeWellとApple Health](https://lifewell.aoneahsan.com/compare/apple-health)をご覧ください。
+最終確認日：2026-12-20。出典付きの比較は[LifeWellとApple Health](https://lifewell.aoneahsan.com/compare/apple-health)をご覧ください。
 
 ## iPhoneの記録からLifeWellへ
 

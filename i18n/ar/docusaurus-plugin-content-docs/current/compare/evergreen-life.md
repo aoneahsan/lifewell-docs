@@ -1,10 +1,10 @@
 ---
 sidebar_position: 31
 title: "الانتقال من Evergreen Life إلى LifeWell"
-description: "استخدام LifeWell بجانب سجل Evergreen Life، والفروق والتكلفة. روجعت في 2026-11-26."
+description: "استخدام LifeWell بجانب سجل Evergreen Life، والفروق والتكلفة. روجعت في 2026-12-20."
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: فريق LifeWell
 ---
 
@@ -14,7 +14,7 @@ Evergreen Life تطبيق مجاني في المملكة المتحدة للمس
 
 قد يناسب LifeWell من يعيش خارج إنجلترا، أو من يريد سجلاً يكتبه بنفسه لكل من يعتني بهم، إلى جانب الذكريات والشجرة.
 
-آخر مراجعة في 2026-11-26. [مقارنة LifeWell وEvergreen Life صفاً بصف](https://lifewell.aoneahsan.com/compare/evergreen-life).
+آخر مراجعة في 2026-12-20. [مقارنة LifeWell وEvergreen Life صفاً بصف](https://lifewell.aoneahsan.com/compare/evergreen-life).
 
 ## استخدامه بجانب سجل الطبيب العام \{#using-it-alongside-your-gp-record}
 

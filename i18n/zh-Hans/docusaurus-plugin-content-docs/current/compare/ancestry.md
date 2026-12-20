@@ -1,10 +1,10 @@
 ---
 sidebar_position: 3
 title: 从 Ancestry 转到 LifeWell
-description: "了解如何从 Ancestry 转到 LifeWell、两者的区别和费用。核查日期：2026-11-26。"
+description: "了解如何从 Ancestry 转到 LifeWell、两者的区别和费用。核查日期：2026-12-20。"
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: LifeWell 团队
 ---
 
@@ -14,7 +14,7 @@ Ancestry 是付费的家族史研究服务。它的长处是档案：记录线�
 
 LifeWell 完全不做历史研究。它免费保存您真正认识的人，以及与他们有关的回忆和预约。
 
-最后核查：2026-11-26。下表每行都链接到来源；完整对比见 [LifeWell 与 Ancestry](https://lifewell.aoneahsan.com/compare/ancestry)。
+最后核查：2026-12-20。下表每行都链接到来源；完整对比见 [LifeWell 与 Ancestry](https://lifewell.aoneahsan.com/compare/ancestry)。
 
 ## 从 Ancestry 家族树转到 LifeWell 记录
 

@@ -1,10 +1,10 @@
 ---
 sidebar_position: 21
 title: Migrar do TickTick para o LifeWell
-description: "Como migrar do TickTick para o LifeWell, as diferenças entre eles e quanto custam. Verificado em 2026-11-26."
+description: "Como migrar do TickTick para o LifeWell, as diferenças entre eles e quanto custam. Verificado em 2026-12-20."
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: Equipe LifeWell
 ---
 
@@ -14,7 +14,7 @@ O TickTick reúne tarefas, hábitos e calendário em um aplicativo para várias 
 
 O calendário do LifeWell é para compromissos relacionados às pessoas do seu registro. Essas pessoas também têm memórias, uma árvore genealógica e registros de saúde.
 
-Última verificação: 2026-11-26. Compare item por item em [LifeWell e TickTick](https://lifewell.aoneahsan.com/compare/ticktick).
+Última verificação: 2026-12-20. Compare item por item em [LifeWell e TickTick](https://lifewell.aoneahsan.com/compare/ticktick).
 
 ## Usar TickTick e LifeWell juntos
 

@@ -1,10 +1,10 @@
 ---
 sidebar_position: 7
 title: Day OneからLifeWellへ移る
-description: "Day OneからLifeWellへ移る方法、両者の違いと費用。2026-11-26確認。"
+description: "Day OneからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。"
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: The LifeWell team
 ---
 
@@ -14,7 +14,7 @@ Day Oneは毎日書くための日記アプリです。エンドツーエンド�
 
 LifeWellでは思い出を関係する人物と結び付けます。無料プランでも写真を1枚に制限しません。
 
-最終確認日：2026-11-26。[LifeWellとDay One](https://lifewell.aoneahsan.com/compare/day-one)で両者を並べています。
+最終確認日：2026-12-20。[LifeWellとDay One](https://lifewell.aoneahsan.com/compare/day-one)で両者を並べています。
 
 ## 日記を思い出として残す
 

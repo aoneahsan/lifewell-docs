@@ -1,10 +1,10 @@
 ---
 sidebar_position: 8
 title: 从 Storyworth 转到 LifeWell
-description: "了解如何从 Storyworth 转到 LifeWell、两者的区别和费用。核查日期：2026-11-26。"
+description: "了解如何从 Storyworth 转到 LifeWell、两者的区别和费用。核查日期：2026-12-20。"
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: LifeWell 团队
 ---
 
@@ -14,7 +14,7 @@ Storyworth 每周通过邮件或电话向父母、祖父母问一个问题，一
 
 LifeWell 免费保存您听到的故事，将它们放在讲述者名下，只要您保留记录，它们就一直留在那里。
 
-最后核查：2026-11-26。并列对比见 [LifeWell 与 Storyworth](https://lifewell.aoneahsan.com/compare/storyworth)。
+最后核查：2026-12-20。并列对比见 [LifeWell 与 Storyworth](https://lifewell.aoneahsan.com/compare/storyworth)。
 
 ## 在书完成后保存故事
 

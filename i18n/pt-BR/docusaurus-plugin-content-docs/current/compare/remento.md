@@ -1,10 +1,10 @@
 ---
 sidebar_position: 9
 title: Migrar do Remento para o LifeWell
-description: "Como migrar do Remento para o LifeWell, as diferenças e os preços de cada um. Conferido em 26/11/2026."
+description: "Como migrar do Remento para o LifeWell, as diferenças e os preços de cada um. Conferido em 20/12/2026."
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: Equipe LifeWell
 ---
 
@@ -14,7 +14,7 @@ O Remento guarda a voz de um familiar. Envia perguntas para respostas faladas, s
 
 O LifeWell não cria livros. É um lugar gratuito para guardar pessoas, memórias, árvore e compromissos.
 
-Última conferência: 26/11/2026. Os fatos também estão em [LifeWell e Remento](https://lifewell.aoneahsan.com/compare/remento).
+Última conferência: 20/12/2026. Os fatos também estão em [LifeWell e Remento](https://lifewell.aoneahsan.com/compare/remento).
 
 ## Depois de escrever os capítulos
 
@@ -42,7 +42,7 @@ O LifeWell não imprime livros nem árvores.
 
 | Plano | Preço | Fonte |
 |---|---|---|
-| Life Story Book | US$ 99 por ano; primeiro ano com um livro de capa dura, renovação a US$ 99 por ano ou US$ 12 por mês, livros extras a US$ 69 | <a href="https://www.remento.co/" target="_blank" rel="noopener noreferrer nofollow">página oficial</a> |
+| Life Story Book | US$ 84 por ano na oferta de fim de ano atual (preço habitual: US$ 99); primeiro ano com um livro de capa dura, renovação a US$ 99 por ano ou US$ 12 por mês, livros extras a US$ 69 | <a href="https://www.remento.co/" target="_blank" rel="noopener noreferrer nofollow">página oficial</a> |
 
 O LifeWell tem plano Gratuito; os pagos estão na [página de planos](https://lifewell.aoneahsan.com/plans).
 

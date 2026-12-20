@@ -1,10 +1,10 @@
 ---
 sidebar_position: 31
 title: Pasar de Evergreen Life a LifeWell
-description: "Cómo pasar de Evergreen Life a LifeWell, sus diferencias y precios. Comprobado el 26 de noviembre de 2026."
+description: "Cómo pasar de Evergreen Life a LifeWell, sus diferencias y precios. Comprobado el 20 de diciembre de 2026."
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: El equipo de LifeWell
 ---
 
@@ -14,7 +14,7 @@ Evergreen Life es una aplicación gratuita del Reino Unido para personas registr
 
 LifeWell puede servir a quien vive fuera de Inglaterra o quiere escribir su propio registro sobre las personas que cuida, con recuerdos y árbol familiar.
 
-Comprobado el 26 de noviembre de 2026. Comparación: [LifeWell y Evergreen Life](https://lifewell.aoneahsan.com/compare/evergreen-life).
+Comprobado el 20 de diciembre de 2026. Comparación: [LifeWell y Evergreen Life](https://lifewell.aoneahsan.com/compare/evergreen-life).
 
 ## Usarla junto a tus registros médicos \{#using-it-alongside-your-gp-record}
 

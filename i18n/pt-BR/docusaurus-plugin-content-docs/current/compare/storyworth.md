@@ -1,10 +1,10 @@
 ---
 sidebar_position: 8
 title: Migrar do Storyworth para o LifeWell
-description: "Como migrar do Storyworth para o LifeWell, as diferenças entre eles e quanto custam. Verificado em 2026-11-26."
+description: "Como migrar do Storyworth para o LifeWell, as diferenças entre eles e quanto custam. Verificado em 2026-12-20."
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: Equipe LifeWell
 ---
 
@@ -14,7 +14,7 @@ O Storyworth envia a um pai, mãe, avô ou avó uma pergunta por semana, por e-m
 
 O LifeWell guarda as histórias conforme você as ouve, gratuitamente, organizadas pela pessoa que as contou, enquanto você mantiver o registro.
 
-Última verificação: 2026-11-26. Veja a comparação lado a lado em [LifeWell e Storyworth](https://lifewell.aoneahsan.com/compare/storyworth).
+Última verificação: 2026-12-20. Veja a comparação lado a lado em [LifeWell e Storyworth](https://lifewell.aoneahsan.com/compare/storyworth).
 
 ## Guardar as histórias depois do livro
 

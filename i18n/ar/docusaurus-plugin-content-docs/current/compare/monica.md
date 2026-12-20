@@ -1,10 +1,10 @@
 ---
 sidebar_position: 13
 title: "الانتقال من Monica إلى LifeWell"
-description: "نقل سجلات الأشخاص من Monica إلى LifeWell، والفروق والتكلفة. روجعت في 2026-11-26."
+description: "نقل سجلات الأشخاص من Monica إلى LifeWell، والفروق والتكلفة. روجعت في 2026-12-20."
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: فريق LifeWell
 ---
 
@@ -14,7 +14,7 @@ Monica نظام شخصي مفتوح المصدر لإدارة العلاقات،
 
 LifeWell تطبيق مستضاف على Android والويب. يربط الأشخاص أنفسهم بذكرياتهم وشجرة العائلة وسجلاتهم الصحية.
 
-آخر مراجعة في 2026-11-26. [مقارنة LifeWell وMonica بالمصادر](https://lifewell.aoneahsan.com/compare/monica).
+آخر مراجعة في 2026-12-20. [مقارنة LifeWell وMonica بالمصادر](https://lifewell.aoneahsan.com/compare/monica).
 
 ## نقل الأشخاص من Monica \{#moving-your-people-out-of-monica}
 

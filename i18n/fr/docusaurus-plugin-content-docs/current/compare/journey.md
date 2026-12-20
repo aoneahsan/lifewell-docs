@@ -1,10 +1,10 @@
 ---
 sidebar_position: 11
 title: Passer de Journey à LifeWell
-description: "Comment passer de Journey à LifeWell, ce qui les distingue et leurs tarifs. Vérifié le 26 novembre 2026."
+description: "Comment passer de Journey à LifeWell, ce qui les distingue et leurs tarifs. Vérifié le 20 décembre 2026."
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: L’équipe LifeWell
 ---
 
@@ -14,7 +14,7 @@ Journey est un journal intime : une version gratuite utilisable sans limite de
 
 LifeWell parle autant des personnes que des journées. Un souvenir est classé avec les personnes qui y figurent, à côté de l’arbre familial, de leur santé et de leurs rendez-vous.
 
-Dernière vérification le 26 novembre 2026. Comparez les deux dans l’application : [LifeWell et Journey](https://lifewell.aoneahsan.com/compare/journey).
+Dernière vérification le 20 décembre 2026. Comparez les deux dans l’application : [LifeWell et Journey](https://lifewell.aoneahsan.com/compare/journey).
 
 ## Des pages de journal aux personnes \{#from-diary-entries-to-people}
 

@@ -1,10 +1,10 @@
 ---
 sidebar_position: 30
 title: Pasar de Withings+ a LifeWell
-description: "Cómo pasar de Withings+ a LifeWell, sus diferencias y precios. Comprobado el 26 de noviembre de 2026."
+description: "Cómo pasar de Withings+ a LifeWell, sus diferencias y precios. Comprobado el 20 de diciembre de 2026."
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: El equipo de LifeWell
 ---
 
@@ -14,7 +14,7 @@ Withings+ complementa las básculas y los relojes de Withings. Convierte sus med
 
 LifeWell permite registrar los datos manualmente sin comprar esos dispositivos, junto a las personas y recuerdos de tu vida.
 
-Comprobado el 26 de noviembre de 2026. Comparación: [LifeWell y Withings+](https://lifewell.aoneahsan.com/compare/withings-plus).
+Comprobado el 20 de diciembre de 2026. Comparación: [LifeWell y Withings+](https://lifewell.aoneahsan.com/compare/withings-plus).
 
 ## Si dejas de usar los dispositivos \{#if-you-are-moving-off-the-devices}
 

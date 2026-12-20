@@ -1,10 +1,10 @@
 ---
 sidebar_position: 18
 title: Pasar de Notion a LifeWell
-description: "Cómo pasar de Notion a LifeWell, sus diferencias y precios. Comprobado el 26 de noviembre de 2026."
+description: "Cómo pasar de Notion a LifeWell, sus diferencias y precios. Comprobado el 20 de diciembre de 2026."
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: El equipo de LifeWell
 ---
 
@@ -14,7 +14,7 @@ Notion es un espacio de trabajo que configuras: páginas, bases de datos y calen
 
 LifeWell ya tiene una estructura. Personas, recuerdos, árbol, salud y citas están relacionados entre sí sin que tengas que diseñar las tablas.
 
-Comprobado el 26 de noviembre de 2026. Comparación: [LifeWell y Notion](https://lifewell.aoneahsan.com/compare/notion).
+Comprobado el 20 de diciembre de 2026. Comparación: [LifeWell y Notion](https://lifewell.aoneahsan.com/compare/notion).
 
 ## Desde una base de datos de Notion \{#out-of-a-notion-database}
 

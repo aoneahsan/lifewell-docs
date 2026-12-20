@@ -1,10 +1,10 @@
 ---
 sidebar_position: 30
 title: "الانتقال من Withings+ إلى LifeWell"
-description: "حفظ قراءاتك يدوياً في LifeWell بعد Withings+، والفروق والتكلفة. روجعت في 2026-11-26."
+description: "حفظ قراءاتك يدوياً في LifeWell بعد Withings+، والفروق والتكلفة. روجعت في 2026-12-20."
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: فريق LifeWell
 ---
 
@@ -14,7 +14,7 @@ last_update:
 
 LifeWell لمن يسجلون يدوياً ولا يملكون تلك الأجهزة، مع حفظ الصحة إلى جانب الأشخاص والذكريات في حياتهم.
 
-آخر مراجعة في 2026-11-26. [مقارنة LifeWell وWithings+](https://lifewell.aoneahsan.com/compare/withings-plus).
+آخر مراجعة في 2026-12-20. [مقارنة LifeWell وWithings+](https://lifewell.aoneahsan.com/compare/withings-plus).
 
 ## إن كنت تترك الأجهزة \{#if-you-are-moving-off-the-devices}
 

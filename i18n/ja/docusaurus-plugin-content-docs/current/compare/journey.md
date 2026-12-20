@@ -1,10 +1,10 @@
 ---
 sidebar_position: 11
 title: JourneyからLifeWellへ移る
-description: "JourneyからLifeWellへ移る方法、両者の違いと費用。2026-11-26確認。"
+description: "JourneyからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。"
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: The LifeWell team
 ---
 
@@ -14,7 +14,7 @@ Journeyは日記アプリです。期限なく使える無料版と、エンド�
 
 LifeWellは日々だけでなく人についても記録します。思い出は写っている人に結び付けられ、その人の家系図、健康、予定の横に置かれます。
 
-最終確認日：2026-11-26。アプリ上の比較は[LifeWellとJourney](https://lifewell.aoneahsan.com/compare/journey)をご覧ください。
+最終確認日：2026-12-20。アプリ上の比較は[LifeWellとJourney](https://lifewell.aoneahsan.com/compare/journey)をご覧ください。
 
 ## 日記から人物の記録へ
 

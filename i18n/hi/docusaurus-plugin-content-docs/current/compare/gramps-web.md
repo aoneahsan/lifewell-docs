@@ -1,10 +1,10 @@
 ---
 sidebar_position: 6
 title: Gramps Web से LifeWell पर आना
-description: "Gramps Web से LifeWell पर कैसे आएँ, दोनों में क्या अंतर है और उनकी कीमत क्या है। जाँच की तारीख: 2026-11-26।"
+description: "Gramps Web से LifeWell पर कैसे आएँ, दोनों में क्या अंतर है और उनकी कीमत क्या है। जाँच की तारीख: 2026-12-20।"
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: LifeWell टीम
 ---
 
@@ -14,7 +14,7 @@ Gramps Web मुफ़्त, खुले स्रोत वाला वं�
 
 LifeWell उन लोगों के लिए है जो सर्वर की देखभाल नहीं करना चाहते। यह होस्ट की गई सेवा है, इसका Android ऐप है और उन्हीं लोगों के साथ यादें, मुलाक़ातें व स्वास्थ्य रिकॉर्ड रखता है।
 
-पिछली जाँच 2026-11-26 को हुई थी। स्रोतों के साथ तुलना [LifeWell और Gramps Web](https://lifewell.aoneahsan.com/compare/gramps-web) पर है।
+पिछली जाँच 2026-12-20 को हुई थी। स्रोतों के साथ तुलना [LifeWell और Gramps Web](https://lifewell.aoneahsan.com/compare/gramps-web) पर है।
 
 ## अपने सर्वर से जानकारी लाना
 

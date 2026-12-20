@@ -1,10 +1,10 @@
 ---
 sidebar_position: 31
 title: Переход с Evergreen Life на LifeWell
-description: "Как перейти с Evergreen Life на LifeWell, чем они отличаются и сколько стоят. Проверено 26 ноября 2026 г."
+description: "Как перейти с Evergreen Life на LifeWell, чем они отличаются и сколько стоят. Проверено 20 декабря 2026 г."
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: Команда LifeWell
 ---
 
@@ -14,7 +14,7 @@ Evergreen Life — бесплатное британское приложени�
 
 LifeWell подойдёт тем, кто живёт за пределами Англии, и тем, кто хочет вести собственные записи о каждом близком человеке, сохраняя рядом воспоминания и семейное дерево.
 
-Последняя проверка — 26 ноября 2026 г. Построчное сравнение: [LifeWell и Evergreen Life](https://lifewell.aoneahsan.com/compare/evergreen-life).
+Последняя проверка — 20 декабря 2026 г. Построчное сравнение: [LifeWell и Evergreen Life](https://lifewell.aoneahsan.com/compare/evergreen-life).
 
 ## Дополнение к медицинской карте у врача
 

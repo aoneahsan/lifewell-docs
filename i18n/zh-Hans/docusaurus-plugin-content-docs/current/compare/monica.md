@@ -1,10 +1,10 @@
 ---
 sidebar_position: 13
 title: 从 Monica 转到 LifeWell
-description: "了解如何从 Monica 转到 LifeWell、两者的区别和费用。核查日期：2026-11-26。"
+description: "了解如何从 Monica 转到 LifeWell、两者的区别和费用。核查日期：2026-12-20。"
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: LifeWell 团队
 ---
 
@@ -14,7 +14,7 @@ Monica 是开源的个人联系人管理工具，可以免费放在自己的服�
 
 LifeWell 是现在就能在 Android 或网页上使用的托管应用，可在这些人物名下加入回忆、家族树和健康记录。
 
-最后核查：2026-11-26。附来源的对比见 [LifeWell 与 Monica](https://lifewell.aoneahsan.com/compare/monica)。
+最后核查：2026-12-20。附来源的对比见 [LifeWell 与 Monica](https://lifewell.aoneahsan.com/compare/monica)。
 
 ## 从 Monica 移出人物
 

@@ -1,10 +1,10 @@
 ---
 sidebar_position: 28
 title: Pasar de Apple Health a LifeWell
-description: "Cómo pasar de Apple Health a LifeWell, sus diferencias y precios. Comprobado el 26 de noviembre de 2026."
+description: "Cómo pasar de Apple Health a LifeWell, sus diferencias y precios. Comprobado el 20 de diciembre de 2026."
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: El equipo de LifeWell
 ---
 
@@ -14,7 +14,7 @@ Apple Health funciona en iPhone y iPad. Con un Apple Watch reúne automáticamen
 
 LifeWell permite a quien usa Android o la web conservar los datos de salud junto a las personas, recuerdos y citas de su vida.
 
-Comprobado el 26 de noviembre de 2026. Comparación con fuentes: [LifeWell y Apple Health](https://lifewell.aoneahsan.com/compare/apple-health).
+Comprobado el 20 de diciembre de 2026. Comparación con fuentes: [LifeWell y Apple Health](https://lifewell.aoneahsan.com/compare/apple-health).
 
 ## De los datos del iPhone a LifeWell \{#from-an-iphone-record-to-lifewell}
 

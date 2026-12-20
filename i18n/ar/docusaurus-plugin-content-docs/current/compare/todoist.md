@@ -1,10 +1,10 @@
 ---
 sidebar_position: 20
 title: "الانتقال من Todoist إلى LifeWell"
-description: "استخدام Todoist للمهام وLifeWell للأشخاص ومواعيدهم، والفروق والأسعار. روجعت في 2026-11-26."
+description: "استخدام Todoist للمهام وLifeWell للأشخاص ومواعيدهم، والفروق والأسعار. روجعت في 2026-12-20."
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: فريق LifeWell
 ---
 
@@ -14,7 +14,7 @@ Todoist قائمة للمهام اليومية والمشروعات والتذك
 
 LifeWell للمواعيد التي تخص أشخاصاً، وللأشخاص الذين تحمل سجلاتهم ذكريات وشجرة عائلة ومعلومات صحية.
 
-آخر مراجعة في 2026-11-26. [مقارنة LifeWell وTodoist بالمصادر](https://lifewell.aoneahsan.com/compare/todoist).
+آخر مراجعة في 2026-12-20. [مقارنة LifeWell وTodoist بالمصادر](https://lifewell.aoneahsan.com/compare/todoist).
 
 ## تشغيلهما معاً \{#running-both}
 

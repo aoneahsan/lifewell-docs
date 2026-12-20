@@ -1,10 +1,10 @@
 ---
 sidebar_position: 17
 title: Переход с Cloze на LifeWell
-description: "Как перейти с Cloze на LifeWell, чем они различаются и сколько стоят. Проверено 26 ноября 2026 г."
+description: "Как перейти с Cloze на LifeWell, чем они различаются и сколько стоят. Проверено 20 декабря 2026 г."
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: Команда LifeWell
 ---
 
@@ -14,7 +14,7 @@ Cloze читает почту и календарь, сам заполняет �
 
 LifeWell устроен иначе. Журнал ведёте вы сами; он доступен бесплатно, а семейные воспоминания и сведения о здоровье связаны с теми же людьми.
 
-Последняя проверка: 26 ноября 2026 г. Сравнение с источниками: [LifeWell и Cloze](https://lifewell.aoneahsan.com/compare/cloze).
+Последняя проверка: 20 декабря 2026 г. Сравнение с источниками: [LifeWell и Cloze](https://lifewell.aoneahsan.com/compare/cloze).
 
 ## Свои записи после Cloze
 

@@ -1,10 +1,10 @@
 ---
 sidebar_position: 18
 title: Moving from Notion to LifeWell
-description: "How to move from Notion to LifeWell, how they differ and what each costs. Checked 2026-11-26."
+description: "How to move from Notion to LifeWell, how they differ and what each costs. Checked 2026-12-20."
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: The LifeWell team
 ---
 
@@ -14,7 +14,7 @@ Notion is a workspace you build yourself — pages, databases, a calendar — an
 
 LifeWell is already built. People, memories, a tree, health and appointments are shaped and linked to each other, with nothing to design.
 
-Last checked 2026-11-26. Notion beside LifeWell, on the app: [LifeWell and Notion](https://lifewell.aoneahsan.com/compare/notion).
+Last checked 2026-12-20. Notion beside LifeWell, on the app: [LifeWell and Notion](https://lifewell.aoneahsan.com/compare/notion).
 
 ## Out of a Notion database
 

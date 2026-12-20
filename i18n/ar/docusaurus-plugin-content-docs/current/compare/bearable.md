@@ -1,10 +1,10 @@
 ---
 sidebar_position: 27
 title: "الانتقال من Bearable إلى LifeWell"
-description: "نقل تاريخك من Bearable إلى LifeWell، والفروق والأسعار. روجعت في 2026-11-26."
+description: "نقل تاريخك من Bearable إلى LifeWell، والفروق والأسعار. روجعت في 2026-12-20."
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: فريق LifeWell
 ---
 
@@ -14,7 +14,7 @@ last_update:
 
 يضع LifeWell السجل الصحي بجانب بقية الحياة: الأشخاص والذكريات والمواعيد.
 
-آخر مراجعة في 2026-11-26. [Bearable وLifeWell في مقارنة واحدة](https://lifewell.aoneahsan.com/compare/bearable).
+آخر مراجعة في 2026-12-20. [Bearable وLifeWell في مقارنة واحدة](https://lifewell.aoneahsan.com/compare/bearable).
 
 ## مغادرة Bearable مع الاحتفاظ بتاريخك \{#leaving-bearable-with-your-history}
 

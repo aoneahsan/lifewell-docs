@@ -1,10 +1,10 @@
 ---
 sidebar_position: 26
 title: Moving from CareClinic to LifeWell
-description: "How to move from CareClinic to LifeWell, how they differ and what each costs. Checked 2026-11-26."
+description: "How to move from CareClinic to LifeWell, how they differ and what each costs. Checked 2026-12-20."
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: The LifeWell team
 ---
 
@@ -14,7 +14,7 @@ CareClinic is for managing a chronic condition: symptoms, medications, labs, vac
 
 LifeWell keeps a plainer record of medications, results and appointments on a free plan, alongside the people in your life.
 
-Last checked 2026-11-26. The side-by-side is on [LifeWell and CareClinic](https://lifewell.aoneahsan.com/compare/careclinic).
+Last checked 2026-12-20. The side-by-side is on [LifeWell and CareClinic](https://lifewell.aoneahsan.com/compare/careclinic).
 
 ## Moving records out of CareClinic
 

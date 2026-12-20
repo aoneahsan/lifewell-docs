@@ -1,10 +1,10 @@
 ---
 sidebar_position: 3
 title: "الانتقال من Ancestry إلى LifeWell"
-description: "كيف تنقل ما يخص عائلتك من Ancestry إلى LifeWell، وأوجه الاختلاف والتكلفة. روجعت في 2026-11-26."
+description: "كيف تنقل ما يخص عائلتك من Ancestry إلى LifeWell، وأوجه الاختلاف والتكلفة. روجعت في 2026-12-20."
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: فريق LifeWell
 ---
 
@@ -14,7 +14,7 @@ Ancestry خدمة بحث مدفوعة، قوتها أرشيف سجلات من أ
 
 لا يبحث LifeWell في التاريخ. يحتفظ بالأشخاص الذين تعرفهم، مجاناً، مع ذكرياتهم ومواعيدهم.
 
-آخر مراجعة في 2026-11-26. لكل صف أدناه رابط إلى مصدره، وتجد المقارنة الكاملة في [LifeWell وAncestry](https://lifewell.aoneahsan.com/compare/ancestry).
+آخر مراجعة في 2026-12-20. لكل صف أدناه رابط إلى مصدره، وتجد المقارنة الكاملة في [LifeWell وAncestry](https://lifewell.aoneahsan.com/compare/ancestry).
 
 ## من شجرة Ancestry إلى سجل LifeWell \{#from-an-ancestry-tree-to-a-lifewell-record}
 

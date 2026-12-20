@@ -1,10 +1,10 @@
 ---
 sidebar_position: 21
 title: TickTickからLifeWellへ移る
-description: "TickTickからLifeWellへ移る方法、両者の違いと費用。2026-11-26確認。"
+description: "TickTickからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。"
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: The LifeWell team
 ---
 
@@ -14,7 +14,7 @@ TickTickはタスク、習慣、カレンダーを各プラットフォームの
 
 LifeWellのカレンダーは人物に関わる予定のためにあり、その人たちに思い出、家系図、健康記録を結び付けます。
 
-最終確認日：2026-11-26。項目ごとの比較は[LifeWellとTickTick](https://lifewell.aoneahsan.com/compare/ticktick)をご覧ください。
+最終確認日：2026-12-20。項目ごとの比較は[LifeWellとTickTick](https://lifewell.aoneahsan.com/compare/ticktick)をご覧ください。
 
 ## TickTickとLifeWellを併用する
 

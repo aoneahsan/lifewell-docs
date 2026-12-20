@@ -1,10 +1,10 @@
 ---
 sidebar_position: 27
 title: 从 Bearable 转到 LifeWell
-description: "了解如何从 Bearable 转到 LifeWell、两者的区别和费用。核查日期：2026-11-26。"
+description: "了解如何从 Bearable 转到 LifeWell、两者的区别和费用。核查日期：2026-12-20。"
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: LifeWell 团队
 ---
 
@@ -14,7 +14,7 @@ Bearable 面向长期患病的人，展示症状、情绪、睡眠与用药在�
 
 LifeWell 则把健康记录放在生活其他部分旁边：人物、回忆和预约。
 
-最后核查：2026-11-26。两款产品的对比见 [LifeWell 与 Bearable](https://lifewell.aoneahsan.com/compare/bearable)。
+最后核查：2026-12-20。两款产品的对比见 [LifeWell 与 Bearable](https://lifewell.aoneahsan.com/compare/bearable)。
 
 ## 带着历史记录离开 Bearable
 

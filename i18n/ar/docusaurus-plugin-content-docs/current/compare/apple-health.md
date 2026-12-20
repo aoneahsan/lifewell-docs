@@ -1,10 +1,10 @@
 ---
 sidebar_position: 28
 title: "الانتقال من Apple Health إلى LifeWell"
-description: "كيفية نقل ما تحتاجه من Apple Health إلى LifeWell، وأوجه الاختلاف والتكلفة. روجعت في 2026-11-26."
+description: "كيفية نقل ما تحتاجه من Apple Health إلى LifeWell، وأوجه الاختلاف والتكلفة. روجعت في 2026-12-20."
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: فريق LifeWell
 ---
 
@@ -14,7 +14,7 @@ last_update:
 
 LifeWell لمن يستخدم Android أو الويب ويريد حفظ سجله الصحي إلى جانب الأشخاص والذكريات والمواعيد في حياته.
 
-آخر مراجعة في 2026-11-26. [مقارنة LifeWell وApple Health مع المصادر](https://lifewell.aoneahsan.com/compare/apple-health).
+آخر مراجعة في 2026-12-20. [مقارنة LifeWell وApple Health مع المصادر](https://lifewell.aoneahsan.com/compare/apple-health).
 
 ## من سجل iPhone إلى LifeWell \{#from-an-iphone-record-to-lifewell}
 

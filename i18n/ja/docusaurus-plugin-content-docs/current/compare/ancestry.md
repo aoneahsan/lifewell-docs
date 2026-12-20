@@ -1,10 +1,10 @@
 ---
 sidebar_position: 3
 title: AncestryからLifeWellへ移る
-description: "AncestryからLifeWellへ移る方法、両者の違いと費用。2026-11-26確認。"
+description: "AncestryからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。"
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: The LifeWell team
 ---
 
@@ -14,7 +14,7 @@ Ancestryは有料の家族史調査サービスです。月額契約で、記録
 
 LifeWellは過去の資料調査をしません。実際に知っている人を、思い出や予定とともに無料で記録します。
 
-最終確認日：2026-11-26。以下の各行には出典へのリンクがあります。詳しい比較は[LifeWellとAncestry](https://lifewell.aoneahsan.com/compare/ancestry)をご覧ください。
+最終確認日：2026-12-20。以下の各行には出典へのリンクがあります。詳しい比較は[LifeWellとAncestry](https://lifewell.aoneahsan.com/compare/ancestry)をご覧ください。
 
 ## Ancestryの家系図からLifeWellの記録へ
 

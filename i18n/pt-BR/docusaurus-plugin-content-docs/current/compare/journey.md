@@ -1,10 +1,10 @@
 ---
 sidebar_position: 11
 title: Migrar do Journey para o LifeWell
-description: "Como migrar do Journey para o LifeWell, as diferenças e os preços de cada um. Conferido em 26/11/2026."
+description: "Como migrar do Journey para o LifeWell, as diferenças e os preços de cada um. Conferido em 20/12/2026."
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: Equipe LifeWell
 ---
 
@@ -14,7 +14,7 @@ O Journey é um diário com uma versão gratuita por tempo indeterminado. A assi
 
 No LifeWell, as pessoas têm tanta importância quanto os dias. Cada memória é ligada a quem participou dela, ao lado da árvore de família, saúde e compromissos.
 
-Última conferência: 26/11/2026. Compare os dois em [LifeWell e Journey](https://lifewell.aoneahsan.com/compare/journey).
+Última conferência: 20/12/2026. Compare os dois em [LifeWell e Journey](https://lifewell.aoneahsan.com/compare/journey).
 
 ## Das entradas do diário para as pessoas
 

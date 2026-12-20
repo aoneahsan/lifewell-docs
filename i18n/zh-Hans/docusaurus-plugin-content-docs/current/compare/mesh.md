@@ -1,10 +1,10 @@
 ---
 sidebar_position: 14
 title: 从 Mesh 转到 LifeWell
-description: "了解如何从 Mesh 转到 LifeWell、两者的区别和费用。核查日期：2026-11-26。"
+description: "了解如何从 Mesh 转到 LifeWell、两者的区别和费用。核查日期：2026-12-20。"
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: LifeWell 团队
 ---
 
@@ -14,7 +14,7 @@ Mesh 用来维系庞大的职业人脉。它从邮件、LinkedIn 和日历导入
 
 LifeWell 记录的是家人与朋友，而不是职业人脉。回忆和健康记录放在每个人名下，免费方案无需信用卡。
 
-最后核查：2026-11-26。并列对比见 [LifeWell 与 Mesh](https://lifewell.aoneahsan.com/compare/mesh)。
+最后核查：2026-12-20。并列对比见 [LifeWell 与 Mesh](https://lifewell.aoneahsan.com/compare/mesh)。
 
 ## 从 Mesh 中挑出家人与朋友
 

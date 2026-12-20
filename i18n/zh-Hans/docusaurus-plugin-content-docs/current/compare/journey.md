@@ -1,10 +1,10 @@
 ---
 sidebar_position: 11
 title: 从 Journey 转到 LifeWell
-description: "了解如何从 Journey 转到 LifeWell、两者的区别和费用。核查日期：2026-11-26。"
+description: "了解如何从 Journey 转到 LifeWell、两者的区别和费用。核查日期：2026-12-20。"
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: LifeWell 团队
 ---
 
@@ -14,7 +14,7 @@ Journey 是日记应用：免费版可一直使用，会员方案增加端到端
 
 LifeWell 同样看重日子里的人。一段回忆会放在其中人物的记录下，旁边是家族树、健康记录和预约。
 
-最后核查：2026-11-26。应用内的两款产品对比见 [LifeWell 与 Journey](https://lifewell.aoneahsan.com/compare/journey)。
+最后核查：2026-12-20。应用内的两款产品对比见 [LifeWell 与 Journey](https://lifewell.aoneahsan.com/compare/journey)。
 
 ## 从日记条目转到人物
 

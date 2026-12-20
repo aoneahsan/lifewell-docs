@@ -1,10 +1,10 @@
 ---
 sidebar_position: 12
 title: Pasar de Tinybeans a LifeWell
-description: "Cómo pasar de Tinybeans a LifeWell, en qué se diferencian y cuánto cuesta cada uno. Revisado el 26 de noviembre de 2026."
+description: "Cómo pasar de Tinybeans a LifeWell, en qué se diferencian y cuánto cuesta cada uno. Revisado el 20 de diciembre de 2026."
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: El equipo LifeWell
 ---
 
@@ -16,7 +16,7 @@ por correo, y ese flujo sencillo es el centro del producto.
 LifeWell está pensado para continuar después de la infancia. Las mismas personas conservan su árbol, sus
 recuerdos y su salud. Los límites del plan Free están publicados en detalle.
 
-Última revisión: 26 de noviembre de 2026. La comparación en la aplicación:
+Última revisión: 20 de diciembre de 2026. La comparación en la aplicación:
 [LifeWell y Tinybeans](https://lifewell.aoneahsan.com/compare/tinybeans).
 
 ## Cuando las fotos del bebé pasan a un registro familiar \{#when-the-baby-photos-become-a-family-record}

@@ -1,10 +1,10 @@
 ---
 sidebar_position: 24
 title: Moving from Medisafe to LifeWell
-description: "How to move from Medisafe to LifeWell, how they differ and what each costs. Checked 2026-11-26."
+description: "How to move from Medisafe to LifeWell, how they differ and what each costs. Checked 2026-12-20."
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: The LifeWell team
 ---
 
@@ -14,7 +14,7 @@ Medisafe was built around taking medication on time, with notifications for a ca
 
 LifeWell keeps medications as one page in a wider record of the people, memories and appointments of your life, and its prices are published.
 
-Last checked 2026-11-26. Medisafe and LifeWell on one page: [LifeWell and Medisafe](https://lifewell.aoneahsan.com/compare/medisafe).
+Last checked 2026-12-20. Medisafe and LifeWell on one page: [LifeWell and Medisafe](https://lifewell.aoneahsan.com/compare/medisafe).
 
 ## Moving a medicine list
 

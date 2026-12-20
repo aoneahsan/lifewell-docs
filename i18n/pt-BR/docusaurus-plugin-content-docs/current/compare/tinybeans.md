@@ -1,10 +1,10 @@
 ---
 sidebar_position: 12
 title: Migrar do Tinybeans para o LifeWell
-description: "Como migrar do Tinybeans para o LifeWell, as diferenças entre eles e quanto custam. Verificado em 2026-11-26."
+description: "Como migrar do Tinybeans para o LifeWell, as diferenças entre eles e quanto custam. Verificado em 2026-12-20."
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: Equipe LifeWell
 ---
 
@@ -14,7 +14,7 @@ O Tinybeans é um diário privado de fotos da infância. Os avós acompanham por
 
 O LifeWell acompanha a família além da infância. As mesmas pessoas passam a ter sua árvore genealógica, suas memórias e seus registros de saúde, e o plano gratuito está descrito por completo.
 
-Última verificação: 2026-11-26. Veja a comparação no aplicativo: [LifeWell e Tinybeans](https://lifewell.aoneahsan.com/compare/tinybeans).
+Última verificação: 2026-12-20. Veja a comparação no aplicativo: [LifeWell e Tinybeans](https://lifewell.aoneahsan.com/compare/tinybeans).
 
 ## Quando as fotos do bebê viram um registro da família
 

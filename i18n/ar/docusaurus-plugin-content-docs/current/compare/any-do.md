@@ -1,10 +1,10 @@
 ---
 sidebar_position: 22
 title: "الانتقال من Any.do إلى LifeWell"
-description: "كيف تنتقل من Any.do إلى LifeWell، وأين يختلفان، وما تكلفة كل منهما. تم التحقق في 2026-11-26."
+description: "كيف تنتقل من Any.do إلى LifeWell، وأين يختلفان، وما تكلفة كل منهما. تم التحقق في 2026-12-20."
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: فريق LifeWell
 ---
 
@@ -14,7 +14,7 @@ last_update:
 
 يختلف LifeWell فيما يحفظه سجل الأسرة: شجرة العائلة والذكريات والملاحظات الصحية والمواعيد الخاصة بكل شخص.
 
-آخر تحقق: 2026-11-26. شاهدهما معاً في [LifeWell وAny.do](https://lifewell.aoneahsan.com/compare/any-do).
+آخر تحقق: 2026-12-20. شاهدهما معاً في [LifeWell وAny.do](https://lifewell.aoneahsan.com/compare/any-do).
 
 ## توزيع ما في مساحة الأسرة \{#splitting-the-family-space}
 

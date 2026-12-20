@@ -1,10 +1,10 @@
 ---
 sidebar_position: 15
 title: Dex سے LifeWell کی طرف
-description: "Dex سے LifeWell پر آنے کا طریقہ، فرق اور قیمتیں۔ 2026-11-26 کو جانچ کی گئی۔"
+description: "Dex سے LifeWell پر آنے کا طریقہ، فرق اور قیمتیں۔ 2026-12-20 کو جانچ کی گئی۔"
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: LifeWell کی ٹیم
 ---
 
@@ -14,7 +14,7 @@ Dex رابطوں کی ڈیجیٹل ڈائری ہے۔ یہ LinkedIn، ای میل
 
 LifeWell اہم لوگوں کا مفت ریکارڈ ہے، جس میں ہر نام کے ساتھ خاندانی شجرہ، صحت اور ملاقاتیں بھی رہتی ہیں۔
 
-آخری جانچ 2026-11-26 کو ہوئی۔ ایک صفحے پر موازنہ: [LifeWell اور Dex](https://lifewell.aoneahsan.com/compare/dex)۔
+آخری جانچ 2026-12-20 کو ہوئی۔ ایک صفحے پر موازنہ: [LifeWell اور Dex](https://lifewell.aoneahsan.com/compare/dex)۔
 
 ## رابطوں کی فہرست سے ذاتی ریکارڈ تک
 
@@ -43,9 +43,9 @@ Speak it کی ہر ریکارڈنگ صرف آپ کی ہے اور آپ کے حذ�
 
 | منصوبہ | قیمت | ماخذ |
 |---|---|---|
-| Premium | $12 ماہانہ (ماہانہ بل؛ سالانہ اختیار پر 40% اور سہ ماہی پر 20% رعایت درج ہے) | <a href="https://getdex.com/pricing" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
-| Professional | $20 ماہانہ | <a href="https://getdex.com/pricing" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
-| Team | $40 ماہانہ فی صارف، ماہانہ بل | <a href="https://getdex.com/pricing" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
+| Premium | $12 ماہانہ (سالانہ بل؛ سہ ماہی بل پر $16 ماہانہ، ماہانہ بل پر $20) | <a href="https://getdex.com/pricing" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
+| Professional | $20 ماہانہ (سالانہ بل؛ سہ ماہی بل پر $27 ماہانہ، ماہانہ بل پر $34) | <a href="https://getdex.com/pricing" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
+| Team | $39 ماہانہ فی نشست، سالانہ بل ($468 سالانہ)؛ ماہانہ بل پر $49 فی نشست | <a href="https://getdex.com/pricing" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
 
 LifeWell کی قیمتیں [منصوبوں کے صفحے](https://lifewell.aoneahsan.com/plans) پر ہیں۔
 

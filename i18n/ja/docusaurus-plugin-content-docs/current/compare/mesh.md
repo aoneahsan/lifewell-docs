@@ -1,10 +1,10 @@
 ---
 sidebar_position: 14
 title: MeshからLifeWellへ移る
-description: "MeshからLifeWellへ移る方法、両者の違いと費用。2026-11-26確認。"
+description: "MeshからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。"
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: The LifeWell team
 ---
 
@@ -14,7 +14,7 @@ Meshは大きな仕事上の人脈を保つためのサービスです。メー�
 
 LifeWellは人脈管理ではなく、家族や友人のためのものです。人物ごとに思い出と健康を置け、無料プランにカードは要りません。
 
-最終確認日：2026-11-26。両者を並べた[LifeWellとMesh](https://lifewell.aoneahsan.com/compare/mesh)をご覧ください。
+最終確認日：2026-12-20。両者を並べた[LifeWellとMesh](https://lifewell.aoneahsan.com/compare/mesh)をご覧ください。
 
 ## Meshから家族と友人を選ぶ
 

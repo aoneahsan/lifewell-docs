@@ -1,10 +1,10 @@
 ---
 sidebar_position: 15
 title: Dex से LifeWell पर आना
-description: "Dex से LifeWell पर कैसे आएँ, दोनों में क्या अंतर है और उनकी कीमत क्या है। जाँच की तारीख: 2026-11-26।"
+description: "Dex से LifeWell पर कैसे आएँ, दोनों में क्या अंतर है और उनकी कीमत क्या है। जाँच की तारीख: 2026-12-20।"
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: LifeWell टीम
 ---
 
@@ -14,7 +14,7 @@ Dex एक डिजिटल संपर्क पुस्तिका है
 
 LifeWell आपके महत्वपूर्ण लोगों का मुफ़्त रिकॉर्ड है। हर नाम के साथ वंशवृक्ष, स्वास्थ्य जानकारी और मुलाक़ातें रखी जा सकती हैं।
 
-पिछली जाँच 2026-11-26 को हुई थी। दोनों का मिलान एक पृष्ठ पर देखें: [LifeWell और Dex](https://lifewell.aoneahsan.com/compare/dex)।
+पिछली जाँच 2026-12-20 को हुई थी। दोनों का मिलान एक पृष्ठ पर देखें: [LifeWell और Dex](https://lifewell.aoneahsan.com/compare/dex)।
 
 ## संपर्क पुस्तिका से लोगों के रिकॉर्ड तक
 
@@ -43,9 +43,9 @@ Speak it की हर रिकॉर्डिंग सिर्फ़ आप�
 
 | प्लान | कीमत | स्रोत |
 |---|---|---|
-| Premium | मासिक भुगतान पर $12 प्रति माह; सालाना पर 40% और तिमाही पर 20% की छूट दिखाई गई थी | <a href="https://getdex.com/pricing" target="_blank" rel="noopener noreferrer nofollow">उनका पृष्ठ</a> |
-| Professional | $20 प्रति माह | <a href="https://getdex.com/pricing" target="_blank" rel="noopener noreferrer nofollow">उनका पृष्ठ</a> |
-| Team | प्रति उपयोगकर्ता $40 प्रति माह, मासिक बिल | <a href="https://getdex.com/pricing" target="_blank" rel="noopener noreferrer nofollow">उनका पृष्ठ</a> |
+| Premium | $12 प्रति माह, सालाना बिल; तिमाही बिल पर $16 और मासिक बिल पर $20 | <a href="https://getdex.com/pricing" target="_blank" rel="noopener noreferrer nofollow">उनका पृष्ठ</a> |
+| Professional | $20 प्रति माह, सालाना बिल; तिमाही बिल पर $27 और मासिक बिल पर $34 | <a href="https://getdex.com/pricing" target="_blank" rel="noopener noreferrer nofollow">उनका पृष्ठ</a> |
+| Team | प्रति सीट $39 प्रति माह, सालाना बिल ($468 सालाना); मासिक बिल पर $49 | <a href="https://getdex.com/pricing" target="_blank" rel="noopener noreferrer nofollow">उनका पृष्ठ</a> |
 
 LifeWell की कीमतें [प्लान पृष्ठ](https://lifewell.aoneahsan.com/plans) पर हैं।
 

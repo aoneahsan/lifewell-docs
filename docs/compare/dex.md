@@ -1,10 +1,10 @@
 ---
 sidebar_position: 15
 title: Moving from Dex to LifeWell
-description: "How to move from Dex to LifeWell, how they differ and what each costs. Checked 2026-11-26."
+description: "How to move from Dex to LifeWell, how they differ and what each costs. Checked 2026-12-20."
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: The LifeWell team
 ---
 
@@ -14,7 +14,7 @@ Dex is a digital rolodex. It syncs LinkedIn, email and calendar into one contact
 
 LifeWell is a free record of the people who matter, with a family tree and their health and appointments beside each name.
 
-Last checked 2026-11-26. Dex and LifeWell on one page: [LifeWell and Dex](https://lifewell.aoneahsan.com/compare/dex).
+Last checked 2026-12-20. Dex and LifeWell on one page: [LifeWell and Dex](https://lifewell.aoneahsan.com/compare/dex).
 
 ## From a rolodex to a record
 
@@ -43,9 +43,9 @@ Each Speak it recording is yours alone, kept until you delete it. It has no iPho
 
 | Plan | Price | Source |
 |---|---|---|
-| Premium | $12 a month (monthly; annual shown as 40% off, quarterly 20% off) | <a href="https://getdex.com/pricing" target="_blank" rel="noopener noreferrer nofollow">their page</a> |
-| Professional | $20 a month | <a href="https://getdex.com/pricing" target="_blank" rel="noopener noreferrer nofollow">their page</a> |
-| Team | $40 a month (per user, billed monthly) | <a href="https://getdex.com/pricing" target="_blank" rel="noopener noreferrer nofollow">their page</a> |
+| Premium | $12 a month (billed annually; $16 a month billed quarterly, $20 billed monthly) | <a href="https://getdex.com/pricing" target="_blank" rel="noopener noreferrer nofollow">their page</a> |
+| Professional | $20 a month (billed annually; $27 a month billed quarterly, $34 billed monthly) | <a href="https://getdex.com/pricing" target="_blank" rel="noopener noreferrer nofollow">their page</a> |
+| Team | $39 a month (per seat, billed annually at $468 a year; $49 per seat billed monthly) | <a href="https://getdex.com/pricing" target="_blank" rel="noopener noreferrer nofollow">their page</a> |
 
 LifeWell's prices are on the [plans page](https://lifewell.aoneahsan.com/plans).
 

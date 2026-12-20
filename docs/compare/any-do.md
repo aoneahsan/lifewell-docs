@@ -1,10 +1,10 @@
 ---
 sidebar_position: 22
 title: Moving from Any.do to LifeWell
-description: "How to move from Any.do to LifeWell, how they differ and what each costs. Checked 2026-11-26."
+description: "How to move from Any.do to LifeWell, how they differ and what each costs. Checked 2026-12-20."
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: The LifeWell team
 ---
 
@@ -14,7 +14,7 @@ Any.do gives a household one shared space for chores, groceries and reminders, f
 
 Where LifeWell differs is what a family record holds: the tree, the memories, the health notes and the appointments of each person.
 
-Last checked 2026-11-26. The two on one page: [LifeWell and Any.do](https://lifewell.aoneahsan.com/compare/any-do).
+Last checked 2026-12-20. The two on one page: [LifeWell and Any.do](https://lifewell.aoneahsan.com/compare/any-do).
 
 ## Splitting the family space
 

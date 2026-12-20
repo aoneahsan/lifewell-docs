@@ -1,10 +1,10 @@
 ---
 sidebar_position: 2
 title: Переход с FamilySearch на LifeWell
-description: "Как перейти с FamilySearch на LifeWell, чем они различаются и сколько стоят. Проверено 26 ноября 2026 г."
+description: "Как перейти с FamilySearch на LifeWell, чем они различаются и сколько стоят. Проверено 20 декабря 2026 г."
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: Команда LifeWell
 ---
 
@@ -14,7 +14,7 @@ FamilySearch — бесплатный некоммерческий сайт ис
 
 LifeWell — для родственников, которым вы ещё можете позвонить. Дерево остаётся личным, а рядом с людьми хранятся воспоминания, встречи и сведения о здоровье.
 
-Последняя проверка: 26 ноября 2026 г. Сравнение с источниками: [LifeWell и FamilySearch](https://lifewell.aoneahsan.com/compare/familysearch).
+Последняя проверка: 20 декабря 2026 г. Сравнение с источниками: [LifeWell и FamilySearch](https://lifewell.aoneahsan.com/compare/familysearch).
 
 ## Перенос своей ветви
 

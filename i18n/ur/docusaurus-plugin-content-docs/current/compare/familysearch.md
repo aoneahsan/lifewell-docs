@@ -1,10 +1,10 @@
 ---
 sidebar_position: 2
 title: FamilySearch سے LifeWell پر آنا
-description: "FamilySearch سے LifeWell پر خاندانی شجرہ کیسے لائیں، دونوں میں کیا فرق ہے اور قیمت کیا ہے۔ 2026-11-26 کو جانچا گیا۔"
+description: "FamilySearch سے LifeWell پر خاندانی شجرہ کیسے لائیں، دونوں میں کیا فرق ہے اور قیمت کیا ہے۔ 2026-12-20 کو جانچا گیا۔"
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: LifeWell ٹیم
 ---
 
@@ -14,7 +14,7 @@ FamilySearch خاندان کی تاریخ کی مفت غیر منافع بخش �
 
 LifeWell ان گھر والوں کے لیے ہے جنہیں آپ آج بھی فون کر سکتے ہیں۔ آپ شجرہ نجی طور پر رکھتے ہیں، اور انہی لوگوں کے ساتھ ان کی یادیں، ملاقاتیں اور صحت کا ریکارڈ بھی رکھتے ہیں۔
 
-آخری جانچ 2026-11-26 کو ہوئی۔ ہر ماخذ کے ساتھ دونوں کا موازنہ: [LifeWell اور FamilySearch](https://lifewell.aoneahsan.com/compare/familysearch)۔
+آخری جانچ 2026-12-20 کو ہوئی۔ ہر ماخذ کے ساتھ دونوں کا موازنہ: [LifeWell اور FamilySearch](https://lifewell.aoneahsan.com/compare/familysearch)۔
 
 ## اپنے خاندان کی شاخ ساتھ لانا {/* #bringing-your-branch-across */}
 

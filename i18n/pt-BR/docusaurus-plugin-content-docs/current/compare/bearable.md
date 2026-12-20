@@ -1,10 +1,10 @@
 ---
 sidebar_position: 27
 title: Migrar do Bearable para o LifeWell
-description: "Como migrar do Bearable para o LifeWell, as diferenças e os preços de cada um. Conferido em 26/11/2026."
+description: "Como migrar do Bearable para o LifeWell, as diferenças e os preços de cada um. Conferido em 20/12/2026."
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: Equipe LifeWell
 ---
 
@@ -14,7 +14,7 @@ O Bearable ajuda quem vive com condições de longa duração a acompanhar, ao l
 
 O LifeWell mantém o registro de saúde ao lado do restante da vida: pessoas, memórias e compromissos.
 
-Última conferência: 26/11/2026. Veja [Bearable e LifeWell lado a lado](https://lifewell.aoneahsan.com/compare/bearable).
+Última conferência: 20/12/2026. Veja [Bearable e LifeWell lado a lado](https://lifewell.aoneahsan.com/compare/bearable).
 
 ## Sair do Bearable com seu histórico
 

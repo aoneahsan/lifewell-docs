@@ -1,10 +1,10 @@
 ---
 sidebar_position: 22
 title: Any.do سے LifeWell کی طرف
-description: "Any.do سے LifeWell پر آنے کا طریقہ، دونوں میں فرق اور قیمتیں۔ 2026-11-26 کو جانچ کی گئی۔"
+description: "Any.do سے LifeWell پر آنے کا طریقہ، دونوں میں فرق اور قیمتیں۔ 2026-12-20 کو جانچ کی گئی۔"
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: LifeWell کی ٹیم
 ---
 
@@ -14,7 +14,7 @@ Any.do گھر والوں کو کاموں، سودا سلف اور یاد دہا�
 
 LifeWell میں خاندان کے ریکارڈ کی نوعیت الگ ہے: ہر فرد کا شجرے میں مقام، یادداشتیں، صحت سے متعلق نوٹس اور ملاقاتیں۔
 
-آخری جانچ 2026-11-26 کو ہوئی۔ دونوں کا موازنہ ایک صفحے پر: [LifeWell اور Any.do](https://lifewell.aoneahsan.com/compare/any-do)۔
+آخری جانچ 2026-12-20 کو ہوئی۔ دونوں کا موازنہ ایک صفحے پر: [LifeWell اور Any.do](https://lifewell.aoneahsan.com/compare/any-do)۔
 
 ## خاندان کی مشترک جگہ کو تقسیم کرنا
 

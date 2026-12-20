@@ -1,10 +1,10 @@
 ---
 sidebar_position: 13
 title: Pasar de Monica a LifeWell
-description: "Cómo pasar de Monica a LifeWell, sus diferencias y precios. Comprobado el 26 de noviembre de 2026."
+description: "Cómo pasar de Monica a LifeWell, sus diferencias y precios. Comprobado el 20 de diciembre de 2026."
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: El equipo de LifeWell
 ---
 
@@ -14,7 +14,7 @@ Monica es un gestor personal de relaciones de código abierto. Puedes alojarlo g
 
 LifeWell es una aplicación alojada que puedes usar hoy en Android o la web. Añade recuerdos, árbol familiar y datos de salud a los registros de esas personas.
 
-Comprobado el 26 de noviembre de 2026. Comparación con fuentes: [LifeWell y Monica](https://lifewell.aoneahsan.com/compare/monica).
+Comprobado el 20 de diciembre de 2026. Comparación con fuentes: [LifeWell y Monica](https://lifewell.aoneahsan.com/compare/monica).
 
 ## Pasar tus contactos desde Monica \{#moving-your-people-out-of-monica}
 

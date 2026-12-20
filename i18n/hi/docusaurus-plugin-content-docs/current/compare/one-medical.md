@@ -1,10 +1,10 @@
 ---
 sidebar_position: 33
 title: One Medical से LifeWell पर आना
-description: "One Medical से LifeWell पर कैसे आएँ, दोनों में क्या अंतर है और उनकी कीमत क्या है। जाँच की तारीख: 2026-11-26।"
+description: "One Medical से LifeWell पर कैसे आएँ, दोनों में क्या अंतर है और उनकी कीमत क्या है। जाँच की तारीख: 2026-12-20।"
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: LifeWell टीम
 ---
 
@@ -14,7 +14,7 @@ One Medical स्वयं डॉक्टर की सेवा है: अ�
 
 LifeWell उपचार की सेवा नहीं है। यह अलग-अलग क्लिनिक की मुलाक़ातों और स्वास्थ्य जानकारी का आपका अपना मुफ़्त रिकॉर्ड है, जो जीवन के लोगों के साथ रहता है।
 
-पिछली जाँच 2026-11-26 को हुई थी। स्रोतों सहित तुलना देखें: [LifeWell और One Medical](https://lifewell.aoneahsan.com/compare/one-medical)।
+पिछली जाँच 2026-12-20 को हुई थी। स्रोतों सहित तुलना देखें: [LifeWell और One Medical](https://lifewell.aoneahsan.com/compare/one-medical)।
 
 ## One Medical की मुलाक़ातों का अपना रिकॉर्ड रखना
 
@@ -39,7 +39,7 @@ One Medical के सदस्यता पृष्ठ पर हर व्य
 
 | प्लान | कीमत | स्रोत |
 |---|---|---|
-| Personal Membership | $199 सालाना; रद्द करने तक जारी रहती है; उपचार का बिल बीमा के ज़रिए अलग से बनता है | <a href="https://www.onemedical.com/membership/" target="_blank" rel="noopener noreferrer nofollow">उनका पृष्ठ</a> |
+| Membership | Amazon Prime के साथ $99 सालाना, या 3 महीने के $27; क्लिनिक और वीडियो विज़िट का बिल आपसे या आपके बीमा से अलग बनता है | <a href="https://www.onemedical.com/membership/" target="_blank" rel="noopener noreferrer nofollow">उनका पृष्ठ</a> |
 
 LifeWell का Free प्लान मुफ़्त है। Pro और Family [प्लान पृष्ठ](https://lifewell.aoneahsan.com/plans) पर हैं।
 

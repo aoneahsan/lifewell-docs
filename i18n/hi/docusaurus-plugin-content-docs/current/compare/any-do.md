@@ -1,10 +1,10 @@
 ---
 sidebar_position: 22
 title: Any.do से LifeWell पर आना
-description: "Any.do से LifeWell पर कैसे आएँ, दोनों में क्या अंतर है और उनकी कीमत क्या है। जाँच की तारीख: 2026-11-26।"
+description: "Any.do से LifeWell पर कैसे आएँ, दोनों में क्या अंतर है और उनकी कीमत क्या है। जाँच की तारीख: 2026-12-20।"
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: LifeWell टीम
 ---
 
@@ -14,7 +14,7 @@ Any.do घर के काम, किराने का सामान और
 
 LifeWell की अलग बात परिवार के रिकॉर्ड में है: हर व्यक्ति से जुड़ा वंशवृक्ष, यादें, स्वास्थ्य नोट्स और मुलाक़ातें एक जगह रहती हैं।
 
-पिछली जाँच 2026-11-26 को हुई थी। दोनों का एक पृष्ठ पर मिलान देखें: [LifeWell और Any.do](https://lifewell.aoneahsan.com/compare/any-do)।
+पिछली जाँच 2026-12-20 को हुई थी। दोनों का एक पृष्ठ पर मिलान देखें: [LifeWell और Any.do](https://lifewell.aoneahsan.com/compare/any-do)।
 
 ## परिवार की जानकारी कहाँ रखें
 

@@ -1,10 +1,10 @@
 ---
 sidebar_position: 3
 title: Passer d’Ancestry à LifeWell
-description: "Comment passer d’Ancestry à LifeWell, ce qui les distingue et leurs tarifs. Vérifié le 26 novembre 2026."
+description: "Comment passer d’Ancestry à LifeWell, ce qui les distingue et leurs tarifs. Vérifié le 20 décembre 2026."
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: L’équipe LifeWell
 ---
 
@@ -14,7 +14,7 @@ Ancestry est un service de recherche payant. Sa force, ce sont ses archives : 
 
 LifeWell ne fait aucune recherche historique. Il garde une trace des personnes que vous connaissez, gratuitement, avec leurs souvenirs et leurs rendez-vous.
 
-Dernière vérification le 26 novembre 2026. Chaque ligne ci-dessous renvoie à sa source ; la comparaison complète figure sur [LifeWell et Ancestry](https://lifewell.aoneahsan.com/compare/ancestry).
+Dernière vérification le 20 décembre 2026. Chaque ligne ci-dessous renvoie à sa source ; la comparaison complète figure sur [LifeWell et Ancestry](https://lifewell.aoneahsan.com/compare/ancestry).
 
 ## D’un arbre Ancestry à une fiche LifeWell \{#from-an-ancestry-tree-to-a-lifewell-record}
 

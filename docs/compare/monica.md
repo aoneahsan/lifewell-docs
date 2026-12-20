@@ -1,10 +1,10 @@
 ---
 sidebar_position: 13
 title: Moving from Monica to LifeWell
-description: "How to move from Monica to LifeWell, how they differ and what each costs. Checked 2026-11-26."
+description: "How to move from Monica to LifeWell, how they differ and what each costs. Checked 2026-12-20."
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: The LifeWell team
 ---
 
@@ -14,7 +14,7 @@ Monica is an open-source personal CRM, free to run on your own server, with a ho
 
 LifeWell is a hosted app you can use today, on Android or the web. It puts memories, a family tree and health records on those same people.
 
-Last checked 2026-11-26. Both, with sources, on [LifeWell and Monica](https://lifewell.aoneahsan.com/compare/monica).
+Last checked 2026-12-20. Both, with sources, on [LifeWell and Monica](https://lifewell.aoneahsan.com/compare/monica).
 
 ## Moving your people out of Monica
 

@@ -1,10 +1,10 @@
 ---
 sidebar_position: 2
 title: Migrar do FamilySearch para o LifeWell
-description: "Como migrar do FamilySearch para o LifeWell, as diferenças e os preços de cada um. Conferido em 26/11/2026."
+description: "Como migrar do FamilySearch para o LifeWell, as diferenças e os preços de cada um. Conferido em 20/12/2026."
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: Equipe LifeWell
 ---
 
@@ -14,7 +14,7 @@ O FamilySearch é um site gratuito de história da família, administrado por um
 
 O LifeWell serve para a família com quem você ainda pode conversar. A árvore fica privada, e as mesmas pessoas têm memórias, compromissos e informações de saúde ligados a elas.
 
-Última conferência: 26/11/2026. Veja os dois, com as fontes, em [LifeWell e FamilySearch](https://lifewell.aoneahsan.com/compare/familysearch).
+Última conferência: 20/12/2026. Veja os dois, com as fontes, em [LifeWell e FamilySearch](https://lifewell.aoneahsan.com/compare/familysearch).
 
 ## Trazer seu ramo da árvore
 

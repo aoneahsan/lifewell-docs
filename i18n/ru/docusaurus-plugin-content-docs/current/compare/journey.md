@@ -1,10 +1,10 @@
 ---
 sidebar_position: 11
 title: Переход с Journey на LifeWell
-description: "Как перейти с Journey на LifeWell, чем они различаются и сколько стоят. Проверено 26 ноября 2026 г."
+description: "Как перейти с Journey на LifeWell, чем они различаются и сколько стоят. Проверено 20 декабря 2026 г."
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: Команда LifeWell
 ---
 
@@ -14,7 +14,7 @@ Journey — дневник с бесплатной версией без сро�
 
 LifeWell хранит записи не только по дням, но и рядом с людьми, о которых они. Воспоминание связано с человеком, семейным деревом, сведениями о здоровье и встречами.
 
-Последняя проверка: 26 ноября 2026 г. Сравнение в приложении: [LifeWell и Journey](https://lifewell.aoneahsan.com/compare/journey).
+Последняя проверка: 20 декабря 2026 г. Сравнение в приложении: [LifeWell и Journey](https://lifewell.aoneahsan.com/compare/journey).
 
 ## От дневника к людям
 

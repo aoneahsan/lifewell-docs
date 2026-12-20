@@ -1,10 +1,10 @@
 ---
 sidebar_position: 16
 title: Migrar do Covve para o LifeWell
-description: "Como migrar do Covve para o LifeWell, as diferenças e os preços de cada um. Conferido em 26/11/2026."
+description: "Como migrar do Covve para o LifeWell, as diferenças e os preços de cada um. Conferido em 20/12/2026."
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: Equipe LifeWell
 ---
 
@@ -14,7 +14,7 @@ O Covve serve a quem volta de eventos com uma pilha de cartões de visita. Ele d
 
 O LifeWell é para as pessoas que não são oportunidades de negócio: família e amigos, com memórias, árvore e saúde num registro gratuito.
 
-Última conferência: 26/11/2026. A comparação completa está em [LifeWell e Covve](https://lifewell.aoneahsan.com/compare/covve).
+Última conferência: 20/12/2026. A comparação completa está em [LifeWell e Covve](https://lifewell.aoneahsan.com/compare/covve).
 
 ## Levar os contatos pessoais do Covve
 

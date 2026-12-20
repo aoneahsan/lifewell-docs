@@ -1,10 +1,10 @@
 ---
 sidebar_position: 14
 title: Migrar do Mesh para o LifeWell
-description: "Como migrar do Mesh para o LifeWell, as diferenças e os preços de cada um. Conferido em 26/11/2026."
+description: "Como migrar do Mesh para o LifeWell, as diferenças e os preços de cada um. Conferido em 20/12/2026."
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: Equipe LifeWell
 ---
 
@@ -14,7 +14,7 @@ O Mesh ajuda a manter uma rede profissional ativa. Importa contatos de e-mail, L
 
 O LifeWell é para familiares e amigos, não para uma rede profissional. Memórias e saúde ficam junto de cada pessoa, e o plano gratuito dispensa cartão.
 
-Última conferência: 26/11/2026. Compare os dois em [LifeWell e Mesh](https://lifewell.aoneahsan.com/compare/mesh).
+Última conferência: 20/12/2026. Compare os dois em [LifeWell e Mesh](https://lifewell.aoneahsan.com/compare/mesh).
 
 ## Escolher familiares e amigos entre os contatos do Mesh
 

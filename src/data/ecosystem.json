@@ -432,8 +432,8 @@
       "name": "macleanup",
       "category": "desktop-app-cli",
       "mainOrder": 18,
-      "liveUrl": "https://github.com/aoneahsan/macleanup",
-      "docsUrl": null,
+      "liveUrl": "https://macleanup.aoneahsan.com",
+      "docsUrl": "https://macleanup-docs.aoneahsan.com",
       "platforms": {},
       "palette": {
         "accent": "#64748b"
@@ -595,7 +595,7 @@
     },
     {
       "id": "rentparty",
-      "name": "RentParty",
+      "name": "Rent Party",
       "category": "web-app",
       "mainOrder": 1,
       "liveUrl": "https://rentparty.aoneahsan.com",
@@ -719,7 +719,7 @@
       "id": "strata-storage",
       "name": "Strata Storage",
       "category": "package",
-      "liveUrl": "https://www.npmjs.com/package/strata-storage",
+      "liveUrl": "https://stratastorage.aoneahsan.com",
       "docsUrl": "https://stratastorage-docs.aoneahsan.com",
       "platforms": {
         "npm": "https://www.npmjs.com/package/strata-storage"

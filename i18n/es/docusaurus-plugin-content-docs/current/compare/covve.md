@@ -1,10 +1,10 @@
 ---
 sidebar_position: 16
 title: Pasar de Covve a LifeWell
-description: "Cómo pasar de Covve a LifeWell, sus diferencias y precios. Comprobado el 26 de noviembre de 2026."
+description: "Cómo pasar de Covve a LifeWell, sus diferencias y precios. Comprobado el 20 de diciembre de 2026."
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: El equipo de LifeWell
 ---
 
@@ -14,7 +14,7 @@ Covve está pensado para quien vuelve de un evento con tarjetas de presentación
 
 LifeWell se ocupa de las personas que no son posibles clientes: familiares y amigos, con recuerdos, árbol y datos de salud reunidos en un registro gratuito.
 
-Comprobado el 26 de noviembre de 2026. Comparación completa: [LifeWell y Covve](https://lifewell.aoneahsan.com/compare/covve).
+Comprobado el 20 de diciembre de 2026. Comparación completa: [LifeWell y Covve](https://lifewell.aoneahsan.com/compare/covve).
 
 ## Sacar los contactos personales de Covve \{#taking-the-personal-contacts-out-of-covve}
 

@@ -1,10 +1,10 @@
 ---
 sidebar_position: 14
 title: Moving from Mesh to LifeWell
-description: "How to move from Mesh to LifeWell, how they differ and what each costs. Checked 2026-11-26."
+description: "How to move from Mesh to LifeWell, how they differ and what each costs. Checked 2026-12-20."
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: The LifeWell team
 ---
 
@@ -14,7 +14,7 @@ Mesh keeps a large professional network warm. It imports contacts from email, Li
 
 LifeWell is for family and friends rather than a network. Memories and health sit with each person, and the free plan needs no card.
 
-Last checked 2026-11-26. See the two side by side on [LifeWell and Mesh](https://lifewell.aoneahsan.com/compare/mesh).
+Last checked 2026-12-20. See the two side by side on [LifeWell and Mesh](https://lifewell.aoneahsan.com/compare/mesh).
 
 ## Picking family and friends out of Mesh
 

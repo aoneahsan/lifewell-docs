@@ -1,10 +1,10 @@
 ---
 sidebar_position: 32
 title: Pasar de Elfie a LifeWell
-description: "Cómo pasar de Elfie a LifeWell, sus diferencias y precios. Comprobado el 26 de noviembre de 2026."
+description: "Cómo pasar de Elfie a LifeWell, sus diferencias y precios. Comprobado el 20 de diciembre de 2026."
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: El equipo de LifeWell
 ---
 
@@ -14,7 +14,7 @@ Elfie es una aplicación gratuita para signos vitales y medicación que entrega 
 
 LifeWell no da monedas ni premia rachas por registrar acciones de salud. Guarda esos datos junto a las personas, recuerdos y citas de tu vida, sin juzgarte. Sus puntos de recomendación opcionales son independientes del seguimiento de salud.
 
-Comprobado el 26 de noviembre de 2026. Comparación: [LifeWell y Elfie](https://lifewell.aoneahsan.com/compare/elfie).
+Comprobado el 20 de diciembre de 2026. Comparación: [LifeWell y Elfie](https://lifewell.aoneahsan.com/compare/elfie).
 
 ## Trasladar tus mediciones \{#moving-your-readings}
 

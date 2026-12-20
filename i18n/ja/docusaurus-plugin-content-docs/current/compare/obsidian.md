@@ -1,10 +1,10 @@
 ---
 sidebar_position: 23
 title: ObsidianからLifeWellへ移る
-description: "ObsidianからLifeWellへ移る方法、両者の違いと費用。2026-11-26確認。"
+description: "ObsidianからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。"
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: The LifeWell team
 ---
 
@@ -14,7 +14,7 @@ Obsidianはメモを自分の端末に通常のファイルとして保存しま
 
 LifeWellでは自分で設計しなくても、人、家系図、思い出、健康、予定が結び付いた構成を使えます。
 
-最終確認日：2026-11-26。[LifeWellとObsidian](https://lifewell.aoneahsan.com/compare/obsidian)で比較できます。
+最終確認日：2026-12-20。[LifeWellとObsidian](https://lifewell.aoneahsan.com/compare/obsidian)で比較できます。
 
 ## ファイルの保管庫から人物の記録へ
 

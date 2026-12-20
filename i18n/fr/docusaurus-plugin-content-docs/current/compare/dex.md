@@ -1,10 +1,10 @@
 ---
 sidebar_position: 15
 title: Passer de Dex à LifeWell
-description: "Comment passer de Dex à LifeWell, ce qui les distingue et leurs tarifs. Vérifié le 26 novembre 2026."
+description: "Comment passer de Dex à LifeWell, ce qui les distingue et leurs tarifs. Vérifié le 20 décembre 2026."
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: L’équipe LifeWell
 ---
 
@@ -14,7 +14,7 @@ Dex est un carnet d’adresses numérique. Il synchronise LinkedIn, la messageri
 
 LifeWell est une fiche gratuite pour les personnes qui comptent, avec un arbre familial, leurs informations de santé et leurs rendez-vous à côté de chaque nom.
 
-Dernière vérification le 26 novembre 2026. Dex et LifeWell sur une page : [LifeWell et Dex](https://lifewell.aoneahsan.com/compare/dex).
+Dernière vérification le 20 décembre 2026. Dex et LifeWell sur une page : [LifeWell et Dex](https://lifewell.aoneahsan.com/compare/dex).
 
 ## Du carnet d’adresses à la fiche personnelle \{#from-a-rolodex-to-a-record}
 
@@ -43,9 +43,9 @@ Chaque enregistrement de Parlez, c’est écrit n’appartient qu’à vous et r
 
 | Offre | Tarif | Source |
 |---|---|---|
-| Premium | 12 $ par mois (paiement mensuel ; tarif annuel affiché avec 40 % de réduction, tarif trimestriel avec 20 %) | <a href="https://getdex.com/pricing" target="_blank" rel="noopener noreferrer nofollow">leur page</a> |
-| Professional | 20 $ par mois | <a href="https://getdex.com/pricing" target="_blank" rel="noopener noreferrer nofollow">leur page</a> |
-| Team | 40 $ par mois (par utilisateur, facturation mensuelle) | <a href="https://getdex.com/pricing" target="_blank" rel="noopener noreferrer nofollow">leur page</a> |
+| Premium | 12 $ par mois (facturation annuelle ; 16 $ en facturation trimestrielle, 20 $ en facturation mensuelle) | <a href="https://getdex.com/pricing" target="_blank" rel="noopener noreferrer nofollow">leur page</a> |
+| Professional | 20 $ par mois (facturation annuelle ; 27 $ en facturation trimestrielle, 34 $ en facturation mensuelle) | <a href="https://getdex.com/pricing" target="_blank" rel="noopener noreferrer nofollow">leur page</a> |
+| Team | 39 $ par mois (par place, facturation annuelle, soit 468 $ par an ; 49 $ en facturation mensuelle) | <a href="https://getdex.com/pricing" target="_blank" rel="noopener noreferrer nofollow">leur page</a> |
 
 Les tarifs de LifeWell figurent sur la [page des offres](https://lifewell.aoneahsan.com/plans).
 

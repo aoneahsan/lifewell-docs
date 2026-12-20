@@ -1,10 +1,10 @@
 ---
 sidebar_position: 16
 title: Moving from Covve to LifeWell
-description: "How to move from Covve to LifeWell, how they differ and what each costs. Checked 2026-11-26."
+description: "How to move from Covve to LifeWell, how they differ and what each costs. Checked 2026-12-20."
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: The LifeWell team
 ---
 
@@ -14,7 +14,7 @@ Covve is for people who come home from events with a stack of business cards. It
 
 LifeWell is for the people who are not leads. Family and friends, with their memories, tree and health in one free record.
 
-Last checked 2026-11-26. The full comparison is on [LifeWell and Covve](https://lifewell.aoneahsan.com/compare/covve).
+Last checked 2026-12-20. The full comparison is on [LifeWell and Covve](https://lifewell.aoneahsan.com/compare/covve).
 
 ## Taking the personal contacts out of Covve
 

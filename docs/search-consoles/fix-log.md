@@ -4,6 +4,18 @@ Fixed path in every repo (`aoneahsan-cccs-search-issue-remediation`). Newest fir
 `docusaurus.config.ts` and skipped by `plugins/i18n-gate.ts`. The audit session retests with the commands under
 **Retest**.
 
+## Comparison guides: rival prices read again · 2026-12-20
+
+Status: **pending deploy**. No contract covers the price tables; `yarn typecheck` passes.
+
+| Guide | What was wrong | Root fix | Live proof |
+|---|---|---|---|
+| `/compare/dex` | Team at $40 a month, billed monthly | $39 a seat billed annually, $49 monthly; Premium and Professional now give all three billing periods. English guide and nine translated copies | pending deploy |
+| `/compare/remento` | $99 with no sale | $84 holiday sale, usual $99, in ten copies | pending deploy |
+| `/compare/one-medical` | $199 a year | $99 a year with Amazon Prime, or $27 for 3 months, in ten copies | pending deploy |
+| 30 of 32 guides | "Checked 2026-11-26" in the description, the text and `last_update` | 2026-12-20 in ten copies each | pending deploy |
+| `/compare/findmypast`, `/compare/mychart`, the index | their pages refused the reader (403) | unchanged; they keep 2026-11-26 | — |
+
 ## aoneahsan/lifewell-docs#1 boxes 2 and 3, and projects-finalization-record#2 (A, B) · 2026-12-19
 
 Status: **live-verified 2026-12-19**. `yarn seo:contract` reported 2,660 problems on the published

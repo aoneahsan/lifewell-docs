@@ -1,10 +1,10 @@
 ---
 sidebar_position: 22
 title: Migrar do Any.do para o LifeWell
-description: "Como migrar do Any.do para o LifeWell, as diferenças e os preços de cada um. Conferido em 26/11/2026."
+description: "Como migrar do Any.do para o LifeWell, as diferenças e os preços de cada um. Conferido em 20/12/2026."
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: Equipe LifeWell
 ---
 
@@ -14,7 +14,7 @@ O Any.do oferece à família um espaço compartilhado gratuito para tarefas dom�
 
 A diferença está no que os registros de uma família guardam: árvore, memórias, informações de saúde e compromissos de cada pessoa.
 
-Última conferência: 26/11/2026. Veja os dois lado a lado em [LifeWell e Any.do](https://lifewell.aoneahsan.com/compare/any-do).
+Última conferência: 20/12/2026. Veja os dois lado a lado em [LifeWell e Any.do](https://lifewell.aoneahsan.com/compare/any-do).
 
 ## Dividir o espaço da família
 

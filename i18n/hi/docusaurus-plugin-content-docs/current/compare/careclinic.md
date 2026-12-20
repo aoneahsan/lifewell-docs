@@ -1,10 +1,10 @@
 ---
 sidebar_position: 26
 title: CareClinic से LifeWell पर आना
-description: "CareClinic से LifeWell पर कैसे आएँ, दोनों में क्या अंतर है और उनकी कीमत क्या है। जाँच की तारीख: 2026-11-26।"
+description: "CareClinic से LifeWell पर कैसे आएँ, दोनों में क्या अंतर है और उनकी कीमत क्या है। जाँच की तारीख: 2026-12-20।"
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: LifeWell टीम
 ---
 
@@ -14,7 +14,7 @@ CareClinic लंबे समय से चली आ रही स्वास
 
 LifeWell मुफ़्त प्लान पर दवाओं, नतीजों और मुलाक़ातों का सरल रिकॉर्ड रखता है, आपके जीवन के लोगों के साथ।
 
-पिछली जाँच 2026-11-26 को हुई थी। दोनों की तुलना [LifeWell और CareClinic](https://lifewell.aoneahsan.com/compare/careclinic) पर है।
+पिछली जाँच 2026-12-20 को हुई थी। दोनों की तुलना [LifeWell और CareClinic](https://lifewell.aoneahsan.com/compare/careclinic) पर है।
 
 ## CareClinic से रिकॉर्ड लाना
 

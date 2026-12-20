@@ -1,10 +1,10 @@
 ---
 sidebar_position: 31
 title: Evergreen Life سے LifeWell کی طرف
-description: "Evergreen Life سے LifeWell پر آنے کا طریقہ، فرق اور قیمت۔ 2026-11-26 کو جانچ کی گئی۔"
+description: "Evergreen Life سے LifeWell پر آنے کا طریقہ، فرق اور قیمت۔ 2026-12-20 کو جانچ کی گئی۔"
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: LifeWell کی ٹیم
 ---
 
@@ -14,7 +14,7 @@ Evergreen Life برطانیہ میں ان لوگوں کے لیے مفت ایپ �
 
 LifeWell انگلینڈ سے باہر کے شخص، یا اس فرد کے لیے موزوں ہے جو اپنے زیرِ نگہداشت ہر شخص کا ریکارڈ خود لکھنا چاہتا ہے، یادداشتوں اور شجرے کے ساتھ۔
 
-آخری جانچ 2026-11-26 کو ہوئی۔ قطار بہ قطار موازنہ: [LifeWell اور Evergreen Life](https://lifewell.aoneahsan.com/compare/evergreen-life)۔
+آخری جانچ 2026-12-20 کو ہوئی۔ قطار بہ قطار موازنہ: [LifeWell اور Evergreen Life](https://lifewell.aoneahsan.com/compare/evergreen-life)۔
 
 ## GP کے ریکارڈ کے ساتھ استعمال
 

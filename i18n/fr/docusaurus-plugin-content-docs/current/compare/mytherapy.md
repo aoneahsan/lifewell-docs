@@ -1,10 +1,10 @@
 ---
 sidebar_position: 25
 title: Passer de MyTherapy à LifeWell
-description: "Comment passer de MyTherapy à LifeWell, ce qui les distingue et ce qu'ils coûtent. Vérifié le 26 novembre 2026."
+description: "Comment passer de MyTherapy à LifeWell, ce qui les distingue et ce qu'ils coûtent. Vérifié le 20 décembre 2026."
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: L’équipe LifeWell
 ---
 
@@ -14,7 +14,7 @@ MyTherapy propose gratuitement des rappels de médicaments et un journal des pri
 
 LifeWell conserve les médicaments avec la personne concernée — ses souvenirs, l’arbre familial et ce que vous souhaitez garder du reste de votre vie.
 
-Dernière vérification le 26 novembre 2026. Les deux produits et leurs sources : [LifeWell et MyTherapy](https://lifewell.aoneahsan.com/compare/mytherapy).
+Dernière vérification le 20 décembre 2026. Les deux produits et leurs sources : [LifeWell et MyTherapy](https://lifewell.aoneahsan.com/compare/mytherapy).
 
 ## Du plan MyTherapy à LifeWell \{#from-mytherapys-plan-to-lifewell}
 

@@ -1,10 +1,10 @@
 ---
 sidebar_position: 32
 title: Elfie سے LifeWell پر آنا
-description: "Elfie سے LifeWell پر ریڈنگز کیسے لائیں، دونوں میں کیا فرق ہے اور قیمت کیا ہے۔ 2026-11-26 کو جانچا گیا۔"
+description: "Elfie سے LifeWell پر ریڈنگز کیسے لائیں، دونوں میں کیا فرق ہے اور قیمت کیا ہے۔ 2026-12-20 کو جانچا گیا۔"
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: LifeWell ٹیم
 ---
 
@@ -14,7 +14,7 @@ Elfie جسمانی پیمائشوں اور دواؤں کی مفت ایپ ہے ج
 
 LifeWell صحت سے متعلق کام درج کرنے پر سکے یا مسلسل دنوں کے انعام نہیں دیتا۔ یہ صحت کا خاموش ریکارڈ ہے جو آپ کی زندگی کے لوگوں، یادوں اور ملاقاتوں کے ساتھ رہتا ہے۔ اس کے اختیاری ریفرل پوائنٹس صحت کی نگرانی سے الگ ہیں۔
 
-آخری جانچ 2026-11-26 کو ہوئی۔ ایپ میں موازنہ: [LifeWell اور Elfie](https://lifewell.aoneahsan.com/compare/elfie)۔
+آخری جانچ 2026-12-20 کو ہوئی۔ ایپ میں موازنہ: [LifeWell اور Elfie](https://lifewell.aoneahsan.com/compare/elfie)۔
 
 ## اپنی ریڈنگز لانا {/* #moving-your-readings */}
 

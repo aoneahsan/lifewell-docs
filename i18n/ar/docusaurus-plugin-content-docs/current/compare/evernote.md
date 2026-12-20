@@ -1,10 +1,10 @@
 ---
 sidebar_position: 19
 title: "الانتقال من Evernote إلى LifeWell"
-description: "نقل ملاحظاتك من Evernote إلى LifeWell، والفروق والأسعار. روجعت في 2026-11-26."
+description: "نقل ملاحظاتك من Evernote إلى LifeWell، والفروق والأسعار. روجعت في 2026-12-20."
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: فريق LifeWell
 ---
 
@@ -14,7 +14,7 @@ last_update:
 
 في LifeWell الملاحظات جزء من سجل الأشخاص، وتبقى بجانب ذكرياتهم وصحتهم ومواعيدهم.
 
-آخر مراجعة في 2026-11-26. [مقارنة LifeWell وEvernote](https://lifewell.aoneahsan.com/compare/evernote).
+آخر مراجعة في 2026-12-20. [مقارنة LifeWell وEvernote](https://lifewell.aoneahsan.com/compare/evernote).
 
 ## من الدفاتر إلى الأشخاص \{#from-notebooks-to-people}
 

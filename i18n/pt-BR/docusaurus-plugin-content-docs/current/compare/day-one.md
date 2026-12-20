@@ -1,10 +1,10 @@
 ---
 sidebar_position: 7
 title: Migrar do Day One para o LifeWell
-description: "Como migrar do Day One para o LifeWell, as diferenças e os preços de cada um. Conferido em 26/11/2026."
+description: "Como migrar do Day One para o LifeWell, as diferenças e os preços de cada um. Conferido em 20/12/2026."
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: Equipe LifeWell
 ---
 
@@ -14,7 +14,7 @@ O Day One é um diário para escrever todos os dias. Oferece criptografia de pon
 
 O LifeWell organiza uma memória junto das pessoas a quem ela se refere, e seu plano gratuito não limita cada entrada a uma foto.
 
-Última conferência: 26/11/2026. Veja os dois em [LifeWell e Day One](https://lifewell.aoneahsan.com/compare/day-one).
+Última conferência: 20/12/2026. Veja os dois em [LifeWell e Day One](https://lifewell.aoneahsan.com/compare/day-one).
 
 ## Transformar entradas do diário em memórias
 

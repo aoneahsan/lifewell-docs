@@ -1,10 +1,10 @@
 ---
 sidebar_position: 25
 title: MyTherapy سے LifeWell کی طرف
-description: "MyTherapy سے LifeWell پر آنے کا طریقہ، فرق اور قیمت۔ 2026-11-26 کو جانچ کی گئی۔"
+description: "MyTherapy سے LifeWell پر آنے کا طریقہ، فرق اور قیمت۔ 2026-12-20 کو جانچ کی گئی۔"
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: LifeWell کی ٹیم
 ---
 
@@ -14,7 +14,7 @@ MyTherapy دواؤں کی مفت یاد دہانیاں اور خوراک لین�
 
 LifeWell دواؤں کا ریکارڈ متعلقہ شخص کے ساتھ رکھتا ہے: اس کی یادداشتیں، خاندانی شجرہ اور زندگی کے دوسرے اندراجات بھی ساتھ ہوتے ہیں۔
 
-آخری جانچ 2026-11-26 کو ہوئی۔ ماخذوں سمیت موازنہ: [LifeWell اور MyTherapy](https://lifewell.aoneahsan.com/compare/mytherapy)۔
+آخری جانچ 2026-12-20 کو ہوئی۔ ماخذوں سمیت موازنہ: [LifeWell اور MyTherapy](https://lifewell.aoneahsan.com/compare/mytherapy)۔
 
 ## MyTherapy کے منصوبے سے LifeWell تک
 

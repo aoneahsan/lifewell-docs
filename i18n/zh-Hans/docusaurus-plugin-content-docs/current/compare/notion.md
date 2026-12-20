@@ -1,10 +1,10 @@
 ---
 sidebar_position: 18
 title: 从 Notion 转到 LifeWell
-description: "了解如何从 Notion 转到 LifeWell、两者的区别和费用。核查日期：2026-11-26。"
+description: "了解如何从 Notion 转到 LifeWell、两者的区别和费用。核查日期：2026-12-20。"
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: LifeWell 团队
 ---
 
@@ -14,7 +14,7 @@ Notion 是由您自己搭建的工作空间：页面、数据库和日历，也�
 
 LifeWell 已经搭好。人物、回忆、家族树、健康记录和预约都有现成的结构，并且彼此相连，无须自行设计。
 
-最后核查：2026-11-26。应用内对比见 [LifeWell 与 Notion](https://lifewell.aoneahsan.com/compare/notion)。
+最后核查：2026-12-20。应用内对比见 [LifeWell 与 Notion](https://lifewell.aoneahsan.com/compare/notion)。
 
 ## 从 Notion 数据库移出
 

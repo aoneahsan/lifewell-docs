@@ -1,10 +1,10 @@
 ---
 sidebar_position: 9
 title: Переход с Remento на LifeWell
-description: "Как перейти с Remento на LifeWell, чем они различаются и сколько стоят. Проверено 26 ноября 2026 г."
+description: "Как перейти с Remento на LifeWell, чем они различаются и сколько стоят. Проверено 20 декабря 2026 г."
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: Команда LifeWell
 ---
 
@@ -14,7 +14,7 @@ Remento сохраняет голос родителя. Он присылает 
 
 LifeWell не создаёт книгу. Это бесплатное место для людей, их воспоминаний, дерева и встреч.
 
-Последняя проверка: 26 ноября 2026 г. Все приведённые факты также есть в сравнении [LifeWell и Remento](https://lifewell.aoneahsan.com/compare/remento).
+Последняя проверка: 20 декабря 2026 г. Все приведённые факты также есть в сравнении [LifeWell и Remento](https://lifewell.aoneahsan.com/compare/remento).
 
 ## После того как главы записаны
 
@@ -42,7 +42,7 @@ LifeWell не печатает книги или деревья.
 
 | План | Цена | Источник |
 |---|---|---|
-| Life Story Book | $99 в год: первый год с одной книгой в твёрдом переплёте; продление за $99 в год или $12 в месяц; дополнительные книги по $69 | <a href="https://www.remento.co/" target="_blank" rel="noopener noreferrer nofollow">страница сервиса</a> |
+| Life Story Book | $84 в год по текущему праздничному предложению, обычно $99: первый год с одной книгой в твёрдом переплёте; продление за $99 в год или $12 в месяц; дополнительные книги по $69 | <a href="https://www.remento.co/" target="_blank" rel="noopener noreferrer nofollow">страница сервиса</a> |
 
 У LifeWell есть бесплатный план; платные — на [странице планов](https://lifewell.aoneahsan.com/plans).
 

@@ -1,10 +1,10 @@
 ---
 sidebar_position: 24
 title: "الانتقال من Medisafe إلى LifeWell"
-description: "كيف تنتقل من Medisafe إلى LifeWell، وأين يختلفان، وما تكلفة كل منهما. تم التحقق في 2026-11-26."
+description: "كيف تنتقل من Medisafe إلى LifeWell، وأين يختلفان، وما تكلفة كل منهما. تم التحقق في 2026-12-20."
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: فريق LifeWell
 ---
 
@@ -14,7 +14,7 @@ last_update:
 
 يحفظ LifeWell الأدوية في صفحة واحدة ضمن سجل أوسع للأشخاص والذكريات والمواعيد في حياتك، وأسعاره منشورة.
 
-آخر تحقق: 2026-11-26. المقارنة في صفحة واحدة: [LifeWell وMedisafe](https://lifewell.aoneahsan.com/compare/medisafe).
+آخر تحقق: 2026-12-20. المقارنة في صفحة واحدة: [LifeWell وMedisafe](https://lifewell.aoneahsan.com/compare/medisafe).
 
 ## نقل قائمة الأدوية \{#moving-a-medicine-list}
 

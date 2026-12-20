@@ -1,10 +1,10 @@
 ---
 sidebar_position: 14
 title: "الانتقال من Mesh إلى LifeWell"
-description: "اختيار العائلة والأصدقاء من Mesh لسجل LifeWell، والفروق والأسعار. روجعت في 2026-11-26."
+description: "اختيار العائلة والأصدقاء من Mesh لسجل LifeWell، والفروق والأسعار. روجعت في 2026-12-20."
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: فريق LifeWell
 ---
 
@@ -14,7 +14,7 @@ last_update:
 
 LifeWell للعائلة والأصدقاء أكثر من الشبكات المهنية؛ تبقى ذكريات كل شخص وصحته معه، ولا تتطلب الخطة المجانية بطاقة دفع.
 
-آخر مراجعة في 2026-11-26. [LifeWell وMesh جنباً إلى جنب](https://lifewell.aoneahsan.com/compare/mesh).
+آخر مراجعة في 2026-12-20. [LifeWell وMesh جنباً إلى جنب](https://lifewell.aoneahsan.com/compare/mesh).
 
 ## اختيار العائلة والأصدقاء من Mesh \{#picking-family-and-friends-out-of-mesh}
 

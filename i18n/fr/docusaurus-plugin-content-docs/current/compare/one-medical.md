@@ -1,10 +1,10 @@
 ---
 sidebar_position: 33
 title: Passer de One Medical à LifeWell
-description: "Comment passer de One Medical à LifeWell, ce qui les distingue et ce qu'ils coûtent. Vérifié le 26 novembre 2026."
+description: "Comment passer de One Medical à LifeWell, ce qui les distingue et ce qu'ils coûtent. Vérifié le 20 décembre 2026."
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: L’équipe LifeWell
 ---
 
@@ -14,7 +14,7 @@ One Medical est un cabinet médical : un abonnement américain de soins primai
 
 LifeWell ne fournit pas de soins. C’est votre propre dossier de rendez-vous et de santé, d’une clinique à l’autre, conservé gratuitement avec les personnes de votre vie.
 
-Dernière vérification le 26 novembre 2026. Les deux produits et leurs sources : [LifeWell et One Medical](https://lifewell.aoneahsan.com/compare/one-medical).
+Dernière vérification le 20 décembre 2026. Les deux produits et leurs sources : [LifeWell et One Medical](https://lifewell.aoneahsan.com/compare/one-medical).
 
 ## Garder votre propre dossier des visites chez One Medical \{#keeping-your-own-record-of-one-medical-visits}
 
@@ -39,7 +39,7 @@ La page de l’abonnement One Medical n’indiquait ni dossier par personne, ni 
 
 | Formule | Prix | Source |
 |---|---|---|
-| Personal Membership | $199 par an (renouvelé jusqu’à résiliation ; les soins sont facturés séparément par l’assurance) | <a href="https://www.onemedical.com/membership/" target="_blank" rel="noopener noreferrer nofollow">leur page</a> |
+| Membership | 99 $ par an (avec Amazon Prime, ou 27 $ pour 3 mois ; les consultations au cabinet et en vidéo sont facturées séparément, à vous ou à votre assurance) | <a href="https://www.onemedical.com/membership/" target="_blank" rel="noopener noreferrer nofollow">leur page</a> |
 
 La formule Free de LifeWell ne coûte rien. Pro et Family figurent sur la [page des tarifs](https://lifewell.aoneahsan.com/plans).
 

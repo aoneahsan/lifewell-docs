@@ -1,10 +1,10 @@
 ---
 sidebar_position: 25
 title: Migrar do MyTherapy para o LifeWell
-description: "Como migrar do MyTherapy para o LifeWell, as diferenças e os preços de cada um. Conferido em 26/11/2026."
+description: "Como migrar do MyTherapy para o LifeWell, as diferenças e os preços de cada um. Conferido em 20/12/2026."
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: Equipe LifeWell
 ---
 
@@ -14,7 +14,7 @@ O MyTherapy oferece gratuitamente lembretes de medicamentos e um diário de dose
 
 O LifeWell mantém os medicamentos junto dos registros da pessoa: memórias, árvore familiar e o restante da vida.
 
-Última conferência: 26/11/2026. Veja [LifeWell e MyTherapy](https://lifewell.aoneahsan.com/compare/mytherapy) com fontes.
+Última conferência: 20/12/2026. Veja [LifeWell e MyTherapy](https://lifewell.aoneahsan.com/compare/mytherapy) com fontes.
 
 ## Do plano do MyTherapy para o LifeWell
 

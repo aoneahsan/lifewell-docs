@@ -1,10 +1,10 @@
 ---
 sidebar_position: 10
 title: "الانتقال من FamilyAlbum إلى LifeWell"
-description: "نقل صور العائلة من FamilyAlbum إلى LifeWell، والفروق والخطط. روجعت في 2026-11-26."
+description: "نقل صور العائلة من FamilyAlbum إلى LifeWell، والفروق والخطط. روجعت في 2026-12-20."
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: فريق LifeWell
 ---
 
@@ -14,7 +14,7 @@ FamilyAlbum ألبوم مجاني غير محدود لصور الطفل وفيد
 
 يضع LifeWell الألبوم داخل سجل العائلة كله؛ تظهر الشجرة والملاحظات الصحية والمواعيد بجانب الصور.
 
-آخر مراجعة في 2026-11-26. [المقارنة الكاملة بين LifeWell وFamilyAlbum](https://lifewell.aoneahsan.com/compare/familyalbum).
+آخر مراجعة في 2026-12-20. [المقارنة الكاملة بين LifeWell وFamilyAlbum](https://lifewell.aoneahsan.com/compare/familyalbum).
 
 ## نقل ألبوم طفل \{#bringing-a-childs-album-across}
 

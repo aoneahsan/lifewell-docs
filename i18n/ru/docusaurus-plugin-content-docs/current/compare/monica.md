@@ -1,10 +1,10 @@
 ---
 sidebar_position: 13
 title: Переход с Monica на LifeWell
-description: "Как перейти с Monica на LifeWell, чем они отличаются и сколько стоят. Проверено 26 ноября 2026 г."
+description: "Как перейти с Monica на LifeWell, чем они отличаются и сколько стоят. Проверено 20 декабря 2026 г."
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: Команда LifeWell
 ---
 
@@ -14,7 +14,7 @@ Monica — персональная CRM с открытым исходным к�
 
 LifeWell размещён для вас и доступен сейчас на Android и в браузере. К записям о тех же людях он добавляет воспоминания, семейное дерево и данные о здоровье.
 
-Последняя проверка — 26 ноября 2026 г. Сравнение с источниками: [LifeWell и Monica](https://lifewell.aoneahsan.com/compare/monica).
+Последняя проверка — 20 декабря 2026 г. Сравнение с источниками: [LifeWell и Monica](https://lifewell.aoneahsan.com/compare/monica).
 
 ## Перенесите людей из Monica
 

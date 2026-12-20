@@ -1,10 +1,10 @@
 {
   "card": "朋友们想玩一局能在回合中途暂停、之后再接着玩的房产游戏时,开的就是它。",
-  "title": "RentParty：随时暂停，再接着玩",
-  "intro": "RentParty 让地产游戏随时可以继续。轮流使用一部手机、与电脑角色对战或进入线上房间，都能玩同一张棋盘。",
+  "title": "Rent Party：随时暂停，再接着玩",
+  "intro": "Rent Party 让地产游戏随时可以继续。轮流使用一部手机、与电脑角色对战或进入线上房间，都能玩同一张棋盘。",
   "sections": [
     {
-      "heading": "RentParty 是什么游戏？",
+      "heading": "Rent Party 是什么游戏？",
       "body": "这是一款地产交易游戏，您可以中途停下，之后再继续。"
     },
     {
@@ -16,8 +16,8 @@
       "body": "游戏管理银行；重新开始时，地契仍在原位。"
     },
     {
-      "heading": "RentParty 与 LifeWell 有什么关系？",
-      "body": "LifeWell 保存您与他人共度的时刻。RentParty 是大家一起玩的游戏，也能暂停，等人齐了再继续。"
+      "heading": "Rent Party 与 LifeWell 有什么关系？",
+      "body": "LifeWell 保存您与他人共度的时刻。Rent Party 是大家一起玩的游戏，也能暂停，等人齐了再继续。"
     }
   ],
   "facts": [

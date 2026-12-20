@@ -1,10 +1,10 @@
 ---
 sidebar_position: 22
 title: Passer d’Any.do à LifeWell
-description: "Comment passer d’Any.do à LifeWell, ce qui les distingue et leurs tarifs. Vérifié le 26 novembre 2026."
+description: "Comment passer d’Any.do à LifeWell, ce qui les distingue et leurs tarifs. Vérifié le 20 décembre 2026."
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: L’équipe LifeWell
 ---
 
@@ -14,7 +14,7 @@ Any.do offre au foyer un espace partagé pour les tâches ménagères, les cours
 
 La différence de LifeWell tient à ce que contient la fiche d’une personne : l’arbre familial, les souvenirs, les notes de santé et les rendez-vous.
 
-Dernière vérification le 26 novembre 2026. Les deux produits sur une page : [LifeWell et Any.do](https://lifewell.aoneahsan.com/compare/any-do).
+Dernière vérification le 20 décembre 2026. Les deux produits sur une page : [LifeWell et Any.do](https://lifewell.aoneahsan.com/compare/any-do).
 
 ## Répartir les usages familiaux \{#splitting-the-family-space}
 

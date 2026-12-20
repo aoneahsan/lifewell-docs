@@ -1,10 +1,10 @@
 ---
 sidebar_position: 6
 title: 从 Gramps Web 转到 LifeWell
-description: "了解如何从 Gramps Web 转到 LifeWell、两者的区别和费用。核查日期：2026-11-26。"
+description: "了解如何从 Gramps Web 转到 LifeWell、两者的区别和费用。核查日期：2026-12-20。"
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: LifeWell 团队
 ---
 
@@ -14,7 +14,7 @@ Gramps Web 是免费、开源的家谱软件，由您在自己的服务器上运
 
 LifeWell 适合不想自己维护服务器的人。它由服务方托管，有 Android 应用，同一批人物名下也能保存回忆、预约和健康记录。
 
-最后核查：2026-11-26。附来源的对比见 [LifeWell 与 Gramps Web](https://lifewell.aoneahsan.com/compare/gramps-web)。
+最后核查：2026-12-20。附来源的对比见 [LifeWell 与 Gramps Web](https://lifewell.aoneahsan.com/compare/gramps-web)。
 
 ## 离开自己维护的服务器
 

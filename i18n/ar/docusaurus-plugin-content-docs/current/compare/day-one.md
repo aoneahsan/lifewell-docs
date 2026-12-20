@@ -1,10 +1,10 @@
 ---
 sidebar_position: 7
 title: "الانتقال من Day One إلى LifeWell"
-description: "نقل ذكرياتك من Day One إلى LifeWell، والفروق والأسعار. روجعت في 2026-11-26."
+description: "نقل ذكرياتك من Day One إلى LifeWell، والفروق والأسعار. روجعت في 2026-12-20."
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: فريق LifeWell
 ---
 
@@ -14,7 +14,7 @@ Day One دفتر يومي مشفر من طرف إلى طرف، يوفر أسئل
 
 يربط LifeWell الذكرى بالأشخاص الذين تخصهم، ولا تقف خطته المجانية عند صورة واحدة.
 
-آخر مراجعة في 2026-11-26. [مقارنة LifeWell وDay One](https://lifewell.aoneahsan.com/compare/day-one).
+آخر مراجعة في 2026-12-20. [مقارنة LifeWell وDay One](https://lifewell.aoneahsan.com/compare/day-one).
 
 ## تحويل اليوميات إلى ذكريات \{#turning-journal-entries-into-memories}
 

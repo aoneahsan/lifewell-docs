@@ -1,10 +1,10 @@
 ---
 sidebar_position: 10
 title: Migrar do FamilyAlbum para o LifeWell
-description: "Como migrar do FamilyAlbum para o LifeWell, as diferenças e os preços de cada um. Conferido em 26/11/2026."
+description: "Como migrar do FamilyAlbum para o LifeWell, as diferenças e os preços de cada um. Conferido em 20/12/2026."
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: Equipe LifeWell
 ---
 
@@ -14,7 +14,7 @@ O FamilyAlbum é um álbum gratuito e sem limite de fotos e vídeos de uma crian
 
 O LifeWell coloca o álbum dentro dos registros da família inteira. A árvore, as informações de saúde e os compromissos ficam ao lado das fotos.
 
-Última conferência: 26/11/2026. Veja a [comparação completa](https://lifewell.aoneahsan.com/compare/familyalbum).
+Última conferência: 20/12/2026. Veja a [comparação completa](https://lifewell.aoneahsan.com/compare/familyalbum).
 
 ## Trazer o álbum de uma criança
 

@@ -1,10 +1,10 @@
 ---
 sidebar_position: 16
 title: 从 Covve 转到 LifeWell
-description: "了解如何从 Covve 转到 LifeWell、两者的区别和费用。核查日期：2026-11-26。"
+description: "了解如何从 Covve 转到 LifeWell、两者的区别和费用。核查日期：2026-12-20。"
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: LifeWell 团队
 ---
 
@@ -14,7 +14,7 @@ Covve 适合参加活动后带回一叠名片的人。它可以扫描名片、�
 
 LifeWell 保存的则是那些不属于销售线索的人：家人与朋友，连同他们的回忆、关系树和健康内容，放在一份免费记录里。
 
-最后核查：2026-11-26。完整对比见 [LifeWell 与 Covve](https://lifewell.aoneahsan.com/compare/covve)。
+最后核查：2026-12-20。完整对比见 [LifeWell 与 Covve](https://lifewell.aoneahsan.com/compare/covve)。
 
 ## 从 Covve 移出私人联系人
 

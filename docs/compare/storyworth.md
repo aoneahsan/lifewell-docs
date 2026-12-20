@@ -1,10 +1,10 @@
 ---
 sidebar_position: 8
 title: Moving from Storyworth to LifeWell
-description: "How to move from Storyworth to LifeWell, how they differ and what each costs. Checked 2026-11-26."
+description: "How to move from Storyworth to LifeWell, how they differ and what each costs. Checked 2026-12-20."
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: The LifeWell team
 ---
 
@@ -14,7 +14,7 @@ Storyworth sends a parent or grandparent one question a week, by email or phone,
 
 LifeWell keeps the stories as you hear them, free, filed under the person who told them, for as long as you keep the record.
 
-Last checked 2026-11-26. The side-by-side is on [LifeWell and Storyworth](https://lifewell.aoneahsan.com/compare/storyworth).
+Last checked 2026-12-20. The side-by-side is on [LifeWell and Storyworth](https://lifewell.aoneahsan.com/compare/storyworth).
 
 ## Keeping the stories after the book
 

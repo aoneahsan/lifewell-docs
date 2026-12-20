@@ -1,10 +1,10 @@
 ---
 sidebar_position: 20
 title: Migrar do Todoist para o LifeWell
-description: "Como migrar do Todoist para o LifeWell, as diferenças entre eles e quanto custam. Verificado em 2026-11-26."
+description: "Como migrar do Todoist para o LifeWell, as diferenças entre eles e quanto custam. Verificado em 2026-12-20."
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: Equipe LifeWell
 ---
 
@@ -14,7 +14,7 @@ O Todoist é uma lista de tarefas: afazeres de hoje, projetos e lembretes, com u
 
 O LifeWell guarda compromissos ligados às pessoas do seu registro. Essas pessoas também têm memórias, uma árvore genealógica e registros de saúde.
 
-Última verificação: 2026-11-26. Veja a comparação com as fontes em [LifeWell e Todoist](https://lifewell.aoneahsan.com/compare/todoist).
+Última verificação: 2026-12-20. Veja a comparação com as fontes em [LifeWell e Todoist](https://lifewell.aoneahsan.com/compare/todoist).
 
 ## Usar os dois
 

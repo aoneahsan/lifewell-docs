@@ -1,10 +1,10 @@
 ---
 sidebar_position: 26
 title: 从 CareClinic 转到 LifeWell
-description: "了解如何从 CareClinic 转到 LifeWell、两者的区别和费用。核查日期：2026-11-26。"
+description: "了解如何从 CareClinic 转到 LifeWell、两者的区别和费用。核查日期：2026-12-20。"
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: LifeWell 团队
 ---
 
@@ -14,7 +14,7 @@ CareClinic 用于管理慢性病：把症状、药物、化验、疫苗和影像
 
 LifeWell 的 Free 方案提供较简洁的用药、检查结果和预约记录，并把它们放在您生活中的人旁边。
 
-最后核查：2026-11-26。并列对比见 [LifeWell 与 CareClinic](https://lifewell.aoneahsan.com/compare/careclinic)。
+最后核查：2026-12-20。并列对比见 [LifeWell 与 CareClinic](https://lifewell.aoneahsan.com/compare/careclinic)。
 
 ## 从 CareClinic 转出记录
 

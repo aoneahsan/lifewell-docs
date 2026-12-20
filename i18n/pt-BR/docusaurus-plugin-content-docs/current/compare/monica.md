@@ -1,10 +1,10 @@
 ---
 sidebar_position: 13
 title: Migrar do Monica para o LifeWell
-description: "Como migrar do Monica para o LifeWell, as diferenças e os preços de cada um. Conferido em 26/11/2026."
+description: "Como migrar do Monica para o LifeWell, as diferenças e os preços de cada um. Conferido em 20/12/2026."
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: Equipe LifeWell
 ---
 
@@ -14,7 +14,7 @@ O Monica é um gerenciador pessoal de relacionamentos de código aberto. Você p
 
 O LifeWell é hospedado e pode ser usado hoje no Android ou na web. Ele liga memórias, árvore familiar e informações de saúde às mesmas pessoas.
 
-Última conferência: 26/11/2026. Veja os dois com fontes em [LifeWell e Monica](https://lifewell.aoneahsan.com/compare/monica).
+Última conferência: 20/12/2026. Veja os dois com fontes em [LifeWell e Monica](https://lifewell.aoneahsan.com/compare/monica).
 
 ## Levar suas pessoas do Monica
 

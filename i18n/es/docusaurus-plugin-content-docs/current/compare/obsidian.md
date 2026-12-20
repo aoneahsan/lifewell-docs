@@ -1,10 +1,10 @@
 ---
 sidebar_position: 23
 title: Pasar de Obsidian a LifeWell
-description: "Cómo pasar de Obsidian a LifeWell, sus diferencias y precios. Comprobado el 26 de noviembre de 2026."
+description: "Cómo pasar de Obsidian a LifeWell, sus diferencias y precios. Comprobado el 20 de diciembre de 2026."
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: El equipo de LifeWell
 ---
 
@@ -14,7 +14,7 @@ Obsidian guarda las notas como archivos de texto en tu dispositivo. Su uso bási
 
 LifeWell proporciona una estructura ya preparada. Personas, árbol, recuerdos, salud y citas están vinculados entre sí.
 
-Comprobado el 26 de noviembre de 2026. Comparación: [LifeWell y Obsidian](https://lifewell.aoneahsan.com/compare/obsidian).
+Comprobado el 20 de diciembre de 2026. Comparación: [LifeWell y Obsidian](https://lifewell.aoneahsan.com/compare/obsidian).
 
 ## De una carpeta de notas a un registro \{#from-a-vault-to-a-record}
 

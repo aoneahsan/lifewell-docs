@@ -1,10 +1,10 @@
 ---
 sidebar_position: 3
 title: Moving from Ancestry to LifeWell
-description: "How to move from Ancestry to LifeWell, how they differ and what each costs. Checked 2026-11-26."
+description: "How to move from Ancestry to LifeWell, how they differ and what each costs. Checked 2026-12-20."
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: The LifeWell team
 ---
 
@@ -14,7 +14,7 @@ Ancestry is a paid research service. Its strength is the archive — record hint
 
 LifeWell does no historical research at all. It keeps the people you actually know, free, with their memories and appointments attached.
 
-Last checked 2026-11-26. Every row below links to the page it came from, and the full comparison is on [LifeWell and Ancestry](https://lifewell.aoneahsan.com/compare/ancestry).
+Last checked 2026-12-20. Every row below links to the page it came from, and the full comparison is on [LifeWell and Ancestry](https://lifewell.aoneahsan.com/compare/ancestry).
 
 ## From an Ancestry tree to a LifeWell record
 

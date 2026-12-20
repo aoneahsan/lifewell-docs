@@ -1,10 +1,10 @@
 ---
 sidebar_position: 6
 title: Переход с Gramps Web на LifeWell
-description: "Как перейти с Gramps Web на LifeWell, чем они отличаются и сколько стоят. Проверено 26 ноября 2026 г."
+description: "Как перейти с Gramps Web на LifeWell, чем они отличаются и сколько стоят. Проверено 20 декабря 2026 г."
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: Команда LifeWell
 ---
 
@@ -14,7 +14,7 @@ Gramps Web — бесплатный генеалогический проект 
 
 LifeWell подойдёт, если вы не хотите обслуживать сервер. Сервис размещён для вас, у него есть приложение для Android, а рядом с людьми в записях живут воспоминания, встречи и данные о здоровье.
 
-Последняя проверка — 26 ноября 2026 г. Сравнение с источниками: [LifeWell и Gramps Web](https://lifewell.aoneahsan.com/compare/gramps-web).
+Последняя проверка — 20 декабря 2026 г. Сравнение с источниками: [LifeWell и Gramps Web](https://lifewell.aoneahsan.com/compare/gramps-web).
 
 ## Если вы уходите со своего сервера
 

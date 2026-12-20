@@ -1,10 +1,10 @@
 ---
 sidebar_position: 16
 title: CovveからLifeWellへ移る
-description: "CovveからLifeWellへ移る方法、両者の違いと費用。2026-11-26確認。"
+description: "CovveからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。"
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: The LifeWell team
 ---
 
@@ -14,7 +14,7 @@ Covveは、イベントから名刺を何枚も持ち帰る人のためのアプ
 
 LifeWellで記録するのは見込み客ではない人たちです。家族や友人の思い出、家系図、健康を無料の記録にまとめます。
 
-最終確認日：2026-11-26。詳しい比較は[LifeWellとCovve](https://lifewell.aoneahsan.com/compare/covve)をご覧ください。
+最終確認日：2026-12-20。詳しい比較は[LifeWellとCovve](https://lifewell.aoneahsan.com/compare/covve)をご覧ください。
 
 ## Covveから私的な連絡先を移す
 

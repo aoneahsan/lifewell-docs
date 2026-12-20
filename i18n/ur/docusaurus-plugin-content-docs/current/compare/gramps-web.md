@@ -1,10 +1,10 @@
 ---
 sidebar_position: 6
 title: Gramps Web سے LifeWell پر آنا
-description: "Gramps Web سے LifeWell پر ریکارڈ کیسے لائیں، دونوں میں کیا فرق ہے اور قیمت کیا ہے۔ 2026-11-26 کو جانچا گیا۔"
+description: "Gramps Web سے LifeWell پر ریکارڈ کیسے لائیں، دونوں میں کیا فرق ہے اور قیمت کیا ہے۔ 2026-12-20 کو جانچا گیا۔"
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: LifeWell ٹیم
 ---
 
@@ -14,7 +14,7 @@ Gramps Web خاندانی تاریخ کا مفت، کھلے ماخذ کا نظا
 
 LifeWell اس شخص کے لیے ہے جو سرور کی دیکھ بھال نہیں کرنا چاہتا۔ یہ ہوسٹڈ ہے، Android ایپ رکھتا ہے، اور انہی لوگوں کے ساتھ یادیں، ملاقاتیں اور صحت کا ریکارڈ بھی رکھتا ہے۔
 
-آخری جانچ 2026-11-26 کو ہوئی۔ ماخذ کے ساتھ موازنہ: [LifeWell اور Gramps Web](https://lifewell.aoneahsan.com/compare/gramps-web)۔
+آخری جانچ 2026-12-20 کو ہوئی۔ ماخذ کے ساتھ موازنہ: [LifeWell اور Gramps Web](https://lifewell.aoneahsan.com/compare/gramps-web)۔
 
 ## اپنے زیرِ انتظام سرور سے آنا {/* #leaving-a-server-you-look-after */}
 

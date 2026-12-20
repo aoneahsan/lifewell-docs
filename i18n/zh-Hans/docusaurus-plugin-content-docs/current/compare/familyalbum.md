@@ -1,10 +1,10 @@
 ---
 sidebar_position: 10
 title: 从 FamilyAlbum 转到 LifeWell
-description: "了解如何从 FamilyAlbum 转到 LifeWell、两者的区别和费用。核查日期：2026-11-26。"
+description: "了解如何从 FamilyAlbum 转到 LifeWell、两者的区别和费用。核查日期：2026-12-20。"
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: LifeWell 团队
 ---
 
@@ -14,7 +14,7 @@ FamilyAlbum 是按月份整理、可与亲友分享的儿童照片和视频相�
 
 LifeWell 则把相册放进整个家庭的记录里，照片旁边还有家族树、健康笔记和预约。
 
-最后核查：2026-11-26。完整对比见 [LifeWell 与 FamilyAlbum](https://lifewell.aoneahsan.com/compare/familyalbum)。
+最后核查：2026-12-20。完整对比见 [LifeWell 与 FamilyAlbum](https://lifewell.aoneahsan.com/compare/familyalbum)。
 
 ## 整理孩子的相册
 

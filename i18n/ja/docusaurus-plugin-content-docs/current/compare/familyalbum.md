@@ -1,10 +1,10 @@
 ---
 sidebar_position: 10
 title: FamilyAlbumからLifeWellへ移る
-description: "FamilyAlbumからLifeWellへ移る方法、両者の違いと費用。2026-11-26確認。"
+description: "FamilyAlbumからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。"
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: The LifeWell team
 ---
 
@@ -14,7 +14,7 @@ FamilyAlbumは子どもの写真と動画を無制限に入れられる無料ア
 
 LifeWellではアルバムを家族全体の記録の中に置きます。写真の横に家系図、健康に関するメモ、予定があります。
 
-最終確認日：2026-11-26。詳しい比較は[LifeWellとFamilyAlbum](https://lifewell.aoneahsan.com/compare/familyalbum)をご覧ください。
+最終確認日：2026-12-20。詳しい比較は[LifeWellとFamilyAlbum](https://lifewell.aoneahsan.com/compare/familyalbum)をご覧ください。
 
 ## 子どものアルバムを移す
 

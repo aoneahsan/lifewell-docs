@@ -1,10 +1,10 @@
 ---
 sidebar_position: 23
 title: "الانتقال من Obsidian إلى LifeWell"
-description: "نقل ما تحتاجه من Obsidian إلى LifeWell، والفروق والأسعار. روجعت في 2026-11-26."
+description: "نقل ما تحتاجه من Obsidian إلى LifeWell، والفروق والأسعار. روجعت في 2026-12-20."
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: فريق LifeWell
 ---
 
@@ -14,7 +14,7 @@ last_update:
 
 يعطيك LifeWell بنية جاهزة: أشخاص وشجرة وذكريات وصحة ومواعيد مترابطة دون أن تصممها.
 
-آخر مراجعة في 2026-11-26. [مقارنة LifeWell وObsidian](https://lifewell.aoneahsan.com/compare/obsidian).
+آخر مراجعة في 2026-12-20. [مقارنة LifeWell وObsidian](https://lifewell.aoneahsan.com/compare/obsidian).
 
 ## من خزنة ملفات إلى سجل \{#from-a-vault-to-a-record}
 

@@ -1,10 +1,10 @@
 ---
 sidebar_position: 17
 title: Pasar de Cloze a LifeWell
-description: "Cómo pasar de Cloze a LifeWell, sus diferencias y precios. Comprobado el 26 de noviembre de 2026."
+description: "Cómo pasar de Cloze a LifeWell, sus diferencias y precios. Comprobado el 20 de diciembre de 2026."
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: El equipo de LifeWell
 ---
 
@@ -14,7 +14,7 @@ Cloze lee tu correo y calendario para completar automáticamente el historial de
 
 LifeWell funciona de otra forma. Escribes los datos tú mismo, dispone de un plan gratuito y reúne recuerdos familiares y datos de salud junto a las personas.
 
-Comprobado el 26 de noviembre de 2026. Comparación con fuentes: [LifeWell y Cloze](https://lifewell.aoneahsan.com/compare/cloze).
+Comprobado el 20 de diciembre de 2026. Comparación con fuentes: [LifeWell y Cloze](https://lifewell.aoneahsan.com/compare/cloze).
 
 ## Registrar los datos por tu cuenta \{#writing-it-yourself-after-cloze}
 

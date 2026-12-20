@@ -1,10 +1,10 @@
 ---
 sidebar_position: 13
 title: Monica से LifeWell पर आना
-description: "Monica से LifeWell पर कैसे आएँ, दोनों में क्या अंतर है और उनकी कीमत क्या है। जाँच की तारीख: 2026-11-26।"
+description: "Monica से LifeWell पर कैसे आएँ, दोनों में क्या अंतर है और उनकी कीमत क्या है। जाँच की तारीख: 2026-12-20।"
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: LifeWell टीम
 ---
 
@@ -14,7 +14,7 @@ Monica खुले स्रोत वाली निजी संपर्क
 
 LifeWell होस्ट किया गया ऐप है जिसे आप आज Android या वेब पर इस्तेमाल कर सकते हैं। यह उन्हीं लोगों के साथ यादें, वंशवृक्ष और स्वास्थ्य रिकॉर्ड रखता है।
 
-पिछली जाँच 2026-11-26 को हुई थी। स्रोतों सहित दोनों की तुलना [LifeWell और Monica](https://lifewell.aoneahsan.com/compare/monica) पर है।
+पिछली जाँच 2026-12-20 को हुई थी। स्रोतों सहित दोनों की तुलना [LifeWell और Monica](https://lifewell.aoneahsan.com/compare/monica) पर है।
 
 ## Monica से लोगों की जानकारी लाना
 

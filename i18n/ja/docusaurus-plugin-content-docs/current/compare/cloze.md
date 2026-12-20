@@ -1,10 +1,10 @@
 ---
 sidebar_position: 17
 title: ClozeからLifeWellへ移る
-description: "ClozeからLifeWellへ移る方法、両者の違いと費用。2026-11-26確認。"
+description: "ClozeからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。"
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: The LifeWell team
 ---
 
@@ -14,7 +14,7 @@ Clozeはメールとカレンダーを読み取り、連絡先とのやり取り
 
 LifeWellでは自分で記録を書きます。無料で使え、家族の思い出や健康記録を同じ人物に結び付けられます。
 
-最終確認日：2026-11-26。出典付きの比較は[LifeWellとCloze](https://lifewell.aoneahsan.com/compare/cloze)をご覧ください。
+最終確認日：2026-12-20。出典付きの比較は[LifeWellとCloze](https://lifewell.aoneahsan.com/compare/cloze)をご覧ください。
 
 ## Clozeの後、自分で記録を書く
 

@@ -1,10 +1,10 @@
 ---
 sidebar_position: 16
 title: Переход с Covve на LifeWell
-description: "Как перейти с Covve на LifeWell, чем они различаются и сколько стоят. Проверено 26 ноября 2026 г."
+description: "Как перейти с Covve на LifeWell, чем они различаются и сколько стоят. Проверено 20 декабря 2026 г."
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: Команда LifeWell
 ---
 
@@ -14,7 +14,7 @@ Covve пригодится тем, кто возвращается с мероп
 
 LifeWell — для людей, которые не являются потенциальными клиентами. Семья и друзья, их воспоминания, дерево и сведения о здоровье хранятся в одном бесплатном журнале.
 
-Последняя проверка: 26 ноября 2026 г. Полное сравнение: [LifeWell и Covve](https://lifewell.aoneahsan.com/compare/covve).
+Последняя проверка: 20 декабря 2026 г. Полное сравнение: [LifeWell и Covve](https://lifewell.aoneahsan.com/compare/covve).
 
 ## Как перенести личные контакты из Covve
 

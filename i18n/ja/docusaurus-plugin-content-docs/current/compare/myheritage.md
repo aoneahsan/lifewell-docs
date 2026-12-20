@@ -1,10 +1,10 @@
 ---
 sidebar_position: 4
 title: MyHeritageからLifeWellへ移る
-description: "MyHeritageからLifeWellへ移る方法、両者の違いと費用。2026-11-26確認。"
+description: "MyHeritageからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。"
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: The LifeWell team
 ---
 
@@ -14,7 +14,7 @@ MyHeritageは先祖をたどる大きな家系図を作れます。250人まで�
 
 LifeWellは今を生きる世代のためのものです。その人たちの思い出、健康、予定を家系図と同じ記録に置けます。
 
-最終確認日：2026-11-26。同じ事実をアプリ上で並べた[LifeWellとMyHeritage](https://lifewell.aoneahsan.com/compare/myheritage)をご覧ください。
+最終確認日：2026-12-20。同じ事実をアプリ上で並べた[LifeWellとMyHeritage](https://lifewell.aoneahsan.com/compare/myheritage)をご覧ください。
 
 ## 今も話す人たちを移す
 

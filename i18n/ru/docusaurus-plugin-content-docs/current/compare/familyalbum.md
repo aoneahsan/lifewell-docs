@@ -1,10 +1,10 @@
 ---
 sidebar_position: 10
 title: Переход с FamilyAlbum на LifeWell
-description: "Как перейти с FamilyAlbum на LifeWell, чем они различаются и сколько стоят. Проверено 26 ноября 2026 г."
+description: "Как перейти с FamilyAlbum на LifeWell, чем они различаются и сколько стоят. Проверено 20 декабря 2026 г."
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: Команда LifeWell
 ---
 
@@ -14,7 +14,7 @@ FamilyAlbum — бесплатный альбом фотографий и вид
 
 LifeWell помещает альбом в журнал всей семьи. Рядом со снимками находятся дерево, заметки о здоровье и встречи.
 
-Последняя проверка: 26 ноября 2026 г. Полное сравнение: [LifeWell и FamilyAlbum](https://lifewell.aoneahsan.com/compare/familyalbum).
+Последняя проверка: 20 декабря 2026 г. Полное сравнение: [LifeWell и FamilyAlbum](https://lifewell.aoneahsan.com/compare/familyalbum).
 
 ## Перенос детского альбома
 

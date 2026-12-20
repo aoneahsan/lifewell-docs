@@ -1,10 +1,10 @@
 ---
 sidebar_position: 17
 title: 从 Cloze 转到 LifeWell
-description: "了解如何从 Cloze 转到 LifeWell、两者的区别和费用。核查日期：2026-11-26。"
+description: "了解如何从 Cloze 转到 LifeWell、两者的区别和费用。核查日期：2026-12-20。"
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: LifeWell 团队
 ---
 
@@ -14,7 +14,7 @@ Cloze 读取您的邮件和日历，自动补全联系历史，还会提醒回�
 
 LifeWell 的做法相反。记录由您亲手写下，可免费使用；家人朋友的回忆和健康记录都放在同一个人物名下。
 
-最后核查：2026-11-26。附来源的对比见 [LifeWell 与 Cloze](https://lifewell.aoneahsan.com/compare/cloze)。
+最后核查：2026-12-20。附来源的对比见 [LifeWell 与 Cloze](https://lifewell.aoneahsan.com/compare/cloze)。
 
 ## 离开 Cloze 后亲手整理记录
 

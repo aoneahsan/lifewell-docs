@@ -1,10 +1,10 @@
 ---
 sidebar_position: 21
 title: Переход с TickTick на LifeWell
-description: "Как перейти с TickTick на LifeWell, чем они различаются и сколько стоят. Проверено 26 ноября 2026 г."
+description: "Как перейти с TickTick на LifeWell, чем они различаются и сколько стоят. Проверено 20 декабря 2026 г."
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: Команда LifeWell
 ---
 
@@ -14,7 +14,7 @@ TickTick объединяет задачи, привычки и календар
 
 Календарь LifeWell связан с людьми, а рядом с ними хранятся воспоминания, дерево и сведения о здоровье.
 
-Последняя проверка: 26 ноября 2026 г. Сравнение по пунктам: [LifeWell и TickTick](https://lifewell.aoneahsan.com/compare/ticktick).
+Последняя проверка: 20 декабря 2026 г. Сравнение по пунктам: [LifeWell и TickTick](https://lifewell.aoneahsan.com/compare/ticktick).
 
 ## Как пользоваться TickTick вместе с LifeWell
 

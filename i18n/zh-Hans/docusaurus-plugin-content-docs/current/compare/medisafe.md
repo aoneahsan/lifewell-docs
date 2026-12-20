@@ -1,10 +1,10 @@
 ---
 sidebar_position: 24
 title: 从 Medisafe 转到 LifeWell
-description: "了解如何从 Medisafe 转到 LifeWell、两者的区别和费用。核查日期：2026-11-26。"
+description: "了解如何从 Medisafe 转到 LifeWell、两者的区别和费用。核查日期：2026-12-20。"
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: LifeWell 团队
 ---
 
@@ -14,7 +14,7 @@ Medisafe 围绕按时服药设计，也能通知照护者。其应用下载页�
 
 LifeWell 把用药信息作为生活记录中的一个页面，旁边还有人物、回忆和预约，并公开列出自己的价格。
 
-最后核查：2026-11-26。并列对比见 [LifeWell 与 Medisafe](https://lifewell.aoneahsan.com/compare/medisafe)。
+最后核查：2026-12-20。并列对比见 [LifeWell 与 Medisafe](https://lifewell.aoneahsan.com/compare/medisafe)。
 
 ## 转移药物清单
 

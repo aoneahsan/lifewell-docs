@@ -1,10 +1,10 @@
 ---
 sidebar_position: 26
 title: Migrar do CareClinic para o LifeWell
-description: "Como migrar do CareClinic para o LifeWell, as diferenças e os preços de cada um. Conferido em 26/11/2026."
+description: "Como migrar do CareClinic para o LifeWell, as diferenças e os preços de cada um. Conferido em 20/12/2026."
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: Equipe LifeWell
 ---
 
@@ -14,7 +14,7 @@ O CareClinic ajuda a acompanhar uma condição crônica: sintomas, medicamentos,
 
 O LifeWell guarda registros mais simples de medicamentos, resultados e compromissos num plano gratuito, ao lado das pessoas da sua vida.
 
-Última conferência: 26/11/2026. Veja a [comparação lado a lado](https://lifewell.aoneahsan.com/compare/careclinic).
+Última conferência: 20/12/2026. Veja a [comparação lado a lado](https://lifewell.aoneahsan.com/compare/careclinic).
 
 ## Levar registros do CareClinic
 

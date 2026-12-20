@@ -1,10 +1,10 @@
 ---
 sidebar_position: 32
 title: 从 Elfie 转到 LifeWell
-description: "了解如何从 Elfie 转到 LifeWell、两者的区别和费用。核查日期：2026-11-26。"
+description: "了解如何从 Elfie 转到 LifeWell、两者的区别和费用。核查日期：2026-12-20。"
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: LifeWell 团队
 ---
 
@@ -14,7 +14,7 @@ Elfie 是一款免费的生命体征与用药应用，每完成一项健康行�
 
 LifeWell 不会因健康行为奖励金币或连续打卡天数。它安静地保存健康记录，并把它们与生活中的人、回忆和预约放在一起。可选的推荐积分与健康记录无关。
 
-最后核查：2026-11-26。并列对比见 [LifeWell 与 Elfie](https://lifewell.aoneahsan.com/compare/elfie)。
+最后核查：2026-12-20。并列对比见 [LifeWell 与 Elfie](https://lifewell.aoneahsan.com/compare/elfie)。
 
 ## 转移您的测量记录
 

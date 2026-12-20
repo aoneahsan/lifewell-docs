@@ -1,10 +1,10 @@
 ---
 sidebar_position: 24
 title: MedisafeからLifeWellへ移る
-description: "MedisafeからLifeWellへ移る方法、両者の違いと費用。2026-11-26確認。"
+description: "MedisafeからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。"
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: The LifeWell team
 ---
 
@@ -14,7 +14,7 @@ Medisafeは薬を時間どおりに飲むことを中心に作られ、介護す
 
 LifeWellでは薬を、人、思い出、予定を含むもっと広い記録の1ページとして保管します。LifeWellの料金は公開されています。
 
-最終確認日：2026-11-26。[LifeWellとMedisafe](https://lifewell.aoneahsan.com/compare/medisafe)で両者を比較できます。
+最終確認日：2026-12-20。[LifeWellとMedisafe](https://lifewell.aoneahsan.com/compare/medisafe)で両者を比較できます。
 
 ## 薬の一覧を移す
 

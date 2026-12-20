@@ -1,10 +1,10 @@
 ---
 sidebar_position: 33
 title: One MedicalからLifeWellへ移る
-description: "One MedicalからLifeWellへ移る方法、両者の違いと費用。2026-11-26確認。"
+description: "One MedicalからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。"
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: The LifeWell team
 ---
 
@@ -14,7 +14,7 @@ One Medicalは医療機関そのものです。米国のプライマリーケア
 
 LifeWellは医療サービスではありません。複数の医療機関にまたがる予定や健康を、生活に関わる人と一緒に自分で無料で記録する場所です。
 
-最終確認日：2026-11-26。出典付きの比較は[LifeWellとOne Medical](https://lifewell.aoneahsan.com/compare/one-medical)をご覧ください。
+最終確認日：2026-12-20。出典付きの比較は[LifeWellとOne Medical](https://lifewell.aoneahsan.com/compare/one-medical)をご覧ください。
 
 ## One Medicalでの受診を自分の記録に残す
 
@@ -39,7 +39,7 @@ One Medicalの会員ページには、人物ごとの記録、家系図、思い
 
 | プラン | 価格 | 出典 |
 |---|---|---|
-| Personal Membership | 年額$199（解約まで継続。医療費は別途保険を通じて請求） | <a href="https://www.onemedical.com/membership/" target="_blank" rel="noopener noreferrer nofollow">出典</a> |
+| Membership | 年額$99（Amazon Prime会員の場合。または3か月$27。院内とビデオの診療は本人または保険に別途請求） | <a href="https://www.onemedical.com/membership/" target="_blank" rel="noopener noreferrer nofollow">出典</a> |
 
 LifeWellはFreeなら無料です。ProとFamilyは[プランページ](https://lifewell.aoneahsan.com/plans)をご覧ください。
 

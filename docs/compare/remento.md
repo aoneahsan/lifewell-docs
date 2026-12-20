@@ -1,10 +1,10 @@
 ---
 sidebar_position: 9
 title: Moving from Remento to LifeWell
-description: "How to move from Remento to LifeWell, how they differ and what each costs. Checked 2026-11-26."
+description: "How to move from Remento to LifeWell, how they differ and what each costs. Checked 2026-12-20."
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: The LifeWell team
 ---
 
@@ -14,7 +14,7 @@ Remento is about a parent's voice. It sends spoken prompts with no app and no lo
 
 LifeWell is not a book project. It is one free place for the people, their memories, the tree and the appointments.
 
-Last checked 2026-11-26. Every fact here is also on [LifeWell and Remento](https://lifewell.aoneahsan.com/compare/remento).
+Last checked 2026-12-20. Every fact here is also on [LifeWell and Remento](https://lifewell.aoneahsan.com/compare/remento).
 
 ## After the chapters are written
 
@@ -42,7 +42,7 @@ LifeWell prints no book and no tree.
 
 | Plan | Price | Source |
 |---|---|---|
-| Life Story Book | $99 a year (first year with one hardcover book; renew at $99/year or $12/month; extra books $69) | <a href="https://www.remento.co/" target="_blank" rel="noopener noreferrer nofollow">their page</a> |
+| Life Story Book | $84 a year (current holiday sale; usual $99; first year with one hardcover book; renew at $99/year or $12/month; extra books $69) | <a href="https://www.remento.co/" target="_blank" rel="noopener noreferrer nofollow">their page</a> |
 
 LifeWell has a free plan; the paid ones are on the [plans page](https://lifewell.aoneahsan.com/plans).
 

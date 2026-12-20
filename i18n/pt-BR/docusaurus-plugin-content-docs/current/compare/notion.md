@@ -1,10 +1,10 @@
 ---
 sidebar_position: 18
 title: Migrar do Notion para o LifeWell
-description: "Como migrar do Notion para o LifeWell, as diferenças e os preços de cada um. Conferido em 26/11/2026."
+description: "Como migrar do Notion para o LifeWell, as diferenças e os preços de cada um. Conferido em 20/12/2026."
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: Equipe LifeWell
 ---
 
@@ -14,7 +14,7 @@ O Notion é um espaço que você monta: páginas, bancos de dados e calendário,
 
 O LifeWell já vem organizado. Pessoas, memórias, árvore familiar, saúde e compromissos estão estruturados e ligados entre si, sem precisar desenhar o sistema.
 
-Última conferência: 26/11/2026. Veja [Notion e LifeWell lado a lado](https://lifewell.aoneahsan.com/compare/notion).
+Última conferência: 20/12/2026. Veja [Notion e LifeWell lado a lado](https://lifewell.aoneahsan.com/compare/notion).
 
 ## Sair de um banco de dados do Notion
 

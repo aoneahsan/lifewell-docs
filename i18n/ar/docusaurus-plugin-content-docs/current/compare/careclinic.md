@@ -1,10 +1,10 @@
 ---
 sidebar_position: 26
 title: "الانتقال من CareClinic إلى LifeWell"
-description: "كيف تنتقل من CareClinic إلى LifeWell، وأين يختلفان، وما تكلفة كل منهما. تم التحقق في 2026-11-26."
+description: "كيف تنتقل من CareClinic إلى LifeWell، وأين يختلفان، وما تكلفة كل منهما. تم التحقق في 2026-12-20."
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: فريق LifeWell
 ---
 
@@ -14,7 +14,7 @@ last_update:
 
 يحفظ LifeWell سجلاً أبسط للأدوية والنتائج والمواعيد ضمن خطته المجانية، إلى جانب الأشخاص في حياتك.
 
-آخر تحقق: 2026-11-26. المقارنة المباشرة في [LifeWell وCareClinic](https://lifewell.aoneahsan.com/compare/careclinic).
+آخر تحقق: 2026-12-20. المقارنة المباشرة في [LifeWell وCareClinic](https://lifewell.aoneahsan.com/compare/careclinic).
 
 ## نقل السجلات من CareClinic \{#moving-records-out-of-careclinic}
 

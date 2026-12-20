@@ -1,10 +1,10 @@
 ---
 sidebar_position: 21
 title: Pasar de TickTick a LifeWell
-description: "Cómo pasar de TickTick a LifeWell, sus diferencias y precios. Comprobado el 26 de noviembre de 2026."
+description: "Cómo pasar de TickTick a LifeWell, sus diferencias y precios. Comprobado el 20 de diciembre de 2026."
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: El equipo de LifeWell
 ---
 
@@ -14,7 +14,7 @@ TickTick reúne tareas, hábitos y calendario en varias plataformas. Tiene una v
 
 El calendario de LifeWell está relacionado con personas, cuyos registros también contienen recuerdos, árbol familiar y datos de salud.
 
-Comprobado el 26 de noviembre de 2026. Comparación: [LifeWell y TickTick](https://lifewell.aoneahsan.com/compare/ticktick).
+Comprobado el 20 de diciembre de 2026. Comparación: [LifeWell y TickTick](https://lifewell.aoneahsan.com/compare/ticktick).
 
 ## Utilizar TickTick y LifeWell juntos \{#using-ticktick-and-lifewell-together}
 

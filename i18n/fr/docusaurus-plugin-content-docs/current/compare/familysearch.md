@@ -1,10 +1,10 @@
 ---
 sidebar_position: 2
 title: Passer de FamilySearch à LifeWell
-description: "Comment passer de FamilySearch à LifeWell, ce qui les distingue et leurs tarifs. Vérifié le 26 novembre 2026."
+description: "Comment passer de FamilySearch à LifeWell, ce qui les distingue et leurs tarifs. Vérifié le 20 décembre 2026."
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: L’équipe LifeWell
 ---
 
@@ -14,7 +14,7 @@ FamilySearch est un site gratuit d’histoire familiale, géré par une organisa
 
 LifeWell s’adresse à la famille que vous pouvez encore appeler. Vous gardez votre arbre en privé ; les mêmes personnes ont leurs souvenirs, rendez-vous et dossiers de santé.
 
-Dernière vérification le 26 novembre 2026. Les deux produits côte à côte, avec leurs sources : [LifeWell et FamilySearch](https://lifewell.aoneahsan.com/compare/familysearch).
+Dernière vérification le 20 décembre 2026. Les deux produits côte à côte, avec leurs sources : [LifeWell et FamilySearch](https://lifewell.aoneahsan.com/compare/familysearch).
 
 ## Reprendre votre branche familiale \{#bringing-your-branch-across}
 

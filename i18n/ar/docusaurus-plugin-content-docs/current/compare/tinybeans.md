@@ -1,10 +1,10 @@
 ---
 sidebar_position: 12
 title: "الانتقال من Tinybeans إلى LifeWell"
-description: "كيف تنتقل من Tinybeans إلى LifeWell، وأين يختلفان، وما تكلفة كل منهما. تم التحقق في 2026-11-26."
+description: "كيف تنتقل من Tinybeans إلى LifeWell، وأين يختلفان، وما تكلفة كل منهما. تم التحقق في 2026-12-20."
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: فريق LifeWell
 ---
 
@@ -14,7 +14,7 @@ Tinybeans دفتر صور خاص لأيام الطفل. يتابع الأجدا�
 
 صُمم LifeWell ليستمر بعد الطفولة. يرافق الأشخاص أنفسهم بشجرة عائلتهم وذكرياتهم وصحتهم، وتفاصيل خطته المجانية منشورة كاملة.
 
-آخر تحقق: 2026-11-26. المقارنة في التطبيق: [LifeWell وTinybeans](https://lifewell.aoneahsan.com/compare/tinybeans).
+آخر تحقق: 2026-12-20. المقارنة في التطبيق: [LifeWell وTinybeans](https://lifewell.aoneahsan.com/compare/tinybeans).
 
 ## حين تصبح صور الطفل سجلاً للأسرة \{#when-the-baby-photos-become-a-family-record}
 

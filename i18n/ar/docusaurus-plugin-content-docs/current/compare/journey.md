@@ -1,10 +1,10 @@
 ---
 sidebar_position: 11
 title: "الانتقال من Journey إلى LifeWell"
-description: "نقل الذكريات من Journey إلى LifeWell، والفروق والأسعار. روجعت في 2026-11-26."
+description: "نقل الذكريات من Journey إلى LifeWell، والفروق والأسعار. روجعت في 2026-12-20."
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: فريق LifeWell
 ---
 
@@ -14,7 +14,7 @@ Journey دفتر يوميات: نسخة مجانية يمكن استخدامها
 
 يهتم LifeWell بالأشخاص بقدر الأيام. ترتبط الذكرى بمن فيها، بجانب شجرة العائلة وصحتهم ومواعيدهم.
 
-آخر مراجعة في 2026-11-26. [مقارنة LifeWell وJourney](https://lifewell.aoneahsan.com/compare/journey).
+آخر مراجعة في 2026-12-20. [مقارنة LifeWell وJourney](https://lifewell.aoneahsan.com/compare/journey).
 
 ## من إدخالات اليوميات إلى الأشخاص \{#from-diary-entries-to-people}
 

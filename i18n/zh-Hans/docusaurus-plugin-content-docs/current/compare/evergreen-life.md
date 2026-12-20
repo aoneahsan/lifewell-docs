@@ -1,10 +1,10 @@
 ---
 sidebar_position: 31
 title: 从 Evergreen Life 转到 LifeWell
-description: "了解如何从 Evergreen Life 转到 LifeWell、两者的区别和费用。核查日期：2026-11-26。"
+description: "了解如何从 Evergreen Life 转到 LifeWell、两者的区别和费用。核查日期：2026-12-20。"
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: LifeWell 团队
 ---
 
@@ -14,7 +14,7 @@ Evergreen Life 是面向在英格兰注册全科医生的人的英国免费应�
 
 LifeWell 适合英格兰以外的用户，也适合想亲手为每位关心的人写记录，并把回忆和家族树放在旁边的人。
 
-最后核查：2026-11-26。逐项对比见 [LifeWell 与 Evergreen Life](https://lifewell.aoneahsan.com/compare/evergreen-life)。
+最后核查：2026-12-20。逐项对比见 [LifeWell 与 Evergreen Life](https://lifewell.aoneahsan.com/compare/evergreen-life)。
 
 ## 与全科医生记录一起使用
 

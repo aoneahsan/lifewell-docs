@@ -1,10 +1,10 @@
 ---
 sidebar_position: 32
 title: "الانتقال من Elfie إلى LifeWell"
-description: "نقل قراءاتك من Elfie إلى LifeWell، والفروق والتكلفة. روجعت في 2026-11-26."
+description: "نقل قراءاتك من Elfie إلى LifeWell، والفروق والتكلفة. روجعت في 2026-12-20."
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: فريق LifeWell
 ---
 
@@ -14,7 +14,7 @@ Elfie تطبيق مجاني لقراءات الجسم والأدوية يمنح 
 
 لا يمنح LifeWell عملات أو مكافآت على تتابع الأيام مقابل تسجيل الأفعال الصحية. إنه سجل هادئ للصحة بجانب الأشخاص والذكريات والمواعيد في حياتك. نقاط الإحالة الاختيارية منفصلة عن متابعة الصحة.
 
-آخر مراجعة في 2026-11-26. [مقارنة LifeWell وElfie](https://lifewell.aoneahsan.com/compare/elfie).
+آخر مراجعة في 2026-12-20. [مقارنة LifeWell وElfie](https://lifewell.aoneahsan.com/compare/elfie).
 
 ## نقل قراءاتك \{#moving-your-readings}
 

@@ -1,10 +1,10 @@
 ---
 sidebar_position: 25
 title: Переход с MyTherapy на LifeWell
-description: "Как перейти с MyTherapy на LifeWell, чем они различаются и сколько стоят. Проверено 26 ноября 2026 г."
+description: "Как перейти с MyTherapy на LifeWell, чем они различаются и сколько стоят. Проверено 20 декабря 2026 г."
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: Команда LifeWell
 ---
 
@@ -14,7 +14,7 @@ MyTherapy бесплатно напоминает о лекарствах и в�
 
 LifeWell хранит сведения о лекарствах рядом с записями о самом человеке: воспоминаниями, семейным деревом и остальной жизнью.
 
-Последняя проверка: 26 ноября 2026 г. Сравнение с источниками: [LifeWell и MyTherapy](https://lifewell.aoneahsan.com/compare/mytherapy).
+Последняя проверка: 20 декабря 2026 г. Сравнение с источниками: [LifeWell и MyTherapy](https://lifewell.aoneahsan.com/compare/mytherapy).
 
 ## От плана MyTherapy к LifeWell
 

@@ -1,10 +1,10 @@
 ---
 sidebar_position: 11
 title: Journey سے LifeWell پر آنا
-description: "Journey سے LifeWell پر اندراجات کیسے لائیں، دونوں میں کیا فرق ہے اور قیمت کیا ہے۔ 2026-11-26 کو جانچا گیا۔"
+description: "Journey سے LifeWell پر اندراجات کیسے لائیں، دونوں میں کیا فرق ہے اور قیمت کیا ہے۔ 2026-12-20 کو جانچا گیا۔"
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: LifeWell ٹیم
 ---
 
@@ -14,7 +14,7 @@ Journey ایک ڈائری ہے: اس کا مفت نسخہ غیر معینہ مد
 
 LifeWell دنوں کے ساتھ لوگوں کے بارے میں بھی ہے۔ ایک یاد اس میں موجود افراد کے تحت رکھی جاتی ہے، ان کے خاندانی شجرے، صحت اور ملاقاتوں کے پاس۔
 
-آخری جانچ 2026-11-26 کو ہوئی۔ ایپ میں دونوں کا موازنہ: [LifeWell اور Journey](https://lifewell.aoneahsan.com/compare/journey)۔
+آخری جانچ 2026-12-20 کو ہوئی۔ ایپ میں دونوں کا موازنہ: [LifeWell اور Journey](https://lifewell.aoneahsan.com/compare/journey)۔
 
 ## ڈائری کے اندراجات سے لوگوں تک {/* #from-diary-entries-to-people */}
 

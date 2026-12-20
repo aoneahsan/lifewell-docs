@@ -1,10 +1,10 @@
 ---
 sidebar_position: 25
 title: "الانتقال من MyTherapy إلى LifeWell"
-description: "نقل سجل الأدوية من MyTherapy إلى LifeWell، والفروق والتكلفة. روجعت في 2026-11-26."
+description: "نقل سجل الأدوية من MyTherapy إلى LifeWell، والفروق والتكلفة. روجعت في 2026-12-20."
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: فريق LifeWell
 ---
 
@@ -14,7 +14,7 @@ last_update:
 
 يحفظ LifeWell سجل الأدوية مع الشخص نفسه: ذكرياته وشجرة عائلته وبقية ما تسجله عن حياتك.
 
-آخر مراجعة في 2026-11-26. [مقارنة LifeWell وMyTherapy بالمصادر](https://lifewell.aoneahsan.com/compare/mytherapy).
+آخر مراجعة في 2026-12-20. [مقارنة LifeWell وMyTherapy بالمصادر](https://lifewell.aoneahsan.com/compare/mytherapy).
 
 ## من خطة MyTherapy إلى LifeWell \{#from-mytherapys-plan-to-lifewell}
 

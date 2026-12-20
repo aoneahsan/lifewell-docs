@@ -1,10 +1,10 @@
 ---
 sidebar_position: 19
 title: Pasar de Evernote a LifeWell
-description: "Cómo pasar de Evernote a LifeWell, sus diferencias y precios. Comprobado el 26 de noviembre de 2026."
+description: "Cómo pasar de Evernote a LifeWell, sus diferencias y precios. Comprobado el 20 de diciembre de 2026."
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: El equipo de LifeWell
 ---
 
@@ -14,7 +14,7 @@ Evernote se centra en las notas: libretas, recortes, escaneo y búsqueda de docu
 
 En LifeWell, las notas forman parte de un registro de personas. Los recuerdos, datos de salud y citas se guardan junto a ellas.
 
-Comprobado el 26 de noviembre de 2026. Comparación directa: [LifeWell y Evernote](https://lifewell.aoneahsan.com/compare/evernote).
+Comprobado el 20 de diciembre de 2026. Comparación directa: [LifeWell y Evernote](https://lifewell.aoneahsan.com/compare/evernote).
 
 ## De libretas a personas \{#from-notebooks-to-people}
 

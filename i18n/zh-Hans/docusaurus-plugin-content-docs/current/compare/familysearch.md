@@ -1,10 +1,10 @@
 ---
 sidebar_position: 2
 title: 从 FamilySearch 转到 LifeWell
-description: "了解如何从 FamilySearch 转到 LifeWell、两者的区别和费用。核查日期：2026-11-26。"
+description: "了解如何从 FamilySearch 转到 LifeWell、两者的区别和费用。核查日期：2026-12-20。"
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: LifeWell 团队
 ---
 
@@ -14,7 +14,7 @@ FamilySearch 是非营利机构运营的免费家族史网站，拥有一棵全�
 
 LifeWell 保存的是您现在还能打电话联系的家人。家族树由您私下保管，同一批人物名下还有回忆、预约和健康记录。
 
-最后核查：2026-11-26。逐项附来源的对比见 [LifeWell 与 FamilySearch](https://lifewell.aoneahsan.com/compare/familysearch)。
+最后核查：2026-12-20。逐项附来源的对比见 [LifeWell 与 FamilySearch](https://lifewell.aoneahsan.com/compare/familysearch)。
 
 ## 把自己的家族分支带过来
 

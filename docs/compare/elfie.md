@@ -1,10 +1,10 @@
 ---
 sidebar_position: 32
 title: Moving from Elfie to LifeWell
-description: "How to move from Elfie to LifeWell, how they differ and what each costs. Checked 2026-11-26."
+description: "How to move from Elfie to LifeWell, how they differ and what each costs. Checked 2026-12-20."
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: The LifeWell team
 ---
 
@@ -14,7 +14,7 @@ Elfie is a free app for vitals and medication that pays coins for each healthy a
 
 LifeWell does not award coins or streaks for health actions. It keeps a quiet health record with the people, memories and appointments of your life. Its optional referral points are separate from health tracking.
 
-Last checked 2026-11-26. The app's own comparison: [LifeWell and Elfie](https://lifewell.aoneahsan.com/compare/elfie).
+Last checked 2026-12-20. The app's own comparison: [LifeWell and Elfie](https://lifewell.aoneahsan.com/compare/elfie).
 
 ## Moving your readings
 

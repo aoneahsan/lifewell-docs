@@ -1,10 +1,10 @@
 ---
 sidebar_position: 28
 title: 从 Apple Health 转到 LifeWell
-description: "了解如何从 Apple Health 转到 LifeWell、两者的区别和费用。核查日期：2026-11-26。"
+description: "了解如何从 Apple Health 转到 LifeWell、两者的区别和费用。核查日期：2026-12-20。"
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: LifeWell 团队
 ---
 
@@ -14,7 +14,7 @@ Apple Health 在 iPhone 和 iPad 上运行。配合 Apple Watch，它能自动�
 
 LifeWell 适合使用 Android 或网页版，希望把健康记录与生活中的人、回忆和预约放在一起的人。
 
-最后核查：2026-11-26。附来源的对比见 [LifeWell 与 Apple Health](https://lifewell.aoneahsan.com/compare/apple-health)。
+最后核查：2026-12-20。附来源的对比见 [LifeWell 与 Apple Health](https://lifewell.aoneahsan.com/compare/apple-health)。
 
 ## 从 iPhone 记录转到 LifeWell
 

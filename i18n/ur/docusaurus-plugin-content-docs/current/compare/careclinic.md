@@ -1,10 +1,10 @@
 ---
 sidebar_position: 26
 title: CareClinic سے LifeWell کی طرف
-description: "CareClinic سے LifeWell پر آنے کا طریقہ، فرق اور قیمت۔ 2026-11-26 کو جانچ کی گئی۔"
+description: "CareClinic سے LifeWell پر آنے کا طریقہ، فرق اور قیمت۔ 2026-12-20 کو جانچ کی گئی۔"
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: LifeWell کی ٹیم
 ---
 
@@ -14,7 +14,7 @@ CareClinic دیرپا طبی حالت کا انتظام کرنے کے لیے ہ�
 
 LifeWell مفت منصوبے میں دواؤں، نتائج اور ملاقاتوں کا نسبتاً سادہ ریکارڈ، زندگی کے اہم لوگوں کے ساتھ رکھتا ہے۔
 
-آخری جانچ 2026-11-26 کو ہوئی۔ ساتھ رکھ کر موازنہ [LifeWell اور CareClinic](https://lifewell.aoneahsan.com/compare/careclinic) پر ہے۔
+آخری جانچ 2026-12-20 کو ہوئی۔ ساتھ رکھ کر موازنہ [LifeWell اور CareClinic](https://lifewell.aoneahsan.com/compare/careclinic) پر ہے۔
 
 ## CareClinic سے ریکارڈ منتقل کرنا
 

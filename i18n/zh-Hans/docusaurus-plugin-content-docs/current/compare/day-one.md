@@ -1,10 +1,10 @@
 ---
 sidebar_position: 7
 title: 从 Day One 转到 LifeWell
-description: "了解如何从 Day One 转到 LifeWell、两者的区别和费用。核查日期：2026-11-26。"
+description: "了解如何从 Day One 转到 LifeWell、两者的区别和费用。核查日期：2026-12-20。"
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: LifeWell 团队
 ---
 
@@ -14,7 +14,7 @@ Day One 是每日写作的日记应用，提供端到端加密、写作提示、
 
 LifeWell 会把一段回忆放在与之有关的人物名下；免费方案也不限于每条记录只放一张照片。
 
-最后核查：2026-11-26。并列对比见 [LifeWell 与 Day One](https://lifewell.aoneahsan.com/compare/day-one)。
+最后核查：2026-12-20。并列对比见 [LifeWell 与 Day One](https://lifewell.aoneahsan.com/compare/day-one)。
 
 ## 把日记条目整理成回忆
 

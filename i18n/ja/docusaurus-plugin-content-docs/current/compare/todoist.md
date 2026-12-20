@@ -1,10 +1,10 @@
 ---
 sidebar_position: 20
 title: TodoistからLifeWellへ移る
-description: "TodoistからLifeWellへ移る方法、両者の違いと費用。2026-11-26確認。"
+description: "TodoistからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。"
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: The LifeWell team
 ---
 
@@ -14,7 +14,7 @@ Todoistは今日のタスク、プロジェクト、リマインダーを扱うT
 
 LifeWellは人に関わる予定と、その人の思い出、家系図、健康記録のためのものです。
 
-最終確認日：2026-11-26。出典付きの比較は[LifeWellとTodoist](https://lifewell.aoneahsan.com/compare/todoist)をご覧ください。
+最終確認日：2026-12-20。出典付きの比較は[LifeWellとTodoist](https://lifewell.aoneahsan.com/compare/todoist)をご覧ください。
 
 ## 両方を使う
 

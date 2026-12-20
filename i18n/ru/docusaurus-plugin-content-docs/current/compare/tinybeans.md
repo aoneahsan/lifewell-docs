@@ -1,10 +1,10 @@
 ---
 sidebar_position: 12
 title: Переход с Tinybeans на LifeWell
-description: "Как перейти с Tinybeans на LifeWell, чем они различаются и сколько стоят. Проверено 26 ноября 2026 г."
+description: "Как перейти с Tinybeans на LifeWell, чем они различаются и сколько стоят. Проверено 20 декабря 2026 г."
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: Команда LifeWell
 ---
 
@@ -14,7 +14,7 @@ Tinybeans — закрытый фотодневник детства. Бабуш
 
 LifeWell рассчитан на жизнь после детства. Те же люди остаются в семейном дереве, воспоминаниях и записях о здоровье. Условия бесплатного плана описаны полностью.
 
-Последняя проверка: 26 ноября 2026 г. Сравнение в приложении: [LifeWell и Tinybeans](https://lifewell.aoneahsan.com/compare/tinybeans).
+Последняя проверка: 20 декабря 2026 г. Сравнение в приложении: [LifeWell и Tinybeans](https://lifewell.aoneahsan.com/compare/tinybeans).
 
 ## От детских фотографий к семейному журналу
 

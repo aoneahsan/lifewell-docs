@@ -1,10 +1,10 @@
 ---
 sidebar_position: 24
 title: Pasar de Medisafe a LifeWell
-description: "Cómo pasar de Medisafe a LifeWell, en qué se diferencian y cuánto cuesta cada uno. Revisado el 26 de noviembre de 2026."
+description: "Cómo pasar de Medisafe a LifeWell, en qué se diferencian y cuánto cuesta cada uno. Revisado el 20 de diciembre de 2026."
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: El equipo LifeWell
 ---
 
@@ -16,7 +16,7 @@ Su página de descarga describe una aplicación gratuita, pero no indica el prec
 LifeWell guarda los medicamentos como una página dentro de un registro más amplio de las personas, los
 recuerdos y las citas de tu vida. Sus precios sí están publicados.
 
-Última revisión: 26 de noviembre de 2026. Ambas aplicaciones en una página:
+Última revisión: 20 de diciembre de 2026. Ambas aplicaciones en una página:
 [LifeWell y Medisafe](https://lifewell.aoneahsan.com/compare/medisafe).
 
 ## Pasar una lista de medicamentos \{#moving-a-medicine-list}

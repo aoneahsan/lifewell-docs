@@ -1,10 +1,10 @@
 ---
 sidebar_position: 26
 title: CareClinicからLifeWellへ移る
-description: "CareClinicからLifeWellへ移る方法、両者の違いと費用。2026-11-26確認。"
+description: "CareClinicからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。"
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: The LifeWell team
 ---
 
@@ -14,7 +14,7 @@ CareClinicは慢性的な健康状態を管理するアプリです。症状、�
 
 LifeWellでは、薬、検査結果、予定をより簡潔な形で無料プランに記録し、生活に関わる人たちと並べて保管します。
 
-最終確認日：2026-11-26。機能を並べた比較は[LifeWellとCareClinic](https://lifewell.aoneahsan.com/compare/careclinic)にあります。
+最終確認日：2026-12-20。機能を並べた比較は[LifeWellとCareClinic](https://lifewell.aoneahsan.com/compare/careclinic)にあります。
 
 ## CareClinicから記録を移す
 

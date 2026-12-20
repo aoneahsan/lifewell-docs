@@ -1,10 +1,10 @@
 ---
 sidebar_position: 31
 title: Evergreen Life से LifeWell पर आना
-description: "Evergreen Life से LifeWell पर कैसे आएँ, दोनों में क्या अंतर है और उनकी कीमत क्या है। जाँच की तारीख: 2026-11-26।"
+description: "Evergreen Life से LifeWell पर कैसे आएँ, दोनों में क्या अंतर है और उनकी कीमत क्या है। जाँच की तारीख: 2026-12-20।"
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: LifeWell टीम
 ---
 
@@ -14,7 +14,7 @@ Evergreen Life इंग्लैंड में GP के पास पंज�
 
 LifeWell इंग्लैंड के बाहर रहने वालों के लिए, या ऐसे किसी भी व्यक्ति के लिए उपयोगी है जो अपनी देखभाल में आने वाले हर व्यक्ति का रिकॉर्ड खुद लिखना चाहता है, साथ में यादें और वंशवृक्ष भी रखना चाहता है।
 
-पिछली जाँच 2026-11-26 को हुई थी। दोनों का पंक्ति-दर-पंक्ति मिलान देखें: [LifeWell और Evergreen Life](https://lifewell.aoneahsan.com/compare/evergreen-life)।
+पिछली जाँच 2026-12-20 को हुई थी। दोनों का पंक्ति-दर-पंक्ति मिलान देखें: [LifeWell और Evergreen Life](https://lifewell.aoneahsan.com/compare/evergreen-life)।
 
 ## GP रिकॉर्ड के साथ LifeWell इस्तेमाल करना
 

@@ -1,10 +1,10 @@
 ---
 sidebar_position: 22
 title: 从 Any.do 转到 LifeWell
-description: "了解如何从 Any.do 转到 LifeWell、两者的区别和费用。核查日期：2026-11-26。"
+description: "了解如何从 Any.do 转到 LifeWell、两者的区别和费用。核查日期：2026-12-20。"
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: LifeWell 团队
 ---
 
@@ -14,7 +14,7 @@ Any.do 为家庭提供共用的家务、购物和提醒空间，可免费使用�
 
 LifeWell 的不同之处，在于家庭记录包含什么：关系树、回忆，以及每个人的健康笔记和预约。
 
-最后核查：2026-11-26。两款产品的完整对比见 [LifeWell 与 Any.do](https://lifewell.aoneahsan.com/compare/any-do)。
+最后核查：2026-12-20。两款产品的完整对比见 [LifeWell 与 Any.do](https://lifewell.aoneahsan.com/compare/any-do)。
 
 ## 把家庭内容分开整理
 

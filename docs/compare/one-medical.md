@@ -1,10 +1,10 @@
 ---
 sidebar_position: 33
 title: Moving from One Medical to LifeWell
-description: "How to move from One Medical to LifeWell, how they differ and what each costs. Checked 2026-11-26."
+description: "How to move from One Medical to LifeWell, how they differ and what each costs. Checked 2026-12-20."
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: The LifeWell team
 ---
 
@@ -14,7 +14,7 @@ One Medical is the doctor's office itself: a US primary-care membership with in-
 
 LifeWell is not care. It is your own record of appointments and health across every clinic, free, kept with the people in your life.
 
-Last checked 2026-11-26. Both products, with sources: [LifeWell and One Medical](https://lifewell.aoneahsan.com/compare/one-medical).
+Last checked 2026-12-20. Both products, with sources: [LifeWell and One Medical](https://lifewell.aoneahsan.com/compare/one-medical).
 
 ## Keeping your own record of One Medical visits
 
@@ -39,7 +39,7 @@ One Medical's membership page did not state a record per person, a family tree, 
 
 | Plan | Price | Source |
 |---|---|---|
-| Personal Membership | $199 a year (continues until cancelled; care billed through insurance separately) | <a href="https://www.onemedical.com/membership/" target="_blank" rel="noopener noreferrer nofollow">their page</a> |
+| Membership | $99 a year (with Amazon Prime, or $27 for 3 months; in-office and video visits are billed separately to you or your insurance) | <a href="https://www.onemedical.com/membership/" target="_blank" rel="noopener noreferrer nofollow">their page</a> |
 
 LifeWell costs nothing on Free; Pro and Family are on the [plans page](https://lifewell.aoneahsan.com/plans).
 

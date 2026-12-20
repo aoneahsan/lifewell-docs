@@ -1,10 +1,10 @@
 ---
 sidebar_position: 15
 title: Migrar do Dex para o LifeWell
-description: "Como migrar do Dex para o LifeWell, as diferenças e os preços de cada um. Conferido em 26/11/2026."
+description: "Como migrar do Dex para o LifeWell, as diferenças e os preços de cada um. Conferido em 20/12/2026."
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: Equipe LifeWell
 ---
 
@@ -14,7 +14,7 @@ O Dex é uma agenda de contatos digital. Reúne LinkedIn, e-mail e calendário n
 
 O LifeWell guarda gratuitamente as pessoas importantes para você, com árvore de família e informações de saúde e compromissos ao lado de cada nome.
 
-Última conferência: 26/11/2026. Veja [Dex e LifeWell lado a lado](https://lifewell.aoneahsan.com/compare/dex).
+Última conferência: 20/12/2026. Veja [Dex e LifeWell lado a lado](https://lifewell.aoneahsan.com/compare/dex).
 
 ## Da agenda de contatos aos registros
 
@@ -43,9 +43,9 @@ As gravações do Speak ficam privadas até você excluí-las. O LifeWell não t
 
 | Plano | Preço | Fonte |
 |---|---|---|
-| Premium | US$ 12 por mês na cobrança mensal; o plano anual aparece com 40% de desconto e o trimestral com 20% | <a href="https://getdex.com/pricing" target="_blank" rel="noopener noreferrer nofollow">página oficial</a> |
-| Professional | US$ 20 por mês | <a href="https://getdex.com/pricing" target="_blank" rel="noopener noreferrer nofollow">página oficial</a> |
-| Team | US$ 40 por mês por pessoa, cobrados mensalmente | <a href="https://getdex.com/pricing" target="_blank" rel="noopener noreferrer nofollow">página oficial</a> |
+| Premium | US$ 12 por mês na cobrança anual; US$ 16 na trimestral e US$ 20 na mensal | <a href="https://getdex.com/pricing" target="_blank" rel="noopener noreferrer nofollow">página oficial</a> |
+| Professional | US$ 20 por mês na cobrança anual; US$ 27 na trimestral e US$ 34 na mensal | <a href="https://getdex.com/pricing" target="_blank" rel="noopener noreferrer nofollow">página oficial</a> |
+| Team | US$ 39 por mês por vaga, na cobrança anual (US$ 468 por ano); US$ 49 na mensal | <a href="https://getdex.com/pricing" target="_blank" rel="noopener noreferrer nofollow">página oficial</a> |
 
 Os preços do LifeWell estão na [página de planos](https://lifewell.aoneahsan.com/plans).
 

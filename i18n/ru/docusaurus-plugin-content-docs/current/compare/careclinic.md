@@ -1,10 +1,10 @@
 ---
 sidebar_position: 26
 title: Переход с CareClinic на LifeWell
-description: "Как перейти с CareClinic на LifeWell, чем они различаются и сколько стоят. Проверено 26 ноября 2026 г."
+description: "Как перейти с CareClinic на LifeWell, чем они различаются и сколько стоят. Проверено 20 декабря 2026 г."
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: Команда LifeWell
 ---
 
@@ -14,7 +14,7 @@ CareClinic помогает вести записи о хроническом с
 
 LifeWell хранит более простой журнал лекарств, результатов и встреч на бесплатном плане рядом со сведениями о людях вашей жизни.
 
-Последняя проверка: 26 ноября 2026 г. Сравнение: [LifeWell и CareClinic](https://lifewell.aoneahsan.com/compare/careclinic).
+Последняя проверка: 20 декабря 2026 г. Сравнение: [LifeWell и CareClinic](https://lifewell.aoneahsan.com/compare/careclinic).
 
 ## Перенос записей из CareClinic
 

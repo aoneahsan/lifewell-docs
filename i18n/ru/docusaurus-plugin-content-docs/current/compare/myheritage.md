@@ -1,10 +1,10 @@
 ---
 sidebar_position: 4
 title: Переход с MyHeritage на LifeWell
-description: "Как перейти с MyHeritage на LifeWell, чем они отличаются и сколько стоят. Проверено 26 ноября 2026 г."
+description: "Как перейти с MyHeritage на LifeWell, чем они отличаются и сколько стоят. Проверено 20 декабря 2026 г."
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: Команда LifeWell
 ---
 
@@ -14,7 +14,7 @@ MyHeritage помогает строить большое родословное
 
 LifeWell сосредоточен на поколениях, которые живут сейчас. Воспоминания, здоровье и встречи этих людей находятся рядом с семейным деревом.
 
-Последняя проверка — 26 ноября 2026 г. Те же факты в приложении: [LifeWell и MyHeritage](https://lifewell.aoneahsan.com/compare/myheritage).
+Последняя проверка — 20 декабря 2026 г. Те же факты в приложении: [LifeWell и MyHeritage](https://lifewell.aoneahsan.com/compare/myheritage).
 
 ## Перенесите людей, с которыми общаетесь сейчас
 

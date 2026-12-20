@@ -1,10 +1,10 @@
 ---
 sidebar_position: 4
 title: MyHeritage سے LifeWell پر آنا
-description: "MyHeritage سے LifeWell پر خاندانی شجرہ کیسے لائیں، دونوں میں کیا فرق ہے اور قیمت کیا ہے۔ 2026-11-26 کو جانچا گیا۔"
+description: "MyHeritage سے LifeWell پر خاندانی شجرہ کیسے لائیں، دونوں میں کیا فرق ہے اور قیمت کیا ہے۔ 2026-12-20 کو جانچا گیا۔"
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: LifeWell ٹیم
 ---
 
@@ -14,7 +14,7 @@ MyHeritage پرانا خاندانی شجرہ بناتا ہے، جو 250 لوگ�
 
 LifeWell ان نسلوں کے لیے ہے جو آج زندہ ہیں۔ ان کی یادیں، صحت اور ملاقاتیں شجرے کے ساتھ ایک ہی ریکارڈ میں رہتی ہیں۔
 
-آخری جانچ 2026-11-26 کو ہوئی۔ یہی حقائق ایپ پر: [LifeWell اور MyHeritage](https://lifewell.aoneahsan.com/compare/myheritage)۔
+آخری جانچ 2026-12-20 کو ہوئی۔ یہی حقائق ایپ پر: [LifeWell اور MyHeritage](https://lifewell.aoneahsan.com/compare/myheritage)۔
 
 ## جن لوگوں سے اب بھی بات ہوتی ہے انہیں لانا {/* #moving-the-people-you-still-talk-to */}
 

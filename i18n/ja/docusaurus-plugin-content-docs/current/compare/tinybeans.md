@@ -1,10 +1,10 @@
 ---
 sidebar_position: 12
 title: TinybeansからLifeWellへ移る
-description: "TinybeansからLifeWellへ移る方法、両者の違いと費用。2026-11-26確認。"
+description: "TinybeansからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。"
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: The LifeWell team
 ---
 
@@ -14,7 +14,7 @@ Tinybeansは子どもの日々を残す非公開の写真日記です。祖父�
 
 LifeWellは子どもの成長後も使うためのものです。同じ人たちに家系図、思い出、健康を結び付けられ、無料プランの内容もすべて公開しています。
 
-最終確認日：2026-11-26。アプリ上の比較は[LifeWellとTinybeans](https://lifewell.aoneahsan.com/compare/tinybeans)をご覧ください。
+最終確認日：2026-12-20。アプリ上の比較は[LifeWellとTinybeans](https://lifewell.aoneahsan.com/compare/tinybeans)をご覧ください。
 
 ## 赤ちゃんの写真を家族の記録へ
 

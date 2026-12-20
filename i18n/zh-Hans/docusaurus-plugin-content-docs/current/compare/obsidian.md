@@ -1,10 +1,10 @@
 ---
 sidebar_position: 23
 title: 从 Obsidian 转到 LifeWell
-description: "了解如何从 Obsidian 转到 LifeWell、两者的区别和费用。核查日期：2026-11-26。"
+description: "了解如何从 Obsidian 转到 LifeWell、两者的区别和费用。核查日期：2026-12-20。"
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: LifeWell 团队
 ---
 
@@ -14,7 +14,7 @@ Obsidian 将笔记作为普通文件保存在您自己的设备上，免费使�
 
 LifeWell 提供不必自己设计的结构。人物、家族树、回忆、健康记录和预约已经彼此相连。
 
-最后核查：2026-11-26。对比见 [LifeWell 与 Obsidian](https://lifewell.aoneahsan.com/compare/obsidian)。
+最后核查：2026-12-20。对比见 [LifeWell 与 Obsidian](https://lifewell.aoneahsan.com/compare/obsidian)。
 
 ## 从知识库转到人物记录
 

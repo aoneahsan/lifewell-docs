@@ -1,10 +1,10 @@
 ---
 sidebar_position: 32
 title: ElfieからLifeWellへ移る
-description: "ElfieからLifeWellへ移る方法、両者の違いと費用。2026-11-26確認。"
+description: "ElfieからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。"
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: The LifeWell team
 ---
 
@@ -14,7 +14,7 @@ Elfieはバイタルや服薬を記録する無料アプリで、健康に関す
 
 LifeWellは健康行動にコインや連続記録の特典を付けません。健康記録を人、思い出、予定とともに静かに保管します。任意の紹介ポイントは健康記録とは別の仕組みです。
 
-最終確認日：2026-11-26。比較は[LifeWellとElfie](https://lifewell.aoneahsan.com/compare/elfie)をご覧ください。
+最終確認日：2026-12-20。比較は[LifeWellとElfie](https://lifewell.aoneahsan.com/compare/elfie)をご覧ください。
 
 ## 測定値を移す
 

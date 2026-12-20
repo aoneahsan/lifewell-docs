@@ -1,10 +1,10 @@
 ---
 sidebar_position: 22
 title: Pasar de Any.do a LifeWell
-description: "Cómo pasar de Any.do a LifeWell, sus diferencias y precios. Comprobado el 26 de noviembre de 2026."
+description: "Cómo pasar de Any.do a LifeWell, sus diferencias y precios. Comprobado el 20 de diciembre de 2026."
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: El equipo de LifeWell
 ---
 
@@ -14,7 +14,7 @@ Any.do ofrece al hogar un espacio compartido y gratuito para tareas, compras y r
 
 LifeWell se diferencia por los datos que puede reunir sobre cada familiar: árbol, recuerdos, notas de salud y citas.
 
-Comprobado el 26 de noviembre de 2026. Comparación: [LifeWell y Any.do](https://lifewell.aoneahsan.com/compare/any-do).
+Comprobado el 20 de diciembre de 2026. Comparación: [LifeWell y Any.do](https://lifewell.aoneahsan.com/compare/any-do).
 
 ## Separar los datos de la familia \{#splitting-the-family-space}
 

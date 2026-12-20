@@ -1,10 +1,10 @@
 ---
 sidebar_position: 6
 title: Pasar de Gramps Web a LifeWell
-description: "Cómo pasar de Gramps Web a LifeWell, sus diferencias y precios. Comprobado el 26 de noviembre de 2026."
+description: "Cómo pasar de Gramps Web a LifeWell, sus diferencias y precios. Comprobado el 20 de diciembre de 2026."
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: El equipo de LifeWell
 ---
 
@@ -14,7 +14,7 @@ Gramps Web es una herramienta gratuita y de código abierto para genealogía que
 
 LifeWell está pensado para quien no quiere mantener un servidor. Está alojado, tiene aplicación Android y relaciona a las personas con recuerdos, citas y datos de salud.
 
-Comprobado el 26 de noviembre de 2026. Comparación con fuentes: [LifeWell y Gramps Web](https://lifewell.aoneahsan.com/compare/gramps-web).
+Comprobado el 20 de diciembre de 2026. Comparación con fuentes: [LifeWell y Gramps Web](https://lifewell.aoneahsan.com/compare/gramps-web).
 
 ## Dejar un servidor propio \{#leaving-a-server-you-look-after}
 

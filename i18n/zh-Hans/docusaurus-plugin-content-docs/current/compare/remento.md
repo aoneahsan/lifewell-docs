@@ -1,10 +1,10 @@
 ---
 sidebar_position: 9
 title: 从 Remento 转到 LifeWell
-description: "了解如何从 Remento 转到 LifeWell、两者的区别和费用。核查日期：2026-11-26。"
+description: "了解如何从 Remento 转到 LifeWell、两者的区别和费用。核查日期：2026-12-20。"
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: LifeWell 团队
 ---
 
@@ -14,7 +14,7 @@ Remento 关注父母的声音。它无需应用或登录，就能发送口述提
 
 LifeWell 不是制作书籍的项目。它免费把人物、回忆、家族树和预约放在同一个地方。
 
-最后核查：2026-11-26。本文事实也列在 [LifeWell 与 Remento](https://lifewell.aoneahsan.com/compare/remento)。
+最后核查：2026-12-20。本文事实也列在 [LifeWell 与 Remento](https://lifewell.aoneahsan.com/compare/remento)。
 
 ## 章节写完之后
 
@@ -42,7 +42,7 @@ LifeWell 不印制书籍，也不打印家族树。
 
 | 方案 | 价格 | 来源 |
 |---|---|---|
-| Life Story Book | 每年 $99（首年含一本精装书；续订为每年 $99 或每月 $12；加印每本 $69） | <a href="https://www.remento.co/" target="_blank" rel="noopener noreferrer nofollow">来源</a> |
+| Life Story Book | 每年 $84（当前节日优惠价，通常为 $99；首年含一本精装书；续订为每年 $99 或每月 $12；加印每本 $69） | <a href="https://www.remento.co/" target="_blank" rel="noopener noreferrer nofollow">来源</a> |
 
 LifeWell 有免费方案，付费方案见[方案页面](https://lifewell.aoneahsan.com/plans)。
 

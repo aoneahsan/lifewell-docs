@@ -1,10 +1,10 @@
 ---
 sidebar_position: 33
 title: 从 One Medical 转到 LifeWell
-description: "了解如何从 One Medical 转到 LifeWell、两者的区别和费用。核查日期：2026-11-26。"
+description: "了解如何从 One Medical 转到 LifeWell、两者的区别和费用。核查日期：2026-12-20。"
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: LifeWell 团队
 ---
 
@@ -14,7 +14,7 @@ One Medical 本身就是医疗机构：美国的初级医疗会员服务，提�
 
 LifeWell 不提供医疗服务。它让您免费自行保存跨诊所的预约和健康记录，并放在生活中的人旁边。
 
-最后核查：2026-11-26。附来源的对比见 [LifeWell 与 One Medical](https://lifewell.aoneahsan.com/compare/one-medical)。
+最后核查：2026-12-20。附来源的对比见 [LifeWell 与 One Medical](https://lifewell.aoneahsan.com/compare/one-medical)。
 
 ## 保存 One Medical 就诊的个人记录
 
@@ -39,7 +39,7 @@ One Medical 会员页没有说明是否支持每人一份记录、家族树、�
 
 | 方案 | 价格 | 来源 |
 |---|---|---|
-| Personal Membership | 每年 $199（取消前持续续订；医疗费用另通过保险结算） | <a href="https://www.onemedical.com/membership/" target="_blank" rel="noopener noreferrer nofollow">来源</a> |
+| Membership | 每年 $99（需有 Amazon Prime，或每 3 个月 $27；到店和视频就诊费用另向您或您的保险结算） | <a href="https://www.onemedical.com/membership/" target="_blank" rel="noopener noreferrer nofollow">来源</a> |
 
 LifeWell 的 Free 方案免费；Pro 和 Family 见[方案页面](https://lifewell.aoneahsan.com/plans)。
 

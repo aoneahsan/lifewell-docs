@@ -1,10 +1,10 @@
 ---
 sidebar_position: 15
 title: DexからLifeWellへ移る
-description: "DexからLifeWellへ移る方法、両者の違いと費用。2026-11-26確認。"
+description: "DexからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。"
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: The LifeWell team
 ---
 
@@ -14,7 +14,7 @@ Dexはデジタルの住所録です。LinkedIn、メール、カレンダーを
 
 LifeWellは、大切な人の無料の記録です。各人の名前の横に、家系図、健康、予定を置けます。
 
-最終確認日：2026-11-26。両者を並べた比較は[LifeWellとDex](https://lifewell.aoneahsan.com/compare/dex)をご覧ください。
+最終確認日：2026-12-20。両者を並べた比較は[LifeWellとDex](https://lifewell.aoneahsan.com/compare/dex)をご覧ください。
 
 ## 住所録から人物の記録へ
 
@@ -43,9 +43,9 @@ Dexの価格ページには、家系図、思い出、共有リンク、健康�
 
 | プラン | 価格 | 出典 |
 |---|---|---|
-| Premium | 月額$12（月払い。年払いは40%引き、四半期払いは20%引きと表示） | <a href="https://getdex.com/pricing" target="_blank" rel="noopener noreferrer nofollow">出典</a> |
-| Professional | 月額$20 | <a href="https://getdex.com/pricing" target="_blank" rel="noopener noreferrer nofollow">出典</a> |
-| Team | 1人あたり月額$40（月払い） | <a href="https://getdex.com/pricing" target="_blank" rel="noopener noreferrer nofollow">出典</a> |
+| Premium | 月額$12（年払い。四半期払いは月額$16、月払いは月額$20） | <a href="https://getdex.com/pricing" target="_blank" rel="noopener noreferrer nofollow">出典</a> |
+| Professional | 月額$20（年払い。四半期払いは月額$27、月払いは月額$34） | <a href="https://getdex.com/pricing" target="_blank" rel="noopener noreferrer nofollow">出典</a> |
+| Team | 1席あたり月額$39（年払い、年額$468。月払いは$49） | <a href="https://getdex.com/pricing" target="_blank" rel="noopener noreferrer nofollow">出典</a> |
 
 LifeWellの料金は[プランページ](https://lifewell.aoneahsan.com/plans)をご覧ください。
 

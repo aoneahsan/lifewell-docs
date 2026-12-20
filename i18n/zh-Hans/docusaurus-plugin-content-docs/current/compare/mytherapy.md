@@ -1,10 +1,10 @@
 ---
 sidebar_position: 25
 title: 从 MyTherapy 转到 LifeWell
-description: "了解如何从 MyTherapy 转到 LifeWell、两者的区别和费用。核查日期：2026-11-26。"
+description: "了解如何从 MyTherapy 转到 LifeWell、两者的区别和费用。核查日期：2026-12-20。"
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: LifeWell 团队
 ---
 
@@ -14,7 +14,7 @@ MyTherapy 免费提供用药提醒和服药日记，由制药公司等合作方�
 
 LifeWell 将用药记录与这个人放在一起，旁边还有他的回忆、家族树，以及您保存的其他生活内容。
 
-最后核查：2026-11-26。附来源的对比见 [LifeWell 与 MyTherapy](https://lifewell.aoneahsan.com/compare/mytherapy)。
+最后核查：2026-12-20。附来源的对比见 [LifeWell 与 MyTherapy](https://lifewell.aoneahsan.com/compare/mytherapy)。
 
 ## 从 MyTherapy 的用药计划转到 LifeWell
 

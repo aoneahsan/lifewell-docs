@@ -1,10 +1,10 @@
 ---
 sidebar_position: 30
 title: Переход с Withings+ на LifeWell
-description: "Как перейти с Withings+ на LifeWell, чем они отличаются и сколько стоят. Проверено 26 ноября 2026 г."
+description: "Как перейти с Withings+ на LifeWell, чем они отличаются и сколько стоят. Проверено 20 декабря 2026 г."
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: Команда LifeWell
 ---
 
@@ -14,7 +14,7 @@ Withings+ дополняет весы и часы Withings. Сервис пре�
 
 LifeWell рассчитан на тех, кто записывает данные вручную и не пользуется такими устройствами. Сведения о здоровье хранятся рядом с записями о людях и воспоминаниями.
 
-Последняя проверка — 26 ноября 2026 г. Сравнение: [LifeWell и Withings+](https://lifewell.aoneahsan.com/compare/withings-plus).
+Последняя проверка — 20 декабря 2026 г. Сравнение: [LifeWell и Withings+](https://lifewell.aoneahsan.com/compare/withings-plus).
 
 ## Если вы перестаёте пользоваться устройствами
 

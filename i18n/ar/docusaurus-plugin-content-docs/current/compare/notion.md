@@ -1,10 +1,10 @@
 ---
 sidebar_position: 18
 title: "الانتقال من Notion إلى LifeWell"
-description: "نقل سجل الأشخاص من Notion إلى LifeWell، والفروق والخطط. روجعت في 2026-11-26."
+description: "نقل سجل الأشخاص من Notion إلى LifeWell، والفروق والخطط. روجعت في 2026-12-20."
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: فريق LifeWell
 ---
 
@@ -14,7 +14,7 @@ Notion مساحة عمل تبنيها بنفسك: صفحات وقواعد بيا
 
 LifeWell جاهز للاستخدام: الأشخاص والذكريات والشجرة والصحة والمواعيد مترابطة دون أن تصمم بنيتها.
 
-آخر مراجعة في 2026-11-26. [Notion بجانب LifeWell](https://lifewell.aoneahsan.com/compare/notion).
+آخر مراجعة في 2026-12-20. [Notion بجانب LifeWell](https://lifewell.aoneahsan.com/compare/notion).
 
 ## الخروج من قاعدة بيانات Notion \{#out-of-a-notion-database}
 

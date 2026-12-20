@@ -1,10 +1,10 @@
 ---
 sidebar_position: 6
 title: "الانتقال من Gramps Web إلى LifeWell"
-description: "نقل جزء من شجرتك من Gramps Web إلى LifeWell، والفروق والتكلفة. روجعت في 2026-11-26."
+description: "نقل جزء من شجرتك من Gramps Web إلى LifeWell، والفروق والتكلفة. روجعت في 2026-12-20."
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: فريق LifeWell
 ---
 
@@ -14,7 +14,7 @@ Gramps Web أداة مجانية مفتوحة المصدر لعلم الأنسا
 
 LifeWell لمن لا يريد إدارة خادم. إنه مستضاف وله تطبيق Android، ويحمل الأشخاص أنفسهم ذكرياتهم ومواعيدهم وسجلاتهم الصحية.
 
-آخر مراجعة في 2026-11-26. [مقارنة LifeWell وGramps Web بالمصادر](https://lifewell.aoneahsan.com/compare/gramps-web).
+آخر مراجعة في 2026-12-20. [مقارنة LifeWell وGramps Web بالمصادر](https://lifewell.aoneahsan.com/compare/gramps-web).
 
 ## مغادرة الخادم الذي تديره \{#leaving-a-server-you-look-after}
 

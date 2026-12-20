@@ -1,10 +1,10 @@
 ---
 sidebar_position: 22
 title: Any.doからLifeWellへ移る
-description: "Any.doからLifeWellへ移る方法、両者の違いと費用。2026-11-26確認。"
+description: "Any.doからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。"
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: The LifeWell team
 ---
 
@@ -14,7 +14,7 @@ Any.doには、家事、買い物、リマインダーを家族で共有する�
 
 LifeWellで家族の記録に含まれるのは、家系図、思い出、健康に関するメモ、人物ごとの予定です。
 
-最終確認日：2026-11-26。[LifeWellとAny.do](https://lifewell.aoneahsan.com/compare/any-do)では、両者を1ページで比べられます。
+最終確認日：2026-12-20。[LifeWellとAny.do](https://lifewell.aoneahsan.com/compare/any-do)では、両者を1ページで比べられます。
 
 ## 家族の情報を分けて移す
 

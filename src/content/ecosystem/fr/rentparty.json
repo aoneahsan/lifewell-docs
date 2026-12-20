@@ -1,10 +1,10 @@
 {
   "card": "C’est celui à lancer quand des amis veulent un jeu de propriétés qu’on peut arrêter en plein tour et reprendre plus tard.",
-  "title": "RentParty, pour reprendre la partie plus tard",
-  "intro": "RentParty garde une partie immobilière prête à reprendre. Un seul téléphone, des adversaires contrôlés par l’ordinateur ou un salon en ligne donnent accès au même plateau.",
+  "title": "Rent Party, pour reprendre la partie plus tard",
+  "intro": "Rent Party garde une partie immobilière prête à reprendre. Un seul téléphone, des adversaires contrôlés par l’ordinateur ou un salon en ligne donnent accès au même plateau.",
   "sections": [
     {
-      "heading": "Quel type de jeu est RentParty ?",
+      "heading": "Quel type de jeu est Rent Party ?",
       "body": "C’est un jeu d’achat et de vente de propriétés que vous pouvez interrompre puis reprendre."
     },
     {
@@ -16,8 +16,8 @@
       "body": "Il gère la banque et retrouve les titres de propriété à leur place à la reprise."
     },
     {
-      "heading": "Quelle place occupe RentParty à côté de LifeWell ?",
-      "body": "LifeWell conserve les moments partagés avec vos proches. RentParty vous permet de jouer ensemble, puis de reprendre quand tout le monde est disponible."
+      "heading": "Quelle place occupe Rent Party à côté de LifeWell ?",
+      "body": "LifeWell conserve les moments partagés avec vos proches. Rent Party vous permet de jouer ensemble, puis de reprendre quand tout le monde est disponible."
     }
   ],
   "facts": [

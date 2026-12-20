@@ -1,10 +1,10 @@
 ---
 sidebar_position: 4
 title: Passer de MyHeritage à LifeWell
-description: "Comment passer de MyHeritage à LifeWell, ce qui les distingue et leurs tarifs. Vérifié le 26 novembre 2026."
+description: "Comment passer de MyHeritage à LifeWell, ce qui les distingue et leurs tarifs. Vérifié le 20 décembre 2026."
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: L’équipe LifeWell
 ---
 
@@ -14,7 +14,7 @@ MyHeritage construit de grands arbres généalogiques — gratuits jusqu’à 25
 
 LifeWell s’occupe des générations qui vivent aujourd’hui. Leurs souvenirs, informations de santé et rendez-vous figurent dans les mêmes fiches que l’arbre.
 
-Dernière vérification le 26 novembre 2026. Les mêmes faits présentés dans l’application : [LifeWell et MyHeritage](https://lifewell.aoneahsan.com/compare/myheritage).
+Dernière vérification le 20 décembre 2026. Les mêmes faits présentés dans l’application : [LifeWell et MyHeritage](https://lifewell.aoneahsan.com/compare/myheritage).
 
 ## Reprendre les personnes que vous voyez encore \{#moving-the-people-you-still-talk-to}
 

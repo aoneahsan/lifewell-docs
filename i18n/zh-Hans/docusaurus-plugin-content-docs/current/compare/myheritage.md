@@ -1,10 +1,10 @@
 ---
 sidebar_position: 4
 title: 从 MyHeritage 转到 LifeWell
-description: "了解如何从 MyHeritage 转到 LifeWell、两者的区别和费用。核查日期：2026-11-26。"
+description: "了解如何从 MyHeritage 转到 LifeWell、两者的区别和费用。核查日期：2026-12-20。"
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: LifeWell 团队
 ---
 
@@ -14,7 +14,7 @@ MyHeritage 用于建立延伸到祖先的庞大家族树，250 人以内免费�
 
 LifeWell 关注现在还在世的几代人，把他们的回忆、健康记录和预约放在家族树旁。
 
-最后核查：2026-11-26。应用内的事实对比见 [LifeWell 与 MyHeritage](https://lifewell.aoneahsan.com/compare/myheritage)。
+最后核查：2026-12-20。应用内的事实对比见 [LifeWell 与 MyHeritage](https://lifewell.aoneahsan.com/compare/myheritage)。
 
 ## 转移您仍常联系的人
 

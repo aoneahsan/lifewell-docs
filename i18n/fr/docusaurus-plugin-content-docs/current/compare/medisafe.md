@@ -1,10 +1,10 @@
 ---
 sidebar_position: 24
 title: Passer de Medisafe à LifeWell
-description: "Comment passer de Medisafe à LifeWell, ce qui les distingue et ce qu'ils coûtent. Vérifié le 26 novembre 2026."
+description: "Comment passer de Medisafe à LifeWell, ce qui les distingue et ce qu'ils coûtent. Vérifié le 20 décembre 2026."
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: L’équipe LifeWell
 ---
 
@@ -14,7 +14,7 @@ Medisafe est conçu autour de la prise des médicaments à l’heure prévue, av
 
 LifeWell conserve les médicaments sur une page d’un dossier plus vaste — les personnes, les souvenirs et les rendez-vous de votre vie. Ses tarifs sont publiés.
 
-Dernière vérification le 26 novembre 2026. Les deux produits sur une même page : [LifeWell et Medisafe](https://lifewell.aoneahsan.com/compare/medisafe).
+Dernière vérification le 20 décembre 2026. Les deux produits sur une même page : [LifeWell et Medisafe](https://lifewell.aoneahsan.com/compare/medisafe).
 
 ## Reprendre une liste de médicaments \{#moving-a-medicine-list}
 

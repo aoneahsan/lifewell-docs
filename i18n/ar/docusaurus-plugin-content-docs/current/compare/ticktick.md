@@ -1,10 +1,10 @@
 ---
 sidebar_position: 21
 title: "الانتقال من TickTick إلى LifeWell"
-description: "استخدام TickTick بجانب LifeWell، والفروق والأسعار. روجعت في 2026-11-26."
+description: "استخدام TickTick بجانب LifeWell، والفروق والأسعار. روجعت في 2026-12-20."
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: فريق LifeWell
 ---
 
@@ -14,7 +14,7 @@ last_update:
 
 تقويم LifeWell للمواعيد المرتبطة بالأشخاص، ومعهم الذكريات والشجرة والسجلات الصحية.
 
-آخر مراجعة في 2026-11-26. [مقارنة LifeWell وTickTick صفاً بصف](https://lifewell.aoneahsan.com/compare/ticktick).
+آخر مراجعة في 2026-12-20. [مقارنة LifeWell وTickTick صفاً بصف](https://lifewell.aoneahsan.com/compare/ticktick).
 
 ## استخدام TickTick وLifeWell معاً \{#using-ticktick-and-lifewell-together}
 

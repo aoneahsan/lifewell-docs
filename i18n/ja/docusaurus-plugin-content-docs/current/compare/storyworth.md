@@ -1,10 +1,10 @@
 ---
 sidebar_position: 8
 title: StoryworthからLifeWellへ移る
-description: "StoryworthからLifeWellへ移る方法、両者の違いと費用。2026-11-26確認。"
+description: "StoryworthからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。"
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: The LifeWell team
 ---
 
@@ -14,7 +14,7 @@ Storyworthは親や祖父母に毎週1つ、メールや電話で質問を送り
 
 LifeWellでは聞いた話を、話してくれた人の記録に無料で残します。記録を保つ限り、そこにあります。
 
-最終確認日：2026-11-26。比較は[LifeWellとStoryworth](https://lifewell.aoneahsan.com/compare/storyworth)をご覧ください。
+最終確認日：2026-12-20。比較は[LifeWellとStoryworth](https://lifewell.aoneahsan.com/compare/storyworth)をご覧ください。
 
 ## 本ができた後も話を残す
 

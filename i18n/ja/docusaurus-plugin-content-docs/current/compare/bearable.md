@@ -1,10 +1,10 @@
 ---
 sidebar_position: 27
 title: BearableからLifeWellへ移る
-description: "BearableからLifeWellへ移る方法、両者の違いと費用。2026-11-26確認。"
+description: "BearableからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。"
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-20
   author: The LifeWell team
 ---
 
@@ -14,7 +14,7 @@ Bearableは、長期的な健康状態と向き合う人が、症状、気分、
 
 LifeWellでは健康記録を、人、思い出、予定など生活のほかの部分と一緒に保管します。
 
-最終確認日：2026-11-26。両者を並べた比較は[LifeWellとBearable](https://lifewell.aoneahsan.com/compare/bearable)をご覧ください。
+最終確認日：2026-12-20。両者を並べた比較は[LifeWellとBearable](https://lifewell.aoneahsan.com/compare/bearable)をご覧ください。
 
 ## 履歴を残してBearableから移る
 
