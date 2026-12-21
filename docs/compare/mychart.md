@@ -1,10 +1,10 @@
 ---
 sidebar_position: 29
 title: Moving from MyChart to LifeWell
-description: "How to move from MyChart to LifeWell, how they differ and what each costs. Checked 2026-11-26."
+description: "How to move from MyChart to LifeWell, how they differ and what each costs. Checked 2026-12-22."
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-22
   author: The LifeWell team
 ---
 
@@ -14,7 +14,7 @@ MyChart is the patient portal your hospital or clinic offers if it runs Epic. Re
 
 LifeWell is a record you keep yourself, across every clinic, with the people and memories of your life beside it.
 
-Last checked 2026-11-26. See both on [LifeWell and MyChart](https://lifewell.aoneahsan.com/compare/mychart).
+Last checked 2026-12-22. See both on [LifeWell and MyChart](https://lifewell.aoneahsan.com/compare/mychart).
 
 ## Keeping your own copy beside MyChart
 
@@ -28,11 +28,12 @@ Last checked 2026-11-26. See both on [LifeWell and MyChart](https://lifewell.aon
 
 | Feature | LifeWell | MyChart |
 |---|---|---|
-| Share a page with someone who has no account | Yes | Partly (<a href="https://www.mychart.com/" target="_blank" rel="noopener noreferrer nofollow">their page</a>) |
-| Appointments with a reminder | Yes | Partly (<a href="https://www.mychart.com/" target="_blank" rel="noopener noreferrer nofollow">their page</a>) |
-| Medications, conditions and results kept | Yes | Yes (<a href="https://www.mychart.com/" target="_blank" rel="noopener noreferrer nofollow">their page</a>) |
-| One plan for a household | Yes | Partly (<a href="https://www.mychart.com/" target="_blank" rel="noopener noreferrer nofollow">their page</a>) |
+| Share a page with someone who has no account | Yes | Partly (<a href="https://www.mychart.org/l/en-us/" target="_blank" rel="noopener noreferrer nofollow">their page</a>) |
+| Appointments with a reminder | Yes | Partly (<a href="https://www.mychart.org/l/en-us/" target="_blank" rel="noopener noreferrer nofollow">their page</a>) |
+| Medications, conditions and results kept | Yes | Yes (<a href="https://www.mychart.org/l/en-us/" target="_blank" rel="noopener noreferrer nofollow">their page</a>) |
+| Android app | Yes | Partly (<a href="https://www.mychart.org/l/en-us/" target="_blank" rel="noopener noreferrer nofollow">their page</a>) |
+| One plan for a household | Yes | Partly (<a href="https://www.mychart.org/l/en-us/" target="_blank" rel="noopener noreferrer nofollow">their page</a>) |
 
-MyChart's page showed no price, and did not state a record per person, a family tree, memories, speaking an entry, notes, downloading your data, an Android app or a free plan.
+MyChart's page showed no price, and did not state a record per person, a family tree, memories, speaking an entry, notes, downloading your data or a free plan.
 
-MyChart's own site: <a href="https://www.mychart.com/" target="_blank" rel="noopener noreferrer nofollow">MyChart website</a>.
+MyChart's own site: <a href="https://www.mychart.org/l/en-us/" target="_blank" rel="noopener noreferrer nofollow">MyChart website</a>.

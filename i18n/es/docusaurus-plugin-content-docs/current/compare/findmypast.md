@@ -4,7 +4,7 @@ title: Pasar de Findmypast a LifeWell
 description: "Cómo pasar de Findmypast a LifeWell, sus diferencias y precios. Comprobado el 26 de noviembre de 2026."
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-22
   author: El equipo de LifeWell
 ---
 
@@ -29,7 +29,7 @@ Comprobado el 26 de noviembre de 2026. Comparación: [LifeWell y Findmypast](htt
 | Función | LifeWell | Findmypast |
 |---|---|---|
 | Árbol familiar | Sí | Sí (<a href="https://www.findmypast.co.uk/subscribe" target="_blank" rel="noopener noreferrer nofollow">su página</a>) |
-| Compartir una página con alguien sin cuenta | Sí | Parcialmente (<a href="https://www.findmypast.co.uk/subscribe" target="_blank" rel="noopener noreferrer nofollow">su página</a>) |
+| Compartir una página con alguien sin cuenta | Sí | Parcialmente (<a href="https://www.findmypast.co.uk/family-tree" target="_blank" rel="noopener noreferrer nofollow">su página</a>) |
 | Aplicación para Android | Sí | Parcialmente (<a href="https://www.findmypast.co.uk/subscribe" target="_blank" rel="noopener noreferrer nofollow">su página</a>) |
 
 La página de suscripción de Findmypast no mencionaba registros por persona, recuerdos, dictado, citas, datos de salud, notas, descarga de datos, plan gratuito ni un plan para el hogar.

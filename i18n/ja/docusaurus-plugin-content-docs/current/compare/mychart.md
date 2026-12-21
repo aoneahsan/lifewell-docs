@@ -1,10 +1,10 @@
 ---
 sidebar_position: 29
 title: MyChartからLifeWellへ移る
-description: "MyChartからLifeWellへ移る方法、両者の違いと費用。2026-11-26確認。"
+description: "MyChartからLifeWellへ移る方法、両者の違いと費用。2026-12-22確認。"
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-22
   author: The LifeWell team
 ---
 
@@ -14,7 +14,7 @@ MyChartはEpicを使う病院やクリニックが提供する患者向けポー
 
 LifeWellは、医療機関をまたいで自分で保管する記録です。生活に関わる人や思い出も一緒に置けます。
 
-最終確認日：2026-11-26。[LifeWellとMyChart](https://lifewell.aoneahsan.com/compare/mychart)で比較できます。
+最終確認日：2026-12-22。[LifeWellとMyChart](https://lifewell.aoneahsan.com/compare/mychart)で比較できます。
 
 ## MyChartの横に自分のコピーを残す
 
@@ -28,11 +28,12 @@ LifeWellは、医療機関をまたいで自分で保管する記録です。生
 
 | 機能 | LifeWell | MyChart |
 |---|---|---|
-| アカウントのない人へページを共有 | あり | 一部あり（<a href="https://www.mychart.com/" target="_blank" rel="noopener noreferrer nofollow">出典</a>） |
-| リマインダー付きの予定 | あり | 一部あり（<a href="https://www.mychart.com/" target="_blank" rel="noopener noreferrer nofollow">出典</a>） |
-| 薬、健康状態、検査結果の記録 | あり | あり（<a href="https://www.mychart.com/" target="_blank" rel="noopener noreferrer nofollow">出典</a>） |
-| 家族で使う1つのプラン | あり | 一部あり（<a href="https://www.mychart.com/" target="_blank" rel="noopener noreferrer nofollow">出典</a>） |
+| アカウントのない人へページを共有 | あり | 一部あり（<a href="https://www.mychart.org/l/en-us/" target="_blank" rel="noopener noreferrer nofollow">出典</a>） |
+| リマインダー付きの予定 | あり | 一部あり（<a href="https://www.mychart.org/l/en-us/" target="_blank" rel="noopener noreferrer nofollow">出典</a>） |
+| 薬、健康状態、検査結果の記録 | あり | あり（<a href="https://www.mychart.org/l/en-us/" target="_blank" rel="noopener noreferrer nofollow">出典</a>） |
+| Androidアプリ | あり | 一部あり（<a href="https://www.mychart.org/l/en-us/" target="_blank" rel="noopener noreferrer nofollow">出典</a>） |
+| 家族で使う1つのプラン | あり | 一部あり（<a href="https://www.mychart.org/l/en-us/" target="_blank" rel="noopener noreferrer nofollow">出典</a>） |
 
-MyChartのページに価格はなく、人物ごとの記録、家系図、思い出、声での入力、メモ、データのダウンロード、Androidアプリ、無料プランへの記載もありませんでした。
+MyChartのページに価格はなく、人物ごとの記録、家系図、思い出、声での入力、メモ、データのダウンロード、無料プランへの記載もありませんでした。
 
-MyChartのページ：<a href="https://www.mychart.com/" target="_blank" rel="noopener noreferrer nofollow">MyChartのWebサイト</a>。
+MyChartのページ：<a href="https://www.mychart.org/l/en-us/" target="_blank" rel="noopener noreferrer nofollow">MyChartのWebサイト</a>。

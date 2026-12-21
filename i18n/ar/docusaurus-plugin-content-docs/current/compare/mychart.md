@@ -1,10 +1,10 @@
 ---
 sidebar_position: 29
 title: "الانتقال من MyChart إلى LifeWell"
-description: "كيف تنتقل من MyChart إلى LifeWell، وأين يختلفان، وما تكلفة كل منهما. تم التحقق في 2026-11-26."
+description: "كيف تنتقل من MyChart إلى LifeWell، وأين يختلفان، وما تكلفة كل منهما. تم التحقق في 2026-12-22."
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-22
   author: فريق LifeWell
 ---
 
@@ -14,7 +14,7 @@ MyChart بوابة المرضى التي قد يقدمها مستشفاك أو �
 
 أما LifeWell فهو سجل تحتفظ به أنت، عبر عياداتك المختلفة، إلى جانب الأشخاص والذكريات في حياتك.
 
-آخر تحقق: 2026-11-26. شاهد [LifeWell وMyChart](https://lifewell.aoneahsan.com/compare/mychart) جنباً إلى جنب.
+آخر تحقق: 2026-12-22. شاهد [LifeWell وMyChart](https://lifewell.aoneahsan.com/compare/mychart) جنباً إلى جنب.
 
 ## الاحتفاظ بنسختك إلى جانب MyChart \{#keeping-your-own-copy-beside-mychart}
 
@@ -28,11 +28,12 @@ MyChart بوابة المرضى التي قد يقدمها مستشفاك أو �
 
 | الميزة | LifeWell | MyChart |
 |---|---|---|
-| مشاركة صفحة مع شخص بلا حساب | نعم | جزئياً (<a href="https://www.mychart.com/" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a>) |
-| مواعيد مع تذكير | نعم | جزئياً (<a href="https://www.mychart.com/" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a>) |
-| حفظ الأدوية والحالات والنتائج | نعم | نعم (<a href="https://www.mychart.com/" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a>) |
-| خطة واحدة للأسرة | نعم | جزئياً (<a href="https://www.mychart.com/" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a>) |
+| مشاركة صفحة مع شخص بلا حساب | نعم | جزئياً (<a href="https://www.mychart.org/l/en-us/" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a>) |
+| مواعيد مع تذكير | نعم | جزئياً (<a href="https://www.mychart.org/l/en-us/" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a>) |
+| حفظ الأدوية والحالات والنتائج | نعم | نعم (<a href="https://www.mychart.org/l/en-us/" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a>) |
+| تطبيق Android | نعم | جزئياً (<a href="https://www.mychart.org/l/en-us/" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a>) |
+| خطة واحدة للأسرة | نعم | جزئياً (<a href="https://www.mychart.org/l/en-us/" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a>) |
 
-لم تعرض صفحة MyChart سعراً، ولم تذكر سجلاً لكل شخص أو شجرة عائلة أو ذكريات أو إملاء الإدخالات أو ملاحظات أو تنزيل بياناتك أو تطبيق Android أو خطة مجانية.
+لم تعرض صفحة MyChart سعراً، ولم تذكر سجلاً لكل شخص أو شجرة عائلة أو ذكريات أو إملاء الإدخالات أو ملاحظات أو تنزيل بياناتك أو خطة مجانية.
 
-موقع MyChart: <a href="https://www.mychart.com/" target="_blank" rel="noopener noreferrer nofollow">زيارة MyChart</a>.
+موقع MyChart: <a href="https://www.mychart.org/l/en-us/" target="_blank" rel="noopener noreferrer nofollow">زيارة MyChart</a>.

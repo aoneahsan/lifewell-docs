@@ -1,10 +1,10 @@
 ---
 sidebar_position: 29
 title: 从 MyChart 转到 LifeWell
-description: "了解如何从 MyChart 转到 LifeWell、两者的区别和费用。核查日期：2026-11-26。"
+description: "了解如何从 MyChart 转到 LifeWell、两者的区别和费用。核查日期：2026-12-22。"
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-22
   author: LifeWell 团队
 ---
 
@@ -14,7 +14,7 @@ last_update:
 
 LifeWell 是您自己维护的记录，可以跨诊所保存内容，旁边还有您生活中的人和回忆。
 
-最后核查：2026-11-26。对比见 [LifeWell 与 MyChart](https://lifewell.aoneahsan.com/compare/mychart)。
+最后核查：2026-12-22。对比见 [LifeWell 与 MyChart](https://lifewell.aoneahsan.com/compare/mychart)。
 
 ## 在 MyChart 旁保留自己的副本
 
@@ -28,11 +28,12 @@ LifeWell 是您自己维护的记录，可以跨诊所保存内容，旁边还�
 
 | 功能 | LifeWell | MyChart |
 |---|---|---|
-| 向没有账号的人分享页面 | 有 | 部分支持（<a href="https://www.mychart.com/" target="_blank" rel="noopener noreferrer nofollow">来源</a>） |
-| 带提醒的预约 | 有 | 部分支持（<a href="https://www.mychart.com/" target="_blank" rel="noopener noreferrer nofollow">来源</a>） |
-| 保存用药、疾病和检查结果 | 有 | 有（<a href="https://www.mychart.com/" target="_blank" rel="noopener noreferrer nofollow">来源</a>） |
-| 家庭共用的方案 | 有 | 部分支持（<a href="https://www.mychart.com/" target="_blank" rel="noopener noreferrer nofollow">来源</a>） |
+| 向没有账号的人分享页面 | 有 | 部分支持（<a href="https://www.mychart.org/l/en-us/" target="_blank" rel="noopener noreferrer nofollow">来源</a>） |
+| 带提醒的预约 | 有 | 部分支持（<a href="https://www.mychart.org/l/en-us/" target="_blank" rel="noopener noreferrer nofollow">来源</a>） |
+| 保存用药、疾病和检查结果 | 有 | 有（<a href="https://www.mychart.org/l/en-us/" target="_blank" rel="noopener noreferrer nofollow">来源</a>） |
+| Android 应用 | 有 | 部分支持（<a href="https://www.mychart.org/l/en-us/" target="_blank" rel="noopener noreferrer nofollow">来源</a>） |
+| 家庭共用的方案 | 有 | 部分支持（<a href="https://www.mychart.org/l/en-us/" target="_blank" rel="noopener noreferrer nofollow">来源</a>） |
 
-MyChart 页面没有显示价格，也没有说明是否支持每人一份记录、家族树、回忆、语音写入、笔记、下载数据、Android 应用或免费方案。
+MyChart 页面没有显示价格，也没有说明是否支持每人一份记录、家族树、回忆、语音写入、笔记、下载数据或免费方案。
 
-MyChart 网站：<a href="https://www.mychart.com/" target="_blank" rel="noopener noreferrer nofollow">MyChart</a>。
+MyChart 网站：<a href="https://www.mychart.org/l/en-us/" target="_blank" rel="noopener noreferrer nofollow">MyChart</a>。

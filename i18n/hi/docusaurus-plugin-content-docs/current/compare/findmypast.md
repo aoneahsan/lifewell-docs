@@ -1,10 +1,10 @@
 ---
 sidebar_position: 5
 title: Findmypast से LifeWell पर आना
-description: "Findmypast से LifeWell पर कैसे आएँ, दोनों में क्या अंतर है और उनकी कीमत क्या है। जाँच की तारीख: 2026-11-26।"
+description: "Findmypast से LifeWell पर कैसे आएँ, दोनों में क्या अंतर है और उनकी कीमत क्या है। जाँच की तारीख: 2026-12-22।"
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-22
   author: LifeWell टीम
 ---
 
@@ -14,7 +14,7 @@ Findmypast ब्रिटेन और आयरलैंड पर कें�
 
 LifeWell किसी अभिलेखागार में खोज नहीं करता। यह आपके आज के परिवार का रिकॉर्ड मुफ़्त प्लान पर रखता है। इसका वंशवृक्ष केवल आपके जोड़े हुए लोगों को दिखाता है।
 
-पिछली जाँच 2026-11-26 को हुई थी। दोनों का मिलान एक पृष्ठ पर है: [LifeWell और Findmypast](https://lifewell.aoneahsan.com/compare/findmypast)।
+पिछली जाँच 2026-12-22 को हुई थी। दोनों का मिलान एक पृष्ठ पर है: [LifeWell और Findmypast](https://lifewell.aoneahsan.com/compare/findmypast)।
 
 ## Findmypast के वंशवृक्ष से शुरुआत
 
@@ -29,7 +29,7 @@ LifeWell किसी अभिलेखागार में खोज नह�
 | सुविधा | LifeWell | Findmypast |
 |---|---|---|
 | परिवार का वंशवृक्ष बनाना | हाँ | हाँ (<a href="https://www.findmypast.co.uk/subscribe" target="_blank" rel="noopener noreferrer nofollow">उनका पृष्ठ</a>) |
-| बिना खाते वाले व्यक्ति से पृष्ठ साझा करना | हाँ | आंशिक रूप से (<a href="https://www.findmypast.co.uk/subscribe" target="_blank" rel="noopener noreferrer nofollow">उनका पृष्ठ</a>) |
+| बिना खाते वाले व्यक्ति से पृष्ठ साझा करना | हाँ | आंशिक रूप से (<a href="https://www.findmypast.co.uk/family-tree" target="_blank" rel="noopener noreferrer nofollow">उनका पृष्ठ</a>) |
 | Android ऐप | हाँ | आंशिक रूप से (<a href="https://www.findmypast.co.uk/subscribe" target="_blank" rel="noopener noreferrer nofollow">उनका पृष्ठ</a>) |
 
 Findmypast के सदस्यता पृष्ठ पर हर व्यक्ति का अलग रिकॉर्ड, यादें, बोलकर दर्ज करना, मुलाक़ातें, स्वास्थ्य रिकॉर्ड, नोट्स, अपना डेटा डाउनलोड करना, मुफ़्त प्लान या पूरे परिवार का प्लान नहीं बताया गया था।

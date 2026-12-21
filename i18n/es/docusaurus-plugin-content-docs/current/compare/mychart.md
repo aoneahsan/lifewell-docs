@@ -4,7 +4,7 @@ title: Pasar de MyChart a LifeWell
 description: "Cómo pasar de MyChart a LifeWell, en qué se diferencian y cuánto cuesta cada uno. Revisado el 26 de noviembre de 2026."
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-22
   author: El equipo LifeWell
 ---
 
@@ -34,12 +34,13 @@ recuerdos de tu vida.
 
 | Función | LifeWell | MyChart |
 |---|---|---|
-| Compartir una página con alguien sin cuenta | Sí | En parte (<a href="https://www.mychart.com/" target="_blank" rel="noopener noreferrer nofollow">su sitio</a>) |
-| Citas con recordatorio | Sí | En parte (<a href="https://www.mychart.com/" target="_blank" rel="noopener noreferrer nofollow">su sitio</a>) |
-| Medicamentos, condiciones y resultados guardados | Sí | Sí (<a href="https://www.mychart.com/" target="_blank" rel="noopener noreferrer nofollow">su sitio</a>) |
-| Un plan para un hogar | Sí | En parte (<a href="https://www.mychart.com/" target="_blank" rel="noopener noreferrer nofollow">su sitio</a>) |
+| Compartir una página con alguien sin cuenta | Sí | En parte (<a href="https://www.mychart.org/l/en-us/" target="_blank" rel="noopener noreferrer nofollow">su sitio</a>) |
+| Citas con recordatorio | Sí | En parte (<a href="https://www.mychart.org/l/en-us/" target="_blank" rel="noopener noreferrer nofollow">su sitio</a>) |
+| Medicamentos, condiciones y resultados guardados | Sí | Sí (<a href="https://www.mychart.org/l/en-us/" target="_blank" rel="noopener noreferrer nofollow">su sitio</a>) |
+| Aplicación para Android | Sí | En parte (<a href="https://www.mychart.org/l/en-us/" target="_blank" rel="noopener noreferrer nofollow">su sitio</a>) |
+| Un plan para un hogar | Sí | En parte (<a href="https://www.mychart.org/l/en-us/" target="_blank" rel="noopener noreferrer nofollow">su sitio</a>) |
 
 La página de MyChart no mostraba un precio ni describía un registro por persona, árbol familiar, recuerdos,
-entradas dictadas, notas, descarga de datos, aplicación Android o plan Free.
+entradas dictadas, notas, descarga de datos o plan Free.
 
-Sitio de MyChart: <a href="https://www.mychart.com/" target="_blank" rel="noopener noreferrer nofollow">mychart.com</a>.
+Sitio de MyChart: <a href="https://www.mychart.org/l/en-us/" target="_blank" rel="noopener noreferrer nofollow">mychart.org</a>.

@@ -1,10 +1,10 @@
 ---
 sidebar_position: 5
 title: "الانتقال من Findmypast إلى LifeWell"
-description: "نقل العائلة التي تعرفها من Findmypast إلى LifeWell، والفروق والاشتراكات. روجعت في 2026-11-26."
+description: "نقل العائلة التي تعرفها من Findmypast إلى LifeWell، والفروق والاشتراكات. روجعت في 2026-12-22."
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-22
   author: فريق LifeWell
 ---
 
@@ -14,7 +14,7 @@ Findmypast اشتراك في علم الأنساب يركز على بريطان�
 
 لا يفتش LifeWell في الأرشيف. يسجل عائلتك الحالية في خطة مجانية، وتعرض شجرته من تضيفهم فقط.
 
-آخر مراجعة في 2026-11-26. [مقارنة LifeWell وFindmypast](https://lifewell.aoneahsan.com/compare/findmypast).
+آخر مراجعة في 2026-12-22. [مقارنة LifeWell وFindmypast](https://lifewell.aoneahsan.com/compare/findmypast).
 
 ## البدء من شجرة Findmypast \{#starting-from-a-findmypast-tree}
 
@@ -29,7 +29,7 @@ Findmypast اشتراك في علم الأنساب يركز على بريطان�
 | الميزة | LifeWell | Findmypast |
 |---|---|---|
 | رسم شجرة عائلتك | نعم | نعم (<a href="https://www.findmypast.co.uk/subscribe" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a>) |
-| مشاركة صفحة مع شخص بلا حساب | نعم | جزئياً (<a href="https://www.findmypast.co.uk/subscribe" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a>) |
+| مشاركة صفحة مع شخص بلا حساب | نعم | جزئياً (<a href="https://www.findmypast.co.uk/family-tree" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a>) |
 | تطبيق Android | نعم | جزئياً (<a href="https://www.findmypast.co.uk/subscribe" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a>) |
 
 لم تذكر صفحة الاشتراك في Findmypast سجلاً لكل شخص أو ذكريات أو إدخالاً صوتياً أو مواعيد أو سجلات صحية أو ملاحظات أو تنزيل البيانات أو خطة مجانية أو خطة للأسرة.

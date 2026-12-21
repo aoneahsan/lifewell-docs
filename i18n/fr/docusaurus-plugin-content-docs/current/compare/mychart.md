@@ -4,7 +4,7 @@ title: Passer de MyChart à LifeWell
 description: "Comment passer de MyChart à LifeWell, ce qui les distingue et ce qu'ils coûtent. Vérifié le 26 novembre 2026."
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-22
   author: L’équipe LifeWell
 ---
 
@@ -28,11 +28,12 @@ Dernière vérification le 26 novembre 2026. Les deux produits sont présentés 
 
 | Fonction | LifeWell | MyChart |
 |---|---|---|
-| Partage d’une page avec une personne sans compte | Oui | En partie (<a href="https://www.mychart.com/" target="_blank" rel="noopener noreferrer nofollow">leur page</a>) |
-| Rendez-vous avec rappel | Oui | En partie (<a href="https://www.mychart.com/" target="_blank" rel="noopener noreferrer nofollow">leur page</a>) |
-| Médicaments, affections et résultats conservés | Oui | Oui (<a href="https://www.mychart.com/" target="_blank" rel="noopener noreferrer nofollow">leur page</a>) |
-| Un forfait pour le foyer | Oui | En partie (<a href="https://www.mychart.com/" target="_blank" rel="noopener noreferrer nofollow">leur page</a>) |
+| Partage d’une page avec une personne sans compte | Oui | En partie (<a href="https://www.mychart.org/l/en-us/" target="_blank" rel="noopener noreferrer nofollow">leur page</a>) |
+| Rendez-vous avec rappel | Oui | En partie (<a href="https://www.mychart.org/l/en-us/" target="_blank" rel="noopener noreferrer nofollow">leur page</a>) |
+| Médicaments, affections et résultats conservés | Oui | Oui (<a href="https://www.mychart.org/l/en-us/" target="_blank" rel="noopener noreferrer nofollow">leur page</a>) |
+| Application Android | Oui | En partie (<a href="https://www.mychart.org/l/en-us/" target="_blank" rel="noopener noreferrer nofollow">leur page</a>) |
+| Un forfait pour le foyer | Oui | En partie (<a href="https://www.mychart.org/l/en-us/" target="_blank" rel="noopener noreferrer nofollow">leur page</a>) |
 
-La page de MyChart n’indiquait aucun tarif, ni dossier par personne, arbre familial, souvenirs, saisie vocale d’une entrée, notes, export des données, application Android ou formule gratuite.
+La page de MyChart n’indiquait aucun tarif, ni dossier par personne, arbre familial, souvenirs, saisie vocale d’une entrée, notes, export des données ou formule gratuite.
 
-Site de MyChart : <a href="https://www.mychart.com/" target="_blank" rel="noopener noreferrer nofollow">site de MyChart</a>.
+Site de MyChart : <a href="https://www.mychart.org/l/en-us/" target="_blank" rel="noopener noreferrer nofollow">site de MyChart</a>.

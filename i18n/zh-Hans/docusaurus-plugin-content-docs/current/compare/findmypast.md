@@ -1,10 +1,10 @@
 ---
 sidebar_position: 5
 title: 从 Findmypast 转到 LifeWell
-description: "了解如何从 Findmypast 转到 LifeWell、两者的区别和费用。核查日期：2026-11-26。"
+description: "了解如何从 Findmypast 转到 LifeWell、两者的区别和费用。核查日期：2026-12-22。"
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-22
   author: LifeWell 团队
 ---
 
@@ -14,7 +14,7 @@ Findmypast 是以英国和爱尔兰为中心的家谱订阅服务，收录人口
 
 LifeWell 不搜索档案。它用免费方案记录您现在的家人，家族树只显示您亲手加入的人。
 
-最后核查：2026-11-26。两款产品的对比见 [LifeWell 与 Findmypast](https://lifewell.aoneahsan.com/compare/findmypast)。
+最后核查：2026-12-22。两款产品的对比见 [LifeWell 与 Findmypast](https://lifewell.aoneahsan.com/compare/findmypast)。
 
 ## 从 Findmypast 家族树开始
 
@@ -29,7 +29,7 @@ LifeWell 不搜索档案。它用免费方案记录您现在的家人，家族�
 | 功能 | LifeWell | Findmypast |
 |---|---|---|
 | 绘制家族树 | 有 | 有（<a href="https://www.findmypast.co.uk/subscribe" target="_blank" rel="noopener noreferrer nofollow">来源</a>） |
-| 向没有账号的人分享页面 | 有 | 部分支持（<a href="https://www.findmypast.co.uk/subscribe" target="_blank" rel="noopener noreferrer nofollow">来源</a>） |
+| 向没有账号的人分享页面 | 有 | 部分支持（<a href="https://www.findmypast.co.uk/family-tree" target="_blank" rel="noopener noreferrer nofollow">来源</a>） |
 | Android 应用 | 有 | 部分支持（<a href="https://www.findmypast.co.uk/subscribe" target="_blank" rel="noopener noreferrer nofollow">来源</a>） |
 
 Findmypast 订阅页没有说明是否支持每人一份记录、回忆、语音写入、预约、健康记录、笔记、下载数据、免费方案或家庭方案。

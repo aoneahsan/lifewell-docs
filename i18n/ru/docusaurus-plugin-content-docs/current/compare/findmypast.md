@@ -4,7 +4,7 @@ title: Переход с Findmypast на LifeWell
 description: "Как перейти с Findmypast на LifeWell, чем они отличаются и сколько стоят. Проверено 26 ноября 2026 г."
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-22
   author: Команда LifeWell
 ---
 
@@ -29,7 +29,7 @@ LifeWell не ищет в архивах. Здесь можно вести за�
 | Возможность | LifeWell | Findmypast |
 |---|---|---|
 | Показывает семейное дерево | Да | Да (<a href="https://www.findmypast.co.uk/subscribe" target="_blank" rel="noopener noreferrer nofollow">страница сервиса</a>) |
-| Позволяет поделиться страницей с человеком без аккаунта | Да | Частично (<a href="https://www.findmypast.co.uk/subscribe" target="_blank" rel="noopener noreferrer nofollow">страница сервиса</a>) |
+| Позволяет поделиться страницей с человеком без аккаунта | Да | Частично (<a href="https://www.findmypast.co.uk/family-tree" target="_blank" rel="noopener noreferrer nofollow">страница сервиса</a>) |
 | Есть приложение для Android | Да | Частично (<a href="https://www.findmypast.co.uk/subscribe" target="_blank" rel="noopener noreferrer nofollow">страница сервиса</a>) |
 
 На странице подписки Findmypast не указаны отдельные записи о каждом человеке, воспоминания, голосовой ввод записей, встречи, данные о здоровье, заметки, выгрузка своих данных, бесплатный или семейный план.

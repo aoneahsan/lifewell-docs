@@ -1,10 +1,10 @@
 ---
 sidebar_position: 5
 title: Moving from Findmypast to LifeWell
-description: "How to move from Findmypast to LifeWell, how they differ and what each costs. Checked 2026-11-26."
+description: "How to move from Findmypast to LifeWell, how they differ and what each costs. Checked 2026-12-22."
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-22
   author: The LifeWell team
 ---
 
@@ -14,7 +14,7 @@ Findmypast is a genealogy subscription centred on Britain and Ireland: censuses,
 
 LifeWell searches no archive. It records the family you have now, on a free plan, and its tree shows only the people you put in.
 
-Last checked 2026-11-26. Both products on one page: [LifeWell and Findmypast](https://lifewell.aoneahsan.com/compare/findmypast).
+Last checked 2026-12-22. Both products on one page: [LifeWell and Findmypast](https://lifewell.aoneahsan.com/compare/findmypast).
 
 ## Starting from a Findmypast tree
 
@@ -29,7 +29,7 @@ Last checked 2026-11-26. Both products on one page: [LifeWell and Findmypast](ht
 | Feature | LifeWell | Findmypast |
 |---|---|---|
 | Draws your family tree | Yes | Yes (<a href="https://www.findmypast.co.uk/subscribe" target="_blank" rel="noopener noreferrer nofollow">their page</a>) |
-| Share a page with someone who has no account | Yes | Partly (<a href="https://www.findmypast.co.uk/subscribe" target="_blank" rel="noopener noreferrer nofollow">their page</a>) |
+| Share a page with someone who has no account | Yes | Partly (<a href="https://www.findmypast.co.uk/family-tree" target="_blank" rel="noopener noreferrer nofollow">their page</a>) |
 | Android app | Yes | Partly (<a href="https://www.findmypast.co.uk/subscribe" target="_blank" rel="noopener noreferrer nofollow">their page</a>) |
 
 Findmypast's subscribe page did not state a record per person, memories, speaking an entry, appointments, health records, notes, downloading your data, a free plan or a household plan.

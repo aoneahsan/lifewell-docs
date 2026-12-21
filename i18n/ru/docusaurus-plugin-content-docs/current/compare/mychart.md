@@ -4,7 +4,7 @@ title: Переход с MyChart на LifeWell
 description: "Как перейти с MyChart на LifeWell, чем они различаются и сколько стоят. Проверено 26 ноября 2026 г."
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-22
   author: Команда LifeWell
 ---
 
@@ -28,11 +28,12 @@ LifeWell — журнал, который ведёте вы сами, незав
 
 | Возможность | LifeWell | MyChart |
 |---|---|---|
-| Доступ к странице человеку без учётной записи | Да | Частично (<a href="https://www.mychart.com/" target="_blank" rel="noopener noreferrer nofollow">страница сервиса</a>) |
-| Встречи с напоминанием | Да | Частично (<a href="https://www.mychart.com/" target="_blank" rel="noopener noreferrer nofollow">страница сервиса</a>) |
-| Хранение лекарств, состояний и результатов | Да | Да (<a href="https://www.mychart.com/" target="_blank" rel="noopener noreferrer nofollow">страница сервиса</a>) |
-| Один план для семьи | Да | Частично (<a href="https://www.mychart.com/" target="_blank" rel="noopener noreferrer nofollow">страница сервиса</a>) |
+| Доступ к странице человеку без учётной записи | Да | Частично (<a href="https://www.mychart.org/l/en-us/" target="_blank" rel="noopener noreferrer nofollow">страница сервиса</a>) |
+| Встречи с напоминанием | Да | Частично (<a href="https://www.mychart.org/l/en-us/" target="_blank" rel="noopener noreferrer nofollow">страница сервиса</a>) |
+| Хранение лекарств, состояний и результатов | Да | Да (<a href="https://www.mychart.org/l/en-us/" target="_blank" rel="noopener noreferrer nofollow">страница сервиса</a>) |
+| Приложение Android | Да | Частично (<a href="https://www.mychart.org/l/en-us/" target="_blank" rel="noopener noreferrer nofollow">страница сервиса</a>) |
+| Один план для семьи | Да | Частично (<a href="https://www.mychart.org/l/en-us/" target="_blank" rel="noopener noreferrer nofollow">страница сервиса</a>) |
 
-На странице MyChart не было указано цены, отдельного журнала для каждого человека, семейного дерева, записи голосом, воспоминаний, заметок, скачивания данных, приложения Android или бесплатного плана.
+На странице MyChart не было указано цены, отдельного журнала для каждого человека, семейного дерева, записи голосом, воспоминаний, заметок, скачивания данных или бесплатного плана.
 
-Сайт MyChart: <a href="https://www.mychart.com/" target="_blank" rel="noopener noreferrer nofollow">mychart.com</a>.
+Сайт MyChart: <a href="https://www.mychart.org/l/en-us/" target="_blank" rel="noopener noreferrer nofollow">mychart.org</a>.

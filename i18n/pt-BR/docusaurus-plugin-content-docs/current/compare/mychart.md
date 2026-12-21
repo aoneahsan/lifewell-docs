@@ -4,7 +4,7 @@ title: Migrar do MyChart para o LifeWell
 description: "Como migrar do MyChart para o LifeWell, as diferenças e os preços de cada um. Conferido em 26/11/2026."
 topics: [comparison]
 last_update:
-  date: 2026-11-26
+  date: 2026-12-22
   author: Equipe LifeWell
 ---
 
@@ -28,11 +28,12 @@ O LifeWell é um registro que você mantém por conta própria, abrangendo vári
 
 | Recurso | LifeWell | MyChart |
 |---|---|---|
-| Página compartilhada com alguém sem conta | Sim | Parcialmente (<a href="https://www.mychart.com/" target="_blank" rel="noopener noreferrer nofollow">página oficial</a>) |
-| Compromissos com lembrete | Sim | Parcialmente (<a href="https://www.mychart.com/" target="_blank" rel="noopener noreferrer nofollow">página oficial</a>) |
-| Medicamentos, condições e resultados guardados | Sim | Sim (<a href="https://www.mychart.com/" target="_blank" rel="noopener noreferrer nofollow">página oficial</a>) |
-| Um plano para a família | Sim | Parcialmente (<a href="https://www.mychart.com/" target="_blank" rel="noopener noreferrer nofollow">página oficial</a>) |
+| Página compartilhada com alguém sem conta | Sim | Parcialmente (<a href="https://www.mychart.org/l/en-us/" target="_blank" rel="noopener noreferrer nofollow">página oficial</a>) |
+| Compromissos com lembrete | Sim | Parcialmente (<a href="https://www.mychart.org/l/en-us/" target="_blank" rel="noopener noreferrer nofollow">página oficial</a>) |
+| Medicamentos, condições e resultados guardados | Sim | Sim (<a href="https://www.mychart.org/l/en-us/" target="_blank" rel="noopener noreferrer nofollow">página oficial</a>) |
+| Aplicativo Android | Sim | Parcialmente (<a href="https://www.mychart.org/l/en-us/" target="_blank" rel="noopener noreferrer nofollow">página oficial</a>) |
+| Um plano para a família | Sim | Parcialmente (<a href="https://www.mychart.org/l/en-us/" target="_blank" rel="noopener noreferrer nofollow">página oficial</a>) |
 
-A página do MyChart não mostrava preço nem declarava registro por pessoa, árvore genealógica, memórias, entrada por voz, notas, download dos seus dados, aplicativo Android ou plano gratuito.
+A página do MyChart não mostrava preço nem declarava registro por pessoa, árvore genealógica, memórias, entrada por voz, notas, download dos seus dados ou plano gratuito.
 
-Fonte: <a href="https://www.mychart.com/" target="_blank" rel="noopener noreferrer nofollow">site do MyChart</a>.
+Fonte: <a href="https://www.mychart.org/l/en-us/" target="_blank" rel="noopener noreferrer nofollow">site do MyChart</a>.
