@@ -36,7 +36,7 @@
   "scripts": {
     "docusaurus": "docusaurus",
     "start": "docusaurus start",
-    "build": "yarn i18n:check && NODE_OPTIONS=--no-experimental-webstorage docusaurus build && yarn seo:contract",
+    "build": "yarn i18n:check && NODE_OPTIONS=--no-experimental-webstorage docusaurus build && node seo/finish.mjs build docs && yarn seo:contract",
     "build:en": "yarn i18n:check:en && NODE_OPTIONS=--no-experimental-webstorage docusaurus build --locale en && yarn seo:contract",
     "seo:contract": "node plugins/seo-contract.ts",
     "i18n:check": "node plugins/i18n-gate.ts",

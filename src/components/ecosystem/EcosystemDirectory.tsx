@@ -50,10 +50,10 @@ export default function EcosystemDirectory() {
           ))}
         </ToggleButtonGroup>
         {view === 'grid' && <section className="eco-grid" aria-label={words.title}>
-          {products.map((product) => <ProductCard key={product.id} product={product} />)}
+          {products.map((product) => <ProductCard key={product.id} product={product} level={2} />)}
         </section>}
         {view === 'list' && <section className="eco-list" aria-label={words.title}>
-          {products.map((product) => <ProductCard key={product.id} product={product} compact />)}
+          {products.map((product) => <ProductCard key={product.id} product={product} compact level={2} />)}
         </section>}
         {view === 'table' && <div className="eco-table-scroll"><table className="eco-table">
           <caption>{words.title}</caption>

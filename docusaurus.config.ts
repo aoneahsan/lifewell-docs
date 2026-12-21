@@ -253,6 +253,9 @@ const config: Config = {
       logo: {
         alt: 'LifeWell logo',
         src: 'img/logo.svg',
+        // The navbar draws it at 2rem; stated so the image box is reserved before the file arrives.
+        width: 32,
+        height: 32,
       },
       items: [
         {

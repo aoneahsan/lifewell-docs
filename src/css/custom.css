@@ -164,7 +164,7 @@ html[lang='ru'] { --ifm-font-family-base: 'LifeWell Noto Sans', sans-serif; }
 .ecosystem-showcase .eco-card { height: 100%; background: #f8fcfa; color: #16372f; border: 0; }
 .eco-card__head { align-items: flex-start; }
 .eco-card__head img, .eco-detail-head img, .eco-table img { object-fit: contain; flex-shrink: 0; }
-.eco-card h3 { margin: .15rem 0 0; font-size: 1.2rem; }
+.eco-card .eco-card__name { margin: .15rem 0 0; font-size: 1.2rem; }
 .eco-card p { flex: 1; margin-block: 1.2rem; }
 .eco-actions { flex-wrap: wrap; gap: .65rem; }
 .eco-action { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: .6rem 1rem; border-radius: .4rem; font-weight: 700; text-decoration: none; }

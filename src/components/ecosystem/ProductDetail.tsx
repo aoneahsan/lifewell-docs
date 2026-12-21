@@ -13,7 +13,7 @@ export default function ProductDetail({productId}: {productId: ProductId}) {
   if (!product) return null;
   const copy = getCopy(productId, locale);
   const words = ecosystemWords();
-  return <Layout title={`${copy.title} — ${words.title}`} description={copy.intro}>
+  return <Layout title={copy.title} description={copy.intro}>
     <StructuredData type="detail" product={product} description={copy.intro} />
     <main className="eco-page container eco-detail">
       <nav aria-label={words.breadcrumb} className="eco-breadcrumb"><Link to="/">{words.docsHome}</Link><span aria-hidden="true"> · </span><Link to="/ecosystem">{words.title}</Link></nav>

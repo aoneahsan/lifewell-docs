@@ -1,0 +1,170 @@
+{
+  "id": "lifewell",
+  "name": "LifeWell",
+  "alternateNames": [
+    "Life Well"
+  ],
+  "kind": "product",
+  "tagline": "The people and moments of your life, in one place.",
+  "definition": "LifeWell keeps the people and moments of your life in one place.",
+  "description": "LifeWell keeps the people and moments of your life in one place: family, friends, memories and plans, with wellbeing around them. Private, on web and Android.",
+  "primaryKeyword": "life companion app",
+  "secondaryKeywords": [
+    "family tree app",
+    "private journal for memories and photos",
+    "app to remember the people in your life",
+    "personal life organiser",
+    "wellbeing journal"
+  ],
+  "audience": "Busy, ordinarily forgetful people who want one private place for the people in their life, the moments worth keeping and how their days go.",
+  "category": "LifestyleApplication",
+  "platforms": [
+    "Web browser",
+    "Android"
+  ],
+  "pages": {
+    "pricing": "/plans",
+    "download": "/apps",
+    "features": "/features",
+    "about": "/about",
+    "changelog": "/changelog",
+    "ecosystem": "/ecosystem",
+    "compare": "/compare",
+    "faq": "/#faq",
+    "contact": "/contact",
+    "privacy": "/privacy",
+    "terms": "/terms"
+  },
+  "pricing": [
+    {
+      "name": "Free",
+      "price": 0,
+      "currency": "USD",
+      "unit": null,
+      "includes": "The whole record for one person, at the free limits"
+    },
+    {
+      "name": "Pro",
+      "price": 9.99,
+      "currency": "USD",
+      "unit": "month",
+      "includes": "Higher limits for one person"
+    },
+    {
+      "name": "Family",
+      "price": 26.97,
+      "currency": "USD",
+      "unit": "month, three seats at $8.99 each; each seat after the third adds $8.99",
+      "includes": "Higher limits for every seat in a household"
+    }
+  ],
+  "releaseDate": "2026-02",
+  "version": "3.31.0",
+  "themeColor": "#0d0508",
+  "author": {
+    "name": "Ahsan Mahmood",
+    "url": "https://aoneahsan.com",
+    "sameAs": [
+      "https://github.com/aoneahsan",
+      "https://www.linkedin.com/in/aoneahsan"
+    ]
+  },
+  "publisher": {
+    "name": "Zaions",
+    "url": "https://zaions.com",
+    "logo": "https://zaions.com/assets/logos/zaions-mark.png"
+  },
+  "images": {
+    "logo": "/icon-512x512.png",
+    "og": "/og-image.png",
+    "screenshots": [
+      "/walkthrough/people-1440.webp",
+      "/walkthrough/memories-1440.webp",
+      "/walkthrough/dashboard-1440.webp"
+    ]
+  },
+  "alternatives": [],
+  "facts": [
+    {
+      "label": "Price",
+      "value": "Free; Pro $9.99 a month; Family $8.99 a seat a month, from three seats",
+      "source": "/plans",
+      "checkedOn": "2026-12-21"
+    },
+    {
+      "label": "Where it runs",
+      "value": "Any modern browser, and Android from Google Play",
+      "source": "/apps",
+      "checkedOn": "2026-12-21"
+    },
+    {
+      "label": "Medical advice",
+      "value": "None: it is a personal organiser and journal, not a medical service",
+      "source": "/about",
+      "checkedOn": "2026-12-21"
+    }
+  ],
+  "related": [],
+  "retired": [],
+  "privatePaths": [
+    "/activity",
+    "/admin",
+    "/api",
+    "/appointments",
+    "/auth",
+    "/baby",
+    "/calendar",
+    "/chats",
+    "/community",
+    "/dashboard",
+    "/diet-plan",
+    "/exercise",
+    "/fertility",
+    "/gallery",
+    "/health",
+    "/maps",
+    "/memories",
+    "/notes",
+    "/notifications",
+    "/oauth",
+    "/onboarding",
+    "/people",
+    "/period",
+    "/photos",
+    "/professionals",
+    "/profile",
+    "/scrapbook",
+    "/search",
+    "/settings",
+    "/tracking",
+    "/welcome",
+    "/wellness"
+  ],
+  "locales": [
+    "en",
+    "zh-Hans",
+    "hi",
+    "es",
+    "ar",
+    "fr",
+    "pt-BR",
+    "ru",
+    "ja",
+    "ur"
+  ],
+  "socials": [],
+  "sites": {
+    "product": {
+      "origin": "https://lifewell.aoneahsan.com",
+      "indexNowKey": "ef753e72211fd4aff7840584fee481f0",
+      "touchIcon": "/icon-192x192.png"
+    },
+    "docs": {
+      "origin": "https://lifewell-docs.aoneahsan.com",
+      "indexNowKey": "c7ad1c61c4de1e87f054f6681e8d913f",
+      "touchIcon": "/img/apple-touch-icon.png",
+      "ecosystem": "/ecosystem/"
+    }
+  },
+  "lastReviewed": "2026-12-21"
+}

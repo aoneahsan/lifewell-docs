@@ -55,7 +55,9 @@ export default function Layout(props: ComponentProps<typeof OriginalLayout>) {
   };
   return <OriginalLayout {...props}><Head>
     <meta name="keywords" content={`${translate({id: 'site.keywords', message: 'LifeWell, family tree, people, memories, family and friends, notes, calendar, wellbeing, Android app'})}, ${ownerProfile.keywords}`} />
-    <meta property="og:site_name" content={translate({id: 'site.name', message: 'LifeWell Documentation'})} />
+    {/* The site's brand name, one form in every locale (the navbar's own title): an answer engine matches the
+        entity by name, and "LifeWell Documentation" in ten spellings is ten names (Gate AEO, AEO-08). */}
+    <meta property="og:site_name" content="LifeWell Docs" />
     <script type="application/ld+json">{JSON.stringify(data)}</script>
   </Head>{props.children}</OriginalLayout>;
 }
