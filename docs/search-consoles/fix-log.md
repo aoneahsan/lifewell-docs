@@ -79,3 +79,10 @@ curl -s "$H/compare/" -o /dev/null -w '%{http_code}\n'   # 200
 curl -s "$H/domains/health/" | grep -o '<link rel=canonical[^>]*>'   # one, slashed
 curl -s "$H/sitemap.xml" | grep -c '<loc>[^<]*[^/]</loc>'   # 0 unslashed page URLs (feeds excepted)
 ```
+
+### 2026-12-21 · seo-submit · docs
+
+- IndexNow: 1320 addresses, 200
+- Google sitemap: sc-domain:lifewell-docs.aoneahsan.com, 204
+- Bing API: not sent, no key (IndexNow covers Bing)
+- Yandex API: not sent, no token (IndexNow covers Yandex)
