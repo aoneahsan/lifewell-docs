@@ -1,293 +1,1412 @@
 {
-  "docs.feed.item.published": {"message": "प्रकाशित: {published_date}"},
-  "docs.feed.title": {"message": "फ़ीड"},
-  "docs.feed.meta.description": {"message": "LifeWell दस्तावेज़ ब्लॉग की सभी पोस्ट, सबसे नई पहले। आपके फ़ीड रीडर के लिए RSS और Atom लिंक भी हैं।"},
-  "docs.feed.intro": {"message": "LifeWell दस्तावेज़ ब्लॉग की सभी पोस्ट, सबसे नई पहले।"},
-  "docs.feed.rss.heading": {"message": "RSS से पढ़ें"},
-  "docs.feed.rss.body": {"message": "RSS नई पोस्ट की एक सीधी सूची है, जिसे आपका फ़ीड रीडर आपके लिए जाँचता है। नीचे दिया लिंक अपने रीडर में डालें; नई पोस्ट वहाँ अपने आप दिखेंगी।"},
-  "docs.feed.rss.link_label": {"message": "RSS लिंक"},
-  "docs.feed.copy": {"message": "लिंक कॉपी करें"},
-  "docs.feed.copied": {"message": "कॉपी हो गया"},
-  "docs.feed.copy_failed": {"message": "लिंक कॉपी नहीं हो सका। उसे चुनकर स्वयं कॉपी करें।"},
-  "docs.feed.atom.label": {"message": "Atom फ़ीड"},
-  "docs.feed.atom.hint": {"message": "यही पोस्ट Atom प्रारूप में।"},
-  "docs.feed.item.read": {"message": "पोस्ट पढ़ें"},
-  "docs.feed.empty.title": {"message": "अभी कोई पोस्ट नहीं है"},
-  "docs.feed.empty.body": {"message": "पहली पोस्ट प्रकाशित होने पर यहाँ और आपके फ़ीड रीडर में दिखेगी।"},
-  "docs.sitemap.title": {"message": "साइटमैप"},
-  "docs.sitemap.meta.description": {"message": "LifeWell दस्तावेज़ के सभी पेज एक जगह, समूहों में और खोजने योग्य: शुरुआत, सात क्षेत्र, सुविधाएँ, आपका डेटा, प्लान और बदलावों की सूची।"},
-  "docs.sitemap.intro": {"message": "LifeWell दस्तावेज़ के सभी पेज, समूहों में और खोजने योग्य।"},
-  "docs.sitemap.files.label": {"message": "फ़ाइलें"},
-  "docs.sitemap.file.sitemap_xml.label": {"message": "sitemap.xml"},
-  "docs.sitemap.file.sitemap_xml.hint": {"message": "यही सूची उस प्रारूप में जिसे सर्च इंजन पढ़ते हैं।"},
-  "docs.sitemap.file.feed_xml.label": {"message": "feed.xml"},
-  "docs.sitemap.file.feed_xml.hint": {"message": "आपके फ़ीड रीडर ऐप के लिए नई ब्लॉग पोस्ट।"},
-  "docs.sitemap.file.rss.label": {"message": "RSS फ़ीड"},
-  "docs.sitemap.file.rss.hint": {"message": "feed.xml वाली ही पोस्ट, ब्लॉग के पते पर।"},
-  "docs.sitemap.file.atom.label": {"message": "Atom फ़ीड"},
-  "docs.sitemap.file.atom.hint": {"message": "यही पोस्ट Atom प्रारूप में।"},
-  "docs.sitemap.file.llms.label": {"message": "llms.txt"},
-  "docs.sitemap.file.llms.hint": {"message": "दस्तावेज़ का सादा टेक्स्ट सार, जिसमें हर पेज का लिंक है।"},
-  "docs.sitemap.search.label": {"message": "पेज खोजें"},
-  "docs.sitemap.search.placeholder": {"message": "“एक्सपोर्ट” या “लोग” खोजें"},
-  "docs.sitemap.search.count": {"message": "1 पेज|{count} पेज"},
-  "docs.sitemap.search.count_query": {"message": "“{query}” से 1 पेज मिला|“{query}” से {count} पेज मिले"},
-  "docs.sitemap.group.docs": {"message": "दस्तावेज़"},
-  "docs.sitemap.group.posts": {"message": "ब्लॉग"},
-  "docs.sitemap.empty.title": {"message": "“{query}” से कोई पेज नहीं मिला"},
-  "docs.sitemap.empty.body": {"message": "छोटा शब्द लिखें या खोज साफ़ करें, फिर सभी पेज दिखेंगे।"},
-  "docs.sitemap.empty.action": {"message": "खोज साफ़ करें"},
-  "theme.ErrorPageContent.title": {"message": "यह पेज खुल नहीं सका।"},
-  "theme.BackToTopButton.buttonAriaLabel": {"message": "वापस ऊपर जाएँ"},
-  "theme.blog.archive.title": {"message": "पुरानी पोस्ट"},
-  "theme.blog.archive.description": {"message": "पुरानी पोस्ट"},
-  "theme.blog.paginator.navAriaLabel": {"message": "ब्लॉग सूची के पेज"},
-  "theme.blog.paginator.newerEntries": {"message": "नई पोस्ट"},
-  "theme.blog.paginator.olderEntries": {"message": "पुरानी पोस्ट"},
-  "theme.blog.post.paginator.navAriaLabel": {"message": "ब्लॉग पोस्ट के पेज"},
-  "theme.blog.post.paginator.newerPost": {"message": "नई पोस्ट"},
-  "theme.blog.post.paginator.olderPost": {"message": "पुरानी पोस्ट"},
-  "theme.tags.tagsPageLink": {"message": "सभी टैग देखें"},
-  "theme.colorToggle.ariaLabel.mode.system": {"message": "सिस्टम मोड"},
-  "theme.colorToggle.ariaLabel.mode.light": {"message": "हल्का मोड"},
-  "theme.colorToggle.ariaLabel.mode.dark": {"message": "गहरा मोड"},
-  "theme.colorToggle.ariaLabel": {"message": "गहरे और हल्के मोड के बीच बदलें (अभी {mode})"},
-  "theme.docs.breadcrumbs.navAriaLabel": {"message": "पेज का रास्ता"},
-  "theme.docs.paginator.navAriaLabel": {"message": "दस्तावेज़ पेज"},
-  "theme.docs.paginator.previous": {"message": "पिछला"},
-  "theme.docs.paginator.next": {"message": "अगला"},
-  "theme.docs.tagDocListPageTitle.nDocsTagged": {"message": "एक दस्तावेज़ टैग किया गया|{count} दस्तावेज़ टैग किए गए"},
-  "theme.docs.tagDocListPageTitle": {"message": "{nDocsTagged}: “{tagName}”"},
-  "theme.docs.versionBadge.label": {"message": "संस्करण: {versionLabel}"},
-  "theme.docs.versions.unreleasedVersionLabel": {"message": "यह {siteTitle} के {versionLabel} संस्करण का अप्रकाशित दस्तावेज़ है।"},
-  "theme.docs.versions.unmaintainedVersionLabel": {"message": "यह {siteTitle} {versionLabel} का दस्तावेज़ है, जिसे अब नियमित रूप से अपडेट नहीं किया जाता।"},
-  "theme.docs.versions.latestVersionSuggestionLabel": {"message": "नया दस्तावेज़ देखने के लिए {latestVersionLink} ({versionLabel}) खोलें।"},
-  "theme.docs.versions.latestVersionLinkLabel": {"message": "नया संस्करण"},
-  "theme.common.editThisPage": {"message": "इस पेज को संपादित करें"},
-  "theme.common.headingLinkTitle": {"message": "{heading} का सीधा लिंक"},
-  "theme.lastUpdated.atDate": {"message": " {date} को"},
-  "theme.lastUpdated.byUser": {"message": " {user} ने"},
-  "theme.lastUpdated.lastUpdatedAtBy": {"message": "आख़िरी अपडेट{atDate}{byUser}"},
-  "theme.navbar.mobileVersionsDropdown.label": {"message": "संस्करण"},
-  "theme.NotFound.title": {"message": "पेज नहीं मिला"},
-  "theme.tags.tagsListLabel": {"message": "टैग:"},
-  "theme.AnnouncementBar.closeButtonAriaLabel": {"message": "बंद करें"},
-  "theme.admonition.caution": {"message": "सावधानी"},
-  "theme.admonition.danger": {"message": "ख़तरा"},
-  "theme.admonition.info": {"message": "जानकारी"},
-  "theme.admonition.note": {"message": "नोट"},
-  "theme.admonition.tip": {"message": "सुझाव"},
-  "theme.admonition.warning": {"message": "चेतावनी"},
-  "theme.blog.sidebar.navAriaLabel": {"message": "हाल की ब्लॉग पोस्ट का नेविगेशन"},
-  "theme.DocSidebarItem.expandCategoryAriaLabel": {"message": "साइडबार श्रेणी '{label}' खोलें"},
-  "theme.DocSidebarItem.collapseCategoryAriaLabel": {"message": "साइडबार श्रेणी '{label}' समेटें"},
-  "theme.IconExternalLink.ariaLabel": {"message": "(नए टैब में खुलेगा)"},
-  "theme.NavBar.navAriaLabel": {"message": "मुख्य नेविगेशन"},
-  "theme.navbar.mobileLanguageDropdown.label": {"message": "भाषाएँ"},
-  "theme.NotFound.p1": {"message": "आप जो खोज रहे थे, वह हमें नहीं मिला।"},
-  "theme.NotFound.p2": {"message": "जिस साइट से आपको यह लिंक मिला है, उसके मालिक को बताएँ कि लिंक अब काम नहीं करता।"},
-  "theme.TOCCollapsible.toggleButtonLabel": {"message": "इस पेज पर"},
-  "theme.blog.post.readMore": {"message": "और पढ़ें"},
-  "theme.blog.post.readMoreLabel": {"message": "{title} के बारे में और पढ़ें"},
-  "theme.blog.post.readingTime.plurals": {"message": "पढ़ने में 1 मिनट|पढ़ने में {readingTime} मिनट"},
-  "theme.CodeBlock.copy": {"message": "कॉपी करें"},
-  "theme.CodeBlock.copied": {"message": "कॉपी हो गया"},
-  "theme.CodeBlock.copyButtonAriaLabel": {"message": "कोड क्लिपबोर्ड पर कॉपी करें"},
-  "theme.CodeBlock.wordWrapToggle": {"message": "लंबी पंक्तियाँ मोड़ें या खोलें"},
-  "theme.docs.breadcrumbs.home": {"message": "होम पेज"},
-  "theme.docs.sidebar.collapseButtonTitle": {"message": "साइडबार समेटें"},
-  "theme.docs.sidebar.collapseButtonAriaLabel": {"message": "साइडबार समेटें"},
-  "theme.docs.sidebar.navAriaLabel": {"message": "दस्तावेज़ नेविगेशन"},
-  "theme.docs.sidebar.closeSidebarButtonAriaLabel": {"message": "नेविगेशन बंद करें"},
-  "theme.navbar.mobileSidebarSecondaryMenu.backButtonLabel": {"message": "← मुख्य मेन्यू पर लौटें"},
-  "theme.docs.sidebar.toggleSidebarButtonAriaLabel": {"message": "नेविगेशन खोलें या बंद करें"},
-  "theme.navbar.mobileDropdown.collapseButton.expandAriaLabel": {"message": "मेन्यू खोलें"},
-  "theme.navbar.mobileDropdown.collapseButton.collapseAriaLabel": {"message": "मेन्यू समेटें"},
-  "theme.docs.sidebar.expandButtonTitle": {"message": "साइडबार खोलें"},
-  "theme.docs.sidebar.expandButtonAriaLabel": {"message": "साइडबार खोलें"},
-  "theme.IdealImageMessage.loading": {"message": "लोड हो रहा है..."},
-  "theme.IdealImageMessage.load": {"message": "लोड करने के लिए चुनें{sizeMessage}"},
-  "theme.IdealImageMessage.offline": {"message": "आपका ब्राउज़र ऑफ़लाइन है। चित्र लोड नहीं हुआ।"},
-  "theme.IdealImageMessage.404error": {"message": "404। चित्र नहीं मिला।"},
-  "theme.IdealImageMessage.error": {"message": "त्रुटि। फिर लोड करने के लिए चुनें।"},
-  "theme.SearchBar.noResultsText": {"message": "कोई नतीजा नहीं"},
-  "theme.SearchBar.seeAllOutsideContext": {"message": "\"{context}\" के बाहर सभी नतीजे देखें"},
-  "theme.SearchBar.searchInContext": {"message": "\"{context}\" में सभी नतीजे देखें"},
-  "theme.SearchBar.seeAll": {"message": "सभी नतीजे देखें"},
-  "theme.SearchBar.label": {"message": "खोजें"},
-  "theme.SearchPage.existingResultsTitle": {"message": "\"{query}\" के लिए खोज के नतीजे"},
-  "theme.SearchPage.emptyResultsTitle": {"message": "दस्तावेज़ों में खोजें"},
-  "theme.SearchPage.searchContext.everywhere": {"message": "हर जगह"},
-  "theme.SearchPage.documentsFound.plurals": {"message": "1 दस्तावेज़ मिला|{count} दस्तावेज़ मिले"},
-  "theme.SearchPage.noResultsText": {"message": "कोई दस्तावेज़ नहीं मिला"},
-  "theme.blog.post.plurals": {"message": "1 पोस्ट|{count} पोस्ट"},
-  "theme.blog.tagTitle": {"message": "\"{tagName}\" टैग वाली {nPosts}"},
-  "theme.blog.author.pageTitle": {"message": "{authorName} — {nPosts}"},
-  "theme.blog.authorsList.pageTitle": {"message": "लेखक"},
-  "theme.blog.authorsList.viewAll": {"message": "सभी लेखक देखें"},
-  "theme.blog.author.noPosts": {"message": "इस लेखक की अभी कोई पोस्ट नहीं है।"},
-  "theme.contentVisibility.unlistedBanner.title": {"message": "सूची में शामिल नहीं किया गया पेज"},
-  "theme.contentVisibility.unlistedBanner.message": {"message": "यह पेज सूची में शामिल नहीं है। खोज इंजन इसे अनुक्रमित नहीं करेंगे; इसे केवल सीधा लिंक रखने वाले लोग खोल सकते हैं।"},
-  "theme.contentVisibility.draftBanner.title": {"message": "मसौदा पेज"},
-  "theme.contentVisibility.draftBanner.message": {"message": "यह पेज मसौदा है। यह केवल डेवलपमेंट में दिखेगा और प्रकाशित साइट के बिल्ड में शामिल नहीं होगा।"},
-  "theme.docs.DocCard.categoryDescription.plurals": {"message": "1 विषय|{count} विषय"},
-  "theme.ErrorPageContent.tryAgain": {"message": "फिर कोशिश करें"},
-  "theme.common.skipToMainContent": {"message": "मुख्य सामग्री पर जाएँ"},
-  "theme.tags.tagsPageTitle": {"message": "टैग"},
-  "about.title": {"message": "Ahsan Mahmood ने बनाया"},
-  "about.description": {"message": "Ahsan Mahmood ने LifeWell क्यों बनाया, यह यहाँ तक कैसे पहुँचा और Zaions के साथ उनके काम को कहाँ देखें।"},
-  "about.kicker": {"message": "डेवलपर के बारे में"},
-  "about.lede": {"message": "Ahsan ने अपने माता-पिता से उनकी ज़िंदगी की कहानियाँ सुनकर LifeWell बनाया। वह उन पलों को ऐसी जगह सहेजना चाहते थे जहाँ परिवार फिर लौट सके।"},
-  "about.portfolio": {"message": "Ahsan का पोर्टफ़ोलियो देखें"},
-  "about.zaions": {"message": "Zaions पर जाएँ"},
-  "about.why.heading": {"message": "उन्होंने LifeWell क्यों बनाया?"},
-  "about.why.first": {"message": "उनके पिता उन्हें कहानियाँ सुनाते थे। उनकी माँ भी। Ahsan उन बातचीतों और उनसे जुड़े लोगों की याद सँभालकर रखना चाहते थे। उसी इच्छा से LifeWell बना—रिश्तों, यादों और उनके साथ जुड़ी रोज़मर्रा की बातों के लिए एक जगह।"},
-  "about.why.second": {"message": "बड़ी कल्पना यह है कि यह एक उपहार बने जो पीढ़ी दर पीढ़ी आगे जाए। उसका कुछ हिस्सा अभी बन रहा है। आज ऐप आपका ऐसा रिकॉर्ड रखता है जिस पर आप लौट सकें, और क्या साझा करना है यह आपके नियंत्रण में रहता है।"},
-  "about.timeline.heading": {"message": "यह यहाँ तक कैसे पहुँचा?"},
-  "about.timeline.2025.date": {"message": "25 अगस्त 2025"},
-  "about.timeline.2025.event": {"message": "LifeWell ऐप की रिपॉज़िटरी में सबसे पहला कमिट।"},
-  "about.timeline.2026_09.date": {"message": "19 सितंबर 2026"},
-  "about.timeline.2026_09.event": {"message": "दोबारा बने वेब ऐप को उसके बिल्ड के साथ मिलाकर लाइव जाँचा गया।"},
-  "about.timeline.2026_10.date": {"message": "25 अक्टूबर 2026"},
-  "about.timeline.2026_10.event": {"message": "मालिक ने Google Play पर संस्करण 3.25.0 के लाइव होने की पुष्टि की।"},
-  "about.timeline.2026_11.date": {"message": "20 नवंबर 2026"},
-  "about.timeline.2026_11.event": {"message": "जारी वेब, Android और दस्तावेज़ों के लिंक ‘LifeWell पाएँ’ के तहत एक साथ रखे गए।"},
-  "about.build.heading": {"message": "इसे कैसे बनाया गया है?"},
-  "about.build.body": {"message": "LifeWell वेब और Android पर React और TypeScript से बना ऐप है। आप ऑफ़लाइन प्रविष्टियाँ चालू करें तो कुछ छोटी प्रविष्टियाँ कनेक्शन लौटने तक आपके डिवाइस पर इंतज़ार कर सकती हैं। हर चीज़ साझा करना आपकी अपनी पसंद है, और आप अपना रिकॉर्ड एक्सपोर्ट कर सकते हैं।"},
-  "about.other.heading": {"message": "दूसरे काम कहाँ मिलेंगे?"},
-  "about.other.ecosystem": {"message": "Zaions के दूसरे उत्पाद देखें"},
-  "about.other.projects": {"message": "Ahsan के प्रोजेक्ट"},
-  "about.contact.heading": {"message": "टीम से कैसे संपर्क करें?"},
-  "about.contact.prefix": {"message": "इस्तेमाल करें"},
-  "about.contact.link": {"message": "LifeWell का संपर्क पेज"},
-  "about.contact.body": {"message": "अपने संदेश को उसी उत्पाद तक पहुँचाएँ जिससे वह जुड़ा है।"},
-  "about.aside.body": {"message": "आपकी ज़िंदगी के लोग और पल, एक जगह सहेजे हुए।"},
-  "about.aside.link": {"message": "LifeWell के बारे में"},
-  "apps.web.title": {"message": "अपने ब्राउज़र में"},
-  "apps.web.text": {"message": "किसी भी कंप्यूटर पर अपने लोग, यादें, नोट्स और कैलेंडर देखें। Google से साइन इन करें और वहीं से शुरू करें जहाँ फ़ोन पर रुके थे।"},
-  "apps.web.cta": {"message": "LifeWell खोलें"},
-  "apps.android.title": {"message": "अपने Android फ़ोन पर"},
-  "apps.android.text": {"message": "रास्ते में कोई पल दर्ज करें या किसी का हाल देखें। उसी खाते का रिकॉर्ड वेब ऐप के साथ सिंक रहता है।"},
-  "apps.android.cta": {"message": "Google Play से पाएँ"},
-  "apps.docs.title": {"message": "ये दस्तावेज़"},
-  "apps.docs.text": {"message": "सातों क्षेत्र कैसे काम करते हैं, अपना रिकॉर्ड कैसे एक्सपोर्ट करें और LifeWell क्या निजी रखता है।"},
-  "apps.docs.cta": {"message": "दस्तावेज़ पढ़ें"},
-  "apps.title": {"message": "LifeWell पाएँ"},
-  "apps.description": {"message": "जहाँ-जहाँ LifeWell जारी है: वेब ऐप, Google Play पर Android ऐप और ये दस्तावेज़।"},
-  "apps.intro": {"message": "एक खाता, आप जहाँ भी हों। वेब पर शुरू करें, फ़ोन पर साथ ले जाएँ और ये मार्गदर्शिकाएँ पास रखें।"},
-  "apps.here": {"message": "आप इसे अभी पढ़ रहे हैं"},
-  "home.get_started": {"message": "शुरू करें →"},
-  "home.open_lifewell": {"message": "LifeWell खोलें"},
-  "home.also_on": {"message": "यहाँ भी उपलब्ध"},
-  "home.all_apps": {"message": "सभी ऐप →"},
-  "home.built_by": {"message": "बनाया और सँभाला जाता है"},
-  "home.team": {"message": "LifeWell टीम द्वारा"},
-  "home.licence": {"message": "दस्तावेज़ CC BY 4.0 लाइसेंस के तहत हैं।"},
-  "home.title": {"message": "आपकी ज़िंदगी के लोग और पल"},
-  "home.description": {"message": "LifeWell के सार्वजनिक दस्तावेज़। ऐप आपकी ज़िंदगी के लोगों और पलों—परिवार, दोस्तों, यादों और योजनाओं—को उनकी सेहत और भलाई के साथ एक जगह रखता है। वेब और Android पर।"},
-  "home.start.intro.label": {"message": "LifeWell क्या है"},
-  "home.start.intro.line": {"message": "आपके आसपास के सात क्षेत्र, एक पेज पर।"},
-  "home.start.web.label": {"message": "वेब पर इस्तेमाल करें"},
-  "home.start.web.line": {"message": "कोई भी मौजूदा ब्राउज़र, एक Google साइन-इन, कुछ इंस्टॉल नहीं करना।"},
-  "home.start.android.label": {"message": "Android पर इंस्टॉल करें"},
-  "home.start.android.line": {"message": "वही रिकॉर्ड, Google Play से।"},
-  "home.start.firstRun.label": {"message": "पहली बार खोलना"},
-  "home.start.firstRun.line": {"message": "पाँच छोटे चरण, ज़्यादातर छोड़े जा सकते हैं।"},
-  "home.popular.people.label": {"message": "लोग"},
-  "home.popular.people.line": {"message": "आप, आपके लिए मायने रखने वाले लोग, और परिवार और काम के ट्री।"},
-  "home.popular.memories.label": {"message": "यादें"},
-  "home.popular.memories.line": {"message": "फ़ोटो, एल्बम और कैप्शन, फ़ाइलें आपकी अपनी Google Drive में।"},
-  "home.popular.everyday.label": {"message": "रोज़मर्रा"},
-  "home.popular.everyday.line": {"message": "कैलेंडर, अपॉइंटमेंट, नोट्स, रिमाइंडर और ख़रीदारी की सूची।"},
-  "home.popular.sharing.label": {"message": "साझा करना"},
-  "home.popular.sharing.line": {"message": "लिंक में क्या जाता है, उसे कौन देखता है और उसे कैसे बंद करें।"},
-  "home.popular.export.label": {"message": "कॉपी एक्सपोर्ट करें"},
-  "home.popular.export.line": {"message": "JSON, CSV या PDF सारांश, हर टेबल में 5,000 पंक्तियों तक।"},
-  "home.popular.delete.label": {"message": "अपना रिकॉर्ड मिटाएँ"},
-  "home.popular.delete.line": {"message": "पूरा खाता, या एक क्षेत्र जबकि बाक़ी बना रहे।"},
-  "home.popular.where.label": {"message": "आपका रिकॉर्ड कहाँ रहता है"},
-  "home.popular.where.line": {"message": "डेटाबेस, आपकी Google Drive और डिवाइस, साफ़ नाम के साथ।"},
-  "home.popular.privacy.label": {"message": "निजता और सुरक्षा"},
-  "home.popular.privacy.line": {"message": "क्या आपके डिवाइस से बाहर जाता है, और कौन से दावे LifeWell नहीं करता।"},
-  "home.popular.offline.label": {"message": "ऑफ़लाइन और सिंक"},
-  "home.popular.offline.line": {"message": "कनेक्शन के बिना क्या चलता रहता है, और क्या उसका इंतज़ार करता है।"},
-  "home.popular.plans.label": {"message": "प्लान"},
-  "home.popular.plans.line": {"message": "Free, Pro और Family, अमेरिकी डॉलर में कीमत।"},
-  "home.popular.feeds.label": {"message": "कैलेंडर फ़ीड"},
-  "home.popular.feeds.line": {"message": "Google Calendar, Apple Calendar या Outlook के लिए केवल-पढ़ने वाली फ़ीड।"},
-  "home.popular.compare.label": {"message": "किसी और ऐप से आना"},
-  "home.popular.compare.line": {"message": "फ़ैमिली ट्री, ऑर्गनाइज़र और हेल्थ रिकॉर्ड वाले उन उत्पादों के लिए तारीख़ वाली गाइड जिन्हें लोग छोड़ते हैं।"},
-  "home.faq.account.q": {"message": "क्या इन गाइड को पढ़ने के लिए खाता चाहिए?"},
-  "home.faq.account.a": {"message": "नहीं। यहाँ हर पेज सार्वजनिक है। खाता सिर्फ़ LifeWell इस्तेमाल करने के लिए चाहिए, और वह वेब पर या Android ऐप में Google साइन-इन है।"},
-  "home.faq.health.q": {"message": "क्या LifeWell एक हेल्थ ट्रैकर है?"},
-  "home.faq.health.a": {"message": "नहीं। यह आपसे और आपकी ज़िंदगी के लोगों से शुरू होता है। सेहत सात क्षेत्रों में से एक है, चाहें तो मौजूद है, और LifeWell कोई निदान या चिकित्सा सलाह नहीं देता।"},
-  "home.faq.cost.q": {"message": "LifeWell की कीमत क्या है?"},
-  "home.faq.cost.a": {"message": "Free हमेशा के लिए है। Pro और Family पेड प्लान हैं, अमेरिकी डॉलर में, मासिक या सालाना, और प्लान गाइड बताती है कि हर एक में क्या शामिल है।"},
-  "home.faq.export.q": {"message": "क्या मैं अपना रिकॉर्ड बाहर ले जा सकता हूँ?"},
-  "home.faq.export.a": {"message": "हाँ। चुनी हुई तारीख़ सीमा JSON या CSV में एक्सपोर्ट करें, या PDF सारांश बनाएँ। हर एक्सपोर्ट में हर टेबल 5,000 पंक्तियों तक सीमित है, इसलिए लंबे इतिहास के लिए एक से ज़्यादा एक्सपोर्ट लग सकते हैं।"},
-  "home.faq.iphone.q": {"message": "क्या iPhone ऐप है?"},
-  "home.faq.iphone.a": {"message": "नहीं। LifeWell किसी मौजूदा वेब ब्राउज़र में और Google Play पर Android ऐप के रूप में चलता है।"},
-  "home.faq.mistake.q": {"message": "गाइड में ग़लती की रिपोर्ट कहाँ करूँ?"},
-  "home.faq.mistake.a": {"message": "LifeWell साइट के संपर्क पेज से लिखें। हर गाइड GitHub पर अपने स्रोत से भी जुड़ी है, जहाँ टेक्स्ट बदला जा सकता है।"},
-  "home.intro.title": {"message": "ये गाइड किसलिए हैं"},
-  "home.intro.p1": {"message": "ये LifeWell की सार्वजनिक गाइड हैं। LifeWell वेब और Android पर एक ऐप है, जो आपकी ज़िंदगी के लोगों और पलों को एक जगह रखता है। यह आपसे और आपके लिए मायने रखने वाले लोगों से शुरू होता है, हर किसी को एक पेज देता है, और फ़ोटो, नोट्स और अपॉइंटमेंट उन लोगों और दिनों के साथ रखता है जिनसे वे जुड़े हैं। सेहत, मन और जीवन के पड़ाव उसके आसपास हैं, जिसे चाहिए उसके लिए।"},
-  "home.intro.p2": {"message": "गाइड तीन तरह के पाठकों के लिए लिखी गई हैं। अगर आप नए हैं, तो ये आपको साइन इन से पहले व्यक्ति और पहली याद तक ले जाती हैं। अगर आप पहले से रिकॉर्ड रखते हैं, तो ये सातों क्षेत्र समझाती हैं, साझा लिंक असल में क्या दिखाता है, और एक्सपोर्ट और मिटाना कैसे काम करता है, सीमाओं समेत। अगर आप सॉफ़्टवेयर बनाते हैं, तो डेवलपर पेज कैलेंडर फ़ीड, API, वेबहुक और MCP सर्वर बताते हैं।"},
-  "home.intro.p3": {"message": "यहाँ कुछ भी पढ़ने के लिए खाता नहीं चाहिए। हर गाइड बताती है कि LifeWell क्या करता है और क्या नहीं करता, और हर एक पर उसकी आख़िरी बदलाव की तारीख़ है। जब गाइड और ऐप अलग बात कहें, तो ऐप सही है और गाइड ग़लत।"},
-  "home.links.app": {"message": "LifeWell ऐप पर जाएँ"},
-  "home.links.plans": {"message": "LifeWell के प्लान और कीमतें"},
-  "home.links.project": {"message": "LifeWell प्रोजेक्ट पेज"},
-  "home.start.title": {"message": "यहाँ से शुरू करें"},
-  "home.popular.title": {"message": "लोकप्रिय गाइड"},
-  "home.faq.title": {"message": "इन दस्तावेज़ों के बारे में सवाल"},
-  "home.updated": {"message": "आख़िरी अपडेट:"},
-  "home.updated.end": {"message": "।"},
-  "about.schema.name": {"message": "LifeWell के डेवलपर के बारे में"},
-  "about.schema.job_title": {"message": "संस्थापक और डेवलपर, Zaions"},
-  "about.schema.docs": {"message": "LifeWell दस्तावेज़"},
-  "ecosystem.title": {"message": "Zaions के उत्पाद"},
-  "ecosystem.meta": {"message": "Zaions में Ahsan Mahmood के बनाए दूसरे उत्पाद और हर उत्पाद पर जाने का सीधा रास्ता।"},
-  "ecosystem.kicker": {"message": "दूसरी जगहें"},
-  "ecosystem.showcase": {"message": "Zaions के और उत्पाद"},
-  "ecosystem.intro": {"message": "Ahsan Mahmood ने LifeWell के अलावा भी कई उत्पाद बनाए हैं। Zaions के हर उत्पाद का अपना काम है। जिसे ढूँढ़ने आए हैं उसे चुनें, या बाकी भी देखें।"},
-  "ecosystem.all": {"message": "Zaions के सभी उत्पाद देखें"},
-  "ecosystem.details": {"message": "विवरण"},
-  "ecosystem.visit": {"message": "{name} पर जाएँ"},
-  "ecosystem.read_docs": {"message": "{name} के दस्तावेज़ पढ़ें"},
-  "ecosystem.glance": {"message": "एक नज़र में"},
-  "ecosystem.source_checked": {"message": "स्रोत की जाँच {date} को हुई"},
-  "ecosystem.breadcrumb": {"message": "पेज का रास्ता"},
-  "ecosystem.docs_home": {"message": "LifeWell दस्तावेज़"},
-  "ecosystem.choose_view": {"message": "दिखाने का तरीका चुनें"},
-  "ecosystem.view.grid": {"message": "कार्ड"},
-  "ecosystem.view.list": {"message": "सूची"},
-  "ecosystem.view.table": {"message": "तालिका"},
-  "ecosystem.table.product": {"message": "उत्पाद"},
-  "ecosystem.table.purpose": {"message": "यह क्या करता है"},
-  "ecosystem.table.platforms": {"message": "प्लैटफ़ॉर्म"},
-  "ecosystem.table.links": {"message": "लिंक"},
-  "ecosystem.who_built": {"message": "LifeWell किसने बनाया"},
-  "ecosystem.carousel": {"message": "बदलते उत्पाद कार्ड"},
-  "ecosystem.slide": {"message": "कार्ड"},
-  "ecosystem.previous": {"message": "पिछला उत्पाद"},
-  "ecosystem.next": {"message": "अगला उत्पाद"},
-  "ecosystem.play": {"message": "कार्ड अपने आप बदलें"},
-  "ecosystem.pause": {"message": "कार्ड अपने आप बदलना रोकें"},
-  "ecosystem.play_label": {"message": "चलाएँ"},
-  "ecosystem.pause_label": {"message": "रोकें"},
-  "ecosystem.count": {"message": "{total} में से {index}"},
-  "site.name": {"message": "LifeWell दस्तावेज़"},
-  "home.tagline": {"message": "अपनी ज़िंदगी के लोगों और पलों को, और उनसे जुड़ी हर बात को, एक जगह सहेजें।"},
-  "site.description": {"message": "LifeWell के सार्वजनिक दस्तावेज़। ऐप आपकी ज़िंदगी के लोगों और पलों—परिवार, दोस्तों, उनके बारे में आपकी जानकारी, यादों और योजनाओं—को सेहत, मन और जीवन के पड़ावों के साथ एक जगह रखता है। LifeWell टीम ने ये दस्तावेज़ लिखे हैं।"},
-  "apps.web.name": {"message": "LifeWell वेब ऐप"},
-  "apps.docs.name": {"message": "दस्तावेज़"},
-  "ecosystem.category.web_app": {"message": "वेब ऐप"},
-  "ecosystem.category.developer": {"message": "डेवलपर"},
-  "ecosystem.category.mobile_app": {"message": "मोबाइल ऐप"},
-  "ecosystem.category.package": {"message": "पैकेज"},
-  "ecosystem.category.wordpress_plugin_saas": {"message": "WordPress प्लगइन और वेब ऐप"},
-  "ecosystem.category.desktop_app_cli": {"message": "डेस्कटॉप ऐप और CLI"},
-  "ecosystem.category.saas_package": {"message": "वेब ऐप और पैकेज"},
-  "ecosystem.category.browser_extension": {"message": "ब्राउज़र एक्सटेंशन"},
-  "ecosystem.platform.chrome_web_store": {"message": "Chrome Web Store पेज"},
-  "site.keywords": {"message": "LifeWell, Ahsan Mahmood, aoneahsan, Zaions, परिवार वृक्ष, लोग, यादें, परिवार और दोस्त, नोट्स, कैलेंडर, सेहत, Android ऐप"}
+  "docs.feed.item.published": {
+    "message": "प्रकाशित: {published_date}"
+  },
+  "docs.feed.title": {
+    "message": "फ़ीड"
+  },
+  "docs.feed.meta.description": {
+    "message": "LifeWell दस्तावेज़ ब्लॉग की सभी पोस्ट, सबसे नई पहले। आपके फ़ीड रीडर के लिए RSS और Atom लिंक भी हैं।"
+  },
+  "docs.feed.intro": {
+    "message": "LifeWell दस्तावेज़ ब्लॉग की सभी पोस्ट, सबसे नई पहले।"
+  },
+  "docs.feed.rss.heading": {
+    "message": "RSS से पढ़ें"
+  },
+  "docs.feed.rss.body": {
+    "message": "RSS नई पोस्ट की एक सीधी सूची है, जिसे आपका फ़ीड रीडर आपके लिए जाँचता है। नीचे दिया लिंक अपने रीडर में डालें; नई पोस्ट वहाँ अपने आप दिखेंगी।"
+  },
+  "docs.feed.rss.link_label": {
+    "message": "RSS लिंक"
+  },
+  "docs.feed.copy": {
+    "message": "लिंक कॉपी करें"
+  },
+  "docs.feed.copied": {
+    "message": "कॉपी हो गया"
+  },
+  "docs.feed.copy_failed": {
+    "message": "लिंक कॉपी नहीं हो सका। उसे चुनकर स्वयं कॉपी करें।"
+  },
+  "docs.feed.atom.label": {
+    "message": "Atom फ़ीड"
+  },
+  "docs.feed.atom.hint": {
+    "message": "यही पोस्ट Atom प्रारूप में।"
+  },
+  "docs.feed.item.read": {
+    "message": "पोस्ट पढ़ें"
+  },
+  "docs.feed.empty.title": {
+    "message": "अभी कोई पोस्ट नहीं है"
+  },
+  "docs.feed.empty.body": {
+    "message": "पहली पोस्ट प्रकाशित होने पर यहाँ और आपके फ़ीड रीडर में दिखेगी।"
+  },
+  "docs.sitemap.title": {
+    "message": "साइटमैप"
+  },
+  "docs.sitemap.meta.description": {
+    "message": "LifeWell दस्तावेज़ के सभी पेज एक जगह, समूहों में और खोजने योग्य: शुरुआत, सात क्षेत्र, सुविधाएँ, आपका डेटा, प्लान और बदलावों की सूची।"
+  },
+  "docs.sitemap.intro": {
+    "message": "LifeWell दस्तावेज़ के सभी पेज, समूहों में और खोजने योग्य।"
+  },
+  "docs.sitemap.files.label": {
+    "message": "फ़ाइलें"
+  },
+  "docs.sitemap.file.sitemap_xml.label": {
+    "message": "sitemap.xml"
+  },
+  "docs.sitemap.file.sitemap_xml.hint": {
+    "message": "यही सूची उस प्रारूप में जिसे सर्च इंजन पढ़ते हैं।"
+  },
+  "docs.sitemap.file.feed_xml.label": {
+    "message": "feed.xml"
+  },
+  "docs.sitemap.file.feed_xml.hint": {
+    "message": "आपके फ़ीड रीडर ऐप के लिए नई ब्लॉग पोस्ट।"
+  },
+  "docs.sitemap.file.rss.label": {
+    "message": "RSS फ़ीड"
+  },
+  "docs.sitemap.file.rss.hint": {
+    "message": "feed.xml वाली ही पोस्ट, ब्लॉग के पते पर।"
+  },
+  "docs.sitemap.file.atom.label": {
+    "message": "Atom फ़ीड"
+  },
+  "docs.sitemap.file.atom.hint": {
+    "message": "यही पोस्ट Atom प्रारूप में।"
+  },
+  "docs.sitemap.file.llms.label": {
+    "message": "llms.txt"
+  },
+  "docs.sitemap.file.llms.hint": {
+    "message": "दस्तावेज़ का सादा टेक्स्ट सार, जिसमें हर पेज का लिंक है।"
+  },
+  "docs.sitemap.search.label": {
+    "message": "पेज खोजें"
+  },
+  "docs.sitemap.search.placeholder": {
+    "message": "“एक्सपोर्ट” या “लोग” खोजें"
+  },
+  "docs.sitemap.search.count": {
+    "message": "1 पेज|{count} पेज"
+  },
+  "docs.sitemap.search.count_query": {
+    "message": "“{query}” से 1 पेज मिला|“{query}” से {count} पेज मिले"
+  },
+  "docs.sitemap.group.docs": {
+    "message": "दस्तावेज़"
+  },
+  "docs.sitemap.group.posts": {
+    "message": "ब्लॉग"
+  },
+  "docs.sitemap.empty.title": {
+    "message": "“{query}” से कोई पेज नहीं मिला"
+  },
+  "docs.sitemap.empty.body": {
+    "message": "छोटा शब्द लिखें या खोज साफ़ करें, फिर सभी पेज दिखेंगे।"
+  },
+  "docs.sitemap.empty.action": {
+    "message": "खोज साफ़ करें"
+  },
+  "theme.ErrorPageContent.title": {
+    "message": "यह पेज खुल नहीं सका।"
+  },
+  "theme.BackToTopButton.buttonAriaLabel": {
+    "message": "वापस ऊपर जाएँ"
+  },
+  "theme.blog.archive.title": {
+    "message": "पुरानी पोस्ट"
+  },
+  "theme.blog.archive.description": {
+    "message": "पुरानी पोस्ट"
+  },
+  "theme.blog.paginator.navAriaLabel": {
+    "message": "ब्लॉग सूची के पेज"
+  },
+  "theme.blog.paginator.newerEntries": {
+    "message": "नई पोस्ट"
+  },
+  "theme.blog.paginator.olderEntries": {
+    "message": "पुरानी पोस्ट"
+  },
+  "theme.blog.post.paginator.navAriaLabel": {
+    "message": "ब्लॉग पोस्ट के पेज"
+  },
+  "theme.blog.post.paginator.newerPost": {
+    "message": "नई पोस्ट"
+  },
+  "theme.blog.post.paginator.olderPost": {
+    "message": "पुरानी पोस्ट"
+  },
+  "theme.tags.tagsPageLink": {
+    "message": "सभी टैग देखें"
+  },
+  "theme.colorToggle.ariaLabel.mode.system": {
+    "message": "सिस्टम मोड"
+  },
+  "theme.colorToggle.ariaLabel.mode.light": {
+    "message": "हल्का मोड"
+  },
+  "theme.colorToggle.ariaLabel.mode.dark": {
+    "message": "गहरा मोड"
+  },
+  "theme.colorToggle.ariaLabel": {
+    "message": "गहरे और हल्के मोड के बीच बदलें (अभी {mode})"
+  },
+  "theme.docs.breadcrumbs.navAriaLabel": {
+    "message": "पेज का रास्ता"
+  },
+  "theme.docs.paginator.navAriaLabel": {
+    "message": "दस्तावेज़ पेज"
+  },
+  "theme.docs.paginator.previous": {
+    "message": "पिछला"
+  },
+  "theme.docs.paginator.next": {
+    "message": "अगला"
+  },
+  "theme.docs.tagDocListPageTitle.nDocsTagged": {
+    "message": "एक दस्तावेज़ टैग किया गया|{count} दस्तावेज़ टैग किए गए"
+  },
+  "theme.docs.tagDocListPageTitle": {
+    "message": "{nDocsTagged}: “{tagName}”"
+  },
+  "theme.docs.versionBadge.label": {
+    "message": "संस्करण: {versionLabel}"
+  },
+  "theme.docs.versions.unreleasedVersionLabel": {
+    "message": "यह {siteTitle} के {versionLabel} संस्करण का अप्रकाशित दस्तावेज़ है।"
+  },
+  "theme.docs.versions.unmaintainedVersionLabel": {
+    "message": "यह {siteTitle} {versionLabel} का दस्तावेज़ है, जिसे अब नियमित रूप से अपडेट नहीं किया जाता।"
+  },
+  "theme.docs.versions.latestVersionSuggestionLabel": {
+    "message": "नया दस्तावेज़ देखने के लिए {latestVersionLink} ({versionLabel}) खोलें।"
+  },
+  "theme.docs.versions.latestVersionLinkLabel": {
+    "message": "नया संस्करण"
+  },
+  "theme.common.editThisPage": {
+    "message": "इस पेज को संपादित करें"
+  },
+  "theme.common.headingLinkTitle": {
+    "message": "{heading} का सीधा लिंक"
+  },
+  "theme.lastUpdated.atDate": {
+    "message": " {date} को"
+  },
+  "theme.lastUpdated.byUser": {
+    "message": " {user} ने"
+  },
+  "theme.lastUpdated.lastUpdatedAtBy": {
+    "message": "आख़िरी अपडेट{atDate}{byUser}"
+  },
+  "theme.navbar.mobileVersionsDropdown.label": {
+    "message": "संस्करण"
+  },
+  "theme.NotFound.title": {
+    "message": "पेज नहीं मिला"
+  },
+  "theme.tags.tagsListLabel": {
+    "message": "टैग:"
+  },
+  "theme.AnnouncementBar.closeButtonAriaLabel": {
+    "message": "बंद करें"
+  },
+  "theme.admonition.caution": {
+    "message": "सावधानी"
+  },
+  "theme.admonition.danger": {
+    "message": "ख़तरा"
+  },
+  "theme.admonition.info": {
+    "message": "जानकारी"
+  },
+  "theme.admonition.note": {
+    "message": "नोट"
+  },
+  "theme.admonition.tip": {
+    "message": "सुझाव"
+  },
+  "theme.admonition.warning": {
+    "message": "चेतावनी"
+  },
+  "theme.blog.sidebar.navAriaLabel": {
+    "message": "हाल की ब्लॉग पोस्ट का नेविगेशन"
+  },
+  "theme.DocSidebarItem.expandCategoryAriaLabel": {
+    "message": "साइडबार श्रेणी '{label}' खोलें"
+  },
+  "theme.DocSidebarItem.collapseCategoryAriaLabel": {
+    "message": "साइडबार श्रेणी '{label}' समेटें"
+  },
+  "theme.IconExternalLink.ariaLabel": {
+    "message": "(नए टैब में खुलेगा)"
+  },
+  "theme.NavBar.navAriaLabel": {
+    "message": "मुख्य नेविगेशन"
+  },
+  "theme.navbar.mobileLanguageDropdown.label": {
+    "message": "भाषाएँ"
+  },
+  "theme.NotFound.p1": {
+    "message": "आप जो खोज रहे थे, वह हमें नहीं मिला।"
+  },
+  "theme.NotFound.p2": {
+    "message": "जिस साइट से आपको यह लिंक मिला है, उसके मालिक को बताएँ कि लिंक अब काम नहीं करता।"
+  },
+  "theme.TOCCollapsible.toggleButtonLabel": {
+    "message": "इस पेज पर"
+  },
+  "theme.blog.post.readMore": {
+    "message": "और पढ़ें"
+  },
+  "theme.blog.post.readMoreLabel": {
+    "message": "{title} के बारे में और पढ़ें"
+  },
+  "theme.blog.post.readingTime.plurals": {
+    "message": "पढ़ने में 1 मिनट|पढ़ने में {readingTime} मिनट"
+  },
+  "theme.CodeBlock.copy": {
+    "message": "कॉपी करें"
+  },
+  "theme.CodeBlock.copied": {
+    "message": "कॉपी हो गया"
+  },
+  "theme.CodeBlock.copyButtonAriaLabel": {
+    "message": "कोड क्लिपबोर्ड पर कॉपी करें"
+  },
+  "theme.CodeBlock.wordWrapToggle": {
+    "message": "लंबी पंक्तियाँ मोड़ें या खोलें"
+  },
+  "theme.docs.breadcrumbs.home": {
+    "message": "होम पेज"
+  },
+  "theme.docs.sidebar.collapseButtonTitle": {
+    "message": "साइडबार समेटें"
+  },
+  "theme.docs.sidebar.collapseButtonAriaLabel": {
+    "message": "साइडबार समेटें"
+  },
+  "theme.docs.sidebar.navAriaLabel": {
+    "message": "दस्तावेज़ नेविगेशन"
+  },
+  "theme.docs.sidebar.closeSidebarButtonAriaLabel": {
+    "message": "नेविगेशन बंद करें"
+  },
+  "theme.navbar.mobileSidebarSecondaryMenu.backButtonLabel": {
+    "message": "← मुख्य मेन्यू पर लौटें"
+  },
+  "theme.docs.sidebar.toggleSidebarButtonAriaLabel": {
+    "message": "नेविगेशन खोलें या बंद करें"
+  },
+  "theme.navbar.mobileDropdown.collapseButton.expandAriaLabel": {
+    "message": "मेन्यू खोलें"
+  },
+  "theme.navbar.mobileDropdown.collapseButton.collapseAriaLabel": {
+    "message": "मेन्यू समेटें"
+  },
+  "theme.docs.sidebar.expandButtonTitle": {
+    "message": "साइडबार खोलें"
+  },
+  "theme.docs.sidebar.expandButtonAriaLabel": {
+    "message": "साइडबार खोलें"
+  },
+  "theme.IdealImageMessage.loading": {
+    "message": "लोड हो रहा है..."
+  },
+  "theme.IdealImageMessage.load": {
+    "message": "लोड करने के लिए चुनें{sizeMessage}"
+  },
+  "theme.IdealImageMessage.offline": {
+    "message": "आपका ब्राउज़र ऑफ़लाइन है। चित्र लोड नहीं हुआ।"
+  },
+  "theme.IdealImageMessage.404error": {
+    "message": "404। चित्र नहीं मिला।"
+  },
+  "theme.IdealImageMessage.error": {
+    "message": "त्रुटि। फिर लोड करने के लिए चुनें।"
+  },
+  "theme.SearchBar.noResultsText": {
+    "message": "कोई नतीजा नहीं"
+  },
+  "theme.SearchBar.seeAllOutsideContext": {
+    "message": "\"{context}\" के बाहर सभी नतीजे देखें"
+  },
+  "theme.SearchBar.searchInContext": {
+    "message": "\"{context}\" में सभी नतीजे देखें"
+  },
+  "theme.SearchBar.seeAll": {
+    "message": "सभी नतीजे देखें"
+  },
+  "theme.SearchBar.label": {
+    "message": "खोजें"
+  },
+  "theme.SearchPage.existingResultsTitle": {
+    "message": "\"{query}\" के लिए खोज के नतीजे"
+  },
+  "theme.SearchPage.emptyResultsTitle": {
+    "message": "दस्तावेज़ों में खोजें"
+  },
+  "theme.SearchPage.searchContext.everywhere": {
+    "message": "हर जगह"
+  },
+  "theme.SearchPage.documentsFound.plurals": {
+    "message": "1 दस्तावेज़ मिला|{count} दस्तावेज़ मिले"
+  },
+  "theme.SearchPage.noResultsText": {
+    "message": "कोई दस्तावेज़ नहीं मिला"
+  },
+  "theme.blog.post.plurals": {
+    "message": "1 पोस्ट|{count} पोस्ट"
+  },
+  "theme.blog.tagTitle": {
+    "message": "\"{tagName}\" टैग वाली {nPosts}"
+  },
+  "theme.blog.author.pageTitle": {
+    "message": "{authorName} — {nPosts}"
+  },
+  "theme.blog.authorsList.pageTitle": {
+    "message": "लेखक"
+  },
+  "theme.blog.authorsList.viewAll": {
+    "message": "सभी लेखक देखें"
+  },
+  "theme.blog.author.noPosts": {
+    "message": "इस लेखक की अभी कोई पोस्ट नहीं है।"
+  },
+  "theme.contentVisibility.unlistedBanner.title": {
+    "message": "सूची में शामिल नहीं किया गया पेज"
+  },
+  "theme.contentVisibility.unlistedBanner.message": {
+    "message": "यह पेज सूची में शामिल नहीं है। खोज इंजन इसे अनुक्रमित नहीं करेंगे; इसे केवल सीधा लिंक रखने वाले लोग खोल सकते हैं।"
+  },
+  "theme.contentVisibility.draftBanner.title": {
+    "message": "मसौदा पेज"
+  },
+  "theme.contentVisibility.draftBanner.message": {
+    "message": "यह पेज मसौदा है। यह केवल डेवलपमेंट में दिखेगा और प्रकाशित साइट के बिल्ड में शामिल नहीं होगा।"
+  },
+  "theme.docs.DocCard.categoryDescription.plurals": {
+    "message": "1 विषय|{count} विषय"
+  },
+  "theme.ErrorPageContent.tryAgain": {
+    "message": "फिर कोशिश करें"
+  },
+  "theme.common.skipToMainContent": {
+    "message": "मुख्य सामग्री पर जाएँ"
+  },
+  "theme.tags.tagsPageTitle": {
+    "message": "टैग"
+  },
+  "about.title": {
+    "message": "Ahsan Mahmood ने बनाया"
+  },
+  "about.description": {
+    "message": "Ahsan Mahmood ने LifeWell क्यों बनाया, यह यहाँ तक कैसे पहुँचा और Zaions के साथ उनके काम को कहाँ देखें।"
+  },
+  "about.kicker": {
+    "message": "डेवलपर के बारे में"
+  },
+  "about.lede": {
+    "message": "Ahsan ने अपने माता-पिता से उनकी ज़िंदगी की कहानियाँ सुनकर LifeWell बनाया। वह उन पलों को ऐसी जगह सहेजना चाहते थे जहाँ परिवार फिर लौट सके।"
+  },
+  "about.portfolio": {
+    "message": "Ahsan का पोर्टफ़ोलियो देखें"
+  },
+  "about.zaions": {
+    "message": "Zaions पर जाएँ"
+  },
+  "about.why.heading": {
+    "message": "उन्होंने LifeWell क्यों बनाया?"
+  },
+  "about.why.first": {
+    "message": "उनके पिता उन्हें कहानियाँ सुनाते थे। उनकी माँ भी। Ahsan उन बातचीतों और उनसे जुड़े लोगों की याद सँभालकर रखना चाहते थे। उसी इच्छा से LifeWell बना—रिश्तों, यादों और उनके साथ जुड़ी रोज़मर्रा की बातों के लिए एक जगह।"
+  },
+  "about.why.second": {
+    "message": "बड़ी कल्पना यह है कि यह एक उपहार बने जो पीढ़ी दर पीढ़ी आगे जाए। उसका कुछ हिस्सा अभी बन रहा है। आज ऐप आपका ऐसा रिकॉर्ड रखता है जिस पर आप लौट सकें, और क्या साझा करना है यह आपके नियंत्रण में रहता है।"
+  },
+  "about.timeline.heading": {
+    "message": "यह यहाँ तक कैसे पहुँचा?"
+  },
+  "about.timeline.2025.date": {
+    "message": "25 अगस्त 2025"
+  },
+  "about.timeline.2025.event": {
+    "message": "LifeWell ऐप की रिपॉज़िटरी में सबसे पहला कमिट।"
+  },
+  "about.timeline.2026_09.date": {
+    "message": "19 सितंबर 2026"
+  },
+  "about.timeline.2026_09.event": {
+    "message": "दोबारा बने वेब ऐप को उसके बिल्ड के साथ मिलाकर लाइव जाँचा गया।"
+  },
+  "about.timeline.2026_10.date": {
+    "message": "25 अक्टूबर 2026"
+  },
+  "about.timeline.2026_10.event": {
+    "message": "मालिक ने Google Play पर संस्करण 3.25.0 के लाइव होने की पुष्टि की।"
+  },
+  "about.timeline.2026_11.date": {
+    "message": "20 नवंबर 2026"
+  },
+  "about.timeline.2026_11.event": {
+    "message": "जारी वेब, Android और दस्तावेज़ों के लिंक ‘LifeWell पाएँ’ के तहत एक साथ रखे गए।"
+  },
+  "about.build.heading": {
+    "message": "इसे कैसे बनाया गया है?"
+  },
+  "about.build.body": {
+    "message": "LifeWell वेब और Android पर React और TypeScript से बना ऐप है। आप ऑफ़लाइन प्रविष्टियाँ चालू करें तो कुछ छोटी प्रविष्टियाँ कनेक्शन लौटने तक आपके डिवाइस पर इंतज़ार कर सकती हैं। हर चीज़ साझा करना आपकी अपनी पसंद है, और आप अपना रिकॉर्ड एक्सपोर्ट कर सकते हैं।"
+  },
+  "about.other.heading": {
+    "message": "दूसरे काम कहाँ मिलेंगे?"
+  },
+  "about.other.ecosystem": {
+    "message": "Zaions के दूसरे उत्पाद देखें"
+  },
+  "about.other.projects": {
+    "message": "Ahsan के प्रोजेक्ट"
+  },
+  "about.contact.heading": {
+    "message": "टीम से कैसे संपर्क करें?"
+  },
+  "about.contact.prefix": {
+    "message": "इस्तेमाल करें"
+  },
+  "about.contact.link": {
+    "message": "LifeWell का संपर्क पेज"
+  },
+  "about.contact.body": {
+    "message": "अपने संदेश को उसी उत्पाद तक पहुँचाएँ जिससे वह जुड़ा है।"
+  },
+  "about.aside.body": {
+    "message": "आपकी ज़िंदगी के लोग और पल, एक जगह सहेजे हुए।"
+  },
+  "about.aside.link": {
+    "message": "LifeWell के बारे में"
+  },
+  "apps.web.title": {
+    "message": "अपने ब्राउज़र में"
+  },
+  "apps.web.text": {
+    "message": "किसी भी कंप्यूटर पर अपने लोग, यादें, नोट्स और कैलेंडर देखें। Google से साइन इन करें और वहीं से शुरू करें जहाँ फ़ोन पर रुके थे।"
+  },
+  "apps.web.cta": {
+    "message": "LifeWell खोलें"
+  },
+  "apps.android.title": {
+    "message": "अपने Android फ़ोन पर"
+  },
+  "apps.android.text": {
+    "message": "रास्ते में कोई पल दर्ज करें या किसी का हाल देखें। उसी खाते का रिकॉर्ड वेब ऐप के साथ सिंक रहता है।"
+  },
+  "apps.android.cta": {
+    "message": "Google Play से पाएँ"
+  },
+  "apps.docs.title": {
+    "message": "ये दस्तावेज़"
+  },
+  "apps.docs.text": {
+    "message": "सातों क्षेत्र कैसे काम करते हैं, अपना रिकॉर्ड कैसे एक्सपोर्ट करें और LifeWell क्या निजी रखता है।"
+  },
+  "apps.docs.cta": {
+    "message": "दस्तावेज़ पढ़ें"
+  },
+  "apps.title": {
+    "message": "LifeWell पाएँ"
+  },
+  "apps.description": {
+    "message": "जहाँ-जहाँ LifeWell जारी है: वेब ऐप, Google Play पर Android ऐप और ये दस्तावेज़।"
+  },
+  "apps.intro": {
+    "message": "एक खाता, आप जहाँ भी हों। वेब पर शुरू करें, फ़ोन पर साथ ले जाएँ और ये मार्गदर्शिकाएँ पास रखें।"
+  },
+  "apps.here": {
+    "message": "आप इसे अभी पढ़ रहे हैं"
+  },
+  "home.get_started": {
+    "message": "शुरू करें →"
+  },
+  "home.open_lifewell": {
+    "message": "LifeWell खोलें"
+  },
+  "home.also_on": {
+    "message": "यहाँ भी उपलब्ध"
+  },
+  "home.all_apps": {
+    "message": "सभी ऐप →"
+  },
+  "home.built_by": {
+    "message": "बनाया और सँभाला जाता है"
+  },
+  "home.team": {
+    "message": "LifeWell टीम द्वारा"
+  },
+  "home.licence": {
+    "message": "दस्तावेज़ CC BY 4.0 लाइसेंस के तहत हैं।"
+  },
+  "home.title": {
+    "message": "आपकी ज़िंदगी के लोग और पल"
+  },
+  "home.description": {
+    "message": "LifeWell के सार्वजनिक दस्तावेज़। ऐप आपकी ज़िंदगी के लोगों और पलों—परिवार, दोस्तों, यादों और योजनाओं—को उनकी सेहत और भलाई के साथ एक जगह रखता है। वेब और Android पर।"
+  },
+  "home.start.intro.label": {
+    "message": "LifeWell क्या है"
+  },
+  "home.start.intro.line": {
+    "message": "आपके आसपास के सात क्षेत्र, एक पेज पर।"
+  },
+  "home.start.web.label": {
+    "message": "वेब पर इस्तेमाल करें"
+  },
+  "home.start.web.line": {
+    "message": "कोई भी मौजूदा ब्राउज़र, एक Google साइन-इन, कुछ इंस्टॉल नहीं करना।"
+  },
+  "home.start.android.label": {
+    "message": "Android पर इंस्टॉल करें"
+  },
+  "home.start.android.line": {
+    "message": "वही रिकॉर्ड, Google Play से।"
+  },
+  "home.start.firstRun.label": {
+    "message": "पहली बार खोलना"
+  },
+  "home.start.firstRun.line": {
+    "message": "पाँच छोटे चरण, ज़्यादातर छोड़े जा सकते हैं।"
+  },
+  "home.popular.people.label": {
+    "message": "लोग"
+  },
+  "home.popular.people.line": {
+    "message": "आप, आपके लिए मायने रखने वाले लोग, और परिवार और काम के ट्री।"
+  },
+  "home.popular.memories.label": {
+    "message": "यादें"
+  },
+  "home.popular.memories.line": {
+    "message": "फ़ोटो, एल्बम और कैप्शन, फ़ाइलें आपकी अपनी Google Drive में।"
+  },
+  "home.popular.everyday.label": {
+    "message": "रोज़मर्रा"
+  },
+  "home.popular.everyday.line": {
+    "message": "कैलेंडर, अपॉइंटमेंट, नोट्स, रिमाइंडर और ख़रीदारी की सूची।"
+  },
+  "home.popular.sharing.label": {
+    "message": "साझा करना"
+  },
+  "home.popular.sharing.line": {
+    "message": "लिंक में क्या जाता है, उसे कौन देखता है और उसे कैसे बंद करें।"
+  },
+  "home.popular.export.label": {
+    "message": "कॉपी एक्सपोर्ट करें"
+  },
+  "home.popular.export.line": {
+    "message": "JSON, CSV या PDF सारांश, हर टेबल में 5,000 पंक्तियों तक।"
+  },
+  "home.popular.delete.label": {
+    "message": "अपना रिकॉर्ड मिटाएँ"
+  },
+  "home.popular.delete.line": {
+    "message": "पूरा खाता, या एक क्षेत्र जबकि बाक़ी बना रहे।"
+  },
+  "home.popular.where.label": {
+    "message": "आपका रिकॉर्ड कहाँ रहता है"
+  },
+  "home.popular.where.line": {
+    "message": "डेटाबेस, आपकी Google Drive और डिवाइस, साफ़ नाम के साथ।"
+  },
+  "home.popular.privacy.label": {
+    "message": "निजता और सुरक्षा"
+  },
+  "home.popular.privacy.line": {
+    "message": "क्या आपके डिवाइस से बाहर जाता है, और कौन से दावे LifeWell नहीं करता।"
+  },
+  "home.popular.offline.label": {
+    "message": "ऑफ़लाइन और सिंक"
+  },
+  "home.popular.offline.line": {
+    "message": "कनेक्शन के बिना क्या चलता रहता है, और क्या उसका इंतज़ार करता है।"
+  },
+  "home.popular.plans.label": {
+    "message": "प्लान"
+  },
+  "home.popular.plans.line": {
+    "message": "Free, Pro और Family, अमेरिकी डॉलर में कीमत।"
+  },
+  "home.popular.feeds.label": {
+    "message": "कैलेंडर फ़ीड"
+  },
+  "home.popular.feeds.line": {
+    "message": "Google Calendar, Apple Calendar या Outlook के लिए केवल-पढ़ने वाली फ़ीड।"
+  },
+  "home.popular.compare.label": {
+    "message": "किसी और ऐप से आना"
+  },
+  "home.popular.compare.line": {
+    "message": "फ़ैमिली ट्री, ऑर्गनाइज़र और हेल्थ रिकॉर्ड वाले उन उत्पादों के लिए तारीख़ वाली गाइड जिन्हें लोग छोड़ते हैं।"
+  },
+  "home.faq.account.q": {
+    "message": "क्या इन गाइड को पढ़ने के लिए खाता चाहिए?"
+  },
+  "home.faq.account.a": {
+    "message": "नहीं। यहाँ हर पेज सार्वजनिक है। खाता सिर्फ़ LifeWell इस्तेमाल करने के लिए चाहिए, और वह वेब पर या Android ऐप में Google साइन-इन है।"
+  },
+  "home.faq.health.q": {
+    "message": "क्या LifeWell एक हेल्थ ट्रैकर है?"
+  },
+  "home.faq.health.a": {
+    "message": "नहीं। यह आपसे और आपकी ज़िंदगी के लोगों से शुरू होता है। सेहत सात क्षेत्रों में से एक है, चाहें तो मौजूद है, और LifeWell कोई निदान या चिकित्सा सलाह नहीं देता।"
+  },
+  "home.faq.cost.q": {
+    "message": "LifeWell की कीमत क्या है?"
+  },
+  "home.faq.cost.a": {
+    "message": "Free हमेशा के लिए है। Pro और Family पेड प्लान हैं, अमेरिकी डॉलर में, मासिक या सालाना, और प्लान गाइड बताती है कि हर एक में क्या शामिल है।"
+  },
+  "home.faq.export.q": {
+    "message": "क्या मैं अपना रिकॉर्ड बाहर ले जा सकता हूँ?"
+  },
+  "home.faq.export.a": {
+    "message": "हाँ। चुनी हुई तारीख़ सीमा JSON या CSV में एक्सपोर्ट करें, या PDF सारांश बनाएँ। हर एक्सपोर्ट में हर टेबल 5,000 पंक्तियों तक सीमित है, इसलिए लंबे इतिहास के लिए एक से ज़्यादा एक्सपोर्ट लग सकते हैं।"
+  },
+  "home.faq.iphone.q": {
+    "message": "क्या iPhone ऐप है?"
+  },
+  "home.faq.iphone.a": {
+    "message": "नहीं। LifeWell किसी मौजूदा वेब ब्राउज़र में और Google Play पर Android ऐप के रूप में चलता है।"
+  },
+  "home.faq.mistake.q": {
+    "message": "गाइड में ग़लती की रिपोर्ट कहाँ करूँ?"
+  },
+  "home.faq.mistake.a": {
+    "message": "LifeWell साइट के संपर्क पेज से लिखें। हर गाइड GitHub पर अपने स्रोत से भी जुड़ी है, जहाँ टेक्स्ट बदला जा सकता है।"
+  },
+  "home.intro.title": {
+    "message": "ये गाइड किसलिए हैं"
+  },
+  "home.intro.p1": {
+    "message": "ये LifeWell की सार्वजनिक गाइड हैं। LifeWell वेब और Android पर एक ऐप है, जो आपकी ज़िंदगी के लोगों और पलों को एक जगह रखता है। यह आपसे और आपके लिए मायने रखने वाले लोगों से शुरू होता है, हर किसी को एक पेज देता है, और फ़ोटो, नोट्स और अपॉइंटमेंट उन लोगों और दिनों के साथ रखता है जिनसे वे जुड़े हैं। सेहत, मन और जीवन के पड़ाव उसके आसपास हैं, जिसे चाहिए उसके लिए।"
+  },
+  "home.intro.p2": {
+    "message": "गाइड तीन तरह के पाठकों के लिए लिखी गई हैं। अगर आप नए हैं, तो ये आपको साइन इन से पहले व्यक्ति और पहली याद तक ले जाती हैं। अगर आप पहले से रिकॉर्ड रखते हैं, तो ये सातों क्षेत्र समझाती हैं, साझा लिंक असल में क्या दिखाता है, और एक्सपोर्ट और मिटाना कैसे काम करता है, सीमाओं समेत। अगर आप सॉफ़्टवेयर बनाते हैं, तो डेवलपर पेज कैलेंडर फ़ीड, API, वेबहुक और MCP सर्वर बताते हैं।"
+  },
+  "home.intro.p3": {
+    "message": "यहाँ कुछ भी पढ़ने के लिए खाता नहीं चाहिए। हर गाइड बताती है कि LifeWell क्या करता है और क्या नहीं करता, और हर एक पर उसकी आख़िरी बदलाव की तारीख़ है। जब गाइड और ऐप अलग बात कहें, तो ऐप सही है और गाइड ग़लत।"
+  },
+  "home.links.app": {
+    "message": "LifeWell ऐप पर जाएँ"
+  },
+  "home.links.plans": {
+    "message": "LifeWell के प्लान और कीमतें"
+  },
+  "home.links.project": {
+    "message": "LifeWell प्रोजेक्ट पेज"
+  },
+  "home.start.title": {
+    "message": "यहाँ से शुरू करें"
+  },
+  "home.popular.title": {
+    "message": "लोकप्रिय गाइड"
+  },
+  "home.faq.title": {
+    "message": "इन दस्तावेज़ों के बारे में सवाल"
+  },
+  "home.updated": {
+    "message": "आख़िरी अपडेट:"
+  },
+  "home.updated.end": {
+    "message": "।"
+  },
+  "about.schema.name": {
+    "message": "LifeWell के डेवलपर के बारे में"
+  },
+  "about.schema.job_title": {
+    "message": "संस्थापक और डेवलपर, Zaions"
+  },
+  "about.schema.docs": {
+    "message": "LifeWell दस्तावेज़"
+  },
+  "ecosystem.title": {
+    "message": "Zaions के उत्पाद"
+  },
+  "ecosystem.meta": {
+    "message": "Zaions में Ahsan Mahmood के बनाए दूसरे उत्पाद और हर उत्पाद पर जाने का सीधा रास्ता।"
+  },
+  "ecosystem.kicker": {
+    "message": "दूसरी जगहें"
+  },
+  "ecosystem.showcase": {
+    "message": "Zaions के और उत्पाद"
+  },
+  "ecosystem.intro": {
+    "message": "Ahsan Mahmood ने LifeWell के अलावा भी कई उत्पाद बनाए हैं। Zaions के हर उत्पाद का अपना काम है। जिसे ढूँढ़ने आए हैं उसे चुनें, या बाकी भी देखें।"
+  },
+  "ecosystem.all": {
+    "message": "Zaions के सभी उत्पाद देखें"
+  },
+  "ecosystem.details": {
+    "message": "विवरण"
+  },
+  "ecosystem.visit": {
+    "message": "{name} पर जाएँ"
+  },
+  "ecosystem.read_docs": {
+    "message": "{name} के दस्तावेज़ पढ़ें"
+  },
+  "ecosystem.glance": {
+    "message": "एक नज़र में"
+  },
+  "ecosystem.source_checked": {
+    "message": "स्रोत की जाँच {date} को हुई"
+  },
+  "ecosystem.breadcrumb": {
+    "message": "पेज का रास्ता"
+  },
+  "ecosystem.docs_home": {
+    "message": "LifeWell दस्तावेज़"
+  },
+  "ecosystem.choose_view": {
+    "message": "दिखाने का तरीका चुनें"
+  },
+  "ecosystem.view.grid": {
+    "message": "कार्ड"
+  },
+  "ecosystem.view.list": {
+    "message": "सूची"
+  },
+  "ecosystem.view.table": {
+    "message": "तालिका"
+  },
+  "ecosystem.table.product": {
+    "message": "उत्पाद"
+  },
+  "ecosystem.table.purpose": {
+    "message": "यह क्या करता है"
+  },
+  "ecosystem.table.platforms": {
+    "message": "प्लैटफ़ॉर्म"
+  },
+  "ecosystem.table.links": {
+    "message": "लिंक"
+  },
+  "ecosystem.who_built": {
+    "message": "LifeWell किसने बनाया"
+  },
+  "ecosystem.carousel": {
+    "message": "बदलते उत्पाद कार्ड"
+  },
+  "ecosystem.slide": {
+    "message": "कार्ड"
+  },
+  "ecosystem.previous": {
+    "message": "पिछला उत्पाद"
+  },
+  "ecosystem.next": {
+    "message": "अगला उत्पाद"
+  },
+  "ecosystem.play": {
+    "message": "कार्ड अपने आप बदलें"
+  },
+  "ecosystem.pause": {
+    "message": "कार्ड अपने आप बदलना रोकें"
+  },
+  "ecosystem.play_label": {
+    "message": "चलाएँ"
+  },
+  "ecosystem.pause_label": {
+    "message": "रोकें"
+  },
+  "ecosystem.count": {
+    "message": "{total} में से {index}"
+  },
+  "site.name": {
+    "message": "LifeWell दस्तावेज़"
+  },
+  "home.tagline": {
+    "message": "अपनी ज़िंदगी के लोगों और पलों को, और उनसे जुड़ी हर बात को, एक जगह सहेजें।"
+  },
+  "site.description": {
+    "message": "LifeWell के सार्वजनिक दस्तावेज़। ऐप आपकी ज़िंदगी के लोगों और पलों—परिवार, दोस्तों, उनके बारे में आपकी जानकारी, यादों और योजनाओं—को सेहत, मन और जीवन के पड़ावों के साथ एक जगह रखता है। LifeWell टीम ने ये दस्तावेज़ लिखे हैं।"
+  },
+  "apps.web.name": {
+    "message": "LifeWell वेब ऐप"
+  },
+  "apps.docs.name": {
+    "message": "दस्तावेज़"
+  },
+  "ecosystem.category.web_app": {
+    "message": "वेब ऐप"
+  },
+  "ecosystem.category.developer": {
+    "message": "डेवलपर"
+  },
+  "ecosystem.category.mobile_app": {
+    "message": "मोबाइल ऐप"
+  },
+  "ecosystem.category.package": {
+    "message": "पैकेज"
+  },
+  "ecosystem.category.wordpress_plugin_saas": {
+    "message": "WordPress प्लगइन और वेब ऐप"
+  },
+  "ecosystem.category.desktop_app_cli": {
+    "message": "डेस्कटॉप ऐप और CLI"
+  },
+  "ecosystem.category.saas_package": {
+    "message": "वेब ऐप और पैकेज"
+  },
+  "ecosystem.category.browser_extension": {
+    "message": "ब्राउज़र एक्सटेंशन"
+  },
+  "ecosystem.platform.chrome_web_store": {
+    "message": "Chrome Web Store पेज"
+  },
+  "site.keywords": {
+    "message": "LifeWell, Ahsan Mahmood, aoneahsan, Zaions, परिवार वृक्ष, लोग, यादें, परिवार और दोस्त, नोट्स, कैलेंडर, सेहत, Android ऐप"
+  },
+  "home.definition": {
+    "message": "LifeWell आपकी ज़िंदगी के लोगों और पलों को एक जगह रखता है। ये उसकी सार्वजनिक गाइड हैं, वेब ऐप और Android ऐप के लिए, जिन्हें बिना खाते के पढ़ा जा सकता है।"
+  },
+  "home.guide.first-hour.title": {
+    "message": "आपका पहला घंटा, हर कदम की गाइड के साथ"
+  },
+  "home.guide.first-hour.lede": {
+    "message": "ज़्यादातर लोग पहले दिन यही क्रम अपनाते हैं। हर कदम के साथ उसे समझाने वाली गाइड का नाम है, ताकि आप कहीं भी रुककर बाद में लौट सकें।"
+  },
+  "home.guide.first-hour.signIn.label": {
+    "message": "Google से साइन इन करें"
+  },
+  "home.guide.first-hour.signIn.body": {
+    "message": "किसी नए ब्राउज़र में ऐप खोलें या Google Play से इंस्टॉल करें। अंदर आने का रास्ता सिर्फ़ Google है, इसलिए न कोई पासवर्ड चुनना है, न LifeWell को कोई पासवर्ड रखना है।"
+  },
+  "home.guide.first-hour.setup.label": {
+    "message": "सेटअप के पाँच कदम पूरे करें"
+  },
+  "home.guide.first-hour.setup.body": {
+    "message": "स्वागत, आपके बारे में दो शब्द, जो क्षेत्र आप चाहते हैं, जो रिमाइंडर शायद चालू करें, और बस। ज़्यादातर कदम छोड़े जा सकते हैं और हर जवाब बाद में बदला जा सकता है।"
+  },
+  "home.guide.first-hour.person.label": {
+    "message": "एक व्यक्ति जोड़ें"
+  },
+  "home.guide.first-hour.person.body": {
+    "message": "एक नाम और आपसे उनका रिश्ता काफ़ी है। संपर्क इंपोर्ट करने पर सिर्फ़ नाम आते हैं, और किसी को जोड़ने पर उनसे कभी संपर्क नहीं किया जाता।"
+  },
+  "home.guide.first-hour.memory.label": {
+    "message": "एक याद सँभालें"
+  },
+  "home.guide.first-hour.memory.body": {
+    "message": "जो हुआ वह लिखें, तारीख़ और मौजूद लोगों के साथ। फ़ोटो लगाने से पहले Google Drive जोड़ें, क्योंकि फ़ाइल आपकी अपनी Drive में जाती है।"
+  },
+  "home.guide.first-hour.tour.label": {
+    "message": "चाहें तो टूर देखें"
+  },
+  "home.guide.first-hour.tour.body": {
+    "message": "ज़रूरी पेजों पर एक छोटा टूर है जिसे आप शुरू कर सकते हैं, छोड़ सकते हैं या बंद कर सकते हैं। वॉकथ्रू पेज वही रास्ता असली स्क्रीन के साथ दिखाता है।"
+  },
+  "home.guide.first-hour.copy.label": {
+    "message": "पहली कॉपी रख लें"
+  },
+  "home.guide.first-hour.copy.body": {
+    "message": "किसी तारीख़ की अवधि को JSON या CSV में एक्सपोर्ट करें, या PDF सारांश बनाएँ, ताकि पहले दिन से पता रहे कि आपका रिकॉर्ड आपके साथ जा सकता है।"
+  },
+  "home.guide.sections.title": {
+    "message": "गाइड कैसे जमाई गई हैं"
+  },
+  "home.guide.sections.lede": {
+    "message": "साइडबार भी इन्हीं समूहों में है। हर समूह उस गाइड से शुरू होता है जिसकी ज़्यादातर लोगों को सबसे पहले ज़रूरत होती है।"
+  },
+  "home.guide.sections.start.label": {
+    "message": "शुरुआत"
+  },
+  "home.guide.sections.start.body": {
+    "message": "वेब और Android पर साइन इन, पहली बार चलाना और टूर। इन्हें एक बार पढ़ लें, फिर ज़रूरत नहीं पड़ेगी।"
+  },
+  "home.guide.sections.domains.label": {
+    "message": "सात क्षेत्र"
+  },
+  "home.guide.sections.domains.body": {
+    "message": "LifeWell जिन हिस्सों को सँभालता है, हर एक की एक गाइड, कि हर स्क्रीन क्या करती है और क्या छोड़ देती है।"
+  },
+  "home.guide.sections.features.label": {
+    "message": "सुविधाएँ"
+  },
+  "home.guide.sections.features.body": {
+    "message": "वे औज़ार जो कई क्षेत्रों में काम आते हैं: कैलेंडर और अपॉइंटमेंट, रिमाइंडर, खोज, नक्शे, ख़रीदारी की सूची और रेफ़रल।"
+  },
+  "home.guide.sections.concepts.label": {
+    "message": "बुनियादी बातें"
+  },
+  "home.guide.sections.concepts.body": {
+    "message": "LifeWell कैसे बना है: डेटा मॉडल, निजता और सुरक्षा, ऑफ़लाइन व्यवहार, रूप-रंग, भाषाएँ और इकाइयाँ।"
+  },
+  "home.guide.sections.data.label": {
+    "message": "आपका डेटा"
+  },
+  "home.guide.sections.data.body": {
+    "message": "हर तरह का रिकॉर्ड कहाँ रखा जाता है, उसे कैसे एक्सपोर्ट करें, और एक क्षेत्र या पूरा खाता डिलीट करने पर क्या हटता है।"
+  },
+  "home.guide.sections.plans.label": {
+    "message": "प्लान और प्लैटफ़ॉर्म"
+  },
+  "home.guide.sections.plans.body": {
+    "message": "Free, Pro और Family की हर सीमा लिखी हुई, और वेब पर, Android पर क्या चलता है और कहाँ कोई ऐप नहीं है।"
+  },
+  "home.guide.sections.developers.label": {
+    "message": "डेवलपर"
+  },
+  "home.guide.sections.developers.body": {
+    "message": "API, एक्सेस की, वेबहुक, कैलेंडर फ़ीड और Claude व ChatGPT के लिए MCP सर्वर, हर एक की अपनी सीमाओं के साथ।"
+  },
+  "home.guide.sections.compare.label": {
+    "message": "तुलनाएँ"
+  },
+  "home.guide.sections.compare.body": {
+    "message": "तारीख़ वाले पेज, जो बताते हैं कि लोग जिन ऐप को पहले से इस्तेमाल करते हैं उनके साथ LifeWell कैसा है, स्रोतों के साथ, और यह भी कि कब दूसरा ऐप आपके लिए बेहतर है।"
+  },
+  "home.guide.areas.title": {
+    "message": "सात क्षेत्र, संक्षेप में"
+  },
+  "home.guide.areas.lede": {
+    "message": "छह के लिए सेटिंग में स्विच है। साझा करने के लिए नहीं, क्योंकि आपने दूसरों को जो दिखाया है वह आपकी नज़र में रहना चाहिए।"
+  },
+  "home.guide.areas.people.label": {
+    "message": "लोग"
+  },
+  "home.guide.areas.people.body": {
+    "message": "पहले आप, फिर वे लोग जो मायने रखते हैं, हर एक का एक पेज उनकी बताई बातों और पसंद के लिए। फ़ैमिली ट्री और वर्क ट्री आपके डाले रिश्तों से बनते हैं; कोई भी रिश्तेदार नहीं खोजता।"
+  },
+  "home.guide.areas.memories.label": {
+    "message": "यादें"
+  },
+  "home.guide.areas.memories.body": {
+    "message": "तारीख़ वाली प्रविष्टियाँ, आपके शब्दों, लोगों और जगह के साथ। फ़ोटो और वीडियो आपकी Google Drive में रहते हैं, ऐसी अनुमति से जो सिर्फ़ LifeWell की बनाई फ़ाइलों तक जाती है।"
+  },
+  "home.guide.areas.everyday.label": {
+    "message": "रोज़मर्रा"
+  },
+  "home.guide.areas.everyday.body": {
+    "message": "रिकॉर्ड में पहले से मौजूद तारीख़ों के लिए एक कैलेंडर, आपके सवाल सँभालने वाले अपॉइंटमेंट, एक स्तर के फ़ोल्डर में नोट्स, रिमाइंडर और ख़रीदारी की सूची।"
+  },
+  "home.guide.areas.sharing.label": {
+    "message": "साझा करना"
+  },
+  "home.guide.areas.sharing.body": {
+    "message": "दो खातों के बीच का कनेक्शन तब तक कुछ नहीं ले जाता जब तक आप कोई चीज़ न चुनें। लिंक में एक ट्रैकर, आपकी दवाएँ या एक ट्री जा सकता है, और हर साझा चीज़ का अपना रद्द करें बटन है।"
+  },
+  "home.guide.areas.health.label": {
+    "message": "सेहत"
+  },
+  "home.guide.areas.health.body": {
+    "message": "आपके डाले रीडिंग, इनबॉक्स में याद दिलाने वाली दवाएँ, पानी और खाना। आपकी तय की हुई संदर्भ सीमा रीडिंग के पास दिख सकती है; ऐप कभी तय नहीं करता कि नतीजा सुरक्षित है या नहीं।"
+  },
+  "home.guide.areas.mind.label": {
+    "message": "मन"
+  },
+  "home.guide.areas.mind.body": {
+    "message": "पाँच सीधे शब्दों में मूड, डायरी, कृतज्ञता, साँस के सत्र और नींद। जिन दिनों कुछ नहीं लिखा, वे ख़ाली रहते हैं और उनसे कुछ नहीं खोता।"
+  },
+  "home.guide.areas.stages.label": {
+    "message": "ज़िंदगी के पड़ाव"
+  },
+  "home.guide.areas.stages.body": {
+    "message": "साइकिल की तारीख़ें और ऐसा अनुमान जो साइकिल बदलने पर गलत हो सकता है, हफ़्ते-दर-हफ़्ते गर्भावस्था, और बच्चे का दूध, नींद, डायपर और WHO के संदर्भ वक्रों के साथ बढ़त।"
+  },
+  "home.guide.platforms.title": {
+    "message": "वेब ऐप और Android ऐप"
+  },
+  "home.guide.platforms.lede": {
+    "message": "दोनों एक ही ऐप्लिकेशन हैं, एक ही खाता और एक ही रिकॉर्ड। कुछ बातें अलग हैं, क्योंकि फ़ोन वह कर सकता है जो ब्राउज़र का टैब नहीं कर सकता।"
+  },
+  "home.guide.platforms.web.label": {
+    "message": "वेब पर"
+  },
+  "home.guide.platforms.web.body": {
+    "message": "Chrome, Edge, Firefox और Safari के नए वर्शन। बहुत पुराना ब्राउज़र टूटा पेज दिखाने के बजाय शुरुआती स्क्रीन पर ही यह बता देता है।"
+  },
+  "home.guide.platforms.android.label": {
+    "message": "Android पर"
+  },
+  "home.guide.platforms.android.body": {
+    "message": "Android 9 या उसके बाद का वर्शन, Google Play से। उससे पुराने डिवाइस पर ऐप इंस्टॉल नहीं होता, और Play वजह बताने के बजाय पेज छिपा देता है।"
+  },
+  "home.guide.platforms.reminders.label": {
+    "message": "ऐप बंद होने पर रिमाइंडर"
+  },
+  "home.guide.platforms.reminders.body": {
+    "message": "ऐप बंद हो और फ़ोन ऑफ़लाइन हो, तब भी Android आपका सेट किया रिमाइंडर पहुँचा सकता है। बंद टैब ऐसा नहीं कर सकता, इसलिए वेब पर दवा की याद इनबॉक्स में इंतज़ार करती है।"
+  },
+  "home.guide.platforms.permissions.label": {
+    "message": "Android पर अनुमतियाँ"
+  },
+  "home.guide.platforms.permissions.body": {
+    "message": "हर अनुमति तभी माँगी जाती है जब आप पहली बार वह चीज़ इस्तेमाल करें जिसे उसकी ज़रूरत है, शुरुआत में कभी नहीं। माइक्रोफ़ोन मना करें तो भी टाइप कर सकते हैं; कैमरा मना करें तो भी फ़ोटो चुन सकते हैं।"
+  },
+  "home.guide.record.title": {
+    "message": "आपका रिकॉर्ड कहाँ रहता है"
+  },
+  "home.guide.record.lede": {
+    "message": "इसके हिस्से तीन जगह रहते हैं। नीचे की गाइड हर जगह का नाम बताती हैं, और यह भी कि LifeWell किस बात का दावा नहीं करता।"
+  },
+  "home.guide.record.where.label": {
+    "message": "डेटाबेस, आपकी Drive और डिवाइस"
+  },
+  "home.guide.record.where.body": {
+    "message": "प्रविष्टियाँ डेटाबेस में रहती हैं, जिसे उसका प्रदाता भेजते और रखते समय एन्क्रिप्ट करता है, और पढ़ना आपकी तरह होता है। फ़ोटो आपकी अपनी Drive में रहती हैं। ऐप लॉक और कुछ झटपट प्रविष्टियाँ डिवाइस पर रहती हैं। इनमें से कुछ भी एंड-टू-एंड एन्क्रिप्टेड नहीं है।"
+  },
+  "home.guide.record.privacy.label": {
+    "message": "निजता और सुरक्षा"
+  },
+  "home.guide.record.privacy.body": {
+    "message": "सिर्फ़ Google से साइन इन, वैकल्पिक दो-चरणीय साइन इन, डिवाइस लॉक और उसकी सीमाएँ, और वे सभी सेवाएँ नाम के साथ जो कुछ भी प्रोसेस करती हैं।"
+  },
+  "home.guide.record.offline.label": {
+    "message": "ऑफ़लाइन"
+  },
+  "home.guide.record.offline.body": {
+    "message": "कनेक्शन टूटने पर पूरी स्क्रीन का संदेश पेज को थामे रखता है। ऑफ़लाइन लॉगिंग चालू हो तो कुछ रीडिंग, साइकिल के दिन और लक्षण डिवाइस पर इंतज़ार करते हैं और कनेक्शन लौटने पर भेजे जाते हैं; बाकी सब के लिए सेवा चाहिए।"
+  },
+  "home.guide.record.export.label": {
+    "message": "एक्सपोर्ट"
+  },
+  "home.guide.record.export.body": {
+    "message": "चुनी हुई तारीख़ की अवधि JSON या CSV में, या एक PDF सारांश। हर एक्सपोर्ट में हर टेबल में ज़्यादा से ज़्यादा 5,000 पंक्तियाँ आती हैं, और टेबल सीमा तक पहुँचे तो फ़ाइल में यह लिखा होता है।"
+  },
+  "home.guide.record.delete.label": {
+    "message": "डिलीट"
+  },
+  "home.guide.record.delete.body": {
+    "message": "एक क्षेत्र हटाकर बाकी रखें, या पूरा चालू खाता डिलीट करें। एन्क्रिप्टेड मैनुअल बैकअप में रोटेशन तक पुरानी कॉपी रह सकती है।"
+  },
+  "home.guide.problems.title": {
+    "message": "अगर कुछ काम न करे"
+  },
+  "home.guide.problems.lede": {
+    "message": "संपर्क पेज पर सबसे ज़्यादा आने वाले सवाल, और हर एक का जवाब देने वाली गाइड।"
+  },
+  "home.guide.problems.photo.label": {
+    "message": "फ़ोटो नहीं लग रही"
+  },
+  "home.guide.problems.photo.body": {
+    "message": "फ़ोटो के लिए पहले Google Drive जुड़ी होनी चाहिए। अगर Google खाते में कनेक्शन हटा दिया गया था, तो यादों वाली स्क्रीन से फिर जोड़ें।"
+  },
+  "home.guide.problems.feed.label": {
+    "message": "मेरे कैलेंडर ऐप में एक तारीख़ नहीं है"
+  },
+  "home.guide.problems.feed.body": {
+    "message": "फ़ीड कब जाँचनी है, यह आपका कैलेंडर ऐप तय करता है, और Google Calendar में घंटों लग सकते हैं। LifeWell का बदलाव वहाँ अगली जाँच पर दिखेगा।"
+  },
+  "home.guide.problems.link.label": {
+    "message": "साझा लिंक खुलना बंद हो गया"
+  },
+  "home.guide.problems.link.body": {
+    "message": "लिंक तब तक चलता है जब तक उसे बंद न किया जाए। उसे शेयरिंग कंट्रोल में देखें, जहाँ हर व्यक्ति और हर चीज़ एक सूची में है और हर एक के पास रद्द करें बटन है।"
+  },
+  "home.guide.problems.offline.label": {
+    "message": "ऐप कहता है कि ऑफ़लाइन है"
+  },
+  "home.guide.problems.offline.body": {
+    "message": "जैसे ही कोई असली अनुरोध फिर से ऐप तक पहुँचता है, संदेश अपने आप हट जाता है और पेज बिना दोबारा लोड हुए चलता रहता है।"
+  },
+  "home.guide.problems.language.label": {
+    "message": "भाषा या इकाइयाँ गलत हैं"
+  },
+  "home.guide.problems.language.body": {
+    "message": "भाषा और इकाइयाँ अलग-अलग सेटिंग हैं। भाषा किसी भी पेज के ऊपर के मेन्यू से बदलें, और इकाइयाँ अपनी प्रोफ़ाइल में।"
+  },
+  "home.guide.problems.export.label": {
+    "message": "एक्सपोर्ट अधूरा लगता है"
+  },
+  "home.guide.problems.export.body": {
+    "message": "हर एक्सपोर्ट में एक टेबल 5,000 पंक्तियों पर रुकती है। लंबा इतिहास पूरा निकालने के लिए छोटी अवधि चुनें, या कई बार एक्सपोर्ट करें।"
+  },
+  "home.guide.problems.contact.label": {
+    "message": "कुछ और"
+  },
+  "home.guide.problems.contact.body": {
+    "message": "LifeWell साइट के संपर्क पेज से लिखें। बताएँ कि आपने क्या दबाया और क्या उम्मीद थी, और कोई निजी बात न लिखें।"
+  },
+  "home.guide.plans.title": {
+    "message": "प्लान, संक्षेप में"
+  },
+  "home.guide.plans.lede": {
+    "message": "हर प्लान में सातों क्षेत्र और असीमित प्रविष्टियाँ हैं। कीमतें अमेरिकी डॉलर में हैं, मासिक या सालाना, और सीमाएँ सर्वर लागू करता है।"
+  },
+  "home.guide.plans.free.label": {
+    "message": "Free प्लान"
+  },
+  "home.guide.plans.free.body": {
+    "message": "हमेशा के लिए, ट्रायल नहीं: 50 लोग, फ़ोटो और फ़ाइलों के लिए 5 GB, कभी भी एक्सपोर्ट, और डॉक्टर या रिश्तेदार के साथ सिर्फ़ पढ़ने के लिए साझा करना।"
+  },
+  "home.guide.plans.pro.label": {
+    "message": "Pro प्लान"
+  },
+  "home.guide.plans.pro.body": {
+    "message": "एक व्यक्ति के लिए $9.99 प्रति माह या $99.90 प्रति वर्ष: असीमित लोग, 50 GB, और हर हफ़्ते ईमेल से आपके रिकॉर्ड की एक कॉपी।"
+  },
+  "home.guide.plans.family.label": {
+    "message": "Family प्लान"
+  },
+  "home.guide.plans.family.body": {
+    "message": "$8.99 प्रति सीट प्रति माह या $89.90 प्रति सीट प्रति वर्ष, तीन सीटों से, आपस में बँटे 200 GB के साथ। हर सीट का अपना निजी रिकॉर्ड रहता है।"
+  },
+  "home.guide.plans.paying.label": {
+    "message": "भुगतान"
+  },
+  "home.guide.plans.paying.body": {
+    "message": "वेब पर कार्ड का भुगतान रीसेलर Polar से होता है; LifeWell कभी कार्ड नंबर नहीं देखता। जहाँ Android ऐप सब्सक्रिप्शन देता है, वहाँ Google Play उसे संभालता है।"
+  },
+  "home.guide.plans.stop.label": {
+    "message": "अगर आप भुगतान बंद करें"
+  },
+  "home.guide.plans.stop.body": {
+    "message": "आपका रिकॉर्ड बना रहता है। आप Free की सीमाओं पर लौट आते हैं, उनसे आगे कुछ नया नहीं जुड़ सकता, लेकिन जो पहले से दर्ज है वह न डिलीट होता है न छिपता है।"
+  },
+  "home.guide.languages.title": {
+    "message": "दस भाषाएँ"
+  },
+  "home.guide.languages.lede": {
+    "message": "ऐप, उसकी साइट और ये गाइड अंग्रेज़ी, सरलीकृत चीनी, हिन्दी, स्पेनिश, अरबी, फ़्रेंच, ब्राज़ीली पुर्तगाली, रूसी, जापानी और उर्दू में हैं।"
+  },
+  "home.guide.languages.choose.label": {
+    "message": "भाषा चुनना"
+  },
+  "home.guide.languages.choose.body": {
+    "message": "किसी भी पेज के ऊपर भाषा मेन्यू इस्तेमाल करें। आपकी पसंद याद रखी जाती है और आपके खाते के साथ चलती है।"
+  },
+  "home.guide.languages.direction.label": {
+    "message": "दाएँ से बाएँ"
+  },
+  "home.guide.languages.direction.body": {
+    "message": "अरबी और उर्दू दाएँ से बाएँ पढ़ी जाती हैं, और सिर्फ़ लिखावट नहीं, पूरा लेआउट उनके साथ पलट जाता है।"
+  },
+  "home.guide.languages.units.label": {
+    "message": "इकाइयाँ"
+  },
+  "home.guide.languages.units.body": {
+    "message": "मीट्रिक या इंपीरियल आपकी प्रोफ़ाइल की पसंद है, भाषा से अलग, इसलिए अंग्रेज़ी में पढ़ना यह तय नहीं करता कि आप किस इकाई में वज़न दर्ज करें।"
+  },
+  "home.guide.limits.title": {
+    "message": "LifeWell क्या नहीं करता"
+  },
+  "home.guide.limits.lede": {
+    "message": "यहाँ एक बार कह दिया गया है, ताकि किसी गाइड को इसे छिपाना न पड़े। हर पंक्ति उस गाइड से जुड़ी है जो सीमा समझाती है।"
+  },
+  "home.guide.limits.iphone.label": {
+    "message": "कोई iPhone ऐप नहीं"
+  },
+  "home.guide.limits.iphone.body": {
+    "message": "iOS जुलाई 2026 में हटा दिया गया। iPhone पर Safari में वेब ऐप ही वही ऐप्लिकेशन है।"
+  },
+  "home.guide.limits.diagnosis.label": {
+    "message": "कोई निदान नहीं"
+  },
+  "home.guide.limits.diagnosis.body": {
+    "message": "LifeWell वही दर्ज करता है जो आप डालते हैं। यह न कोई निदान करता है, न तय करता है कि रीडिंग सुरक्षित है, न चिकित्सा सलाह देता है।"
+  },
+  "home.guide.limits.relatives.label": {
+    "message": "रिश्तेदारों की खोज नहीं"
+  },
+  "home.guide.limits.relatives.body": {
+    "message": "फ़ैमिली ट्री में वही लोग और रिश्ते होते हैं जो आप जोड़ते हैं। यह सार्वजनिक रिकॉर्ड नहीं खोजता और DNA इस्तेमाल नहीं करता।"
+  },
+  "home.guide.limits.encryption.label": {
+    "message": "एंड-टू-एंड एन्क्रिप्शन नहीं"
+  },
+  "home.guide.limits.encryption.body": {
+    "message": "डेटाबेस प्रदाता आपका रिकॉर्ड भेजते और रखते समय एन्क्रिप्ट करता है, और हर रीड आपकी तरह होती है। यह एंड-टू-एंड एन्क्रिप्टेड नहीं है।"
+  },
+  "home.guide.limits.booking.label": {
+    "message": "कोई बुकिंग नहीं"
+  },
+  "home.guide.limits.booking.body": {
+    "message": "अपॉइंटमेंट वह सँभालता है जो आपने कहीं और तय किया, आपके सवालों और साथ ले जाने वाली चीज़ों के साथ। LifeWell आपके लिए कुछ बुक नहीं करता।"
+  },
+  "home.guide.limits.cache.label": {
+    "message": "कोई ऑफ़लाइन ऐप नहीं"
+  },
+  "home.guide.limits.cache.body": {
+    "message": "पेज डिवाइस पर सेव नहीं होते। जो पेज आपने नहीं खोला उसके लिए कनेक्शन चाहिए, और पहली बार शुरू करने के लिए भी।"
+  },
+  "home.guide.tasks.title": {
+    "message": "आम काम, और ऐप में वे कहाँ हैं"
+  },
+  "home.guide.tasks.lede": {
+    "message": "नीचे के रास्ते वही हैं जो गाइड में हैं। हर गाइड पूरी स्क्रीन दिखाती है, यह भी कि कुछ गलत होने पर क्या होता है।"
+  },
+  "home.guide.tasks.feed.label": {
+    "message": "अपनी तारीख़ें दूसरे कैलेंडर में डालें"
+  },
+  "home.guide.tasks.feed.body": {
+    "message": "सेटिंग खोलें, फिर दूसरे ऐप, फिर कैलेंडर फ़ीड, और नई फ़ीड चुनें। पता कॉपी करें और Google Calendar, Apple Calendar या Outlook से उसे सब्सक्राइब करें।"
+  },
+  "home.guide.tasks.medications.label": {
+    "message": "डॉक्टर को अपनी दवाएँ दिखाएँ"
+  },
+  "home.guide.tasks.medications.body": {
+    "message": "दवाओं वाले पेज से ही, या लोग में शेयर लिंक वाले पेज से लिंक बनाएँ। डॉक्टर सिर्फ़ पढ़ने वाला पेज खोलते हैं, और मुलाक़ात ख़त्म होने पर आप लिंक बंद कर देते हैं।"
+  },
+  "home.guide.tasks.revoke.label": {
+    "message": "अपना साझा किया सब कुछ देखें"
+  },
+  "home.guide.tasks.revoke.body": {
+    "message": "लोग में शेयरिंग कंट्रोल वाला पेज हर व्यक्ति और हर चीज़ को एक जगह दिखाता है, हर एक के पास रद्द करें बटन के साथ।"
+  },
+  "home.guide.tasks.twoStep.label": {
+    "message": "दो-चरणीय साइन इन चालू करें"
+  },
+  "home.guide.tasks.twoStep.body": {
+    "message": "सेटिंग खोलें, फिर सुरक्षा, फिर दो-चरणीय साइन इन, और ऑथेंटिकेटर ऐप से कोड स्कैन करें। रिकवरी कोड फ़ोन के अलावा कहीं और रखें।"
+  },
+  "home.guide.tasks.assistant.label": {
+    "message": "Claude या ChatGPT जोड़ें"
+  },
+  "home.guide.tasks.assistant.body": {
+    "message": "सेटिंग खोलें, फिर दूसरे ऐप, फिर AI असिस्टेंट जोड़ें। पते के साथ कॉपी बटन है, और आप चुनते हैं कि असिस्टेंट आपके रिकॉर्ड के कौन-से हिस्से पढ़ सकता है।"
+  },
+  "home.guide.tasks.deleteArea.label": {
+    "message": "एक क्षेत्र हटाएँ"
+  },
+  "home.guide.tasks.deleteArea.body": {
+    "message": "सेटिंग खोलें, फिर आपका डेटा। इस स्क्रीन पर एक्सपोर्ट जानबूझकर डिलीट के ऊपर है, ताकि कुछ भी जाने से पहले कॉपी एक टैप दूर रहे।"
+  },
+  "home.guide.tasks.deleteAll.label": {
+    "message": "पूरा खाता डिलीट करें"
+  },
+  "home.guide.tasks.deleteAll.body": {
+    "message": "आपका डेटा में पहले एक कॉपी लें, फिर खाता डिलीट करें चुनें और पुष्टि के लिए DELETE टाइप करें। पूरा होने पर आप साइन आउट हो जाते हैं।"
+  },
+  "home.guide.words.title": {
+    "message": "गाइड में इस्तेमाल होने वाले शब्द"
+  },
+  "home.guide.words.lede": {
+    "message": "इनमें से कुछ का मतलब यहाँ बाकी जगहों से ज़्यादा सीमित है।"
+  },
+  "home.guide.words.record.term": {
+    "message": "रिकॉर्ड"
+  },
+  "home.guide.words.record.body": {
+    "message": "LifeWell में आपने जो कुछ लिखा, सभी क्षेत्रों में। यह आपका अपना रिकॉर्ड है, कोई मेडिकल रिकॉर्ड नहीं।"
+  },
+  "home.guide.words.entry.term": {
+    "message": "प्रविष्टि"
+  },
+  "home.guide.words.entry.body": {
+    "message": "लिखी गई एक चीज़: एक रीडिंग, एक नोट, एक याद, एक मूड।"
+  },
+  "home.guide.words.area.term": {
+    "message": "क्षेत्र"
+  },
+  "home.guide.words.area.body": {
+    "message": "ज़िंदगी के उन सात हिस्सों में से एक जिन्हें LifeWell सँभालता है। छह बंद किए जा सकते हैं।"
+  },
+  "home.guide.words.connection.term": {
+    "message": "कनेक्शन"
+  },
+  "home.guide.words.connection.body": {
+    "message": "दो खातों के बीच न्योते से बना संबंध। जब तक आप इसके ज़रिए कुछ साझा न करें, यह कुछ नहीं ले जाता।"
+  },
+  "home.guide.words.shareLink.term": {
+    "message": "शेयर लिंक"
+  },
+  "home.guide.words.shareLink.body": {
+    "message": "ट्रैकर, आपकी दवाओं या ट्री के लिए एक लंबा पता जिसका अनुमान नहीं लगाया जा सकता। जिसके पास यह हो वह इसे तब तक खोल सकता है जब तक आप इसे बंद न करें।"
+  },
+  "home.guide.words.speakIt.term": {
+    "message": "बोलकर दर्ज करें"
+  },
+  "home.guide.words.speakIt.body": {
+    "message": "कोई बात ज़ोर से बोलना ताकि LifeWell उससे रिकॉर्ड सुझाए। जब तक आप सुझाव पढ़कर सहेजें न दबाएँ, कुछ सेव नहीं होता।"
+  },
+  "home.guide.words.seat.term": {
+    "message": "सीट"
+  },
+  "home.guide.words.seat.body": {
+    "message": "Family प्लान में एक व्यक्ति की जगह, उसके अपने निजी रिकॉर्ड के साथ जिसे भुगतान करने वाला नहीं पढ़ सकता।"
+  },
+  "home.guide.words.scope.term": {
+    "message": "दायरा"
+  },
+  "home.guide.words.scope.body": {
+    "message": "आपके रिकॉर्ड का वह हिस्सा जिसे कोई एक्सेस की, असिस्टेंट या फ़ीड पढ़ सकती है। इसे बनाते समय आप चुनते हैं, और हर एक को अलग से रोक सकते हैं।"
+  },
+  "home.guide.developers.title": {
+    "message": "डेवलपर के लिए"
+  },
+  "home.guide.developers.lede": {
+    "message": "LifeWell का एक खुला प्लैटफ़ॉर्म है। उस पर सब कुछ एक साइन-इन व्यक्ति की तरह काम करता है, सिर्फ़ वहीं तक पहुँचता है जिसकी उसने अनुमति दी, और उसकी सीमाएँ प्लान पेज पर लिखी हैं।"
+  },
+  "home.guide.developers.api.label": {
+    "message": "API"
+  },
+  "home.guide.developers.api.body": {
+    "message": "एक्सेस की के साथ HTTPS पर अपना रिकॉर्ड पढ़ें और लिखें। गाइड हर एंडपॉइंट, जवाब का ढाँचा और रोज़ की अनुरोध सीमाएँ बताती है।"
+  },
+  "home.guide.developers.auth.label": {
+    "message": "एक्सेस की"
+  },
+  "home.guide.developers.auth.body": {
+    "message": "की कैसे बनती है और उसका दायरा कैसे तय होता है, लिखने की अनुमति में डिलीट क्यों कभी शामिल नहीं होता, और की को फिर दिखाने का 10 मिनट वाला नियम।"
+  },
+  "home.guide.developers.webhooks.label": {
+    "message": "वेबहुक"
+  },
+  "home.guide.developers.webhooks.body": {
+    "message": "रिकॉर्ड में कुछ बदलने पर आपके अपने सर्वर को हस्ताक्षरित संदेश, दोबारा कोशिशों और डिलीवरी लॉग के साथ।"
+  },
+  "home.guide.developers.mcp.label": {
+    "message": "MCP सर्वर"
+  },
+  "home.guide.developers.mcp.body": {
+    "message": "LifeWell के अपने कनेक्ट पेज पर Claude या ChatGPT जोड़ें और अपने शब्दों में अपने रिकॉर्ड के बारे में पूछें।"
+  },
+  "home.guide.developers.twoStep.label": {
+    "message": "दो-चरणीय साइन इन"
+  },
+  "home.guide.developers.twoStep.body": {
+    "message": "Google के ऊपर ऑथेंटिकेटर ऐप का छह अंकों वाला कोड, रिकवरी कोड, और फ़ोन बदलने पर क्या करें।"
+  },
+  "home.guide.reading.title": {
+    "message": "इन गाइड में रास्ता ढूँढना"
+  },
+  "home.guide.reading.lede": {
+    "message": "जब साइडबार काफ़ी न हो, तो अंदर जाने के चार रास्ते, सभी बिना खाते के मुफ़्त।"
+  },
+  "home.guide.reading.search.label": {
+    "message": "खोज"
+  },
+  "home.guide.reading.search.body": {
+    "message": "ऊपर का खोज बॉक्स आपके ब्राउज़र में ही गाइड, ब्लॉग और इन पेजों में ढूँढता है, और आपका चुना पेज आपके शब्दों को हाइलाइट करके खोलता है।"
+  },
+  "home.guide.reading.sitemap.label": {
+    "message": "हर पेज एक सूची में"
+  },
+  "home.guide.reading.sitemap.body": {
+    "message": "साइटमैप पेज हर गाइड, तुलना और पोस्ट को एक जगह दिखाता है, जो तब काम आता है जब आपको मोटे तौर पर पता हो कि क्या चाहिए, पर यह नहीं कि वह कहाँ है।"
+  },
+  "home.guide.reading.blog.label": {
+    "message": "ब्लॉग और उसकी फ़ीड"
+  },
+  "home.guide.reading.blog.body": {
+    "message": "लंबे लेख, कि LifeWell जैसा काम करता है वैसा क्यों करता है। RSS फ़ीड हर नई पोस्ट को आपके पहले से इस्तेमाल हो रहे किसी भी फ़ीड रीडर तक पहुँचाती है।"
+  },
+  "home.guide.reading.llms.label": {
+    "message": "AI असिस्टेंट के लिए"
+  },
+  "home.guide.reading.llms.body": {
+    "message": "कुछ AI असिस्टेंट सादी टेक्स्ट फ़ाइलें llms.txt और llms-full.txt पढ़ते हैं, जिनमें ये गाइड एक-एक पंक्ति के साथ दर्ज हैं। इनसे Google खोज पर कोई फ़र्क नहीं पड़ता और ऐप में कुछ नहीं बदलता।"
+  },
+  "home.guide.keeping.title": {
+    "message": "ये गाइड कैसे सँभाली जाती हैं"
+  },
+  "home.guide.keeping.body": {
+    "message": "गाइड LifeWell टीम दस भाषाओं में लिखती है और CC BY 4.0 के तहत प्रकाशित करती है। हर पेज पर उसके आख़िरी बदलाव की तारीख़ है और GitHub पर उसके अपने स्रोत का लिंक है, जहाँ सुधार सुझाया जा सकता है। जब गाइड और ऐप अलग बात कहें, तो ऐप सही है, और सुधारनी गाइड है।"
+  }
 }

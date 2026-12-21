@@ -871,5 +871,542 @@
   },
   "site.keywords": {
     "message": "LifeWell, Ahsan Mahmood, aoneahsan, Zaions, خاندانی شجرہ، لوگ، یادیں، خاندان اور دوست، نوٹس، کیلنڈر، فلاح و بہبود، Android ایپ"
+  },
+  "home.definition": {
+    "message": "LifeWell آپ کی زندگی کے لوگوں اور لمحوں کو ایک جگہ رکھتا ہے۔ یہ اس کی عوامی رہنما تحریریں ہیں، ویب ایپ اور Android ایپ کے لیے، جو اکاؤنٹ کے بغیر پڑھی جا سکتی ہیں۔"
+  },
+  "home.guide.first-hour.title": {
+    "message": "آپ کا پہلا گھنٹہ، ہر قدم کے رہنما کے ساتھ"
+  },
+  "home.guide.first-hour.lede": {
+    "message": "زیادہ تر لوگ پہلے دن یہی ترتیب اپناتے ہیں۔ ہر قدم کے ساتھ اسے سمجھانے والے رہنما کا نام ہے، تاکہ آپ کہیں بھی رک کر بعد میں لوٹ سکیں۔"
+  },
+  "home.guide.first-hour.signIn.label": {
+    "message": "Google کے ساتھ سائن ان کریں"
+  },
+  "home.guide.first-hour.signIn.body": {
+    "message": "کسی نئے براؤزر میں ایپ کھولیں یا Google Play سے انسٹال کریں۔ اندر آنے کا راستہ صرف Google ہے، اس لیے نہ کوئی پاس ورڈ چننا ہے، نہ LifeWell کو کوئی پاس ورڈ رکھنا ہے۔"
+  },
+  "home.guide.first-hour.setup.label": {
+    "message": "سیٹ اپ کے پانچ قدم مکمل کریں"
+  },
+  "home.guide.first-hour.setup.body": {
+    "message": "خوش آمدید، آپ کے بارے میں چند الفاظ، جو حصے آپ چاہتے ہیں، جو یاد دہانیاں شاید آپ اجازت دیں، اور بس۔ زیادہ تر قدم چھوڑے جا سکتے ہیں اور ہر جواب بعد میں بدلا جا سکتا ہے۔"
+  },
+  "home.guide.first-hour.person.label": {
+    "message": "ایک شخص شامل کریں"
+  },
+  "home.guide.first-hour.person.body": {
+    "message": "ایک نام اور آپ سے ان کا رشتہ کافی ہے۔ رابطے امپورٹ کرنے پر صرف نام آتے ہیں، اور کسی کو شامل کرنے پر ان سے کبھی رابطہ نہیں کیا جاتا۔"
+  },
+  "home.guide.first-hour.memory.label": {
+    "message": "ایک یاد سنبھالیں"
+  },
+  "home.guide.first-hour.memory.body": {
+    "message": "جو ہوا وہ لکھیں، تاریخ اور موجود لوگوں کے ساتھ۔ تصویر لگانے سے پہلے Google Drive جوڑیں، کیونکہ فائل آپ کی اپنی Drive میں جاتی ہے۔"
+  },
+  "home.guide.first-hour.tour.label": {
+    "message": "چاہیں تو ٹور دیکھیں"
+  },
+  "home.guide.first-hour.tour.body": {
+    "message": "اہم صفحات پر ایک مختصر ٹور ہے جسے آپ شروع کر سکتے ہیں، چھوڑ سکتے ہیں یا بند کر سکتے ہیں۔ واک تھرو صفحہ وہی راستہ اصل اسکرینوں کے ساتھ دکھاتا ہے۔"
+  },
+  "home.guide.first-hour.copy.label": {
+    "message": "پہلی کاپی رکھ لیں"
+  },
+  "home.guide.first-hour.copy.body": {
+    "message": "کسی تاریخ کی مدت کو JSON یا CSV میں ایکسپورٹ کریں، یا PDF خلاصہ بنائیں، تاکہ پہلے دن سے معلوم رہے کہ آپ کا ریکارڈ آپ کے ساتھ جا سکتا ہے۔"
+  },
+  "home.guide.sections.title": {
+    "message": "رہنما کیسے ترتیب دیے گئے ہیں"
+  },
+  "home.guide.sections.lede": {
+    "message": "سائیڈ بار بھی انہی گروپوں میں ہے۔ ہر گروپ اس رہنما سے شروع ہوتا ہے جس کی زیادہ تر لوگوں کو سب سے پہلے ضرورت ہوتی ہے۔"
+  },
+  "home.guide.sections.start.label": {
+    "message": "شروعات"
+  },
+  "home.guide.sections.start.body": {
+    "message": "ویب اور Android پر سائن ان، پہلی بار چلانا اور ٹور۔ انہیں ایک بار پڑھ لیں، پھر ضرورت نہیں پڑے گی۔"
+  },
+  "home.guide.sections.domains.label": {
+    "message": "سات حصے"
+  },
+  "home.guide.sections.domains.body": {
+    "message": "LifeWell جن حصوں کو سنبھالتا ہے، ہر ایک کا ایک رہنما، کہ ہر اسکرین کیا کرتی ہے اور کیا چھوڑ دیتی ہے۔"
+  },
+  "home.guide.sections.features.label": {
+    "message": "خصوصیات"
+  },
+  "home.guide.sections.features.body": {
+    "message": "وہ اوزار جو کئی حصوں میں کام آتے ہیں: کیلنڈر اور اپائنٹمنٹس، یاد دہانیاں، تلاش، نقشے، خریداری کی فہرست اور ریفرل۔"
+  },
+  "home.guide.sections.concepts.label": {
+    "message": "بنیادی باتیں"
+  },
+  "home.guide.sections.concepts.body": {
+    "message": "LifeWell کیسے بنا ہے: ڈیٹا ماڈل، رازداری اور تحفظ، آف لائن رویہ، ظاہری شکل، زبانیں اور اکائیاں۔"
+  },
+  "home.guide.sections.data.label": {
+    "message": "آپ کا ڈیٹا"
+  },
+  "home.guide.sections.data.body": {
+    "message": "ہر قسم کا ریکارڈ کہاں رکھا جاتا ہے، اسے کیسے ایکسپورٹ کریں، اور ایک حصہ یا پورا اکاؤنٹ ڈیلیٹ کرنے پر کیا ہٹتا ہے۔"
+  },
+  "home.guide.sections.plans.label": {
+    "message": "پلانز اور پلیٹ فارم"
+  },
+  "home.guide.sections.plans.body": {
+    "message": "Free، Pro اور Family کی ہر حد لکھی ہوئی، اور ویب پر، Android پر کیا چلتا ہے اور کہاں کوئی ایپ نہیں۔"
+  },
+  "home.guide.sections.developers.label": {
+    "message": "ڈویلپرز"
+  },
+  "home.guide.sections.developers.body": {
+    "message": "API، ایکسیس کیز، ویب ہکس، کیلنڈر فیڈز اور Claude و ChatGPT کے لیے MCP سرور، ہر ایک کی اپنی حدوں کے ساتھ۔"
+  },
+  "home.guide.sections.compare.label": {
+    "message": "موازنے"
+  },
+  "home.guide.sections.compare.body": {
+    "message": "تاریخ والے صفحات، جو بتاتے ہیں کہ لوگ جن ایپس کو پہلے سے استعمال کرتے ہیں ان کے ساتھ LifeWell کیسا ہے، ذرائع کے ساتھ، اور یہ بھی کہ کب دوسری ایپ آپ کے لیے بہتر ہے۔"
+  },
+  "home.guide.areas.title": {
+    "message": "سات حصے، مختصر میں"
+  },
+  "home.guide.areas.lede": {
+    "message": "چھ کے لیے سیٹنگز میں سوئچ ہے۔ شیئرنگ کے لیے نہیں، کیونکہ آپ نے دوسروں کو جو دکھایا ہے وہ آپ کی نظر میں رہنا چاہیے۔"
+  },
+  "home.guide.areas.people.label": {
+    "message": "لوگ"
+  },
+  "home.guide.areas.people.body": {
+    "message": "پہلے آپ، پھر وہ لوگ جو اہم ہیں، ہر ایک کا ایک صفحہ ان کی بتائی باتوں اور پسند کے لیے۔ فیملی ٹری اور ورک ٹری آپ کے درج کردہ رشتوں سے بنتے ہیں؛ کوئی بھی رشتہ دار تلاش نہیں کرتا۔"
+  },
+  "home.guide.areas.memories.label": {
+    "message": "یادیں"
+  },
+  "home.guide.areas.memories.body": {
+    "message": "تاریخ والے اندراجات، آپ کے الفاظ، لوگوں اور جگہ کے ساتھ۔ تصاویر اور ویڈیوز آپ کی Google Drive میں رہتی ہیں، ایسی اجازت سے جو صرف LifeWell کی بنائی فائلوں تک جاتی ہے۔"
+  },
+  "home.guide.areas.everyday.label": {
+    "message": "روزمرہ"
+  },
+  "home.guide.areas.everyday.body": {
+    "message": "ریکارڈ میں پہلے سے موجود تاریخوں کے لیے ایک کیلنڈر، آپ کے سوال سنبھالنے والی اپائنٹمنٹس، ایک سطح کے فولڈرز میں نوٹس، یاد دہانیاں اور خریداری کی فہرست۔"
+  },
+  "home.guide.areas.sharing.label": {
+    "message": "شیئرنگ"
+  },
+  "home.guide.areas.sharing.body": {
+    "message": "دو اکاؤنٹس کے درمیان کنکشن اس وقت تک کچھ نہیں لے جاتا جب تک آپ کوئی چیز نہ چنیں۔ لنک میں ایک ٹریکر، آپ کی دوائیں یا ایک ٹری جا سکتا ہے، اور ہر شیئر کی گئی چیز کا اپنا منسوخ کریں بٹن ہے۔"
+  },
+  "home.guide.areas.health.label": {
+    "message": "صحت"
+  },
+  "home.guide.areas.health.body": {
+    "message": "آپ کی درج کردہ ریڈنگز، ان باکس میں یاد دلانے والی دوائیں، پانی اور کھانا۔ آپ کی طے کردہ حوالہ حد ریڈنگ کے ساتھ دکھ سکتی ہے؛ ایپ کبھی طے نہیں کرتی کہ نتیجہ محفوظ ہے یا نہیں۔"
+  },
+  "home.guide.areas.mind.label": {
+    "message": "ذہن"
+  },
+  "home.guide.areas.mind.body": {
+    "message": "پانچ سادہ لفظوں میں موڈ، ڈائری، شکرگزاری، سانس کی نشستیں اور نیند۔ جن دنوں کچھ نہیں لکھا، وہ خالی رہتے ہیں اور ان سے کچھ نہیں کھوتا۔"
+  },
+  "home.guide.areas.stages.label": {
+    "message": "زندگی کے مراحل"
+  },
+  "home.guide.areas.stages.body": {
+    "message": "سائیکل کی تاریخیں اور ایسا اندازہ جو سائیکل بدلنے پر غلط ہو سکتا ہے، ہفتہ بہ ہفتہ حمل، اور بچے کا دودھ، نیند، ڈائپر اور WHO کے حوالہ خطوط کے ساتھ نشوونما۔"
+  },
+  "home.guide.platforms.title": {
+    "message": "ویب ایپ اور Android ایپ"
+  },
+  "home.guide.platforms.lede": {
+    "message": "دونوں ایک ہی ایپلیکیشن ہیں، ایک ہی اکاؤنٹ اور ایک ہی ریکارڈ۔ کچھ باتیں مختلف ہیں، کیونکہ فون وہ کر سکتا ہے جو براؤزر کا ٹیب نہیں کر سکتا۔"
+  },
+  "home.guide.platforms.web.label": {
+    "message": "ویب پر"
+  },
+  "home.guide.platforms.web.body": {
+    "message": "Chrome، Edge، Firefox اور Safari کے نئے ورژن۔ بہت پرانا براؤزر ٹوٹا ہوا صفحہ دکھانے کے بجائے شروع کی اسکرین پر ہی یہ بتا دیتا ہے۔"
+  },
+  "home.guide.platforms.android.label": {
+    "message": "Android پر"
+  },
+  "home.guide.platforms.android.body": {
+    "message": "Android 9 یا اس سے نیا ورژن، Google Play سے۔ اس سے پرانی ڈیوائس پر ایپ انسٹال نہیں ہوتی، اور Play وجہ بتانے کے بجائے صفحہ چھپا دیتا ہے۔"
+  },
+  "home.guide.platforms.reminders.label": {
+    "message": "ایپ بند ہونے پر یاد دہانیاں"
+  },
+  "home.guide.platforms.reminders.body": {
+    "message": "ایپ بند ہو اور فون آف لائن ہو، تب بھی Android آپ کی سیٹ کی ہوئی یاد دہانی پہنچا سکتا ہے۔ بند ٹیب ایسا نہیں کر سکتا، اس لیے ویب پر دوا کی یاد ان باکس میں انتظار کرتی ہے۔"
+  },
+  "home.guide.platforms.permissions.label": {
+    "message": "Android پر اجازتیں"
+  },
+  "home.guide.platforms.permissions.body": {
+    "message": "ہر اجازت تبھی مانگی جاتی ہے جب آپ پہلی بار وہ چیز استعمال کریں جسے اس کی ضرورت ہے، شروع میں کبھی نہیں۔ مائیکروفون منع کریں تو بھی ٹائپ کر سکتے ہیں؛ کیمرہ منع کریں تو بھی تصویر چن سکتے ہیں۔"
+  },
+  "home.guide.record.title": {
+    "message": "آپ کا ریکارڈ کہاں رہتا ہے"
+  },
+  "home.guide.record.lede": {
+    "message": "اس کے حصے تین جگہ رہتے ہیں۔ نیچے کے رہنما ہر جگہ کا نام بتاتے ہیں، اور یہ بھی کہ LifeWell کس بات کا دعویٰ نہیں کرتا۔"
+  },
+  "home.guide.record.where.label": {
+    "message": "ڈیٹابیس، آپ کی Drive اور ڈیوائس"
+  },
+  "home.guide.record.where.body": {
+    "message": "اندراجات ڈیٹابیس میں رہتے ہیں، جنہیں اس کا فراہم کنندہ منتقلی اور محفوظ حالت میں انکرپٹ کرتا ہے، اور پڑھنا آپ کی حیثیت سے ہوتا ہے۔ تصاویر آپ کی اپنی Drive میں رہتی ہیں۔ ایپ لاک اور کچھ فوری اندراجات ڈیوائس پر رہتے ہیں۔ ان میں سے کچھ بھی اینڈ ٹو اینڈ انکرپٹڈ نہیں۔"
+  },
+  "home.guide.record.privacy.label": {
+    "message": "رازداری اور تحفظ"
+  },
+  "home.guide.record.privacy.body": {
+    "message": "صرف Google سے سائن ان، اختیاری دو مرحلوں والا سائن ان، ڈیوائس لاک اور اس کی حدیں، اور وہ تمام سروسز نام کے ساتھ جو کچھ بھی پروسیس کرتی ہیں۔"
+  },
+  "home.guide.record.offline.label": {
+    "message": "آف لائن"
+  },
+  "home.guide.record.offline.body": {
+    "message": "کنکشن ٹوٹنے پر پوری اسکرین کا پیغام صفحے کو تھامے رکھتا ہے۔ آف لائن لاگنگ آن ہو تو کچھ ریڈنگز، سائیکل کے دن اور علامات ڈیوائس پر انتظار کرتی ہیں اور کنکشن لوٹنے پر بھیجی جاتی ہیں؛ باقی سب کے لیے سروس چاہیے۔"
+  },
+  "home.guide.record.export.label": {
+    "message": "ایکسپورٹ"
+  },
+  "home.guide.record.export.body": {
+    "message": "چنی ہوئی تاریخ کی مدت JSON یا CSV میں، یا ایک PDF خلاصہ۔ ہر ایکسپورٹ میں ہر ٹیبل میں زیادہ سے زیادہ 5,000 قطاریں آتی ہیں، اور ٹیبل حد تک پہنچے تو فائل میں یہ لکھا ہوتا ہے۔"
+  },
+  "home.guide.record.delete.label": {
+    "message": "ڈیلیٹ"
+  },
+  "home.guide.record.delete.body": {
+    "message": "ایک حصہ ہٹا کر باقی رکھیں، یا پورا موجودہ اکاؤنٹ ڈیلیٹ کریں۔ انکرپٹڈ دستی بیک اپ میں روٹیشن تک پرانی کاپی رہ سکتی ہے۔"
+  },
+  "home.guide.problems.title": {
+    "message": "اگر کچھ کام نہ کرے"
+  },
+  "home.guide.problems.lede": {
+    "message": "رابطے کے صفحے پر سب سے زیادہ آنے والے سوالات، اور ہر ایک کا جواب دینے والا رہنما۔"
+  },
+  "home.guide.problems.photo.label": {
+    "message": "تصویر نہیں لگ رہی"
+  },
+  "home.guide.problems.photo.body": {
+    "message": "تصاویر کے لیے پہلے Google Drive جڑی ہونی چاہیے۔ اگر Google اکاؤنٹ میں کنکشن ہٹا دیا گیا تھا، تو یادوں والی اسکرین سے پھر جوڑیں۔"
+  },
+  "home.guide.problems.feed.label": {
+    "message": "میری کیلنڈر ایپ میں ایک تاریخ نہیں"
+  },
+  "home.guide.problems.feed.body": {
+    "message": "فیڈ کب جانچنی ہے، یہ آپ کی کیلنڈر ایپ طے کرتی ہے، اور Google Calendar میں گھنٹے لگ سکتے ہیں۔ LifeWell کی تبدیلی وہاں اگلی جانچ پر دکھے گی۔"
+  },
+  "home.guide.problems.link.label": {
+    "message": "شیئر لنک کھلنا بند ہو گیا"
+  },
+  "home.guide.problems.link.body": {
+    "message": "لنک تب تک چلتا ہے جب تک اسے ختم نہ کیا جائے۔ اسے شیئرنگ کنٹرولز میں دیکھیں، جہاں ہر شخص اور ہر چیز ایک فہرست میں ہے اور ہر ایک کے ساتھ منسوخ کریں بٹن ہے۔"
+  },
+  "home.guide.problems.offline.label": {
+    "message": "ایپ کہتی ہے کہ آف لائن ہے"
+  },
+  "home.guide.problems.offline.body": {
+    "message": "جیسے ہی کوئی اصل درخواست پھر سے ایپ تک پہنچتی ہے، پیغام خود ہٹ جاتا ہے اور صفحہ دوبارہ لوڈ ہوئے بغیر چلتا رہتا ہے۔"
+  },
+  "home.guide.problems.language.label": {
+    "message": "زبان یا اکائیاں غلط ہیں"
+  },
+  "home.guide.problems.language.body": {
+    "message": "زبان اور اکائیاں الگ الگ سیٹنگز ہیں۔ زبان کسی بھی صفحے کے اوپر کے مینو سے بدلیں، اور اکائیاں اپنی پروفائل میں۔"
+  },
+  "home.guide.problems.export.label": {
+    "message": "ایکسپورٹ ادھورا لگتا ہے"
+  },
+  "home.guide.problems.export.body": {
+    "message": "ہر ایکسپورٹ میں ایک ٹیبل 5,000 قطاروں پر رکتی ہے۔ لمبی تاریخ پوری نکالنے کے لیے چھوٹی مدت چنیں، یا کئی بار ایکسپورٹ کریں۔"
+  },
+  "home.guide.problems.contact.label": {
+    "message": "کچھ اور"
+  },
+  "home.guide.problems.contact.body": {
+    "message": "LifeWell سائٹ کے رابطے کے صفحے سے لکھیں۔ بتائیں کہ آپ نے کیا دبایا اور کیا توقع تھی، اور کوئی نجی بات نہ لکھیں۔"
+  },
+  "home.guide.plans.title": {
+    "message": "پلانز، مختصر میں"
+  },
+  "home.guide.plans.lede": {
+    "message": "ہر پلان میں ساتوں حصے اور لامحدود اندراجات ہیں۔ قیمتیں امریکی ڈالر میں ہیں، ماہانہ یا سالانہ، اور حدیں سرور لاگو کرتا ہے۔"
+  },
+  "home.guide.plans.free.label": {
+    "message": "Free پلان"
+  },
+  "home.guide.plans.free.body": {
+    "message": "مستقل، ٹرائل نہیں: 50 لوگ، تصاویر اور فائلوں کے لیے 5 GB، کبھی بھی ایکسپورٹ، اور ڈاکٹر یا رشتہ دار کے ساتھ صرف پڑھنے کے لیے شیئرنگ۔"
+  },
+  "home.guide.plans.pro.label": {
+    "message": "Pro پلان"
+  },
+  "home.guide.plans.pro.body": {
+    "message": "ایک شخص کے لیے ماہانہ $9.99 یا سالانہ $99.90: لامحدود لوگ، 50 GB، اور ہر ہفتے ای میل سے آپ کے ریکارڈ کی ایک کاپی۔"
+  },
+  "home.guide.plans.family.label": {
+    "message": "Family پلان"
+  },
+  "home.guide.plans.family.body": {
+    "message": "فی سیٹ ماہانہ $8.99 یا فی سیٹ سالانہ $89.90، تین سیٹوں سے، آپس میں بٹے 200 GB کے ساتھ۔ ہر سیٹ کا اپنا نجی ریکارڈ رہتا ہے۔"
+  },
+  "home.guide.plans.paying.label": {
+    "message": "ادائیگی"
+  },
+  "home.guide.plans.paying.body": {
+    "message": "ویب پر کارڈ کی ادائیگی ری سیلر Polar کے ذریعے ہوتی ہے؛ LifeWell کبھی کارڈ نمبر نہیں دیکھتا۔ جہاں Android ایپ سبسکرپشن پیش کرتی ہے، وہاں Google Play اسے سنبھالتا ہے۔"
+  },
+  "home.guide.plans.stop.label": {
+    "message": "اگر آپ ادائیگی بند کریں"
+  },
+  "home.guide.plans.stop.body": {
+    "message": "آپ کا ریکارڈ باقی رہتا ہے۔ آپ Free کی حدوں پر لوٹ آتے ہیں، ان سے آگے کچھ نیا نہیں جڑ سکتا، لیکن جو پہلے سے درج ہے وہ نہ ڈیلیٹ ہوتا ہے نہ چھپتا ہے۔"
+  },
+  "home.guide.languages.title": {
+    "message": "دس زبانیں"
+  },
+  "home.guide.languages.lede": {
+    "message": "ایپ، اس کی سائٹ اور یہ رہنما انگریزی، آسان چینی، ہندی، ہسپانوی، عربی، فرانسیسی، برازیلی پرتگالی، روسی، جاپانی اور اردو میں ہیں۔"
+  },
+  "home.guide.languages.choose.label": {
+    "message": "زبان چننا"
+  },
+  "home.guide.languages.choose.body": {
+    "message": "کسی بھی صفحے کے اوپر زبان کا مینو استعمال کریں۔ آپ کا انتخاب یاد رکھا جاتا ہے اور آپ کے اکاؤنٹ کے ساتھ چلتا ہے۔"
+  },
+  "home.guide.languages.direction.label": {
+    "message": "دائیں سے بائیں"
+  },
+  "home.guide.languages.direction.body": {
+    "message": "عربی اور اردو دائیں سے بائیں پڑھی جاتی ہیں، اور صرف تحریر نہیں، پورا لے آؤٹ ان کے ساتھ پلٹ جاتا ہے۔"
+  },
+  "home.guide.languages.units.label": {
+    "message": "اکائیاں"
+  },
+  "home.guide.languages.units.body": {
+    "message": "میٹرک یا امپیریل آپ کی پروفائل کا انتخاب ہے، زبان سے الگ، اس لیے انگریزی میں پڑھنا یہ طے نہیں کرتا کہ آپ کس اکائی میں وزن درج کریں۔"
+  },
+  "home.guide.limits.title": {
+    "message": "LifeWell کیا نہیں کرتا"
+  },
+  "home.guide.limits.lede": {
+    "message": "یہاں ایک بار کہہ دیا گیا ہے، تاکہ کسی رہنما کو اسے چھپانا نہ پڑے۔ ہر سطر اس رہنما سے جڑی ہے جو حد سمجھاتا ہے۔"
+  },
+  "home.guide.limits.iphone.label": {
+    "message": "کوئی iPhone ایپ نہیں"
+  },
+  "home.guide.limits.iphone.body": {
+    "message": "iOS جولائی 2026 میں ہٹا دیا گیا۔ iPhone پر Safari میں ویب ایپ ہی وہی ایپلیکیشن ہے۔"
+  },
+  "home.guide.limits.diagnosis.label": {
+    "message": "کوئی تشخیص نہیں"
+  },
+  "home.guide.limits.diagnosis.body": {
+    "message": "LifeWell وہی درج کرتا ہے جو آپ ڈالتے ہیں۔ یہ نہ کوئی تشخیص کرتا ہے، نہ طے کرتا ہے کہ ریڈنگ محفوظ ہے، نہ طبی مشورہ دیتا ہے۔"
+  },
+  "home.guide.limits.relatives.label": {
+    "message": "رشتہ داروں کی تلاش نہیں"
+  },
+  "home.guide.limits.relatives.body": {
+    "message": "فیملی ٹری میں وہی لوگ اور رشتے ہوتے ہیں جو آپ شامل کرتے ہیں۔ یہ عوامی ریکارڈ تلاش نہیں کرتا اور DNA استعمال نہیں کرتا۔"
+  },
+  "home.guide.limits.encryption.label": {
+    "message": "اینڈ ٹو اینڈ انکرپشن نہیں"
+  },
+  "home.guide.limits.encryption.body": {
+    "message": "ڈیٹابیس فراہم کنندہ آپ کا ریکارڈ منتقلی اور محفوظ حالت میں انکرپٹ کرتا ہے، اور ہر ریڈ آپ کی حیثیت سے ہوتی ہے۔ یہ اینڈ ٹو اینڈ انکرپٹڈ نہیں۔"
+  },
+  "home.guide.limits.booking.label": {
+    "message": "کوئی بکنگ نہیں"
+  },
+  "home.guide.limits.booking.body": {
+    "message": "اپائنٹمنٹ وہ سنبھالتی ہے جو آپ نے کہیں اور طے کیا، آپ کے سوالوں اور ساتھ لے جانے والی چیزوں کے ساتھ۔ LifeWell آپ کے لیے کچھ بک نہیں کرتا۔"
+  },
+  "home.guide.limits.cache.label": {
+    "message": "کوئی آف لائن ایپ نہیں"
+  },
+  "home.guide.limits.cache.body": {
+    "message": "صفحات ڈیوائس پر محفوظ نہیں ہوتے۔ جو صفحہ آپ نے نہیں کھولا اس کے لیے کنکشن چاہیے، اور پہلی بار شروع کرنے کے لیے بھی۔"
+  },
+  "home.guide.tasks.title": {
+    "message": "عام کام، اور ایپ میں وہ کہاں ہیں"
+  },
+  "home.guide.tasks.lede": {
+    "message": "نیچے کے راستے وہی ہیں جو رہنماؤں میں ہیں۔ ہر رہنما پوری اسکرین دکھاتا ہے، یہ بھی کہ کچھ غلط ہونے پر کیا ہوتا ہے۔"
+  },
+  "home.guide.tasks.feed.label": {
+    "message": "اپنی تاریخیں دوسرے کیلنڈر میں ڈالیں"
+  },
+  "home.guide.tasks.feed.body": {
+    "message": "سیٹنگز کھولیں، پھر دوسری ایپس، پھر کیلنڈر فیڈز، اور نئی فیڈ چنیں۔ پتہ کاپی کریں اور Google Calendar، Apple Calendar یا Outlook سے اسے سبسکرائب کریں۔"
+  },
+  "home.guide.tasks.medications.label": {
+    "message": "ڈاکٹر کو اپنی دوائیں دکھائیں"
+  },
+  "home.guide.tasks.medications.body": {
+    "message": "دواؤں والے صفحے سے ہی، یا لوگ میں شیئر لنکس والے صفحے سے لنک بنائیں۔ ڈاکٹر صرف پڑھنے والا صفحہ کھولتے ہیں، اور ملاقات ختم ہونے پر آپ لنک ختم کر دیتے ہیں۔"
+  },
+  "home.guide.tasks.revoke.label": {
+    "message": "اپنا شیئر کیا ہوا سب کچھ دیکھیں"
+  },
+  "home.guide.tasks.revoke.body": {
+    "message": "لوگ میں شیئرنگ کنٹرولز والا صفحہ ہر شخص اور ہر چیز کو ایک جگہ دکھاتا ہے، ہر ایک کے ساتھ منسوخ کریں بٹن کے ساتھ۔"
+  },
+  "home.guide.tasks.twoStep.label": {
+    "message": "دو مرحلوں والا سائن ان آن کریں"
+  },
+  "home.guide.tasks.twoStep.body": {
+    "message": "سیٹنگز کھولیں، پھر سیکیورٹی، پھر دو مرحلوں والا سائن ان، اور تصدیقی ایپ سے کوڈ اسکین کریں۔ ریکوری کوڈز فون کے علاوہ کہیں اور رکھیں۔"
+  },
+  "home.guide.tasks.assistant.label": {
+    "message": "Claude یا ChatGPT جوڑیں"
+  },
+  "home.guide.tasks.assistant.body": {
+    "message": "سیٹنگز کھولیں، پھر دوسری ایپس، پھر AI اسسٹنٹ جوڑیں۔ پتے کے ساتھ کاپی بٹن ہے، اور آپ چنتے ہیں کہ اسسٹنٹ آپ کے ریکارڈ کے کون سے حصے پڑھ سکتا ہے۔"
+  },
+  "home.guide.tasks.deleteArea.label": {
+    "message": "ایک حصہ ہٹائیں"
+  },
+  "home.guide.tasks.deleteArea.body": {
+    "message": "سیٹنگز کھولیں، پھر آپ کا ڈیٹا۔ اس اسکرین پر ایکسپورٹ جان بوجھ کر ڈیلیٹ کے اوپر ہے، تاکہ کچھ بھی جانے سے پہلے کاپی ایک ٹیپ دور رہے۔"
+  },
+  "home.guide.tasks.deleteAll.label": {
+    "message": "پورا اکاؤنٹ ڈیلیٹ کریں"
+  },
+  "home.guide.tasks.deleteAll.body": {
+    "message": "آپ کا ڈیٹا میں پہلے ایک کاپی لیں، پھر اکاؤنٹ ڈیلیٹ کریں چنیں اور تصدیق کے لیے DELETE ٹائپ کریں۔ مکمل ہونے پر آپ سائن آؤٹ ہو جاتے ہیں۔"
+  },
+  "home.guide.words.title": {
+    "message": "رہنماؤں میں استعمال ہونے والے الفاظ"
+  },
+  "home.guide.words.lede": {
+    "message": "ان میں سے کچھ کا مطلب یہاں باقی جگہوں سے زیادہ محدود ہے۔"
+  },
+  "home.guide.words.record.term": {
+    "message": "ریکارڈ"
+  },
+  "home.guide.words.record.body": {
+    "message": "LifeWell میں آپ نے جو کچھ لکھا، تمام حصوں میں۔ یہ آپ کا اپنا ریکارڈ ہے، کوئی طبی ریکارڈ نہیں۔"
+  },
+  "home.guide.words.entry.term": {
+    "message": "اندراج"
+  },
+  "home.guide.words.entry.body": {
+    "message": "لکھی گئی ایک چیز: ایک ریڈنگ، ایک نوٹ، ایک یاد، ایک موڈ۔"
+  },
+  "home.guide.words.area.term": {
+    "message": "حصہ"
+  },
+  "home.guide.words.area.body": {
+    "message": "زندگی کے ان سات حصوں میں سے ایک جنہیں LifeWell سنبھالتا ہے۔ چھ بند کیے جا سکتے ہیں۔"
+  },
+  "home.guide.words.connection.term": {
+    "message": "کنکشن"
+  },
+  "home.guide.words.connection.body": {
+    "message": "دو اکاؤنٹس کے درمیان دعوت سے بنا تعلق۔ جب تک آپ اس کے ذریعے کچھ شیئر نہ کریں، یہ کچھ نہیں لے جاتا۔"
+  },
+  "home.guide.words.shareLink.term": {
+    "message": "شیئر لنک"
+  },
+  "home.guide.words.shareLink.body": {
+    "message": "ٹریکر، آپ کی دواؤں یا ٹری کے لیے ایک لمبا پتہ جس کا اندازہ نہیں لگایا جا سکتا۔ جس کے پاس یہ ہو وہ اسے تب تک کھول سکتا ہے جب تک آپ اسے ختم نہ کریں۔"
+  },
+  "home.guide.words.speakIt.term": {
+    "message": "بول کر درج کریں"
+  },
+  "home.guide.words.speakIt.body": {
+    "message": "کوئی بات بلند آواز میں کہنا تاکہ LifeWell اس سے ریکارڈ تجویز کرے۔ جب تک آپ تجاویز پڑھ کر محفوظ کریں نہ دبائیں، کچھ محفوظ نہیں ہوتا۔"
+  },
+  "home.guide.words.seat.term": {
+    "message": "سیٹ"
+  },
+  "home.guide.words.seat.body": {
+    "message": "Family پلان میں ایک شخص کی جگہ، اس کے اپنے نجی ریکارڈ کے ساتھ جسے ادائیگی کرنے والا نہیں پڑھ سکتا۔"
+  },
+  "home.guide.words.scope.term": {
+    "message": "دائرہ"
+  },
+  "home.guide.words.scope.body": {
+    "message": "آپ کے ریکارڈ کا وہ حصہ جسے کوئی ایکسیس کی، اسسٹنٹ یا فیڈ پڑھ سکتی ہے۔ اسے بناتے وقت آپ چنتے ہیں، اور ہر ایک کو الگ سے روک سکتے ہیں۔"
+  },
+  "home.guide.developers.title": {
+    "message": "ڈویلپرز کے لیے"
+  },
+  "home.guide.developers.lede": {
+    "message": "LifeWell کا ایک کھلا پلیٹ فارم ہے۔ اس پر سب کچھ ایک سائن ان شخص کی طرح کام کرتا ہے، صرف وہیں تک پہنچتا ہے جس کی اس نے اجازت دی، اور اس کی حدیں پلانز کے صفحے پر لکھی ہیں۔"
+  },
+  "home.guide.developers.api.label": {
+    "message": "API"
+  },
+  "home.guide.developers.api.body": {
+    "message": "ایکسیس کی کے ساتھ HTTPS پر اپنا ریکارڈ پڑھیں اور لکھیں۔ رہنما ہر اینڈ پوائنٹ، جواب کی شکل اور روزانہ کی درخواستوں کی حدیں بتاتا ہے۔"
+  },
+  "home.guide.developers.auth.label": {
+    "message": "ایکسیس کیز"
+  },
+  "home.guide.developers.auth.body": {
+    "message": "کی کیسے بنتی ہے اور اس کا دائرہ کیسے طے ہوتا ہے، لکھنے کی اجازت میں ڈیلیٹ کیوں کبھی شامل نہیں ہوتا، اور کی کو دوبارہ دکھانے کا 10 منٹ والا اصول۔"
+  },
+  "home.guide.developers.webhooks.label": {
+    "message": "ویب ہکس"
+  },
+  "home.guide.developers.webhooks.body": {
+    "message": "ریکارڈ میں کچھ بدلنے پر آپ کے اپنے سرور کو دستخط شدہ پیغامات، دوبارہ کوششوں اور ڈیلیوری لاگ کے ساتھ۔"
+  },
+  "home.guide.developers.mcp.label": {
+    "message": "MCP سرور"
+  },
+  "home.guide.developers.mcp.body": {
+    "message": "LifeWell کے اپنے کنیکٹ صفحے پر Claude یا ChatGPT جوڑیں اور اپنے الفاظ میں اپنے ریکارڈ کے بارے میں پوچھیں۔"
+  },
+  "home.guide.developers.twoStep.label": {
+    "message": "دو مرحلوں والا سائن ان"
+  },
+  "home.guide.developers.twoStep.body": {
+    "message": "Google کے اوپر تصدیقی ایپ کا چھ ہندسوں والا کوڈ، ریکوری کوڈز، اور فون بدلنے پر کیا کریں۔"
+  },
+  "home.guide.reading.title": {
+    "message": "ان رہنماؤں میں راستہ تلاش کرنا"
+  },
+  "home.guide.reading.lede": {
+    "message": "جب سائیڈ بار کافی نہ ہو تو اندر جانے کے چار راستے، سب اکاؤنٹ کے بغیر مفت۔"
+  },
+  "home.guide.reading.search.label": {
+    "message": "تلاش"
+  },
+  "home.guide.reading.search.body": {
+    "message": "اوپر کا تلاش خانہ آپ کے براؤزر ہی میں رہنماؤں، بلاگ اور ان صفحات میں ڈھونڈتا ہے، اور آپ کا چنا ہوا صفحہ آپ کے الفاظ نمایاں کر کے کھولتا ہے۔"
+  },
+  "home.guide.reading.sitemap.label": {
+    "message": "ہر صفحہ ایک فہرست میں"
+  },
+  "home.guide.reading.sitemap.body": {
+    "message": "سائٹ میپ کا صفحہ ہر رہنما، موازنہ اور پوسٹ کو ایک جگہ دکھاتا ہے، جو تب کام آتا ہے جب آپ کو موٹے طور پر معلوم ہو کہ کیا چاہیے، مگر یہ نہیں کہ وہ کہاں ہے۔"
+  },
+  "home.guide.reading.blog.label": {
+    "message": "بلاگ اور اس کی فیڈ"
+  },
+  "home.guide.reading.blog.body": {
+    "message": "لمبی تحریریں، کہ LifeWell جیسے کام کرتا ہے ویسے کیوں کرتا ہے۔ RSS فیڈ ہر نئی پوسٹ کو آپ کے پہلے سے استعمال ہونے والے کسی بھی فیڈ ریڈر تک پہنچاتی ہے۔"
+  },
+  "home.guide.reading.llms.label": {
+    "message": "AI اسسٹنٹس کے لیے"
+  },
+  "home.guide.reading.llms.body": {
+    "message": "کچھ AI اسسٹنٹس سادہ ٹیکسٹ فائلیں llms.txt اور llms-full.txt پڑھتے ہیں، جن میں یہ رہنما ایک ایک سطر کے ساتھ درج ہیں۔ ان سے Google تلاش پر کوئی فرق نہیں پڑتا اور ایپ میں کچھ نہیں بدلتا۔"
+  },
+  "home.guide.keeping.title": {
+    "message": "یہ رہنما کیسے سنبھالے جاتے ہیں"
+  },
+  "home.guide.keeping.body": {
+    "message": "رہنما LifeWell ٹیم دس زبانوں میں لکھتی ہے اور CC BY 4.0 کے تحت شائع کرتی ہے۔ ہر صفحے پر اس کی آخری تبدیلی کی تاریخ ہے اور GitHub پر اس کے اپنے ماخذ کا لنک ہے، جہاں درستی تجویز کی جا سکتی ہے۔ جب رہنما اور ایپ الگ بات کہیں، تو ایپ درست ہے، اور درست کرنا رہنما کو ہے۔"
   }
 }

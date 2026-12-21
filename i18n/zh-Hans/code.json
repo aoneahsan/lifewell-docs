@@ -962,5 +962,542 @@
   },
   "site.keywords": {
     "message": "LifeWell, Ahsan Mahmood, aoneahsan, Zaions, 家谱, 人物, 回忆, 家人和朋友, 笔记, 日历, 身心健康, Android 应用"
+  },
+  "home.definition": {
+    "message": "LifeWell 把您生命中的人和时刻留在一个地方。这里是它的公开指南，涵盖网页应用和 Android 应用，无需账号即可阅读。"
+  },
+  "home.guide.first-hour.title": {
+    "message": "第一个小时，每一步都有对应的指南"
+  },
+  "home.guide.first-hour.lede": {
+    "message": "这是大多数人第一天的顺序。每一步都注明了讲解它的指南，您可以随时停下，之后再回来。"
+  },
+  "home.guide.first-hour.signIn.label": {
+    "message": "使用 Google 登录"
+  },
+  "home.guide.first-hour.signIn.body": {
+    "message": "在较新的浏览器中打开应用，或从 Google Play 安装。Google 是唯一的登录方式，所以无需设置密码，LifeWell 也没有密码需要保存。"
+  },
+  "home.guide.first-hour.setup.label": {
+    "message": "完成五步设置"
+  },
+  "home.guide.first-hour.setup.body": {
+    "message": "欢迎、关于您的几句话、想要的领域、可能允许的提醒，然后完成。大多数步骤可以跳过，每个回答之后都能修改。"
+  },
+  "home.guide.first-hour.person.label": {
+    "message": "添加一个人"
+  },
+  "home.guide.first-hour.person.body": {
+    "message": "一个名字，加上这个人与您的关系，就足够了。导入联系人只会带入名字，添加某人也绝不会联系对方。"
+  },
+  "home.guide.first-hour.memory.label": {
+    "message": "留下一段回忆"
+  },
+  "home.guide.first-hour.memory.body": {
+    "message": "写下发生的事，附上日期和在场的人。附加照片之前请先连接 Google Drive，因为文件会存入您自己的 Drive。"
+  },
+  "home.guide.first-hour.tour.label": {
+    "message": "愿意的话，看看导览"
+  },
+  "home.guide.first-hour.tour.body": {
+    "message": "重要页面都有简短的导览，可以开始、跳过或关闭。演示页面会用真实的界面走一遍同样的内容。"
+  },
+  "home.guide.first-hour.copy.label": {
+    "message": "留一份副本"
+  },
+  "home.guide.first-hour.copy.body": {
+    "message": "把一段日期范围导出为 JSON 或 CSV，或生成 PDF 摘要，从第一天起就知道您的记录可以随您带走。"
+  },
+  "home.guide.sections.title": {
+    "message": "指南的组织方式"
+  },
+  "home.guide.sections.lede": {
+    "message": "侧边栏按同样的分组排列。每组都从大多数人最先需要的指南开始。"
+  },
+  "home.guide.sections.start.label": {
+    "message": "入门"
+  },
+  "home.guide.sections.start.body": {
+    "message": "在网页和 Android 上登录、首次使用和导览。读一遍之后就不再需要。"
+  },
+  "home.guide.sections.domains.label": {
+    "message": "七个领域"
+  },
+  "home.guide.sections.domains.body": {
+    "message": "LifeWell 承载的生活中每个部分都有一篇指南，说明每个界面做什么、不做什么。"
+  },
+  "home.guide.sections.features.label": {
+    "message": "功能"
+  },
+  "home.guide.sections.features.body": {
+    "message": "跨领域的工具：日历和预约、提醒、搜索、地图、购物清单和推荐。"
+  },
+  "home.guide.sections.concepts.label": {
+    "message": "概念"
+  },
+  "home.guide.sections.concepts.body": {
+    "message": "LifeWell 的构成：数据模型、隐私与安全、离线行为、外观、语言和单位。"
+  },
+  "home.guide.sections.data.label": {
+    "message": "您的数据"
+  },
+  "home.guide.sections.data.body": {
+    "message": "每类记录存放在哪里、如何导出，以及删除一个领域或整个账号会移除什么。"
+  },
+  "home.guide.sections.plans.label": {
+    "message": "方案和平台"
+  },
+  "home.guide.sections.plans.body": {
+    "message": "免费方案、Pro 和 Family 的每项限额，以及网页、Android 上能用什么，哪里没有应用。"
+  },
+  "home.guide.sections.developers.label": {
+    "message": "开发者"
+  },
+  "home.guide.sections.developers.body": {
+    "message": "API、访问密钥、Webhook、日历订阅，以及面向 Claude 和 ChatGPT 的 MCP 服务器，各有其限额。"
+  },
+  "home.guide.sections.compare.label": {
+    "message": "对比"
+  },
+  "home.guide.sections.compare.body": {
+    "message": "注明日期的页面，说明 LifeWell 与人们已在使用的应用相比如何，附有来源，也写明另一款应用更适合您的情况。"
+  },
+  "home.guide.areas.title": {
+    "message": "七个领域概览"
+  },
+  "home.guide.areas.lede": {
+    "message": "其中六个在设置中有开关。分享没有，因为您给别人看过的内容，必须始终让您自己看得到。"
+  },
+  "home.guide.areas.people.label": {
+    "message": "人"
+  },
+  "home.guide.areas.people.body": {
+    "message": "先是您自己，然后是重要的人，每人都有一个页面，记下他们告诉您的事和喜好。家谱和工作关系树由您输入的关系构成，都不会替您寻找亲属。"
+  },
+  "home.guide.areas.memories.label": {
+    "message": "回忆"
+  },
+  "home.guide.areas.memories.body": {
+    "message": "带日期的条目，包含您的文字、相关的人和地点。照片和视频存在您的 Google Drive 中，所用权限只能访问 LifeWell 创建的文件。"
+  },
+  "home.guide.areas.everyday.label": {
+    "message": "日常"
+  },
+  "home.guide.areas.everyday.body": {
+    "message": "一个日历汇集记录中已有的日期，预约会保存您想问的问题，笔记放在一层文件夹中，还有提醒和购物清单。"
+  },
+  "home.guide.areas.sharing.label": {
+    "message": "分享"
+  },
+  "home.guide.areas.sharing.body": {
+    "message": "两个账号之间的连接，在您选择条目之前什么都不携带。链接可以携带一个记录项、您的用药或一棵树，每项分享都有自己的“撤销”。"
+  },
+  "home.guide.areas.health.label": {
+    "message": "健康"
+  },
+  "home.guide.areas.health.body": {
+    "message": "您输入的读数、在收件箱提醒的药品、饮水和饮食。您设定的参考范围可以放在读数旁边，但应用从不判断结果是否安全。"
+  },
+  "home.guide.areas.mind.label": {
+    "message": "心绪"
+  },
+  "home.guide.areas.mind.body": {
+    "message": "用五个朴素的词记录心情，还有日记、感恩、呼吸练习和睡眠。没有记录的日子保持空白，不会让您失去什么。"
+  },
+  "home.guide.areas.stages.label": {
+    "message": "人生阶段"
+  },
+  "home.guide.areas.stages.body": {
+    "message": "周期日期和在周期不规律时可能不准的估算，按周记录的孕期，以及宝宝的喂养、睡眠、换尿布和对照世卫组织参考曲线的生长。"
+  },
+  "home.guide.platforms.title": {
+    "message": "网页应用和 Android 应用"
+  },
+  "home.guide.platforms.lede": {
+    "message": "它们是同一个应用，同一个账号，同一份记录。有几处不同，是因为手机能做浏览器标签页做不到的事。"
+  },
+  "home.guide.platforms.web.label": {
+    "message": "在网页上"
+  },
+  "home.guide.platforms.web.body": {
+    "message": "较新版本的 Chrome、Edge、Firefox 和 Safari。过旧的浏览器会在启动界面直接说明，而不是显示出错的页面。"
+  },
+  "home.guide.platforms.android.label": {
+    "message": "在 Android 上"
+  },
+  "home.guide.platforms.android.body": {
+    "message": "Android 9 或更高版本，从 Google Play 安装。低于此版本的设备无法安装，Play 会直接隐藏页面而不说明原因。"
+  },
+  "home.guide.platforms.reminders.label": {
+    "message": "应用关闭时的提醒"
+  },
+  "home.guide.platforms.reminders.body": {
+    "message": "即使应用已关闭、手机离线，Android 也能送达您设定的提醒。关闭的浏览器标签页做不到，所以在网页上，用药提醒会在收件箱中等候。"
+  },
+  "home.guide.platforms.permissions.label": {
+    "message": "Android 上的权限"
+  },
+  "home.guide.platforms.permissions.body": {
+    "message": "每项权限都在您第一次使用需要它的功能时才请求，绝不在启动时请求。拒绝麦克风，仍可打字；拒绝相机，仍可选择现有照片。"
+  },
+  "home.guide.record.title": {
+    "message": "您的记录存放在哪里"
+  },
+  "home.guide.record.lede": {
+    "message": "记录的不同部分存放在三个地方。下面的指南逐一说明，也写明 LifeWell 不做哪些声明。"
+  },
+  "home.guide.record.where.label": {
+    "message": "数据库、您的 Drive 和设备"
+  },
+  "home.guide.record.where.body": {
+    "message": "条目存放在数据库中，由其服务商在传输和存储时加密，并以您的身份读取。照片存在您自己的 Drive 中。应用锁和少量快速记录留在设备上。以上都不是端到端加密。"
+  },
+  "home.guide.record.privacy.label": {
+    "message": "隐私与安全"
+  },
+  "home.guide.record.privacy.body": {
+    "message": "只能通过 Google 登录、可选的两步登录、设备锁及其局限，并列出所有会处理任何信息的服务。"
+  },
+  "home.guide.record.offline.label": {
+    "message": "离线"
+  },
+  "home.guide.record.offline.body": {
+    "message": "连接中断时，全屏提示会让页面保持原样。开启离线记录后，部分读数、周期日和症状会在设备上等候，连接恢复时发送；其他一切都需要服务。"
+  },
+  "home.guide.record.export.label": {
+    "message": "导出"
+  },
+  "home.guide.record.export.body": {
+    "message": "所选日期范围的 JSON 或 CSV，或一份 PDF 摘要。每次导出每张表最多 5,000 行，表达到上限时文件中会注明。"
+  },
+  "home.guide.record.delete.label": {
+    "message": "删除"
+  },
+  "home.guide.record.delete.body": {
+    "message": "删除一个领域并保留其余部分，或删除整个在线账号。加密的手动备份可能在轮换前保留较早的副本。"
+  },
+  "home.guide.problems.title": {
+    "message": "如果出了问题"
+  },
+  "home.guide.problems.lede": {
+    "message": "联系页面最常收到的问题，以及回答每个问题的指南。"
+  },
+  "home.guide.problems.photo.label": {
+    "message": "照片无法附加"
+  },
+  "home.guide.problems.photo.body": {
+    "message": "附加照片前需要先连接 Google Drive。如果在 Google 账号中移除了连接，请在回忆页面重新连接。"
+  },
+  "home.guide.problems.feed.label": {
+    "message": "日历应用里少了一个日期"
+  },
+  "home.guide.problems.feed.body": {
+    "message": "何时检查订阅由您的日历应用决定，Google 日历可能需要几个小时。LifeWell 中的更改会在它下一次检查时出现。"
+  },
+  "home.guide.problems.link.label": {
+    "message": "分享链接打不开了"
+  },
+  "home.guide.problems.link.body": {
+    "message": "链接在结束之前一直有效。请到分享控制中查找，那里所有的人和条目都在一个列表中，每项旁边都有“撤销”。"
+  },
+  "home.guide.problems.offline.label": {
+    "message": "应用提示离线"
+  },
+  "home.guide.problems.offline.body": {
+    "message": "一旦真实请求再次到达应用，提示会自动消失，页面继续运行，无需重新加载。"
+  },
+  "home.guide.problems.language.label": {
+    "message": "语言或单位不对"
+  },
+  "home.guide.problems.language.body": {
+    "message": "语言和单位是分开的设置。在任一页面顶部的菜单中更改语言，在个人资料中更改单位。"
+  },
+  "home.guide.problems.export.label": {
+    "message": "导出的内容看起来不全"
+  },
+  "home.guide.problems.export.body": {
+    "message": "每次导出每张表到 5,000 行为止。导出较短的日期范围，或分几次导出，就能完整带走较长的历史。"
+  },
+  "home.guide.problems.contact.label": {
+    "message": "其他问题"
+  },
+  "home.guide.problems.contact.body": {
+    "message": "请通过 LifeWell 网站的联系页面告诉我们。说明您按了什么、期待什么，不要写任何私人信息。"
+  },
+  "home.guide.plans.title": {
+    "message": "方案简介"
+  },
+  "home.guide.plans.lede": {
+    "message": "每个方案都包含全部七个领域和不限数量的条目。价格以美元计，按月或按年，限额由服务器执行。"
+  },
+  "home.guide.plans.free.label": {
+    "message": "免费方案"
+  },
+  "home.guide.plans.free.body": {
+    "message": "永久免费，不是试用：50 人、5 GB 照片和文件空间、随时导出，并可与医生或亲人只读分享。"
+  },
+  "home.guide.plans.pro.label": {
+    "message": "Pro 方案"
+  },
+  "home.guide.plans.pro.body": {
+    "message": "一个人每月 9.99 美元或每年 99.90 美元：人数不限、50 GB，每周通过电子邮件收到一份记录副本。"
+  },
+  "home.guide.plans.family.label": {
+    "message": "Family 方案"
+  },
+  "home.guide.plans.family.body": {
+    "message": "每个席位每月 8.99 美元或每年 89.90 美元，三个席位起，共享 200 GB。每个席位都保留自己的私人记录。"
+  },
+  "home.guide.plans.paying.label": {
+    "message": "付款"
+  },
+  "home.guide.plans.paying.body": {
+    "message": "在网页上，银行卡付款通过 Polar 作为经销商完成；LifeWell 从不会看到卡号。在 Android 应用提供订阅的地方，由 Google Play 处理。"
+  },
+  "home.guide.plans.stop.label": {
+    "message": "如果停止付款"
+  },
+  "home.guide.plans.stop.body": {
+    "message": "您的记录会保留。您回到免费方案的限额，超出部分无法新增，但已有的记录不会被删除或隐藏。"
+  },
+  "home.guide.languages.title": {
+    "message": "十种语言"
+  },
+  "home.guide.languages.lede": {
+    "message": "应用、它的网站和这些指南提供英语、简体中文、印地语、西班牙语、阿拉伯语、法语、巴西葡萄牙语、俄语、日语和乌尔都语。"
+  },
+  "home.guide.languages.choose.label": {
+    "message": "选择语言"
+  },
+  "home.guide.languages.choose.body": {
+    "message": "使用任一页面顶部的“语言”菜单。您的选择会被记住，并跟随您的账号。"
+  },
+  "home.guide.languages.direction.label": {
+    "message": "从右到左"
+  },
+  "home.guide.languages.direction.body": {
+    "message": "阿拉伯语和乌尔都语从右向左阅读，整个布局也随之翻转，而不只是文字。"
+  },
+  "home.guide.languages.units.label": {
+    "message": "单位"
+  },
+  "home.guide.languages.units.body": {
+    "message": "公制还是英制是个人资料中的选择，与语言分开，所以用英语阅读并不会决定您用什么单位记录体重。"
+  },
+  "home.guide.limits.title": {
+    "message": "LifeWell 不做的事"
+  },
+  "home.guide.limits.lede": {
+    "message": "在这里一次说清，免得任何指南把它藏起来。每一条都链接到解释该限制的指南。"
+  },
+  "home.guide.limits.iphone.label": {
+    "message": "没有 iPhone 应用"
+  },
+  "home.guide.limits.iphone.body": {
+    "message": "iOS 已于 2026 年 7 月移除。在 iPhone 上，Safari 中的网页应用就是同一个应用。"
+  },
+  "home.guide.limits.diagnosis.label": {
+    "message": "不做诊断"
+  },
+  "home.guide.limits.diagnosis.body": {
+    "message": "LifeWell 记录您输入的内容。它不做任何诊断，不判断读数是否安全，也不提供医疗建议。"
+  },
+  "home.guide.limits.relatives.label": {
+    "message": "不搜索亲属"
+  },
+  "home.guide.limits.relatives.body": {
+    "message": "家谱只包含您添加的人和关系。它不搜索公共记录，也不使用 DNA。"
+  },
+  "home.guide.limits.encryption.label": {
+    "message": "没有端到端加密"
+  },
+  "home.guide.limits.encryption.body": {
+    "message": "您的记录由数据库服务商在传输和存储时加密，每次读取都以您的身份进行。它不是端到端加密的。"
+  },
+  "home.guide.limits.booking.label": {
+    "message": "不代为预约"
+  },
+  "home.guide.limits.booking.body": {
+    "message": "预约记录的是您在别处安排好的事，连同您的问题和要带的东西。LifeWell 不会替您预订任何东西。"
+  },
+  "home.guide.limits.cache.label": {
+    "message": "没有离线应用"
+  },
+  "home.guide.limits.cache.body": {
+    "message": "页面不会保存在设备上。没打开过的页面需要联网，首次启动也一样。"
+  },
+  "home.guide.tasks.title": {
+    "message": "常见任务，以及它们在应用中的位置"
+  },
+  "home.guide.tasks.lede": {
+    "message": "下面的路径与指南中使用的一致。每篇指南都会完整讲解该界面，包括出错时会发生什么。"
+  },
+  "home.guide.tasks.feed.label": {
+    "message": "把日期放进另一个日历"
+  },
+  "home.guide.tasks.feed.body": {
+    "message": "打开“设置”，再打开“其他应用”和“日历订阅”，选择“新建订阅”。复制地址，在 Google 日历、Apple 日历或 Outlook 中订阅。"
+  },
+  "home.guide.tasks.medications.label": {
+    "message": "给医生看您的用药"
+  },
+  "home.guide.tasks.medications.body": {
+    "message": "在用药页面本身，或在“人”中的分享链接页面创建链接。医生打开的是只读页面，就诊结束后由您结束链接。"
+  },
+  "home.guide.tasks.revoke.label": {
+    "message": "查看您分享过的一切"
+  },
+  "home.guide.tasks.revoke.body": {
+    "message": "“人”中的分享控制页面把所有的人和条目集中在一处，每项旁边都有“撤销”。"
+  },
+  "home.guide.tasks.twoStep.label": {
+    "message": "开启两步登录"
+  },
+  "home.guide.tasks.twoStep.body": {
+    "message": "打开“设置”，再打开“安全”和“两步登录”，用身份验证器应用扫描二维码。请把恢复码存放在手机以外的地方。"
+  },
+  "home.guide.tasks.assistant.label": {
+    "message": "连接 Claude 或 ChatGPT"
+  },
+  "home.guide.tasks.assistant.body": {
+    "message": "打开“设置”，再打开“其他应用”和“连接 AI 助手”。地址旁有复制按钮，由您选择助手可以读取记录的哪些部分。"
+  },
+  "home.guide.tasks.deleteArea.label": {
+    "message": "删除一个领域"
+  },
+  "home.guide.tasks.deleteArea.body": {
+    "message": "打开“设置”，再打开“您的数据”。在这个页面上，导出特意放在删除上方，让您在删除前一键就能留一份副本。"
+  },
+  "home.guide.tasks.deleteAll.label": {
+    "message": "删除整个账号"
+  },
+  "home.guide.tasks.deleteAll.body": {
+    "message": "在“您的数据”中先留一份副本，再选择“删除账号”并输入 DELETE 确认。完成后您会退出登录。"
+  },
+  "home.guide.words.title": {
+    "message": "指南中使用的词语"
+  },
+  "home.guide.words.lede": {
+    "message": "其中有几个词，在这里的意思比在别处更窄。"
+  },
+  "home.guide.words.record.term": {
+    "message": "记录"
+  },
+  "home.guide.words.record.body": {
+    "message": "您在 LifeWell 中写下的一切，跨越所有领域。这是您自己的记录，不是临床病历。"
+  },
+  "home.guide.words.entry.term": {
+    "message": "条目"
+  },
+  "home.guide.words.entry.body": {
+    "message": "写下的一件事：一个读数、一条笔记、一段回忆、一种心情。"
+  },
+  "home.guide.words.area.term": {
+    "message": "领域"
+  },
+  "home.guide.words.area.body": {
+    "message": "LifeWell 所承载的生活七个部分之一。其中六个可以关闭。"
+  },
+  "home.guide.words.connection.term": {
+    "message": "连接"
+  },
+  "home.guide.words.connection.body": {
+    "message": "通过邀请建立的两个账号之间的联系。在您通过它分享条目之前，它什么都不携带。"
+  },
+  "home.guide.words.shareLink.term": {
+    "message": "分享链接"
+  },
+  "home.guide.words.shareLink.body": {
+    "message": "一个很长、无法猜到的地址，指向一个记录项、您的用药或一棵树。持有它的人都能打开，直到您结束它。"
+  },
+  "home.guide.words.speakIt.term": {
+    "message": "说出来"
+  },
+  "home.guide.words.speakIt.body": {
+    "message": "把一件事大声说出来，让 LifeWell 据此提出记录建议。在您读过建议并按下“保存”之前，什么都不会保存。"
+  },
+  "home.guide.words.seat.term": {
+    "message": "席位"
+  },
+  "home.guide.words.seat.body": {
+    "message": "Family 方案中一个人的位置，拥有自己的私人记录，付款人无法读取。"
+  },
+  "home.guide.words.scope.term": {
+    "message": "权限范围"
+  },
+  "home.guide.words.scope.body": {
+    "message": "访问密钥、助手或订阅可以读取的那部分记录。创建时由您选择，每一个都可以单独停止。"
+  },
+  "home.guide.developers.title": {
+    "message": "开发者"
+  },
+  "home.guide.developers.lede": {
+    "message": "LifeWell 有一个开放平台。其中的一切都以一位已登录用户的身份行事，只能访问此人允许的内容，限额写在方案页面上。"
+  },
+  "home.guide.developers.api.label": {
+    "message": "API 接口"
+  },
+  "home.guide.developers.api.body": {
+    "message": "用访问密钥通过 HTTPS 读写您自己的记录。指南列出每个端点、响应格式和每日请求限额。"
+  },
+  "home.guide.developers.auth.label": {
+    "message": "访问密钥"
+  },
+  "home.guide.developers.auth.body": {
+    "message": "密钥如何创建和限定范围，为什么写入从不意味着删除，以及再次显示密钥的 10 分钟规则。"
+  },
+  "home.guide.developers.webhooks.label": {
+    "message": "Webhook 推送"
+  },
+  "home.guide.developers.webhooks.body": {
+    "message": "当记录发生变化时，向您自己的服务器发送带签名的消息，带有重试和投递日志。"
+  },
+  "home.guide.developers.mcp.label": {
+    "message": "MCP 服务器"
+  },
+  "home.guide.developers.mcp.body": {
+    "message": "在 LifeWell 自己的连接页面连接 Claude 或 ChatGPT，然后用您自己的话询问您的记录。"
+  },
+  "home.guide.developers.twoStep.label": {
+    "message": "两步登录"
+  },
+  "home.guide.developers.twoStep.body": {
+    "message": "在 Google 之外再加一个身份验证器应用生成的六位数代码、恢复码，以及换手机时该怎么做。"
+  },
+  "home.guide.reading.title": {
+    "message": "在这些指南中找到方向"
+  },
+  "home.guide.reading.lede": {
+    "message": "侧边栏不够用时的四条路径，都无需账户即可使用。"
+  },
+  "home.guide.reading.search.label": {
+    "message": "搜索"
+  },
+  "home.guide.reading.search.body": {
+    "message": "顶部的搜索框会在您的浏览器中查找指南、博客和这些页面，并在打开您选中的页面时高亮您输入的词。"
+  },
+  "home.guide.reading.sitemap.label": {
+    "message": "所有页面一览"
+  },
+  "home.guide.reading.sitemap.body": {
+    "message": "网站地图页面把每篇指南、对比和文章列在一处，适合您大致知道要找什么、却不知道它在哪里的时候。"
+  },
+  "home.guide.reading.blog.label": {
+    "message": "博客及其订阅源"
+  },
+  "home.guide.reading.blog.body": {
+    "message": "较长的文章，讲述 LifeWell 为什么这样运作。RSS 订阅源会把每篇新文章送到您已在用的任何阅读器。"
+  },
+  "home.guide.reading.llms.label": {
+    "message": "给 AI 助手"
+  },
+  "home.guide.reading.llms.body": {
+    "message": "部分 AI 助手会读取纯文本文件 llms.txt 和 llms-full.txt，其中列出这些指南并各附一行说明。它们对 Google 搜索没有影响，也不会改变应用中的任何内容。"
+  },
+  "home.guide.keeping.title": {
+    "message": "这些指南如何维护"
+  },
+  "home.guide.keeping.body": {
+    "message": "这些指南由 LifeWell 团队以十种语言撰写，采用 CC BY 4.0 许可发布。每个页面都注明最后修改日期，并链接到它在 GitHub 上的源文件，您可以在那里提出更正。指南与应用不一致时，以应用为准，需要修改的是指南。"
   }
 }

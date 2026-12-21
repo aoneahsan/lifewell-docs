@@ -8,10 +8,12 @@ import Heading from '@theme/Heading';
 import {translate} from '@docusaurus/Translate';
 
 import {OTHER_PLATFORMS, PRIMARY_PLATFORM} from '@site/src/data/platforms';
+import {HOME_DEFINITION} from '@site/src/data/home-guide';
+import HomeGuide from '@site/src/components/HomeGuide';
 import styles from './index.module.css';
 
-/** The day these words last changed (AMENDMENT 342, `docs-home.html`). Bump it with any edit below. */
-const LAST_UPDATED = '2026-12-19';
+/** The day these words last changed (AMENDMENT 342 and 344, `docs-home.html`). Bump it with any edit below. */
+const LAST_UPDATED = '2026-12-22';
 const PORTFOLIO_PROJECT_URL = 'https://aoneahsan.com/projects/com.aoneahsan.lifewell';
 
 /* 🔴 Every `message` here is the dummy's word, verbatim (`lifewell-click-dummy/docs-home.html`). */
@@ -54,6 +56,8 @@ function HomepageHeader(): ReactNode {
           {translate({id: 'site.name', message: 'LifeWell Documentation'})}
         </Heading>
         <p className="hero__subtitle">{translate({id: 'home.tagline', message: 'Keep the people and moments of your life in one place — and everything around them.'})}</p>
+        {/* AMENDMENT 344: the definition, word for word as the app and the facts file say it, right under the title. */}
+        <p className={styles.definition}>{translate({id: HOME_DEFINITION.id, message: HOME_DEFINITION.message})}</p>
         <div className={styles.buttons}>
           <Link className="button button--primary button--lg" to="/intro">
             {translate({id: 'home.get_started', message: 'Get started →'})}
@@ -148,6 +152,8 @@ export default function Home(): ReactNode {
             ))}
           </dl>
         </section>
+
+        <HomeGuide />
 
         <p className={styles.updated}>
           {translate({id: 'home.updated', message: 'Last updated'})} <time dateTime={LAST_UPDATED}>{updated}</time>
