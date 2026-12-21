@@ -15,7 +15,7 @@
 - [FamilySearchからLifeWellへ移る](https://lifewell-docs.aoneahsan.com/ja/compare/familysearch): FamilySearchからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。
 - [AncestryからLifeWellへ移る](https://lifewell-docs.aoneahsan.com/ja/compare/ancestry): AncestryからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。
 - [MyHeritageからLifeWellへ移る](https://lifewell-docs.aoneahsan.com/ja/compare/myheritage): MyHeritageからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。
-- [FindmypastからLifeWellへ移る](https://lifewell-docs.aoneahsan.com/ja/compare/findmypast): FindmypastからLifeWellへ移る方法、両者の違いと費用。2026-11-26確認。
+- [FindmypastからLifeWellへ移る](https://lifewell-docs.aoneahsan.com/ja/compare/findmypast): FindmypastからLifeWellへ移る方法、両者の違いと費用。2026-12-22確認。
 - [Gramps WebからLifeWellへ移る](https://lifewell-docs.aoneahsan.com/ja/compare/gramps-web): Gramps WebからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。
 - [Day OneからLifeWellへ移る](https://lifewell-docs.aoneahsan.com/ja/compare/day-one): Day OneからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。
 - [StoryworthからLifeWellへ移る](https://lifewell-docs.aoneahsan.com/ja/compare/storyworth): StoryworthからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。
@@ -39,7 +39,7 @@
 - [CareClinicからLifeWellへ移る](https://lifewell-docs.aoneahsan.com/ja/compare/careclinic): CareClinicからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。
 - [BearableからLifeWellへ移る](https://lifewell-docs.aoneahsan.com/ja/compare/bearable): BearableからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。
 - [Apple HealthからLifeWellへ移る](https://lifewell-docs.aoneahsan.com/ja/compare/apple-health): Apple HealthからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。
-- [MyChartからLifeWellへ移る](https://lifewell-docs.aoneahsan.com/ja/compare/mychart): MyChartからLifeWellへ移る方法、両者の違いと費用。2026-11-26確認。
+- [MyChartからLifeWellへ移る](https://lifewell-docs.aoneahsan.com/ja/compare/mychart): MyChartからLifeWellへ移る方法、両者の違いと費用。2026-12-22確認。
 - [Withings+からLifeWellへ移る](https://lifewell-docs.aoneahsan.com/ja/compare/withings-plus): Withings+からLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。
 - [Evergreen LifeからLifeWellへ移る](https://lifewell-docs.aoneahsan.com/ja/compare/evergreen-life): Evergreen LifeからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。
 - [ElfieからLifeWellへ移る](https://lifewell-docs.aoneahsan.com/ja/compare/elfie): ElfieからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。

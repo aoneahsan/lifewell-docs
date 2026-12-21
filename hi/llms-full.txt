@@ -15,7 +15,7 @@
 - [FamilySearch से LifeWell पर आना](https://lifewell-docs.aoneahsan.com/hi/compare/familysearch): FamilySearch से LifeWell पर कैसे आएँ, दोनों में क्या अंतर है और उनकी कीमत क्या है। जाँच की तारीख: 2026-12-20।
 - [Ancestry से LifeWell पर आना](https://lifewell-docs.aoneahsan.com/hi/compare/ancestry): Ancestry से LifeWell पर कैसे आएँ, दोनों में क्या अंतर है और उनकी कीमत क्या है। जाँच की तारीख: 2026-12-20।
 - [MyHeritage से LifeWell पर आना](https://lifewell-docs.aoneahsan.com/hi/compare/myheritage): MyHeritage से LifeWell पर कैसे आएँ, दोनों में क्या अंतर है और उनकी कीमत क्या है। जाँच की तारीख: 2026-12-20।
-- [Findmypast से LifeWell पर आना](https://lifewell-docs.aoneahsan.com/hi/compare/findmypast): Findmypast से LifeWell पर कैसे आएँ, दोनों में क्या अंतर है और उनकी कीमत क्या है। जाँच की तारीख: 2026-11-26।
+- [Findmypast से LifeWell पर आना](https://lifewell-docs.aoneahsan.com/hi/compare/findmypast): Findmypast से LifeWell पर कैसे आएँ, दोनों में क्या अंतर है और उनकी कीमत क्या है। जाँच की तारीख: 2026-12-22।
 - [Gramps Web से LifeWell पर आना](https://lifewell-docs.aoneahsan.com/hi/compare/gramps-web): Gramps Web से LifeWell पर कैसे आएँ, दोनों में क्या अंतर है और उनकी कीमत क्या है। जाँच की तारीख: 2026-12-20।
 - [Day One से LifeWell पर आना](https://lifewell-docs.aoneahsan.com/hi/compare/day-one): Day One से LifeWell पर कैसे आएँ, दोनों में क्या अंतर है और उनकी कीमत क्या है। जाँच की तारीख: 2026-12-20।
 - [Storyworth से LifeWell पर आना](https://lifewell-docs.aoneahsan.com/hi/compare/storyworth): Storyworth से LifeWell पर कैसे आएँ, दोनों में क्या अंतर है और उनकी कीमत क्या है। जाँच की तारीख: 2026-12-20।
@@ -39,7 +39,7 @@
 - [CareClinic से LifeWell पर आना](https://lifewell-docs.aoneahsan.com/hi/compare/careclinic): CareClinic से LifeWell पर कैसे आएँ, दोनों में क्या अंतर है और उनकी कीमत क्या है। जाँच की तारीख: 2026-12-20।
 - [Bearable से LifeWell पर आना](https://lifewell-docs.aoneahsan.com/hi/compare/bearable): Bearable से LifeWell पर कैसे आएँ, दोनों में क्या अंतर है और उनकी कीमत क्या है। जाँच की तारीख: 2026-12-20।
 - [Apple Health से LifeWell पर आना](https://lifewell-docs.aoneahsan.com/hi/compare/apple-health): Apple Health से LifeWell पर कैसे आएँ, दोनों में क्या अंतर है और उनकी कीमत क्या है। जाँच की तारीख: 2026-12-20।
-- [MyChart से LifeWell पर आना](https://lifewell-docs.aoneahsan.com/hi/compare/mychart): MyChart से LifeWell पर कैसे आएँ, दोनों में क्या अंतर है और उनकी कीमत क्या है। जाँच की तारीख: 2026-11-26।
+- [MyChart से LifeWell पर आना](https://lifewell-docs.aoneahsan.com/hi/compare/mychart): MyChart से LifeWell पर कैसे आएँ, दोनों में क्या अंतर है और उनकी कीमत क्या है। जाँच की तारीख: 2026-12-22।
 - [Withings+ से LifeWell पर आना](https://lifewell-docs.aoneahsan.com/hi/compare/withings-plus): Withings+ से LifeWell पर कैसे आएँ, दोनों में क्या अंतर है और उनकी कीमत क्या है। जाँच की तारीख: 2026-12-20।
 - [Evergreen Life से LifeWell पर आना](https://lifewell-docs.aoneahsan.com/hi/compare/evergreen-life): Evergreen Life से LifeWell पर कैसे आएँ, दोनों में क्या अंतर है और उनकी कीमत क्या है। जाँच की तारीख: 2026-12-20।
 - [Elfie से LifeWell पर आना](https://lifewell-docs.aoneahsan.com/hi/compare/elfie): Elfie से LifeWell पर कैसे आएँ, दोनों में क्या अंतर है और उनकी कीमत क्या है। जाँच की तारीख: 2026-12-20।

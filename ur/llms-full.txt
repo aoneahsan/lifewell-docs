@@ -15,7 +15,7 @@
 - [FamilySearch سے LifeWell پر آنا](https://lifewell-docs.aoneahsan.com/ur/compare/familysearch): FamilySearch سے LifeWell پر خاندانی شجرہ کیسے لائیں، دونوں میں کیا فرق ہے اور قیمت کیا ہے۔ 2026-12-20 کو جانچا گیا۔
 - [Ancestry سے LifeWell کی طرف](https://lifewell-docs.aoneahsan.com/ur/compare/ancestry): Ancestry سے LifeWell پر آنے کا طریقہ، دونوں میں فرق اور قیمتیں۔ 2026-12-20 کو جانچ کی گئی۔
 - [MyHeritage سے LifeWell پر آنا](https://lifewell-docs.aoneahsan.com/ur/compare/myheritage): MyHeritage سے LifeWell پر خاندانی شجرہ کیسے لائیں، دونوں میں کیا فرق ہے اور قیمت کیا ہے۔ 2026-12-20 کو جانچا گیا۔
-- [Findmypast سے LifeWell پر آنا](https://lifewell-docs.aoneahsan.com/ur/compare/findmypast): Findmypast سے LifeWell پر شجرہ کیسے لائیں، دونوں میں کیا فرق ہے اور قیمت کیا ہے۔ 2026-11-26 کو جانچا گیا۔
+- [Findmypast سے LifeWell پر آنا](https://lifewell-docs.aoneahsan.com/ur/compare/findmypast): Findmypast سے LifeWell پر شجرہ کیسے لائیں، دونوں میں کیا فرق ہے اور قیمت کیا ہے۔ 2026-12-22 کو جانچا گیا۔
 - [Gramps Web سے LifeWell پر آنا](https://lifewell-docs.aoneahsan.com/ur/compare/gramps-web): Gramps Web سے LifeWell پر ریکارڈ کیسے لائیں، دونوں میں کیا فرق ہے اور قیمت کیا ہے۔ 2026-12-20 کو جانچا گیا۔
 - [Day One سے LifeWell کی طرف](https://lifewell-docs.aoneahsan.com/ur/compare/day-one): Day One سے LifeWell پر آنے کا طریقہ، فرق اور قیمتیں۔ 2026-12-20 کو جانچ کی گئی۔
 - [Storyworth سے LifeWell پر آنا](https://lifewell-docs.aoneahsan.com/ur/compare/storyworth): Storyworth سے LifeWell پر خاندانی کہانیاں کیسے لائیں، دونوں میں کیا فرق ہے اور قیمت کیا ہے۔ 2026-12-20 کو جانچا گیا۔
@@ -39,7 +39,7 @@
 - [CareClinic سے LifeWell کی طرف](https://lifewell-docs.aoneahsan.com/ur/compare/careclinic): CareClinic سے LifeWell پر آنے کا طریقہ، فرق اور قیمت۔ 2026-12-20 کو جانچ کی گئی۔
 - [Bearable سے LifeWell پر آنا](https://lifewell-docs.aoneahsan.com/ur/compare/bearable): Bearable سے LifeWell پر ریکارڈ کیسے لائیں، دونوں میں کیا فرق ہے اور قیمت کیا ہے۔ 2026-12-20 کو جانچا گیا۔
 - [Apple Health سے LifeWell کی طرف](https://lifewell-docs.aoneahsan.com/ur/compare/apple-health): Apple Health سے LifeWell پر آنے کا طریقہ، دونوں میں فرق اور قیمتیں۔ 2026-12-20 کو جانچ کی گئی۔
-- [MyChart سے LifeWell پر آنا](https://lifewell-docs.aoneahsan.com/ur/compare/mychart): MyChart سے LifeWell پر ریکارڈ کیسے لائیں، دونوں میں کیا فرق ہے اور قیمت کیا ہے۔ 2026-11-26 کو جانچا گیا۔
+- [MyChart سے LifeWell پر آنا](https://lifewell-docs.aoneahsan.com/ur/compare/mychart): MyChart سے LifeWell پر ریکارڈ کیسے لائیں، دونوں میں کیا فرق ہے اور قیمت کیا ہے۔ 2026-12-22 کو جانچا گیا۔
 - [Withings+ سے LifeWell کی طرف](https://lifewell-docs.aoneahsan.com/ur/compare/withings-plus): Withings+ سے LifeWell پر آنے کا طریقہ، فرق اور قیمتیں۔ 2026-12-20 کو جانچ کی گئی۔
 - [Evergreen Life سے LifeWell کی طرف](https://lifewell-docs.aoneahsan.com/ur/compare/evergreen-life): Evergreen Life سے LifeWell پر آنے کا طریقہ، فرق اور قیمت۔ 2026-12-20 کو جانچ کی گئی۔
 - [Elfie سے LifeWell پر آنا](https://lifewell-docs.aoneahsan.com/ur/compare/elfie): Elfie سے LifeWell پر ریڈنگز کیسے لائیں، دونوں میں کیا فرق ہے اور قیمت کیا ہے۔ 2026-12-20 کو جانچا گیا۔

@@ -15,7 +15,7 @@
 - [الانتقال من FamilySearch إلى LifeWell](https://lifewell-docs.aoneahsan.com/ar/compare/familysearch): تدوين عائلتك القريبة من FamilySearch في LifeWell، والفروق والتكلفة. روجعت في 2026-12-20.
 - [الانتقال من Ancestry إلى LifeWell](https://lifewell-docs.aoneahsan.com/ar/compare/ancestry): كيف تنقل ما يخص عائلتك من Ancestry إلى LifeWell، وأوجه الاختلاف والتكلفة. روجعت في 2026-12-20.
 - [الانتقال من MyHeritage إلى LifeWell](https://lifewell-docs.aoneahsan.com/ar/compare/myheritage): نقل الأشخاص المقربين من MyHeritage إلى LifeWell، والفروق والخطط السنوية. روجعت في 2026-12-20.
-- [الانتقال من Findmypast إلى LifeWell](https://lifewell-docs.aoneahsan.com/ar/compare/findmypast): نقل العائلة التي تعرفها من Findmypast إلى LifeWell، والفروق والاشتراكات. روجعت في 2026-11-26.
+- [الانتقال من Findmypast إلى LifeWell](https://lifewell-docs.aoneahsan.com/ar/compare/findmypast): نقل العائلة التي تعرفها من Findmypast إلى LifeWell، والفروق والاشتراكات. روجعت في 2026-12-22.
 - [الانتقال من Gramps Web إلى LifeWell](https://lifewell-docs.aoneahsan.com/ar/compare/gramps-web): نقل جزء من شجرتك من Gramps Web إلى LifeWell، والفروق والتكلفة. روجعت في 2026-12-20.
 - [الانتقال من Day One إلى LifeWell](https://lifewell-docs.aoneahsan.com/ar/compare/day-one): نقل ذكرياتك من Day One إلى LifeWell، والفروق والأسعار. روجعت في 2026-12-20.
 - [الانتقال من Storyworth إلى LifeWell](https://lifewell-docs.aoneahsan.com/ar/compare/storyworth): حفظ قصص Storyworth في LifeWell، والفروق والتكلفة. روجعت في 2026-12-20.
@@ -39,7 +39,7 @@
 - [الانتقال من CareClinic إلى LifeWell](https://lifewell-docs.aoneahsan.com/ar/compare/careclinic): كيف تنتقل من CareClinic إلى LifeWell، وأين يختلفان، وما تكلفة كل منهما. تم التحقق في 2026-12-20.
 - [الانتقال من Bearable إلى LifeWell](https://lifewell-docs.aoneahsan.com/ar/compare/bearable): نقل تاريخك من Bearable إلى LifeWell، والفروق والأسعار. روجعت في 2026-12-20.
 - [الانتقال من Apple Health إلى LifeWell](https://lifewell-docs.aoneahsan.com/ar/compare/apple-health): كيفية نقل ما تحتاجه من Apple Health إلى LifeWell، وأوجه الاختلاف والتكلفة. روجعت في 2026-12-20.
-- [الانتقال من MyChart إلى LifeWell](https://lifewell-docs.aoneahsan.com/ar/compare/mychart): كيف تنتقل من MyChart إلى LifeWell، وأين يختلفان، وما تكلفة كل منهما. تم التحقق في 2026-11-26.
+- [الانتقال من MyChart إلى LifeWell](https://lifewell-docs.aoneahsan.com/ar/compare/mychart): كيف تنتقل من MyChart إلى LifeWell، وأين يختلفان، وما تكلفة كل منهما. تم التحقق في 2026-12-22.
 - [الانتقال من Withings+ إلى LifeWell](https://lifewell-docs.aoneahsan.com/ar/compare/withings-plus): حفظ قراءاتك يدوياً في LifeWell بعد Withings+، والفروق والتكلفة. روجعت في 2026-12-20.
 - [الانتقال من Evergreen Life إلى LifeWell](https://lifewell-docs.aoneahsan.com/ar/compare/evergreen-life): استخدام LifeWell بجانب سجل Evergreen Life، والفروق والتكلفة. روجعت في 2026-12-20.
 - [الانتقال من Elfie إلى LifeWell](https://lifewell-docs.aoneahsan.com/ar/compare/elfie): نقل قراءاتك من Elfie إلى LifeWell، والفروق والتكلفة. روجعت في 2026-12-20.

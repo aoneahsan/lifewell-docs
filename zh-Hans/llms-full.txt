@@ -15,7 +15,7 @@
 - [从 FamilySearch 转到 LifeWell](https://lifewell-docs.aoneahsan.com/zh-Hans/compare/familysearch): 了解如何从 FamilySearch 转到 LifeWell、两者的区别和费用。核查日期：2026-12-20。
 - [从 Ancestry 转到 LifeWell](https://lifewell-docs.aoneahsan.com/zh-Hans/compare/ancestry): 了解如何从 Ancestry 转到 LifeWell、两者的区别和费用。核查日期：2026-12-20。
 - [从 MyHeritage 转到 LifeWell](https://lifewell-docs.aoneahsan.com/zh-Hans/compare/myheritage): 了解如何从 MyHeritage 转到 LifeWell、两者的区别和费用。核查日期：2026-12-20。
-- [从 Findmypast 转到 LifeWell](https://lifewell-docs.aoneahsan.com/zh-Hans/compare/findmypast): 了解如何从 Findmypast 转到 LifeWell、两者的区别和费用。核查日期：2026-11-26。
+- [从 Findmypast 转到 LifeWell](https://lifewell-docs.aoneahsan.com/zh-Hans/compare/findmypast): 了解如何从 Findmypast 转到 LifeWell、两者的区别和费用。核查日期：2026-12-22。
 - [从 Gramps Web 转到 LifeWell](https://lifewell-docs.aoneahsan.com/zh-Hans/compare/gramps-web): 了解如何从 Gramps Web 转到 LifeWell、两者的区别和费用。核查日期：2026-12-20。
 - [从 Day One 转到 LifeWell](https://lifewell-docs.aoneahsan.com/zh-Hans/compare/day-one): 了解如何从 Day One 转到 LifeWell、两者的区别和费用。核查日期：2026-12-20。
 - [从 Storyworth 转到 LifeWell](https://lifewell-docs.aoneahsan.com/zh-Hans/compare/storyworth): 了解如何从 Storyworth 转到 LifeWell、两者的区别和费用。核查日期：2026-12-20。
@@ -39,7 +39,7 @@
 - [从 CareClinic 转到 LifeWell](https://lifewell-docs.aoneahsan.com/zh-Hans/compare/careclinic): 了解如何从 CareClinic 转到 LifeWell、两者的区别和费用。核查日期：2026-12-20。
 - [从 Bearable 转到 LifeWell](https://lifewell-docs.aoneahsan.com/zh-Hans/compare/bearable): 了解如何从 Bearable 转到 LifeWell、两者的区别和费用。核查日期：2026-12-20。
 - [从 Apple Health 转到 LifeWell](https://lifewell-docs.aoneahsan.com/zh-Hans/compare/apple-health): 了解如何从 Apple Health 转到 LifeWell、两者的区别和费用。核查日期：2026-12-20。
-- [从 MyChart 转到 LifeWell](https://lifewell-docs.aoneahsan.com/zh-Hans/compare/mychart): 了解如何从 MyChart 转到 LifeWell、两者的区别和费用。核查日期：2026-11-26。
+- [从 MyChart 转到 LifeWell](https://lifewell-docs.aoneahsan.com/zh-Hans/compare/mychart): 了解如何从 MyChart 转到 LifeWell、两者的区别和费用。核查日期：2026-12-22。
 - [从 Withings+ 转到 LifeWell](https://lifewell-docs.aoneahsan.com/zh-Hans/compare/withings-plus): 了解如何从 Withings+ 转到 LifeWell、两者的区别和费用。核查日期：2026-12-20。
 - [从 Evergreen Life 转到 LifeWell](https://lifewell-docs.aoneahsan.com/zh-Hans/compare/evergreen-life): 了解如何从 Evergreen Life 转到 LifeWell、两者的区别和费用。核查日期：2026-12-20。
 - [从 Elfie 转到 LifeWell](https://lifewell-docs.aoneahsan.com/zh-Hans/compare/elfie): 了解如何从 Elfie 转到 LifeWell、两者的区别和费用。核查日期：2026-12-20。

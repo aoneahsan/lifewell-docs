@@ -1298,7 +1298,7 @@ Findmypast is a genealogy subscription centred on Britain and Ireland: censuses,
 
 LifeWell searches no archive. It records the family you have now, on a free plan, and its tree shows only the people you put in.
 
-Last checked 2026-11-26. Both products on one page: LifeWell and Findmypast .
+Last checked 2026-12-22. Both products on one page: LifeWell and Findmypast .
 
 ## Starting from a Findmypast tree
 
@@ -1328,7 +1328,7 @@ What LifeWell costs, free plan first, is on the plans page .
 
 Findmypast's own pages: Findmypast website .
 Edit this page
-Last updated on Nov 26, 2026
+Last updated on Dec 22, 2026
 
 ---
 
@@ -1550,7 +1550,7 @@ MyChart is the patient portal your hospital or clinic offers if it runs Epic. Re
 
 LifeWell is a record you keep yourself, across every clinic, with the people and memories of your life beside it.
 
-Last checked 2026-11-26. See both on LifeWell and MyChart .
+Last checked 2026-12-22. See both on LifeWell and MyChart .
 
 ## Keeping your own copy beside MyChart
 
@@ -1566,13 +1566,13 @@ Last checked 2026-11-26. See both on LifeWell and MyChart .
 
 ## MyChart and LifeWell
 
-Feature LifeWell MyChart Share a page with someone who has no account Yes Partly ( their page ) Appointments with a reminder Yes Partly ( their page ) Medications, conditions and results kept Yes Yes ( their page ) One plan for a household Yes Partly ( their page )
+Feature LifeWell MyChart Share a page with someone who has no account Yes Partly ( their page ) Appointments with a reminder Yes Partly ( their page ) Medications, conditions and results kept Yes Yes ( their page ) Android app Yes Partly ( their page ) One plan for a household Yes Partly ( their page )
 
-MyChart's page showed no price, and did not state a record per person, a family tree, memories, speaking an entry, notes, downloading your data, an Android app or a free plan.
+MyChart's page showed no price, and did not state a record per person, a family tree, memories, speaking an entry, notes, downloading your data or a free plan.
 
 MyChart's own site: MyChart website .
 Edit this page
-Last updated on Nov 26, 2026
+Last updated on Dec 22, 2026
 
 ---
 
