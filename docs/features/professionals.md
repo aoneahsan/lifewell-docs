@@ -1,6 +1,6 @@
 ---
 title: "The professionals directory"
-description: "A directory of practitioners who listed themselves. A register check confirms only the number and name shown."
+description: "A directory of practitioners who listed themselves. A register check confirms only the number and name shown. There are no ratings and nobody is recommended."
 keywords: [lifewell professionals, practitioner directory, professional register, consultation]
 topics: [features, people]
 sidebar_position: 5

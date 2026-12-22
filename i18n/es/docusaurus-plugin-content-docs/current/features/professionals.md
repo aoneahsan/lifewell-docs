@@ -1,6 +1,6 @@
 ---
 title: "El directorio de profesionales"
-description: "Un directorio de profesionales que se inscribieron ellos mismos. Una búsqueda en el registro solo confirma el nombre y número indicados."
+description: "Un directorio de profesionales que se inscribieron ellos mismos. Una búsqueda en el registro solo confirma el nombre y número indicados. No hay valoraciones ni recomendaciones."
 keywords: [profesionales de lifewell, directorio profesional, registro profesional, consulta]
 topics: [features, people]
 sidebar_position: 5

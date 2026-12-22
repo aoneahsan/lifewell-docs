@@ -1,6 +1,6 @@
 ---
 title: "O diretório de profissionais"
-description: "Um diretório de profissionais que se cadastraram por conta própria. A consulta ao cadastro confirma somente o número e o nome mostrados."
+description: "Um diretório de profissionais que se cadastraram por conta própria. A consulta ao cadastro confirma somente o número e o nome mostrados. Não há avaliações nem recomendações."
 keywords: [profissionais LifeWell, diretório de profissionais, registro profissional, consulta]
 topics: [features, people]
 sidebar_position: 5

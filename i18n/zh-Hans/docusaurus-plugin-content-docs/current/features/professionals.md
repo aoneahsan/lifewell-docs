@@ -1,6 +1,6 @@
 ---
 title: "专业人士名录"
-description: "一个由专业人士自行登记的名录。名册核查只确认显示的姓名和号码。"
+description: "一个由专业人士自行登记的名录。名册核查只确认显示的姓名和号码。这里没有评分，也不推荐任何人。"
 keywords: [lifewell 专业人员, 从业者名录, 专业资格登记, 咨询]
 topics: [features, people]
 sidebar_position: 5

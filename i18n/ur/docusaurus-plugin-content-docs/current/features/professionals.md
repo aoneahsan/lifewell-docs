@@ -1,6 +1,6 @@
 ---
 title: "ماہرین کی ڈائریکٹری"
-description: "ان ماہرین کی ڈائریکٹری جنہوں نے خود کو درج کیا۔ رجسٹر کی جانچ صرف دکھائے گئے نام اور نمبر کی تصدیق کرتی ہے۔"
+description: "ان ماہرین کی ڈائریکٹری جنہوں نے خود کو درج کیا۔ رجسٹر کی جانچ صرف دکھائے گئے نام اور نمبر کی تصدیق کرتی ہے۔ یہاں کوئی ریٹنگ نہیں اور ہم کسی شخص کی سفارش نہیں کرتے۔"
 keywords: [lifewell professionals, practitioner directory, professional register, consultation]
 topics: [features, people]
 sidebar_position: 5

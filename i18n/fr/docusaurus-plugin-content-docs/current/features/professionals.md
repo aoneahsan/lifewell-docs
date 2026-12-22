@@ -1,6 +1,6 @@
 ---
 title: "L’annuaire des professionnels"
-description: "Un annuaire de praticiens qui se sont inscrits eux-mêmes. La consultation d’un registre confirme uniquement le numéro et le nom affichés."
+description: "Un annuaire de praticiens qui se sont inscrits eux-mêmes. La consultation d’un registre confirme uniquement le numéro et le nom affichés. Il n’y a ni notes attribuées par les utilisateurs ni recommandations."
 keywords: [professionnels LifeWell, annuaire de praticiens, registre professionnel, consultation]
 topics: [features, people]
 sidebar_position: 5

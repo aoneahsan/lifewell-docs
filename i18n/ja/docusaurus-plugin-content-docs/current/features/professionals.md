@@ -1,6 +1,6 @@
 ---
 title: "専門家名簿"
-description: "自分で掲載した専門家の名簿です。登録簿の確認で分かるのは、表示された名前と番号だけです。"
+description: "自分で掲載した専門家の名簿です。登録簿の確認で分かるのは、表示された名前と番号だけです。評価はなく、誰も推薦しません。"
 keywords: [lifewell professionals, practitioner directory, professional register, consultation, 専門職]
 topics: [features, people]
 sidebar_position: 5
