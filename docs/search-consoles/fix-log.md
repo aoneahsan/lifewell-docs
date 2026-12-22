@@ -86,3 +86,10 @@ curl -s "$H/sitemap.xml" | grep -c '<loc>[^<]*[^/]</loc>'   # 0 unslashed page U
 - Google sitemap: sc-domain:lifewell-docs.aoneahsan.com, 204
 - Bing API: not sent, no key (IndexNow covers Bing)
 - Yandex API: not sent, no token (IndexNow covers Yandex)
+
+### 2026-12-22 · seo-submit · docs
+
+- IndexNow: 1340 addresses, 200
+- Google sitemap: sc-domain:aoneahsan.com, 204
+- Bing API: not sent, no key (IndexNow covers Bing)
+- Yandex API: not sent, no token (IndexNow covers Yandex)
