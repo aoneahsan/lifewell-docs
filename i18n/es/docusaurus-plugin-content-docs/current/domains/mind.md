@@ -1,9 +1,10 @@
 ---
-title: Mente
-description: Diario, respiración guiada, sonidos para dormir, estado de ánimo, gratitud y pausas durante el trabajo, sin convertir nada en una puntuación.
+title: "Mente: diario, respiración y sonidos para dormir"
+description: "Un diario, respiración guiada y sonidos para dormir, ánimo, gratitud y bienestar en el escritorio, guardados donde puedes releerlos. Nada en esta área recibe una puntuación."
 keywords: [mente lifewell, diario de estado de ánimo, diario de gratitud, ejercicios de respiración]
 topics: [domains, mind]
 sidebar_position: 7
+sidebar_label: "Mente"
 ---
 
 # Mente \{#mind}

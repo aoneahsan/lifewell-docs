@@ -1,7 +1,7 @@
 ---
 sidebar_position: 13
 title: Переход с Monica на LifeWell
-description: "Как перейти с Monica на LifeWell, чем они отличаются и сколько стоят. Проверено 20 декабря 2026 г."
+description: "Как перейти с Monica на LifeWell, чем они отличаются и сколько стоят. Проверено 20 декабря 2026 г. Monica это личная CRM на своём сервере; LifeWell добавляет воспоминания и здоровье."
 topics: [comparison]
 last_update:
   date: 2026-12-20

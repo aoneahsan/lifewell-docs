@@ -1,6 +1,6 @@
 ---
 title: Endereços permanentes
-description: Os 99 endereços públicos originais do LifeWell continuam acessíveis; 19 redirecionamentos permanentes preservam os endereços movidos.
+description: "Os noventa e nove endereços públicos originais do LifeWell continuam funcionando depois da reconstrução, e dezenove redirecionamentos permanentes mantêm vivos os links que mudaram."
 keywords: [urls LifeWell, links permanentes, redirecionamentos, mapa do site, endereços fixos]
 topics: [reference, seo]
 sidebar_position: 2

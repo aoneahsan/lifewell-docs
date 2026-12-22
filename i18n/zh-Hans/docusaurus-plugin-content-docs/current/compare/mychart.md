@@ -1,7 +1,7 @@
 ---
 sidebar_position: 29
 title: 从 MyChart 转到 LifeWell
-description: "了解如何从 MyChart 转到 LifeWell、两者的区别和费用。核查日期：2026-12-22。"
+description: "了解如何从 MyChart 转到 LifeWell、两者的区别和费用。核查日期：2026-12-22。MyChart 显示一家使用 Epic 的诊所的病历；LifeWell 保存您自己的。"
 topics: [comparison]
 last_update:
   date: 2026-12-22

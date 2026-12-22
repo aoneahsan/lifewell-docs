@@ -1,6 +1,6 @@
 ---
 title: Calendrier et rendez-vous
-description: Un calendrier pour la semaine ordinaire comme pour la semaine médicale, avec une liste de questions sur chaque rendez-vous.
+description: "Gardez événements datés et rendez-vous dans un seul calendrier, avec sur chaque rendez-vous une liste des questions à poser et des résultats à récupérer."
 keywords: [calendrier LifeWell, suivi des rendez-vous, questions pour un rendez-vous médical]
 topics: [features, everyday]
 sidebar_position: 1

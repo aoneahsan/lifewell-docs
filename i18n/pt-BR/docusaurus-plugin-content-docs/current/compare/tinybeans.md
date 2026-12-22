@@ -1,7 +1,7 @@
 ---
 sidebar_position: 12
 title: Migrar do Tinybeans para o LifeWell
-description: "Como migrar do Tinybeans para o LifeWell, as diferenças entre eles e quanto custam. Verificado em 2026-12-20."
+description: "Como migrar do Tinybeans para o LifeWell, as diferenças entre eles e quanto custam. Verificado em 2026-12-20. O Tinybeans é um diário de fotos de uma criança; o LifeWell guarda a família toda."
 topics: [comparison]
 last_update:
   date: 2026-12-20

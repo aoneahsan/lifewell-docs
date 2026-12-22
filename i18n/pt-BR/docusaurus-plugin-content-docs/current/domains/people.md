@@ -1,9 +1,10 @@
 ---
-title: Pessoas
-description: O ponto de partida do LifeWell — você, quem importa e o que sabe sobre essas pessoas. Árvores de família e trabalho, conexões, lugares, mensagens, comunidade, profissionais e doação de sangue.
+title: "Pessoas: família, amigos e trabalho"
+description: "Onde o LifeWell começa: você, as pessoas que importam e o que você sabe sobre elas. Árvores da família e do trabalho, conexões, lugares, mensagens, comunidade e diretórios."
 keywords: [árvore genealógica LifeWell, árvore de trabalho, conexões, contatos, foto de identidade, comunidade, conversas, profissionais, doadores de sangue]
 topics: [domains, people]
 sidebar_position: 2
+sidebar_label: "Pessoas"
 ---
 
 # Pessoas

@@ -1,6 +1,6 @@
 ---
 title: Conecte o LifeWell a outros aplicativos
-description: Quatro caminhos para acessar seus dados fora do LifeWell — calendário, API com token, assistente de IA por MCP e webhooks.
+description: "Quatro formas de algo de fora alcançar seu registro no LifeWell: feeds de calendário, tokens de acesso, um assistente de IA via MCP e webhooks, cada uma aberta por você."
 keywords: [conectar LifeWell a outros aplicativos, API LifeWell, MCP LifeWell, webhooks LifeWell, calendário LifeWell]
 topics: [developers, api]
 sidebar_position: 1

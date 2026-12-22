@@ -1,7 +1,7 @@
 {
   "card": "It's the one to run when your Linux disk is filling with caches and you want the list before anything goes.",
   "title": "linux-cleanup and named paths",
-  "intro": "linux-cleanup begins by naming the paths it could touch. The dry-run gives you a chance to read the list first.",
+  "intro": "linux-cleanup clears Linux disk and cache space by first naming the paths it could touch. The dry-run lets you read the list before anything is removed.",
   "sections": [
     {
       "heading": "What is linux-cleanup for?",

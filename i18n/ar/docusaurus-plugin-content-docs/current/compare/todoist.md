@@ -1,7 +1,7 @@
 ---
 sidebar_position: 20
 title: "الانتقال من Todoist إلى LifeWell"
-description: "استخدام Todoist للمهام وLifeWell للأشخاص ومواعيدهم، والفروق والأسعار. روجعت في 2026-12-20."
+description: "استخدام Todoist للمهام وLifeWell للأشخاص ومواعيدهم، والفروق والأسعار. روجعت في 2026-12-20. Todoist قائمة مهام لليوم، وليس في LifeWell أي قائمة مهام."
 topics: [comparison]
 last_update:
   date: 2026-12-20

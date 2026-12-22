@@ -1,7 +1,7 @@
 ---
 sidebar_position: 11
 title: Pasar de Journey a LifeWell
-description: "Cómo pasar de Journey a LifeWell, sus diferencias y precios. Comprobado el 20 de diciembre de 2026."
+description: "Cómo pasar de Journey a LifeWell, sus diferencias y precios. Comprobado el 20 de diciembre de 2026. Journey es un diario cifrado; LifeWell guarda también personas y planes."
 topics: [comparison]
 last_update:
   date: 2026-12-20

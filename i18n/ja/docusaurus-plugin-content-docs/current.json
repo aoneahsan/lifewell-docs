@@ -16,7 +16,7 @@
     "description": "The generated-index page title for category 'Get started' in sidebar 'docsSidebar'"
   },
   "sidebar.docsSidebar.category.Get started.link.generated-index.description": {
-    "message": "アプリを開いてログインし、最初の5つの画面で何を求められるかを確認します。",
+    "message": "LifeWell を開き、Google でログインし、最初の五つの画面が何を尋ねるかを理解しましょう。ウェブでも Android でも、短いツアーとページの紹介付きです。",
     "description": "The generated-index page description for category 'Get started' in sidebar 'docsSidebar'"
   },
   "sidebar.docsSidebar.category.The seven areas": {
@@ -28,11 +28,11 @@
     "description": "The label for category 'Features' in sidebar 'docsSidebar'"
   },
   "sidebar.docsSidebar.category.Features.link.generated-index.title": {
-    "message": "機能",
+    "message": "すべての領域にまたがる機能",
     "description": "The generated-index page title for category 'Features' in sidebar 'docsSidebar'"
   },
   "sidebar.docsSidebar.category.Features.link.generated-index.description": {
-    "message": "複数の領域にまたがって使えるもの。",
+    "message": "複数の領域にまたがる LifeWell の機能。カレンダー、リマインダー、検索、チャット、名簿、紹介、買い物リスト、地図、ツール。",
     "description": "The generated-index page description for category 'Features' in sidebar 'docsSidebar'"
   },
   "sidebar.docsSidebar.category.White-label & licensing": {
@@ -44,11 +44,11 @@
     "description": "The label for category 'Your data' in sidebar 'docsSidebar'"
   },
   "sidebar.docsSidebar.category.Your data.link.generated-index.title": {
-    "message": "あなたの記録",
+    "message": "あなたのデータ：エクスポート、削除、保存場所",
     "description": "The generated-index page title for category 'Your data' in sidebar 'docsSidebar'"
   },
   "sidebar.docsSidebar.category.Your data.link.generated-index.description": {
-    "message": "記録を取り出す、削除する、保存先を知る。",
+    "message": "LifeWell のあなたのデータ。JSON、CSV、PDF でのコピーのエクスポート、アカウントや領域の削除、記録の各部分が保存されている場所。",
     "description": "The generated-index page description for category 'Your data' in sidebar 'docsSidebar'"
   },
   "sidebar.docsSidebar.category.How it works": {
@@ -56,11 +56,11 @@
     "description": "The label for category 'How it works' in sidebar 'docsSidebar'"
   },
   "sidebar.docsSidebar.category.How it works.link.generated-index.title": {
-    "message": "仕組み",
+    "message": "LifeWell の内側のしくみ",
     "description": "The generated-index page title for category 'How it works' in sidebar 'docsSidebar'"
   },
   "sidebar.docsSidebar.category.How it works.link.generated-index.description": {
-    "message": "構成、データモデル、プライバシー、オフライン時の動作、表示設定。",
+    "message": "LifeWell の内側のしくみ。アーキテクチャ、データモデル、プライバシーとセキュリティ、オフライン時の動き、外観パネル、言語と単位。",
     "description": "The generated-index page description for category 'How it works' in sidebar 'docsSidebar'"
   },
   "sidebar.docsSidebar.category.Platforms": {
@@ -68,11 +68,11 @@
     "description": "The label for category 'Platforms' in sidebar 'docsSidebar'"
   },
   "sidebar.docsSidebar.category.Platforms.link.generated-index.title": {
-    "message": "対応環境",
+    "message": "プラットフォーム：ウェブ、Android ほか",
     "description": "The generated-index page title for category 'Platforms' in sidebar 'docsSidebar'"
   },
   "sidebar.docsSidebar.category.Platforms.link.generated-index.description": {
-    "message": "ウェブ、Android、完成済みで未公開のブラウザー拡張機能、提供を終了したiOSアプリ。",
+    "message": "LifeWell が動く場所。最新ブラウザーのウェブアプリ、Google Play の Android、できあがっていて未公開の拡張機能、そして iOS アプリを終了した理由。",
     "description": "The generated-index page description for category 'Platforms' in sidebar 'docsSidebar'"
   },
   "sidebar.docsSidebar.category.Reference": {
@@ -80,11 +80,11 @@
     "description": "The label for category 'Reference' in sidebar 'docsSidebar'"
   },
   "sidebar.docsSidebar.category.Reference.link.generated-index.title": {
-    "message": "リファレンス",
+    "message": "リファレンス：エクスポート、アドレス、サービス",
     "description": "The generated-index page title for category 'Reference' in sidebar 'docsSidebar'"
   },
   "sidebar.docsSidebar.category.Reference.link.generated-index.description": {
-    "message": "エクスポートファイルの形式、確定済みのアドレス、利用する外部サービス。",
+    "message": "LifeWell のリファレンス。エクスポートファイルの形式、固定された 99 件の公開アドレスとそのリダイレクト、アプリがやり取りする外部サービス。",
     "description": "The generated-index page description for category 'Reference' in sidebar 'docsSidebar'"
   },
   "sidebar.docsSidebar.category.Developers": {

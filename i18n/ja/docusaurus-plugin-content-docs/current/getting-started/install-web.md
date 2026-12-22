@@ -1,6 +1,6 @@
 ---
 title: ウェブでLifeWellを使う
-description: 現在のブラウザーでLifeWellを開き、Googleでログインして記録を始めます。ダウンロードやアカウント登録フォームは必要ありません。
+description: "最新のブラウザーで LifeWell を開き、Google でログインすれば記録を始められます。ダウンロードもパスワードの入力欄もなく、先に設定することもありません。"
 keywords: [lifewell web app, sign in with google, install lifewell, ウェブアプリ]
 topics: [getting-started, web]
 sidebar_position: 1

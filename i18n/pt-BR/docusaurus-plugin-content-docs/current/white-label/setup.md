@@ -1,6 +1,6 @@
 ---
 title: Preparar uma versão licenciada
-description: As etapas do pagamento até uma versão ativa do LifeWell sob seu nome — e-mail da licença, domínio, identidade visual e publicação.
+description: "As etapas do pagamento até uma cópia do LifeWell no ar com o seu nome: a transferência pela Wise, o e-mail da licença e o certificado, seu domínio e sua marca, e a publicação."
 keywords: [configurar marca própria lifewell, publicar versão licenciada, domínio personalizado]
 topics: [white-label]
 sidebar_position: 3

@@ -1,7 +1,7 @@
 ---
 sidebar_position: 13
 title: 从 Monica 转到 LifeWell
-description: "了解如何从 Monica 转到 LifeWell、两者的区别和费用。核查日期：2026-12-20。"
+description: "了解如何从 Monica 转到 LifeWell、两者的区别和费用。核查日期：2026-12-20。Monica 是自托管的个人 CRM；LifeWell 还加入回忆和健康。"
 topics: [comparison]
 last_update:
   date: 2026-12-20

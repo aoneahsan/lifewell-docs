@@ -1,7 +1,7 @@
 ---
 sidebar_position: 28
 title: 从 Apple Health 转到 LifeWell
-description: "了解如何从 Apple Health 转到 LifeWell、两者的区别和费用。核查日期：2026-12-20。"
+description: "了解如何从 Apple Health 转到 LifeWell、两者的区别和费用。核查日期：2026-12-20。Apple 健康读取 Apple Watch；LifeWell 运行在网页和 Android 上。"
 topics: [comparison]
 last_update:
   date: 2026-12-20

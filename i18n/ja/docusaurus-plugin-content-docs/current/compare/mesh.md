@@ -1,7 +1,7 @@
 ---
 sidebar_position: 14
 title: MeshからLifeWellへ移る
-description: "MeshからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。"
+description: "MeshからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。Mesh は大きな人脈を保ち、LifeWell は身近な人を残します。"
 topics: [comparison]
 last_update:
   date: 2026-12-20

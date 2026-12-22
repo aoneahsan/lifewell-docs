@@ -1,7 +1,7 @@
 ---
 sidebar_position: 25
 title: "الانتقال من MyTherapy إلى LifeWell"
-description: "نقل سجل الأدوية من MyTherapy إلى LifeWell، والفروق والتكلفة. روجعت في 2026-12-20."
+description: "نقل سجل الأدوية من MyTherapy إلى LifeWell، والفروق والتكلفة. روجعت في 2026-12-20. يذكّرك MyTherapy بالجرعات، أما LifeWell فيحفظ الأشخاص واللحظات أيضاً."
 topics: [comparison]
 last_update:
   date: 2026-12-20

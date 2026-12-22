@@ -1,7 +1,7 @@
 ---
 sidebar_position: 23
 title: Obsidian سے LifeWell کی طرف
-description: "Obsidian سے LifeWell پر آنے کا طریقہ، فرق اور قیمتیں۔ 2026-12-20 کو جانچ کی گئی۔"
+description: "Obsidian سے LifeWell پر آنے کا طریقہ، فرق اور قیمتیں۔ 2026-12-20 کو جانچ کی گئی۔ Obsidian سادہ نوٹ فائلیں رکھتا ہے؛ LifeWell ایک منظم ریکارڈ رکھتا ہے۔"
 topics: [comparison]
 last_update:
   date: 2026-12-20

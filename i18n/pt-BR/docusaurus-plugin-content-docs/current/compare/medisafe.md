@@ -1,7 +1,7 @@
 ---
 sidebar_position: 24
 title: Migrar do Medisafe para o LifeWell
-description: "Como migrar do Medisafe para o LifeWell, as diferenças e os preços de cada um. Conferido em 20/12/2026."
+description: "Como migrar do Medisafe para o LifeWell, as diferenças e os preços de cada um. Conferido em 20/12/2026. O Medisafe gira em torno de tomar doses na hora; o LifeWell guarda um registro maior."
 topics: [comparison]
 last_update:
   date: 2026-12-20

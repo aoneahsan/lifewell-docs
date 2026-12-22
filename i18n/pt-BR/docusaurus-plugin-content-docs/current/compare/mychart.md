@@ -1,7 +1,7 @@
 ---
 sidebar_position: 29
 title: Migrar do MyChart para o LifeWell
-description: "Como migrar do MyChart para o LifeWell, as diferenças e os preços de cada um. Conferido em 26/11/2026."
+description: "Como migrar do MyChart para o LifeWell, as diferenças e os preços de cada um. Conferido em 26/11/2026. O MyChart mostra o prontuário de uma clínica com Epic; o LifeWell guarda o seu."
 topics: [comparison]
 last_update:
   date: 2026-12-22

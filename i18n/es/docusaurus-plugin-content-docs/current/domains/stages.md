@@ -1,9 +1,10 @@
 ---
-title: Etapas de la vida
+title: "Etapas de la vida: ciclo, embarazo y primeros años"
 description: "Ciclo, búsqueda de embarazo, ovulación, SOP, menopausia, embarazo y primeros años de una criatura: seis pantallas que dependen de una respuesta de tu perfil."
 keywords: [ciclo lifewell, registro menstrual, fertilidad, menopausia, registro del bebé]
 topics: [domains, stages]
 sidebar_position: 8
+sidebar_label: "Etapas de la vida"
 ---
 
 # Etapas de la vida \{#life-stages}

@@ -1,5 +1,5 @@
 ---
-title: カレンダーフィード
+title: "Google、Apple、Outlook 向けカレンダーフィード"
 description: 読み取り専用のフィードURLを使い、Google Calendar、Apple Calendar、OutlookでLifeWellのカレンダーを購読し、いつでも取り消せます。
 keywords: [LifeWellカレンダーフィード, LifeWellカレンダーを購読, icsフィード, Google Calendar購読]
 topics: [developers, calendar]
@@ -7,6 +7,7 @@ sidebar_position: 6
 last_update:
   date: 2026-11-19
   author: The LifeWell team
+sidebar_label: "カレンダーフィード"
 ---
 
 # カレンダーフィード

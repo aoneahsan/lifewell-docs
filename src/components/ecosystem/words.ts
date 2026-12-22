@@ -5,7 +5,7 @@ import {isDeveloperPage, type EcosystemProduct} from '@site/src/data/ecosystemRo
 export function ecosystemWords() {
   return {
     title: translate({id: 'ecosystem.title', message: 'Products from Zaions'}),
-    meta: translate({id: 'ecosystem.meta', message: 'The other products Ahsan Mahmood builds at Zaions, with a clear way to visit each one.'}),
+    meta: translate({id: 'ecosystem.meta', message: 'The other products Ahsan Mahmood builds at Zaions, from games and messaging to cleanup tools and developer packages, each with a clear way to visit it.'}),
     kicker: translate({id: 'ecosystem.kicker', message: 'The other places'}),
     showcase: translate({id: 'ecosystem.showcase', message: 'More from Zaions'}),
     intro: translate({id: 'ecosystem.intro', message: 'Ahsan Mahmood builds more than LifeWell. Each of these Zaions products has its own job. Find the one you came for, or look around.'}),

@@ -1,7 +1,7 @@
 ---
 sidebar_position: 21
 title: TickTick से LifeWell पर आना
-description: "TickTick से LifeWell पर कैसे आएँ, दोनों में क्या अंतर है और उनकी कीमत क्या है। जाँच की तारीख: 2026-12-20।"
+description: "TickTick से LifeWell पर कैसे आएँ, दोनों में क्या अंतर है और उनकी कीमत क्या है। जाँच की तारीख: 2026-12-20। TickTick काम, आदतें और कैलेंडर जोड़ता है; LifeWell में कामों की सूची नहीं है।"
 topics: [comparison]
 last_update:
   date: 2026-12-20

@@ -1,7 +1,7 @@
 ---
 sidebar_position: 25
 title: Pasar de MyTherapy a LifeWell
-description: "Cómo pasar de MyTherapy a LifeWell, sus diferencias y precios. Comprobado el 20 de diciembre de 2026."
+description: "Cómo pasar de MyTherapy a LifeWell, sus diferencias y precios. Comprobado el 20 de diciembre de 2026. MyTherapy recuerda tus tomas; LifeWell guarda también personas y momentos."
 topics: [comparison]
 last_update:
   date: 2026-12-20

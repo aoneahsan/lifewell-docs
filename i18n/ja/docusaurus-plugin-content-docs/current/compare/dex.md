@@ -1,7 +1,7 @@
 ---
 sidebar_position: 15
 title: DexからLifeWellへ移る
-description: "DexからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。"
+description: "DexからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。Dex は LinkedIn とメールを同期し、LifeWell はよく知る人を残します。"
 topics: [comparison]
 last_update:
   date: 2026-12-20

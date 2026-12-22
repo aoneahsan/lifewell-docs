@@ -1,9 +1,10 @@
 ---
-title: "نموذج البيانات"
-description: "كيف يحفظ LifeWell تفاصيل الحياة: جدول لكل فكرة، ومخزن واحد وراء كل متتبع، وثلاثة قرارات تشكل ما فوقها."
+title: "نموذج البيانات خلف سجل LifeWell"
+description: "كيف يحفظ LifeWell حياة كاملة في Postgres: جدول لكل فكرة، ومخزن واحد خلف كل متتبّع، والقرارات الثلاثة التي تشكّل كل ما بُني فوقها."
 keywords: [نموذج بيانات lifewell, مخطط postgres, إدخالات القياس, بيانات المتتبعات, تصميم قاعدة البيانات]
 topics: [concepts, architecture]
 sidebar_position: 2
+sidebar_label: "نموذج البيانات"
 ---
 
 # نموذج البيانات \{#the-data-model}

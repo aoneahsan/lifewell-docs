@@ -1,7 +1,7 @@
 ---
 sidebar_position: 12
 title: 从 Tinybeans 转到 LifeWell
-description: "了解如何从 Tinybeans 转到 LifeWell、两者的区别和费用。核查日期：2026-12-20。"
+description: "了解如何从 Tinybeans 转到 LifeWell、两者的区别和费用。核查日期：2026-12-20。Tinybeans 是孩子的照片日记；LifeWell 保存全家人。"
 topics: [comparison]
 last_update:
   date: 2026-12-20

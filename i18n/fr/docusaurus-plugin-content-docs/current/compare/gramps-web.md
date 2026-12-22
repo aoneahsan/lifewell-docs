@@ -1,7 +1,7 @@
 ---
 sidebar_position: 6
 title: Passer de Gramps Web à LifeWell
-description: "Comment passer de Gramps Web à LifeWell, ce qui les distingue et leurs tarifs. Vérifié le 20 décembre 2026."
+description: "Comment passer de Gramps Web à LifeWell, ce qui les distingue et leurs tarifs. Vérifié le 20 décembre 2026. Gramps Web est une généalogie auto-hébergée ; LifeWell garde la famille vivante."
 topics: [comparison]
 last_update:
   date: 2026-12-20

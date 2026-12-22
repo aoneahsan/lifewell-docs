@@ -1,9 +1,10 @@
 ---
-title: Planes
-description: "Free, Pro y Family: qué incluye cada plan, cómo funcionan las plazas Family, los límites gratuitos y las dos formas de pago. Precios mensuales y anuales en dólares estadounidenses."
+title: "Planes: Gratis, Pro y Familia"
+description: "Gratis, Pro y Familia: qué incluye cada plan, cómo funcionan los puestos de Familia y las dos formas de pago. Pro cuesta 9,99 US$ al mes y Familia 8,99 US$ por puesto."
 keywords: [planes de lifewell, precios de lifewell, plan gratis, plan pro, plan familiar, plazas familiares, pagos de google play]
 topics: [plans, account]
 sidebar_position: 8
+sidebar_label: "Planes"
 ---
 
 # Planes \{#plans}

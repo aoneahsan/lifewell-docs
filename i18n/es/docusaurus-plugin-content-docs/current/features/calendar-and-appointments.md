@@ -1,6 +1,6 @@
 ---
 title: Calendario y citas
-description: Un calendario para la semana cotidiana y la médica, con una lista en cada cita para no olvidar las preguntas que querías hacer.
+description: "Guarda eventos con fecha y citas en un solo calendario, con una lista en cada cita para las preguntas que querías hacer y los resultados que debes recoger."
 keywords: [calendario lifewell, registro de citas, lista de preguntas, citas médicas]
 topics: [features, everyday]
 sidebar_position: 1

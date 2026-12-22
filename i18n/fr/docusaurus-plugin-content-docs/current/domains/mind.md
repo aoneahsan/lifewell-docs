@@ -1,9 +1,10 @@
 ---
-title: Esprit
-description: Journal, séances guidées de respiration, sons pour dormir, humeur, gratitude et pauses au bureau — à retrouver sans être évalués.
+title: "Esprit : journal, respiration et sons pour dormir"
+description: "Un journal, de la respiration guidée et des sons pour dormir, l’humeur, la gratitude et le bien-être au bureau, gardés là où vous pouvez les relire. Rien dans ce domaine n’est noté."
 keywords: [LifeWell esprit, journal d’humeur, journal de gratitude, exercice de respiration, suivi de santé mentale]
 topics: [domains, mind]
 sidebar_position: 7
+sidebar_label: "Esprit"
 ---
 
 # Esprit

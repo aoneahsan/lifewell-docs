@@ -1,7 +1,7 @@
 {
   "card": "É o que você roda quando o Mac está sem espaço e você quer uma simulação antes de mexer num único arquivo.",
   "title": "macleanup antes de excluir",
-  "intro": "O macleanup adota a mesma cautela no Mac: examine a limpeza proposta antes de escolher o que remover.",
+  "intro": "O macleanup trata o Mac com cautela: revise a limpeza proposta antes de escolher o que remover. Pastas pessoais são recusadas sempre.",
   "sections": [
     {
       "heading": "Do que o macleanup cuida?",

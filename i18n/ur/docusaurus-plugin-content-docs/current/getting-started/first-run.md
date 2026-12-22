@@ -1,9 +1,10 @@
 ---
-title: پہلا استعمال
-description: "پہلی بار لاگ اِن پر LifeWell کیا پوچھتا ہے: پانچ مختصر مراحل، جن میں سے زیادہ تر چھوڑے جا سکتے ہیں، اور ہر جواب کیا بدلتا ہے۔"
+title: "پہلی بار: ترتیب کے پانچ مرحلے"
+description: "پہلی بار لاگ اِن پر LifeWell کیا پوچھتا ہے: پانچ مختصر مرحلے، زیادہ تر چھوڑے جا سکتے ہیں، ہر جواب کیا بدلتا ہے، اور بعد میں ترتیبات میں اسے کہاں بدلیں۔"
 keywords: [lifewell onboarding, first time setup, lifewell setup]
 topics: [getting-started]
 sidebar_position: 3
+sidebar_label: "پہلا استعمال"
 ---
 
 # پہلا استعمال

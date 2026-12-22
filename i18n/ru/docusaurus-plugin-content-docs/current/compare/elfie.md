@@ -1,7 +1,7 @@
 ---
 sidebar_position: 32
 title: Переход с Elfie на LifeWell
-description: "Как перейти с Elfie на LifeWell, чем они различаются и сколько стоят. Проверено 20 декабря 2026 г."
+description: "Как перейти с Elfie на LifeWell, чем они различаются и сколько стоят. Проверено 20 декабря 2026 г. Elfie платит монетами за полезные привычки; LifeWell ведёт простую запись."
 topics: [comparison]
 last_update:
   date: 2026-12-20

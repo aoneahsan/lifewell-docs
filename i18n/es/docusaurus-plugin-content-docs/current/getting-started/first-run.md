@@ -1,9 +1,10 @@
 ---
-title: El primer uso
-description: "Lo que LifeWell pregunta la primera vez que inicias sesión: cinco pasos breves, casi todos opcionales, y lo que cambia cada respuesta."
+title: "El primer inicio: cinco pasos de configuración"
+description: "Lo que LifeWell pregunta la primera vez que inicias sesión: cinco pasos cortos, casi todos opcionales, qué cambia cada respuesta y dónde modificarla después en los ajustes."
 keywords: [primeros pasos lifewell, configuración inicial, primera vez lifewell]
 topics: [getting-started]
 sidebar_position: 3
+sidebar_label: "El primer uso"
 ---
 
 # El primer uso \{#the-first-run}

@@ -1,7 +1,7 @@
 ---
 sidebar_position: 31
 title: Passer d’Evergreen Life à LifeWell
-description: "Comment passer d’Evergreen Life à LifeWell, ce qui les distingue et ce qu'ils coûtent. Vérifié le 20 décembre 2026."
+description: "Comment passer d’Evergreen Life à LifeWell, ce qui les distingue et ce qu'ils coûtent. Vérifié le 20 décembre 2026. Evergreen Life relie un dossier de médecin traitant anglais et les renouvellements d’ordonnance."
 topics: [comparison]
 last_update:
   date: 2026-12-20

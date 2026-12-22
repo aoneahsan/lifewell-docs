@@ -1,9 +1,10 @@
 ---
-title: La liste de courses
-description: Une liste issue de vos repas et recettes ou écrite à la main, partageable en texte brut sans imposer de compte à la personne qui fait les courses.
+title: "La liste de courses depuis repas et recettes"
+description: "Une liste de courses tirée de votre plan de repas, d’un repas enregistré ou d’une recette, ou écrite à la main, cochée au magasin et partagée en texte brut, sans compte nécessaire."
 keywords: [liste de courses LifeWell, liste du planificateur de repas, partager une liste de courses]
 topics: [features, everyday, health]
 sidebar_position: 9
+sidebar_label: "La liste de courses"
 ---
 
 # La liste de courses

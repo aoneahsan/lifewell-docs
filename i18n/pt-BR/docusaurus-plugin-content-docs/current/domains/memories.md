@@ -1,9 +1,10 @@
 ---
-title: Memórias
-description: Fotos, álbuns, um livro de recortes e as legendas que dão contexto às lembranças — com os arquivos no seu próprio Google Drive.
+title: "Memórias: fotos, álbuns e legendas"
+description: "Fotos, álbuns, um álbum de recortes e as legendas, datas e pessoas que tornam tudo legível depois, com os arquivos guardados no seu próprio Google Drive."
 keywords: [memórias LifeWell, álbum de fotos, livro de recortes, fotos Google Drive, guardar lembranças]
 topics: [domains, memories]
 sidebar_position: 3
+sidebar_label: "Memórias"
 ---
 
 # Memórias

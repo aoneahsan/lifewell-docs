@@ -1,6 +1,6 @@
 ---
 title: Ce qui est livré sur chaque plateforme
-description: Ce qu’une licence LifeWell en marque blanche fournit sur le Web, Android et iOS, et ce dont nous avons besoin pour chaque plateforme.
+description: "Ce que livre une licence LifeWell en marque blanche sur le web et sur Android : votre domaine, votre nom, votre logo et vos couleurs, l’hébergement et les mises à jour, et ce qu’il nous faut."
 keywords: [LifeWell Web marque blanche, LifeWell Android marque blanche, iOS marque blanche]
 topics: [white-label]
 sidebar_position: 2

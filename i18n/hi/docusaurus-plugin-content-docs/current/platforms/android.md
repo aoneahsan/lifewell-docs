@@ -1,9 +1,10 @@
 ---
-title: Android
-description: Android पर LifeWell—न्यूनतम Android 9, अनुमतियाँ, स्थानीय रिमाइंडर, हस्ताक्षरित अपडेट और स्टोर रिलीज़ की प्रतीक्षा करती सुविधाएँ।
+title: "Android पर LifeWell: क्या उम्मीद करें"
+description: "Android पर LifeWell: वेब जैसा ही ऐप और वही रिकॉर्ड, Google Play से। कम से कम Android 9, ज़रूरी अनुमतियाँ, लोकल रिमाइंडर और साइन किए गए अपडेट।"
 keywords: [lifewell android, android अनुमतियाँ, संपर्क अनुमति, capacitor android]
 topics: [platforms, android]
 sidebar_position: 2
+sidebar_label: "Android"
 ---
 
 # Android

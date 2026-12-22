@@ -1,9 +1,10 @@
 ---
-title: Lembretes
+title: "Lembretes: chaves e horário de silêncio"
 description: O que o LifeWell pode lembrar, quando e em qual dispositivo — três controles gerais, horário de silêncio e o motivo de não pedir ao Android a permissão de alarme exato.
 keywords: [lembretes lifewell, lembrete de medicamento, lembrete de compromisso, horário de silêncio, notificações android]
 topics: [features, everyday]
 sidebar_position: 2
+sidebar_label: "Lembretes"
 ---
 
 # Lembretes

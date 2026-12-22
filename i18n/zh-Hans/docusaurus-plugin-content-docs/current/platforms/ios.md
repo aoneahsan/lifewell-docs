@@ -1,9 +1,10 @@
 ---
-title: iOS
-description: LifeWell 已于 2026年7月16日移除 iOS 平台。只有在具备 Apple Developer 账号后，才会重新加入。
+title: "iOS 版 LifeWell：暂时下线"
+description: "iOS 版已于 2026-07-16 从 LifeWell 移除：没有 iPhone 应用、没有 TestFlight 版本，也没有候补名单。有了 Apple Developer 账号后会回来。"
 keywords: [lifewell ios, iphone 应用, ipad, apple, ios 支持]
 topics: [platforms, ios]
 sidebar_position: 3
+sidebar_label: "iOS"
 ---
 
 # iOS

@@ -1,6 +1,6 @@
 ---
 title: LifeWell کو دوسری ایپس سے جوڑیں
-description: "LifeWell سے باہر کی چیز آپ کے ریکارڈ تک چار طریقوں سے پہنچ سکتی ہے: کیلنڈر ایپ فیڈ سے، اسکرپٹ رسائی ٹوکن سے، AI معاون MCP سے، اور دوسری ایپ ویب ہکس سے۔"
+description: "باہر کی کوئی چیز آپ کے LifeWell ریکارڈ تک چار طریقوں سے پہنچ سکتی ہے: کیلنڈر فیڈ، رسائی ٹوکن، MCP کے ذریعے AI معاون اور ویب ہکس، اور ہر راستہ آپ خود کھولتے ہیں۔"
 keywords: [connect lifewell to other apps, lifewell api, lifewell mcp, lifewell webhooks, lifewell calendar feed]
 topics: [developers, api]
 sidebar_position: 1

@@ -1,7 +1,7 @@
 ---
 sidebar_position: 30
 title: Migrar do Withings+ para o LifeWell
-description: "Como migrar do Withings+ para o LifeWell, as diferenças entre eles e quanto custam. Verificado em 2026-12-20."
+description: "Como migrar do Withings+ para o LifeWell, as diferenças entre eles e quanto custam. Verificado em 2026-12-20. O Withings+ transforma leituras de balanças e relógios Withings em notas diárias."
 topics: [comparison]
 last_update:
   date: 2026-12-20

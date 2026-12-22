@@ -1,7 +1,7 @@
 ---
 sidebar_position: 4
 title: Переход с MyHeritage на LifeWell
-description: "Как перейти с MyHeritage на LifeWell, чем они отличаются и сколько стоят. Проверено 20 декабря 2026 г."
+description: "Как перейти с MyHeritage на LifeWell, чем они отличаются и сколько стоят. Проверено 20 декабря 2026 г. MyHeritage уходит на поколения назад; LifeWell хранит живых."
 topics: [comparison]
 last_update:
   date: 2026-12-20

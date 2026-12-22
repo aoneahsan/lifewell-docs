@@ -1,9 +1,10 @@
 ---
-title: ڈیٹا ماڈل
-description: LifeWell ایک زندگی کا ریکارڈ کیسے رکھتا ہے؛ ہر خیال کی اپنی جدول، تمام ٹریکروں کے پیچھے ایک ذخیرہ، اور اہم فیصلے۔
+title: "LifeWell ریکارڈ کے پیچھے ڈیٹا ماڈل"
+description: "LifeWell ایک زندگی کو Postgres میں کیسے رکھتا ہے: ہر خیال کے لیے ایک ٹیبل، ہر ٹریکر کے پیچھے ایک ہی سٹور، اور وہ تین فیصلے جو اوپر بنی ہر چیز کو شکل دیتے ہیں۔"
 keywords: [LifeWell ڈیٹا ماڈل, Postgres, پیمائشی اندراجات, ٹریکر, ڈیٹابیس]
 topics: [concepts, architecture]
 sidebar_position: 2
+sidebar_label: "ڈیٹا ماڈل"
 ---
 
 # ڈیٹا ماڈل

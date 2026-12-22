@@ -1,9 +1,10 @@
 ---
-title: Le partage
+title: "Partage : qui peut lire quoi, et jusqu’à quand"
 description: '« Le seul domaine sans interrupteur : ce qu’un lien peut contenir, qui peut l’ouvrir, ce que cette personne voit, comment y mettre fin et ce qui reste dans votre dossier. »'
 keywords: [partage LifeWell, partager un arbre familial, partager des médicaments, partager un suivi, lien en lecture seule, partage avec les proches, paramètres de partage]
 topics: [domains, sharing]
 sidebar_position: 5
+sidebar_label: "Le partage"
 ---
 
 # Le partage

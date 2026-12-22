@@ -1,5 +1,5 @@
 ---
-title: 二段階認証
+title: "認証アプリを使った二段階認証"
 description: 認証アプリでLifeWellの二段階認証を有効にし、復旧コードを保管し、ブラウザーを7日間記憶するか選びます。
 keywords: [LifeWell二段階認証, 二要素認証, 認証アプリ, 復旧コード]
 topics: [developers, security]
@@ -7,6 +7,7 @@ sidebar_position: 7
 last_update:
   date: 2026-11-19
   author: The LifeWell team
+sidebar_label: "二段階認証"
 ---
 
 # 二段階認証

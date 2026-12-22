@@ -1,7 +1,7 @@
 ---
 sidebar_position: 27
 title: Pasar de Bearable a LifeWell
-description: "Cómo pasar de Bearable a LifeWell, sus diferencias y precios. Comprobado el 20 de diciembre de 2026."
+description: "Cómo pasar de Bearable a LifeWell, sus diferencias y precios. Comprobado el 20 de diciembre de 2026. Bearable traza síntomas durante meses; LifeWell pone primero a las personas."
 topics: [comparison]
 last_update:
   date: 2026-12-20

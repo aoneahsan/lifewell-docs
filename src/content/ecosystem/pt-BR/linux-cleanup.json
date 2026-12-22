@@ -1,7 +1,7 @@
 {
   "card": "É o que você roda quando o disco do Linux está enchendo de cache e você quer a lista antes que algo seja apagado.",
   "title": "linux-cleanup e os caminhos identificados",
-  "intro": "O linux-cleanup começa mostrando os caminhos que pode alterar. A simulação permite ler a lista antes de executar qualquer remoção.",
+  "intro": "O linux-cleanup libera espaço em disco e cache no Linux nomeando antes os caminhos que poderia tocar. A simulação deixa você ler a lista antes de qualquer exclusão.",
   "sections": [
     {
       "heading": "Para que serve o linux-cleanup?",

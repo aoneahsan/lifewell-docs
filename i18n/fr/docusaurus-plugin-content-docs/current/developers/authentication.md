@@ -1,6 +1,6 @@
 ---
 title: Jetons d’accès et authentification
-description: 'Comment un script ou une application prouve son droit de lire votre dossier LifeWell : jetons avec portées, règle des dix minutes, OAuth, limites de débit et erreurs.'
+description: "Comment un script ou une application prouve qu’il peut lire votre dossier LifeWell : jetons avec droits de lecture, d’écriture et de suppression, OAuth, limites de débit et codes d’erreur."
 keywords: [jeton d’accès LifeWell, authentification API LifeWell, OAuth LifeWell, portées API, limites de débit]
 topics: [developers, api, security]
 sidebar_position: 2

@@ -1,6 +1,6 @@
 ---
 title: ہر پلیٹ فارم پر کیا ملتا ہے
-description: LifeWell وائٹ لیبل لائسنس ویب، Android اور iOS کے لیے کیا فراہم کرتا ہے، اور ہر پلیٹ فارم کے لیے آپ سے کیا درکار ہے۔
+description: "ویب اور Android پر LifeWell وائٹ لیبل لائسنس کیا دیتا ہے: آپ کا ڈومین، نام، لوگو اور رنگ، ہوسٹنگ اور اپ ڈیٹس، اور ہمیں آپ سے کیا چاہیے۔"
 keywords: [lifewell white-label web app, lifewell white-label android, white-label ios]
 topics: [white-label]
 sidebar_position: 2

@@ -1,7 +1,7 @@
 ---
 sidebar_position: 10
 title: FamilyAlbumからLifeWellへ移る
-description: "FamilyAlbumからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。"
+description: "FamilyAlbumからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。FamilyAlbum は子どもの写真を共有し、LifeWell は記録として残します。"
 topics: [comparison]
 last_update:
   date: 2026-12-20

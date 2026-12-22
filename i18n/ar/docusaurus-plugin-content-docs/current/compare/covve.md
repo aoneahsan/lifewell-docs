@@ -1,7 +1,7 @@
 ---
 sidebar_position: 16
 title: "الانتقال من Covve إلى LifeWell"
-description: "نقل جهات الاتصال الشخصية من Covve إلى LifeWell، والفروق والأسعار. روجعت في 2026-12-20."
+description: "نقل جهات الاتصال الشخصية من Covve إلى LifeWell، والفروق والأسعار. روجعت في 2026-12-20. يمسح Covve بطاقات العمل، أما LifeWell فيحفظ العائلة والأصدقاء."
 topics: [comparison]
 last_update:
   date: 2026-12-20

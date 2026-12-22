@@ -1,9 +1,10 @@
 ---
-title: Idioma y unidades
-description: LifeWell ofrece diez idiomas en la aplicación, la documentación y la extensión para navegador. Tus unidades se eligen por separado.
+title: "Diez idiomas y unidades independientes"
+description: "LifeWell ofrece diez idiomas en la aplicación, la documentación y la extensión, con diseño de derecha a izquierda para árabe y urdu. Las unidades no dependen del idioma."
 keywords: [idioma lifewell, traducción, i18n, unidades métricas imperiales, es-419]
 topics: [concepts, i18n, accessibility]
 sidebar_position: 6
+sidebar_label: "Idioma y unidades"
 ---
 
 # Idioma y unidades \{#language-and-units}

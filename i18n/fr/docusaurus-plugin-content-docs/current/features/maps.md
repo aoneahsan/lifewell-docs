@@ -1,9 +1,10 @@
 ---
-title: Cartes et lieux
-description: Suivez les liens entre souvenirs, notes, proches, événements et noms de lieux enregistrés. L’historique de position est une option distincte.
+title: "Cartes et lieux : la vue Connexions"
+description: "La vue Connexions relie souvenirs, notes, personnes, événements et les noms de lieux enregistrés, lus dans les fiches d’origine. L’historique de position est une option distincte."
 keywords: [cartes LifeWell, carte de souvenirs, lieux enregistrés, historique de position]
 topics: [features, people, memories]
 sidebar_position: 10
+sidebar_label: "Cartes et lieux"
 ---
 
 # Cartes et lieux

@@ -1,9 +1,10 @@
 ---
-title: 简短导览
-description: 先认识首页、菜单、顶部栏，以及改变 LifeWell 外观的设置入口，等需要时就知道从哪里找起。
+title: "应用快速导览"
+description: "仪表板、按板块分组的菜单、顶部栏，以及唯一能改变 LifeWell 外观的设置：在您开始找之前，先知道东西都在哪里。"
 keywords: [lifewell 导览, lifewell 首页, lifewell 导航]
 topics: [getting-started]
 sidebar_position: 4
+sidebar_label: "简短导览"
 ---
 
 # 简短导览

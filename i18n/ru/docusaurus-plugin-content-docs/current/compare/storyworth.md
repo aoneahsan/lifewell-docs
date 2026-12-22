@@ -1,7 +1,7 @@
 ---
 sidebar_position: 8
 title: Переход со Storyworth на LifeWell
-description: "Как перейти со Storyworth на LifeWell, чем они различаются и сколько стоят. Проверено 20 декабря 2026 г."
+description: "Как перейти со Storyworth на LifeWell, чем они различаются и сколько стоят. Проверено 20 декабря 2026 г. Storyworth переплетает год ответов родителя в книгу в твёрдой обложке."
 topics: [comparison]
 last_update:
   date: 2026-12-20

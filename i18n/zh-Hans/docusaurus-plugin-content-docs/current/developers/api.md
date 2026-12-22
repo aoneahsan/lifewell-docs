@@ -1,12 +1,13 @@
 ---
-title: LifeWell API
-description: LifeWell REST API 的基础地址、默认每页 20 条且最多 50 条的游标分页，以及描述所有路由和字段的 OpenAPI 文件。
+title: "LifeWell API：REST 与 OpenAPI"
+description: "LifeWell 的 REST API：一个基础地址，游标分页默认 20 行、最多 50 行，以及描述每条路由的 OpenAPI 文件。"
 keywords: [lifewell api, lifewell rest api, openapi, api 分页, next_cursor]
 topics: [developers, api, reference]
 sidebar_position: 3
 last_update:
   date: 2026-11-19
   author: LifeWell 团队
+sidebar_label: "LifeWell API"
 ---
 
 # LifeWell API

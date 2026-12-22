@@ -1,7 +1,7 @@
 ---
 sidebar_position: 5
 title: Migrar do Findmypast para o LifeWell
-description: "Como migrar do Findmypast para o LifeWell, as diferenças e os preços de cada um. Conferido em 26/11/2026."
+description: "Como migrar do Findmypast para o LifeWell, as diferenças e os preços de cada um. Conferido em 26/11/2026. O Findmypast pesquisa registros britânicos e irlandeses; o LifeWell não pesquisa."
 topics: [comparison]
 last_update:
   date: 2026-12-22

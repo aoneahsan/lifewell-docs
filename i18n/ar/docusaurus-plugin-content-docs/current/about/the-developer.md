@@ -1,6 +1,6 @@
 ---
 title: "من يبني LifeWell"
-description: "يبني فريق LifeWell التطبيق وهذا التوثيق ويصونهما، ويتحدث بصراحة عما لا يستطيع المنتج فعله."
+description: "يبني فريق LifeWell التطبيق ويصونه. من يقرأ أسئلتك، وما الذي لم يُبنَ بعد، ولماذا تقول هذه الوثائق ذلك بوضوح."
 keywords: [فريق lifewell, من يبني lifewell, التواصل مع lifewell, دعم lifewell]
 topics: [about]
 sidebar_position: 1

@@ -1,7 +1,7 @@
 ---
 sidebar_position: 8
 title: 从 Storyworth 转到 LifeWell
-description: "了解如何从 Storyworth 转到 LifeWell、两者的区别和费用。核查日期：2026-12-20。"
+description: "了解如何从 Storyworth 转到 LifeWell、两者的区别和费用。核查日期：2026-12-20。Storyworth 把父母一年的回答装订成精装书。"
 topics: [comparison]
 last_update:
   date: 2026-12-20

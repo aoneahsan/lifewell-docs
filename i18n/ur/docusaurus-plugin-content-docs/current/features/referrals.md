@@ -1,6 +1,6 @@
 ---
 title: دعوتی پروگرام
-description: کسی کو دعوت دیں؛ تصدیق شدہ رجسٹریشن پر پوائنٹس اور بیج ملتے ہیں، اور مقررہ حد کے بعد ادا شدہ منصوبے کا ایک ماہ۔ ہر عدد کوڈ کے بجائے منتظم کی ترتیب ہے۔
+description: "کسی کو مدعو کریں: ہر تصدیق شدہ سائن اپ پوائنٹس اور ایک بیج دیتا ہے، اور ایک حد کے بعد ادا شدہ پلان کا ایک مہینہ۔ ہر عدد ایڈمن سیٹنگ ہے، مقررہ قدر نہیں۔"
 keywords: [lifewell referral, invite a friend, referral rewards, free month]
 topics: [features, plans]
 sidebar_position: 8

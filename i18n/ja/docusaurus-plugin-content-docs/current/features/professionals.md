@@ -1,9 +1,10 @@
 ---
-title: 専門職の一覧
-description: 自分で掲載した専門職の一覧です。LifeWellは資格を確認していません。登録番号と登録簿へのリンクから自分で調べられます。
+title: "専門家名簿"
+description: "自分で掲載した専門家の名簿です。LifeWell は資格を確認しません。登録番号を表示し、登録機関へのリンクを示すので、ご自身で確認できます。"
 keywords: [lifewell professionals, practitioner directory, professional register, consultation, 専門職]
 topics: [features, people]
 sidebar_position: 5
+sidebar_label: "専門職の一覧"
 ---
 
 # 専門職の一覧

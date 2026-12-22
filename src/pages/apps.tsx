@@ -19,7 +19,7 @@ function copy(): Record<PlatformId, {name: string; title: string; text: string; 
 export default function Apps(): ReactNode {
   const words = copy();
   return (
-    <Layout title={translate({id: 'apps.title', message: 'Get LifeWell'})} description={translate({id: 'apps.description', message: 'Every place LifeWell is released: the web app, the Android app on Google Play, and these docs.'})}>
+    <Layout title={translate({id: 'apps.meta.title', message: 'Get LifeWell: web, Android and these docs'})} description={translate({id: 'apps.description', message: 'Every place LifeWell is released today: the web app in any current browser, the Android app on Google Play, and these docs, written in ten languages.'})}>
       <main className="container margin-vert--xl">
         <Heading as="h1">{translate({id: 'apps.title', message: 'Get LifeWell'})}</Heading>
         <p className={styles.lead}>{translate({id: 'apps.intro', message: 'One account, wherever you are. Start on the web, carry it on your phone, and keep these guides a tab away.'})}</p>

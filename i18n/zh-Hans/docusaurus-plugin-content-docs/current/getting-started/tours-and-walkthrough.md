@@ -1,6 +1,6 @@
 ---
 title: 页面导览与操作演示
-description: 两种认识 LifeWell 的方式：顶部路标按钮提供简短页面导览；“LifeWell 如何使用”用六张真实页面截图介绍整个应用。还可查看长任务清单。
+description: "学习 LifeWell 的两种方式：从顶部栏按钮开始的简短页面导览，以及用真实应用截图走完六个界面的“LifeWell 如何运作”。"
 keywords: [lifewell 导览, lifewell 操作演示, lifewell 如何使用, lifewell 首次使用, lifewell 任务, 页面导览]
 topics: [getting-started]
 sidebar_position: 5

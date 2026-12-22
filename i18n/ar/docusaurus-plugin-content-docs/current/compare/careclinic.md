@@ -1,7 +1,7 @@
 ---
 sidebar_position: 26
 title: "الانتقال من CareClinic إلى LifeWell"
-description: "كيف تنتقل من CareClinic إلى LifeWell، وأين يختلفان، وما تكلفة كل منهما. تم التحقق في 2026-12-20."
+description: "كيف تنتقل من CareClinic إلى LifeWell، وأين يختلفان، وما تكلفة كل منهما. تم التحقق في 2026-12-20. يدير CareClinic حالة مزمنة، أما LifeWell فيحفظ حياة كاملة."
 topics: [comparison]
 last_update:
   date: 2026-12-20

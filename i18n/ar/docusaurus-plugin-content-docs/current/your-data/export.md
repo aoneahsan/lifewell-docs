@@ -1,9 +1,10 @@
 ---
-title: "تصدير كل شيء"
-description: "أخرج سجلك كله من LifeWell بصيغة JSON أو CSV أو PDF. يُنشأ الملف على جهازك، وصيغته موثقة حقلاً حقلاً."
+title: "تصدير نسخة من سجلك في LifeWell"
+description: "صدّر فترة من سجلك في LifeWell بصيغة JSON أو ملف CSV مضغوط، أو أنشئ ملخصاً بصيغة PDF. لكل جدول حد أقصى قدره 5,000 صف في كل ملف تصدير."
 keywords: [تصدير lifewell, تصدير بيانات الصحة, تنزيل بياناتي, تصدير json csv pdf]
 topics: [your-data, export]
 sidebar_position: 1
+sidebar_label: "تصدير كل شيء"
 ---
 
 # تصدير كل شيء \{#export-everything}

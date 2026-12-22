@@ -1,7 +1,7 @@
 ---
 sidebar_position: 25
 title: Переход с MyTherapy на LifeWell
-description: "Как перейти с MyTherapy на LifeWell, чем они различаются и сколько стоят. Проверено 20 декабря 2026 г."
+description: "Как перейти с MyTherapy на LifeWell, чем они различаются и сколько стоят. Проверено 20 декабря 2026 г. MyTherapy напоминает о дозах; LifeWell хранит ещё людей и моменты."
 topics: [comparison]
 last_update:
   date: 2026-12-20

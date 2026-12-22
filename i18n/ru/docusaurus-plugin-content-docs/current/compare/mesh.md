@@ -1,7 +1,7 @@
 ---
 sidebar_position: 14
 title: Переход с Mesh на LifeWell
-description: "Как перейти с Mesh на LifeWell, чем они отличаются и сколько стоят. Проверено 20 декабря 2026 г."
+description: "Как перейти с Mesh на LifeWell, чем они отличаются и сколько стоят. Проверено 20 декабря 2026 г. Mesh поддерживает большую сеть контактов; LifeWell хранит близких вам людей."
 topics: [comparison]
 last_update:
   date: 2026-12-20

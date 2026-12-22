@@ -1,6 +1,6 @@
 ---
 title: AI सहायक जोड़ें (MCP)
-description: LifeWell MCP सर्वर से Claude, ChatGPT, Claude Code या Cursor को रिकॉर्ड से जोड़ें—अनुमति पेज, मिटाने की पुष्टि और कनेक्शन हटाने का तरीका।
+description: "Claude, ChatGPT, Claude Code या Cursor को MCP सर्वर से अपने LifeWell रिकॉर्ड से जोड़ें: सहमति पेज, मिटाने की पुष्टि कैसे होती है, और कनेक्शन कैसे हटाएँ।"
 keywords: [lifewell mcp सर्वर, claude से lifewell जोड़ें, chatgpt कनेक्टर]
 topics: [developers, mcp, ai]
 sidebar_position: 4

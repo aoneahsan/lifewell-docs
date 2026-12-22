@@ -1,12 +1,13 @@
 ---
-title: LifeWell API
-description: LifeWell REST API का मुख्य पता, सामान्यतः 20 और अधिकतम 50 पंक्तियों के पेज, और हर रास्ते व फ़ील्ड को बताने वाली OpenAPI फ़ाइल।
+title: "LifeWell API: REST और OpenAPI"
+description: "LifeWell का REST API: एक बेस पता, कर्सर पेजिंग जिसमें डिफ़ॉल्ट 20 और ज़्यादा से ज़्यादा 50 पंक्तियाँ, और OpenAPI फ़ाइल जो हर रूट बताती है।"
 keywords: [lifewell api, lifewell rest api, openapi, api पेज]
 topics: [developers, api, reference]
 sidebar_position: 3
 last_update:
   date: 2026-11-19
   author: LifeWell टीम
+sidebar_label: "LifeWell API"
 ---
 
 # LifeWell API

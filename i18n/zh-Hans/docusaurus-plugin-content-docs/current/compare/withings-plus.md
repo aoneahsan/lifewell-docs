@@ -1,7 +1,7 @@
 ---
 sidebar_position: 30
 title: 从 Withings+ 转到 LifeWell
-description: "了解如何从 Withings+ 转到 LifeWell、两者的区别和费用。核查日期：2026-12-20。"
+description: "了解如何从 Withings+ 转到 LifeWell、两者的区别和费用。核查日期：2026-12-20。Withings+ 把 Withings 体重秤和手表的读数变成每日评分。"
 topics: [comparison]
 last_update:
   date: 2026-12-20

@@ -1,6 +1,6 @@
 ---
 title: Adresses qui ne changent pas
-description: Les 99 adresses publiques d’origine de LifeWell restent accessibles ; 19 redirections permanentes préservent les adresses déplacées.
+description: "Les quatre-vingt-dix-neuf adresses publiques d’origine de LifeWell fonctionnent toujours après la reconstruction, et dix-neuf redirections permanentes gardent les liens déplacés valides."
 keywords: [adresses LifeWell, liens permanents, redirections, plan du site, URL fixes]
 topics: [reference, seo]
 sidebar_position: 2

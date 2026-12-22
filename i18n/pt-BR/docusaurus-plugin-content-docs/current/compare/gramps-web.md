@@ -1,7 +1,7 @@
 ---
 sidebar_position: 6
 title: Migrar do Gramps Web para o LifeWell
-description: "Como migrar do Gramps Web para o LifeWell, as diferenças e os preços de cada um. Conferido em 20/12/2026."
+description: "Como migrar do Gramps Web para o LifeWell, as diferenças e os preços de cada um. Conferido em 20/12/2026. O Gramps Web é genealogia auto-hospedada; o LifeWell guarda a família viva."
 topics: [comparison]
 last_update:
   date: 2026-12-20

@@ -1,9 +1,10 @@
 ---
-title: Расширение браузера
-description: Дополнение LifeWell для Chrome и Firefox готово, но ещё не опубликовано в магазинах. Узнайте, что оно хранит в браузере и как подключается учётная запись.
+title: "Расширение LifeWell для браузера"
+description: "Спутник LifeWell для Chrome и Firefox готов, но пока не опубликован в магазинах. Что он хранит в браузере и как подключается к вашему аккаунту LifeWell."
 keywords: [расширение LifeWell, расширение браузера, Chrome, быстрые записи]
 topics: [platforms, extension]
 sidebar_position: 4
+sidebar_label: "Расширение браузера"
 ---
 
 # Расширение браузера

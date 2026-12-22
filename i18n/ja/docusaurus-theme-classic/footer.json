@@ -95,6 +95,10 @@
     "message": "フィード",
     "description": "The label of footer link with label=Feed linking to /feed"
   },
+  "link.item.label.Blog archive": {
+    "message": "ブログのアーカイブ",
+    "description": "The label of footer link with label=Blog archive linking to /blog/archive"
+  },
   "copyright": {
     "message": "© 2026 LifeWell · LifeWell — <a href=\"https://zaions.com\" target=\"_blank\" rel=\"noopener\">Zaionsチーム</a>が心を込めて開発。ドキュメントはCC BY 4.0で提供しています。",
     "description": "The footer copyright"

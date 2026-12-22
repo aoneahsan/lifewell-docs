@@ -1,7 +1,7 @@
 ---
 sidebar_position: 22
 title: "الانتقال من Any.do إلى LifeWell"
-description: "كيف تنتقل من Any.do إلى LifeWell، وأين يختلفان، وما تكلفة كل منهما. تم التحقق في 2026-12-20."
+description: "كيف تنتقل من Any.do إلى LifeWell، وأين يختلفان، وما تكلفة كل منهما. تم التحقق في 2026-12-20. يشارك Any.do الأعمال المنزلية والتسوق، وليس في LifeWell قائمة مهام."
 topics: [comparison]
 last_update:
   date: 2026-12-20

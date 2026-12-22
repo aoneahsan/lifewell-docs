@@ -1,12 +1,13 @@
 ---
-title: Comprobar una licencia
-description: Cómo comprobar si una copia de LifeWell tiene licencia por su clave o por su sitio web, y qué significa cada respuesta.
+title: "Verificar una licencia de marca blanca de LifeWell"
+description: "Comprueba que una copia de LifeWell tiene licencia con su clave o con el archivo de su sitio web. La respuesta viene de nuestro servicio de licencias, nunca de la propia copia."
 keywords: [comprobar licencia lifewell, verificar marca blanca, archivo de licencia]
 topics: [white-label]
 sidebar_position: 5
 last_update:
   date: 2026-11-13
   author: El equipo LifeWell
+sidebar_label: "Comprobar una licencia"
 ---
 
 # Comprobar una licencia \{#verify-a-licence}

@@ -1,12 +1,13 @@
 ---
-title: ویب ہکس
-description: LifeWell ویب ہکس آپ کے ریکارڈ میں تبدیلی ہوتے ہی آپ کے سرور کو بتاتے ہیں؛ Standard Webhooks دستخط، ایک دن سے ذرا زیادہ کوششیں، اور Node، Python اور PHP میں تصدیق کی مثالیں۔
+title: "ویب ہکس: آپ کے سرور کے لیے دستخط شدہ واقعات"
+description: "LifeWell ویب ہکس آپ کے ریکارڈ میں کچھ بدلنے پر آپ کے سرور کو بتاتے ہیں، Standard Webhooks سے دستخط شدہ، اور ایک دن سے کچھ زیادہ تک دوبارہ بھیجے جاتے ہیں، نمونہ کوڈ کے ساتھ۔"
 keywords: [lifewell webhooks, standard webhooks, webhook signature verification, webhook retries]
 topics: [developers, webhooks]
 sidebar_position: 5
 last_update:
   date: 2026-11-19
   author: The LifeWell team
+sidebar_label: "ویب ہکس"
 ---
 
 # ویب ہکس

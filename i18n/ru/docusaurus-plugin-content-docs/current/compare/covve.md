@@ -1,7 +1,7 @@
 ---
 sidebar_position: 16
 title: Переход с Covve на LifeWell
-description: "Как перейти с Covve на LifeWell, чем они различаются и сколько стоят. Проверено 20 декабря 2026 г."
+description: "Как перейти с Covve на LifeWell, чем они различаются и сколько стоят. Проверено 20 декабря 2026 г. Covve сканирует визитки; LifeWell хранит семью и друзей."
 topics: [comparison]
 last_update:
   date: 2026-12-20

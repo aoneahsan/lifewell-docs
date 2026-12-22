@@ -1,9 +1,10 @@
 ---
-title: O primeiro acesso
-description: O que o LifeWell pergunta no primeiro acesso, em cinco etapas curtas, quase todas opcionais, e o que cada resposta muda.
+title: "O primeiro acesso: cinco etapas de configuração"
+description: "O que o LifeWell pergunta no primeiro login: cinco etapas curtas, a maioria opcional, o que cada resposta muda e onde alterá-la depois nas configurações."
 keywords: [primeiro acesso LifeWell, configuração inicial, configurar LifeWell]
 topics: [getting-started]
 sidebar_position: 3
+sidebar_label: "O primeiro acesso"
 ---
 
 # O primeiro acesso

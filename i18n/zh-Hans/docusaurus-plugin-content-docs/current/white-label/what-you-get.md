@@ -1,6 +1,6 @@
 ---
 title: 各平台会交付什么
-description: LifeWell 白标许可证在网页、Android 和 iOS 上分别交付什么，以及每个平台需要您提供哪些资料。
+description: "LifeWell 白标授权在网页和 Android 上提供什么：您的域名、名称、标志和颜色，托管与更新，以及我们需要您提供的内容。"
 keywords: [lifewell 白标网页应用, lifewell 白标 android, 白标 ios]
 topics: [white-label]
 sidebar_position: 2

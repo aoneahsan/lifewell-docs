@@ -1,7 +1,7 @@
 ---
 sidebar_position: 30
 title: Withings+からLifeWellへ移る
-description: "Withings+からLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。"
+description: "Withings+からLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。Withings+ は Withings の体重計と時計の測定値を毎日のスコアにします。"
 topics: [comparison]
 last_update:
   date: 2026-12-20

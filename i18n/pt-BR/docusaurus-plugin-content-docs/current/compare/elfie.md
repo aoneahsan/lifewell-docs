@@ -1,7 +1,7 @@
 ---
 sidebar_position: 32
 title: Migrar do Elfie para o LifeWell
-description: "Como migrar do Elfie para o LifeWell, as diferenças e os preços de cada um. Conferido em 20/12/2026."
+description: "Como migrar do Elfie para o LifeWell, as diferenças e os preços de cada um. Conferido em 20/12/2026. O Elfie dá moedas por hábitos saudáveis; o LifeWell guarda um registro simples."
 topics: [comparison]
 last_update:
   date: 2026-12-20

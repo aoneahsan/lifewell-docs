@@ -1,6 +1,6 @@
 ---
 title: プラットフォームごとの提供内容
-description: LifeWellのホワイトラベルライセンスでウェブ、Android、iOSに何が提供され、それぞれに何を用意していただくかを説明します。
+description: "LifeWell のホワイトラベルライセンスでウェブと Android に届くもの。あなたのドメイン、名前、ロゴ、色、ホスティングと更新、そして私たちが必要とするもの。"
 keywords: [lifewell white-label web app, lifewell white-label android, white-label ios, プラットフォーム]
 topics: [white-label]
 sidebar_position: 2

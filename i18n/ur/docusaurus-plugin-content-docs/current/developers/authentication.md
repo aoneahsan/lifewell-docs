@@ -1,6 +1,6 @@
 ---
 title: رسائی ٹوکن اور توثیق
-description: "اسکرپٹ یا ایپ کیسے ثابت کرتی ہے کہ اسے آپ کا LifeWell ریکارڈ پڑھنے کی اجازت ہے: پڑھنے، لکھنے اور حذف کرنے کی الگ اجازتیں، ٹوکن دوبارہ دکھانے کا 10 منٹ کا اصول، ایپس کے لیے OAuth، درخواستوں کی حدیں اور خرابیاں۔"
+description: "کوئی اسکرپٹ یا ایپ کیسے ثابت کرتی ہے کہ وہ آپ کا LifeWell ریکارڈ پڑھ سکتی ہے: پڑھنے، لکھنے اور مٹانے کی اجازت والے ٹوکن، ایپس کے لیے OAuth، شرح کی حدیں اور ایرر کوڈ۔"
 keywords: [lifewell access token, lifewell api authentication, lifewell oauth, api scopes, rate limits]
 topics: [developers, api, security]
 sidebar_position: 2

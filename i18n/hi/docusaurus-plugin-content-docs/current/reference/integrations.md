@@ -1,6 +1,6 @@
 ---
 title: बाहरी सेवाएँ
-description: LifeWell जिन बाहरी सेवाओं से बात करता है, उनका काम, उन्हें मिलने वाली जानकारी और कुंजी न होने पर क्या होता है।
+description: "हर बाहरी सेवा जिससे LifeWell बात करता है, Supabase से Google साइन इन तक: वह किस लिए है, उसे क्या मिलता है, और बिना कुंजी वाली सेवा टूटने के बजाय छोड़ दी क्यों जाती है।"
 keywords: [lifewell बाहरी सेवाएँ, google drive, sentry, amplitude, clarity, onesignal]
 topics: [reference, privacy]
 sidebar_position: 3

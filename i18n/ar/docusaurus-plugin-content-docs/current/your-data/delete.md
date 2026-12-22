@@ -1,9 +1,10 @@
 ---
-title: "حذف سجلك"
+title: "حذف سجلك في LifeWell أو قسم منه"
 description: "احذف حسابك كله أو مجالاً واحداً من السبعة واحتفظ بالبقية. ما الذي يزيله كل إجراء وما الذي يبقيه عمداً ووضعه اليوم."
 keywords: [حذف حساب lifewell, حذف بياناتي, حذف الحساب, خصوصية البيانات]
 topics: [your-data, privacy]
 sidebar_position: 2
+sidebar_label: "حذف سجلك"
 ---
 
 # حذف سجلك \{#delete-your-record}

@@ -1,7 +1,7 @@
 ---
 sidebar_position: 3
 title: Ancestry سے LifeWell کی طرف
-description: "Ancestry سے LifeWell پر آنے کا طریقہ، دونوں میں فرق اور قیمتیں۔ 2026-12-20 کو جانچ کی گئی۔"
+description: "Ancestry سے LifeWell پر آنے کا طریقہ، دونوں میں فرق اور قیمتیں۔ 2026-12-20 کو جانچ کی گئی۔ Ancestry تاریخی ریکارڈ تلاش کرتا ہے؛ LifeWell ان لوگوں کو رکھتا ہے جنہیں آپ جانتے ہیں۔"
 topics: [comparison]
 last_update:
   date: 2026-12-20

@@ -1,7 +1,7 @@
 ---
 sidebar_position: 11
 title: Journey سے LifeWell پر آنا
-description: "Journey سے LifeWell پر اندراجات کیسے لائیں، دونوں میں کیا فرق ہے اور قیمت کیا ہے۔ 2026-12-20 کو جانچا گیا۔"
+description: "Journey سے LifeWell پر اندراجات کیسے لائیں، دونوں میں کیا فرق ہے اور قیمت کیا ہے۔ 2026-12-20 کو جانچا گیا۔ Journey ایک خفیہ کردہ ڈائری ہے؛ LifeWell لوگوں اور منصوبوں کو بھی رکھتا ہے۔"
 topics: [comparison]
 last_update:
   date: 2026-12-20

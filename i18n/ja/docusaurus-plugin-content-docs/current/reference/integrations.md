@@ -1,6 +1,6 @@
 ---
 title: 外部サービス
-description: LifeWellが利用する外部サービス、それぞれの用途、受け取る情報、キーがない場合の動作。
+description: "Supabase から Google ログインまで、LifeWell がやり取りする外部サービスの一覧。用途、受け取るデータ、キーのないサービスが壊れずに読み飛ばされる理由。"
 keywords: [LifeWell外部サービス, サードパーティーサービス, Google Drive, Sentry, Amplitude, Clarity, OneSignal, Turnstile]
 topics: [reference, privacy]
 sidebar_position: 3

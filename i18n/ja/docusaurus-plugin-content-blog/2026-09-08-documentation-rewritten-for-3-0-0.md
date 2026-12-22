@@ -7,7 +7,7 @@ authors:
     url: https://lifewell.aoneahsan.com
     image_url: /img/logo.svg
 topics: [announcement, lifewell, docs, release]
-description: LifeWell 3.0.0は新しいバックエンドで再構築され、以前のドキュメントには現在の製品と異なる説明が残っていました。全ページを削除し、コードを確認して書き直しました。
+description: "LifeWell 3.0.0 は新しいバックエンドで作り直され、古いドキュメントはもう存在しない製品を説明していたため、すべてのページをコードをもとに書き直しました。"
 ---
 
 以前のサイトには、すでに提供を終了したiOSアプリ、当時は公開されていなかったブラウザー拡張機能、アプリが使わなくなったデータベース、実態とはほぼ逆の分析ツール構成が書かれていました。

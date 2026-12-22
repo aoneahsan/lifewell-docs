@@ -1,6 +1,6 @@
 ---
 title: 在网页上使用 LifeWell
-description: 用当前版本的浏览器打开 LifeWell，使用 Google 登录，即可开始记录。无需下载、填写注册表或配置。
+description: "在任何新版浏览器中打开 LifeWell，用 Google 登录即可开始记录。无需下载，没有密码表单，也不用事先设置任何东西。"
 keywords: [lifewell 网页应用, 使用 google 登录, 安装 lifewell]
 topics: [getting-started, web]
 sidebar_position: 1

@@ -1,7 +1,7 @@
 ---
 sidebar_position: 12
 title: Pasar de Tinybeans a LifeWell
-description: "Cómo pasar de Tinybeans a LifeWell, en qué se diferencian y cuánto cuesta cada uno. Revisado el 20 de diciembre de 2026."
+description: "Cómo pasar de Tinybeans a LifeWell, en qué se diferencian y cuánto cuesta cada uno. Revisado el 20 de diciembre de 2026. Tinybeans es el diario de fotos de un niño; LifeWell guarda a toda la familia."
 topics: [comparison]
 last_update:
   date: 2026-12-20

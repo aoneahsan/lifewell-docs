@@ -1,9 +1,10 @@
 ---
-title: Arquitetura
-description: Uma aplicação estática de página única sobre Postgres, com funções de borda apenas onde o navegador não pode guardar um segredo ou privilégio.
+title: "Arquitetura: o que roda onde no LifeWell"
+description: "Um aplicativo estático de página única sobre o Postgres, com funções edge só onde o navegador não deve guardar algo: o que roda onde e por que não existe um servidor próprio."
 keywords: [arquitetura LifeWell, supabase, react, vite, capacitor, funções de borda, spa]
 topics: [concepts, architecture]
 sidebar_position: 1
+sidebar_label: "Arquitetura"
 ---
 
 # Arquitetura

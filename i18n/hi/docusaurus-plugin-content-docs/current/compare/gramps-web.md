@@ -1,7 +1,7 @@
 ---
 sidebar_position: 6
 title: Gramps Web से LifeWell पर आना
-description: "Gramps Web से LifeWell पर कैसे आएँ, दोनों में क्या अंतर है और उनकी कीमत क्या है। जाँच की तारीख: 2026-12-20।"
+description: "Gramps Web से LifeWell पर कैसे आएँ, दोनों में क्या अंतर है और उनकी कीमत क्या है। जाँच की तारीख: 2026-12-20। Gramps Web खुद होस्ट की जाने वाली वंशावली है; LifeWell जीवित परिवार को रखता है।"
 topics: [comparison]
 last_update:
   date: 2026-12-20

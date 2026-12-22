@@ -6,7 +6,7 @@
     "message": "Feed"
   },
   "docs.feed.meta.description": {
-    "message": "Todas as publicações do blog de documentação do LifeWell, da mais recente à mais antiga, com links RSS e Atom para o seu leitor de feeds."
+    "message": "Todos os posts do blog da documentação do LifeWell, do mais recente ao mais antigo, com links RSS e Atom para o seu leitor de feeds e um breve resumo de cada post."
   },
   "docs.feed.intro": {
     "message": "Todas as publicações do blog de documentação do LifeWell, da mais recente à mais antiga."
@@ -122,11 +122,11 @@
     "description": "The ARIA label for the back to top button"
   },
   "theme.blog.archive.title": {
-    "message": "Arquivo",
+    "message": "Todos os posts da documentação do LifeWell",
     "description": "The page & hero title of the blog archive page"
   },
   "theme.blog.archive.description": {
-    "message": "Arquivo",
+    "message": "Todos os posts do blog da documentação do LifeWell, por ano do mais recente ao mais antigo, das notas de versão à reescrita desta documentação para a 3.0.0.",
     "description": "The page & hero description of the blog archive page"
   },
   "theme.blog.paginator.navAriaLabel": {
@@ -499,7 +499,7 @@
     "message": "Criado por Ahsan Mahmood"
   },
   "about.description": {
-    "message": "Por que Ahsan Mahmood criou o LifeWell, os marcos dessa história e onde encontrar seu trabalho com a Zaions."
+    "message": "Por que Ahsan Mahmood criou o LifeWell, os marcos datados que o trouxeram até aqui, como ele é construído e onde ver seus outros trabalhos com a Zaions e no aoneahsan.com."
   },
   "about.kicker": {
     "message": "Sobre o desenvolvedor"
@@ -613,7 +613,7 @@
     "message": "Acessar o LifeWell"
   },
   "apps.description": {
-    "message": "Todos os lugares onde o LifeWell está disponível: aplicativo web, aplicativo Android no Google Play e esta documentação."
+    "message": "Todos os lugares onde o LifeWell está disponível hoje: o app web em qualquer navegador atual, o app Android no Google Play e esta documentação em dez idiomas."
   },
   "apps.intro": {
     "message": "Uma conta, onde você estiver. Comece na web, leve o aplicativo no celular e mantenha estes guias por perto."
@@ -646,7 +646,7 @@
     "message": "As pessoas e os momentos da sua vida"
   },
   "home.description": {
-    "message": "Documentação pública do LifeWell, que reúne em um só lugar as pessoas e os momentos da sua vida: família, amigos, lembranças e planos, com o bem-estar ao redor. Web e Android."
+    "message": "Documentação pública do LifeWell, que guarda as pessoas e os momentos da sua vida em um só lugar: família, amigos, memórias e planos, na web e no Android."
   },
   "home.start.intro.label": {
     "message": "O que é o LifeWell"
@@ -829,7 +829,7 @@
     "message": "Produtos da Zaions"
   },
   "ecosystem.meta": {
-    "message": "Os outros produtos criados por Ahsan Mahmood na Zaions, com um caminho claro para conhecer cada um."
+    "message": "Os outros produtos que Ahsan Mahmood cria na Zaions, de jogos e mensagens a ferramentas de limpeza e pacotes para desenvolvedores, cada um com um link claro."
   },
   "ecosystem.kicker": {
     "message": "Outros lugares"
@@ -1499,5 +1499,17 @@
   },
   "home.guide.keeping.body": {
     "message": "Os guias são escritos pela equipe do LifeWell em dez idiomas e publicados sob a licença CC BY 4.0. Cada página mostra a data da última mudança e leva à sua própria fonte no GitHub, onde uma correção pode ser sugerida. Quando um guia e o aplicativo discordam, o aplicativo está certo, e é o guia que precisa ser corrigido."
+  },
+  "apps.meta.title": {
+    "message": "Baixe o LifeWell: web, Android e documentação",
+    "description": "The <title> of the page, longer than its h1"
+  },
+  "docs.feed.meta.title": {
+    "message": "Feed: todos os posts da documentação do LifeWell",
+    "description": "The <title> of the page, longer than its h1"
+  },
+  "docs.sitemap.meta.title": {
+    "message": "Mapa do site: todas as páginas da documentação",
+    "description": "The <title> of the page, longer than its h1"
   }
 }

@@ -1,6 +1,6 @@
 ---
 title: Outils et calculateurs
-description: Les suivis LifeWell et des liens vers les calculateurs ponctuels de ZTools. Les anciennes adresses redirigent vers les pages ZTools correspondantes.
+description: "LifeWell garde vos dossiers santé et famille et renvoie vers les calculateurs ponctuels de ZTools, un site distinct et entretenu. Les anciennes adresses des calculateurs y redirigent."
 keywords: [outils LifeWell, calculateurs de santé, IMC, minuteur d’intervalles, croissance infantile]
 topics: [features, tools]
 sidebar_position: 11

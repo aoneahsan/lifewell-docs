@@ -1,7 +1,7 @@
 ---
 sidebar_position: 19
 title: Passer d’Evernote à LifeWell
-description: "Comment passer d’Evernote à LifeWell, ce qui les distingue et leurs tarifs. Vérifié le 20 décembre 2026."
+description: "Comment passer d’Evernote à LifeWell, ce qui les distingue et leurs tarifs. Vérifié le 20 décembre 2026. Evernote est fait pour les notes seules ; LifeWell les range à côté des personnes."
 topics: [comparison]
 last_update:
   date: 2026-12-20

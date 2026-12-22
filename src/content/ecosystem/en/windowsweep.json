@@ -1,7 +1,7 @@
 {
   "card": "It's the one to run when a Windows machine has quietly lost disk space and you want each path named first.",
   "title": "windowsweep before a disk cleanup",
-  "intro": "windowsweep names the paths it might clear and starts with a dry-run. Personal files need a deliberate choice.",
+  "intro": "windowsweep names the Windows paths it might clear and starts with a dry-run, run through npx with no install. Personal files are chosen one row at a time.",
   "sections": [
     {
       "heading": "What is windowsweep for?",

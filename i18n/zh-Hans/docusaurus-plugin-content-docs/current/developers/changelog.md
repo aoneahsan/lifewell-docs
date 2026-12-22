@@ -1,6 +1,6 @@
 ---
 title: 开发者更新日志
-description: LifeWell API、MCP 服务器、Webhook 和日历订阅源的所有变更，最新的排在前面。
+description: "LifeWell API、MCP 服务器、Webhook 和日历订阅源的每一次变更，按从新到旧排列并注明日期。API 版本写在地址里，目前是 /v1。"
 keywords: [lifewell api 更新日志, lifewell api 变更, api 版本]
 topics: [developers, changelog]
 sidebar_position: 8

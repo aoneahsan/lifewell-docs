@@ -1,9 +1,10 @@
 ---
-title: مختصر تعارف
-description: ڈیش بورڈ، مینو، اوپر والی بار اور LifeWell کی شکل بدلنے والا ایک کنٹرول — تلاش شروع کرنے سے پہلے جانیں کہ چیزیں کہاں ہیں۔
+title: "ایپ کا ایک مختصر دورہ"
+description: "ڈیش بورڈ، حصوں میں بٹا مینو، اوپر کی پٹی، اور وہ واحد سیٹنگ جو LifeWell کی شکل بدلتی ہے: چیزیں کہاں ہیں، ڈھونڈنے سے پہلے ہی۔"
 keywords: [lifewell tour, lifewell dashboard, lifewell navigation]
 topics: [getting-started]
 sidebar_position: 4
+sidebar_label: "مختصر تعارف"
 ---
 
 # مختصر تعارف

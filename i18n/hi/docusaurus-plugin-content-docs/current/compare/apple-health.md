@@ -1,7 +1,7 @@
 ---
 sidebar_position: 28
 title: Apple Health से LifeWell पर आना
-description: "Apple Health से LifeWell पर कैसे आएँ, दोनों में क्या अंतर है और उनकी कीमत क्या है। जाँच की तारीख: 2026-12-20।"
+description: "Apple Health से LifeWell पर कैसे आएँ, दोनों में क्या अंतर है और उनकी कीमत क्या है। जाँच की तारीख: 2026-12-20। Apple Health एक Apple Watch पढ़ता है; LifeWell वेब और Android पर चलता है।"
 topics: [comparison]
 last_update:
   date: 2026-12-20

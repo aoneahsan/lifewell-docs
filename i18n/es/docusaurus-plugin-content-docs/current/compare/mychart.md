@@ -1,7 +1,7 @@
 ---
 sidebar_position: 29
 title: Pasar de MyChart a LifeWell
-description: "Cómo pasar de MyChart a LifeWell, en qué se diferencian y cuánto cuesta cada uno. Revisado el 26 de noviembre de 2026."
+description: "Cómo pasar de MyChart a LifeWell, en qué se diferencian y cuánto cuesta cada uno. Revisado el 26 de noviembre de 2026. MyChart muestra el historial de una clínica con Epic; LifeWell guarda el tuyo."
 topics: [comparison]
 last_update:
   date: 2026-12-22

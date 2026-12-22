@@ -1,7 +1,7 @@
 {
   "card": "Windows 电脑悄悄丢了磁盘空间、又想先看到每条路径时,运行的就是它。",
   "title": "windowsweep：清理磁盘前先预览",
-  "intro": "windowsweep 列出可能清理的路径，并先执行试运行。处理个人文件需要您明确选择。",
+  "intro": "windowsweep 先列出它能清理的 Windows 路径，并通过 npx 免安装地从试运行开始。个人文件需要逐行选择。",
   "sections": [
     {
       "heading": "windowsweep 用来做什么？",

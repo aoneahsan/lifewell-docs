@@ -1,7 +1,7 @@
 ---
 sidebar_position: 12
 title: "الانتقال من Tinybeans إلى LifeWell"
-description: "كيف تنتقل من Tinybeans إلى LifeWell، وأين يختلفان، وما تكلفة كل منهما. تم التحقق في 2026-12-20."
+description: "كيف تنتقل من Tinybeans إلى LifeWell، وأين يختلفان، وما تكلفة كل منهما. تم التحقق في 2026-12-20. Tinybeans يوميات صور لطفل، أما LifeWell فيحفظ العائلة كلها."
 topics: [comparison]
 last_update:
   date: 2026-12-20

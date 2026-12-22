@@ -1,6 +1,6 @@
 ---
 title: وائٹ لیبل اور لائسنس
-description: LifeWell کا وائٹ لیبل لائسنس کیا ہے، کس کے لیے ہے، ہم آپ کے لیے کیا چلاتے ہیں، اور ماخذی کوڈ مکمل خریدنے سے کیسے مختلف ہے۔
+description: "وائٹ لیبل لائسنس سے کوئی ادارہ LifeWell کو اپنے نام، لوگو اور رنگوں میں پیش کر سکتا ہے۔ ہم اسے آپ کے ڈومین پر ہوسٹ کرتے ہیں اور آپ کے لیے تازہ رکھتے ہیں۔"
 keywords: [lifewell white-label, white-label licence, lifewell licensing, lifewell buyout]
 topics: [white-label]
 sidebar_position: 1

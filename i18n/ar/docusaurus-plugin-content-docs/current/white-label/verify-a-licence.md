@@ -1,12 +1,13 @@
 ---
-title: "التحقق من ترخيص"
-description: "كيف تتحقق من ترخيص نسخة LifeWell بمفتاحها أو موقعها، وماذا تعني كل إجابة."
+title: "التحقق من ترخيص LifeWell بالعلامة البيضاء"
+description: "تحقق من أن نسخة من LifeWell مرخّصة بمفتاح ترخيصها أو بالملف الموجود على موقعها. الجواب يأتي من خدمة التراخيص لدينا، لا من النسخة نفسها أبداً."
 keywords: [التحقق من ترخيص lifewell, فحص ترخيص علامة خاصة, ملف الترخيص]
 topics: [white-label]
 sidebar_position: 5
 last_update:
   date: 2026-11-13
   author: فريق LifeWell
+sidebar_label: "التحقق من ترخيص"
 ---
 
 # التحقق من ترخيص \{#verify-a-licence}

@@ -1,7 +1,7 @@
 ---
 sidebar_position: 4
 title: 从 MyHeritage 转到 LifeWell
-description: "了解如何从 MyHeritage 转到 LifeWell、两者的区别和费用。核查日期：2026-12-20。"
+description: "了解如何从 MyHeritage 转到 LifeWell、两者的区别和费用。核查日期：2026-12-20。MyHeritage 追溯好几代；LifeWell 保存在世的人。"
 topics: [comparison]
 last_update:
   date: 2026-12-20

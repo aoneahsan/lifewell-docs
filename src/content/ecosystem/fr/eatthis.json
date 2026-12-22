@@ -1,7 +1,7 @@
 {
   "card": "C’est celle à consulter quand vous savez quel nutriment vous manque et cherchez les aliments qui l’apportent.",
   "title": "Eat This, quand la question porte sur les aliments",
-  "intro": "Eat This part de votre question sur les aliments — un nutriment, un ressenti ou un moment de la journée — puis vous aide à comparer une portion.",
+  "intro": "Eat This part de votre question sur l’alimentation (un nutriment, une sensation ou le moment de la journée), puis montre l’apport d’une portion et une option moins chère.",
   "sections": [
     {
       "heading": "Comment chercher un aliment ?",

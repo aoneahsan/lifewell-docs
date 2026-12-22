@@ -1,9 +1,10 @@
 ---
-title: Recordatorios
+title: "Recordatorios: interruptores y horas de silencio"
 description: Qué puede enviarte LifeWell, cuándo y en qué dispositivo. Tres controles generales, horas de silencio y por qué la aplicación no solicita alarmas exactas en Android.
 keywords: [recordatorios de lifewell, recordatorio de medicación, recordatorio de citas, horas de silencio, notificaciones de android]
 topics: [features, everyday]
 sidebar_position: 2
+sidebar_label: "Recordatorios"
 ---
 
 # Recordatorios \{#reminders}

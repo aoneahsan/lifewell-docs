@@ -1,6 +1,6 @@
 ---
 title: Le programme de parrainage
-description: Invitez quelqu’un. Une inscription confirmée donne des points, un badge et, au-delà d’un seuil, un mois d’offre payante. Tous les chiffres sont réglables par l’administration.
+description: "Invitez quelqu’un : une inscription confirmée rapporte des points, un badge et, au-delà d’un seuil, un mois d’abonnement payant. Chaque nombre est un réglage d’administration, pas une constante."
 keywords: [parrainage LifeWell, inviter un proche, récompenses de parrainage, mois offert]
 topics: [features, plans]
 sidebar_position: 8

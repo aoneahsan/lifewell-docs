@@ -1,9 +1,10 @@
 ---
-title: Rappels
+title: "Rappels : interrupteurs et heures calmes"
 description: "Ce que LifeWell peut vous rappeler, quand et sur quel appareil : trois interrupteurs généraux, des heures calmes et aucune autorisation d’alarme exacte sur Android."
 keywords: [rappels LifeWell, rappel de médicament, rappel de rendez-vous, heures calmes, notifications Android]
 topics: [features, everyday]
 sidebar_position: 2
+sidebar_label: "Rappels"
 ---
 
 # Rappels

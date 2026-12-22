@@ -1,7 +1,7 @@
 ---
 sidebar_position: 27
 title: "الانتقال من Bearable إلى LifeWell"
-description: "نقل تاريخك من Bearable إلى LifeWell، والفروق والأسعار. روجعت في 2026-12-20."
+description: "نقل تاريخك من Bearable إلى LifeWell، والفروق والأسعار. روجعت في 2026-12-20. يرسم Bearable الأعراض عبر الأشهر، أما LifeWell فيضع الأشخاص أولاً."
 topics: [comparison]
 last_update:
   date: 2026-12-20

@@ -1,7 +1,7 @@
 ---
 sidebar_position: 13
 title: Migrar do Monica para o LifeWell
-description: "Como migrar do Monica para o LifeWell, as diferenças e os preços de cada um. Conferido em 20/12/2026."
+description: "Como migrar do Monica para o LifeWell, as diferenças e os preços de cada um. Conferido em 20/12/2026. O Monica é um CRM pessoal auto-hospedado; o LifeWell soma memórias e saúde."
 topics: [comparison]
 last_update:
   date: 2026-12-20

@@ -1,6 +1,6 @@
 ---
 title: Изменения для разработчиков
-description: Все изменения API LifeWell, сервера MCP, вебхуков и календарных лент, начиная с новых.
+description: "Каждое изменение в API LifeWell, сервере MCP, вебхуках и календарных подписках, от нового к старому и с датами. Версия API указана в его адресе, сегодня это /v1."
 keywords: [изменения API LifeWell, версии API, обновления для разработчиков]
 topics: [developers, changelog]
 sidebar_position: 8

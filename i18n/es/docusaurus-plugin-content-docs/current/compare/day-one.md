@@ -1,7 +1,7 @@
 ---
 sidebar_position: 7
 title: Pasar de Day One a LifeWell
-description: "Cómo pasar de Day One a LifeWell, sus diferencias y precios. Comprobado el 20 de diciembre de 2026."
+description: "Cómo pasar de Day One a LifeWell, sus diferencias y precios. Comprobado el 20 de diciembre de 2026. Day One es un diario diario; LifeWell guarda a las personas que lo rodean."
 topics: [comparison]
 last_update:
   date: 2026-12-20

@@ -6,7 +6,7 @@ import Translate, {translate} from '@docusaurus/Translate';
 
 /** The owner vision and dated LifeWell milestones, from approved project records. */
 export default function AboutDeveloper() {
-  return <Layout title={translate({id: 'about.title', message: 'Built by Ahsan Mahmood'})} description={translate({id: 'about.description', message: 'Why Ahsan Mahmood made LifeWell, the milestones that brought it here, and where to find his work with Zaions.'})}>
+  return <Layout title={translate({id: 'about.title', message: 'Built by Ahsan Mahmood'})} description={translate({id: 'about.description', message: 'Why Ahsan Mahmood made LifeWell, the dated milestones that brought it here, how it is built, and where to find his other work with Zaions and on aoneahsan.com.'})}>
     <StructuredData type="about" />
     <main className="eco-page container eco-about">
       <span className="eco-kicker"><Translate id="about.kicker">About the developer</Translate></span>

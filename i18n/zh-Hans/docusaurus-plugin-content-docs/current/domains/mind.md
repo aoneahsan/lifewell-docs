@@ -1,9 +1,10 @@
 ---
-title: 心灵
-description: 日记、呼吸引导、助眠声音、心情、感恩记录和工作间歇提醒——可供日后回看，但不会被评分。
+title: "心灵：日记、呼吸与助眠声音"
+description: "日记、呼吸引导和助眠声音，心情、感恩和伏案时的身心状态，都存放在您可以重读的地方。这个板块里的内容都不打分。"
 keywords: [lifewell 心灵, 心情日记, 感恩日记, 呼吸练习, 心理健康记录]
 topics: [domains, mind]
 sidebar_position: 7
+sidebar_label: "心灵"
 ---
 
 # 心灵

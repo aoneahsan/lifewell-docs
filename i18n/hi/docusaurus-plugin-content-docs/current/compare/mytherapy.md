@@ -1,7 +1,7 @@
 ---
 sidebar_position: 25
 title: MyTherapy से LifeWell पर आना
-description: "MyTherapy से LifeWell पर कैसे आएँ, दोनों में क्या अंतर है और उनकी कीमत क्या है। जाँच की तारीख: 2026-12-20।"
+description: "MyTherapy से LifeWell पर कैसे आएँ, दोनों में क्या अंतर है और उनकी कीमत क्या है। जाँच की तारीख: 2026-12-20। MyTherapy आपकी खुराक याद दिलाता है; LifeWell लोगों और पलों को भी रखता है।"
 topics: [comparison]
 last_update:
   date: 2026-12-20

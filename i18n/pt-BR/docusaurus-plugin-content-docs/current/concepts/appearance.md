@@ -1,9 +1,10 @@
 ---
-title: Aparência
+title: "Aparência: tema, cor, texto e movimento"
 description: Um ícone e um painel para tema, cores, cantos, densidade, tamanho do texto, fonte, superfícies e movimento. As escolhas são aplicadas antes de a página aparecer.
 keywords: [tema LifeWell, modo escuro, opções de aparência, tamanho do texto, movimento reduzido]
 topics: [concepts, appearance]
 sidebar_position: 5
+sidebar_label: "Aparência"
 ---
 
 # Aparência

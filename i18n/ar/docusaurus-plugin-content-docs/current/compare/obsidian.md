@@ -1,7 +1,7 @@
 ---
 sidebar_position: 23
 title: "الانتقال من Obsidian إلى LifeWell"
-description: "نقل ما تحتاجه من Obsidian إلى LifeWell، والفروق والأسعار. روجعت في 2026-12-20."
+description: "نقل ما تحتاجه من Obsidian إلى LifeWell، والفروق والأسعار. روجعت في 2026-12-20. يحفظ Obsidian ملفات ملاحظات عادية، أما LifeWell فيحفظ سجلاً منظماً."
 topics: [comparison]
 last_update:
   date: 2026-12-20

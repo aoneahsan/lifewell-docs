@@ -1,9 +1,10 @@
 ---
-title: 回忆
-description: 照片、相册、剪贴簿，以及让回忆以后仍能读懂的说明——文件本身留在您自己的 Google Drive 中。
+title: "回忆：照片、相册与说明"
+description: "照片、相册、剪贴簿，以及让日后翻看时仍能看懂的说明、日期和人物。文件本身保存在您自己的 Google 云端硬盘里。"
 keywords: [lifewell 回忆, 相册, 剪贴簿, google drive 照片, 保存回忆]
 topics: [domains, memories]
 sidebar_position: 3
+sidebar_label: "回忆"
 ---
 
 # 回忆

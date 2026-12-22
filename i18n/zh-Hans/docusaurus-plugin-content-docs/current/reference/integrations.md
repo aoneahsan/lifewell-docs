@@ -1,6 +1,6 @@
 ---
 title: 第三方服务
-description: LifeWell 使用的每项外部服务、用途、接收的数据，以及未配置密钥时的行为。
+description: "LifeWell 对接的每一项外部服务，从 Supabase 到 Google 登录：用途是什么、收到什么，以及没有密钥的服务为什么会被跳过而不是出错。"
 keywords: [lifewell 第三方服务, google drive, sentry, amplitude, clarity, onesignal, turnstile]
 topics: [reference, privacy]
 sidebar_position: 3

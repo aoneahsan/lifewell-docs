@@ -6,7 +6,7 @@
     "message": "动态"
   },
   "docs.feed.meta.description": {
-    "message": "LifeWell 文档博客的所有文章，按最新发布排序，并提供 RSS 和 Atom 链接供阅读器订阅。"
+    "message": "LifeWell 文档博客的全部文章，按从新到旧排列，提供适用于阅读器的 RSS 和 Atom 链接，以及每篇文章的简短摘要。"
   },
   "docs.feed.intro": {
     "message": "LifeWell 文档博客的所有文章，最新发布的排在前面。"
@@ -122,11 +122,11 @@
     "description": "The ARIA label for the back to top button"
   },
   "theme.blog.archive.title": {
-    "message": "归档",
+    "message": "LifeWell 文档的全部文章",
     "description": "The page & hero title of the blog archive page"
   },
   "theme.blog.archive.description": {
-    "message": "文章归档",
+    "message": "LifeWell 文档博客的全部文章，按年份从新到旧排列，从版本说明到为 3.0.0 重写这份文档。",
     "description": "The page & hero description of the blog archive page"
   },
   "theme.blog.paginator.navAriaLabel": {
@@ -499,7 +499,7 @@
     "message": "由 Ahsan Mahmood 创建"
   },
   "about.description": {
-    "message": "了解 Ahsan Mahmood 为何创建 LifeWell、项目走到今天的重要节点，以及他在 Zaions 的其他作品。"
+    "message": "Ahsan Mahmood 为什么做 LifeWell，一路走来带日期的节点，它是怎么构建的，以及在哪里看到他在 Zaions 和 aoneahsan.com 上的其他作品。"
   },
   "about.kicker": {
     "message": "关于开发者"
@@ -613,7 +613,7 @@
     "message": "获取 LifeWell"
   },
   "apps.description": {
-    "message": "LifeWell 已发布的所有入口：网页应用、Google Play 上的 Android 应用，以及这份文档。"
+    "message": "目前可以使用 LifeWell 的所有地方：任何新版浏览器中的网页应用、Google Play 上的 Android 应用，以及这份十种语言的文档。"
   },
   "apps.intro": {
     "message": "一个账号，随处接续。在网页上开始，带到手机上；需要时，随时打开这些指南。"
@@ -646,7 +646,7 @@
     "message": "您生活中的人和时刻"
   },
   "home.description": {
-    "message": "LifeWell 公共文档。它把家人、朋友、回忆和计划留在同一个地方，身心健康的内容围绕在旁。适用于网页和 Android。"
+    "message": "LifeWell 的公开文档。LifeWell 把您生活中的人和时刻留在同一个地方：家人、朋友、回忆和计划，支持网页和 Android。"
   },
   "home.start.intro.label": {
     "message": "LifeWell 是什么"
@@ -829,7 +829,7 @@
     "message": "Zaions 的产品"
   },
   "ecosystem.meta": {
-    "message": "Ahsan Mahmood 在 Zaions 开发的其他产品，并提供清晰的访问入口。"
+    "message": "Ahsan Mahmood 在 Zaions 开发的其他产品，从游戏和通讯到清理工具和开发者软件包，每一个都附有清晰的链接。"
   },
   "ecosystem.kicker": {
     "message": "其他产品"
@@ -1499,5 +1499,17 @@
   },
   "home.guide.keeping.body": {
     "message": "这些指南由 LifeWell 团队以十种语言撰写，采用 CC BY 4.0 许可发布。每个页面都注明最后修改日期，并链接到它在 GitHub 上的源文件，您可以在那里提出更正。指南与应用不一致时，以应用为准，需要修改的是指南。"
+  },
+  "apps.meta.title": {
+    "message": "获取 LifeWell：网页、Android 与文档",
+    "description": "The <title> of the page, longer than its h1"
+  },
+  "docs.feed.meta.title": {
+    "message": "订阅源：LifeWell 文档的全部文章",
+    "description": "The <title> of the page, longer than its h1"
+  },
+  "docs.sitemap.meta.title": {
+    "message": "站点地图：LifeWell 文档的全部页面",
+    "description": "The <title> of the page, longer than its h1"
   }
 }

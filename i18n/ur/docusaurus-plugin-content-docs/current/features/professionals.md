@@ -1,9 +1,10 @@
 ---
-title: پیشہ ور افراد
-description: خود کو درج کرنے والے پیشہ وروں کی فہرست۔ LifeWell کسی کی اہلیت نہیں جانچتا؛ رجسٹریشن نمبر اور سرکاری فہرست کا رابطہ دیتا ہے تاکہ آپ خود جانچ سکیں۔
+title: "ماہرین کی ڈائریکٹری"
+description: "ان ماہرین کی ڈائریکٹری جنہوں نے خود کو درج کیا۔ LifeWell کسی کی اہلیت کی تصدیق نہیں کرتا؛ وہ رجسٹریشن نمبر دکھاتا ہے اور رجسٹر کا لنک دیتا ہے تاکہ آپ خود جانچ لیں۔"
 keywords: [lifewell professionals, practitioner directory, professional register, consultation]
 topics: [features, people]
 sidebar_position: 5
+sidebar_label: "پیشہ ور افراد"
 ---
 
 # پیشہ ور افراد

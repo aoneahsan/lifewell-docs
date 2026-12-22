@@ -1,7 +1,7 @@
 {
   "card": "当视频需要放慢、循环播放并在精确时间点加笔记时,装的就是它。",
   "title": "Video Controls Plus：掌控网页视频",
-  "intro": "Video Controls Plus 为各网站上的 HTML5 视频提供播放控制。速度、循环片段和逐帧操作，让您看得更细。",
+  "intro": "Video Controls Plus 在任何网站的 HTML5 视频旁放上播放控制。0.1× 到 16× 的速度、A–B 循环和逐帧步进，方便仔细看。",
   "sections": [
     {
       "heading": "它能控制哪些视频？",

@@ -1,7 +1,7 @@
 ---
 sidebar_position: 21
 title: "الانتقال من TickTick إلى LifeWell"
-description: "استخدام TickTick بجانب LifeWell، والفروق والأسعار. روجعت في 2026-12-20."
+description: "استخدام TickTick بجانب LifeWell، والفروق والأسعار. روجعت في 2026-12-20. يجمع TickTick المهام والعادات والتقويم، وليس في LifeWell قائمة مهام."
 topics: [comparison]
 last_update:
   date: 2026-12-20

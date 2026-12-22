@@ -1,7 +1,7 @@
 ---
 sidebar_position: 33
 title: One MedicalからLifeWellへ移る
-description: "One MedicalからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。"
+description: "One MedicalからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。One Medical は米国のクリニックで、LifeWell はあなた自身の記録です。"
 topics: [comparison]
 last_update:
   date: 2026-12-20

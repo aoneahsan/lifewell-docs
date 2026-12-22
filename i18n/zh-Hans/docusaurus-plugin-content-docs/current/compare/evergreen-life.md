@@ -1,7 +1,7 @@
 ---
 sidebar_position: 31
 title: 从 Evergreen Life 转到 LifeWell
-description: "了解如何从 Evergreen Life 转到 LifeWell、两者的区别和费用。核查日期：2026-12-20。"
+description: "了解如何从 Evergreen Life 转到 LifeWell、两者的区别和费用。核查日期：2026-12-20。Evergreen Life 连接英格兰的全科医生记录和续方。"
 topics: [comparison]
 last_update:
   date: 2026-12-20

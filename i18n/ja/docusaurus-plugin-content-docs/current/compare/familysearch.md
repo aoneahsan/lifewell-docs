@@ -1,7 +1,7 @@
 ---
 sidebar_position: 2
 title: FamilySearchからLifeWellへ移る
-description: "FamilySearchからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。"
+description: "FamilySearchからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。FamilySearch は世界で共有する家系図で、LifeWell は自分の家族を残します。"
 topics: [comparison]
 last_update:
   date: 2026-12-20

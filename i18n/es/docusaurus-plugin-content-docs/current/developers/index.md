@@ -1,6 +1,6 @@
 ---
 title: Conectar LifeWell con otras aplicaciones
-description: "Cuatro formas en que algo externo puede acceder a tu registro: un calendario mediante un feed, un programa con un token, un asistente de IA por MCP y otra aplicación mediante webhooks."
+description: "Cuatro formas en que algo externo puede llegar a tu registro de LifeWell: feeds de calendario, tokens de acceso, un asistente de IA por MCP y webhooks, cada una abierta por ti."
 keywords: [conectar lifewell, api lifewell, mcp lifewell, webhooks, calendario lifewell]
 topics: [developers, api]
 sidebar_position: 1

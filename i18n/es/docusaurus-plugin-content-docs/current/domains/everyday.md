@@ -1,9 +1,10 @@
 ---
-title: Lo cotidiano
-description: "Calendario, citas, notas, lugares guardados, recordatorios y lista de compras: la semana corriente que mantiene unido lo demás."
+title: "Día a día: calendario, notas y listas"
+description: "Calendario, citas, notas, lugares guardados, recordatorios y la lista de la compra: la semana normal que sostiene todo lo demás, y el área que más se abre."
 keywords: [calendario lifewell, citas, notas, recordatorios, lista de compras]
 topics: [domains, everyday]
 sidebar_position: 4
+sidebar_label: "Lo cotidiano"
 ---
 
 # Lo cotidiano \{#everyday}

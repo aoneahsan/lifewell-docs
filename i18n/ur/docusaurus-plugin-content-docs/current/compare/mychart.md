@@ -1,7 +1,7 @@
 ---
 sidebar_position: 29
 title: MyChart سے LifeWell پر آنا
-description: "MyChart سے LifeWell پر ریکارڈ کیسے لائیں، دونوں میں کیا فرق ہے اور قیمت کیا ہے۔ 2026-12-22 کو جانچا گیا۔"
+description: "MyChart سے LifeWell پر ریکارڈ کیسے لائیں، دونوں میں کیا فرق ہے اور قیمت کیا ہے۔ 2026-12-22 کو جانچا گیا۔ MyChart Epic والے ایک کلینک کا ریکارڈ دکھاتا ہے؛ LifeWell آپ کا اپنا رکھتا ہے۔"
 topics: [comparison]
 last_update:
   date: 2026-12-22

@@ -1,7 +1,7 @@
 ---
 sidebar_position: 20
 title: Переход с Todoist на LifeWell
-description: "Как перейти с Todoist на LifeWell, чем они различаются и сколько стоят. Проверено 20 декабря 2026 г."
+description: "Как перейти с Todoist на LifeWell, чем они различаются и сколько стоят. Проверено 20 декабря 2026 г. Todoist это список дел на сегодня; в LifeWell нет никакого списка дел."
 topics: [comparison]
 last_update:
   date: 2026-12-20

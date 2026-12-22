@@ -1,6 +1,6 @@
 ---
 title: بیرونی خدمات
-description: LifeWell کن بیرونی خدمات سے رابطہ کرتا ہے، ہر خدمت کس کام کی ہے، اسے کیا معلومات ملتی ہیں، اور کلید نہ ہونے پر کیا ہوتا ہے۔
+description: "ہر بیرونی سروس جس سے LifeWell بات کرتا ہے، Supabase سے Google لاگ اِن تک: وہ کس لیے ہے، اسے کیا ملتا ہے، اور بغیر کلید والی سروس ٹوٹنے کے بجائے کیوں چھوڑ دی جاتی ہے۔"
 keywords: [lifewell integrations, third party services, google drive, sentry, amplitude, clarity, onesignal, turnstile]
 topics: [reference, privacy]
 sidebar_position: 3

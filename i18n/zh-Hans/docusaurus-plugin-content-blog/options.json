@@ -1,10 +1,10 @@
 {
   "title": {
-    "message": "博客",
+    "message": "LifeWell 文档博客",
     "description": "The title for the blog used in SEO"
   },
   "description": {
-    "message": "来自 LifeWell 团队的更新和发布说明：应用改了什么，以及为什么修改。",
+    "message": "LifeWell 团队的动态和版本说明：应用和这份文档改了什么、为什么改，以及这对您保存的记录意味着什么。",
     "description": "The description for the blog used in SEO"
   },
   "sidebar.title": {

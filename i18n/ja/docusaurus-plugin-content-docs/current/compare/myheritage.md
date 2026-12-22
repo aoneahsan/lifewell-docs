@@ -1,7 +1,7 @@
 ---
 sidebar_position: 4
 title: MyHeritageからLifeWellへ移る
-description: "MyHeritageからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。"
+description: "MyHeritageからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。MyHeritage は何世代もさかのぼり、LifeWell は今を生きる人を残します。"
 topics: [comparison]
 last_update:
   date: 2026-12-20

@@ -1,9 +1,10 @@
 ---
-title: Fases da vida
+title: "Fases da vida: ciclo, gravidez e primeiros anos"
 description: Ciclo, tentativa de engravidar, ovulação, SOP, menopausa, gravidez e os primeiros anos de uma criança — seis telas cuja presença no menu depende de uma resposta do perfil.
 keywords: [acompanhar ciclo LifeWell, menstruação, fertilidade, menopausa, acompanhamento de bebê, gráfico de crescimento]
 topics: [domains, stages]
 sidebar_position: 8
+sidebar_label: "Fases da vida"
 ---
 
 # Fases da vida

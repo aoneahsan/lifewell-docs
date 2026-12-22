@@ -1,7 +1,7 @@
 ---
 sidebar_position: 26
 title: Passer de CareClinic à LifeWell
-description: "Comment passer de CareClinic à LifeWell, ce qui les distingue et ce qu'ils coûtent. Vérifié le 20 décembre 2026."
+description: "Comment passer de CareClinic à LifeWell, ce qui les distingue et ce qu'ils coûtent. Vérifié le 20 décembre 2026. CareClinic gère une maladie chronique ; LifeWell garde toute une vie."
 topics: [comparison]
 last_update:
   date: 2026-12-20

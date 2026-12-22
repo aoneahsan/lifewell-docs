@@ -1,9 +1,10 @@
 ---
-title: 買い物リスト
-description: 食事やレシピから作るか手で書き、買い物をする人にアカウント不要のテキストとして共有できるリストです。
+title: "食事とレシピから作る買い物リスト"
+description: "食事プラン、保存した食事やレシピから作る、または手で書く買い物リスト。店でチェックし、アカウント不要のテキストとして共有できます。"
 keywords: [lifewell shopping list, meal planner shopping list, share shopping list, 買い物リスト]
 topics: [features, everyday, health]
 sidebar_position: 9
+sidebar_label: "買い物リスト"
 ---
 
 # 買い物リスト

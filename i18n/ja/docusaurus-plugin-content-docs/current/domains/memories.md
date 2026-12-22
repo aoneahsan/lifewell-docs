@@ -1,9 +1,10 @@
 ---
-title: 思い出
-description: 写真、アルバム、スクラップブック、あとで読み返せる説明文を残します。ファイル自体は自分のGoogle Driveに保存されます。
+title: "思い出：写真、アルバム、キャプション"
+description: "写真、アルバム、スクラップブック、そして後で見返したときに意味がわかるキャプション、日付、人物。ファイル本体はあなた自身の Google ドライブに保存されます。"
 keywords: [lifewell memories, photo album, scrapbook, google drive photos, memory keeping, 思い出]
 topics: [domains, memories]
 sidebar_position: 3
+sidebar_label: "思い出"
 ---
 
 # 思い出

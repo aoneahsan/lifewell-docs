@@ -1,7 +1,7 @@
 {
   "card": "C’est celui sur lequel tourne un laboratoire d’analyses quand chaque échantillon doit aller de la demande au résultat publié dans un seul système.",
   "title": "LabFlow, du prélèvement au résultat",
-  "intro": "LabFlow suit le travail d’un laboratoire de diagnostic, du patient et de la demande jusqu’à l’échantillon, au résultat et à sa diffusion. Chaque transmission a sa place.",
+  "intro": "LabFlow suit le travail d’un laboratoire d’analyses, du patient et de la demande à l’échantillon, au résultat et à sa diffusion. Chaque passage a sa place, et chaque résultat est validé.",
   "sections": [
     {
       "heading": "Quel travail couvre LabFlow ?",

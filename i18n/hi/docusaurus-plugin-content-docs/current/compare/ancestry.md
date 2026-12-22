@@ -1,7 +1,7 @@
 ---
 sidebar_position: 3
 title: Ancestry से LifeWell पर आना
-description: "Ancestry से LifeWell पर कैसे आएँ, दोनों में क्या अंतर है और उनकी कीमत क्या है। जाँच की तारीख: 2026-12-20।"
+description: "Ancestry से LifeWell पर कैसे आएँ, दोनों में क्या अंतर है और उनकी कीमत क्या है। जाँच की तारीख: 2026-12-20। Ancestry पुराने रिकॉर्ड खोजता है; LifeWell उन लोगों को रखता है जिन्हें आप जानते हैं।"
 topics: [comparison]
 last_update:
   date: 2026-12-20

@@ -1,6 +1,6 @@
 ---
 title: 紹介プログラム
-description: 招待した人の登録が確認されるとポイントとバッジが付き、条件を満たすと有料プランが1か月延長されます。数値はすべて管理画面の設定です。
+description: "誰かを招待すると、確認済みの登録ごとにポイントとバッジ、一定数を超えると有料プランが一か月付きます。数値はすべて管理者の設定で、固定値ではありません。"
 keywords: [lifewell referral, invite a friend, referral rewards, free month, 紹介プログラム]
 topics: [features, plans]
 sidebar_position: 8

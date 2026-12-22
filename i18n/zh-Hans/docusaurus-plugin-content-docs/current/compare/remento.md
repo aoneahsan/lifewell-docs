@@ -1,7 +1,7 @@
 ---
 sidebar_position: 9
 title: 从 Remento 转到 LifeWell
-description: "了解如何从 Remento 转到 LifeWell、两者的区别和费用。核查日期：2026-12-20。"
+description: "了解如何从 Remento 转到 LifeWell、两者的区别和费用。核查日期：2026-12-20。Remento 把父母的声音做成一本书；LifeWell 保存回忆。"
 topics: [comparison]
 last_update:
   date: 2026-12-20

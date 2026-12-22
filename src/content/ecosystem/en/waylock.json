@@ -1,7 +1,7 @@
 {
   "card": "It's the one being tested for a day of many stops in the right order; it is in internal testing, with no public install yet.",
   "title": "Waylock for the stops that must stay",
-  "intro": "Waylock lets a driver hold chosen stops in place and reorder the rest. A wrong turn does not erase the intended route.",
+  "intro": "Waylock lets a driver hold chosen stops in place and reorder the rest, beside Google Maps on Android. A wrong turn does not erase the intended route.",
   "sections": [
     {
       "heading": "Who is Waylock for?",

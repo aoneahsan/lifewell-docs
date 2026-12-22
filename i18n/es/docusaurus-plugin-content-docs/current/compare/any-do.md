@@ -1,7 +1,7 @@
 ---
 sidebar_position: 22
 title: Pasar de Any.do a LifeWell
-description: "Cómo pasar de Any.do a LifeWell, sus diferencias y precios. Comprobado el 20 de diciembre de 2026."
+description: "Cómo pasar de Any.do a LifeWell, sus diferencias y precios. Comprobado el 20 de diciembre de 2026. Any.do comparte tareas de casa y compras; LifeWell no tiene lista de tareas."
 topics: [comparison]
 last_update:
   date: 2026-12-20

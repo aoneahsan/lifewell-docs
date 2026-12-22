@@ -1,9 +1,10 @@
 ---
-title: Historial de cambios
-description: LifeWell 3.0 (versión 3.22.0) fue una reconstrucción completa con una base nueva. Las versiones 3.23 a 3.25 llegaron en octubre de 2026. Cambios, eliminaciones, correcciones y reinicio de datos.
+title: "Historial de cambios: LifeWell 3.0 y después"
+description: "LifeWell 3.0 (versión 3.22.0) es una reconstrucción completa sobre un backend nuevo, seguida de las versiones 3.23 a 3.25 en octubre de 2026: qué es nuevo, qué se quitó, qué se corrigió y el reinicio."
 keywords: [lifewell 3.0, lifewell 3.22.0, historial de cambios, notas de versión, novedades]
 topics: [about, changelog]
 sidebar_position: 2
+sidebar_label: "Historial de cambios"
 ---
 
 # Historial de cambios \{#changelog}

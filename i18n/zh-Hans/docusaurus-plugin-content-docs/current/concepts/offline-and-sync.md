@@ -1,9 +1,10 @@
 ---
-title: 离线与同步
-description: 连接中断时，LifeWell 会暂停应用；您也可以选择先把受支持的快速记录留在这台设备上，等网络恢复再送出。
+title: "离线与同步：网络断开时"
+description: "网络断开时 LifeWell 会暂停应用，恢复后无需刷新即可继续，期间还可以选择把快速记录先保存在这台设备上。"
 keywords: [lifewell 离线, 离线记录, 同步, 无网络连接, 离线可用]
 topics: [concepts, offline]
 sidebar_position: 4
+sidebar_label: "离线与同步"
 ---
 
 # 离线与同步

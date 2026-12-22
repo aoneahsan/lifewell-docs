@@ -1,6 +1,6 @@
 ---
 title: Histórico de mudanças para desenvolvedores
-description: Todas as mudanças na API, no servidor MCP, nos webhooks e nos feeds de calendário do LifeWell, da mais recente à mais antiga.
+description: "Cada mudança na API do LifeWell, no servidor MCP, nos webhooks e nos feeds de calendário, da mais recente à mais antiga e datada. A versão da API fica no endereço, hoje /v1."
 keywords: [histórico api lifewell, mudanças api lifewell, versões da api]
 topics: [developers, changelog]
 sidebar_position: 8

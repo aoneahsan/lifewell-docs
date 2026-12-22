@@ -1,9 +1,10 @@
 ---
-title: Personas
-description: "El punto de partida de LifeWell: tú, las personas importantes y lo que sabes de ellas. Árboles familiares y laborales, conexiones, lugares, mensajes, comunidad, profesionales y donación de sangre."
+title: "Personas: familia, amigos y trabajo"
+description: "Donde empieza LifeWell: tú, las personas que importan y lo que sabes de ellas. Árboles de familia y de trabajo, conexiones, lugares, mensajes, comunidad y directorios."
 keywords: [árbol familiar de lifewell, árbol laboral, contactos, selector de contactos, foto de identificación, comunidad, chats, profesionales, donantes de sangre]
 topics: [domains, people]
 sidebar_position: 2
+sidebar_label: "Personas"
 ---
 
 # Personas \{#people}

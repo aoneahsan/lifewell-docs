@@ -1,11 +1,12 @@
 ---
 id: intro
-title: LifeWell
-description: LifeWell réunit les personnes et les moments de votre vie — famille, amis, souvenirs et projets, avec le bien-être autour. Sur le Web et Android, sous votre contrôle.
+title: "LifeWell : personnes et moments au même endroit"
+description: "LifeWell garde les personnes et les moments de votre vie au même endroit : famille et amis, ce que vous savez d’eux, vos souvenirs et vos projets. Sur le web et sur Android."
 keywords: [LifeWell, compagnon de vie, arbre généalogique, proches, souvenirs, famille et amis, application Android]
 topics: [overview, getting-started]
 slug: /intro
 sidebar_position: 1
+sidebar_label: "LifeWell"
 ---
 
 # LifeWell

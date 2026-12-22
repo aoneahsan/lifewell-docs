@@ -1,9 +1,10 @@
 ---
-title: ذہن
-description: ڈائری، سانس کی رہنمائی، نیند کی آوازیں، کیفیت، شکر گزاری اور کام کے دوران وقفے — سب دوبارہ پڑھنے کے لیے، کسی اسکور کے بغیر۔
+title: "ذہن: ڈائری، سانس اور نیند کی آوازیں"
+description: "ایک ڈائری، رہنمائی والی سانس اور نیند کی آوازیں، موڈ، شکرگزاری اور میز پر تندرستی، وہاں رکھی ہوئی جہاں آپ انہیں دوبارہ پڑھ سکیں۔ اس حصے میں کسی چیز کو نمبر نہیں ملتے۔"
 keywords: [lifewell mind, mood journal, gratitude journal, breathing exercise, mental health tracking]
 topics: [domains, mind]
 sidebar_position: 7
+sidebar_label: "ذہن"
 ---
 
 # ذہن

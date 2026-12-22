@@ -1,9 +1,10 @@
 ---
-title: 数据模型
-description: LifeWell 如何保存生活记录：每个概念一张表、所有记录工具共用一份存储，以及影响整个系统的三项决定。
+title: "LifeWell 记录背后的数据模型"
+description: "LifeWell 如何把一个人的生活存进 Postgres：一个概念一张表，每个记录功能背后同一个存储，以及决定上层一切的三项选择。"
 keywords: [lifewell 数据模型, postgres 结构, 测量记录, 追踪数据, 数据库设计]
 topics: [concepts, architecture]
 sidebar_position: 2
+sidebar_label: "数据模型"
 ---
 
 # 数据模型

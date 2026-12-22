@@ -1,7 +1,7 @@
 ---
 sidebar_position: 15
 title: 从 Dex 转到 LifeWell
-description: "了解如何从 Dex 转到 LifeWell、两者的区别和费用。核查日期：2026-12-20。"
+description: "了解如何从 Dex 转到 LifeWell、两者的区别和费用。核查日期：2026-12-20。Dex 同步 LinkedIn 和邮件；LifeWell 保存您熟悉的人。"
 topics: [comparison]
 last_update:
   date: 2026-12-20

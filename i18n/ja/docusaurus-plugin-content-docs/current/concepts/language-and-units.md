@@ -1,9 +1,10 @@
 ---
-title: 言語と単位
-description: LifeWellのアプリ、ドキュメント、ブラウザー拡張機能は10言語に対応します。測定単位の選択は言語とは別です。
+title: "10 の言語と、言語から独立した単位"
+description: "LifeWell はアプリ、ドキュメント、拡張機能で 10 言語に対応し、アラビア語とウルドゥー語は右から左のレイアウトで表示します。単位は言語とは別に選べます。"
 keywords: [lifewell language, translation, i18n, metric imperial units, en-GB, 言語と単位]
 topics: [concepts, i18n, accessibility]
 sidebar_position: 6
+sidebar_label: "言語と単位"
 ---
 
 # 言語と単位

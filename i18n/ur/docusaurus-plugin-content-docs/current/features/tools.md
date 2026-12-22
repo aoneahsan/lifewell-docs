@@ -1,6 +1,6 @@
 ---
 title: ٹولز اور کیلکولیٹر
-description: LifeWell کے ریکارڈ اور ZTools کے ایک بار استعمال ہونے والے کیلکولیٹروں کے لنک۔ پرانے کیلکولیٹر پتے ZTools کے متعلقہ صفحات پر منتقل کرتے ہیں۔
+description: "LifeWell آپ کے صحت اور خاندان کے ریکارڈ رکھتا ہے اور ایک بار کے کیلکولیٹرز کے لیے ZTools کی طرف بھیجتا ہے، جو ایک الگ اور دیکھ بھال والی سائٹ ہے۔ پرانے کیلکولیٹر پتے وہیں جاتے ہیں۔"
 keywords: [lifewell tools, health calculators, bmi calculator, interval timer, child growth]
 topics: [features, tools]
 sidebar_position: 11

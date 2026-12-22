@@ -1,6 +1,6 @@
 ---
 title: 不会改变的地址
-description: LifeWell 原有的 99 个公开地址仍可访问；19 条永久重定向保留迁移后的地址。
+description: "重建之后，LifeWell 原有的九十九个公开地址仍然可用，十九条永久重定向让已迁移的链接继续有效。"
 keywords: [lifewell 网址, 永久链接, 重定向, 站点地图, 固定网址]
 topics: [reference, seo]
 sidebar_position: 2

@@ -1,11 +1,12 @@
 ---
 id: intro
-title: LifeWell
-description: LifeWell помогает хранить в одном месте людей и моменты вашей жизни — семью, друзей, воспоминания и планы, а рядом с ними сведения о самочувствии. Веб и Android, записи под вашим контролем.
+title: "LifeWell: люди и моменты в одном месте"
+description: "LifeWell хранит людей и моменты вашей жизни в одном месте: семью и друзей, то, что вы о них знаете, ваши воспоминания и планы. В браузере и на Android."
 keywords: [LifeWell, спутник жизни, семейное дерево, люди, воспоминания, семья и друзья, приложение Android]
 topics: [overview, getting-started]
 slug: /intro
 sidebar_position: 1
+sidebar_label: "LifeWell"
 ---
 
 # LifeWell

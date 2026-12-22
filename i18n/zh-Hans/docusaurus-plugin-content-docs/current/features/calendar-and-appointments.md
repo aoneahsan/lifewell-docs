@@ -1,6 +1,6 @@
 ---
 title: 日历与预约
-description: 日常和就诊安排放在同一份日历中。每次预约都附有清单，记下您原本想问的问题。
+description: "把带日期的事件和预约放进同一个日历，每次预约都可以附一张清单，写下想问的问题和要去取的检查结果。"
 keywords: [lifewell 日历, 预约记录, 预约清单, 就医预约]
 topics: [features, everyday]
 sidebar_position: 1

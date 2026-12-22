@@ -1,7 +1,7 @@
 ---
 sidebar_position: 9
 title: RementoからLifeWellへ移る
-description: "RementoからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。"
+description: "RementoからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。Remento は親の声を本にし、LifeWell は思い出を残します。"
 topics: [comparison]
 last_update:
   date: 2026-12-20

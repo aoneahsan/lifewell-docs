@@ -1,6 +1,6 @@
 ---
 title: Servicios externos
-description: Cada servicio externo al que se conecta LifeWell, su función, los datos que recibe y qué ocurre si falta su clave.
+description: "Cada servicio externo con el que habla LifeWell, de Supabase al inicio de sesión de Google: para qué sirve, qué recibe y por qué uno sin clave se omite en vez de fallar."
 keywords: [integraciones de lifewell, servicios externos, google drive, sentry, amplitude, clarity, onesignal, turnstile]
 topics: [reference, privacy]
 sidebar_position: 3

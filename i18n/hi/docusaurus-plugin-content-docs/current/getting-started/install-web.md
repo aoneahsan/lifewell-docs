@@ -1,6 +1,6 @@
 ---
 title: वेब पर LifeWell इस्तेमाल करें
-description: मौजूदा ब्राउज़र में LifeWell खोलें, Google से साइन इन करें और रिकॉर्ड रखना शुरू करें। डाउनलोड, खाता फ़ॉर्म या सेटिंग की ज़रूरत नहीं।
+description: "किसी भी नए ब्राउज़र में LifeWell खोलें और रिकॉर्ड शुरू करने के लिए Google से साइन इन करें। न डाउनलोड, न पासवर्ड फ़ॉर्म, और पहले कुछ सेट करने की ज़रूरत नहीं।"
 keywords: [lifewell वेब ऐप, google से साइन इन, lifewell इंस्टॉल]
 topics: [getting-started, web]
 sidebar_position: 1

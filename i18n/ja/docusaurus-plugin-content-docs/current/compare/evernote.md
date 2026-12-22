@@ -1,7 +1,7 @@
 ---
 sidebar_position: 19
 title: EvernoteからLifeWellへ移る
-description: "EvernoteからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。"
+description: "EvernoteからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。Evernote はメモ専用で、LifeWell はメモを人と並べて残します。"
 topics: [comparison]
 last_update:
   date: 2026-12-20

@@ -1,7 +1,7 @@
 ---
 sidebar_position: 24
 title: MedisafeからLifeWellへ移る
-description: "MedisafeからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。"
+description: "MedisafeからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。Medisafe は時間どおりの服薬が中心で、LifeWell はもっと広い記録を残します。"
 topics: [comparison]
 last_update:
   date: 2026-12-20

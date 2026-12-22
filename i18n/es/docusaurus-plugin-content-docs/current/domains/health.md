@@ -1,9 +1,10 @@
 ---
-title: Salud
+title: "Salud: seguimiento, medicamentos y comidas"
 description: Seguimientos, medicamentos, alimentos, ejercicio y condiciones. Una de las áreas alrededor de las personas de tu vida, disponible si la quieres usar, sin ser el centro de LifeWell.
 keywords: [salud en lifewell, seguimiento de salud, registro de medicamentos, registro de síntomas, signos vitales]
 topics: [domains, health]
 sidebar_position: 6
+sidebar_label: "Salud"
 ---
 
 # Salud \{#health}

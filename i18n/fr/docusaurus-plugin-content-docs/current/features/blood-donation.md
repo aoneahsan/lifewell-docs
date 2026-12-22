@@ -1,9 +1,10 @@
 ---
-title: Don de sang
-description: Un annuaire public de donneurs, des demandes ciblées et une communication des coordonnées à une seule personne, une seule fois, que le donneur peut retirer.
+title: "Don de sang : l’annuaire des donneurs"
+description: "Un annuaire public de donneurs qui affiche un groupe sanguin et une zone mais jamais de numéro de téléphone, des demandes qui les atteignent, et un accord de contact que vous pouvez retirer."
 keywords: [annuaire de donneurs de sang, don de sang, demande de sang, donneurs LifeWell]
 topics: [features, people]
 sidebar_position: 6
+sidebar_label: "Don de sang"
 ---
 
 # Don de sang

@@ -1,6 +1,6 @@
 ---
 title: ホワイトラベルについての質問
-description: LifeWellのライセンスを検討する組織からよくある、ソースコード、独占性、iOS、更新、開始時に必要なものについての質問に答えます。
+description: "LifeWell のライセンス前に組織からよく聞かれる質問への回答。ソースコードは含まれるか、独占契約、iOS、更新、開始に必要なもの。"
 keywords: [lifewell white-label faq, white-label licence questions, ライセンスの質問]
 topics: [white-label, faq]
 sidebar_position: 6

@@ -11,9 +11,10 @@ import { translate } from '@docusaurus/Translate';
 export function feedWords() {
   return {
     title: translate({ id: 'docs.feed.title', message: 'Feed' }),
+    metaTitle: translate({ id: 'docs.feed.meta.title', message: 'Feed: every LifeWell documentation post' }),
     metaDescription: translate({
       id: 'docs.feed.meta.description',
-      message: 'Every post on the LifeWell documentation blog, newest first, with RSS and Atom links for your feed reader.',
+      message: 'Every post on the LifeWell documentation blog, newest first, with RSS and Atom links for your feed reader and a short summary of what each post covers.',
     }),
     intro: translate({ id: 'docs.feed.intro', message: 'Every post on the LifeWell documentation blog, newest first.' }),
     rssHeading: translate({ id: 'docs.feed.rss.heading', message: 'Follow by RSS' }),

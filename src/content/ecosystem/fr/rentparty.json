@@ -1,7 +1,7 @@
 {
   "card": "C’est celui à lancer quand des amis veulent un jeu de propriétés qu’on peut arrêter en plein tour et reprendre plus tard.",
   "title": "Rent Party, pour reprendre la partie plus tard",
-  "intro": "Rent Party garde une partie immobilière prête à reprendre. Un seul téléphone, des adversaires contrôlés par l’ordinateur ou un salon en ligne donnent accès au même plateau.",
+  "intro": "Rent Party garde une partie de jeu immobilier prête à reprendre. Un seul téléphone, des joueurs CPU ou un salon en ligne mènent au même plateau, et les titres restent en place.",
   "sections": [
     {
       "heading": "Quel type de jeu est Rent Party ?",

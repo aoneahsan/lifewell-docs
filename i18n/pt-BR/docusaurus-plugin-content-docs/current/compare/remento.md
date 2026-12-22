@@ -1,7 +1,7 @@
 ---
 sidebar_position: 9
 title: Migrar do Remento para o LifeWell
-description: "Como migrar do Remento para o LifeWell, as diferenças e os preços de cada um. Conferido em 20/12/2026."
+description: "Como migrar do Remento para o LifeWell, as diferenças e os preços de cada um. Conferido em 20/12/2026. O Remento transforma a voz de um pai ou mãe em livro; o LifeWell guarda memórias."
 topics: [comparison]
 last_update:
   date: 2026-12-20

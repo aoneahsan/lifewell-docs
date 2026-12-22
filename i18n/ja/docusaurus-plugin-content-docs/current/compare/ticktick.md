@@ -1,7 +1,7 @@
 ---
 sidebar_position: 21
 title: TickTickからLifeWellへ移る
-description: "TickTickからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。"
+description: "TickTickからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。TickTick はタスク、習慣、カレンダーをまとめ、LifeWell には ToDo がありません。"
 topics: [comparison]
 last_update:
   date: 2026-12-20

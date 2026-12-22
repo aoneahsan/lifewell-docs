@@ -1,9 +1,10 @@
 ---
-title: iOS
-description: iOS版LifeWellは2026年7月16日に削除されました。Apple Developerアカウントが用意された場合に再び加えられます。
+title: "iOS 版 LifeWell：現在は提供を終了"
+description: "2026-07-16 に iOS 版の提供を終了しました。iPhone アプリも TestFlight 版も順番待ちリストもありません。Apple Developer アカウントができたら戻ってきます。"
 keywords: [lifewell ios, iphone app, ipad, apple, ios support, iPhone]
 topics: [platforms, ios]
 sidebar_position: 3
+sidebar_label: "iOS"
 ---
 
 # iOS

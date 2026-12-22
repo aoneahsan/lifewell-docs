@@ -1,9 +1,10 @@
 ---
-title: Supprimer votre dossier
+title: "Supprimer votre dossier LifeWell ou un domaine"
 description: Supprimez tout votre compte ou un seul des sept espaces en conservant le reste. Découvrez exactement ce qui disparaît, ce qui reste et l’état actuel de chaque fonction.
 keywords: [supprimer compte LifeWell, supprimer mes données, suppression RGPD, suppression du compte]
 topics: [your-data, privacy]
 sidebar_position: 2
+sidebar_label: "Supprimer votre dossier"
 ---
 
 # Supprimer votre dossier

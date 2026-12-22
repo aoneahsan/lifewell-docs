@@ -1,7 +1,7 @@
 {
   "card": "Es el que ejecutas cuando a tu Mac le falta espacio y quieres una prueba en seco antes de tocar un solo archivo.",
   "title": "macleanup antes de borrar",
-  "intro": "macleanup lleva la misma cautela a una Mac: revisa la limpieza propuesta antes de decidir qué eliminar.",
+  "intro": "macleanup trata un Mac con cautela: revisa la limpieza propuesta antes de elegir qué quitar. Las carpetas personales se rechazan siempre.",
   "sections": [
     {
       "heading": "¿Qué mantiene macleanup?",

@@ -1,9 +1,10 @@
 ---
-title: Quotidien
-description: Calendrier, rendez-vous, notes, lieux enregistrés, rappels et liste de courses — la semaine ordinaire qui relie le reste.
+title: "Quotidien : calendrier, notes et listes"
+description: "Calendrier, rendez-vous, notes, lieux enregistrés, rappels et liste de courses : la semaine ordinaire qui tient le reste ensemble, et le domaine que l’on ouvre le plus souvent."
 keywords: [calendrier LifeWell, rendez-vous, application de notes, rappels, liste de courses]
 topics: [domains, everyday]
 sidebar_position: 4
+sidebar_label: "Quotidien"
 ---
 
 # Quotidien

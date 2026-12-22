@@ -1,7 +1,7 @@
 {
   "card": "C’est celle qu’il vous faut quand un appel enregistré sur Android doit être retrouvé, notes comprises.",
   "title": "CallVault, pour les appels à retrouver",
-  "intro": "CallVault donne une place aux appels Android dans la bibliothèque de votre téléphone. Vous pouvez les réécouter, ajouter une note et les retrouver plus tard.",
+  "intro": "CallVault donne à un appel Android une place dans la bibliothèque du téléphone, où le réécouter, ajouter une note et le retrouver. Les enregistrements restent sur votre téléphone.",
   "sections": [
     {
       "heading": "Que peut enregistrer CallVault ?",

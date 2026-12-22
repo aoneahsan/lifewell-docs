@@ -1,9 +1,10 @@
 ---
-title: Pesquisa
+title: "Busca em todo o seu registro"
 description: Uma pesquisa para todo o seu registro. A consulta no servidor está pronta, mas a página ainda não; o aplicativo informa isso em vez de mostrar uma lista vazia.
 keywords: [pesquisa lifewell, pesquisar registros]
 topics: [features]
 sidebar_position: 3
+sidebar_label: "Pesquisa"
 ---
 
 # Pesquisa

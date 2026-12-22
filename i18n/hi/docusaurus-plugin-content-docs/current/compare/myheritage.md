@@ -1,7 +1,7 @@
 ---
 sidebar_position: 4
 title: MyHeritage से LifeWell पर आना
-description: "MyHeritage से LifeWell पर कैसे आएँ, दोनों में क्या अंतर है और उनकी कीमत क्या है। जाँच की तारीख: 2026-12-20।"
+description: "MyHeritage से LifeWell पर कैसे आएँ, दोनों में क्या अंतर है और उनकी कीमत क्या है। जाँच की तारीख: 2026-12-20। MyHeritage पीढ़ियों पीछे जाता है; LifeWell जीवित लोगों को रखता है।"
 topics: [comparison]
 last_update:
   date: 2026-12-20

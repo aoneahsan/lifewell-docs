@@ -1,7 +1,7 @@
 ---
 sidebar_position: 26
 title: 从 CareClinic 转到 LifeWell
-description: "了解如何从 CareClinic 转到 LifeWell、两者的区别和费用。核查日期：2026-12-20。"
+description: "了解如何从 CareClinic 转到 LifeWell、两者的区别和费用。核查日期：2026-12-20。CareClinic 管理慢性病；LifeWell 保存整个人生。"
 topics: [comparison]
 last_update:
   date: 2026-12-20

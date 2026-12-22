@@ -1,7 +1,7 @@
 ---
 sidebar_position: 2
 title: FamilySearch سے LifeWell پر آنا
-description: "FamilySearch سے LifeWell پر خاندانی شجرہ کیسے لائیں، دونوں میں کیا فرق ہے اور قیمت کیا ہے۔ 2026-12-20 کو جانچا گیا۔"
+description: "FamilySearch سے LifeWell پر خاندانی شجرہ کیسے لائیں، دونوں میں کیا فرق ہے اور قیمت کیا ہے۔ 2026-12-20 کو جانچا گیا۔ FamilySearch ایک مشترکہ عالمی شجرہ ہے؛ LifeWell آپ کے اپنے لوگوں کو رکھتا ہے۔"
 topics: [comparison]
 last_update:
   date: 2026-12-20

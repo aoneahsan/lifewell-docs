@@ -1,6 +1,6 @@
 ---
 title: Atualizações e renovações
-description: Os seis meses de atualizações incluídos em cada licença ou compra do código do LifeWell, o que conta como atualização e como renovar com a chave da licença.
+description: "Toda licença e toda compra do LifeWell inclui seis meses de atualizações a partir do dia da compra: o que conta como atualização e como renovar pela chave de licença."
 keywords: [renovação licença lifewell, atualizações marca própria, renovar chave de licença]
 topics: [white-label]
 sidebar_position: 4

@@ -1,6 +1,6 @@
 ---
 title: اپ ڈیٹس اور تجدید
-description: ہر LifeWell لائسنس اور خرید کے ساتھ ملنے والی چھ ماہ کی اپ ڈیٹس، اپ ڈیٹ کی حدود، اور لائسنس کلید سے تجدید کا طریقہ۔
+description: "ہر LifeWell لائسنس اور خریداری میں خریداری کے دن سے چھ مہینے کی اپ ڈیٹس شامل ہیں: اپ ڈیٹ کسے کہا جاتا ہے، اور لائسنس کلید سے تجدید کیسے کریں۔"
 keywords: [lifewell licence renewal, white-label updates, renew licence key]
 topics: [white-label]
 sidebar_position: 4

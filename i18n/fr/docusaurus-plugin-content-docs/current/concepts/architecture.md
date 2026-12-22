@@ -1,9 +1,10 @@
 ---
-title: Architecture
-description: Une application monopage statique reliée à Postgres, avec des fonctions Edge lorsque le navigateur ne doit pas détenir un secret. Répartition des rôles et absence de serveur propre.
+title: "Architecture : ce qui tourne où dans LifeWell"
+description: "Une application monopage statique au-dessus de Postgres, avec des fonctions edge seulement là où le navigateur ne doit rien détenir : ce qui tourne où, et pourquoi il n’y a pas de serveur."
 keywords: [architecture LifeWell, Supabase, React, Vite, Capacitor, fonctions Edge, application monopage]
 topics: [concepts, architecture]
 sidebar_position: 1
+sidebar_label: "Architecture"
 ---
 
 # Architecture

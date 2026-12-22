@@ -1,7 +1,7 @@
 ---
 sidebar_position: 17
 title: 从 Cloze 转到 LifeWell
-description: "了解如何从 Cloze 转到 LifeWell、两者的区别和费用。核查日期：2026-12-20。"
+description: "了解如何从 Cloze 转到 LifeWell、两者的区别和费用。核查日期：2026-12-20。Cloze 替您读邮件；LifeWell 只保存您写下的内容。"
 topics: [comparison]
 last_update:
   date: 2026-12-20

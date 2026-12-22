@@ -1,7 +1,7 @@
 ---
 sidebar_position: 2
 title: Переход с FamilySearch на LifeWell
-description: "Как перейти с FamilySearch на LifeWell, чем они различаются и сколько стоят. Проверено 20 декабря 2026 г."
+description: "Как перейти с FamilySearch на LifeWell, чем они различаются и сколько стоят. Проверено 20 декабря 2026 г. FamilySearch это общее мировое древо; LifeWell хранит именно ваших близких."
 topics: [comparison]
 last_update:
   date: 2026-12-20

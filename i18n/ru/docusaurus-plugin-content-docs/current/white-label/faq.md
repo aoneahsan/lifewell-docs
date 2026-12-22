@@ -1,6 +1,6 @@
 ---
 title: Вопросы о лицензии white-label
-description: "Ответы для организаций перед покупкой LifeWell: исходный код, эксклюзивность, iOS, обновления и материалы для начала работы."
+description: "Ответы на вопросы организаций перед лицензированием LifeWell: входит ли исходный код, эксклюзивность, iOS, обновления и что нам нужно для начала."
 keywords: [вопросы о white-label LifeWell, лицензия LifeWell]
 topics: [white-label, faq]
 sidebar_position: 6

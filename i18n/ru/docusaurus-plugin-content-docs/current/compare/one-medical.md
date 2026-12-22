@@ -1,7 +1,7 @@
 ---
 sidebar_position: 33
 title: Переход с One Medical на LifeWell
-description: "Как перейти с One Medical на LifeWell, чем они различаются и сколько стоят. Проверено 20 декабря 2026 г."
+description: "Как перейти с One Medical на LifeWell, чем они различаются и сколько стоят. Проверено 20 декабря 2026 г. One Medical это американская клиника; LifeWell это ваша собственная запись."
 topics: [comparison]
 last_update:
   date: 2026-12-20

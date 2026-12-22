@@ -1,6 +1,6 @@
 ---
 title: ホワイトラベルとライセンス
-description: LifeWellのホワイトラベルライセンス、対象となる組織、運用内容、ソースコードの買い取りとの違いを説明します。
+description: "ホワイトラベルライセンスなら、組織は LifeWell を自社の名前、ロゴ、色で提供できます。私たちがあなたのドメインでホストし、最新の状態に保ちます。"
 keywords: [lifewell white-label, white-label licence, lifewell licensing, lifewell buyout, ホワイトラベル]
 topics: [white-label]
 sidebar_position: 1

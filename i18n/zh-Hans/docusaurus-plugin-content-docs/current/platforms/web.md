@@ -1,9 +1,10 @@
 ---
-title: 网页版
-description: 网页版是 LifeWell 的参考版本。除了由 Android 操作系统提供的两项能力，LifeWell 的功能都可在这里使用。
+title: "网页版 LifeWell：浏览器与限制"
+description: "在新版 Chrome、Edge、Firefox 或 Safari 中使用 LifeWell，账号与 Android 相同，并了解提醒、共享和离线模式在浏览器里如何工作。"
 keywords: [lifewell 网页应用, 浏览器支持, 渐进式网页应用, pwa]
 topics: [platforms, web]
 sidebar_position: 1
+sidebar_label: "网页版"
 ---
 
 # 网页版

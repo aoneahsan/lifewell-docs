@@ -1,6 +1,6 @@
 ---
 title: AIアシスタントを接続する（MCP）
-description: LifeWell MCPサーバーを通じてClaude、ChatGPT、Claude Code、Cursorを記録に接続する方法。同意画面、削除の確認、接続解除も説明します。
+description: "Claude、ChatGPT、Claude Code、Cursor を MCP サーバー経由で LifeWell の記録につなぐ方法。同意ページ、削除の確認方法、接続の解除。"
 keywords: [LifeWell MCPサーバー, ClaudeをLifeWellに接続, ChatGPTコネクター, Claude Code MCP, Cursor MCP]
 topics: [developers, mcp, ai]
 sidebar_position: 4

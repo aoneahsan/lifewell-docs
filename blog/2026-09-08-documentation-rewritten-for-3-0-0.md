@@ -7,7 +7,7 @@ authors:
     url: https://lifewell.aoneahsan.com
     image_url: /img/logo.svg
 topics: [announcement, lifewell, docs, release]
-description: LifeWell 3.0.0 is a rebuild on a new backend, and the old documentation described a product that no longer exists. Every page was deleted and rewritten against the code.
+description: "LifeWell 3.0.0 is a rebuild on a new backend, and the old documentation described a product that no longer exists, so every page was rewritten from the code."
 ---
 
 The previous version of this site described an iOS app that had been removed, a browser extension that was

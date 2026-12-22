@@ -1,7 +1,7 @@
 ---
 sidebar_position: 11
 title: JourneyからLifeWellへ移る
-description: "JourneyからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。"
+description: "JourneyからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。Journey は暗号化日記で、LifeWell は人と予定も残します。"
 topics: [comparison]
 last_update:
   date: 2026-12-20

@@ -1,5 +1,5 @@
 ---
-title: Feeds de calendário
+title: "Feeds de calendário para Google, Apple e Outlook"
 description: Acompanhe seu calendário LifeWell no Google Calendar, Apple Calendar ou Outlook por um endereço somente de leitura, que você pode revogar quando quiser.
 keywords: [feed de calendário LifeWell, acompanhar calendário LifeWell, feed ics, assinatura Google Calendar]
 topics: [developers, calendar]
@@ -7,6 +7,7 @@ sidebar_position: 6
 last_update:
   date: 2026-11-19
   author: Equipe LifeWell
+sidebar_label: "Feeds de calendário"
 ---
 
 # Feeds de calendário

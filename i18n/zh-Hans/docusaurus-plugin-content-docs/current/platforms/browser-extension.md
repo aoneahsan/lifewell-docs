@@ -1,9 +1,10 @@
 ---
-title: 浏览器扩展程序
-description: LifeWell 的 Chrome 和 Firefox 扩展程序已建成，但尚未在商店发布。了解哪些内容留在浏览器中，以及如何连接账号。
+title: "LifeWell 浏览器扩展"
+description: "LifeWell 的 Chrome 和 Firefox 扩展已经做好，但还没有在任何商店上架。它在浏览器里保存什么，以及如何连接您的 LifeWell 账号。"
 keywords: [lifewell 扩展程序, 浏览器扩展程序, chrome 扩展程序, 快速记录]
 topics: [platforms, extension]
 sidebar_position: 4
+sidebar_label: "浏览器扩展程序"
 ---
 
 # 浏览器扩展程序

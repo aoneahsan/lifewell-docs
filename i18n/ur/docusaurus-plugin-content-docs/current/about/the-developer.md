@@ -1,6 +1,6 @@
 ---
 title: LifeWell کون بناتا ہے
-description: LifeWell کی ٹیم ایپ بناتی اور برقرار رکھتی ہے، اور پروڈکٹ اپنی حدود صاف بیان کرتی ہے۔
+description: "LifeWell کو LifeWell ٹیم بناتی اور سنبھالتی ہے۔ آپ کے سوال کون پڑھتا ہے، کیا ابھی نہیں بنا، اور یہ دستاویز یہ بات صاف کیوں کہتی ہے۔"
 keywords: [lifewell team, who builds lifewell, contact lifewell, lifewell support]
 topics: [about]
 sidebar_position: 1

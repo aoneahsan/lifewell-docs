@@ -1,7 +1,7 @@
 ---
 sidebar_position: 6
 title: Gramps Web سے LifeWell پر آنا
-description: "Gramps Web سے LifeWell پر ریکارڈ کیسے لائیں، دونوں میں کیا فرق ہے اور قیمت کیا ہے۔ 2026-12-20 کو جانچا گیا۔"
+description: "Gramps Web سے LifeWell پر ریکارڈ کیسے لائیں، دونوں میں کیا فرق ہے اور قیمت کیا ہے۔ 2026-12-20 کو جانچا گیا۔ Gramps Web خود ہوسٹ کیا جانے والا شجرہ نسب ہے؛ LifeWell زندہ خاندان کو رکھتا ہے۔"
 topics: [comparison]
 last_update:
   date: 2026-12-20

@@ -1,7 +1,7 @@
 ---
 sidebar_position: 33
 title: Passer de One Medical à LifeWell
-description: "Comment passer de One Medical à LifeWell, ce qui les distingue et ce qu'ils coûtent. Vérifié le 20 décembre 2026."
+description: "Comment passer de One Medical à LifeWell, ce qui les distingue et ce qu'ils coûtent. Vérifié le 20 décembre 2026. One Medical est un cabinet médical américain ; LifeWell est votre propre dossier."
 topics: [comparison]
 last_update:
   date: 2026-12-20

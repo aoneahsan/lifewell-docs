@@ -1,9 +1,10 @@
 ---
-title: Android
-description: LifeWell no Android — versão mínima Android 9, permissões, lembretes locais, atualizações assinadas e recursos que aguardam lançamento na loja.
+title: "LifeWell no Android: o que esperar"
+description: "O LifeWell no Android: o mesmo app e o mesmo registro da web, pelo Google Play. Android 9 no mínimo, as permissões que pede, lembretes locais e atualizações assinadas."
 keywords: [LifeWell Android, permissões Android, acesso a contatos, minsdk 28, Capacitor Android, Google Play]
 topics: [platforms, android]
 sidebar_position: 2
+sidebar_label: "Android"
 ---
 
 # Android

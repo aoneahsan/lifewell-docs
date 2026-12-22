@@ -1,7 +1,7 @@
 ---
 sidebar_position: 17
 title: ClozeからLifeWellへ移る
-description: "ClozeからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。"
+description: "ClozeからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。Cloze はあなたの代わりにメールを読み、LifeWell は書いたものだけを残します。"
 topics: [comparison]
 last_update:
   date: 2026-12-20

@@ -1,7 +1,7 @@
 ---
 sidebar_position: 24
 title: 从 Medisafe 转到 LifeWell
-description: "了解如何从 Medisafe 转到 LifeWell、两者的区别和费用。核查日期：2026-12-20。"
+description: "了解如何从 Medisafe 转到 LifeWell、两者的区别和费用。核查日期：2026-12-20。Medisafe 围绕按时服药；LifeWell 保存更完整的记录。"
 topics: [comparison]
 last_update:
   date: 2026-12-20

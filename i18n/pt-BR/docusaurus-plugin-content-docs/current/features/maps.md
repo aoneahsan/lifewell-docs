@@ -1,9 +1,10 @@
 ---
-title: Mapas e lugares
-description: Acompanhe as relações entre memórias, notas, pessoas, eventos e nomes de lugares salvos. O histórico de localização é uma opção separada.
+title: "Mapas e lugares: a visão Conexões"
+description: "A visão Conexões liga memórias, notas, pessoas, eventos e os nomes de lugares que você salvou, lidos dos registros originais. O histórico de localização é uma opção à parte."
 keywords: [mapas lifewell, mapa de lembranças, lugares salvos, histórico de localização]
 topics: [features, people, memories]
 sidebar_position: 10
+sidebar_label: "Mapas e lugares"
 ---
 
 # Mapas e lugares

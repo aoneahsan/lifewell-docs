@@ -1,9 +1,10 @@
 ---
-title: براؤزر ایکسٹینشن
-description: LifeWell کی Chrome اور Firefox ساتھی ایکسٹینشن بن چکی ہے مگر ابھی کسی اسٹور میں شائع نہیں ہوئی۔ جانیں کہ یہ براؤزر میں کیا رکھتی ہے اور اکاؤنٹ کیسے جوڑتی ہے۔
+title: "LifeWell براؤزر ایکسٹینشن"
+description: "Chrome اور Firefox کے لیے LifeWell کا ساتھی تیار ہے مگر ابھی کسی اسٹور پر نہیں۔ یہ آپ کے براؤزر میں کیا رکھتا ہے، اور آپ کے LifeWell اکاؤنٹ سے کیسے جڑتا ہے۔"
 keywords: [lifewell extension, browser extension, chrome extension, quick tracking]
 topics: [platforms, extension]
 sidebar_position: 4
+sidebar_label: "براؤزر ایکسٹینشن"
 ---
 
 # براؤزر ایکسٹینشن

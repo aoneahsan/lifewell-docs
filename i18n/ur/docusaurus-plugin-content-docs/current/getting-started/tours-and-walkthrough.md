@@ -1,6 +1,6 @@
 ---
 title: صفحے کی رہنمائی اور عملی تعارف
-description: "LifeWell سیکھنے کے دو طریقے: اوپر والی بار کے نشان سے مختصر صفحہ رہنمائی، اور حقیقی تصویروں والی چھ اسکرینیں۔ لمبے کاموں کے لیے Jobs کی فہرست بھی۔"
+description: "LifeWell سیکھنے کے دو طریقے: اوپر کی پٹی کے بٹن سے صفحے کا مختصر دورہ، اور LifeWell کیسے کام کرتا ہے، اصل ایپ اسکرین شاٹس والی چھ اسکرینیں۔"
 keywords: [lifewell tour, lifewell walkthrough, how lifewell works, lifewell onboarding, lifewell jobs, page tour]
 topics: [getting-started]
 sidebar_position: 5

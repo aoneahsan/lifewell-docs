@@ -1,9 +1,10 @@
 ---
-title: Arquitectura
-description: Una aplicación estática de página única sobre Postgres, con funciones perimetrales solo cuando el navegador no debe guardar algo. Qué se ejecuta dónde y por qué no hay servidor propio.
+title: "Arquitectura: qué se ejecuta dónde en LifeWell"
+description: "Una aplicación de una sola página estática sobre Postgres, con funciones edge solo donde el navegador no debe guardar algo: qué se ejecuta dónde y por qué no hay servidor propio."
 keywords: [arquitectura de lifewell, supabase, react, vite, capacitor, funciones perimetrales, spa]
 topics: [concepts, architecture]
 sidebar_position: 1
+sidebar_label: "Arquitectura"
 ---
 
 # Arquitectura \{#architecture}

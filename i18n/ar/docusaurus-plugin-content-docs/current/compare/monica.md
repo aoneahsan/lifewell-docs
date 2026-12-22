@@ -1,7 +1,7 @@
 ---
 sidebar_position: 13
 title: "الانتقال من Monica إلى LifeWell"
-description: "نقل سجلات الأشخاص من Monica إلى LifeWell، والفروق والتكلفة. روجعت في 2026-12-20."
+description: "نقل سجلات الأشخاص من Monica إلى LifeWell، والفروق والتكلفة. روجعت في 2026-12-20. Monica نظام علاقات شخصي تستضيفه بنفسك، ويضيف LifeWell الذكريات والصحة."
 topics: [comparison]
 last_update:
   date: 2026-12-20

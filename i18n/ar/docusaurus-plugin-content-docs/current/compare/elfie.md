@@ -1,7 +1,7 @@
 ---
 sidebar_position: 32
 title: "الانتقال من Elfie إلى LifeWell"
-description: "نقل قراءاتك من Elfie إلى LifeWell، والفروق والتكلفة. روجعت في 2026-12-20."
+description: "نقل قراءاتك من Elfie إلى LifeWell، والفروق والتكلفة. روجعت في 2026-12-20. يمنح Elfie عملات على العادات الصحية، أما LifeWell فيحفظ سجلاً بسيطاً."
 topics: [comparison]
 last_update:
   date: 2026-12-20

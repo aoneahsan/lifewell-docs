@@ -1,7 +1,7 @@
 ---
 sidebar_position: 21
 title: Migrar do TickTick para o LifeWell
-description: "Como migrar do TickTick para o LifeWell, as diferenças entre eles e quanto custam. Verificado em 2026-12-20."
+description: "Como migrar do TickTick para o LifeWell, as diferenças entre eles e quanto custam. Verificado em 2026-12-20. O TickTick junta tarefas, hábitos e calendário; o LifeWell não tem lista de tarefas."
 topics: [comparison]
 last_update:
   date: 2026-12-20

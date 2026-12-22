@@ -1,9 +1,10 @@
 ---
-title: Profesionales
-description: Un directorio de profesionales que crearon su propia ficha. LifeWell no comprueba sus credenciales; muestra su número de registro y un enlace para que puedas consultarlo.
+title: "El directorio de profesionales"
+description: "Un directorio de profesionales que se inscribieron ellos mismos. LifeWell no verifica titulaciones: muestra el número de colegiación y enlaza el registro para que lo compruebes."
 keywords: [profesionales de lifewell, directorio profesional, registro profesional, consulta]
 topics: [features, people]
 sidebar_position: 5
+sidebar_label: "Profesionales"
 ---
 
 # Profesionales \{#professionals}

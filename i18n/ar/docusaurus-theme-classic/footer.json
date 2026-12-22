@@ -95,6 +95,10 @@
     "message": "الموجز",
     "description": "The label of footer link with label=Feed linking to /feed"
   },
+  "link.item.label.Blog archive": {
+    "message": "أرشيف المدونة",
+    "description": "The label of footer link with label=Blog archive linking to /blog/archive"
+  },
   "copyright": {
     "message": "© 2026 LifeWell · LifeWell — طوّره بمحبة <a href=\"https://zaions.com\" target=\"_blank\" rel=\"noopener\">فريق Zaions</a>. التوثيق مرخص بموجب CC BY 4.0.",
     "description": "The footer copyright"

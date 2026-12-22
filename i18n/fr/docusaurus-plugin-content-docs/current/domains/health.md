@@ -1,9 +1,10 @@
 ---
-title: Santé
+title: "Santé : suivis, médicaments et repas"
 description: Mesures, médicaments, alimentation, activité et affections — un espace autour de vos proches, disponible si vous le souhaitez, sans être le centre de LifeWell.
 keywords: [santé LifeWell, suivi de santé, suivi des médicaments, suivi des symptômes, constantes]
 topics: [domains, health]
 sidebar_position: 6
+sidebar_label: "Santé"
 ---
 
 # Santé

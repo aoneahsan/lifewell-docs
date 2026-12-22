@@ -1,6 +1,6 @@
 ---
 title: Confidentialité et sécurité
-description: 'Ce qui quitte votre appareil et ce qui y reste : connexion sans mot de passe, règles par ligne, mesures filtrées, contacts, photos de pièces d’identité et promesses que LifeWell ne fait pas.'
+description: "Ce qui quitte votre appareil et ce qui y reste : connexion Google sans mot de passe, règles de base de données ligne par ligne, statistiques nettoyées, et ce que LifeWell ne prétend pas."
 keywords: [confidentialité LifeWell, confidentialité des données de santé, sécurité par ligne, filtrage des mesures, autorisation contacts, places Family]
 topics: [concepts, privacy]
 sidebar_position: 3

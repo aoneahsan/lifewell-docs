@@ -1,7 +1,7 @@
 ---
 sidebar_position: 11
 title: "الانتقال من Journey إلى LifeWell"
-description: "نقل الذكريات من Journey إلى LifeWell، والفروق والأسعار. روجعت في 2026-12-20."
+description: "نقل الذكريات من Journey إلى LifeWell، والفروق والأسعار. روجعت في 2026-12-20. Journey يوميات مشفّرة، أما LifeWell فيحفظ الأشخاص والخطط أيضاً."
 topics: [comparison]
 last_update:
   date: 2026-12-20

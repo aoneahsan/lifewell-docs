@@ -1,7 +1,7 @@
 ---
 sidebar_position: 26
 title: CareClinicからLifeWellへ移る
-description: "CareClinicからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。"
+description: "CareClinicからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。CareClinic は慢性疾患を管理し、LifeWell は人生全体を残します。"
 topics: [comparison]
 last_update:
   date: 2026-12-20

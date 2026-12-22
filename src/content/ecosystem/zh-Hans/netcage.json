@@ -1,7 +1,7 @@
 {
   "card": "只想让某一个 Android 应用断网、其他都不受影响时,找的就是它。",
   "title": "NetCage：让指定应用保持离线",
-  "intro": "NetCage 可阻止选定的 Android 应用使用 Wi-Fi、移动数据或两者，同时让手机上的其他应用继续联网。",
+  "intro": "NetCage 可以让某个 Android 应用不能使用 Wi-Fi、移动数据或两者，同时手机其他部分照常联网，还能按日期和时间设置规则。",
   "sections": [
     {
       "heading": "NetCage 可以阻止什么？",

@@ -1,6 +1,6 @@
 ---
 title: 白标与授权
-description: 了解 LifeWell 白标许可证是什么、适合哪些机构、我们为您运行哪些部分，以及它与一次性买断源码的区别。
+description: "白标授权让机构以自己的名称、标志和颜色提供 LifeWell。我们在您的域名上托管，并为您保持更新。"
 keywords: [lifewell 白标, 白标许可证, lifewell 授权, lifewell 买断]
 topics: [white-label]
 sidebar_position: 1

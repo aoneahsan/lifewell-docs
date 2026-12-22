@@ -1,7 +1,7 @@
 ---
 sidebar_position: 2
 title: 从 FamilySearch 转到 LifeWell
-description: "了解如何从 FamilySearch 转到 LifeWell、两者的区别和费用。核查日期：2026-12-20。"
+description: "了解如何从 FamilySearch 转到 LifeWell、两者的区别和费用。核查日期：2026-12-20。FamilySearch 是全球共享的家谱；LifeWell 保存您自己的亲人。"
 topics: [comparison]
 last_update:
   date: 2026-12-20

@@ -1,7 +1,7 @@
 {
   "card": "It's the one with a single $0 plan: a Slack team can bring in its official export, then save one channel or everything as a file.",
   "title": "SlackVault for a team's old threads",
-  "intro": "SlackVault gives a team a copy of the Slack messages it can still reach. The copy sits in a Firebase project that belongs to the team.",
+  "intro": "SlackVault gives a team a read-only copy of the Slack messages it can still reach. The copy sits in a Firebase project that belongs to the team itself.",
   "sections": [
     {
       "heading": "What is saved?",

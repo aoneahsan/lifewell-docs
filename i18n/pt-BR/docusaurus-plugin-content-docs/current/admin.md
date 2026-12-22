@@ -1,9 +1,10 @@
 ---
-title: Painel administrativo
+title: "O painel de administração: papéis, limites e auditoria"
 description: Dez telas, três funções, um histórico de auditoria que ninguém altera diretamente e controles para mudar limites de planos e indicações sem lançar uma nova versão.
 keywords: [administração LifeWell, painel administrativo, administração da plataforma, auditoria, moderação, contas]
 topics: [admin]
 sidebar_position: 9
+sidebar_label: "Painel administrativo"
 ---
 
 # Painel administrativo

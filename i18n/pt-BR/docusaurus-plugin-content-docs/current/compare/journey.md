@@ -1,7 +1,7 @@
 ---
 sidebar_position: 11
 title: Migrar do Journey para o LifeWell
-description: "Como migrar do Journey para o LifeWell, as diferenças e os preços de cada um. Conferido em 20/12/2026."
+description: "Como migrar do Journey para o LifeWell, as diferenças e os preços de cada um. Conferido em 20/12/2026. O Journey é um diário criptografado; o LifeWell guarda pessoas e planos também."
 topics: [comparison]
 last_update:
   date: 2026-12-20

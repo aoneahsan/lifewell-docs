@@ -1,7 +1,7 @@
 ---
 sidebar_position: 14
 title: Passer de Mesh à LifeWell
-description: "Comment passer de Mesh à LifeWell, ce qui les distingue et leurs tarifs. Vérifié le 20 décembre 2026."
+description: "Comment passer de Mesh à LifeWell, ce qui les distingue et leurs tarifs. Vérifié le 20 décembre 2026. Mesh entretient un grand réseau ; LifeWell garde les personnes proches de vous."
 topics: [comparison]
 last_update:
   date: 2026-12-20

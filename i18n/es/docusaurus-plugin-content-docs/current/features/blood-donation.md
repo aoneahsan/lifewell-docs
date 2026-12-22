@@ -1,9 +1,10 @@
 ---
-title: Donación de sangre
-description: Un directorio público de donantes, solicitudes que les llegan y una entrega de contacto concedida una sola vez a una persona y que puede retirarse.
+title: "Donación de sangre: el directorio de donantes"
+description: "Un directorio público de donantes que muestra el grupo sanguíneo y la zona pero nunca un teléfono, solicitudes que llegan a ellos y un permiso de contacto que puedes retirar."
 keywords: [directorio de donantes de sangre, donación de sangre, solicitud de sangre, lifewell donantes]
 topics: [features, people]
 sidebar_position: 6
+sidebar_label: "Donación de sangre"
 ---
 
 # Donación de sangre \{#blood-donation}

@@ -1,7 +1,7 @@
 ---
 sidebar_position: 21
 title: Pasar de TickTick a LifeWell
-description: "Cómo pasar de TickTick a LifeWell, sus diferencias y precios. Comprobado el 20 de diciembre de 2026."
+description: "Cómo pasar de TickTick a LifeWell, sus diferencias y precios. Comprobado el 20 de diciembre de 2026. TickTick reúne tareas, hábitos y calendario; LifeWell no tiene lista de tareas."
 topics: [comparison]
 last_update:
   date: 2026-12-20

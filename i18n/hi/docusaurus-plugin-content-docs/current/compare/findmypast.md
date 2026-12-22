@@ -1,7 +1,7 @@
 ---
 sidebar_position: 5
 title: Findmypast से LifeWell पर आना
-description: "Findmypast से LifeWell पर कैसे आएँ, दोनों में क्या अंतर है और उनकी कीमत क्या है। जाँच की तारीख: 2026-12-22।"
+description: "Findmypast से LifeWell पर कैसे आएँ, दोनों में क्या अंतर है और उनकी कीमत क्या है। जाँच की तारीख: 2026-12-22। Findmypast ब्रिटिश और आयरिश रिकॉर्ड खोजता है; LifeWell कोई खोज नहीं करता।"
 topics: [comparison]
 last_update:
   date: 2026-12-22

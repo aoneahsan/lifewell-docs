@@ -1,9 +1,10 @@
 ---
-title: Mente
-description: Diário, respiração guiada, sons para dormir, humor, gratidão e pausas no trabalho. Seus registros ficam acessíveis a você e não recebem uma pontuação.
+title: "Mente: diário, respiração e sons para dormir"
+description: "Um diário, respiração guiada e sons para dormir, humor, gratidão e bem-estar no trabalho, guardados onde você pode reler. Nada nesta área recebe nota."
 keywords: [mente LifeWell, diário de humor, diário de gratidão, exercício de respiração, registro de saúde mental]
 topics: [domains, mind]
 sidebar_position: 7
+sidebar_label: "Mente"
 ---
 
 # Mente

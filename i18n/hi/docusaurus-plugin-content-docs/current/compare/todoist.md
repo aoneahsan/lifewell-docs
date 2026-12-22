@@ -1,7 +1,7 @@
 ---
 sidebar_position: 20
 title: Todoist से LifeWell पर आना
-description: "Todoist से LifeWell पर कैसे आएँ, दोनों में क्या अंतर है और उनकी कीमत क्या है। जाँच की तारीख: 2026-12-20।"
+description: "Todoist से LifeWell पर कैसे आएँ, दोनों में क्या अंतर है और उनकी कीमत क्या है। जाँच की तारीख: 2026-12-20। Todoist आज के कामों की सूची है; LifeWell में कामों की कोई सूची नहीं है।"
 topics: [comparison]
 last_update:
   date: 2026-12-20

@@ -1,7 +1,7 @@
 ---
 sidebar_position: 17
 title: Pasar de Cloze a LifeWell
-description: "Cómo pasar de Cloze a LifeWell, sus diferencias y precios. Comprobado el 20 de diciembre de 2026."
+description: "Cómo pasar de Cloze a LifeWell, sus diferencias y precios. Comprobado el 20 de diciembre de 2026. Cloze lee tu correo por ti; LifeWell guarda solo lo que tú escribes."
 topics: [comparison]
 last_update:
   date: 2026-12-20

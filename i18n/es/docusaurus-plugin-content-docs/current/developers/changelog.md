@@ -1,6 +1,6 @@
 ---
 title: Cambios para desarrolladores
-description: Todos los cambios en la API, el servidor MCP, los webhooks y los calendarios de LifeWell, empezando por los más recientes.
+description: "Cada cambio en la API de LifeWell, el servidor MCP, los webhooks y los feeds de calendario, del más reciente al más antiguo y con fecha. La versión de la API va en su dirección, hoy /v1."
 keywords: [cambios en la API de lifewell, versiones de la API, historial de la API]
 topics: [developers, changelog]
 sidebar_position: 8

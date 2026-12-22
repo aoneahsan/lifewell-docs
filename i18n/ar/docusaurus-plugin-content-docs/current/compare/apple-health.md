@@ -1,7 +1,7 @@
 ---
 sidebar_position: 28
 title: "الانتقال من Apple Health إلى LifeWell"
-description: "كيفية نقل ما تحتاجه من Apple Health إلى LifeWell، وأوجه الاختلاف والتكلفة. روجعت في 2026-12-20."
+description: "كيفية نقل ما تحتاجه من Apple Health إلى LifeWell، وأوجه الاختلاف والتكلفة. روجعت في 2026-12-20. يقرأ تطبيق صحة Apple ساعة Apple Watch، أما LifeWell فيعمل على الويب وAndroid."
 topics: [comparison]
 last_update:
   date: 2026-12-20

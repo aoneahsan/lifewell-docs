@@ -1,9 +1,10 @@
 ---
-title: Web
-description: La version Web fait référence pour LifeWell. Android reprend la même application et ajoute deux fonctions assurées par son système d’exploitation.
+title: "LifeWell sur le web : navigateurs et limites"
+description: "Utilisez LifeWell dans Chrome, Edge, Firefox ou Safari récents, avec le même compte que sur Android, et voyez comment rappels, partage et mode hors ligne fonctionnent dans un navigateur."
 keywords: [application Web LifeWell, navigateurs compatibles, application Web progressive, PWA]
 topics: [platforms, web]
 sidebar_position: 1
+sidebar_label: "Web"
 ---
 
 # Web

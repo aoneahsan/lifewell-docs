@@ -1,7 +1,7 @@
 ---
 sidebar_position: 16
 title: 从 Covve 转到 LifeWell
-description: "了解如何从 Covve 转到 LifeWell、两者的区别和费用。核查日期：2026-12-20。"
+description: "了解如何从 Covve 转到 LifeWell、两者的区别和费用。核查日期：2026-12-20。Covve 扫描名片；LifeWell 保存家人和朋友。"
 topics: [comparison]
 last_update:
   date: 2026-12-20

@@ -1,6 +1,6 @@
 ---
 title: Marca própria e licenciamento
-description: O que é uma licença de marca própria do LifeWell, para quem ela serve, o que operamos por você e como difere da compra integral do código-fonte.
+description: "Uma licença white-label permite que uma organização ofereça o LifeWell com o próprio nome, logo e cores. Nós hospedamos no seu domínio e mantemos tudo atualizado."
 keywords: [marca própria lifewell, licença marca própria, licenciamento lifewell, compra do lifewell]
 topics: [white-label]
 sidebar_position: 1

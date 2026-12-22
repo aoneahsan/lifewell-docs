@@ -1,9 +1,10 @@
 ---
-title: "الويب"
-description: "نسخة الويب هي النسخة المرجعية؛ تقدم كل ما يفعله LifeWell باستثناء أمرين ينفذهما نظام Android."
+title: "LifeWell على الويب: المتصفحات والحدود"
+description: "استخدم LifeWell في إصدارات Chrome أو Edge أو Firefox أو Safari الحديثة، بالحساب نفسه الذي على Android، واعرف كيف تعمل التذكيرات والمشاركة ووضع عدم الاتصال في المتصفح."
 keywords: [تطبيق lifewell على الويب, المتصفحات المدعومة, تطبيق ويب تقدمي, pwa]
 topics: [platforms, web]
 sidebar_position: 1
+sidebar_label: "الويب"
 ---
 
 # الويب \{#web}

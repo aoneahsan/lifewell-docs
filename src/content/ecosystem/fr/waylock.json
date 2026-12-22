@@ -1,7 +1,7 @@
 {
   "card": "C’est celle qu’on teste pour une journée de nombreux arrêts dans le bon ordre ; elle est en test interne, sans installation publique pour l’instant.",
   "title": "Waylock pour les arrêts à conserver",
-  "intro": "Waylock permet à un conducteur de fixer certains arrêts et de réorganiser les autres. Un mauvais embranchement n’efface pas l’itinéraire prévu.",
+  "intro": "Waylock permet à un conducteur de fixer les arrêts choisis et de réordonner les autres, à côté de Google Maps sur Android. Un mauvais virage n’efface pas l’itinéraire prévu.",
   "sections": [
     {
       "heading": "À qui s’adresse Waylock ?",

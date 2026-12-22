@@ -1,7 +1,7 @@
 ---
 sidebar_position: 5
 title: Passer de Findmypast à LifeWell
-description: "Comment passer de Findmypast à LifeWell, ce qui les distingue et leurs tarifs. Vérifié le 26 novembre 2026."
+description: "Comment passer de Findmypast à LifeWell, ce qui les distingue et leurs tarifs. Vérifié le 26 novembre 2026. Findmypast fouille les archives britanniques et irlandaises ; LifeWell ne fait aucune recherche."
 topics: [comparison]
 last_update:
   date: 2026-12-22

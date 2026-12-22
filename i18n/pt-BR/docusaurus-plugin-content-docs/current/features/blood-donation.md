@@ -1,9 +1,10 @@
 ---
-title: Doação de sangue
-description: Um diretório público de doadores, pedidos dirigidos a pessoas compatíveis e um contato revelado uma vez a uma pessoa, que pode ser retirado.
+title: "Doação de sangue: o diretório de doadores"
+description: "Um diretório público de doadores que mostra o tipo sanguíneo e a região, mas nunca um telefone, pedidos que chegam até eles e uma liberação de contato que você pode retirar."
 keywords: [diretório de doadores de sangue, doação de sangue, pedido de sangue, doadores lifewell]
 topics: [features, people]
 sidebar_position: 6
+sidebar_label: "Doação de sangue"
 ---
 
 # Doação de sangue

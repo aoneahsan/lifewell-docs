@@ -1,6 +1,6 @@
 ---
 title: "ما يُسلّم لكل منصة"
-description: "ما الذي يقدمه ترخيص LifeWell بعلامتك على الويب وAndroid وiOS، وما نحتاجه منك لكل منها."
+description: "ما يقدّمه ترخيص LifeWell بالعلامة البيضاء على الويب وAndroid: نطاقك واسمك وشعارك وألوانك، والاستضافة والتحديثات، وما نحتاجه منك."
 keywords: [تطبيق ويب lifewell بعلامة خاصة, lifewell android بعلامة خاصة, ios بعلامة خاصة]
 topics: [white-label]
 sidebar_position: 2

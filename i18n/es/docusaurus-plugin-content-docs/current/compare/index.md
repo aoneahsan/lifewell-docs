@@ -1,7 +1,7 @@
 ---
 sidebar_position: 1
 title: Pasar a LifeWell desde otra aplicación
-description: Guías paso a paso para pasar a LifeWell desde 32 productos de árboles familiares, organización y registros de salud, con la fecha de revisión de cada uno.
+description: "Guías paso a paso para pasar a LifeWell desde 32 productos de árbol familiar, organización o historial de salud, cada una hecha a partir de las páginas del producto y fechada."
 topics: [comparison]
 last_update:
   date: 2026-11-07

@@ -1,7 +1,7 @@
 {
   "card": "Es el que ejecutas cuando tu disco de Linux se llena de cachés y quieres la lista antes de que se borre nada.",
   "title": "linux-cleanup y las rutas identificadas",
-  "intro": "linux-cleanup empieza por nombrar las rutas que podría tocar. La simulación te da tiempo para leer la lista antes de hacer cambios.",
+  "intro": "linux-cleanup libera espacio de disco y caché en Linux nombrando primero las rutas que podría tocar. La simulación te deja leer la lista antes de borrar nada.",
   "sections": [
     {
       "heading": "¿Para qué sirve linux-cleanup?",

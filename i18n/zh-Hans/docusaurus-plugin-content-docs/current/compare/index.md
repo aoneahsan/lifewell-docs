@@ -1,7 +1,7 @@
 ---
 sidebar_position: 1
 title: 从其他应用转到 LifeWell
-description: 从 32 款家族树、日程管理和健康记录产品转到 LifeWell 的逐步指南，每篇都标明核查日期。
+description: "从 32 款家谱、整理和健康记录产品迁移到 LifeWell 的分步指南，每一篇都依据该产品自己的页面整理，并注明核对日期。"
 topics: [comparison]
 last_update:
   date: 2026-11-26

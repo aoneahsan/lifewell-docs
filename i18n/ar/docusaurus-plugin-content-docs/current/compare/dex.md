@@ -1,7 +1,7 @@
 ---
 sidebar_position: 15
 title: "الانتقال من Dex إلى LifeWell"
-description: "نقل جهات الاتصال الشخصية من Dex إلى LifeWell، والفروق والأسعار. روجعت في 2026-12-20."
+description: "نقل جهات الاتصال الشخصية من Dex إلى LifeWell، والفروق والأسعار. روجعت في 2026-12-20. يزامن Dex لينكدإن والبريد، أما LifeWell فيحفظ من تعرفهم جيداً."
 topics: [comparison]
 last_update:
   date: 2026-12-20

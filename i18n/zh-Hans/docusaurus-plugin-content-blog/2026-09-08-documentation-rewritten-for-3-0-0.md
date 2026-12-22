@@ -7,7 +7,7 @@ authors:
     url: https://lifewell.aoneahsan.com
     image_url: /img/logo.svg
 topics: [announcement, lifewell, docs, release]
-description: LifeWell 3.0.0 基于新的后端重建，旧文档描述的已不再是现有产品。我们删除了每个页面，并对照代码重新撰写。
+description: "LifeWell 3.0.0 在新后端上重建，旧文档描述的是一个已不存在的产品，因此每一页都依据代码重新写过。"
 ---
 
 本站旧版文档描述了已移除的 iOS 应用、当时并未发布的浏览器扩展程序、应用已不再使用的数据库，以及与实际情况几乎相反的数据分析配置。

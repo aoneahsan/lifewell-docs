@@ -1,9 +1,10 @@
 ---
-title: Dia a dia
-description: Calendário, compromissos, notas, lugares salvos, lembretes e lista de compras — a semana comum que dá espaço para todo o resto.
+title: "Dia a dia: calendário, notas e listas"
+description: "Calendário, consultas, notas, lugares salvos, lembretes e a lista de compras: a semana comum que segura todo o resto, e a área que as pessoas mais abrem."
 keywords: [calendário LifeWell, compromissos, aplicativo de notas, lembretes, lista de compras]
 topics: [domains, everyday]
 sidebar_position: 4
+sidebar_label: "Dia a dia"
 ---
 
 # Dia a dia

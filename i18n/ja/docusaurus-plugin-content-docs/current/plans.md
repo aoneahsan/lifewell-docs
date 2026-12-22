@@ -1,9 +1,10 @@
 ---
-title: プラン
-description: 無料、Pro、Familyの内容、Familyの席の仕組み、無料プランの範囲、支払い方法を説明します。料金は米ドルで月払いと年払いがあります。
+title: "プラン：無料、Pro、ファミリー"
+description: "無料、Pro、ファミリーの各プランに含まれるもの、ファミリーの席のしくみ、二つの支払い方法。Pro は月 9.99 米ドル、ファミリーは 1 席 8.99 米ドルです。"
 keywords: [lifewell plans, lifewell pricing, free plan, pro plan, family plan, family seats, google play billing, 料金プラン]
 topics: [plans, account]
 sidebar_position: 8
+sidebar_label: "プラン"
 ---
 
 # プラン

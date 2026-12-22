@@ -1,6 +1,6 @@
 ---
 title: Questions sur la marque blanche
-description: Réponses sur le code source, l’exclusivité, iOS, les mises à jour et les éléments nécessaires avant de prendre une licence LifeWell.
+description: "Les réponses aux questions des organisations avant une licence LifeWell : le code source est-il inclus, l’exclusivité, iOS, les mises à jour et ce qu’il nous faut pour commencer."
 keywords: [questions LifeWell marque blanche, licence marque blanche]
 topics: [white-label, faq]
 sidebar_position: 6

@@ -1,9 +1,10 @@
 ---
-title: منصوبے
-description: مفت، Pro اور Family منصوبے، ہر ایک میں کیا شامل ہے، Family کی نشستیں کیسے کام کرتی ہیں، مفت حدیں کیسے طے ہوئیں، اور ادائیگی کے دو طریقے۔ قیمتیں امریکی ڈالر میں، ماہانہ یا سالانہ۔
+title: "پلان: مفت، Pro اور فیملی"
+description: "مفت، Pro اور فیملی: ہر پلان میں کیا ہے، فیملی کی نشستیں کیسے کام کرتی ہیں، اور ادائیگی کے دو طریقے۔ Pro کی قیمت 9.99 امریکی ڈالر ماہانہ اور فیملی 8.99 ڈالر فی نشست ہے۔"
 keywords: [lifewell plans, lifewell pricing, free plan, pro plan, family plan, family seats, google play billing]
 topics: [plans, account]
 sidebar_position: 8
+sidebar_label: "منصوبے"
 ---
 
 # منصوبے

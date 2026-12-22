@@ -1,7 +1,7 @@
 ---
 sidebar_position: 23
 title: ObsidianからLifeWellへ移る
-description: "ObsidianからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。"
+description: "ObsidianからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。Obsidian は素のメモファイルを持ち、LifeWell は構造化された記録を持ちます。"
 topics: [comparison]
 last_update:
   date: 2026-12-20

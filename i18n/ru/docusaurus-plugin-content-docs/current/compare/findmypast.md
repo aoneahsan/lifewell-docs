@@ -1,7 +1,7 @@
 ---
 sidebar_position: 5
 title: Переход с Findmypast на LifeWell
-description: "Как перейти с Findmypast на LifeWell, чем они отличаются и сколько стоят. Проверено 26 ноября 2026 г."
+description: "Как перейти с Findmypast на LifeWell, чем они отличаются и сколько стоят. Проверено 26 ноября 2026 г. Findmypast ищет в британских и ирландских архивах; LifeWell поиском не занимается."
 topics: [comparison]
 last_update:
   date: 2026-12-22

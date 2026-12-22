@@ -1,11 +1,12 @@
 ---
 id: intro
-title: LifeWell
-description: LifeWell guarda a las personas y los momentos de tu vida en un solo lugar — familiares, amistades, lo que sabes de ellos, recuerdos y planes, con el bienestar alrededor. Web y Android, bajo tu control.
+title: "LifeWell: personas y momentos en un solo lugar"
+description: "LifeWell guarda las personas y los momentos de tu vida en un solo lugar: familia y amigos, lo que sabes de ellos, tus recuerdos y tus planes. En la web y en Android."
 keywords: [lifewell, aplicación para la vida, árbol familiar, personas, recuerdos, familia y amistades, aplicación android]
 topics: [overview, getting-started]
 slug: /intro
 sidebar_position: 1
+sidebar_label: "LifeWell"
 ---
 
 # LifeWell \{#lifewell}

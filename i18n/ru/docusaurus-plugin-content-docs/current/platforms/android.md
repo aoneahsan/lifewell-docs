@@ -1,9 +1,10 @@
 ---
-title: Android
-description: "LifeWell на Android: минимум Android 9, разрешения, локальные напоминания, подписанные обновления и функции, ожидающие выпуска в магазине."
+title: "LifeWell на Android: чего ожидать"
+description: "LifeWell на Android: то же приложение и та же запись, что и в браузере, из Google Play. Android 9 и новее, какие разрешения он просит, локальные напоминания и подписанные обновления."
 keywords: [LifeWell Android, разрешения Android, доступ к контактам, minSdk 28, Capacitor Android, Google Play]
 topics: [platforms, android]
 sidebar_position: 2
+sidebar_label: "Android"
 ---
 
 # Android

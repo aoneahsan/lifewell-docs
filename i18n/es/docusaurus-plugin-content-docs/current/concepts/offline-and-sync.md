@@ -1,9 +1,10 @@
 ---
-title: Sin conexión y sincronización
-description: LifeWell pausa la aplicación cuando se pierde la conexión y ofrece una opción para guardar algunas entradas rápidas en este dispositivo hasta que vuelva.
+title: "Sin conexión y sincronización: cuando se corta la red"
+description: "LifeWell pausa la aplicación cuando se pierde la conexión y sigue sin recargar cuando vuelve, con una opción para guardar los registros rápidos en este dispositivo mientras tanto."
 keywords: [lifewell sin conexión, sincronización, sin internet, uso sin conexión]
 topics: [concepts, offline]
 sidebar_position: 4
+sidebar_label: "Sin conexión y sincronización"
 ---
 
 # Sin conexión y sincronización \{#offline-and-sync}

@@ -1,6 +1,6 @@
 ---
 title: 连接 AI 助手（MCP）
-description: 通过 LifeWell MCP 服务器，让 Claude、ChatGPT、Claude Code 或 Cursor 访问您的记录。了解授权页面会问什么、如何确认删除，以及怎样断开连接。
+description: "通过 MCP 服务器把 Claude、ChatGPT、Claude Code 或 Cursor 连接到您的 LifeWell 记录：授权页面、删除如何确认，以及如何断开连接。"
 keywords: [lifewell mcp 服务器, 连接 claude 与 lifewell, chatgpt 连接器, claude code mcp, cursor mcp]
 topics: [developers, mcp, ai]
 sidebar_position: 4

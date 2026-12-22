@@ -1,9 +1,10 @@
 ---
-title: オフラインと同期
-description: 通信が失われるとLifeWellは操作を一時停止します。任意の設定で、対応する簡単な記録だけを通信が戻るまで端末内に置けます。
+title: "オフラインと同期：接続が切れたとき"
+description: "接続が切れると LifeWell はアプリを一時停止し、戻れば再読み込みなしで続きから動きます。その間、クイック記録をこの端末に保存しておく設定もあります。"
 keywords: [lifewell offline, offline first, sync, no connection, works offline, オフライン]
 topics: [concepts, offline]
 sidebar_position: 4
+sidebar_label: "オフラインと同期"
 ---
 
 # オフラインと同期

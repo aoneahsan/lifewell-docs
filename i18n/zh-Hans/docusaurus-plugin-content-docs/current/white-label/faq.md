@@ -1,6 +1,6 @@
 ---
 title: 白标常见问题
-description: 机构在购买 LifeWell 授权前常问的问题：源码、独家性、iOS、更新，以及开始所需的资料。
+description: "机构在购买 LifeWell 授权前常问的问题：是否包含源代码、独家权、iOS、更新，以及开始需要我们提供什么。"
 keywords: [lifewell 白标常见问题, 白标许可证问题]
 topics: [white-label, faq]
 sidebar_position: 6

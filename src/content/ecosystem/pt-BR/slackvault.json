@@ -1,7 +1,7 @@
 {
   "card": "É o que tem um único plano, de US$ 0: uma equipe do Slack traz a exportação oficial e depois salva um canal, ou tudo, em um arquivo.",
   "title": "SlackVault para as threads antigas de uma equipe",
-  "intro": "O SlackVault dá a uma equipe uma cópia das mensagens do Slack que ela ainda consegue acessar. A cópia fica em um projeto do Firebase que pertence à equipe.",
+  "intro": "O SlackVault dá a uma equipe uma cópia somente leitura das mensagens do Slack que ela ainda alcança. A cópia fica num projeto Firebase que pertence à própria equipe.",
   "sections": [
     {
       "heading": "O que é salvo?",

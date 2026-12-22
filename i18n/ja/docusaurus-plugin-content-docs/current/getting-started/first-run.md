@@ -1,9 +1,10 @@
 ---
-title: 初回の利用
-description: LifeWellに初めてログインしたときの5つの手順を説明します。ほとんどは飛ばせます。それぞれの答えが何を変えるかも分かります。
+title: "初回起動：五つの設定ステップ"
+description: "初めてログインしたときに LifeWell が尋ねること。ほとんど省略できる短い五つのステップ、各回答で変わること、あとで設定から変更する場所。"
 keywords: [lifewell onboarding, first time setup, lifewell setup, 初期設定]
 topics: [getting-started]
 sidebar_position: 3
+sidebar_label: "初回の利用"
 ---
 
 # 初回の利用

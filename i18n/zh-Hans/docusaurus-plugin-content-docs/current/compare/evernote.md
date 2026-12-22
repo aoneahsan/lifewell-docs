@@ -1,7 +1,7 @@
 ---
 sidebar_position: 19
 title: 从 Evernote 转到 LifeWell
-description: "了解如何从 Evernote 转到 LifeWell、两者的区别和费用。核查日期：2026-12-20。"
+description: "了解如何从 Evernote 转到 LifeWell、两者的区别和费用。核查日期：2026-12-20。Evernote 只为笔记而生；LifeWell 把笔记和人放在一起。"
 topics: [comparison]
 last_update:
   date: 2026-12-20

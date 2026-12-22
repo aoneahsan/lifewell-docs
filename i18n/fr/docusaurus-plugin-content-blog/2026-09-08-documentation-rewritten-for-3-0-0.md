@@ -7,7 +7,7 @@ authors:
     url: https://lifewell.aoneahsan.com
     image_url: /img/logo.svg
 topics: [announcement, lifewell, docs, release]
-description: La version 3.0.0 de LifeWell est une reconstruction sur une nouvelle infrastructure. L’ancienne documentation décrivait une application qui n’existe plus. Chaque page a été réécrite à partir du code.
+description: "LifeWell 3.0.0 est une reconstruction sur une nouvelle infrastructure, et l’ancienne documentation décrivait un produit qui n’existe plus : chaque page a été réécrite à partir du code."
 ---
 
 La version précédente de ce site décrivait une application iOS supprimée, une extension de navigateur qui n’était pas encore distribuée, une base de données que l’application n’utilise plus et des outils de mesure presque à l’opposé de ceux réellement employés.

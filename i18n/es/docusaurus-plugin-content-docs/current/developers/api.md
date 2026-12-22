@@ -1,12 +1,13 @@
 ---
-title: La API de LifeWell
-description: "API REST de LifeWell: dirección base, paginación por cursor con 20 filas por página inicialmente y un máximo de 50, y archivo OpenAPI de rutas y campos."
+title: "La API de LifeWell: REST y OpenAPI"
+description: "La API REST de LifeWell: una dirección base, paginación por cursor de 20 filas por defecto y 50 como máximo, y el archivo OpenAPI que describe cada ruta."
 keywords: [api de lifewell, api rest de lifewell, openapi, paginación api, next_cursor]
 topics: [developers, api, reference]
 sidebar_position: 3
 last_update:
   date: 2026-11-19
   author: El equipo de LifeWell
+sidebar_label: "La API de LifeWell"
 ---
 
 # La API de LifeWell \{#the-lifewell-api}

@@ -24,7 +24,7 @@ const sidebars: SidebarsConfig = {
       link: {
         type: 'generated-index',
         title: 'Get started with LifeWell',
-        description: 'Open it, sign in, and know what the first five screens are asking.',
+        description: 'Open LifeWell, sign in with Google, and know what the first five screens are asking, on the web or Android, plus a short tour and the page walkthrough.',
       },
       items: [
         'getting-started/install-web',
@@ -53,8 +53,8 @@ const sidebars: SidebarsConfig = {
       label: 'Features',
       link: {
         type: 'generated-index',
-        title: 'Features',
-        description: 'The things that cut across more than one area.',
+        title: 'Features that cross every area',
+        description: 'The LifeWell features that cut across more than one area: calendar, reminders, search, chats, the directories, referrals, the shopping list, maps and tools.',
       },
       items: [
         'features/calendar-and-appointments',
@@ -87,8 +87,8 @@ const sidebars: SidebarsConfig = {
       label: 'Your data',
       link: {
         type: 'generated-index',
-        title: 'Your data',
-        description: 'Getting it out, getting rid of it, and knowing where it is.',
+        title: 'Your data: export, delete and locate',
+        description: 'Your LifeWell data: how to export a copy as JSON, CSV or PDF, how to delete your account or one area, and where each part of your record is kept.',
       },
       items: ['your-data/export', 'your-data/delete', 'your-data/where-it-lives'],
     },
@@ -97,8 +97,8 @@ const sidebars: SidebarsConfig = {
       label: 'How it works',
       link: {
         type: 'generated-index',
-        title: 'How it works',
-        description: 'Architecture, the data model, privacy, offline behaviour and appearance.',
+        title: 'How LifeWell works underneath',
+        description: 'How LifeWell works underneath: the architecture, the data model, privacy and security, offline behaviour, the appearance panel, and language and units.',
       },
       items: [
         'concepts/architecture',
@@ -114,8 +114,8 @@ const sidebars: SidebarsConfig = {
       label: 'Platforms',
       link: {
         type: 'generated-index',
-        title: 'Platforms',
-        description: 'Web, Android, the built but unpublished browser extension, and the removed iOS app.',
+        title: 'Platforms: web, Android and more',
+        description: 'Where LifeWell runs: the web app in current browsers, Android from Google Play, the built but unpublished browser extension, and why the iOS app was removed.',
       },
       items: [
         'platforms/web',
@@ -130,8 +130,8 @@ const sidebars: SidebarsConfig = {
       label: 'Reference',
       link: {
         type: 'generated-index',
-        title: 'Reference',
-        description: 'The export file format, the frozen addresses, and every outside service.',
+        title: 'Reference: exports, addresses, services',
+        description: 'Reference for LifeWell: the export file format, the ninety-nine frozen public addresses and their redirects, and every outside service the app talks to.',
       },
       items: [
         'reference/export-format',

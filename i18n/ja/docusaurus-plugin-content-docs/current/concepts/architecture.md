@@ -1,9 +1,10 @@
 ---
-title: アーキテクチャ
-description: Postgresを使う静的なシングルページアプリです。ブラウザーが保持してはいけないものだけをEdge Functionで扱う仕組みと、独自サーバーがない理由を説明します。
+title: "アーキテクチャ：LifeWell のどこで何が動くか"
+description: "Postgres の上で動く静的なシングルページアプリで、ブラウザーに持たせてはいけない処理だけを edge 関数に置いています。どこで何が動くか、独自サーバーがない理由。"
 keywords: [lifewell architecture, supabase, react, vite, capacitor, edge functions, spa, 構成]
 topics: [concepts, architecture]
 sidebar_position: 1
+sidebar_label: "アーキテクチャ"
 ---
 
 # アーキテクチャ

@@ -95,6 +95,10 @@
     "message": "Flux",
     "description": "The label of footer link with label=Feed linking to /feed"
   },
+  "link.item.label.Blog archive": {
+    "message": "Archives du blog",
+    "description": "The label of footer link with label=Blog archive linking to /blog/archive"
+  },
   "copyright": {
     "message": "© 2026 LifeWell · LifeWell — développé avec amour par l’<a href=\"https://zaions.com\" target=\"_blank\" rel=\"noopener\">équipe Zaions</a>. Documentation sous licence CC BY 4.0.",
     "description": "The footer copyright"

@@ -1,7 +1,7 @@
 ---
 sidebar_position: 20
 title: 从 Todoist 转到 LifeWell
-description: "了解如何从 Todoist 转到 LifeWell、两者的区别和费用。核查日期：2026-12-20。"
+description: "了解如何从 Todoist 转到 LifeWell、两者的区别和费用。核查日期：2026-12-20。Todoist 是今天的待办清单；LifeWell 没有任何待办清单。"
 topics: [comparison]
 last_update:
   date: 2026-12-20

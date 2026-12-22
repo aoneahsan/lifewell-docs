@@ -1,12 +1,13 @@
 ---
-title: वेबहुक
-description: आपके रिकॉर्ड में बदलाव होते ही LifeWell आपके सर्वर को Standard Webhooks हस्ताक्षर वाला संदेश भेजता है; एक दिन से अधिक दोबारा कोशिश और Node, Python, PHP में जाँच के उदाहरण।
+title: "वेबहुक: आपके सर्वर के लिए साइन किए गए इवेंट"
+description: "LifeWell वेबहुक आपके रिकॉर्ड में कुछ बदलने पर आपके सर्वर को बताते हैं, Standard Webhooks से साइन किए हुए और एक दिन से कुछ ज़्यादा तक दोबारा भेजे जाते हैं, उदाहरण कोड के साथ।"
 keywords: [lifewell वेबहुक, standard webhooks, हस्ताक्षर जाँच]
 topics: [developers, webhooks]
 sidebar_position: 5
 last_update:
   date: 2026-11-19
   author: LifeWell टीम
+sidebar_label: "वेबहुक"
 ---
 
 # वेबहुक

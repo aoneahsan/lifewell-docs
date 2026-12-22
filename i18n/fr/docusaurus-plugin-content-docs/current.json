@@ -16,7 +16,7 @@
     "description": "The generated-index page title for category 'Get started' in sidebar 'docsSidebar'"
   },
   "sidebar.docsSidebar.category.Get started.link.generated-index.description": {
-    "message": "Ouvrez l’application, connectez-vous et découvrez ce que demandent les cinq premiers écrans.",
+    "message": "Ouvrez LifeWell, connectez-vous avec Google et comprenez ce que demandent les cinq premiers écrans, sur le web ou Android, avec une courte visite et la présentation des pages.",
     "description": "The generated-index page description for category 'Get started' in sidebar 'docsSidebar'"
   },
   "sidebar.docsSidebar.category.The seven areas": {
@@ -28,11 +28,11 @@
     "description": "The label for category 'Features' in sidebar 'docsSidebar'"
   },
   "sidebar.docsSidebar.category.Features.link.generated-index.title": {
-    "message": "Fonctions",
+    "message": "Les fonctions communes à tous les domaines",
     "description": "The generated-index page title for category 'Features' in sidebar 'docsSidebar'"
   },
   "sidebar.docsSidebar.category.Features.link.generated-index.description": {
-    "message": "Ce qui relie plusieurs espaces de LifeWell.",
+    "message": "Les fonctions de LifeWell qui traversent plusieurs domaines : calendrier, rappels, recherche, discussions, annuaires, parrainage, liste de courses, cartes et outils.",
     "description": "The generated-index page description for category 'Features' in sidebar 'docsSidebar'"
   },
   "sidebar.docsSidebar.category.White-label & licensing": {
@@ -44,11 +44,11 @@
     "description": "The label for category 'Your data' in sidebar 'docsSidebar'"
   },
   "sidebar.docsSidebar.category.Your data.link.generated-index.title": {
-    "message": "Vos informations",
+    "message": "Vos données : exporter, supprimer, localiser",
     "description": "The generated-index page title for category 'Your data' in sidebar 'docsSidebar'"
   },
   "sidebar.docsSidebar.category.Your data.link.generated-index.description": {
-    "message": "Les exporter, les supprimer et savoir où elles sont conservées.",
+    "message": "Vos données LifeWell : exporter une copie en JSON, CSV ou PDF, supprimer votre compte ou un domaine, et savoir où chaque partie de votre dossier est conservée.",
     "description": "The generated-index page description for category 'Your data' in sidebar 'docsSidebar'"
   },
   "sidebar.docsSidebar.category.How it works": {
@@ -56,11 +56,11 @@
     "description": "The label for category 'How it works' in sidebar 'docsSidebar'"
   },
   "sidebar.docsSidebar.category.How it works.link.generated-index.title": {
-    "message": "Fonctionnement",
+    "message": "Comment LifeWell fonctionne en coulisses",
     "description": "The generated-index page title for category 'How it works' in sidebar 'docsSidebar'"
   },
   "sidebar.docsSidebar.category.How it works.link.generated-index.description": {
-    "message": "Architecture, modèle de données, confidentialité, usage hors ligne et apparence.",
+    "message": "Comment LifeWell fonctionne en coulisses : l’architecture, le modèle de données, la confidentialité et la sécurité, le mode hors ligne, l’apparence, la langue et les unités.",
     "description": "The generated-index page description for category 'How it works' in sidebar 'docsSidebar'"
   },
   "sidebar.docsSidebar.category.Platforms": {
@@ -68,11 +68,11 @@
     "description": "The label for category 'Platforms' in sidebar 'docsSidebar'"
   },
   "sidebar.docsSidebar.category.Platforms.link.generated-index.title": {
-    "message": "Plateformes",
+    "message": "Plateformes : web, Android et plus",
     "description": "The generated-index page title for category 'Platforms' in sidebar 'docsSidebar'"
   },
   "sidebar.docsSidebar.category.Platforms.link.generated-index.description": {
-    "message": "Web, Android, extension de navigateur construite mais non publiée et application iOS retirée.",
+    "message": "Où LifeWell fonctionne : l’application web dans les navigateurs récents, Android via Google Play, l’extension construite mais non publiée, et pourquoi l’application iOS a été retirée.",
     "description": "The generated-index page description for category 'Platforms' in sidebar 'docsSidebar'"
   },
   "sidebar.docsSidebar.category.Reference": {
@@ -80,11 +80,11 @@
     "description": "The label for category 'Reference' in sidebar 'docsSidebar'"
   },
   "sidebar.docsSidebar.category.Reference.link.generated-index.title": {
-    "message": "Référence",
+    "message": "Référence : exports, adresses, services",
     "description": "The generated-index page title for category 'Reference' in sidebar 'docsSidebar'"
   },
   "sidebar.docsSidebar.category.Reference.link.generated-index.description": {
-    "message": "Format des fichiers exportés, adresses fixes et services externes.",
+    "message": "Référence de LifeWell : le format du fichier d’export, les quatre-vingt-dix-neuf adresses publiques figées et leurs redirections, et chaque service extérieur utilisé.",
     "description": "The generated-index page description for category 'Reference' in sidebar 'docsSidebar'"
   },
   "sidebar.docsSidebar.category.Developers": {

@@ -1,9 +1,10 @@
 ---
-title: ウェブ
-description: ブラウザーでLifeWellを使う方法と、ウェブ版におけるリマインダー、共有、オフライン時の動作を説明します。
+title: "ウェブ版 LifeWell：対応ブラウザーと制限"
+description: "最新の Chrome、Edge、Firefox、Safari で、Android と同じアカウントのまま LifeWell を使えます。ブラウザーでのリマインダー、共有、オフライン時の動きも説明します。"
 keywords: [lifewell web app, browser support, progressive web app, pwa, ウェブ]
 topics: [platforms, web]
 sidebar_position: 1
+sidebar_label: "ウェブ"
 ---
 
 # ウェブ

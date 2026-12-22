@@ -16,8 +16,8 @@
     "description": "The generated-index page title for category 'Get started' in sidebar 'docsSidebar'"
   },
   "sidebar.docsSidebar.category.Get started.link.generated-index.description": {
-    "message": "Open it, sign in, and know what the first five screens are asking.",
-    "description": "The generated-index page description for category 'Get started' in sidebar 'docsSidebar'"
+    "message": "Open LifeWell, sign in with Google, and know what the first five screens are asking, on the web or Android, plus a short tour and the page walkthrough.",
+    "description": "The generated-index page description for category Get started in sidebar docsSidebar"
   },
   "sidebar.docsSidebar.category.The seven areas": {
     "message": "The seven areas",
@@ -28,12 +28,12 @@
     "description": "The label for category 'Features' in sidebar 'docsSidebar'"
   },
   "sidebar.docsSidebar.category.Features.link.generated-index.title": {
-    "message": "Features",
-    "description": "The generated-index page title for category 'Features' in sidebar 'docsSidebar'"
+    "message": "Features that cross every area",
+    "description": "The generated-index page title for category Features in sidebar docsSidebar"
   },
   "sidebar.docsSidebar.category.Features.link.generated-index.description": {
-    "message": "The things that cut across more than one area.",
-    "description": "The generated-index page description for category 'Features' in sidebar 'docsSidebar'"
+    "message": "The LifeWell features that cut across more than one area: calendar, reminders, search, chats, the directories, referrals, the shopping list, maps and tools.",
+    "description": "The generated-index page description for category Features in sidebar docsSidebar"
   },
   "sidebar.docsSidebar.category.White-label & licensing": {
     "message": "White-label & licensing",
@@ -44,48 +44,48 @@
     "description": "The label for category 'Your data' in sidebar 'docsSidebar'"
   },
   "sidebar.docsSidebar.category.Your data.link.generated-index.title": {
-    "message": "Your data",
-    "description": "The generated-index page title for category 'Your data' in sidebar 'docsSidebar'"
+    "message": "Your data: export, delete and locate",
+    "description": "The generated-index page title for category Your data in sidebar docsSidebar"
   },
   "sidebar.docsSidebar.category.Your data.link.generated-index.description": {
-    "message": "Getting it out, getting rid of it, and knowing where it is.",
-    "description": "The generated-index page description for category 'Your data' in sidebar 'docsSidebar'"
+    "message": "Your LifeWell data: how to export a copy as JSON, CSV or PDF, how to delete your account or one area, and where each part of your record is kept.",
+    "description": "The generated-index page description for category Your data in sidebar docsSidebar"
   },
   "sidebar.docsSidebar.category.How it works": {
     "message": "How it works",
     "description": "The label for category 'How it works' in sidebar 'docsSidebar'"
   },
   "sidebar.docsSidebar.category.How it works.link.generated-index.title": {
-    "message": "How it works",
-    "description": "The generated-index page title for category 'How it works' in sidebar 'docsSidebar'"
+    "message": "How LifeWell works underneath",
+    "description": "The generated-index page title for category How it works in sidebar docsSidebar"
   },
   "sidebar.docsSidebar.category.How it works.link.generated-index.description": {
-    "message": "Architecture, the data model, privacy, offline behaviour and appearance.",
-    "description": "The generated-index page description for category 'How it works' in sidebar 'docsSidebar'"
+    "message": "How LifeWell works underneath: the architecture, the data model, privacy and security, offline behaviour, the appearance panel, and language and units.",
+    "description": "The generated-index page description for category How it works in sidebar docsSidebar"
   },
   "sidebar.docsSidebar.category.Platforms": {
     "message": "Platforms",
     "description": "The label for category 'Platforms' in sidebar 'docsSidebar'"
   },
   "sidebar.docsSidebar.category.Platforms.link.generated-index.title": {
-    "message": "Platforms",
-    "description": "The generated-index page title for category 'Platforms' in sidebar 'docsSidebar'"
+    "message": "Platforms: web, Android and more",
+    "description": "The generated-index page title for category Platforms in sidebar docsSidebar"
   },
   "sidebar.docsSidebar.category.Platforms.link.generated-index.description": {
-    "message": "Web, Android, the built but unpublished browser extension, and the removed iOS app.",
-    "description": "The generated-index page description for category 'Platforms' in sidebar 'docsSidebar'"
+    "message": "Where LifeWell runs: the web app in current browsers, Android from Google Play, the built but unpublished browser extension, and why the iOS app was removed.",
+    "description": "The generated-index page description for category Platforms in sidebar docsSidebar"
   },
   "sidebar.docsSidebar.category.Reference": {
     "message": "Reference",
     "description": "The label for category 'Reference' in sidebar 'docsSidebar'"
   },
   "sidebar.docsSidebar.category.Reference.link.generated-index.title": {
-    "message": "Reference",
-    "description": "The generated-index page title for category 'Reference' in sidebar 'docsSidebar'"
+    "message": "Reference: exports, addresses, services",
+    "description": "The generated-index page title for category Reference in sidebar docsSidebar"
   },
   "sidebar.docsSidebar.category.Reference.link.generated-index.description": {
-    "message": "The export file format, the frozen addresses, and every outside service.",
-    "description": "The generated-index page description for category 'Reference' in sidebar 'docsSidebar'"
+    "message": "Reference for LifeWell: the export file format, the ninety-nine frozen public addresses and their redirects, and every outside service the app talks to.",
+    "description": "The generated-index page description for category Reference in sidebar docsSidebar"
   },
   "sidebar.docsSidebar.category.Developers": {
     "message": "Developers",

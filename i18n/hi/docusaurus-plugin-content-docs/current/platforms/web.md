@@ -1,9 +1,10 @@
 ---
-title: वेब
-description: वेब बिल्ड मुख्य संस्करण है—Android जो दो काम ऑपरेटिंग सिस्टम से कराता है, उनके अलावा LifeWell का हर काम यहाँ है।
+title: "वेब पर LifeWell: ब्राउज़र और सीमाएँ"
+description: "नए Chrome, Edge, Firefox या Safari में LifeWell इस्तेमाल करें, Android वाले उसी खाते से, और जानें कि ब्राउज़र में रिमाइंडर, शेयरिंग और ऑफ़लाइन मोड कैसे काम करते हैं।"
 keywords: [lifewell वेब ऐप, ब्राउज़र सहायता, प्रोग्रेसिव वेब ऐप, pwa]
 topics: [platforms, web]
 sidebar_position: 1
+sidebar_label: "वेब"
 ---
 
 # वेब

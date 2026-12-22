@@ -1,7 +1,7 @@
 ---
 sidebar_position: 1
 title: ほかのアプリからLifeWellへ移る
-description: 家系図、予定管理、健康記録の32製品からLifeWellへ移るための手順。各ガイドに確認日を記載しています。
+description: "家系図、整理アプリ、健康記録の 32 製品から LifeWell へ移るための手順ガイド。どれも各製品自身のページをもとにまとめ、確認日を記しています。"
 topics: [comparison]
 last_update:
   date: 2026-11-26

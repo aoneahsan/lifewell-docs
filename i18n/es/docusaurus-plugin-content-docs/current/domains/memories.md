@@ -1,9 +1,10 @@
 ---
-title: Recuerdos
-description: Fotos, álbumes, un cuaderno de recuerdos y las descripciones que les dan sentido, con los archivos guardados en tu propio Google Drive.
+title: "Recuerdos: fotos, álbumes y pies de foto"
+description: "Fotos, álbumes, un álbum de recortes y los pies de foto, fechas y personas que los hacen legibles más adelante, con los archivos guardados en tu propio Google Drive."
 keywords: [recuerdos lifewell, álbum de fotos, cuaderno de recuerdos, fotos google drive]
 topics: [domains, memories]
 sidebar_position: 3
+sidebar_label: "Recuerdos"
 ---
 
 # Recuerdos \{#memories}

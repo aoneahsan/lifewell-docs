@@ -1,9 +1,10 @@
 ---
-title: 献血
-description: 公開された献血者一覧、相手に届く依頼、1人に1度だけ渡せて取り消せる連絡先の開示を説明します。
+title: "献血：献血者名簿"
+description: "血液型と地域は表示しても電話番号は決して表示しない公開の献血者名簿、献血者に届く依頼、そしてあなたが取り消せる連絡の許可について。"
 keywords: [blood donor directory, blood donation, blood request, lifewell blood donors, 献血]
 topics: [features, people]
 sidebar_position: 6
+sidebar_label: "献血"
 ---
 
 # 献血

@@ -1,9 +1,10 @@
 ---
-title: Uso offline e sincronização
-description: O LifeWell pausa o aplicativo sem conexão, mas pode guardar alguns registros rápidos no dispositivo, se você ativar essa opção.
+title: "Offline e sincronização: quando a conexão cai"
+description: "O LifeWell pausa o aplicativo quando a conexão cai e continua sem recarregar quando ela volta, com uma opção para guardar registros rápidos neste aparelho até lá."
 keywords: [LifeWell offline, sincronização, sem internet, funciona offline]
 topics: [concepts, offline]
 sidebar_position: 4
+sidebar_label: "Uso offline e sincronização"
 ---
 
 # Uso offline e sincronização

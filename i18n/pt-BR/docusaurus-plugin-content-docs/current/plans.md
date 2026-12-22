@@ -1,9 +1,10 @@
 ---
-title: Planos
-description: Gratuito, Pro e Família — o que incluem, como funcionam as vagas, a divisão entre planos e as formas de pagamento. Preços mensais ou anuais em dólares americanos.
+title: "Planos: Grátis, Pro e Família"
+description: "Grátis, Pro e Família: o que cada plano inclui, como funcionam as vagas do Família e as duas formas de pagar. O Pro custa US$ 9,99 por mês e o Família US$ 8,99 por vaga."
 keywords: [planos LifeWell, preços LifeWell, plano gratuito, plano Pro, plano Família, vagas da família, Google Play Billing]
 topics: [plans, account]
 sidebar_position: 8
+sidebar_label: "Planos"
 ---
 
 # Planos

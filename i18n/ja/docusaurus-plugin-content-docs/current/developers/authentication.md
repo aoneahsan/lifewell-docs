@@ -1,6 +1,6 @@
 ---
 title: アクセストークンと認証
-description: スクリプトやアプリがLifeWellの記録へアクセスする方法。読み取り・書き込み・削除の権限、再表示の10分間規則、OAuth、利用制限、エラーを説明します。
+description: "スクリプトやアプリが LifeWell の記録を読めることを証明する方法。読み取り、書き込み、削除の権限を持つトークン、アプリ向け OAuth、レート制限、エラーコード。"
 keywords: [LifeWellアクセストークン, LifeWell API認証, LifeWell OAuth, API権限範囲, 利用制限]
 topics: [developers, api, security]
 sidebar_position: 2

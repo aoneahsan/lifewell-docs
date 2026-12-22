@@ -1,9 +1,10 @@
 ---
-title: 购物清单
-description: 根据餐食和食谱生成清单，也可以手动填写；以纯文本分享，购物的人无需账号。
+title: "从饮食和菜谱生成购物清单"
+description: "购物清单可以从饮食计划、保存的餐食或菜谱生成，也可以手写；在店里勾选，并以纯文本分享，对方不需要账号。"
 keywords: [lifewell 购物清单, 餐食计划购物清单, 分享购物清单]
 topics: [features, everyday, health]
 sidebar_position: 9
+sidebar_label: "购物清单"
 ---
 
 # 购物清单

@@ -1,7 +1,7 @@
 ---
 sidebar_position: 6
 title: 从 Gramps Web 转到 LifeWell
-description: "了解如何从 Gramps Web 转到 LifeWell、两者的区别和费用。核查日期：2026-12-20。"
+description: "了解如何从 Gramps Web 转到 LifeWell、两者的区别和费用。核查日期：2026-12-20。Gramps Web 是自托管的家谱研究；LifeWell 保存在世的家人。"
 topics: [comparison]
 last_update:
   date: 2026-12-20

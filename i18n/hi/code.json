@@ -6,7 +6,7 @@
     "message": "फ़ीड"
   },
   "docs.feed.meta.description": {
-    "message": "LifeWell दस्तावेज़ ब्लॉग की सभी पोस्ट, सबसे नई पहले। आपके फ़ीड रीडर के लिए RSS और Atom लिंक भी हैं।"
+    "message": "LifeWell दस्तावेज़ ब्लॉग की हर पोस्ट, नई से पुरानी की ओर, आपके फ़ीड रीडर के लिए RSS और Atom लिंक और हर पोस्ट के छोटे सारांश के साथ।"
   },
   "docs.feed.intro": {
     "message": "LifeWell दस्तावेज़ ब्लॉग की सभी पोस्ट, सबसे नई पहले।"
@@ -120,10 +120,10 @@
     "message": "वापस ऊपर जाएँ"
   },
   "theme.blog.archive.title": {
-    "message": "पुरानी पोस्ट"
+    "message": "LifeWell दस्तावेज़ की हर पोस्ट"
   },
   "theme.blog.archive.description": {
-    "message": "पुरानी पोस्ट"
+    "message": "LifeWell दस्तावेज़ ब्लॉग की हर पोस्ट, साल के हिसाब से नई से पुरानी की ओर, रिलीज़ नोट्स से लेकर 3.0.0 के लिए इन दस्तावेज़ों के दोबारा लिखे जाने तक।"
   },
   "theme.blog.paginator.navAriaLabel": {
     "message": "ब्लॉग सूची के पेज"
@@ -408,7 +408,7 @@
     "message": "Ahsan Mahmood ने बनाया"
   },
   "about.description": {
-    "message": "Ahsan Mahmood ने LifeWell क्यों बनाया, यह यहाँ तक कैसे पहुँचा और Zaions के साथ उनके काम को कहाँ देखें।"
+    "message": "अहसन महमूद ने LifeWell क्यों बनाया, तारीख़ वाले पड़ाव जो इसे यहाँ तक लाए, यह कैसे बना है, और Zaions और aoneahsan.com पर उनका बाकी काम कहाँ देखें।"
   },
   "about.kicker": {
     "message": "डेवलपर के बारे में"
@@ -522,7 +522,7 @@
     "message": "LifeWell पाएँ"
   },
   "apps.description": {
-    "message": "जहाँ-जहाँ LifeWell जारी है: वेब ऐप, Google Play पर Android ऐप और ये दस्तावेज़।"
+    "message": "आज LifeWell जहाँ-जहाँ मिलता है: किसी भी नए ब्राउज़र में वेब ऐप, Google Play पर Android ऐप, और दस भाषाओं में यह दस्तावेज़।"
   },
   "apps.intro": {
     "message": "एक खाता, आप जहाँ भी हों। वेब पर शुरू करें, फ़ोन पर साथ ले जाएँ और ये मार्गदर्शिकाएँ पास रखें।"
@@ -555,7 +555,7 @@
     "message": "आपकी ज़िंदगी के लोग और पल"
   },
   "home.description": {
-    "message": "LifeWell के सार्वजनिक दस्तावेज़। ऐप आपकी ज़िंदगी के लोगों और पलों—परिवार, दोस्तों, यादों और योजनाओं—को उनकी सेहत और भलाई के साथ एक जगह रखता है। वेब और Android पर।"
+    "message": "LifeWell के सार्वजनिक दस्तावेज़, जो आपके जीवन के लोगों और पलों को एक जगह रखता है: परिवार, दोस्त, यादें और योजनाएँ, वेब और Android पर।"
   },
   "home.start.intro.label": {
     "message": "LifeWell क्या है"
@@ -738,7 +738,7 @@
     "message": "Zaions के उत्पाद"
   },
   "ecosystem.meta": {
-    "message": "Zaions में Ahsan Mahmood के बनाए दूसरे उत्पाद और हर उत्पाद पर जाने का सीधा रास्ता।"
+    "message": "अहसन महमूद Zaions में जो दूसरे प्रोडक्ट बनाते हैं, गेम और मैसेजिंग से लेकर सफ़ाई टूल और डेवलपर पैकेज तक, हर एक के साफ़ लिंक के साथ।"
   },
   "ecosystem.kicker": {
     "message": "दूसरी जगहें"
@@ -1408,5 +1408,17 @@
   },
   "home.guide.keeping.body": {
     "message": "गाइड LifeWell टीम दस भाषाओं में लिखती है और CC BY 4.0 के तहत प्रकाशित करती है। हर पेज पर उसके आख़िरी बदलाव की तारीख़ है और GitHub पर उसके अपने स्रोत का लिंक है, जहाँ सुधार सुझाया जा सकता है। जब गाइड और ऐप अलग बात कहें, तो ऐप सही है, और सुधारनी गाइड है।"
+  },
+  "apps.meta.title": {
+    "message": "LifeWell पाएँ: वेब, Android और दस्तावेज़",
+    "description": "The <title> of the page, longer than its h1"
+  },
+  "docs.feed.meta.title": {
+    "message": "फ़ीड: LifeWell दस्तावेज़ की हर पोस्ट",
+    "description": "The <title> of the page, longer than its h1"
+  },
+  "docs.sitemap.meta.title": {
+    "message": "साइटमैप: LifeWell दस्तावेज़ का हर पेज",
+    "description": "The <title> of the page, longer than its h1"
   }
 }

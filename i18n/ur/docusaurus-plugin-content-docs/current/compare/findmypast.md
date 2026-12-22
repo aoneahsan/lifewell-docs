@@ -1,7 +1,7 @@
 ---
 sidebar_position: 5
 title: Findmypast سے LifeWell پر آنا
-description: "Findmypast سے LifeWell پر شجرہ کیسے لائیں، دونوں میں کیا فرق ہے اور قیمت کیا ہے۔ 2026-12-22 کو جانچا گیا۔"
+description: "Findmypast سے LifeWell پر شجرہ کیسے لائیں، دونوں میں کیا فرق ہے اور قیمت کیا ہے۔ 2026-12-22 کو جانچا گیا۔ Findmypast برطانوی اور آئرش ریکارڈ تلاش کرتا ہے؛ LifeWell کوئی تحقیق نہیں کرتا۔"
 topics: [comparison]
 last_update:
   date: 2026-12-22

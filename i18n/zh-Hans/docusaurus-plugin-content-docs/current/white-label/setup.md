@@ -1,6 +1,6 @@
 ---
 title: 设置授权版本
-description: 从付款到以您的名称上线 LifeWell 版本：许可证邮件、域名、品牌设置与部署步骤。
+description: "从付款到以您的名义上线 LifeWell 的步骤：Wise 转账、授权邮件和证书、您的域名与品牌，然后部署。"
 keywords: [lifewell 白标设置, 白标部署, 自定义域名]
 topics: [white-label]
 sidebar_position: 3

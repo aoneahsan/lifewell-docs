@@ -1,9 +1,10 @@
 ---
-title: 首次使用
-description: 第一次登录 LifeWell 时，您会经过五个简短步骤。大多数可以跳过，每个回答之后还能修改。
+title: "首次启动：五个设置步骤"
+description: "第一次登录时 LifeWell 会问什么：五个简短步骤，大多可以跳过；每个回答会改变什么，以及之后在设置里去哪里修改。"
 keywords: [lifewell 新手设置, 首次使用, lifewell 设置]
 topics: [getting-started]
 sidebar_position: 3
+sidebar_label: "首次使用"
 ---
 
 # 首次使用

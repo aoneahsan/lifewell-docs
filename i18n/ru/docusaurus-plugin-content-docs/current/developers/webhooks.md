@@ -1,12 +1,13 @@
 ---
-title: Вебхуки
-description: "Вебхуки LifeWell сообщают вашему серверу об изменениях журнала: подпись Standard Webhooks, повторы чуть дольше суток и примеры проверки для Node, Python и PHP."
+title: "Вебхуки: подписанные события для вашего сервера"
+description: "Вебхуки LifeWell сообщают вашему серверу об изменениях в записи, подписаны по Standard Webhooks и повторяются чуть больше суток, если сервер не ответил. Есть примеры кода."
 keywords: [вебхуки LifeWell, Standard Webhooks, проверка подписи вебхука, повторная отправка вебхука]
 topics: [developers, webhooks]
 sidebar_position: 5
 last_update:
   date: 2026-11-19
   author: Команда LifeWell
+sidebar_label: "Вебхуки"
 ---
 
 # Вебхуки

@@ -1,6 +1,6 @@
 ---
 title: Mises à jour et renouvellements
-description: Les six mois de mises à jour inclus avec chaque licence ou rachat LifeWell, ce qui compte comme mise à jour et la procédure de renouvellement avec la clé de licence.
+description: "Chaque licence et chaque rachat LifeWell comprend six mois de mises à jour à partir du jour de l’achat : ce qui compte comme mise à jour, et comment renouveler avec la clé de licence."
 keywords: [renouvellement licence LifeWell, mises à jour marque blanche, renouveler une clé]
 topics: [white-label]
 sidebar_position: 4

@@ -1,7 +1,7 @@
 {
   "card": "É o que você procura quando um único app Android deve perder a internet e nada mais.",
   "title": "NetCage para um aplicativo que deve ficar sem rede",
-  "intro": "O NetCage permite bloquear o acesso de um aplicativo Android selecionado ao Wi-Fi, aos dados móveis ou a ambos, enquanto o restante do celular continua conectado.",
+  "intro": "O NetCage deixa você negar a um app Android escolhido o Wi-Fi, os dados móveis ou os dois enquanto o resto do telefone continua conectado, com regras por dia e horário.",
   "sections": [
     {
       "heading": "O que o NetCage pode bloquear?",

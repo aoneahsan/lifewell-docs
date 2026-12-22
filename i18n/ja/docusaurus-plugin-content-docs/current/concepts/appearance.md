@@ -1,9 +1,10 @@
 ---
-title: 表示設定
+title: "外観：テーマ、色、文字、動き"
 description: 1つのアイコンとパネルから、テーマ、色、角の丸み、密度、文字サイズ、書体、パネルの見た目、動きを変更できます。描画前に適用されます。
 keywords: [lifewell theme, dark mode, appearance settings, accessibility text size, reduced motion, 表示設定]
 topics: [concepts, appearance]
 sidebar_position: 5
+sidebar_label: "表示設定"
 ---
 
 # 表示設定

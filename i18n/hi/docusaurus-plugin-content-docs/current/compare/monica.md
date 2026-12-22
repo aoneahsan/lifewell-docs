@@ -1,7 +1,7 @@
 ---
 sidebar_position: 13
 title: Monica से LifeWell पर आना
-description: "Monica से LifeWell पर कैसे आएँ, दोनों में क्या अंतर है और उनकी कीमत क्या है। जाँच की तारीख: 2026-12-20।"
+description: "Monica से LifeWell पर कैसे आएँ, दोनों में क्या अंतर है और उनकी कीमत क्या है। जाँच की तारीख: 2026-12-20। Monica खुद होस्ट किया जाने वाला पर्सनल CRM है; LifeWell यादें और सेहत जोड़ता है।"
 topics: [comparison]
 last_update:
   date: 2026-12-20

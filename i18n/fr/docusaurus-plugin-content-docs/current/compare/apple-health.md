@@ -1,7 +1,7 @@
 ---
 sidebar_position: 28
 title: Passer d’Apple Health à LifeWell
-description: "Comment passer d’Apple Health à LifeWell, ce qui les distingue et ce qu'ils coûtent. Vérifié le 20 décembre 2026."
+description: "Comment passer d’Apple Health à LifeWell, ce qui les distingue et ce qu'ils coûtent. Vérifié le 20 décembre 2026. Apple Santé lit une Apple Watch ; LifeWell fonctionne sur le web et sur Android."
 topics: [comparison]
 last_update:
   date: 2026-12-20

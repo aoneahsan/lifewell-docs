@@ -1,7 +1,7 @@
 ---
 sidebar_position: 22
 title: Passer d’Any.do à LifeWell
-description: "Comment passer d’Any.do à LifeWell, ce qui les distingue et leurs tarifs. Vérifié le 20 décembre 2026."
+description: "Comment passer d’Any.do à LifeWell, ce qui les distingue et leurs tarifs. Vérifié le 20 décembre 2026. Any.do partage les tâches ménagères et les courses ; LifeWell n’a pas de liste de tâches."
 topics: [comparison]
 last_update:
   date: 2026-12-20

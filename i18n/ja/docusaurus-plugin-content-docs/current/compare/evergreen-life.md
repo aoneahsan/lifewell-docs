@@ -1,7 +1,7 @@
 ---
 sidebar_position: 31
 title: Evergreen LifeからLifeWellへ移る
-description: "Evergreen LifeからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。"
+description: "Evergreen LifeからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。Evergreen Life はイングランドの GP 記録と定期処方をつなぎます。"
 topics: [comparison]
 last_update:
   date: 2026-12-20

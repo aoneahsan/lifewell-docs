@@ -1,7 +1,7 @@
 {
   "card": "Es la que abres cuando quieres hablar con alguien sin darle tu número de teléfono.",
   "title": "AchatAI para las personas que eliges",
-  "intro": "AChat mantiene las conversaciones cerca de las personas con quienes quieres hablar. Basta un nombre de usuario, un enlace de invitación o un código QR para encontrarlas.",
+  "intro": "AChat mantiene una conversación cerca de las personas que eliges. Un nombre de usuario, un enlace de invitación o un código QR pueden bastar para encontrarlas, sin número de teléfono.",
   "sections": [
     {
       "heading": "¿Para quién es AChat?",

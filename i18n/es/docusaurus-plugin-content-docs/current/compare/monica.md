@@ -1,7 +1,7 @@
 ---
 sidebar_position: 13
 title: Pasar de Monica a LifeWell
-description: "Cómo pasar de Monica a LifeWell, sus diferencias y precios. Comprobado el 20 de diciembre de 2026."
+description: "Cómo pasar de Monica a LifeWell, sus diferencias y precios. Comprobado el 20 de diciembre de 2026. Monica es un CRM personal autoalojado; LifeWell añade recuerdos y salud."
 topics: [comparison]
 last_update:
   date: 2026-12-20

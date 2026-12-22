@@ -1,9 +1,10 @@
 ---
-title: डेटा मॉडल
-description: LifeWell जीवन का रिकॉर्ड कैसे रखता है—हर विचार की अपनी तालिका, हर ट्रैकर के पीछे एक ही जगह और तीन बुनियादी फ़ैसले।
+title: "LifeWell रिकॉर्ड के पीछे का डेटा मॉडल"
+description: "LifeWell एक ज़िंदगी को Postgres में कैसे रखता है: हर विचार के लिए एक टेबल, हर ट्रैकर के पीछे एक ही स्टोर, और वे तीन फ़ैसले जो ऊपर बनी हर चीज़ को आकार देते हैं।"
 keywords: [lifewell डेटा मॉडल, postgres संरचना, ट्रैकर डेटा]
 topics: [concepts, architecture]
 sidebar_position: 2
+sidebar_label: "डेटा मॉडल"
 ---
 
 # डेटा मॉडल

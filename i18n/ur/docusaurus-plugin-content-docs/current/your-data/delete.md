@@ -1,9 +1,10 @@
 ---
-title: اپنا ریکارڈ حذف کریں
+title: "اپنا LifeWell ریکارڈ یا کوئی حصہ مٹائیں"
 description: پورا اکاؤنٹ حذف کریں یا سات میں سے ایک شعبہ ہٹا کر باقی محفوظ رکھیں۔ ہر اختیار کیا ہٹاتا اور کیا برقرار رکھتا ہے، اور آج اس کی حالت کیا ہے۔
 keywords: [delete lifewell account, delete my data, gdpr deletion, account deletion]
 topics: [your-data, privacy]
 sidebar_position: 2
+sidebar_label: "اپنا ریکارڈ حذف کریں"
 ---
 
 # اپنا ریکارڈ حذف کریں

@@ -1,7 +1,7 @@
 ---
 sidebar_position: 3
 title: AncestryからLifeWellへ移る
-description: "AncestryからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。"
+description: "AncestryからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。Ancestry は歴史記録を探し、LifeWell は知っている人を残します。"
 topics: [comparison]
 last_update:
   date: 2026-12-20

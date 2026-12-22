@@ -6,7 +6,7 @@
     "message": "Лента"
   },
   "docs.feed.meta.description": {
-    "message": "Все записи блога документации LifeWell, начиная с новых. Ссылки RSS и Atom для вашей программы чтения лент."
+    "message": "Все записи блога документации LifeWell, от новых к старым, со ссылками RSS и Atom для вашей читалки и коротким пересказом каждой записи."
   },
   "docs.feed.intro": {
     "message": "Все записи блога документации LifeWell, начиная с новых."
@@ -120,10 +120,10 @@
     "message": "Вернуться к началу страницы"
   },
   "theme.blog.archive.title": {
-    "message": "Архив"
+    "message": "Все записи документации LifeWell"
   },
   "theme.blog.archive.description": {
-    "message": "Архив"
+    "message": "Все записи блога документации LifeWell по годам от новых к старым, от заметок о выпусках до переписывания этой документации для версии 3.0.0."
   },
   "theme.blog.paginator.navAriaLabel": {
     "message": "Навигация по страницам блога"
@@ -408,7 +408,7 @@
     "message": "Создатель — Ahsan Mahmood"
   },
   "about.description": {
-    "message": "Почему Ahsan Mahmood создал LifeWell, какие события привели к этому проекту и где найти его работу с Zaions."
+    "message": "Почему Ахсан Махмуд создал LifeWell, датированные вехи на пути сюда, как он устроен и где посмотреть другие работы автора вместе с Zaions и на aoneahsan.com."
   },
   "about.kicker": {
     "message": "О разработчике"
@@ -522,7 +522,7 @@
     "message": "Получить LifeWell"
   },
   "apps.description": {
-    "message": "Все выпущенные версии LifeWell: веб-приложение, приложение Android в Google Play и эта документация."
+    "message": "Все места, где LifeWell доступен сегодня: веб-приложение в любом современном браузере, приложение для Android в Google Play и эта документация на десяти языках."
   },
   "apps.intro": {
     "message": "Одна учётная запись, где бы вы ни были. Начните в браузере, продолжайте на телефоне и держите эти руководства под рукой."
@@ -555,7 +555,7 @@
     "message": "Люди и моменты вашей жизни"
   },
   "home.description": {
-    "message": "Открытая документация LifeWell — места для людей и моментов вашей жизни: семьи, друзей, воспоминаний и планов, с заботой о самочувствии рядом. Веб и Android."
+    "message": "Открытая документация LifeWell, который хранит людей и моменты вашей жизни в одном месте: семью, друзей, воспоминания и планы, в браузере и на Android."
   },
   "home.start.intro.label": {
     "message": "Что такое LifeWell"
@@ -738,7 +738,7 @@
     "message": "Продукты Zaions"
   },
   "ecosystem.meta": {
-    "message": "Другие продукты Ahsan Mahmood в Zaions и прямые ссылки на каждый из них."
+    "message": "Другие продукты, которые Ахсан Махмуд создаёт в Zaions, от игр и мессенджеров до утилит очистки и пакетов для разработчиков, у каждого понятная ссылка."
   },
   "ecosystem.kicker": {
     "message": "Другие проекты"
@@ -1408,5 +1408,17 @@
   },
   "home.guide.keeping.body": {
     "message": "Руководства пишет команда LifeWell на десяти языках и публикует по лицензии CC BY 4.0. На каждой странице указана дата последнего изменения и ссылка на её исходник в GitHub, где можно предложить исправление. Если руководство и приложение расходятся, право приложение, а исправлять нужно руководство."
+  },
+  "apps.meta.title": {
+    "message": "Где взять LifeWell: веб, Android и документация",
+    "description": "The <title> of the page, longer than its h1"
+  },
+  "docs.feed.meta.title": {
+    "message": "Лента: все записи документации LifeWell",
+    "description": "The <title> of the page, longer than its h1"
+  },
+  "docs.sitemap.meta.title": {
+    "message": "Карта сайта: все страницы документации LifeWell",
+    "description": "The <title> of the page, longer than its h1"
   }
 }

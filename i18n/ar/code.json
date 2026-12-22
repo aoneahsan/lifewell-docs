@@ -6,7 +6,7 @@
     "message": "الموجز"
   },
   "docs.feed.meta.description": {
-    "message": "مقالات مدونة توثيق LifeWell، الأحدث أولاً، مع روابط RSS وAtom لقارئ الموجز لديك."
+    "message": "كل منشورات مدونة وثائق LifeWell، من الأحدث إلى الأقدم، مع روابط RSS وAtom لقارئ الموجزات لديك وملخص قصير لما يتناوله كل منشور."
   },
   "docs.feed.intro": {
     "message": "مقالات مدونة توثيق LifeWell، الأحدث أولاً."
@@ -122,11 +122,11 @@
     "description": "The ARIA label for the back to top button"
   },
   "theme.blog.archive.title": {
-    "message": "الأرشيف",
+    "message": "كل منشورات وثائق LifeWell",
     "description": "The page & hero title of the blog archive page"
   },
   "theme.blog.archive.description": {
-    "message": "الأرشيف",
+    "message": "كل منشورات مدونة وثائق LifeWell مرتبة حسب السنة من الأحدث إلى الأقدم، من ملاحظات الإصدارات إلى إعادة كتابة هذه الوثائق للإصدار 3.0.0.",
     "description": "The page & hero description of the blog archive page"
   },
   "theme.blog.paginator.navAriaLabel": {
@@ -499,7 +499,7 @@
     "message": "بناه Ahsan Mahmood"
   },
   "about.description": {
-    "message": "لماذا أنشأ Ahsan Mahmood تطبيق LifeWell، وما المحطات التي أوصلته إلى هنا، وأين تجد عمله مع Zaions."
+    "message": "لماذا صنع أحسن محمود LifeWell، والمحطات المؤرخة التي أوصلته إلى هنا، وكيف بُني، وأين تجد أعماله الأخرى مع Zaions وعلى aoneahsan.com."
   },
   "about.kicker": {
     "message": "عن المطور"
@@ -613,7 +613,7 @@
     "message": "احصل على LifeWell"
   },
   "apps.description": {
-    "message": "كل موضع نُشر فيه LifeWell: تطبيق الويب، وتطبيق Android على Google Play، وهذا التوثيق."
+    "message": "كل مكان يتوفر فيه LifeWell اليوم: تطبيق الويب في أي متصفح حديث، وتطبيق Android على Google Play، وهذه الوثائق بعشر لغات."
   },
   "apps.intro": {
     "message": "حساب واحد أينما كنت. ابدأ على الويب، واصطحبه على هاتفك، واحتفظ بهذه الإرشادات في تبويب قريب."
@@ -646,7 +646,7 @@
     "message": "الأشخاص واللحظات في حياتك"
   },
   "home.description": {
-    "message": "التوثيق العام لـLifeWell، الذي يجمع الأشخاص واللحظات في حياتك: العائلة والأصدقاء والذكريات والخطط، مع جوانب العافية المحيطة بها. للويب وAndroid."
+    "message": "الوثائق العامة لـ LifeWell، الذي يحفظ الأشخاص واللحظات في حياتك في مكان واحد: العائلة والأصدقاء والذكريات والخطط، على الويب وعلى Android."
   },
   "home.start.intro.label": {
     "message": "ما هو LifeWell"
@@ -829,7 +829,7 @@
     "message": "منتجات Zaions"
   },
   "ecosystem.meta": {
-    "message": "المنتجات الأخرى التي يبنيها Ahsan Mahmood في Zaions، مع طريق واضح لزيارة كل منها."
+    "message": "المنتجات الأخرى التي يبنيها أحسن محمود في Zaions، من الألعاب والمراسلة إلى أدوات التنظيف وحزم المطورين، ولكل منها رابط واضح لزيارته."
   },
   "ecosystem.kicker": {
     "message": "أماكن أخرى"
@@ -1499,5 +1499,17 @@
   },
   "home.guide.keeping.body": {
     "message": "يكتب فريق LifeWell الأدلة بعشر لغات وينشرها بترخيص CC BY 4.0. كل صفحة تعرض تاريخ آخر تغيير لها وترتبط بمصدرها على GitHub، حيث يمكن اقتراح تصحيح. حين يختلف دليل مع التطبيق، فالتطبيق هو الصحيح، والدليل هو ما يجب إصلاحه."
+  },
+  "apps.meta.title": {
+    "message": "احصل على LifeWell: الويب وAndroid والوثائق",
+    "description": "The <title> of the page, longer than its h1"
+  },
+  "docs.feed.meta.title": {
+    "message": "الموجز: كل منشورات وثائق LifeWell",
+    "description": "The <title> of the page, longer than its h1"
+  },
+  "docs.sitemap.meta.title": {
+    "message": "خريطة الموقع: كل صفحات وثائق LifeWell",
+    "description": "The <title> of the page, longer than its h1"
   }
 }

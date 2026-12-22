@@ -1,7 +1,7 @@
 ---
 sidebar_position: 27
 title: Migrar do Bearable para o LifeWell
-description: "Como migrar do Bearable para o LifeWell, as diferenças e os preços de cada um. Conferido em 20/12/2026."
+description: "Como migrar do Bearable para o LifeWell, as diferenças e os preços de cada um. Conferido em 20/12/2026. O Bearable acompanha sintomas por meses; o LifeWell põe as pessoas primeiro."
 topics: [comparison]
 last_update:
   date: 2026-12-20

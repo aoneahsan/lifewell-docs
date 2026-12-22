@@ -1,9 +1,10 @@
 ---
-title: El modelo de datos
-description: "Cómo guarda LifeWell una vida: una tabla por concepto, un almacén común para todos los seguimientos y tres decisiones que organizan lo demás."
+title: "El modelo de datos de un registro LifeWell"
+description: "Cómo guarda LifeWell una vida en Postgres: una tabla por idea, un solo almacén detrás de cada registro de seguimiento y las tres decisiones que dan forma a todo lo construido encima."
 keywords: [modelo de datos de lifewell, esquema postgres, mediciones, datos de seguimiento, diseño de base de datos]
 topics: [concepts, architecture]
 sidebar_position: 2
+sidebar_label: "El modelo de datos"
 ---
 
 # El modelo de datos \{#the-data-model}

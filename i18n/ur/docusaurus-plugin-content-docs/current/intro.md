@@ -1,11 +1,12 @@
 ---
 id: intro
-title: LifeWell
-description: LifeWell آپ کی زندگی کے لوگ اور لمحات ایک جگہ رکھتا ہے — خاندان اور دوست، ان کے بارے میں آپ کی معلومات، یادیں اور منصوبے؛ فلاح و بہبود ان کے گرد۔ ویب اور Android پر، آپ کے اختیار میں۔
+title: "LifeWell: لوگ اور لمحات ایک جگہ"
+description: "LifeWell آپ کی زندگی کے لوگوں اور لمحات کو ایک جگہ رکھتا ہے: خاندان اور دوست، ان کے بارے میں جو آپ جانتے ہیں، آپ کی یادیں اور منصوبے۔ ویب پر اور Android پر۔"
 keywords: [lifewell, life companion, family tree, people, memories, family and friends, android app]
 topics: [overview, getting-started]
 slug: /intro
 sidebar_position: 1
+sidebar_label: "LifeWell"
 ---
 
 # LifeWell

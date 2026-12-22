@@ -1,6 +1,6 @@
 ---
 title: 访问令牌与身份验证
-description: 脚本或应用如何证明自己可以访问您的 LifeWell 记录：带读取、写入和删除权限的访问令牌、再次显示令牌的十分钟规则、OAuth、速率限制与错误。
+description: "脚本或应用如何证明自己可以读取您的 LifeWell 记录：带读、写、删除权限的令牌，面向应用的 OAuth，频率限制和错误码。"
 keywords: [lifewell 访问令牌, lifewell api 身份验证, lifewell oauth, api 权限范围, 速率限制]
 topics: [developers, api, security]
 sidebar_position: 2

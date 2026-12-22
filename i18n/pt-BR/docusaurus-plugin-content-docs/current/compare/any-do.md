@@ -1,7 +1,7 @@
 ---
 sidebar_position: 22
 title: Migrar do Any.do para o LifeWell
-description: "Como migrar do Any.do para o LifeWell, as diferenças e os preços de cada um. Conferido em 20/12/2026."
+description: "Como migrar do Any.do para o LifeWell, as diferenças e os preços de cada um. Conferido em 20/12/2026. O Any.do divide tarefas da casa e compras; o LifeWell não tem lista de tarefas."
 topics: [comparison]
 last_update:
   date: 2026-12-20

@@ -1,9 +1,10 @@
 ---
-title: बनावट
-description: Postgres पर चलने वाला स्थिर एक पेज ऐप, और Edge Function केवल वहाँ जहाँ ब्राउज़र को कोई चीज़ नहीं रखनी चाहिए। कौन सा काम कहाँ चलता है और हमारा अलग सर्वर क्यों नहीं है।
+title: "आर्किटेक्चर: LifeWell में क्या कहाँ चलता है"
+description: "Postgres के ऊपर एक स्टैटिक सिंगल-पेज ऐप, और edge फ़ंक्शन सिर्फ़ वहाँ जहाँ ब्राउज़र को कुछ नहीं रखना चाहिए: क्या कहाँ चलता है, और हमारा अपना सर्वर क्यों नहीं है।"
 keywords: [lifewell बनावट, supabase, react, vite, capacitor, edge function]
 topics: [concepts, architecture]
 sidebar_position: 1
+sidebar_label: "बनावट"
 ---
 
 # बनावट

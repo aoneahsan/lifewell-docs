@@ -1,7 +1,7 @@
 ---
 sidebar_position: 25
 title: Migrar do MyTherapy para o LifeWell
-description: "Como migrar do MyTherapy para o LifeWell, as diferenças e os preços de cada um. Conferido em 20/12/2026."
+description: "Como migrar do MyTherapy para o LifeWell, as diferenças e os preços de cada um. Conferido em 20/12/2026. O MyTherapy lembra suas doses; o LifeWell guarda pessoas e momentos também."
 topics: [comparison]
 last_update:
   date: 2026-12-20

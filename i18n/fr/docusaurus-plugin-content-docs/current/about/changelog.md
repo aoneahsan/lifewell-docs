@@ -1,9 +1,10 @@
 ---
-title: Journal des versions
-description: '« LifeWell 3.0 (version 3.22.0) a été entièrement reconstruit sur un nouveau système de données. Les versions 3.23 à 3.25 ont suivi en octobre 2026 : nouveautés, retraits, corrections et remise à zéro liée à la 3.0. »'
+title: "Journal des modifications : LifeWell 3.0 et la suite"
+description: "LifeWell 3.0 (version 3.22.0) est une reconstruction complète sur une nouvelle infrastructure, suivie des versions 3.23 à 3.25 en octobre 2026 : nouveautés, retraits, corrections et remise à zéro."
 keywords: [lifewell 3.0, lifewell 3.22.0, journal des versions, notes de version, nouveautés]
 topics: [about, changelog]
 sidebar_position: 2
+sidebar_label: "Journal des versions"
 ---
 
 # Journal des versions

@@ -1,7 +1,7 @@
 ---
 sidebar_position: 25
 title: MyTherapy سے LifeWell کی طرف
-description: "MyTherapy سے LifeWell پر آنے کا طریقہ، فرق اور قیمت۔ 2026-12-20 کو جانچ کی گئی۔"
+description: "MyTherapy سے LifeWell پر آنے کا طریقہ، فرق اور قیمت۔ 2026-12-20 کو جانچ کی گئی۔ MyTherapy آپ کی خوراکیں یاد دلاتا ہے؛ LifeWell لوگوں اور لمحات کو بھی رکھتا ہے۔"
 topics: [comparison]
 last_update:
   date: 2026-12-20

@@ -1,9 +1,10 @@
 ---
-title: 健康
+title: "健康：記録、薬、食事"
 description: 測定、薬、食事、運動、症状は、大切な人の周りにある1つの領域です。必要なら使えますが、LifeWellの中心ではありません。
 keywords: [lifewell health, health tracking, medication tracker, symptom tracker, vitals, 健康の記録]
 topics: [domains, health]
 sidebar_position: 6
+sidebar_label: "健康"
 ---
 
 # 健康

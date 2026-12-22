@@ -1,7 +1,7 @@
 ---
 sidebar_position: 10
 title: "الانتقال من FamilyAlbum إلى LifeWell"
-description: "نقل صور العائلة من FamilyAlbum إلى LifeWell، والفروق والخطط. روجعت في 2026-12-20."
+description: "نقل صور العائلة من FamilyAlbum إلى LifeWell، والفروق والخطط. روجعت في 2026-12-20. يشارك FamilyAlbum صور طفل، أما LifeWell فيحفظها في سجل."
 topics: [comparison]
 last_update:
   date: 2026-12-20

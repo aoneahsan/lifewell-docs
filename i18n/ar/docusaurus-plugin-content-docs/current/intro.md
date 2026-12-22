@@ -1,11 +1,12 @@
 ---
 id: intro
-title: "LifeWell"
-description: "يجمع LifeWell الأشخاص واللحظات في حياتك في مكان واحد: عائلتك وأصدقاءك وما تعرفه عنهم وذكرياتك وخططك، مع جوانب العافية حولهم. للويب وAndroid، وسجلك تحت سيطرتك."
+title: "LifeWell: الأشخاص واللحظات في مكان واحد"
+description: "يحفظ LifeWell الأشخاص واللحظات في حياتك في مكان واحد: العائلة والأصدقاء، وما تعرفه عنهم، وذكرياتك وخططك. على الويب وعلى Android."
 keywords: [lifewell, رفيق الحياة, شجرة العائلة, الأشخاص, الذكريات, العائلة والأصدقاء, تطبيق android]
 topics: [overview, getting-started]
 slug: /intro
 sidebar_position: 1
+sidebar_label: "LifeWell"
 ---
 
 # LifeWell

@@ -1,9 +1,10 @@
 ---
-title: خریداری کی فہرست
-description: کھانوں اور ترکیبوں سے بنی یا ہاتھ سے لکھی فہرست، جسے سادہ متن کی صورت میں بانٹا جا سکتا ہے تاکہ خریداری کرنے والے کو اکاؤنٹ نہ چاہیے۔
+title: "کھانوں اور ترکیبوں سے خریداری کی فہرست"
+description: "آپ کے کھانے کے منصوبے، محفوظ کھانے یا ترکیب سے بنی، یا ہاتھ سے لکھی خریداری کی فہرست، دکان پر نشان لگی اور سادہ متن میں شیئر کی گئی، جس کے لیے اکاؤنٹ ضروری نہیں۔"
 keywords: [lifewell shopping list, meal planner shopping list, share shopping list]
 topics: [features, everyday, health]
 sidebar_position: 9
+sidebar_label: "خریداری کی فہرست"
 ---
 
 # خریداری کی فہرست

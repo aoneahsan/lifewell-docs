@@ -23,6 +23,7 @@
   "link.item.label.Tours and the walkthrough": {"message": "परिचय टूर और मार्गदर्शन"},
   "link.item.label.Sitemap": {"message": "साइटमैप"},
   "link.item.label.Feed": {"message": "फ़ीड"},
+  "link.item.label.Blog archive": {"message": "ब्लॉग संग्रह"},
   "copyright": {"message": "© 2026 LifeWell · LifeWell — <a href=\"https://zaions.com\" target=\"_blank\" rel=\"noopener\">Zaions टीम</a> ने प्यार से बनाया। दस्तावेज़ CC BY 4.0 लाइसेंस के अंतर्गत हैं।"},
   "logo.alt": {"message": "LifeWell का लोगो"}
 }

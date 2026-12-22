@@ -1,9 +1,10 @@
 ---
-title: データモデル
-description: LifeWellは考え方ごとに1つのテーブルを使い、すべての記録画面を同じ保存先に結び付けます。その土台となる3つの判断を説明します。
+title: "LifeWell の記録を支えるデータモデル"
+description: "LifeWell が人生を Postgres にどう保存するか。考え方ごとに一つのテーブル、すべての記録機能の裏に一つの保存先、その上のすべてを形づくる三つの決定。"
 keywords: [lifewell data model, postgres schema, metric entries, tracker data, database design, データモデル]
 topics: [concepts, architecture]
 sidebar_position: 2
+sidebar_label: "データモデル"
 ---
 
 # データモデル

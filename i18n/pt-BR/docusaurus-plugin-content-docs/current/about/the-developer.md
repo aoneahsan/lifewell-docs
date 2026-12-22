@@ -1,6 +1,6 @@
 ---
 title: Quem desenvolve o LifeWell
-description: A equipe LifeWell desenvolve e mantém o aplicativo e explica com clareza o que ele ainda não faz.
+description: "O LifeWell é criado e mantido pela equipe LifeWell. Quem lê suas perguntas, o que ainda não foi construído e por que esta documentação diz isso com franqueza."
 keywords: [equipe lifewell, quem desenvolve o lifewell, contato lifewell, suporte lifewell]
 topics: [about]
 sidebar_position: 1

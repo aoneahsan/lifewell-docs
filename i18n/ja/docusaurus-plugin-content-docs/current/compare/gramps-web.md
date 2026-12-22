@@ -1,7 +1,7 @@
 ---
 sidebar_position: 6
 title: Gramps WebからLifeWellへ移る
-description: "Gramps WebからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。"
+description: "Gramps WebからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。Gramps Web は自前ホストの家系研究で、LifeWell は今の家族を残します。"
 topics: [comparison]
 last_update:
   date: 2026-12-20

@@ -1,6 +1,6 @@
 ---
 title: LifeWellを作っている人
-description: LifeWellチームがアプリとドキュメントを開発・保守し、できないことも率直に伝えています。
+description: "LifeWell は LifeWell チームが作り、保守しています。質問を読むのは誰か、まだできていないものは何か、そしてこのドキュメントがそれを率直に書く理由。"
 keywords: [lifewell team, who builds lifewell, contact lifewell, lifewell support, 開発チーム]
 topics: [about]
 sidebar_position: 1

@@ -1,9 +1,10 @@
 ---
-title: 导出副本
-description: 将所选日期范围导出为 JSON 或 CSV，或生成 PDF 摘要。每次导出每张表最多包含 5,000 行。
+title: "导出您的 LifeWell 记录副本"
+description: "选择一段时间，把 LifeWell 记录导出为 JSON 或 CSV 压缩包，或生成 PDF 摘要。每个导出文件中每张表最多 5,000 行。"
 keywords: [lifewell 导出, 导出健康记录, 下载我的记录, json csv pdf 导出]
 topics: [your-data, export]
 sidebar_position: 1
+sidebar_label: "导出副本"
 ---
 
 # 导出副本

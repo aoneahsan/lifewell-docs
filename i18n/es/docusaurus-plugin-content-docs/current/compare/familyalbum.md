@@ -1,7 +1,7 @@
 ---
 sidebar_position: 10
 title: Pasar de FamilyAlbum a LifeWell
-description: "Cómo pasar de FamilyAlbum a LifeWell, sus diferencias y precios. Comprobado el 20 de diciembre de 2026."
+description: "Cómo pasar de FamilyAlbum a LifeWell, sus diferencias y precios. Comprobado el 20 de diciembre de 2026. FamilyAlbum comparte las fotos de un niño; LifeWell las guarda en un registro."
 topics: [comparison]
 last_update:
   date: 2026-12-20

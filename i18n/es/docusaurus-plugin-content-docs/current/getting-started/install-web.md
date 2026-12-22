@@ -1,6 +1,6 @@
 ---
 title: Usar LifeWell en la web
-description: Abre LifeWell en un navegador actual, inicia sesión con Google y empieza a registrar. Sin descarga, formulario de cuenta ni configuración previa.
+description: "Abre LifeWell en cualquier navegador actual e inicia sesión con Google para empezar a registrar. Sin descargas, sin formulario de contraseña y sin nada que configurar antes."
 keywords: [aplicación web lifewell, iniciar sesión con google, instalar lifewell]
 topics: [getting-started, web]
 sidebar_position: 1

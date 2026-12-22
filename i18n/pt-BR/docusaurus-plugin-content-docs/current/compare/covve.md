@@ -1,7 +1,7 @@
 ---
 sidebar_position: 16
 title: Migrar do Covve para o LifeWell
-description: "Como migrar do Covve para o LifeWell, as diferenças e os preços de cada um. Conferido em 20/12/2026."
+description: "Como migrar do Covve para o LifeWell, as diferenças e os preços de cada um. Conferido em 20/12/2026. O Covve digitaliza cartões de visita; o LifeWell guarda família e amigos."
 topics: [comparison]
 last_update:
   date: 2026-12-20

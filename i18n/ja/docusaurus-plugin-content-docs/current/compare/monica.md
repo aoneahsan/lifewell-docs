@@ -1,7 +1,7 @@
 ---
 sidebar_position: 13
 title: MonicaからLifeWellへ移る
-description: "MonicaからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。"
+description: "MonicaからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。Monica は自前ホストの個人 CRM で、LifeWell は思い出と健康も加えます。"
 topics: [comparison]
 last_update:
   date: 2026-12-20

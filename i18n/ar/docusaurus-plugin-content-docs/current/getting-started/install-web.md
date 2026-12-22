@@ -1,6 +1,6 @@
 ---
 title: "استخدام LifeWell على الويب"
-description: "افتح LifeWell في متصفح حديث، وسجل الدخول باستخدام Google، وابدأ التدوين. لا تنزيل ولا نموذج لإنشاء حساب ولا إعداد مسبق."
+description: "افتح LifeWell في أي متصفح حديث وسجّل الدخول عبر Google لتبدأ التسجيل. لا تنزيل، ولا نموذج لكلمة مرور، ولا شيء تضبطه قبل البدء."
 keywords: [تطبيق lifewell على الويب, تسجيل الدخول باستخدام google, تثبيت lifewell]
 topics: [getting-started, web]
 sidebar_position: 1

@@ -1,9 +1,10 @@
 ---
-title: Exportar todos tus datos
-description: Obtén una copia completa de tus datos de LifeWell en JSON, CSV o PDF. El archivo se crea en tu dispositivo y los formatos están documentados campo por campo.
+title: "Exportar una copia de tu registro de LifeWell"
+description: "Exporta un periodo de tu registro de LifeWell como JSON o un zip de CSV, o crea un resumen en PDF. Cada tabla tiene un límite de 5.000 filas por archivo exportado."
 keywords: [exportar datos de lifewell, exportar datos de salud, descargar mis datos, exportación json csv pdf]
 topics: [your-data, export]
 sidebar_position: 1
+sidebar_label: "Exportar todos tus datos"
 ---
 
 # Exportar todos tus datos \{#export-everything}

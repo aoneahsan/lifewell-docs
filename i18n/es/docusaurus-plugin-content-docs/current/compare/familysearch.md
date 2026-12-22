@@ -1,7 +1,7 @@
 ---
 sidebar_position: 2
 title: Pasar de FamilySearch a LifeWell
-description: "Cómo pasar de FamilySearch a LifeWell, sus diferencias y precios. Comprobado el 20 de diciembre de 2026."
+description: "Cómo pasar de FamilySearch a LifeWell, sus diferencias y precios. Comprobado el 20 de diciembre de 2026. FamilySearch es un árbol mundial compartido; LifeWell guarda a los tuyos."
 topics: [comparison]
 last_update:
   date: 2026-12-20

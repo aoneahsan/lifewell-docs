@@ -1,9 +1,10 @@
 ---
-title: صحت
+title: "صحت: ٹریکر، دوائیں اور کھانا"
 description: اندراجات، ادویات، خوراک اور کھانے، ورزش اور حالتیں — آپ کی زندگی کے لوگوں کے گرد ایک شعبہ، اگر آپ چاہیں؛ LifeWell کا مرکزی مقصد نہیں۔
 keywords: [lifewell health, health tracking, medication tracker, symptom tracker, vitals]
 topics: [domains, health]
 sidebar_position: 6
+sidebar_label: "صحت"
 ---
 
 # صحت

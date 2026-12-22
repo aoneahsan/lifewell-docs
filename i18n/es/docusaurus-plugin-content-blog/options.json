@@ -1,10 +1,10 @@
 {
   "title": {
-    "message": "Blog",
+    "message": "El blog de la documentación de LifeWell",
     "description": "The title for the blog used in SEO"
   },
   "description": {
-    "message": "Novedades y notas de publicación del equipo LifeWell: qué cambió en la aplicación y por qué.",
+    "message": "Novedades y notas de versión del equipo de LifeWell: qué cambió en la aplicación y en esta documentación, por qué cambió y qué significa para el registro que guardas.",
     "description": "The description for the blog used in SEO"
   },
   "sidebar.title": {

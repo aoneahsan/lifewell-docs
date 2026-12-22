@@ -1,6 +1,6 @@
 ---
 title: O passeio pela página e o guia
-description: Duas maneiras de conhecer o LifeWell — um passeio curto pela página atual e o guia Como o LifeWell funciona, com seis telas reais. Inclui a lista de tarefas longas.
+description: "Duas formas de aprender o LifeWell: um passeio curto pela página a partir do botão na barra superior, e Como o LifeWell funciona, seis telas com capturas reais do app."
 keywords: [passeio LifeWell, guia LifeWell, como o LifeWell funciona, primeiro acesso LifeWell, tarefas LifeWell]
 topics: [getting-started]
 sidebar_position: 5

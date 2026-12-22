@@ -1,7 +1,7 @@
 ---
 sidebar_position: 22
 title: 从 Any.do 转到 LifeWell
-description: "了解如何从 Any.do 转到 LifeWell、两者的区别和费用。核查日期：2026-12-20。"
+description: "了解如何从 Any.do 转到 LifeWell、两者的区别和费用。核查日期：2026-12-20。Any.do 分配家务和购物；LifeWell 没有待办清单。"
 topics: [comparison]
 last_update:
   date: 2026-12-20

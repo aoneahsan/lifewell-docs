@@ -1,9 +1,10 @@
 ---
-title: iOS
-description: Поддержка iOS удалена из LifeWell 16 июля 2026 г. Она вернётся только после появления аккаунта Apple Developer.
+title: "LifeWell на iOS: пока убран"
+description: "iOS убрали из LifeWell 2026-07-16: нет приложения для iPhone, сборки в TestFlight и списка ожидания. Он вернётся, когда появится аккаунт Apple Developer."
 keywords: [LifeWell iOS, приложение для iPhone, iPad, Apple, поддержка iOS]
 topics: [platforms, ios]
 sidebar_position: 3
+sidebar_label: "iOS"
 ---
 
 # iOS

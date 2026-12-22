@@ -1,9 +1,10 @@
 ---
-title: Android
-description: Android版LifeWellの最低要件Android 9、権限、端末内リマインダー、署名付き更新、公開待ちの機能を説明します。
+title: "Android 版 LifeWell：知っておくこと"
+description: "Android 版 LifeWell は、ウェブと同じアプリと記録を Google Play から使えます。Android 9 以上、求める権限、端末内のリマインダー、署名付きの更新について。"
 keywords: [lifewell android, android permissions, contacts permission, minsdk 28, capacitor android, play store, Android]
 topics: [platforms, android]
 sidebar_position: 2
+sidebar_label: "Android"
 ---
 
 # Android

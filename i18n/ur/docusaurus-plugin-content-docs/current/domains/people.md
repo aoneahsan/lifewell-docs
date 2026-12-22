@@ -1,9 +1,10 @@
 ---
-title: لوگ
-description: LifeWell کی ابتدا آپ سے اور آپ کے اہم لوگوں سے ہوتی ہے۔ خاندان اور کام کے شجرے، رابطے، جگہیں، پیغامات، کمیونٹی، ماہرین اور خون کے عطیات۔
+title: "لوگ: خاندان، دوست اور کام"
+description: "جہاں سے LifeWell شروع ہوتا ہے: آپ، اہم لوگ اور ان کے بارے میں جو آپ جانتے ہیں۔ خاندان اور کام کے شجرے، رشتے، جگہیں، پیغامات، کمیونٹی اور ڈائریکٹریاں۔"
 keywords: [lifewell family tree, work tree, connections, contacts picker, identity card picture, community, chats, professionals directory, blood donors]
 topics: [domains, people]
 sidebar_position: 2
+sidebar_label: "لوگ"
 ---
 
 # لوگ

@@ -1,7 +1,7 @@
 ---
 sidebar_position: 4
 title: MyHeritage سے LifeWell پر آنا
-description: "MyHeritage سے LifeWell پر خاندانی شجرہ کیسے لائیں، دونوں میں کیا فرق ہے اور قیمت کیا ہے۔ 2026-12-20 کو جانچا گیا۔"
+description: "MyHeritage سے LifeWell پر خاندانی شجرہ کیسے لائیں، دونوں میں کیا فرق ہے اور قیمت کیا ہے۔ 2026-12-20 کو جانچا گیا۔ MyHeritage نسلوں پیچھے جاتا ہے؛ LifeWell زندہ لوگوں کو رکھتا ہے۔"
 topics: [comparison]
 last_update:
   date: 2026-12-20

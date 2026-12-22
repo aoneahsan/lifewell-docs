@@ -1,7 +1,7 @@
 ---
 sidebar_position: 6
 title: Переход с Gramps Web на LifeWell
-description: "Как перейти с Gramps Web на LifeWell, чем они отличаются и сколько стоят. Проверено 20 декабря 2026 г."
+description: "Как перейти с Gramps Web на LifeWell, чем они отличаются и сколько стоят. Проверено 20 декабря 2026 г. Gramps Web это генеалогия на своём сервере; LifeWell хранит живую семью."
 topics: [comparison]
 last_update:
   date: 2026-12-20

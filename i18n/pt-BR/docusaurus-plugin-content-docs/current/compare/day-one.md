@@ -1,7 +1,7 @@
 ---
 sidebar_position: 7
 title: Migrar do Day One para o LifeWell
-description: "Como migrar do Day One para o LifeWell, as diferenças e os preços de cada um. Conferido em 20/12/2026."
+description: "Como migrar do Day One para o LifeWell, as diferenças e os preços de cada um. Conferido em 20/12/2026. O Day One é um diário; o LifeWell guarda as pessoas em volta dele."
 topics: [comparison]
 last_update:
   date: 2026-12-20

@@ -1,6 +1,6 @@
 ---
 title: وہ پتے جو نہیں بدلتے
-description: LifeWell کے ابتدائی 99 عوامی پتے اب بھی کھلتے ہیں؛ 19 مستقل ری ڈائریکٹس منتقل شدہ پتوں کو برقرار رکھتے ہیں۔
+description: "LifeWell کے ننانوے اصل عوامی پتے دوبارہ بننے کے بعد بھی کام کرتے ہیں، اور انیس مستقل ری ڈائریکٹس منتقل شدہ لنکس کو چالو رکھتے ہیں۔"
 keywords: [lifewell urls, permanent links, redirects, sitemap, frozen urls]
 topics: [reference, seo]
 sidebar_position: 2

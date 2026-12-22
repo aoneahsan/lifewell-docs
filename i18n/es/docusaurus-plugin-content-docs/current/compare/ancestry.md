@@ -1,7 +1,7 @@
 ---
 sidebar_position: 3
 title: Pasar de Ancestry a LifeWell
-description: "Cómo pasar de Ancestry a LifeWell, sus diferencias y precios. Comprobado el 20 de diciembre de 2026."
+description: "Cómo pasar de Ancestry a LifeWell, sus diferencias y precios. Comprobado el 20 de diciembre de 2026. Ancestry busca en archivos históricos; LifeWell guarda a las personas que conoces."
 topics: [comparison]
 last_update:
   date: 2026-12-20

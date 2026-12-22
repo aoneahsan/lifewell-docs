@@ -1,9 +1,10 @@
 ---
-title: 献血
-description: 公开的献血者名录、发送给匹配献血者的请求，以及只能向一人披露一次并可撤回的联系方式。
+title: "献血：献血者名录"
+description: "一个公开的献血者名录，显示血型和地区但从不显示电话号码；能送达献血者的请求；以及您可以撤回的联系许可。"
 keywords: [献血者名录, 献血, 求血请求, lifewell 献血者]
 topics: [features, people]
 sidebar_position: 6
+sidebar_label: "献血"
 ---
 
 # 献血

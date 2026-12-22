@@ -1,7 +1,7 @@
 ---
 sidebar_position: 18
 title: Pasar de Notion a LifeWell
-description: "Cómo pasar de Notion a LifeWell, sus diferencias y precios. Comprobado el 20 de diciembre de 2026."
+description: "Cómo pasar de Notion a LifeWell, sus diferencias y precios. Comprobado el 20 de diciembre de 2026. Notion es un espacio que construyes tú; LifeWell llega ya ordenado."
 topics: [comparison]
 last_update:
   date: 2026-12-20

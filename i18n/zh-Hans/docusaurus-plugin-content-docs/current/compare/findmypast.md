@@ -1,7 +1,7 @@
 ---
 sidebar_position: 5
 title: 从 Findmypast 转到 LifeWell
-description: "了解如何从 Findmypast 转到 LifeWell、两者的区别和费用。核查日期：2026-12-22。"
+description: "了解如何从 Findmypast 转到 LifeWell、两者的区别和费用。核查日期：2026-12-22。Findmypast 搜索英国和爱尔兰档案；LifeWell 不做档案检索。"
 topics: [comparison]
 last_update:
   date: 2026-12-22

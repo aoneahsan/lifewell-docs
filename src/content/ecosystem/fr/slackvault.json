@@ -1,7 +1,7 @@
 {
   "card": "C’est celui dont l’unique offre est à 0 $ : une équipe Slack y apporte son export officiel, puis enregistre un canal ou la totalité dans un fichier.",
   "title": "SlackVault, pour les anciens fils d’une équipe",
-  "intro": "SlackVault donne à une équipe une copie des messages Slack auxquels elle a encore accès. La copie se trouve dans un projet Firebase qui appartient à l’équipe.",
+  "intro": "SlackVault donne à une équipe une copie en lecture seule des messages Slack encore accessibles. La copie se trouve dans un projet Firebase qui appartient à l’équipe elle-même.",
   "sections": [
     {
       "heading": "Qu’est-ce qui est enregistré ?",

@@ -1,9 +1,10 @@
 ---
-title: Un recorrido breve
-description: "El panel, el menú, la barra superior y el control que cambia el aspecto de LifeWell: dónde está cada cosa antes de buscarla."
+title: "Un recorrido breve por la aplicación"
+description: "El panel, el menú agrupado por áreas, la barra superior y el único control que cambia el aspecto de LifeWell: dónde está cada cosa antes de que la busques."
 keywords: [recorrido por lifewell, panel de lifewell, navegación de lifewell]
 topics: [getting-started]
 sidebar_position: 4
+sidebar_label: "Un recorrido breve"
 ---
 
 # Un recorrido breve \{#a-short-tour}

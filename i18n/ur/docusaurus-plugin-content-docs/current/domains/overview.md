@@ -1,9 +1,10 @@
 ---
-title: سات شعبے
-description: LifeWell میں آپ کے گرد سات شعبے ہیں؛ پہلے لوگ، پھر یادیں، روزمرہ زندگی اور اشتراک، اور ان کے گرد صحت، ذہن اور زندگی کے مراحل۔ چھ کو کچھ حذف کیے بغیر بند کیا جا سکتا ہے؛ اشتراک کو نہیں۔
+title: "LifeWell ریکارڈ کے سات حصے"
+description: "آپ کے گرد سات حصے: پہلے لوگ، پھر یادیں، روزمرہ اور شیئرنگ، اور ان کے گرد صحت، ذہن اور زندگی کے مراحل۔ چھ بند کیے جا سکتے ہیں، شیئرنگ کبھی نہیں۔"
 keywords: [lifewell domains, life areas, switch off a domain, lifewell navigation, lifewell sharing]
 topics: [concepts, domains]
 sidebar_position: 1
+sidebar_label: "سات شعبے"
 ---
 
 # سات شعبے

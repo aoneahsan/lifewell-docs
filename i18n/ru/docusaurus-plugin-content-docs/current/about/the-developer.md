@@ -1,6 +1,6 @@
 ---
 title: Кто создаёт LifeWell
-description: LifeWell создаёт и поддерживает команда LifeWell. Она прямо говорит о том, чего продукт пока не умеет.
+description: "LifeWell создаёт и поддерживает команда LifeWell. Кто читает ваши вопросы, что ещё не построено и почему эта документация говорит об этом прямо."
 keywords: [команда LifeWell, кто создаёт LifeWell, связь с LifeWell, помощь LifeWell]
 topics: [about]
 sidebar_position: 1

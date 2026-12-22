@@ -1,7 +1,7 @@
 ---
 sidebar_position: 3
 title: Migrar do Ancestry para o LifeWell
-description: "Como migrar do Ancestry para o LifeWell, as diferenças e os preços de cada um. Conferido em 20/12/2026."
+description: "Como migrar do Ancestry para o LifeWell, as diferenças e os preços de cada um. Conferido em 20/12/2026. O Ancestry pesquisa registros históricos; o LifeWell guarda as pessoas que você conhece."
 topics: [comparison]
 last_update:
   date: 2026-12-20

@@ -1,9 +1,10 @@
 ---
-title: اپنی نقل برآمد کریں
-description: منتخب تاریخوں کا ریکارڈ JSON یا CSV میں برآمد کریں، یا PDF خلاصہ بنائیں۔ ہر برآمد میں ایک جدول سے زیادہ سے زیادہ 5,000 قطاریں آتی ہیں۔
+title: "اپنے LifeWell ریکارڈ کی نقل برآمد کریں"
+description: "اپنے LifeWell ریکارڈ کی کوئی مدت JSON یا CSV کی zip فائل میں برآمد کریں، یا PDF خلاصہ بنائیں۔ ہر ٹیبل کی حد فی برآمد فائل 5,000 قطاریں ہے۔"
 keywords: [lifewell export, export health data, download my data, json csv pdf export]
 topics: [your-data, export]
 sidebar_position: 1
+sidebar_label: "اپنی نقل برآمد کریں"
 ---
 
 # اپنی نقل برآمد کریں

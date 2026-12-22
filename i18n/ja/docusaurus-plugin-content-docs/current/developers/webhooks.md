@@ -1,12 +1,13 @@
 ---
-title: Webhook
-description: LifeWellの記録変更を自分のサーバーへ知らせるWebhook。Standard Webhooksの署名、1日強にわたる再試行、Node・Python・PHPでの検証方法。
+title: "Webhook：サーバーへ署名付きイベントを送る"
+description: "LifeWell の Webhook は記録が変わるとあなたのサーバーに知らせます。Standard Webhooks で署名され、応答がなければ一日少し再送します。サンプルコード付き。"
 keywords: [LifeWell Webhook, Standard Webhooks, Webhook署名検証, Webhook再試行]
 topics: [developers, webhooks]
 sidebar_position: 5
 last_update:
   date: 2026-11-19
   author: The LifeWell team
+sidebar_label: "Webhook"
 ---
 
 # Webhook

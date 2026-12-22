@@ -1,7 +1,7 @@
 ---
 sidebar_position: 17
 title: Cloze से LifeWell पर आना
-description: "Cloze से LifeWell पर कैसे आएँ, दोनों में क्या अंतर है और उनकी कीमत क्या है। जाँच की तारीख: 2026-12-20।"
+description: "Cloze से LifeWell पर कैसे आएँ, दोनों में क्या अंतर है और उनकी कीमत क्या है। जाँच की तारीख: 2026-12-20। Cloze आपके लिए आपका ईमेल पढ़ता है; LifeWell सिर्फ़ वही रखता है जो आप लिखते हैं।"
 topics: [comparison]
 last_update:
   date: 2026-12-20

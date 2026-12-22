@@ -1,7 +1,7 @@
 {
   "card": "Es el que ejecutas cuando un equipo con Windows perdió espacio en silencio y quieres ver cada ruta nombrada primero.",
   "title": "windowsweep antes de limpiar el disco",
-  "intro": "windowsweep nombra las rutas que podría borrar y empieza con una simulación. Los archivos personales requieren una elección deliberada.",
+  "intro": "windowsweep nombra las rutas de Windows que podría limpiar y empieza con una simulación, ejecutada con npx sin instalar nada. Los archivos personales se eligen fila a fila.",
   "sections": [
     {
       "heading": "¿Para qué sirve windowsweep?",

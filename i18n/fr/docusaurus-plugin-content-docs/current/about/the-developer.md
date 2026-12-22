@@ -1,6 +1,6 @@
 ---
 title: Qui crée LifeWell
-description: L’équipe LifeWell crée et entretient l’application, et dit clairement ce qu’elle ne peut pas faire.
+description: "LifeWell est créé et entretenu par l’équipe LifeWell. Qui lit vos questions, ce qui n’est pas encore construit, et pourquoi cette documentation le dit franchement."
 keywords: [équipe LifeWell, créateurs de LifeWell, contacter LifeWell, assistance LifeWell]
 topics: [about]
 sidebar_position: 1

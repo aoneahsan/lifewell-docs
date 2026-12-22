@@ -1,7 +1,7 @@
 ---
 sidebar_position: 4
 title: "الانتقال من MyHeritage إلى LifeWell"
-description: "نقل الأشخاص المقربين من MyHeritage إلى LifeWell، والفروق والخطط السنوية. روجعت في 2026-12-20."
+description: "نقل الأشخاص المقربين من MyHeritage إلى LifeWell، والفروق والخطط السنوية. روجعت في 2026-12-20. يعود MyHeritage أجيالاً إلى الوراء، أما LifeWell فيحفظ الأحياء."
 topics: [comparison]
 last_update:
   date: 2026-12-20

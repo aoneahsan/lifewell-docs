@@ -1,9 +1,10 @@
 ---
-title: Profissionais
-description: Um diretório de profissionais que se cadastraram. O LifeWell não verifica as qualificações de ninguém; mostra o número de registro e um link para você conferir na entidade responsável.
+title: "O diretório de profissionais"
+description: "Um diretório de profissionais que se cadastraram por conta própria. O LifeWell não confere qualificações: mostra o número de registro e liga para o conselho, para você conferir."
 keywords: [profissionais LifeWell, diretório de profissionais, registro profissional, consulta]
 topics: [features, people]
 sidebar_position: 5
+sidebar_label: "Profissionais"
 ---
 
 # Profissionais

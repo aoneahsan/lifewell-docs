@@ -1,6 +1,6 @@
 ---
 title: ڈویلپرز کے لیے تبدیلیوں کی فہرست
-description: LifeWell API، MCP سرور، ویب ہکس اور کیلنڈر فیڈز میں ہر تبدیلی، نئی سے پرانی ترتیب میں۔
+description: "LifeWell API، MCP سرور، ویب ہکس اور کیلنڈر فیڈز کی ہر تبدیلی، نئی سے پرانی کی طرف اور تاریخ کے ساتھ۔ API کا ورژن اس کے پتے میں ہے، آج /v1۔"
 keywords: [lifewell api changelog, lifewell api changes, api versions]
 topics: [developers, changelog]
 sidebar_position: 8

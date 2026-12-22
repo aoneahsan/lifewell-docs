@@ -1,12 +1,13 @@
 ---
-title: Verificar uma licença
-description: Como conferir se uma versão do LifeWell está licenciada pela chave ou pelo site e o que significa cada resposta.
+title: "Verificar uma licença white-label do LifeWell"
+description: "Confira se uma cópia do LifeWell é licenciada pela chave de licença ou pelo arquivo no site dela. A resposta vem do nosso serviço de licenças, nunca da própria cópia."
 keywords: [verificar licença lifewell, conferir licença marca própria, arquivo de licença]
 topics: [white-label]
 sidebar_position: 5
 last_update:
   date: 2026-11-13
   author: Equipe LifeWell
+sidebar_label: "Verificar uma licença"
 ---
 
 # Verificar uma licença

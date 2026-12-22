@@ -1,9 +1,10 @@
 ---
-title: Extension de navigateur
-description: Le compagnon LifeWell pour Chrome et Firefox est construit, mais pas encore publié dans leurs boutiques. Découvrez ce qu’il conserve dans le navigateur et comment connecter votre compte.
+title: "L’extension de navigateur LifeWell"
+description: "Le compagnon LifeWell pour Chrome et Firefox est construit mais pas encore publié dans leurs boutiques. Ce qu’il garde dans votre navigateur, et comment il se connecte à votre compte."
 keywords: [extension LifeWell, extension de navigateur, extension Chrome, suivi rapide]
 topics: [platforms, extension]
 sidebar_position: 4
+sidebar_label: "Extension de navigateur"
 ---
 
 # Extension de navigateur

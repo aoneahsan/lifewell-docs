@@ -1,7 +1,7 @@
 ---
 sidebar_position: 33
 title: Migrar do One Medical para o LifeWell
-description: "Como migrar do One Medical para o LifeWell, as diferenças e os preços de cada um. Conferido em 20/12/2026."
+description: "Como migrar do One Medical para o LifeWell, as diferenças e os preços de cada um. Conferido em 20/12/2026. O One Medical é um consultório dos EUA; o LifeWell é o seu próprio registro."
 topics: [comparison]
 last_update:
   date: 2026-12-20

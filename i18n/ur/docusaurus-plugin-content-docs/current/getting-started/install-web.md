@@ -1,6 +1,6 @@
 ---
 title: ویب پر LifeWell استعمال کریں
-description: کسی بھی موجودہ براؤزر میں LifeWell کھولیں، Google سے لاگ اِن کریں اور اندراج شروع کریں۔ ڈاؤن لوڈ، اکاؤنٹ فارم یا اضافی ترتیب درکار نہیں۔
+description: "کسی بھی نئے براؤزر میں LifeWell کھولیں اور ریکارڈ شروع کرنے کے لیے Google سے لاگ اِن کریں۔ نہ ڈاؤن لوڈ، نہ پاس ورڈ فارم، اور پہلے کچھ ترتیب دینے کی ضرورت نہیں۔"
 keywords: [lifewell web app, sign in with google, install lifewell]
 topics: [getting-started, web]
 sidebar_position: 1

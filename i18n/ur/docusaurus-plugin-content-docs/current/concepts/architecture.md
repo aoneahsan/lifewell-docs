@@ -1,9 +1,10 @@
 ---
-title: ساخت
-description: Postgres کے اوپر ایک جامد ایپ؛ Edge Functions صرف وہاں جہاں براؤزر میں راز یا خاص اختیار نہیں رکھا جا سکتا۔
+title: "ساخت: LifeWell میں کیا کہاں چلتا ہے"
+description: "Postgres کے اوپر ایک سٹیٹک سنگل پیج ایپ، اور edge فنکشن صرف وہاں جہاں براؤزر کو کچھ نہیں رکھنا چاہیے: کیا کہاں چلتا ہے، اور ہمارا اپنا سرور کیوں نہیں ہے۔"
 keywords: [LifeWell ساخت, Supabase, React, Vite, Capacitor, Edge Functions]
 topics: [concepts, architecture]
 sidebar_position: 1
+sidebar_label: "ساخت"
 ---
 
 # ساخت

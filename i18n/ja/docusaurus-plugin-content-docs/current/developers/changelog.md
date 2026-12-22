@@ -1,6 +1,6 @@
 ---
 title: 開発者向け変更履歴
-description: LifeWell API、MCPサーバー、Webhook、カレンダーフィードの変更を新しい順に記録します。
+description: "LifeWell API、MCP サーバー、Webhook、カレンダーフィードの変更をすべて、新しい順に日付付きで記録しています。API のバージョンはアドレスに含まれ、現在は /v1 です。"
 keywords: [LifeWell API変更履歴, LifeWell APIの変更, APIバージョン]
 topics: [developers, changelog]
 sidebar_position: 8

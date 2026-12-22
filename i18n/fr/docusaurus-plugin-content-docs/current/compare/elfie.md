@@ -1,7 +1,7 @@
 ---
 sidebar_position: 32
 title: Passer d’Elfie à LifeWell
-description: "Comment passer d’Elfie à LifeWell, ce qui les distingue et ce qu'ils coûtent. Vérifié le 20 décembre 2026."
+description: "Comment passer d’Elfie à LifeWell, ce qui les distingue et ce qu'ils coûtent. Vérifié le 20 décembre 2026. Elfie offre des pièces pour chaque geste santé ; LifeWell tient un dossier sobre."
 topics: [comparison]
 last_update:
   date: 2026-12-20

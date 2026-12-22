@@ -1,12 +1,13 @@
 ---
-title: Проверка лицензии
-description: Как проверить лицензию копии LifeWell по ключу или сайту и что означают ответы.
+title: "Проверка лицензии LifeWell white-label"
+description: "Проверьте, лицензирована ли копия LifeWell, по её ключу лицензии или по файлу на её сайте. Ответ даёт наш сервис лицензий, а не сама копия."
 keywords: [проверить лицензию LifeWell, проверить white-label, файл лицензии]
 topics: [white-label]
 sidebar_position: 5
 last_update:
   date: 2026-11-13
   author: Команда LifeWell
+sidebar_label: "Проверка лицензии"
 ---
 
 # Проверка лицензии

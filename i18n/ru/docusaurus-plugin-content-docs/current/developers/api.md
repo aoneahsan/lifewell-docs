@@ -1,12 +1,13 @@
 ---
-title: API LifeWell
-description: "REST API LifeWell: базовый адрес, страницы по 20 строк по умолчанию и не более 50, а также файл OpenAPI с описанием маршрутов и полей."
+title: "API LifeWell: REST и OpenAPI"
+description: "REST API LifeWell: один базовый адрес, постраничный вывод по курсору с 20 строками по умолчанию и не больше 50, и файл OpenAPI с описанием каждого маршрута."
 keywords: [API LifeWell, REST API LifeWell, OpenAPI, постраничная загрузка API, next_cursor]
 topics: [developers, api, reference]
 sidebar_position: 3
 last_update:
   date: 2026-11-19
   author: Команда LifeWell
+sidebar_label: "API LifeWell"
 ---
 
 # API LifeWell

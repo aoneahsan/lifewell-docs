@@ -1,7 +1,7 @@
 {
   "card": "É o que um desenvolvedor web ou Capacitor instala quando os dados locais precisam ficar atrás de uma interface em todas as plataformas.",
   "title": "Strata Storage por trás do aplicativo",
-  "intro": "O Strata Storage oferece a quem desenvolve aplicativos uma API para várias camadas de armazenamento, do navegador ao dispositivo nativo.",
+  "intro": "O Strata Storage dá a quem cria apps uma única API sobre várias camadas de armazenamento, de localStorage e IndexedDB ao armazenamento nativo do iOS e do Android, sem dependências.",
   "sections": [
     {
       "heading": "O que a API cobre?",

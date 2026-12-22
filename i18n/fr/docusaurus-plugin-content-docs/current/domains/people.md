@@ -1,9 +1,10 @@
 ---
-title: Les personnes
-description: « LifeWell commence par vous, les personnes qui comptent et ce que vous savez d’elles. Arbres familiaux et professionnels, relations, lieux, messages, communauté, professionnels et don de sang. »
+title: "Personnes : famille, amis et travail"
+description: "Là où LifeWell commence : vous, les personnes qui comptent et ce que vous savez d’elles. Arbres familial et professionnel, liens, lieux, messages, communauté et annuaires."
 keywords: [arbre familial LifeWell, organigramme professionnel, relations, contacts, pièce d’identité, communauté, discussions, annuaire de professionnels, donneurs de sang]
 topics: [domains, people]
 sidebar_position: 2
+sidebar_label: "Les personnes"
 ---
 
 # Les personnes

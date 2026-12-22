@@ -1,9 +1,10 @@
 ---
-title: Mapas y lugares
-description: Sigue las relaciones entre recuerdos, notas, personas, eventos y nombres de lugares guardados. El historial de ubicación es otra opción independiente.
+title: "Mapas y lugares: la vista Conexiones"
+description: "La vista Conexiones enlaza recuerdos, notas, personas, eventos y los nombres de lugares que guardaste, leídos de los registros originales. El historial de ubicación es opcional y aparte."
 keywords: [mapas lifewell, mapa de recuerdos, lugares guardados, historial de ubicaciones]
 topics: [features, people, memories]
 sidebar_position: 10
+sidebar_label: "Mapas y lugares"
 ---
 
 # Mapas y lugares \{#maps-and-places}

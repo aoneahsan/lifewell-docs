@@ -1,7 +1,7 @@
 ---
 sidebar_position: 16
 title: Passer de Covve à LifeWell
-description: "Comment passer de Covve à LifeWell, ce qui les distingue et leurs tarifs. Vérifié le 20 décembre 2026."
+description: "Comment passer de Covve à LifeWell, ce qui les distingue et leurs tarifs. Vérifié le 20 décembre 2026. Covve numérise les cartes de visite ; LifeWell garde la famille et les amis."
 topics: [comparison]
 last_update:
   date: 2026-12-20

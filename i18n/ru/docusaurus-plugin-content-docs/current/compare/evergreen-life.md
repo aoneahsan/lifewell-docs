@@ -1,7 +1,7 @@
 ---
 sidebar_position: 31
 title: Переход с Evergreen Life на LifeWell
-description: "Как перейти с Evergreen Life на LifeWell, чем они отличаются и сколько стоят. Проверено 20 декабря 2026 г."
+description: "Как перейти с Evergreen Life на LifeWell, чем они отличаются и сколько стоят. Проверено 20 декабря 2026 г. Evergreen Life связывает английскую карту у терапевта и повторные рецепты."
 topics: [comparison]
 last_update:
   date: 2026-12-20

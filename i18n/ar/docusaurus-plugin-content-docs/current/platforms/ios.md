@@ -1,9 +1,10 @@
 ---
-title: "iOS"
-description: "أُزيل iOS من LifeWell في 2026-07-16. لن يُعاد إلا إذا توفر حساب Apple Developer."
+title: "LifeWell على iOS: أزيل حالياً"
+description: "أزيل iOS من LifeWell في 2026-07-16: لا تطبيق لـ iPhone، ولا نسخة TestFlight، ولا قائمة انتظار. سيعود حين يوجد حساب Apple Developer."
 keywords: [lifewell ios, تطبيق iphone, ipad, apple, دعم ios]
 topics: [platforms, ios]
 sidebar_position: 3
+sidebar_label: "iOS"
 ---
 
 # iOS

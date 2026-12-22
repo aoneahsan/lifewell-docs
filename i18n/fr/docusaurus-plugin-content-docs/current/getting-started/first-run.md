@@ -1,9 +1,10 @@
 ---
-title: Votre première ouverture
-description: Les cinq étapes proposées par LifeWell lors de votre première connexion, les réponses facultatives et ce que chacune change.
+title: "Le premier lancement : cinq étapes"
+description: "Ce que LifeWell demande à la première connexion : cinq étapes courtes, la plupart facultatives, ce que change chaque réponse, et où la modifier ensuite dans les paramètres."
 keywords: [première connexion LifeWell, configuration initiale, démarrage LifeWell]
 topics: [getting-started]
 sidebar_position: 3
+sidebar_label: "Votre première ouverture"
 ---
 
 # Votre première ouverture

@@ -1,9 +1,10 @@
 ---
-title: Offres
-description: 'Free, Pro et Family : contenu de chaque offre, places Family, logique de l’offre gratuite et deux modes de paiement. Prix en dollars américains, par mois ou par an.'
+title: "Formules : Gratuite, Pro et Famille"
+description: "Gratuite, Pro et Famille : ce que comprend chaque formule, le fonctionnement des places Famille et les deux moyens de payer. Pro coûte 9,99 $ par mois et Famille 8,99 $ par place, en dollars US."
 keywords: [offres LifeWell, prix LifeWell, offre gratuite, offre Pro, offre Family, places Family, Google Play Billing]
 topics: [plans, account]
 sidebar_position: 8
+sidebar_label: "Offres"
 ---
 
 # Offres

@@ -1,7 +1,7 @@
 ---
 sidebar_position: 33
 title: One Medical से LifeWell पर आना
-description: "One Medical से LifeWell पर कैसे आएँ, दोनों में क्या अंतर है और उनकी कीमत क्या है। जाँच की तारीख: 2026-12-20।"
+description: "One Medical से LifeWell पर कैसे आएँ, दोनों में क्या अंतर है और उनकी कीमत क्या है। जाँच की तारीख: 2026-12-20। One Medical अमेरिका का एक डॉक्टर क्लिनिक है; LifeWell आपका अपना रिकॉर्ड है।"
 topics: [comparison]
 last_update:
   date: 2026-12-20

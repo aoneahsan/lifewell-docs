@@ -1,7 +1,7 @@
 ---
 sidebar_position: 18
 title: NotionからLifeWellへ移る
-description: "NotionからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。"
+description: "NotionからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。Notion は自分で組み立てる場所で、LifeWell は最初から整っています。"
 topics: [comparison]
 last_update:
   date: 2026-12-20

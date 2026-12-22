@@ -1,11 +1,12 @@
 ---
 id: intro
-title: LifeWell
-description: LifeWellは、家族や友人、その人たちについて知っていること、思い出や予定を1か所に残します。その周りに健康に関することも置ける、ウェブとAndroidのアプリです。
+title: "LifeWell：人と瞬間を一か所に"
+description: "LifeWell は人生をともにする人と瞬間を一か所に残します。家族や友人、その人について知っていること、思い出や予定を。ウェブでも Android でも使えます。"
 keywords: [lifewell, life companion, family tree, people, memories, family and friends, android app, 家系図, 大切な人, 思い出]
 topics: [overview, getting-started]
 slug: /intro
 sidebar_position: 1
+sidebar_label: "LifeWell"
 ---
 
 # LifeWell

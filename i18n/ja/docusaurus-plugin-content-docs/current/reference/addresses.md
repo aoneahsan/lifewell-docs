@@ -1,6 +1,6 @@
 ---
 title: 変わらないURL
-description: LifeWellの当初の公開URL99件は今も利用できます。移動したURLは19件の恒久的なリダイレクトで保たれています。
+description: "LifeWell の元の公開アドレス 99 件は作り直しの後もすべて動き、19 件の恒久的なリダイレクトが移動したリンクを生かし続けています。"
 keywords: [LifeWell URL, 永続リンク, リダイレクト, サイトマップ, 固定URL]
 topics: [reference, seo]
 sidebar_position: 2

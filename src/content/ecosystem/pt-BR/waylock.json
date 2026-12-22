@@ -1,7 +1,7 @@
 {
   "card": "É o que está sendo testado para um dia de muitas paradas na ordem certa; está em teste interno, ainda sem instalação pública.",
   "title": "Waylock para as paradas que precisam ficar",
-  "intro": "O Waylock permite fixar algumas paradas e reorganizar as demais no trajeto de quem dirige. Uma curva errada não apaga a rota planejada.",
+  "intro": "O Waylock deixa o motorista fixar as paradas escolhidas e reordenar as outras, junto ao Google Maps no Android. Uma curva errada não apaga a rota pretendida.",
   "sections": [
     {
       "heading": "Para quem é o Waylock?",

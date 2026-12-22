@@ -1,6 +1,6 @@
 ---
 title: Preparar una copia con licencia
-description: "Los pasos desde el pago hasta una copia de LifeWell publicada bajo tu nombre: correo de licencia, dominio, identidad visual y publicación."
+description: "Los pasos desde el pago hasta una copia de LifeWell en línea con tu nombre: la transferencia Wise, el correo con la licencia y su certificado, tu dominio y tu marca, y el despliegue."
 keywords: [configurar marca blanca lifewell, publicar marca blanca, dominio propio]
 topics: [white-label]
 sidebar_position: 3

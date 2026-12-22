@@ -1,7 +1,7 @@
 ---
 sidebar_position: 31
 title: "الانتقال من Evergreen Life إلى LifeWell"
-description: "استخدام LifeWell بجانب سجل Evergreen Life، والفروق والتكلفة. روجعت في 2026-12-20."
+description: "استخدام LifeWell بجانب سجل Evergreen Life، والفروق والتكلفة. روجعت في 2026-12-20. يربط Evergreen Life سجل طبيب عام في إنجلترا ووصفات التكرار."
 topics: [comparison]
 last_update:
   date: 2026-12-20

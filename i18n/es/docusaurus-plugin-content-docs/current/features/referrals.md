@@ -1,6 +1,6 @@
 ---
 title: El programa de invitaciones
-description: Invita a alguien. Cuando confirma su registro, obtienes puntos, una insignia y, al alcanzar el umbral, un mes de un plan de pago. Cada cifra se configura desde la administración.
+description: "Invita a alguien: un registro confirmado da puntos, una insignia y, pasado un umbral, un mes de un plan de pago. Cada número es un ajuste de administración, no una constante."
 keywords: [invitaciones de lifewell, invitar a un amigo, recompensas por invitación, mes gratis]
 topics: [features, plans]
 sidebar_position: 8

@@ -1,6 +1,6 @@
 ---
 title: Preguntas sobre la marca blanca
-description: Respuestas a lo que preguntan las organizaciones antes de obtener una licencia de LifeWell — código fuente, exclusividad, iOS, actualizaciones y lo que necesitamos para empezar.
+description: "Respuestas a lo que preguntan las organizaciones antes de licenciar LifeWell: si incluye el código fuente, la exclusividad, iOS, las actualizaciones y qué necesitamos para empezar."
 keywords: [preguntas marca blanca lifewell, licencia marca blanca]
 topics: [white-label, faq]
 sidebar_position: 6

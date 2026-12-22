@@ -76,12 +76,12 @@ function listPostsByYears(blogPosts: readonly ArchiveBlogPost[]): YearProp[] {
 export default function BlogArchive({archive}: Props): ReactNode {
   const title = translate({
     id: 'theme.blog.archive.title',
-    message: 'Archive',
+    message: 'Every LifeWell documentation post',
     description: 'The page & hero title of the blog archive page',
   });
   const description = translate({
     id: 'theme.blog.archive.description',
-    message: 'Archive',
+    message: 'Every LifeWell documentation post',
     description: 'The page & hero description of the blog archive page',
   });
   const years = listPostsByYears(archive.blogPosts);

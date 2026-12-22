@@ -1,7 +1,7 @@
 ---
 sidebar_position: 16
 title: CovveからLifeWellへ移る
-description: "CovveからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。"
+description: "CovveからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。Covve は名刺を読み取り、LifeWell は家族と友人を残します。"
 topics: [comparison]
 last_update:
   date: 2026-12-20

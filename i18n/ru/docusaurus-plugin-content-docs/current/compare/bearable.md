@@ -1,7 +1,7 @@
 ---
 sidebar_position: 27
 title: Переход с Bearable на LifeWell
-description: "Как перейти с Bearable на LifeWell, чем они различаются и сколько стоят. Проверено 20 декабря 2026 г."
+description: "Как перейти с Bearable на LifeWell, чем они различаются и сколько стоят. Проверено 20 декабря 2026 г. Bearable строит графики симптомов за месяцы; LifeWell ставит людей на первое место."
 topics: [comparison]
 last_update:
   date: 2026-12-20

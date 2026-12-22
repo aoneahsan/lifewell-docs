@@ -1,9 +1,10 @@
 ---
-title: 心
-description: 日記、呼吸や睡眠のガイド、気分、感謝、仕事中の休憩を残します。あとで読み返せますが、採点はされません。
+title: "こころ：日記、呼吸、眠りのための音"
+description: "日記、呼吸のガイド、眠りのための音、気分、感謝、デスクでのウェルビーイングを、読み返せる場所に残します。この領域のものには点数をつけません。"
 keywords: [lifewell mind, mood journal, gratitude journal, breathing exercise, mental health tracking, 心の記録]
 topics: [domains, mind]
 sidebar_position: 7
+sidebar_label: "心"
 ---
 
 # 心

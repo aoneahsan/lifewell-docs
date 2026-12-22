@@ -1,6 +1,6 @@
 ---
 title: Marque blanche et licences
-description: Ce qu’est une licence LifeWell en marque blanche, à qui elle s’adresse, ce que nous exploitons pour vous et ce qui la distingue du rachat du code source.
+description: "Une licence en marque blanche permet à une organisation de proposer LifeWell sous son nom, son logo et ses couleurs. Nous l’hébergeons sur votre domaine et la tenons à jour pour vous."
 keywords: [LifeWell marque blanche, licence marque blanche, licences LifeWell, rachat LifeWell]
 topics: [white-label]
 sidebar_position: 1

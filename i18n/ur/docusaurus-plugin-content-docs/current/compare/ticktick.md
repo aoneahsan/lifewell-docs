@@ -1,7 +1,7 @@
 ---
 sidebar_position: 21
 title: TickTick سے LifeWell کی طرف
-description: "TickTick سے LifeWell پر آنے کا طریقہ، فرق اور قیمتیں۔ 2026-12-20 کو جانچ کی گئی۔"
+description: "TickTick سے LifeWell پر آنے کا طریقہ، فرق اور قیمتیں۔ 2026-12-20 کو جانچ کی گئی۔ TickTick کام، عادتیں اور کیلنڈر جوڑتا ہے؛ LifeWell میں کاموں کی فہرست نہیں۔"
 topics: [comparison]
 last_update:
   date: 2026-12-20

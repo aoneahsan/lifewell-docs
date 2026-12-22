@@ -1,6 +1,6 @@
 ---
 title: LifeWell को दूसरे ऐप से जोड़ें
-description: LifeWell के रिकॉर्ड तक बाहर से पहुँचने के चार रास्ते—कैलेंडर फ़ीड, एक्सेस टोकन वाला कोड, AI सहायक के लिए MCP और दूसरे ऐप के लिए वेबहुक।
+description: "बाहर की कोई चीज़ आपके LifeWell रिकॉर्ड तक चार तरीकों से पहुँच सकती है: कैलेंडर फ़ीड, एक्सेस टोकन, MCP से AI सहायक और वेबहुक, और हर रास्ता आप खुद खोलते हैं।"
 keywords: [lifewell दूसरे ऐप से जोड़ें, lifewell api, lifewell mcp, वेबहुक]
 topics: [developers, api]
 sidebar_position: 1

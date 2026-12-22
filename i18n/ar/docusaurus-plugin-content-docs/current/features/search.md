@@ -1,9 +1,10 @@
 ---
-title: "البحث"
+title: "البحث في سجلك كله"
 description: "بحث واحد في سجلك كله. بُني جزء الخادم، لكن الصفحة لم تكتمل بعد، ويقول التطبيق ذلك بدلاً من عرض نتائج فارغة."
 keywords: [بحث lifewell, البحث في سجلك]
 topics: [features]
 sidebar_position: 3
+sidebar_label: "البحث"
 ---
 
 # البحث \{#search}

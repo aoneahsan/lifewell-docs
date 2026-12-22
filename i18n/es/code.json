@@ -6,7 +6,7 @@
     "message": "Novedades"
   },
   "docs.feed.meta.description": {
-    "message": "Todas las publicaciones del blog de documentación de LifeWell, de la más reciente a la más antigua, con enlaces RSS y Atom para tu lector."
+    "message": "Todas las entradas del blog de la documentación de LifeWell, de la más reciente a la más antigua, con enlaces RSS y Atom para tu lector y un breve resumen de cada una."
   },
   "docs.feed.intro": {
     "message": "Todas las publicaciones del blog de documentación de LifeWell, de la más reciente a la más antigua."
@@ -122,11 +122,11 @@
     "description": "The ARIA label for the back to top button"
   },
   "theme.blog.archive.title": {
-    "message": "Archivo",
+    "message": "Todas las entradas de la documentación de LifeWell",
     "description": "The page & hero title of the blog archive page"
   },
   "theme.blog.archive.description": {
-    "message": "Archivo",
+    "message": "Todas las entradas del blog de la documentación de LifeWell, por año de la más reciente a la más antigua, desde las notas de versión hasta la reescritura de la documentación para la 3.0.0.",
     "description": "The page & hero description of the blog archive page"
   },
   "theme.blog.paginator.navAriaLabel": {
@@ -499,7 +499,7 @@
     "message": "Creado por Ahsan Mahmood"
   },
   "about.description": {
-    "message": "Por qué Ahsan Mahmood creó LifeWell, los hitos que lo trajeron hasta aquí y dónde encontrar su trabajo con Zaions."
+    "message": "Por qué Ahsan Mahmood creó LifeWell, los hitos fechados que lo trajeron hasta aquí, cómo está construido y dónde ver su otro trabajo con Zaions y en aoneahsan.com."
   },
   "about.kicker": {
     "message": "Acerca del desarrollador"
@@ -613,7 +613,7 @@
     "message": "Consigue LifeWell"
   },
   "apps.description": {
-    "message": "Todos los lugares donde LifeWell está publicado: la aplicación web, la aplicación Android en Google Play y esta documentación."
+    "message": "Todos los lugares donde LifeWell está disponible hoy: la app web en cualquier navegador actual, la app de Android en Google Play y esta documentación en diez idiomas."
   },
   "apps.intro": {
     "message": "Una cuenta, estés donde estés. Empieza en la web, llévala en el teléfono y ten estas guías a una pestaña de distancia."
@@ -646,7 +646,7 @@
     "message": "Las personas y los momentos de tu vida"
   },
   "home.description": {
-    "message": "Documentación pública de LifeWell, que reúne a las personas y los momentos de tu vida: familiares, amistades, recuerdos y planes, con el bienestar alrededor. Web y Android."
+    "message": "Documentación pública de LifeWell, que guarda las personas y los momentos de tu vida en un solo lugar: familia, amigos, recuerdos y planes, en la web y en Android."
   },
   "home.start.intro.label": {
     "message": "Qué es LifeWell"
@@ -829,7 +829,7 @@
     "message": "Productos de Zaions"
   },
   "ecosystem.meta": {
-    "message": "Los otros productos que Ahsan Mahmood crea en Zaions, con una ruta clara para visitar cada uno."
+    "message": "Los otros productos que Ahsan Mahmood crea en Zaions, desde juegos y mensajería hasta herramientas de limpieza y paquetes para desarrolladores, cada uno con su enlace."
   },
   "ecosystem.kicker": {
     "message": "Otros lugares"
@@ -1499,5 +1499,17 @@
   },
   "home.guide.keeping.body": {
     "message": "Las guías las escribe el equipo de LifeWell en diez idiomas y se publican con licencia CC BY 4.0. Cada página muestra la fecha de su último cambio y enlaza con su propio código en GitHub, donde se puede proponer una corrección. Cuando una guía y la app no coinciden, la app tiene razón, y la guía es la que hay que corregir."
+  },
+  "apps.meta.title": {
+    "message": "Consigue LifeWell: web, Android y documentación",
+    "description": "The <title> of the page, longer than its h1"
+  },
+  "docs.feed.meta.title": {
+    "message": "Feed: todas las entradas de la documentación",
+    "description": "The <title> of the page, longer than its h1"
+  },
+  "docs.sitemap.meta.title": {
+    "message": "Mapa del sitio: todas las páginas de la documentación",
+    "description": "The <title> of the page, longer than its h1"
   }
 }

@@ -1,9 +1,10 @@
 ---
-title: Lista de compras
-description: Uma lista criada a partir das suas refeições e receitas ou escrita por você, compartilhada como texto simples para que quem faz as compras não precise de conta.
+title: "A lista de compras a partir de refeições e receitas"
+description: "Uma lista de compras montada a partir do seu plano de refeições, de uma refeição salva ou receita, ou escrita à mão, marcada no mercado e compartilhada como texto, sem conta."
 keywords: [lista de compras lifewell, lista de compras planejamento de refeições, compartilhar lista]
 topics: [features, everyday, health]
 sidebar_position: 9
+sidebar_label: "Lista de compras"
 ---
 
 # Lista de compras

@@ -1,7 +1,7 @@
 ---
 sidebar_position: 11
 title: 从 Journey 转到 LifeWell
-description: "了解如何从 Journey 转到 LifeWell、两者的区别和费用。核查日期：2026-12-20。"
+description: "了解如何从 Journey 转到 LifeWell、两者的区别和费用。核查日期：2026-12-20。Journey 是加密日记；LifeWell 还保存人物和计划。"
 topics: [comparison]
 last_update:
   date: 2026-12-20

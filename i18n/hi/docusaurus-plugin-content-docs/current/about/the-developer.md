@@ -1,6 +1,6 @@
 ---
 title: LifeWell कौन बनाता है
-description: LifeWell टीम ऐप बनाती और सँभालती है और साफ़ बताती है कि उत्पाद क्या नहीं कर सकता।
+description: "LifeWell को LifeWell टीम बनाती और संभालती है। आपके सवाल कौन पढ़ता है, क्या अभी बना नहीं है, और यह दस्तावेज़ यह बात साफ़ क्यों कहता है।"
 keywords: [lifewell टीम, lifewell संपर्क, lifewell सहायता]
 topics: [about]
 sidebar_position: 1

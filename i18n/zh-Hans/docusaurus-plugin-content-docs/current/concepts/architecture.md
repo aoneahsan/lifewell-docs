@@ -1,9 +1,10 @@
 ---
-title: 架构
-description: 基于 Postgres 的静态单页应用，只在浏览器不能持有某些内容时使用边缘函数。了解各部分运行位置，以及为什么没有自建服务器。
+title: "架构：LifeWell 的各部分在哪里运行"
+description: "一个运行在 Postgres 之上的静态单页应用，只有浏览器不该持有的部分才放进 edge 函数：各部分在哪里运行，以及为什么没有自己的服务器。"
 keywords: [lifewell 架构, supabase, react, vite, capacitor, 边缘函数, spa]
 topics: [concepts, architecture]
 sidebar_position: 1
+sidebar_label: "架构"
 ---
 
 # 架构

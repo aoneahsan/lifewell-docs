@@ -1,9 +1,10 @@
 ---
-title: 記録を削除する
+title: "LifeWell の記録や領域を削除する"
 description: アカウント全体、または7つの領域の1つだけを削除できます。何が消え、何が残り、現時点でどこまで削除できるかを説明します。
 keywords: [delete lifewell account, delete my data, gdpr deletion, account deletion, アカウント削除]
 topics: [your-data, privacy]
 sidebar_position: 2
+sidebar_label: "記録を削除する"
 ---
 
 # 記録を削除する

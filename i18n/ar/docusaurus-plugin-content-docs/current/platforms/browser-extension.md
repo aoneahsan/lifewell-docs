@@ -1,9 +1,10 @@
 ---
-title: "إضافة المتصفح"
-description: "بُني رفيق LifeWell لمتصفحي Chrome وFirefox، لكنه لم يُنشر في أي من المتجرين بعد. تعرف إلى ما يحفظه في المتصفح وكيف تربط الحساب."
+title: "إضافة LifeWell للمتصفح"
+description: "رفيق LifeWell لمتصفحي Chrome وFirefox جاهز لكنه لم يُنشر بعد في أي متجر. ما الذي يحفظه في متصفحك، وكيف يتصل بحسابك في LifeWell."
 keywords: [إضافة lifewell, إضافة المتصفح, إضافة chrome, تتبع سريع]
 topics: [platforms, extension]
 sidebar_position: 4
+sidebar_label: "إضافة المتصفح"
 ---
 
 # إضافة المتصفح \{#browser-extension}

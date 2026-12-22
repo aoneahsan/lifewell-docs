@@ -1,7 +1,7 @@
 ---
 sidebar_position: 7
 title: Day OneからLifeWellへ移る
-description: "Day OneからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。"
+description: "Day OneからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。Day One は毎日の日記で、LifeWell はそのまわりの人を残します。"
 topics: [comparison]
 last_update:
   date: 2026-12-20

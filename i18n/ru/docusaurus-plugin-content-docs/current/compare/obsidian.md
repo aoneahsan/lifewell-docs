@@ -1,7 +1,7 @@
 ---
 sidebar_position: 23
 title: Переход с Obsidian на LifeWell
-description: "Как перейти с Obsidian на LifeWell, чем они различаются и сколько стоят. Проверено 20 декабря 2026 г."
+description: "Как перейти с Obsidian на LifeWell, чем они различаются и сколько стоят. Проверено 20 декабря 2026 г. Obsidian хранит простые файлы заметок; LifeWell ведёт структурированную запись."
 topics: [comparison]
 last_update:
   date: 2026-12-20

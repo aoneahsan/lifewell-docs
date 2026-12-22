@@ -1,9 +1,10 @@
 ---
-title: Le panneau d’administration
+title: "Le panneau d’administration : rôles, limites et journal"
 description: Dix écrans, trois rôles, un journal d’audit auquel personne ne peut écrire directement, et des réglages qui changent les limites des offres et le parrainage sans nouvelle version.
 keywords: [administration LifeWell, panneau d’administration, journal d’audit, modération, gestion des comptes]
 topics: [admin]
 sidebar_position: 9
+sidebar_label: "Le panneau d’administration"
 ---
 
 # Le panneau d’administration

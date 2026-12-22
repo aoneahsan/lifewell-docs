@@ -1,6 +1,6 @@
 ---
 title: "جولة الصفحة والشرح العملي"
-description: "طريقتان للتعرف إلى LifeWell: جولة قصيرة من زر الإشارة في الشريط العلوي، وشرح «كيف يعمل LifeWell» في ست شاشات بصور حقيقية. وهناك قائمة المهام الطويلة."
+description: "طريقتان لتعلّم LifeWell: جولة قصيرة في الصفحة من زر اللافتة في الشريط العلوي، وكيف يعمل LifeWell، ست شاشات بلقطات حقيقية من التطبيق."
 keywords: [جولة lifewell, شرح lifewell, كيف يعمل lifewell, تهيئة lifewell, مهام lifewell]
 topics: [getting-started]
 sidebar_position: 5

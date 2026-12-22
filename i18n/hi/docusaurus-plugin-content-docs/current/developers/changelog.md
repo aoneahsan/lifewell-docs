@@ -1,6 +1,6 @@
 ---
 title: डेवलपर बदलावों का रिकॉर्ड
-description: LifeWell API, MCP सर्वर, वेबहुक और कैलेंडर फ़ीड में हर बदलाव, सबसे नया पहले।
+description: "LifeWell API, MCP सर्वर, वेबहुक और कैलेंडर फ़ीड का हर बदलाव, नए से पुराने की ओर और तारीख़ के साथ। API का वर्शन उसके पते में है, आज /v1।"
 keywords: [lifewell api बदलाव, lifewell api संस्करण]
 topics: [developers, changelog]
 sidebar_position: 8

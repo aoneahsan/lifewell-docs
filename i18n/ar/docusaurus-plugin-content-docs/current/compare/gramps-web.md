@@ -1,7 +1,7 @@
 ---
 sidebar_position: 6
 title: "الانتقال من Gramps Web إلى LifeWell"
-description: "نقل جزء من شجرتك من Gramps Web إلى LifeWell، والفروق والتكلفة. روجعت في 2026-12-20."
+description: "نقل جزء من شجرتك من Gramps Web إلى LifeWell، والفروق والتكلفة. روجعت في 2026-12-20. Gramps Web علم أنساب تستضيفه بنفسك، أما LifeWell فيحفظ العائلة الحية."
 topics: [comparison]
 last_update:
   date: 2026-12-20

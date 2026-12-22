@@ -1,7 +1,7 @@
 ---
 sidebar_position: 12
 title: Tinybeans سے LifeWell پر آنا
-description: "Tinybeans سے LifeWell پر ریکارڈ کیسے لائیں، دونوں میں کیا فرق ہے اور قیمت کیا ہے۔ 2026-12-20 کو جانچا گیا۔"
+description: "Tinybeans سے LifeWell پر ریکارڈ کیسے لائیں، دونوں میں کیا فرق ہے اور قیمت کیا ہے۔ 2026-12-20 کو جانچا گیا۔ Tinybeans ایک بچے کی تصویری ڈائری ہے؛ LifeWell پورے خاندان کو رکھتا ہے۔"
 topics: [comparison]
 last_update:
   date: 2026-12-20

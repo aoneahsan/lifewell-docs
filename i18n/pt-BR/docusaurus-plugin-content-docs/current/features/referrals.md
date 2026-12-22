@@ -1,6 +1,6 @@
 ---
 title: Programa de indicações
-description: "Convide alguém: um cadastro confirmado rende pontos, um distintivo e, após um limite, um mês de plano pago. Cada número é uma configuração administrativa."
+description: "Convide alguém: um cadastro confirmado rende pontos, um selo e, depois de um limite, um mês de plano pago. Cada número é uma configuração de administração, não uma constante."
 keywords: [indicação lifewell, convidar amigo, recompensa por indicação, mês de plano]
 topics: [features, plans]
 sidebar_position: 8

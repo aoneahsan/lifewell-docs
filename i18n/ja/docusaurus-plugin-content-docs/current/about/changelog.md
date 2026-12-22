@@ -1,9 +1,10 @@
 ---
-title: 変更履歴
-description: LifeWell 3.0（バージョン表記3.22.0）は新しいバックエンドへの全面的な再構築です。2026年10月には3.23から3.25が続きました。追加・削除・訂正したものと、3.0での記録のリセットを説明します。
+title: "変更履歴：LifeWell 3.0 以降"
+description: "LifeWell 3.0（バージョン 3.22.0）は新しいバックエンドでの全面的な作り直しで、2026年10月に 3.23 から 3.25 が続きました。新機能、削除、修正、そして作り直しの内容です。"
 keywords: [LifeWell 3.0, LifeWell 3.22.0, 変更履歴, リリースノート, 新機能]
 topics: [about, changelog]
 sidebar_position: 2
+sidebar_label: "変更履歴"
 ---
 
 # 変更履歴

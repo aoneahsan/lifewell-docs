@@ -1,6 +1,6 @@
 ---
 title: 推荐计划
-description: 邀请他人注册；注册获得确认后，您会获得积分、徽章，并在达到门槛后获得一个月付费方案。所有数值都由管理员设置，而非写死在代码中。
+description: "邀请他人：每个确认注册都会带来积分和徽章，超过一定数量后还有一个月付费方案。这里的每个数字都是管理设置，不是固定值。"
 keywords: [lifewell 推荐, 邀请朋友, 推荐奖励, 免费一个月]
 topics: [features, plans]
 sidebar_position: 8

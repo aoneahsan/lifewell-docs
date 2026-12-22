@@ -1,9 +1,10 @@
 ---
-title: Android
-description: "LifeWell sur Android : Android 9 au minimum, autorisations, rappels locaux, mises à jour signées et fonctions en attente d’une publication sur Google Play."
+title: "LifeWell sur Android : à quoi s’attendre"
+description: "LifeWell sur Android : la même application et le même dossier que sur le web, depuis Google Play. Android 9 minimum, les autorisations demandées, les rappels locaux et les mises à jour signées."
 keywords: [LifeWell Android, autorisations Android, accès aux contacts, minSdk 28, Capacitor Android, Google Play]
 topics: [platforms, android]
 sidebar_position: 2
+sidebar_label: "Android"
 ---
 
 # Android

@@ -1,7 +1,7 @@
 ---
 sidebar_position: 8
 title: Migrar do Storyworth para o LifeWell
-description: "Como migrar do Storyworth para o LifeWell, as diferenças entre eles e quanto custam. Verificado em 2026-12-20."
+description: "Como migrar do Storyworth para o LifeWell, as diferenças entre eles e quanto custam. Verificado em 2026-12-20. O Storyworth encaderna um ano de respostas de um pai ou mãe em capa dura."
 topics: [comparison]
 last_update:
   date: 2026-12-20

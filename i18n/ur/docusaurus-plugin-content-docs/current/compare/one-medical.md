@@ -1,7 +1,7 @@
 ---
 sidebar_position: 33
 title: One Medical سے LifeWell پر آنا
-description: "One Medical کے ساتھ LifeWell میں اپنا ریکارڈ کیسے رکھیں، دونوں میں کیا فرق ہے اور قیمت کیا ہے۔ 2026-12-20 کو جانچا گیا۔"
+description: "One Medical کے ساتھ LifeWell میں اپنا ریکارڈ کیسے رکھیں، دونوں میں کیا فرق ہے اور قیمت کیا ہے۔ 2026-12-20 کو جانچا گیا۔ One Medical امریکہ کا ایک ڈاکٹر کلینک ہے؛ LifeWell آپ کا اپنا ریکارڈ ہے۔"
 topics: [comparison]
 last_update:
   date: 2026-12-20

@@ -1,9 +1,10 @@
 ---
-title: 日々のこと
-description: カレンダー、予定、メモ、保存した場所、リマインダー、買い物リスト。ほかの出来事を支える普段の1週間です。
+title: "毎日：カレンダー、メモ、リスト"
+description: "カレンダー、予約、メモ、保存した場所、リマインダー、買い物リスト。ほかのすべてを支える普段の一週間で、いちばんよく開かれる領域です。"
 keywords: [lifewell calendar, appointments, notes app, reminders, shopping list, 日々の記録]
 topics: [domains, everyday]
 sidebar_position: 4
+sidebar_label: "日々のこと"
 ---
 
 # 日々のこと

@@ -1,7 +1,7 @@
 ---
 sidebar_position: 17
 title: "الانتقال من Cloze إلى LifeWell"
-description: "نقل معلومات الأشخاص من Cloze إلى LifeWell، والفروق والأسعار. روجعت في 2026-12-20."
+description: "نقل معلومات الأشخاص من Cloze إلى LifeWell، والفروق والأسعار. روجعت في 2026-12-20. يقرأ Cloze بريدك نيابة عنك، أما LifeWell فلا يحفظ إلا ما تكتبه."
 topics: [comparison]
 last_update:
   date: 2026-12-20

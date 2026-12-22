@@ -1,9 +1,10 @@
 ---
-title: "تثبيت التطبيق على Android"
+title: "تثبيت LifeWell على Android"
 description: "LifeWell على Android نسخة Capacitor من التطبيق نفسه. احصل عليه من Google Play وسجل الدخول باستخدام Google لترى السجل نفسه الذي تقرؤه نسخة الويب."
 keywords: [lifewell android, google play, تطبيق capacitor, تثبيت lifewell android]
 topics: [getting-started, android]
 sidebar_position: 2
+sidebar_label: "تثبيت التطبيق على Android"
 ---
 
 # تثبيت التطبيق على Android \{#install-on-android}

@@ -1,12 +1,13 @@
 ---
-title: Webhook
-description: LifeWell Webhook 会在您的记录发生变化时通知您自己的服务器。请求遵循 Standard Webhooks 签名规则，失败后会在略多于一天内重试，并提供 Node、Python 和 PHP 验签示例。
+title: "Webhook：发往您服务器的签名事件"
+description: "记录发生变化时，LifeWell 的 Webhook 会通知您的服务器，按 Standard Webhooks 签名，服务器无响应时会重试一天多，并附示例代码。"
 keywords: [lifewell webhooks, standard webhooks, webhook 签名验证, webhook 重试]
 topics: [developers, webhooks]
 sidebar_position: 5
 last_update:
   date: 2026-11-19
   author: LifeWell 团队
+sidebar_label: "Webhook"
 ---
 
 # Webhook

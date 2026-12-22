@@ -16,7 +16,7 @@
     "description": "The generated-index page title for category 'Get started' in sidebar 'docsSidebar'"
   },
   "sidebar.docsSidebar.category.Get started.link.generated-index.description": {
-    "message": "افتح التطبيق وسجل الدخول واعرف ما الذي تطلبه منك الشاشات الخمس الأولى.",
+    "message": "افتح LifeWell وسجّل الدخول عبر Google واعرف ما تطلبه الشاشات الخمس الأولى، على الويب أو Android، مع جولة قصيرة وشرح الصفحات.",
     "description": "The generated-index page description for category 'Get started' in sidebar 'docsSidebar'"
   },
   "sidebar.docsSidebar.category.The seven areas": {
@@ -28,11 +28,11 @@
     "description": "The label for category 'Features' in sidebar 'docsSidebar'"
   },
   "sidebar.docsSidebar.category.Features.link.generated-index.title": {
-    "message": "الميزات",
+    "message": "ميزات تمتد عبر كل الأقسام",
     "description": "The generated-index page title for category 'Features' in sidebar 'docsSidebar'"
   },
   "sidebar.docsSidebar.category.Features.link.generated-index.description": {
-    "message": "الأشياء التي تمتد عبر أكثر من مجال.",
+    "message": "ميزات LifeWell التي تمتد عبر أكثر من قسم: التقويم والتذكيرات والبحث والمحادثات والأدلة والإحالات وقائمة التسوق والخرائط والأدوات.",
     "description": "The generated-index page description for category 'Features' in sidebar 'docsSidebar'"
   },
   "sidebar.docsSidebar.category.White-label & licensing": {
@@ -44,11 +44,11 @@
     "description": "The label for category 'Your data' in sidebar 'docsSidebar'"
   },
   "sidebar.docsSidebar.category.Your data.link.generated-index.title": {
-    "message": "بياناتك",
+    "message": "بياناتك: التصدير والحذف والمكان",
     "description": "The generated-index page title for category 'Your data' in sidebar 'docsSidebar'"
   },
   "sidebar.docsSidebar.category.Your data.link.generated-index.description": {
-    "message": "كيف تُخرجها أو تحذفها أو تعرف أين تحفظ.",
+    "message": "بياناتك في LifeWell: كيف تصدّر نسخة بصيغة JSON أو CSV أو PDF، وكيف تحذف حسابك أو قسماً منه، وأين يُحفظ كل جزء من سجلك.",
     "description": "The generated-index page description for category 'Your data' in sidebar 'docsSidebar'"
   },
   "sidebar.docsSidebar.category.How it works": {
@@ -56,11 +56,11 @@
     "description": "The label for category 'How it works' in sidebar 'docsSidebar'"
   },
   "sidebar.docsSidebar.category.How it works.link.generated-index.title": {
-    "message": "كيف يعمل",
+    "message": "كيف يعمل LifeWell من الداخل",
     "description": "The generated-index page title for category 'How it works' in sidebar 'docsSidebar'"
   },
   "sidebar.docsSidebar.category.How it works.link.generated-index.description": {
-    "message": "البنية ونموذج البيانات والخصوصية والعمل دون اتصال والمظهر.",
+    "message": "كيف يعمل LifeWell من الداخل: البنية، ونموذج البيانات، والخصوصية والأمان، والعمل دون اتصال، ولوحة المظهر، واللغة والوحدات.",
     "description": "The generated-index page description for category 'How it works' in sidebar 'docsSidebar'"
   },
   "sidebar.docsSidebar.category.Platforms": {
@@ -68,11 +68,11 @@
     "description": "The label for category 'Platforms' in sidebar 'docsSidebar'"
   },
   "sidebar.docsSidebar.category.Platforms.link.generated-index.title": {
-    "message": "المنصات",
+    "message": "المنصات: الويب وAndroid وغيرها",
     "description": "The generated-index page title for category 'Platforms' in sidebar 'docsSidebar'"
   },
   "sidebar.docsSidebar.category.Platforms.link.generated-index.description": {
-    "message": "الويب وAndroid وإضافة المتصفح المبنية التي لم تُنشر بعد وتطبيق iOS الذي أُزيل.",
+    "message": "أين يعمل LifeWell: تطبيق الويب في المتصفحات الحديثة، وAndroid من Google Play، وإضافة المتصفح الجاهزة غير المنشورة، ولماذا أزيل تطبيق iOS.",
     "description": "The generated-index page description for category 'Platforms' in sidebar 'docsSidebar'"
   },
   "sidebar.docsSidebar.category.Reference": {
@@ -80,11 +80,11 @@
     "description": "The label for category 'Reference' in sidebar 'docsSidebar'"
   },
   "sidebar.docsSidebar.category.Reference.link.generated-index.title": {
-    "message": "المرجع",
+    "message": "مرجع: التصدير والعناوين والخدمات",
     "description": "The generated-index page title for category 'Reference' in sidebar 'docsSidebar'"
   },
   "sidebar.docsSidebar.category.Reference.link.generated-index.description": {
-    "message": "صيغة ملف التصدير والعناوين الثابتة وكل خدمة خارجية.",
+    "message": "مرجع LifeWell: صيغة ملف التصدير، والعناوين العامة الثابتة التسعة والتسعون وإعادات توجيهها، وكل خدمة خارجية يتواصل معها التطبيق.",
     "description": "The generated-index page description for category 'Reference' in sidebar 'docsSidebar'"
   },
   "sidebar.docsSidebar.category.Developers": {

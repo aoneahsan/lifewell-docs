@@ -1,7 +1,7 @@
 ---
 sidebar_position: 10
 title: 从 FamilyAlbum 转到 LifeWell
-description: "了解如何从 FamilyAlbum 转到 LifeWell、两者的区别和费用。核查日期：2026-12-20。"
+description: "了解如何从 FamilyAlbum 转到 LifeWell、两者的区别和费用。核查日期：2026-12-20。FamilyAlbum 分享孩子的照片；LifeWell 把照片存进记录。"
 topics: [comparison]
 last_update:
   date: 2026-12-20

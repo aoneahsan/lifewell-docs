@@ -1,7 +1,7 @@
 ---
 sidebar_position: 31
 title: Migrar do Evergreen Life para o LifeWell
-description: "Como migrar do Evergreen Life para o LifeWell, as diferenças e os preços de cada um. Conferido em 20/12/2026."
+description: "Como migrar do Evergreen Life para o LifeWell, as diferenças e os preços de cada um. Conferido em 20/12/2026. O Evergreen Life liga um prontuário de clínico geral inglês e receitas contínuas."
 topics: [comparison]
 last_update:
   date: 2026-12-20

@@ -1,7 +1,7 @@
 {
   "card": "É o que você roda quando um computador com Windows perdeu espaço sem avisar e você quer cada caminho nomeado antes.",
   "title": "windowsweep antes de limpar o disco",
-  "intro": "O windowsweep informa os caminhos que pode limpar e começa por uma simulação. Arquivos pessoais exigem uma escolha deliberada.",
+  "intro": "O windowsweep nomeia os caminhos do Windows que poderia limpar e começa com uma simulação, via npx e sem instalação. Arquivos pessoais são escolhidos linha por linha.",
   "sections": [
     {
       "heading": "Para que serve o windowsweep?",

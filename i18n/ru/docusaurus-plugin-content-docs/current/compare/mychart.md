@@ -1,7 +1,7 @@
 ---
 sidebar_position: 29
 title: Переход с MyChart на LifeWell
-description: "Как перейти с MyChart на LifeWell, чем они различаются и сколько стоят. Проверено 26 ноября 2026 г."
+description: "Как перейти с MyChart на LifeWell, чем они различаются и сколько стоят. Проверено 26 ноября 2026 г. MyChart показывает карту одной клиники на Epic; LifeWell хранит вашу собственную."
 topics: [comparison]
 last_update:
   date: 2026-12-22

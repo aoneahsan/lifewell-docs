@@ -1,6 +1,6 @@
 ---
 title: Что входит в поставку для каждой платформы
-description: Что даёт лицензия LifeWell для веба, Android и iOS и какие материалы нам нужны для каждой платформы.
+description: "Что даёт лицензия LifeWell white-label в браузере и на Android: ваш домен, название, логотип и цвета, хостинг и обновления, и что нам от вас нужно."
 keywords: [white-label LifeWell для веба, white-label LifeWell для Android, iOS]
 topics: [white-label]
 sidebar_position: 2

@@ -1,7 +1,7 @@
 ---
 sidebar_position: 23
 title: Pasar de Obsidian a LifeWell
-description: "Cómo pasar de Obsidian a LifeWell, sus diferencias y precios. Comprobado el 20 de diciembre de 2026."
+description: "Cómo pasar de Obsidian a LifeWell, sus diferencias y precios. Comprobado el 20 de diciembre de 2026. Obsidian guarda archivos de notas planos; LifeWell guarda un registro estructurado."
 topics: [comparison]
 last_update:
   date: 2026-12-20

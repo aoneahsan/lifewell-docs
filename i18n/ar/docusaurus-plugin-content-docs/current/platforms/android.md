@@ -1,9 +1,10 @@
 ---
-title: "Android"
-description: "LifeWell على Android: أدنى إصدار Android 9، والأذونات والتذكيرات المحلية والتحديثات الموقعة والميزات التي تنتظر إصدار المتجر."
+title: "LifeWell على Android: ما الذي تتوقعه"
+description: "LifeWell على Android: التطبيق والسجل نفسهما على الويب، من Google Play. الحد الأدنى Android 9، والأذونات التي يطلبها، والتذكيرات المحلية، والتحديثات الموقّعة."
 keywords: [lifewell android, أذونات android, إذن جهات الاتصال, minsdk 28, capacitor android, play store]
 topics: [platforms, android]
 sidebar_position: 2
+sidebar_label: "Android"
 ---
 
 # Android

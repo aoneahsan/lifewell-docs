@@ -1,9 +1,10 @@
 ---
-title: Androidにインストール
+title: "Android に LifeWell をインストールする"
 description: Android版LifeWellは同じアプリのCapacitorビルドです。Google Playから入手し、Googleでログインすると、ウェブ版と同じ記録を開けます。
 keywords: [lifewell android, google play, capacitor app, install lifewell android, Android]
 topics: [getting-started, android]
 sidebar_position: 2
+sidebar_label: "Androidにインストール"
 ---
 
 # Androidにインストール

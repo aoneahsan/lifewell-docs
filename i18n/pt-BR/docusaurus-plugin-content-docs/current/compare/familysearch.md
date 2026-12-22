@@ -1,7 +1,7 @@
 ---
 sidebar_position: 2
 title: Migrar do FamilySearch para o LifeWell
-description: "Como migrar do FamilySearch para o LifeWell, as diferenças e os preços de cada um. Conferido em 20/12/2026."
+description: "Como migrar do FamilySearch para o LifeWell, as diferenças e os preços de cada um. Conferido em 20/12/2026. O FamilySearch é uma árvore mundial compartilhada; o LifeWell guarda os seus."
 topics: [comparison]
 last_update:
   date: 2026-12-20

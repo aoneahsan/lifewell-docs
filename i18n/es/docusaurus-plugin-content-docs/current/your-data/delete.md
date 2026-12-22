@@ -1,9 +1,10 @@
 ---
-title: Eliminar tus datos
+title: "Borrar tu registro de LifeWell o un área"
 description: Elimina toda tu cuenta o una de las siete áreas y conserva las demás. Qué elimina cada opción, qué conserva deliberadamente y cuál funciona hoy.
 keywords: [eliminar cuenta de lifewell, eliminar mis datos, eliminación según rgpd, eliminar cuenta]
 topics: [your-data, privacy]
 sidebar_position: 2
+sidebar_label: "Eliminar tus datos"
 ---
 
 # Eliminar tus datos \{#delete-your-record}

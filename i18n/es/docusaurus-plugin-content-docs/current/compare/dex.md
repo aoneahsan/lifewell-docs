@@ -1,7 +1,7 @@
 ---
 sidebar_position: 15
 title: Pasar de Dex a LifeWell
-description: "Cómo pasar de Dex a LifeWell, sus diferencias y precios. Comprobado el 20 de diciembre de 2026."
+description: "Cómo pasar de Dex a LifeWell, sus diferencias y precios. Comprobado el 20 de diciembre de 2026. Dex sincroniza LinkedIn y el correo; LifeWell guarda a las personas que conoces bien."
 topics: [comparison]
 last_update:
   date: 2026-12-20

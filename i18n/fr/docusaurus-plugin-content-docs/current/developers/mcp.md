@@ -1,6 +1,6 @@
 ---
 title: Connecter un assistant IA (MCP)
-description: Reliez Claude, ChatGPT, Claude Code ou Cursor à votre dossier LifeWell par le serveur MCP ; découvrez les autorisations, la confirmation des suppressions et la déconnexion.
+description: "Connectez Claude, ChatGPT, Claude Code ou Cursor à votre dossier LifeWell via son serveur MCP : la page de consentement, la confirmation des suppressions, la déconnexion."
 keywords: [serveur MCP LifeWell, connecter Claude à LifeWell, connecteur ChatGPT, Claude Code MCP, Cursor MCP]
 topics: [developers, mcp, ai]
 sidebar_position: 4

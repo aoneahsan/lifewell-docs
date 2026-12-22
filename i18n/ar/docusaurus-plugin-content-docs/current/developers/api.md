@@ -1,12 +1,13 @@
 ---
-title: "واجهة LifeWell البرمجية"
-description: "واجهة REST لـLifeWell: عنوانها الأساسي، وتقسيم القوائم بمؤشر عند 20 صفاً افتراضياً و50 على الأكثر، وملف OpenAPI الذي يصف كل مسار وحقل."
+title: "واجهة LifeWell البرمجية: REST وOpenAPI"
+description: "واجهة LifeWell البرمجية من نوع REST: عنوان أساسي واحد، وترقيم بالمؤشر بعشرين صفاً افتراضياً وخمسين كحد أقصى، وملف OpenAPI يصف كل مسار."
 keywords: [واجهة lifewell البرمجية, rest api, openapi, تقسيم صفحات api, next_cursor]
 topics: [developers, api, reference]
 sidebar_position: 3
 last_update:
   date: 2026-11-19
   author: فريق LifeWell
+sidebar_label: "واجهة LifeWell البرمجية"
 ---
 
 # واجهة LifeWell البرمجية \{#the-lifewell-api}

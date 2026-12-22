@@ -1,7 +1,7 @@
 {
   "card": "Es la que instalas cuando un video necesita ir más lento, repetirse y llevar notas en momentos exactos.",
   "title": "Video Controls Plus para videos en la web",
-  "intro": "Video Controls Plus añade controles de reproducción a los videos HTML5 en distintos sitios. La velocidad, los bucles y los pasos cuadro por cuadro te dejan mirar más de cerca.",
+  "intro": "Video Controls Plus pone controles de reproducción junto a los vídeos HTML5 en cualquier sitio. Velocidad de 0,1× a 16×, bucles A–B y avance fotograma a fotograma.",
   "sections": [
     {
       "heading": "¿Qué videos puede controlar?",

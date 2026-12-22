@@ -1,7 +1,7 @@
 {
   "card": "C’est celui à lancer quand votre Mac manque de place et que vous voulez un essai à blanc avant qu’un seul fichier soit touché.",
   "title": "macleanup, avant la suppression",
-  "intro": "macleanup aborde le nettoyage d’un Mac avec prudence : vous examinez ce qui est proposé avant de choisir quoi supprimer.",
+  "intro": "macleanup aborde le Mac avec prudence : examinez le nettoyage proposé avant de choisir quoi supprimer. Les dossiers personnels sont refusés d’emblée.",
   "sections": [
     {
       "heading": "Que prend en charge macleanup ?",

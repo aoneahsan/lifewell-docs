@@ -1,7 +1,7 @@
 ---
 sidebar_position: 25
 title: MyTherapyからLifeWellへ移る
-description: "MyTherapyからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。"
+description: "MyTherapyからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。MyTherapy は服薬を知らせ、LifeWell は人と瞬間も残します。"
 topics: [comparison]
 last_update:
   date: 2026-12-20

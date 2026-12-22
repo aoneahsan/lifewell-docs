@@ -1,9 +1,10 @@
 ---
-title: Professionnels
-description: Un annuaire de professionnels inscrits eux-mêmes. LifeWell ne vérifie pas leurs qualifications ; il affiche leur numéro d’inscription et un lien vers le registre pour que vous puissiez le consulter.
+title: "L’annuaire des professionnels"
+description: "Un annuaire de praticiens qui se sont inscrits eux-mêmes. LifeWell ne vérifie pas les qualifications : il affiche le numéro d’enregistrement et un lien vers le registre pour vérifier."
 keywords: [professionnels LifeWell, annuaire de praticiens, registre professionnel, consultation]
 topics: [features, people]
 sidebar_position: 5
+sidebar_label: "Professionnels"
 ---
 
 # Professionnels

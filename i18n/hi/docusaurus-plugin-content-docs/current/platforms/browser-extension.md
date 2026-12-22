@@ -1,9 +1,10 @@
 ---
-title: ब्राउज़र एक्सटेंशन
-description: Chrome और Firefox के लिए LifeWell का साथी एक्सटेंशन बन चुका है, लेकिन अभी किसी स्टोर में प्रकाशित नहीं हुआ। जानें कि यह ब्राउज़र में क्या रखता है और खाता कैसे जोड़ता है।
+title: "LifeWell ब्राउज़र एक्सटेंशन"
+description: "Chrome और Firefox के लिए LifeWell का साथी बन चुका है पर अभी किसी स्टोर पर नहीं है। यह आपके ब्राउज़र में क्या रखता है, और आपके LifeWell खाते से कैसे जुड़ता है।"
 keywords: [lifewell एक्सटेंशन, ब्राउज़र एक्सटेंशन, chrome एक्सटेंशन]
 topics: [platforms, extension]
 sidebar_position: 4
+sidebar_label: "ब्राउज़र एक्सटेंशन"
 ---
 
 # ब्राउज़र एक्सटेंशन

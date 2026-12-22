@@ -1,12 +1,13 @@
 ---
-title: LifeWell API
-description: LifeWell REST API کا بنیادی پتہ، فہرستوں میں بنیادی طور پر 20 اور زیادہ سے زیادہ 50 قطاریں، اور ہر راستہ اور خانہ بیان کرنے والی OpenAPI فائل۔
+title: "LifeWell API: REST اور OpenAPI"
+description: "LifeWell کا REST API: ایک بنیادی پتہ، کرسر والی صفحہ بندی جس میں عام طور پر 20 اور زیادہ سے زیادہ 50 قطاریں، اور OpenAPI فائل جو ہر راستہ بیان کرتی ہے۔"
 keywords: [lifewell api, lifewell rest api, openapi, api pagination, next_cursor]
 topics: [developers, api, reference]
 sidebar_position: 3
 last_update:
   date: 2026-11-19
   author: The LifeWell team
+sidebar_label: "LifeWell API"
 ---
 
 # LifeWell API

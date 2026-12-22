@@ -1,9 +1,10 @@
 ---
-title: 方案
-description: Free、Pro 和 Family 各包含什么，Family 席位如何运作、免费方案的界限，以及两种付款方式。价格以美元按月或按年列出。
+title: "方案：免费版、Pro 与家庭版"
+description: "免费版、Pro 和家庭版各包含什么，家庭版席位如何运作，以及两种付款方式。Pro 每月 9.99 美元，家庭版每个席位 8.99 美元。"
 keywords: [lifewell 方案, lifewell 价格, 免费方案, pro 方案, family 方案, family 席位, google play 计费]
 topics: [plans, account]
 sidebar_position: 8
+sidebar_label: "方案"
 ---
 
 # 方案

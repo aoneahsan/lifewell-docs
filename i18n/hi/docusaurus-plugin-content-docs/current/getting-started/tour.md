@@ -1,9 +1,10 @@
 ---
-title: छोटा परिचय
-description: डैशबोर्ड, मेन्यू, ऊपरी पट्टी और LifeWell का रूप बदलने वाला एक नियंत्रण—खोजने से पहले जानें कि क्या कहाँ है।
+title: "ऐप का एक छोटा टूर"
+description: "डैशबोर्ड, हिस्सों में बँटा मेन्यू, ऊपरी पट्टी, और वह अकेली सेटिंग जो LifeWell का रूप बदलती है: चीज़ें कहाँ हैं, ढूँढने से पहले ही।"
 keywords: [lifewell परिचय, lifewell डैशबोर्ड, lifewell नेविगेशन]
 topics: [getting-started]
 sidebar_position: 4
+sidebar_label: "छोटा परिचय"
 ---
 
 # छोटा परिचय

@@ -1,7 +1,7 @@
 {
   "card": "团队想导入 Slack 官方导出文件，再把单个频道或全部内容存成文件时，用的就是它；只有一个套餐，价格 0 美元。",
   "title": "SlackVault：留住团队的旧讨论串",
-  "intro": "SlackVault 为团队保留一份仍能读取到的 Slack 消息副本。副本存放在归团队所有的 Firebase 项目中。",
+  "intro": "SlackVault 为团队保存一份只读副本，内容是团队仍能访问的 Slack 消息。副本存放在团队自己拥有的 Firebase 项目中。",
   "sections": [
     {
       "heading": "会保存什么？",

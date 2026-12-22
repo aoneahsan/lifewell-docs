@@ -1,7 +1,7 @@
 ---
 sidebar_position: 5
 title: "الانتقال من Findmypast إلى LifeWell"
-description: "نقل العائلة التي تعرفها من Findmypast إلى LifeWell، والفروق والاشتراكات. روجعت في 2026-12-22."
+description: "نقل العائلة التي تعرفها من Findmypast إلى LifeWell، والفروق والاشتراكات. روجعت في 2026-12-22. يبحث Findmypast في السجلات البريطانية والأيرلندية، ولا يجري LifeWell أي بحث."
 topics: [comparison]
 last_update:
   date: 2026-12-22

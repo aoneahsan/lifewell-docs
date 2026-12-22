@@ -1,5 +1,5 @@
 ---
-title: Connexion en deux étapes
+title: "Connexion en deux étapes avec une appli d’authentification"
 description: Activez un code d’application d’authentification pour LifeWell, conservez vos codes de secours et choisissez si un navigateur peut être reconnu pendant sept jours.
 keywords: [LifeWell connexion en deux étapes, authentification à deux facteurs, application d’authentification, codes de secours]
 topics: [developers, security]
@@ -7,6 +7,7 @@ sidebar_position: 7
 last_update:
   date: 2026-11-19
   author: L’équipe LifeWell
+sidebar_label: "Connexion en deux étapes"
 ---
 
 # Connexion en deux étapes

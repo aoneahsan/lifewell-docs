@@ -1,7 +1,7 @@
 ---
 sidebar_position: 33
 title: "الانتقال من One Medical إلى LifeWell"
-description: "حفظ سجل شخصي لزيارات One Medical في LifeWell، والفروق والتكلفة. روجعت في 2026-12-20."
+description: "حفظ سجل شخصي لزيارات One Medical في LifeWell، والفروق والتكلفة. روجعت في 2026-12-20. One Medical عيادة طبيب أمريكية، أما LifeWell فهو سجلك الخاص."
 topics: [comparison]
 last_update:
   date: 2026-12-20

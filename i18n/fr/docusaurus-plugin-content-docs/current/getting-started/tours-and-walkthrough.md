@@ -1,6 +1,6 @@
 ---
 title: La visite de page et le parcours de découverte
-description: "Deux façons de découvrir LifeWell : une courte visite depuis la barre supérieure et un parcours en six écrans avec de vraies captures. La liste des tâches longues est également expliquée."
+description: "Deux façons d’apprendre LifeWell : une courte visite de la page depuis le bouton panneau de la barre du haut, et Comment fonctionne LifeWell, six écrans avec de vraies captures."
 keywords: [visite LifeWell, parcours LifeWell, fonctionnement LifeWell, démarrage LifeWell, tâches LifeWell]
 topics: [getting-started]
 sidebar_position: 5

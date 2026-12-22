@@ -1,7 +1,7 @@
 {
   "card": "Es la que tiene un único plan de 0 dólares: un equipo de Slack incorpora su exportación oficial y luego guarda un canal, o todo, en un archivo.",
   "title": "SlackVault para los hilos antiguos de un equipo",
-  "intro": "SlackVault le da a un equipo una copia de los mensajes de Slack a los que todavía puede llegar. La copia queda en un proyecto de Firebase que pertenece al equipo.",
+  "intro": "SlackVault da a un equipo una copia de solo lectura de los mensajes de Slack a los que aún llega. La copia vive en un proyecto de Firebase que pertenece al propio equipo.",
   "sections": [
     {
       "heading": "¿Qué se guarda?",

@@ -1,9 +1,10 @@
 ---
-title: Étapes de la vie
+title: "Étapes de la vie : cycle, grossesse et premières années"
 description: Cycle, conception, ovulation, SOPK, ménopause, grossesse et premières années d’un enfant — six écrans dont la présence dépend d’une réponse dans votre profil.
 keywords: [suivi du cycle LifeWell, suivi des règles, fertilité, ménopause, suivi du bébé, courbe de croissance]
 topics: [domains, stages]
 sidebar_position: 8
+sidebar_label: "Étapes de la vie"
 ---
 
 # Étapes de la vie

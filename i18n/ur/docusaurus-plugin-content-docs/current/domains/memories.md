@@ -1,9 +1,10 @@
 ---
-title: یادیں
-description: تصاویر، البم، اسکریپ بُک اور وہ تفصیل جو بعد میں یاد پڑھنے کے قابل بنائے؛ اصل فائلیں آپ کی اپنی Google Drive میں۔
+title: "یادیں: تصاویر، البم اور کیپشن"
+description: "تصاویر، البم، ایک اسکریپ بک، اور وہ کیپشن، تاریخیں اور لوگ جو بعد میں انہیں سمجھنے کے قابل بناتے ہیں، جبکہ فائلیں آپ کی اپنی Google Drive میں رہتی ہیں۔"
 keywords: [lifewell memories, photo album, scrapbook, google drive photos, memory keeping]
 topics: [domains, memories]
 sidebar_position: 3
+sidebar_label: "یادیں"
 ---
 
 # یادیں

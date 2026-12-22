@@ -1,6 +1,6 @@
 ---
 title: "خدمات الأطراف الأخرى"
-description: "كل خدمة خارجية يتصل بها LifeWell، والغرض منها وما تستقبله وما يحدث إذا غاب مفتاحها."
+description: "كل خدمة خارجية يتواصل معها LifeWell، من Supabase إلى تسجيل الدخول عبر Google: الغرض منها، وما تتلقاه، ولماذا تُتخطّى الخدمة التي بلا مفتاح بدل أن تتعطل."
 keywords: [تكاملات lifewell, خدمات خارجية, google drive, sentry, amplitude, clarity, onesignal, turnstile]
 topics: [reference, privacy]
 sidebar_position: 3

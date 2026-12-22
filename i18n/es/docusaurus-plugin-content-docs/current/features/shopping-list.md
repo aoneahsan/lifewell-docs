@@ -1,9 +1,10 @@
 ---
-title: La lista de compras
-description: Una lista hecha a partir de tus comidas y recetas, o escrita a mano, que puedes compartir como texto sencillo sin que la persona que compra necesite una cuenta.
+title: "La lista de la compra desde comidas y recetas"
+description: "Una lista de la compra hecha desde tu plan de comidas, una comida guardada o una receta, o escrita a mano, marcada en la tienda y compartida como texto sin necesidad de cuenta."
 keywords: [lista de compras lifewell, lista del plan de comidas, compartir lista de compras]
 topics: [features, everyday, health]
 sidebar_position: 9
+sidebar_label: "La lista de compras"
 ---
 
 # La lista de compras \{#the-shopping-list}

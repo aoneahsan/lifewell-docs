@@ -1,6 +1,6 @@
 ---
 title: Utiliser LifeWell sur le Web
-description: Ouvrez LifeWell dans un navigateur récent, connectez-vous avec Google et commencez à noter ce qui compte. Aucun téléchargement ni formulaire de création de compte.
+description: "Ouvrez LifeWell dans un navigateur récent et connectez-vous avec Google pour commencer. Pas de téléchargement, pas de formulaire de mot de passe, rien à configurer avant."
 keywords: [application Web LifeWell, connexion Google, installer LifeWell]
 topics: [getting-started, web]
 sidebar_position: 1

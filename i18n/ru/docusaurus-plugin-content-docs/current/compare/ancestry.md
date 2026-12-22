@@ -1,7 +1,7 @@
 ---
 sidebar_position: 3
 title: Переход с Ancestry на LifeWell
-description: "Как перейти с Ancestry на LifeWell, чем они различаются и сколько стоят. Проверено 20 декабря 2026 г."
+description: "Как перейти с Ancestry на LifeWell, чем они различаются и сколько стоят. Проверено 20 декабря 2026 г. Ancestry ищет в исторических архивах; LifeWell хранит людей, которых вы знаете."
 topics: [comparison]
 last_update:
   date: 2026-12-20

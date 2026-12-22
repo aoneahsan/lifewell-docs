@@ -1,9 +1,10 @@
 ---
-title: Le modèle de données
-description: 'Comment LifeWell conserve une vie : une table par idée, un espace commun derrière chaque suivi et trois décisions qui influencent tout le reste.'
+title: "Le modèle de données d’un dossier LifeWell"
+description: "Comment LifeWell range une vie dans Postgres : une table par idée, un seul stockage derrière chaque suivi, et les trois décisions qui façonnent tout ce qui est construit au-dessus."
 keywords: [modèle de données LifeWell, schéma Postgres, mesures, données de suivi, conception de base de données]
 topics: [concepts, architecture]
 sidebar_position: 2
+sidebar_label: "Le modèle de données"
 ---
 
 # Le modèle de données

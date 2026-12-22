@@ -1,10 +1,10 @@
 {
   "title": {
-    "message": "المدونة",
+    "message": "مدونة وثائق LifeWell",
     "description": "The title for the blog used in SEO"
   },
   "description": {
-    "message": "تحديثات وملاحظات إصدار من فريق LifeWell: ما تغير في التطبيق، ولماذا.",
+    "message": "تحديثات وملاحظات إصدارات من فريق LifeWell: ما الذي تغيّر في التطبيق وفي هذه الوثائق، ولماذا تغيّر، وماذا يعني ذلك للسجل الذي تحفظه.",
     "description": "The description for the blog used in SEO"
   },
   "sidebar.title": {

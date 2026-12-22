@@ -1,6 +1,6 @@
 ---
 title: Подключение ИИ-помощника (MCP)
-description: "Подключите Claude, ChatGPT, Claude Code или Cursor к своему журналу через сервер MCP LifeWell: разрешения, подтверждение удаления и отключение."
+description: "Подключите Claude, ChatGPT, Claude Code или Cursor к своей записи LifeWell через сервер MCP: страница согласия, подтверждение удалений и как отключить доступ."
 keywords: [сервер MCP LifeWell, подключить Claude к LifeWell, подключение ChatGPT, MCP Claude Code, MCP Cursor]
 topics: [developers, mcp, ai]
 sidebar_position: 4

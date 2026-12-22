@@ -1,6 +1,6 @@
 ---
 title: ライセンス版を設定する
-description: 支払いから組織名での公開まで。ライセンスメール、ドメイン、ブランド表示、公開の順序を説明します。
+description: "支払いから、あなたの名前で動く LifeWell までの手順。Wise での送金、ライセンスのメールと証明書、ドメインとブランド、そして公開。"
 keywords: [lifewell white-label setup, white-label deployment, custom domain, ライセンス版の設定]
 topics: [white-label]
 sidebar_position: 3

@@ -1,7 +1,7 @@
 ---
 sidebar_position: 4
 title: Pasar de MyHeritage a LifeWell
-description: "Cómo pasar de MyHeritage a LifeWell, sus diferencias y precios. Comprobado el 20 de diciembre de 2026."
+description: "Cómo pasar de MyHeritage a LifeWell, sus diferencias y precios. Comprobado el 20 de diciembre de 2026. MyHeritage se remonta generaciones; LifeWell guarda a los vivos."
 topics: [comparison]
 last_update:
   date: 2026-12-20

@@ -1,7 +1,7 @@
 {
   "card": "C’est celui à utiliser quand un code QR imprimé doit continuer de marcher après que la page visée a changé.",
   "title": "Trizlink pour les liens que vous partagez",
-  "intro": "Trizlink donne une adresse courte à un lien partagé et vous permet de voir ses clics. Une page de présentation peut réunir plusieurs destinations.",
+  "intro": "Trizlink donne à un lien partagé une adresse plus courte et un endroit pour voir ses clics. Une page bio peut regrouper plusieurs destinations, sur un slug personnalisé ou votre domaine.",
   "sections": [
     {
       "heading": "Que crée Trizlink ?",

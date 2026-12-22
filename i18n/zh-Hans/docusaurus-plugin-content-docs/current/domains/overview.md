@@ -1,9 +1,10 @@
 ---
-title: 七个领域
-description: LifeWell 以您为中心，分为七个领域：人物优先，接着是回忆、日常和分享，健康、心灵与人生阶段围绕在旁。六个领域可以关闭而不删除内容；分享不能关闭。
+title: "LifeWell 记录的七个板块"
+description: "围绕“您”的七个板块：先是人物，然后是回忆、日常和共享，外围是健康、心灵和人生阶段。其中六个可以关闭，共享不能关闭。"
 keywords: [lifewell 领域, 生活领域, 关闭领域, lifewell 导航, lifewell 分享]
 topics: [concepts, domains]
 sidebar_position: 1
+sidebar_label: "七个领域"
 ---
 
 # 七个领域

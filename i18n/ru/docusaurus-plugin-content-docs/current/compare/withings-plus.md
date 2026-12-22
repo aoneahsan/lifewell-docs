@@ -1,7 +1,7 @@
 ---
 sidebar_position: 30
 title: Переход с Withings+ на LifeWell
-description: "Как перейти с Withings+ на LifeWell, чем они отличаются и сколько стоят. Проверено 20 декабря 2026 г."
+description: "Как перейти с Withings+ на LifeWell, чем они отличаются и сколько стоят. Проверено 20 декабря 2026 г. Withings+ превращает показания весов и часов Withings в ежедневные оценки."
 topics: [comparison]
 last_update:
   date: 2026-12-20

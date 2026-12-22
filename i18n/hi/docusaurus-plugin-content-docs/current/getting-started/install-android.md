@@ -1,9 +1,10 @@
 ---
-title: Android पर इंस्टॉल करें
+title: "Android पर LifeWell इंस्टॉल करें"
 description: Android पर LifeWell उसी ऐप का Capacitor बिल्ड है। Google Play से पाएँ, Google से साइन इन करें और वेब वाला ही रिकॉर्ड पढ़ें।
 keywords: [lifewell android, google play, capacitor ऐप, android पर इंस्टॉल]
 topics: [getting-started, android]
 sidebar_position: 2
+sidebar_label: "Android पर इंस्टॉल करें"
 ---
 
 # Android पर इंस्टॉल करें

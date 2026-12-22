@@ -1,9 +1,10 @@
 ---
-title: コピーをエクスポートする
-description: 選んだ期間の記録をJSONまたはCSVでエクスポートするか、PDFの概要を作れます。各テーブルの上限は1回につき5,000行です。
+title: "LifeWell の記録のコピーをエクスポートする"
+description: "LifeWell の記録を期間を選んで JSON か CSV の zip でエクスポートするか、PDF の要約を作れます。エクスポートファイル 1 つにつき各テーブル 5,000 行が上限です。"
 keywords: [lifewell export, export health data, download my data, json csv pdf export, 記録のエクスポート]
 topics: [your-data, export]
 sidebar_position: 1
+sidebar_label: "コピーをエクスポートする"
 ---
 
 # コピーをエクスポートする

@@ -1,7 +1,7 @@
 ---
 sidebar_position: 15
 title: Переход с Dex на LifeWell
-description: "Как перейти с Dex на LifeWell, чем они различаются и сколько стоят. Проверено 20 декабря 2026 г."
+description: "Как перейти с Dex на LifeWell, чем они различаются и сколько стоят. Проверено 20 декабря 2026 г. Dex синхронизирует LinkedIn и почту; LifeWell хранит тех, кого вы хорошо знаете."
 topics: [comparison]
 last_update:
   date: 2026-12-20

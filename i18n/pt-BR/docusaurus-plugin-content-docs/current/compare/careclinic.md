@@ -1,7 +1,7 @@
 ---
 sidebar_position: 26
 title: Migrar do CareClinic para o LifeWell
-description: "Como migrar do CareClinic para o LifeWell, as diferenças e os preços de cada um. Conferido em 20/12/2026."
+description: "Como migrar do CareClinic para o LifeWell, as diferenças e os preços de cada um. Conferido em 20/12/2026. O CareClinic cuida de uma condição crônica; o LifeWell guarda uma vida inteira."
 topics: [comparison]
 last_update:
   date: 2026-12-20

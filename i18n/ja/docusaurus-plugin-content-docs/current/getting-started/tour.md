@@ -1,9 +1,10 @@
 ---
-title: 短いツアー
-description: LifeWellのダッシュボード、メニュー、上部バー、表示を変える設定を紹介します。探し始める前に、どこに何があるか分かります。
+title: "アプリの短いツアー"
+description: "ダッシュボード、領域ごとにまとまったメニュー、上部バー、そして LifeWell の見た目を変える唯一の設定。探し始める前に、どこに何があるかを紹介します。"
 keywords: [lifewell tour, lifewell dashboard, lifewell navigation, 操作ガイド]
 topics: [getting-started]
 sidebar_position: 4
+sidebar_label: "短いツアー"
 ---
 
 # 短いツアー

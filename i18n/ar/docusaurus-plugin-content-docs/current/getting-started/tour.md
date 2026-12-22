@@ -1,9 +1,10 @@
 ---
-title: "جولة قصيرة"
-description: "لوحة التحكم والقائمة والشريط العلوي وعنصر التحكم في مظهر LifeWell — أين تجد الأشياء قبل البحث عنها."
+title: "جولة قصيرة في تطبيق LifeWell"
+description: "لوحة البداية، والقائمة مقسّمة حسب الأقسام، والشريط العلوي، والإعداد الوحيد الذي يغيّر مظهر LifeWell: أين توجد الأشياء قبل أن تبحث عنها."
 keywords: [جولة lifewell, لوحة تحكم lifewell, التنقل في lifewell]
 topics: [getting-started]
 sidebar_position: 4
+sidebar_label: "جولة قصيرة"
 ---
 
 # جولة قصيرة \{#a-short-tour}

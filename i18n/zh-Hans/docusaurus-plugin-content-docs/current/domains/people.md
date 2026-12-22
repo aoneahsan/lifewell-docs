@@ -1,9 +1,10 @@
 ---
-title: 人物
-description: LifeWell 从您和重要的人开始，保存您对他们的了解。包括家人与工作关系树、联系人、地点、消息、社区、专业人员和献血者。
+title: "人物：家人、朋友与工作"
+description: "LifeWell 的起点：您自己、重要的人，以及您对他们的了解。家庭和工作关系图、关联、地点、消息、社区和名录。"
 keywords: [lifewell 家谱, 工作关系树, 联系人, 通讯录选择, 身份卡照片, 社区, 聊天, 专业人员名录, 献血者]
 topics: [domains, people]
 sidebar_position: 2
+sidebar_label: "人物"
 ---
 
 # 人物

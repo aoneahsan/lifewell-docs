@@ -1,9 +1,10 @@
 ---
-title: یاد دہانیاں
+title: "یاد دہانیاں: سوئچ اور خاموش اوقات"
 description: LifeWell آپ کو کیا، کب اور کس آلے پر بھیج سکتا ہے؛ تین مرکزی سوئچ، خاموش اوقات، اور Android سے عین وقت کے الارم کی اجازت نہ مانگنے کی وجہ۔
 keywords: [lifewell reminders, medication reminder, appointment reminder, quiet hours, android notifications]
 topics: [features, everyday]
 sidebar_position: 2
+sidebar_label: "یاد دہانیاں"
 ---
 
 # یاد دہانیاں

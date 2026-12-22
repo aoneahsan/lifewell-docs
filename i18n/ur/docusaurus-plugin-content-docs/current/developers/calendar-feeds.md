@@ -1,5 +1,5 @@
 ---
-title: کیلنڈر فیڈز
+title: "Google، Apple اور Outlook کے لیے کیلنڈر فیڈز"
 description: صرف پڑھنے والی فیڈ کے پتے سے اپنا LifeWell کیلنڈر Google Calendar، Apple Calendar یا Outlook میں دکھائیں، اور جب چاہیں رسائی ختم کریں۔
 keywords: [lifewell calendar feed, subscribe to lifewell calendar, ics feed, google calendar subscription]
 topics: [developers, calendar]
@@ -7,6 +7,7 @@ sidebar_position: 6
 last_update:
   date: 2026-11-19
   author: The LifeWell team
+sidebar_label: "کیلنڈر فیڈز"
 ---
 
 # کیلنڈر فیڈز

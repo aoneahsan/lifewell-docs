@@ -1,7 +1,7 @@
 {
   "card": "Es la que usas cuando una sola app de Android debe quedarse sin internet y nada más.",
   "title": "NetCage para una aplicación que debe permanecer sin conexión",
-  "intro": "NetCage te deja bloquear el acceso de una aplicación Android elegida a Wi-Fi, datos móviles o ambos, mientras el resto del teléfono sigue conectado.",
+  "intro": "NetCage te deja negar a una app de Android el Wi-Fi, los datos móviles o ambos mientras el resto del teléfono sigue conectado, con reglas por días y horas.",
   "sections": [
     {
       "heading": "¿Qué puede bloquear NetCage?",

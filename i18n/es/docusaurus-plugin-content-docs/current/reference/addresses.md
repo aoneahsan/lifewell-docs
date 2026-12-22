@@ -1,6 +1,6 @@
 ---
 title: Direcciones que se conservan
-description: Las 99 direcciones públicas originales de LifeWell siguen funcionando; 19 redirecciones permanentes conservan las direcciones trasladadas.
+description: "Las noventa y nueve direcciones públicas originales de LifeWell siguen funcionando tras la reconstrucción, y diecinueve redirecciones permanentes mantienen vivas las URL movidas."
 keywords: [direcciones de lifewell, enlaces permanentes, redirecciones, mapa del sitio, urls conservadas]
 topics: [reference, seo]
 sidebar_position: 2

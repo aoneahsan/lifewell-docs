@@ -1,9 +1,10 @@
 ---
-title: Langues et unités
-description: LifeWell propose dix langues dans l’application, la documentation et l’extension de navigateur. Le choix des unités reste indépendant de la langue.
+title: "Dix langues, et des unités indépendantes"
+description: "LifeWell propose dix langues dans l’application, la documentation et l’extension, avec une mise en page de droite à gauche pour l’arabe et l’ourdou. Les unités restent indépendantes de la langue."
 keywords: [langues LifeWell, traduction, i18n, unités métriques impériales, français]
 topics: [concepts, i18n, accessibility]
 sidebar_position: 6
+sidebar_label: "Langues et unités"
 ---
 
 # Langues et unités

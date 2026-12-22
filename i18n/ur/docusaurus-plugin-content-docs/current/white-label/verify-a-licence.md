@@ -1,12 +1,13 @@
 ---
-title: لائسنس کی تصدیق
-description: لائسنس کلید یا ویب سائٹ سے یہ کیسے جانچیں کہ LifeWell کی کاپی لائسنس یافتہ ہے، اور ہر جواب کا کیا مطلب ہے۔
+title: "LifeWell وائٹ لیبل لائسنس کی تصدیق"
+description: "جانچیں کہ LifeWell کی کوئی نقل لائسنس یافتہ ہے، اس کی لائسنس کلید یا اس کی ویب سائٹ کی فائل سے۔ جواب ہماری لائسنس سروس سے آتا ہے، نقل سے کبھی نہیں۔"
 keywords: [verify lifewell licence, check white-label licence, licence file]
 topics: [white-label]
 sidebar_position: 5
 last_update:
   date: 2026-11-13
   author: The LifeWell team
+sidebar_label: "لائسنس کی تصدیق"
 ---
 
 # لائسنس کی تصدیق

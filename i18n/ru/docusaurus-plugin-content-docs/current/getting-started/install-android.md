@@ -1,9 +1,10 @@
 ---
-title: Установка на Android
+title: "Установка LifeWell на Android"
 description: LifeWell для Android — нативная оболочка Capacitor вокруг того же приложения. Установите его из Google Play, войдите через Google и работайте с теми же записями, что в вебе.
 keywords: [LifeWell для Android, Google Play, приложение Capacitor, установить LifeWell]
 topics: [getting-started, android]
 sidebar_position: 2
+sidebar_label: "Установка на Android"
 ---
 
 # Установка на Android

@@ -1,7 +1,7 @@
 ---
 sidebar_position: 11
 title: Journey से LifeWell पर आना
-description: "Journey से LifeWell पर कैसे आएँ, दोनों में क्या अंतर है और उनकी कीमत क्या है। जाँच की तारीख: 2026-12-20।"
+description: "Journey से LifeWell पर कैसे आएँ, दोनों में क्या अंतर है और उनकी कीमत क्या है। जाँच की तारीख: 2026-12-20। Journey एन्क्रिप्टेड डायरी है; LifeWell लोगों और योजनाओं को भी रखता है।"
 topics: [comparison]
 last_update:
   date: 2026-12-20

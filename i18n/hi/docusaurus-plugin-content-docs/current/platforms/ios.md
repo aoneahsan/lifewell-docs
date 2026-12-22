@@ -1,9 +1,10 @@
 ---
-title: iOS
-description: iOS को 2026-07-16 को LifeWell से हटा दिया गया। Apple Developer खाता मिलने पर ही इसे फिर जोड़ा जाएगा।
+title: "iOS पर LifeWell: फ़िलहाल हटाया गया"
+description: "iOS को 2026-07-16 को LifeWell से हटाया गया: कोई iPhone ऐप नहीं, कोई TestFlight बिल्ड नहीं, कोई वेटलिस्ट नहीं। Apple Developer खाता होने पर यह लौटेगा।"
 keywords: [lifewell ios, iphone ऐप, ipad, apple, ios सहायता]
 topics: [platforms, ios]
 sidebar_position: 3
+sidebar_label: "iOS"
 ---
 
 # iOS

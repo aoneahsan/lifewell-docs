@@ -1,12 +1,13 @@
 ---
-title: "خطافات الويب"
-description: "تخبر خطافات ويب LifeWell خادمك فور تغير شيء في سجلك؛ تُوقع وفق Standard Webhooks، وتُعاد محاولتها لأكثر من يوم، مع أمثلة تحقق لـNode وPython وPHP."
+title: "خطافات الويب: أحداث موقّعة لخادمك"
+description: "تخبر خطافات الويب في LifeWell خادمك حين يتغير شيء في سجلك، موقّعة وفق Standard Webhooks ويُعاد إرسالها لما يزيد قليلاً على يوم، مع شيفرة نموذجية."
 keywords: [خطافات ويب lifewell, standard webhooks, التحقق من توقيع خطاف الويب, إعادة محاولة الإرسال]
 topics: [developers, webhooks]
 sidebar_position: 5
 last_update:
   date: 2026-11-19
   author: فريق LifeWell
+sidebar_label: "خطافات الويب"
 ---
 
 # خطافات الويب \{#webhooks}

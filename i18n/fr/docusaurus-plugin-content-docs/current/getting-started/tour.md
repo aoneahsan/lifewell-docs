@@ -1,9 +1,10 @@
 ---
-title: Une courte visite
-description: Repérez le tableau de bord, le menu, la barre supérieure et la commande qui modifie l’apparence de LifeWell.
+title: "Une courte visite de l’application"
+description: "Le tableau de bord, le menu groupé par domaine, la barre du haut et le seul réglage qui change l’apparence de LifeWell : où se trouvent les choses avant de les chercher."
 keywords: [visite LifeWell, tableau de bord LifeWell, navigation LifeWell]
 topics: [getting-started]
 sidebar_position: 4
+sidebar_label: "Une courte visite"
 ---
 
 # Une courte visite

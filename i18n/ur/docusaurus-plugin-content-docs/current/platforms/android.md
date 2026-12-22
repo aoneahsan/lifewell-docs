@@ -1,9 +1,10 @@
 ---
-title: اینڈرائیڈ
-description: اینڈرائیڈ پر LifeWell — کم از کم اینڈرائیڈ 9، اجازتیں، مقامی یاد دہانیاں، دستخط شدہ اپ ڈیٹس اور وہ خصوصیات جو اسٹور ریلیز کی منتظر ہیں۔
+title: "Android پر LifeWell: کیا توقع رکھیں"
+description: "Android پر LifeWell: ویب جیسی ہی ایپ اور وہی ریکارڈ، Google Play سے۔ کم از کم Android 9، مانگی جانے والی اجازتیں، مقامی یاد دہانیاں اور دستخط شدہ اپ ڈیٹس۔"
 keywords: [lifewell android, android permissions, contacts permission, minsdk 28, capacitor android, play store]
 topics: [platforms, android]
 sidebar_position: 2
+sidebar_label: "اینڈرائیڈ"
 ---
 
 # اینڈرائیڈ

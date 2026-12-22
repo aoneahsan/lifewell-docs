@@ -7,7 +7,7 @@ authors:
     url: https://lifewell.aoneahsan.com
     image_url: /img/logo.svg
 topics: [announcement, lifewell, docs, release]
-description: LifeWell 3.0.0 se reconstruyó sobre una nueva base de datos y la documentación anterior describía un producto que ya no existía. Reescribimos cada página a partir del código.
+description: "LifeWell 3.0.0 es una reconstrucción sobre un backend nuevo, y la documentación anterior describía un producto que ya no existe, así que cada página se reescribió a partir del código."
 ---
 
 La versión anterior de este sitio hablaba de una aplicación para iOS que ya se había retirado, de una

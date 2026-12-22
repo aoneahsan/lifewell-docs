@@ -1,6 +1,6 @@
 ---
 title: وائٹ لیبل سے متعلق سوالات
-description: "LifeWell کا لائسنس لینے سے پہلے اداروں کے سوالات: ماخذی کوڈ، خصوصی حق، iOS، اپ ڈیٹس اور آغاز کے لیے درکار چیزیں۔"
+description: "LifeWell کا لائسنس لینے سے پہلے ادارے جو پوچھتے ہیں ان کے جواب: کیا سورس کوڈ ساتھ آتا ہے، خصوصی حق، iOS، اپ ڈیٹس، اور شروع کرنے کے لیے ہمیں کیا چاہیے۔"
 keywords: [lifewell white-label faq, white-label licence questions]
 topics: [white-label, faq]
 sidebar_position: 6

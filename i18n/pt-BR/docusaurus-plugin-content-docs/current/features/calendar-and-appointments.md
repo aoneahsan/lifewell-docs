@@ -1,6 +1,6 @@
 ---
 title: Agenda e compromissos
-description: Uma agenda para a semana comum e a semana de consultas, com uma lista em cada compromisso para as perguntas que você queria fazer.
+description: "Guarde eventos com data e consultas em um só calendário, com uma lista em cada consulta para as perguntas que você queria fazer e os resultados a buscar."
 keywords: [agenda lifewell, registro de compromissos, lista para consulta, consultas de saúde]
 topics: [features, everyday]
 sidebar_position: 1

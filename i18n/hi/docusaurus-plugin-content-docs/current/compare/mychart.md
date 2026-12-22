@@ -1,7 +1,7 @@
 ---
 sidebar_position: 29
 title: MyChart से LifeWell पर आना
-description: "MyChart से LifeWell पर कैसे आएँ, दोनों में क्या अंतर है और उनकी कीमत क्या है। जाँच की तारीख: 2026-12-22।"
+description: "MyChart से LifeWell पर कैसे आएँ, दोनों में क्या अंतर है और उनकी कीमत क्या है। जाँच की तारीख: 2026-12-22। MyChart Epic वाले एक क्लिनिक का रिकॉर्ड दिखाता है; LifeWell आपका अपना रखता है।"
 topics: [comparison]
 last_update:
   date: 2026-12-22

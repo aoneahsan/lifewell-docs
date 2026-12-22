@@ -1,5 +1,5 @@
 ---
-title: Календарные подписки
+title: "Календарные подписки для Google, Apple и Outlook"
 description: Добавьте календарь LifeWell в Google Calendar, Apple Calendar или Outlook через адрес подписки только для чтения и отзовите доступ в любой момент.
 keywords: [календарная подписка LifeWell, подписаться на календарь LifeWell, подписка ICS, подписка Google Calendar]
 topics: [developers, calendar]
@@ -7,6 +7,7 @@ sidebar_position: 6
 last_update:
   date: 2026-11-19
   author: Команда LifeWell
+sidebar_label: "Календарные подписки"
 ---
 
 # Календарные подписки

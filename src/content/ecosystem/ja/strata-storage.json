@@ -1,7 +1,7 @@
 {
   "card": "ローカルデータをどのプラットフォームでもひとつのインターフェースの裏に置きたい Web や Capacitor の開発者が入れるのが、これです。",
   "title": "アプリを支えるStrata Storage",
-  "intro": "Strata Storageは、ブラウザーからネイティブ環境まで、複数の保存層を1つのAPIで扱えるようにします。",
+  "intro": "Strata Storage は開発者に、localStorage や IndexedDB から iOS と Android のネイティブストレージまで、複数の保存層をまたぐ一つの API を依存なしで提供します。",
   "sections": [
     {
       "heading": "APIは何を扱いますか？",

@@ -1,12 +1,13 @@
 ---
-title: Webhooks
-description: Webhooks do LifeWell avisam seu servidor quando seus registros mudam. São assinados conforme Standard Webhooks, repetidos por pouco mais de um dia e incluem exemplos para Node, Python e PHP.
+title: "Webhooks: eventos assinados para o seu servidor"
+description: "Os webhooks do LifeWell avisam seu servidor quando algo muda no seu registro, assinados com Standard Webhooks e reenviados por pouco mais de um dia, com código de exemplo."
 keywords: [webhooks LifeWell, standard webhooks, verificar assinatura webhook, novas tentativas webhook]
 topics: [developers, webhooks]
 sidebar_position: 5
 last_update:
   date: 2026-11-19
   author: Equipe LifeWell
+sidebar_label: "Webhooks"
 ---
 
 # Webhooks

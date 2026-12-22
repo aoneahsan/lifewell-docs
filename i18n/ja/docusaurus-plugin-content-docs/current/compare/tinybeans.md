@@ -1,7 +1,7 @@
 ---
 sidebar_position: 12
 title: TinybeansからLifeWellへ移る
-description: "TinybeansからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。"
+description: "TinybeansからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。Tinybeans は子どもの写真日記で、LifeWell は家族全員を残します。"
 topics: [comparison]
 last_update:
   date: 2026-12-20

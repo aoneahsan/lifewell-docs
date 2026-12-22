@@ -1,12 +1,13 @@
 ---
-title: ライセンスを確認する
-description: ライセンスキーまたはウェブサイトからLifeWellのコピーが認可されているか調べ、各結果が何を意味するか説明します。
+title: "LifeWell ホワイトラベルのライセンスを確認する"
+description: "LifeWell のコピーがライセンスを受けているかを、ライセンスキーかそのサイトのファイルで確認できます。答えはコピー自身ではなく、私たちのライセンスサービスが返します。"
 keywords: [verify lifewell licence, check white-label licence, licence file, ライセンス確認]
 topics: [white-label]
 sidebar_position: 5
 last_update:
   date: 2026-11-13
   author: LifeWellチーム
+sidebar_label: "ライセンスを確認する"
 ---
 
 # ライセンスを確認する

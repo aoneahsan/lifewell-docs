@@ -1,9 +1,10 @@
 ---
-title: Hors ligne et synchronisation
-description: LifeWell met l’application en pause quand la connexion est perdue, avec la possibilité facultative de conserver certaines notes rapides sur cet appareil jusqu’à son retour.
+title: "Hors ligne et synchronisation : quand la connexion tombe"
+description: "LifeWell met l’application en pause quand la connexion se perd et reprend sans rechargement à son retour, avec une option pour garder les saisies rapides sur cet appareil."
 keywords: [LifeWell hors ligne, synchronisation, absence de connexion, saisie hors ligne]
 topics: [concepts, offline]
 sidebar_position: 4
+sidebar_label: "Hors ligne et synchronisation"
 ---
 
 # Hors ligne et synchronisation

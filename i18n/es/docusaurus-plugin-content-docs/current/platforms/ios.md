@@ -1,9 +1,10 @@
 ---
-title: iOS
-description: iOS se retiró de LifeWell el 16 de julio de 2026. Volverá cuando exista una cuenta de Apple Developer, y no antes.
+title: "LifeWell en iOS: retirado por ahora"
+description: "iOS se retiró de LifeWell el 2026-07-16: no hay app para iPhone, ni versión TestFlight, ni lista de espera. Volverá cuando exista una cuenta de Apple Developer."
 keywords: [lifewell ios, aplicación iphone, ipad, apple, compatibilidad ios]
 topics: [platforms, ios]
 sidebar_position: 3
+sidebar_label: "iOS"
 ---
 
 # iOS \{#ios}

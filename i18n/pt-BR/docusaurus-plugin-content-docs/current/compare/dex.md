@@ -1,7 +1,7 @@
 ---
 sidebar_position: 15
 title: Migrar do Dex para o LifeWell
-description: "Como migrar do Dex para o LifeWell, as diferenças e os preços de cada um. Conferido em 20/12/2026."
+description: "Como migrar do Dex para o LifeWell, as diferenças e os preços de cada um. Conferido em 20/12/2026. O Dex sincroniza LinkedIn e e-mail; o LifeWell guarda quem você conhece bem."
 topics: [comparison]
 last_update:
   date: 2026-12-20

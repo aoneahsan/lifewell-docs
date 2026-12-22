@@ -1,7 +1,7 @@
 {
   "card": "Linux 磁盘被缓存塞满、又想在删除前先看清单时,运行的就是它。",
   "title": "linux-cleanup：先列出路径",
-  "intro": "linux-cleanup 先列出可能处理的路径。试运行会给您时间先查看清单。",
+  "intro": "linux-cleanup 释放 Linux 的磁盘空间和缓存，但会先列出它可能动到的路径。试运行让您在删除任何东西之前先读清单。",
   "sections": [
     {
       "heading": "linux-cleanup 用来做什么？",

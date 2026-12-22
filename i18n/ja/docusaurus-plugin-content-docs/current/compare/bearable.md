@@ -1,7 +1,7 @@
 ---
 sidebar_position: 27
 title: BearableからLifeWellへ移る
-description: "BearableからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。"
+description: "BearableからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。Bearable は症状を何か月も記録し、LifeWell は人を先に置きます。"
 topics: [comparison]
 last_update:
   date: 2026-12-20

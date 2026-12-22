@@ -1,7 +1,7 @@
 {
   "card": "É o que o dono de uma loja WooCommerce instala para ligar os módulos da loja a partir de um único plugin.",
   "title": "Empora para lojas WooCommerce",
-  "intro": "O Empora reúne ferramentas de loja em um plugin para WordPress. Quem vende escolhe quais módulos ativar, sem levar todas as opções para a loja.",
+  "intro": "O Empora reúne ferramentas de loja em um único plugin WooCommerce para WordPress. O lojista ativa os módulos de que precisa em vez de carregar todas as opções.",
   "sections": [
     {
       "heading": "O que o Empora reúne?",

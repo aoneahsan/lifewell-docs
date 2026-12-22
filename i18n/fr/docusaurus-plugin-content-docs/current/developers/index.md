@@ -1,6 +1,6 @@
 ---
 title: Relier LifeWell à d’autres applications
-description: 'Quatre chemins vers votre dossier depuis l’extérieur : calendrier par flux, script par jeton, assistant IA par MCP et autre application par webhook.'
+description: "Quatre façons pour un élément extérieur d’atteindre votre dossier LifeWell : flux de calendrier, jetons d’accès, assistant IA via MCP et webhooks, chacune ouverte par vous."
 keywords: [connecter LifeWell, API LifeWell, MCP LifeWell, webhooks LifeWell, flux de calendrier]
 topics: [developers, api]
 sidebar_position: 1

@@ -1,5 +1,5 @@
 ---
-title: Inicio de sesión en dos pasos
+title: "Inicio de sesión en dos pasos con una app autenticadora"
 description: Protege tu cuenta de LifeWell con una aplicación de autenticación, guarda tus códigos de recuperación y decide si recordar un navegador durante 7 días.
 keywords: [inicio de sesión en dos pasos de lifewell, autenticación de dos factores, aplicación de autenticación, códigos de recuperación]
 topics: [developers, security]
@@ -7,6 +7,7 @@ sidebar_position: 7
 last_update:
   date: 2026-11-19
   author: El equipo de LifeWell
+sidebar_label: "Inicio de sesión en dos pasos"
 ---
 
 # Inicio de sesión en dos pasos \{#two-step-sign-in}

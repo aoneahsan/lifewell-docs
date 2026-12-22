@@ -1,6 +1,6 @@
 ---
 title: ツールと計算機
-description: LifeWellの記録機能と、ZToolsの単発の計算ツールへのリンク。旧計算ツールのURLは対応するZToolsのページへ転送されます。
+description: "LifeWell は健康と家族の記録を保ち、単発の計算ツールは別に保守されているサイト ZTools に案内します。以前の計算ツールのアドレスはそちらへ転送されます。"
 keywords: [lifewell tools, health calculators, bmi calculator, interval timer, child growth, 計算ツール]
 topics: [features, tools]
 sidebar_position: 11

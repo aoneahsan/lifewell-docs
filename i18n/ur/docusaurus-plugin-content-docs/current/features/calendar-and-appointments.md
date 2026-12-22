@@ -1,6 +1,6 @@
 ---
 title: کیلنڈر اور ملاقاتیں
-description: روزمرہ اور طبی دونوں کاموں کے لیے ایک کیلنڈر؛ ہر ملاقات کے ساتھ ان سوالوں کی فہرست جو آپ پوچھنا چاہتے تھے۔
+description: "تاریخ والے واقعات اور ملاقاتیں ایک کیلنڈر میں رکھیں، ہر ملاقات پر ان سوالوں کی فہرست جو آپ پوچھنا چاہتے تھے اور ان نتائج کی جو لینے ہیں۔"
 keywords: [lifewell calendar, appointment tracker, appointment checklist, health appointments]
 topics: [features, everyday]
 sidebar_position: 1

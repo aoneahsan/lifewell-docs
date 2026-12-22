@@ -1,7 +1,7 @@
 ---
 sidebar_position: 21
 title: 从 TickTick 转到 LifeWell
-description: "了解如何从 TickTick 转到 LifeWell、两者的区别和费用。核查日期：2026-12-20。"
+description: "了解如何从 TickTick 转到 LifeWell、两者的区别和费用。核查日期：2026-12-20。TickTick 整合任务、习惯和日历；LifeWell 没有待办清单。"
 topics: [comparison]
 last_update:
   date: 2026-12-20

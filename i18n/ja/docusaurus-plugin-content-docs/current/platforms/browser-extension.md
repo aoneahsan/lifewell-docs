@@ -1,9 +1,10 @@
 ---
-title: ブラウザー拡張機能
-description: LifeWellのChromeとFirefox向け補助機能は完成していますが、どちらのストアでも未公開です。ブラウザー内に残る情報とアカウント接続方法を説明します。
+title: "LifeWell のブラウザー拡張機能"
+description: "Chrome と Firefox 向けの LifeWell の拡張機能はできあがっていますが、まだどのストアにも公開していません。ブラウザーに保存するものとアカウントへの接続方法。"
 keywords: [lifewell extension, browser extension, chrome extension, quick tracking, ブラウザー拡張機能]
 topics: [platforms, extension]
 sidebar_position: 4
+sidebar_label: "ブラウザー拡張機能"
 ---
 
 # ブラウザー拡張機能

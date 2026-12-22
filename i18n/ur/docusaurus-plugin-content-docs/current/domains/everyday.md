@@ -1,9 +1,10 @@
 ---
-title: روزمرہ زندگی
-description: کیلنڈر، ملاقاتیں، نوٹس، محفوظ جگہیں، یاد دہانیاں اور خریداری کی فہرست — عام ہفتہ جو باقی زندگی کو ساتھ رکھتا ہے۔
+title: "روزمرہ: کیلنڈر، نوٹس اور فہرستیں"
+description: "کیلنڈر، ملاقاتیں، نوٹس، محفوظ جگہیں، یاد دہانیاں اور خریداری کی فہرست: عام ہفتہ جو باقی سب کو تھامے رکھتا ہے، اور وہ حصہ جو لوگ سب سے زیادہ کھولتے ہیں۔"
 keywords: [lifewell calendar, appointments, notes app, reminders, shopping list]
 topics: [domains, everyday]
 sidebar_position: 4
+sidebar_label: "روزمرہ زندگی"
 ---
 
 # روزمرہ زندگی

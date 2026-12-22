@@ -1,6 +1,6 @@
 ---
 title: Herramientas y calculadoras
-description: Registros de LifeWell y enlaces a calculadoras puntuales de ZTools. Las antiguas direcciones de calculadoras redirigen a sus páginas exactas en ZTools.
+description: "LifeWell guarda tus registros de salud y familia y enlaza calculadoras puntuales en ZTools, un sitio aparte y mantenido. Las antiguas direcciones de calculadoras redirigen allí."
 keywords: [herramientas lifewell, calculadoras de salud, calculadora imc, temporizador por intervalos]
 topics: [features, tools]
 sidebar_position: 11

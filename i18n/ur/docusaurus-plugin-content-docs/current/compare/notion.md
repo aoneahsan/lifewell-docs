@@ -1,7 +1,7 @@
 ---
 sidebar_position: 18
 title: Notion سے LifeWell کی طرف
-description: "Notion سے LifeWell پر آنے کا طریقہ، فرق اور قیمتیں۔ 2026-12-20 کو جانچ کی گئی۔"
+description: "Notion سے LifeWell پر آنے کا طریقہ، فرق اور قیمتیں۔ 2026-12-20 کو جانچ کی گئی۔ Notion ایک جگہ ہے جو آپ خود بناتے ہیں؛ LifeWell پہلے سے ترتیب میں آتا ہے۔"
 topics: [comparison]
 last_update:
   date: 2026-12-20

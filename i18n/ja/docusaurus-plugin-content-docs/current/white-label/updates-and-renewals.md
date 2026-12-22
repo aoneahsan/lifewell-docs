@@ -1,6 +1,6 @@
 ---
 title: 更新と期間延長
-description: LifeWellのライセンスと買い取りに含まれる6か月の更新、更新に含まれる作業、キーを使った期間延長を説明します。
+description: "LifeWell のライセンスと買い取りには、購入日から六か月間の更新が含まれます。何が更新にあたるか、ライセンスキーでの更新方法。"
 keywords: [lifewell licence renewal, white-label updates, renew licence key, ライセンス更新]
 topics: [white-label]
 sidebar_position: 4

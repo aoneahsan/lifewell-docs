@@ -1,12 +1,13 @@
 ---
-title: 核验许可证
-description: 使用许可证密钥或网站地址核查 LifeWell 授权版本，并了解每种核验结果的含义。
+title: "核验 LifeWell 白标授权"
+description: "用授权密钥或其网站上发布的文件，核验一份 LifeWell 是否获得授权。结果来自我们的授权服务，从不来自那份副本本身。"
 keywords: [核验 lifewell 许可证, 检查白标许可证, 许可证文件]
 topics: [white-label]
 sidebar_position: 5
 last_update:
   date: 2026-11-13
   author: LifeWell 团队
+sidebar_label: "核验许可证"
 ---
 
 # 核验许可证

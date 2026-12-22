@@ -1,7 +1,7 @@
 ---
 sidebar_position: 20
 title: TodoistからLifeWellへ移る
-description: "TodoistからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。"
+description: "TodoistからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。Todoist は今日の ToDo リストで、LifeWell には ToDo リストがありません。"
 topics: [comparison]
 last_update:
   date: 2026-12-20

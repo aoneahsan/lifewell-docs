@@ -1,6 +1,6 @@
 ---
 title: Сторонние сервисы
-description: "Все внешние сервисы LifeWell: для чего они нужны, что получают и что происходит, если ключ сервиса не задан."
+description: "Каждый внешний сервис, с которым общается LifeWell, от Supabase до входа через Google: зачем он нужен, что получает и почему сервис без ключа пропускается, а не ломается."
 keywords: [интеграции LifeWell, сторонние сервисы, Google Drive, Sentry, Amplitude, Clarity, OneSignal, Turnstile]
 topics: [reference, privacy]
 sidebar_position: 3

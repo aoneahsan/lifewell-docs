@@ -189,7 +189,7 @@ const config: Config = {
           showLastUpdateAuthor: false,
         },
         blog: {
-          blogDescription: 'Updates and release notes from the LifeWell team: what changed in the app, and why.',
+          blogDescription: 'Updates and release notes from the LifeWell team: what changed in the app and these docs, why it changed, and what it means for the record you keep.',
           showReadingTime: true,
           // A post's last update comes from git: its sitemap lastmod. No name is shown.
           showLastUpdateTime: true,
@@ -334,6 +334,7 @@ const config: Config = {
           items: [
             {label: 'Sitemap', to: '/sitemap'},
             {label: 'Feed', to: '/feed'},
+            {label: 'Blog archive', to: '/blog/archive'},
           ],
         },
       ],

@@ -1,9 +1,10 @@
 ---
-title: زندگی کے مراحل
+title: "زندگی کے مراحل: ماہواری، حمل اور ابتدائی سال"
 description: ماہواری، حمل کی کوشش، بیضہ ریزی، PCOS، سن یاس، حمل اور بچے کے ابتدائی سال؛ چھ اسکرینیں جن کی فہرست آپ کی پروفائل کا ایک جواب طے کرتا ہے۔
 keywords: [lifewell cycle tracking, period tracker, fertility, menopause, baby tracker, growth chart]
 topics: [domains, stages]
 sidebar_position: 8
+sidebar_label: "زندگی کے مراحل"
 ---
 
 # زندگی کے مراحل

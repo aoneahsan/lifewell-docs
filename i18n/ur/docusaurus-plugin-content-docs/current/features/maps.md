@@ -1,9 +1,10 @@
 ---
-title: نقشے اور جگہیں
-description: یادوں، نوٹس، افراد اور واقعات کا محفوظ جگہوں کے ناموں سے تعلق دیکھیں۔ مقام کی تاریخ ایک الگ اختیاری سہولت ہے۔
+title: "نقشے اور جگہیں: کنکشنز کا منظر"
+description: "کنکشنز کا منظر یادوں، نوٹس، لوگوں، واقعات اور آپ کی محفوظ جگہوں کے ناموں کو جوڑتا ہے، جو اصل ریکارڈ سے پڑھے جاتے ہیں۔ مقام کی تاریخ ایک الگ اختیار ہے۔"
 keywords: [lifewell maps, memory map, saved places, location history, place tracking]
 topics: [features, people, memories]
 sidebar_position: 10
+sidebar_label: "نقشے اور جگہیں"
 ---
 
 # نقشے اور جگہیں

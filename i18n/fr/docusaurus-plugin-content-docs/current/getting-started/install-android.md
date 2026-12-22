@@ -1,9 +1,10 @@
 ---
-title: Installer LifeWell sur Android
+title: "Installer LifeWell sur Android"
 description: LifeWell sur Android reprend la même application que sur le Web. Installez-la depuis Google Play et connectez-vous avec Google pour retrouver le même dossier.
 keywords: [LifeWell Android, Google Play, application Capacitor, installer LifeWell sur Android]
 topics: [getting-started, android]
 sidebar_position: 2
+sidebar_label: "Installer LifeWell sur Android"
 ---
 
 # Installer LifeWell sur Android

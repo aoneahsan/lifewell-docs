@@ -1,7 +1,7 @@
 ---
 sidebar_position: 5
 title: FindmypastからLifeWellへ移る
-description: "FindmypastからLifeWellへ移る方法、両者の違いと費用。2026-12-22確認。"
+description: "FindmypastからLifeWellへ移る方法、両者の違いと費用。2026-12-22確認。Findmypast は英国とアイルランドの記録を探し、LifeWell は調査をしません。"
 topics: [comparison]
 last_update:
   date: 2026-12-22

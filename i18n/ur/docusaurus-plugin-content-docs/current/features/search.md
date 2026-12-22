@@ -1,9 +1,10 @@
 ---
-title: تلاش
+title: "اپنے پورے ریکارڈ میں تلاش"
 description: اپنے پورے ریکارڈ میں ایک جگہ سے تلاش۔ سرور کا حصہ تیار ہے مگر صفحہ ابھی مکمل نہیں؛ ایپ خالی نتائج دکھانے کے بجائے یہ بات صاف بتاتی ہے۔
 keywords: [lifewell search, search your record]
 topics: [features]
 sidebar_position: 3
+sidebar_label: "تلاش"
 ---
 
 # تلاش

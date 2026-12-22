@@ -1,9 +1,10 @@
 ---
-title: 日常
-description: 日历、预约、笔记、收藏地点、提醒和购物清单——把生活中其他事情连在一起的普通一周。
+title: "日常：日历、笔记与清单"
+description: "日历、预约、笔记、保存的地点、提醒和购物清单：撑起其他一切的普通一周，也是大家打开最多的板块。"
 keywords: [lifewell 日历, 预约, 笔记应用, 提醒, 购物清单]
 topics: [domains, everyday]
 sidebar_position: 4
+sidebar_label: "日常"
 ---
 
 # 日常

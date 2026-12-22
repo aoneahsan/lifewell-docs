@@ -1,7 +1,7 @@
 ---
 sidebar_position: 32
 title: Pasar de Elfie a LifeWell
-description: "Cómo pasar de Elfie a LifeWell, sus diferencias y precios. Comprobado el 20 de diciembre de 2026."
+description: "Cómo pasar de Elfie a LifeWell, sus diferencias y precios. Comprobado el 20 de diciembre de 2026. Elfie paga monedas por hábitos sanos; LifeWell lleva un registro sencillo."
 topics: [comparison]
 last_update:
   date: 2026-12-20

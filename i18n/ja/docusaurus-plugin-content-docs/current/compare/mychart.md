@@ -1,7 +1,7 @@
 ---
 sidebar_position: 29
 title: MyChartからLifeWellへ移る
-description: "MyChartからLifeWellへ移る方法、両者の違いと費用。2026-12-22確認。"
+description: "MyChartからLifeWellへ移る方法、両者の違いと費用。2026-12-22確認。MyChart は Epic を使う一つの病院の記録を見せ、LifeWell は自分の記録を残します。"
 topics: [comparison]
 last_update:
   date: 2026-12-22

@@ -1,12 +1,13 @@
 ---
-title: Vérifier une licence
-description: Vérifiez qu’une copie LifeWell possède une licence avec sa clé ou son site Web, et comprenez chaque réponse.
+title: "Vérifier une licence LifeWell en marque blanche"
+description: "Vérifiez qu’une copie de LifeWell est sous licence avec sa clé ou avec le fichier publié sur son site. La réponse vient de notre service de licences, jamais de la copie elle-même."
 keywords: [vérifier licence LifeWell, vérifier licence marque blanche, fichier de licence]
 topics: [white-label]
 sidebar_position: 5
 last_update:
   date: 2026-11-13
   author: L’équipe LifeWell
+sidebar_label: "Vérifier une licence"
 ---
 
 # Vérifier une licence

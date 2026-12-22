@@ -1,7 +1,7 @@
 ---
 sidebar_position: 4
 title: Migrar do MyHeritage para o LifeWell
-description: "Como migrar do MyHeritage para o LifeWell, as diferenças e os preços de cada um. Conferido em 20/12/2026."
+description: "Como migrar do MyHeritage para o LifeWell, as diferenças e os preços de cada um. Conferido em 20/12/2026. O MyHeritage volta gerações; o LifeWell guarda quem está vivo."
 topics: [comparison]
 last_update:
   date: 2026-12-20

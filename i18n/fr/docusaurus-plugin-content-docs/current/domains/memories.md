@@ -1,9 +1,10 @@
 ---
-title: Souvenirs
-description: Photos, albums, carnet de souvenirs et légendes qui leur donnent du sens — avec les fichiers dans votre propre Google Drive.
+title: "Souvenirs : photos, albums et légendes"
+description: "Photos, albums, un album de souvenirs et les légendes, dates et personnes qui les rendent lisibles plus tard, les fichiers restant dans votre propre Google Drive."
 keywords: [souvenirs LifeWell, album photo, carnet de souvenirs, photos Google Drive]
 topics: [domains, memories]
 sidebar_position: 3
+sidebar_label: "Souvenirs"
 ---
 
 # Souvenirs

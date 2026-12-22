@@ -1,7 +1,7 @@
 {
   "card": "Es el que pones cuando tus amigos quieren un juego de propiedades que se pueda parar a mitad de ronda y retomar después.",
   "title": "Rent Party cuando hay que pausar la partida",
-  "intro": "Rent Party conserva una partida de propiedades lista para retomarse. Un teléfono compartido, jugadores controlados por la computadora o una sala en línea son distintas maneras de entrar al mismo tablero.",
+  "intro": "Rent Party deja una partida de propiedades lista para seguir. Un teléfono, jugadores CPU o una sala en línea llevan al mismo tablero, y las escrituras se quedan donde estaban.",
   "sections": [
     {
       "heading": "¿Qué clase de juego es Rent Party?",

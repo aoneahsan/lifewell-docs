@@ -1,9 +1,10 @@
 ---
-title: El panel de administración
+title: "El panel de administración: roles, límites y registro"
 description: Diez pantallas, tres roles, un registro de auditoría que nadie puede editar directamente y controles para cambiar planes e invitaciones sin publicar una versión.
 keywords: [administración de lifewell, panel de administración, administración de la plataforma, registro de auditoría, moderación, gestión de usuarios]
 topics: [admin]
 sidebar_position: 9
+sidebar_label: "El panel de administración"
 ---
 
 # El panel de administración \{#the-admin-panel}

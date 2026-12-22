@@ -1,7 +1,7 @@
 ---
 sidebar_position: 2
 title: FamilySearch से LifeWell पर आना
-description: "FamilySearch से LifeWell पर कैसे आएँ, दोनों में क्या अंतर है और उनकी कीमत क्या है। जाँच की तारीख: 2026-12-20।"
+description: "FamilySearch से LifeWell पर कैसे आएँ, दोनों में क्या अंतर है और उनकी कीमत क्या है। जाँच की तारीख: 2026-12-20। FamilySearch एक साझा विश्व ट्री है; LifeWell आपके अपने लोगों को रखता है।"
 topics: [comparison]
 last_update:
   date: 2026-12-20

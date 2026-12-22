@@ -1,12 +1,13 @@
 ---
-title: LifeWell API
-description: LifeWell REST APIのベースURL、既定20件・最大50件のカーソル式ページ分割、全ルートとフィールドを記述するOpenAPIファイル。
+title: "LifeWell API：REST と OpenAPI"
+description: "LifeWell の REST API。ベースアドレスは一つ、カーソル方式のページングは既定 20 行で最大 50 行、すべてのルートを記述した OpenAPI ファイル付き。"
 keywords: [LifeWell API, LifeWell REST API, OpenAPI, APIページ分割, next_cursor]
 topics: [developers, api, reference]
 sidebar_position: 3
 last_update:
   date: 2026-11-19
   author: The LifeWell team
+sidebar_label: "LifeWell API"
 ---
 
 # LifeWell API

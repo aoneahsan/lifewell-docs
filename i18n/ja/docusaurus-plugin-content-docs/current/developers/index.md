@@ -1,6 +1,6 @@
 ---
 title: LifeWellをほかのアプリにつなぐ
-description: カレンダーフィード、アクセストークン、MCP、Webhookを使って、LifeWellの記録をほかのアプリから利用する4つの方法。
+description: "外部から LifeWell の記録に届く四つの方法。カレンダーフィード、アクセストークン、MCP 経由の AI アシスタント、Webhook。どれもあなたが開いたときだけ使えます。"
 keywords: [LifeWellをほかのアプリにつなぐ, LifeWell API, LifeWell MCP, LifeWell Webhook, LifeWellカレンダーフィード]
 topics: [developers, api]
 sidebar_position: 1

@@ -1,7 +1,7 @@
 ---
 sidebar_position: 30
 title: Passer de Withings+ à LifeWell
-description: "Comment passer de Withings+ à LifeWell, ce qui les distingue et ce qu'ils coûtent. Vérifié le 20 décembre 2026."
+description: "Comment passer de Withings+ à LifeWell, ce qui les distingue et ce qu'ils coûtent. Vérifié le 20 décembre 2026. Withings+ transforme les mesures des balances et montres Withings en scores quotidiens."
 topics: [comparison]
 last_update:
   date: 2026-12-20

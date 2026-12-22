@@ -1,9 +1,10 @@
 ---
-title: 地图与地点
-description: 查看回忆、笔记、人物、事件与您保存的地点名称之间的联系；位置历史是一项单独的自选功能。
+title: "地图与地点：关联视图"
+description: "关联视图从原始记录中读取回忆、笔记、人物、事件和您保存的地点名称，并把它们连在一起。位置历史需要另外开启。"
 keywords: [lifewell 地图, 回忆地图, 收藏地点, 位置历史, 地点记录]
 topics: [features, people, memories]
 sidebar_position: 10
+sidebar_label: "地图与地点"
 ---
 
 # 地图与地点

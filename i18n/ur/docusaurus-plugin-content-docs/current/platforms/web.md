@@ -1,9 +1,10 @@
 ---
-title: ویب
-description: ویب ورژن اصل حوالہ ہے۔ LifeWell کی تمام سہولتیں یہاں ہیں، سوائے ان دو کے جو Android کا آپریٹنگ سسٹم فراہم کرتا ہے۔
+title: "ویب پر LifeWell: براؤزر اور حدیں"
+description: "نئے Chrome، Edge، Firefox یا Safari میں LifeWell استعمال کریں، Android والے اسی اکاؤنٹ سے، اور جانیں کہ براؤزر میں یاد دہانیاں، شیئرنگ اور آف لائن موڈ کیسے کام کرتے ہیں۔"
 keywords: [lifewell web app, browser support, progressive web app, pwa]
 topics: [platforms, web]
 sidebar_position: 1
+sidebar_label: "ویب"
 ---
 
 # ویب

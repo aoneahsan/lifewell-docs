@@ -1,7 +1,7 @@
 ---
 sidebar_position: 23
 title: 从 Obsidian 转到 LifeWell
-description: "了解如何从 Obsidian 转到 LifeWell、两者的区别和费用。核查日期：2026-12-20。"
+description: "了解如何从 Obsidian 转到 LifeWell、两者的区别和费用。核查日期：2026-12-20。Obsidian 保存纯文本笔记文件；LifeWell 保存结构化的记录。"
 topics: [comparison]
 last_update:
   date: 2026-12-20

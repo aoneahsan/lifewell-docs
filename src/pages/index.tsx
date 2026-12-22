@@ -111,7 +111,7 @@ export default function Home(): ReactNode {
   return (
     <Layout
       title={translate({id: 'home.title', message: 'The people and moments of your life'})}
-      description={translate({id: 'home.description', message: 'Public documentation for LifeWell, which keeps the people and moments of your life in one place: family, friends, memories and plans, with wellbeing around them. Web and Android.'})}>
+      description={translate({id: 'home.description', message: 'Public documentation for LifeWell, which keeps the people and moments of your life in one place: family, friends, memories and plans, on the web and Android.'})}>
       <Head>
         <script type="application/ld+json">{JSON.stringify(faqLd)}</script>
       </Head>

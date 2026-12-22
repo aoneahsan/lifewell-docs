@@ -1,6 +1,6 @@
 ---
 title: O que é entregue em cada plataforma
-description: O que a licença de marca própria do LifeWell entrega na web, no Android e no iOS, e o que precisamos de você em cada caso.
+description: "O que uma licença white-label do LifeWell entrega na web e no Android: seu domínio, nome, logo e cores, hospedagem e atualizações, e o que precisamos de você."
 keywords: [lifewell marca própria web, lifewell marca própria android, marca própria ios]
 topics: [white-label]
 sidebar_position: 2

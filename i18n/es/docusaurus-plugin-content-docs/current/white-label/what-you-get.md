@@ -1,6 +1,6 @@
 ---
 title: Qué se entrega en cada plataforma
-description: Qué incluye una licencia de marca blanca de LifeWell para la web, Android e iOS, y qué necesitamos de ti para cada plataforma.
+description: "Lo que entrega una licencia de marca blanca de LifeWell en la web y en Android: tu dominio, nombre, logotipo y colores, alojamiento y actualizaciones, y lo que necesitamos de ti."
 keywords: [lifewell marca blanca web, lifewell marca blanca android, marca blanca ios]
 topics: [white-label]
 sidebar_position: 2

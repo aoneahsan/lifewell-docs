@@ -1,6 +1,6 @@
 ---
 title: Installer une copie sous licence
-description: "Du paiement à la mise en ligne d’une copie LifeWell à votre nom : e-mail de licence, domaine, identité visuelle et déploiement."
+description: "Les étapes du paiement à une copie de LifeWell en ligne sous votre nom : le virement Wise, l’e-mail de licence et son certificat, votre domaine et votre marque, puis le déploiement."
 keywords: [installation LifeWell marque blanche, déploiement marque blanche, domaine personnalisé]
 topics: [white-label]
 sidebar_position: 3

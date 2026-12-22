@@ -1,7 +1,7 @@
 ---
 sidebar_position: 28
 title: Migrar do Apple Health para o LifeWell
-description: "Como migrar do Apple Health para o LifeWell, as diferenças e os preços de cada um. Conferido em 20/12/2026."
+description: "Como migrar do Apple Health para o LifeWell, as diferenças e os preços de cada um. Conferido em 20/12/2026. O Saúde da Apple lê um Apple Watch; o LifeWell funciona na web e no Android."
 topics: [comparison]
 last_update:
   date: 2026-12-20

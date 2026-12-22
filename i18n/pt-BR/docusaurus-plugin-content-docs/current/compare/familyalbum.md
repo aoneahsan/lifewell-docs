@@ -1,7 +1,7 @@
 ---
 sidebar_position: 10
 title: Migrar do FamilyAlbum para o LifeWell
-description: "Como migrar do FamilyAlbum para o LifeWell, as diferenças e os preços de cada um. Conferido em 20/12/2026."
+description: "Como migrar do FamilyAlbum para o LifeWell, as diferenças e os preços de cada um. Conferido em 20/12/2026. O FamilyAlbum compartilha fotos de uma criança; o LifeWell as guarda num registro."
 topics: [comparison]
 last_update:
   date: 2026-12-20

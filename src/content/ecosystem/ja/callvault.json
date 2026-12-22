@@ -1,7 +1,7 @@
 {
   "card": "Android で録音した通話を、メモごとまた見つけ出したいときに必要なのが、これです。",
   "title": "探したい通話を残すCallVault",
-  "intro": "CallVaultはAndroidの通話録音をスマートフォン内のライブラリにまとめます。再生し、メモを添え、あとから探せます。",
+  "intro": "CallVault は Android の通話に電話のライブラリ内の居場所を与え、聞き直し、メモを付け、あとで探せるようにします。録音は電話の中に残ります。",
   "sections": [
     {
       "heading": "CallVaultは何を録音しますか？",

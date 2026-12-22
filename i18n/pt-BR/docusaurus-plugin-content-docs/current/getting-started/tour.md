@@ -1,9 +1,10 @@
 ---
-title: Um passeio rápido
-description: Onde ficam o painel, o menu, a barra superior e o controle que muda a aparência do LifeWell.
+title: "Um passeio rápido pelo aplicativo"
+description: "O painel, o menu agrupado por áreas, a barra superior e o único controle que muda a aparência do LifeWell: onde ficam as coisas antes de você procurar."
 keywords: [passeio LifeWell, painel LifeWell, navegação LifeWell]
 topics: [getting-started]
 sidebar_position: 4
+sidebar_label: "Um passeio rápido"
 ---
 
 # Um passeio rápido

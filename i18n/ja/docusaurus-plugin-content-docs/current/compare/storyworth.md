@@ -1,7 +1,7 @@
 ---
 sidebar_position: 8
 title: StoryworthからLifeWellへ移る
-description: "StoryworthからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。"
+description: "StoryworthからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。Storyworth は親の一年分の回答をハードカバーの本に綴じます。"
 topics: [comparison]
 last_update:
   date: 2026-12-20

@@ -1,7 +1,7 @@
 ---
 sidebar_position: 17
 title: Migrar do Cloze para o LifeWell
-description: "Como migrar do Cloze para o LifeWell, as diferenças e os preços de cada um. Conferido em 20/12/2026."
+description: "Como migrar do Cloze para o LifeWell, as diferenças e os preços de cada um. Conferido em 20/12/2026. O Cloze lê seu e-mail por você; o LifeWell guarda só o que você escreve."
 topics: [comparison]
 last_update:
   date: 2026-12-20

@@ -1,7 +1,7 @@
 ---
 sidebar_position: 12
 title: Переход с Tinybeans на LifeWell
-description: "Как перейти с Tinybeans на LifeWell, чем они различаются и сколько стоят. Проверено 20 декабря 2026 г."
+description: "Как перейти с Tinybeans на LifeWell, чем они различаются и сколько стоят. Проверено 20 декабря 2026 г. Tinybeans это фотодневник ребёнка; LifeWell хранит всю семью."
 topics: [comparison]
 last_update:
   date: 2026-12-20

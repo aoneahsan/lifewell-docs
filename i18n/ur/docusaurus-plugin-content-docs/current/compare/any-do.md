@@ -1,7 +1,7 @@
 ---
 sidebar_position: 22
 title: Any.do سے LifeWell کی طرف
-description: "Any.do سے LifeWell پر آنے کا طریقہ، دونوں میں فرق اور قیمتیں۔ 2026-12-20 کو جانچ کی گئی۔"
+description: "Any.do سے LifeWell پر آنے کا طریقہ، دونوں میں فرق اور قیمتیں۔ 2026-12-20 کو جانچ کی گئی۔ Any.do گھر کے کام اور خریداری بانٹتا ہے؛ LifeWell میں کاموں کی فہرست نہیں۔"
 topics: [comparison]
 last_update:
   date: 2026-12-20

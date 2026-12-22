@@ -1,6 +1,6 @@
 ---
 title: لائسنس یافتہ کاپی قائم کرنا
-description: "ادائیگی سے لے کر آپ کے نام پر LifeWell کی کاپی چلنے تک کے مراحل: لائسنس کی ای میل، آپ کا ڈومین اور شناخت، اور اشاعت۔"
+description: "ادائیگی سے آپ کے نام والی چلتی LifeWell نقل تک کے مرحلے: Wise منتقلی، لائسنس ای میل اور اس کا سرٹیفکیٹ، آپ کا ڈومین اور برانڈ، پھر ڈیپلائے۔"
 keywords: [lifewell white-label setup, white-label deployment, custom domain]
 topics: [white-label]
 sidebar_position: 3

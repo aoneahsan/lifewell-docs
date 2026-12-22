@@ -1,6 +1,6 @@
 ---
 title: "ربط مساعد ذكاء اصطناعي عبر MCP"
-description: "صِل Claude أوChatGPT أوClaude Code أوCursor بسجل LifeWell عبر خادم MCP: ما تطلبه صفحة الموافقة وكيف تؤكد الحذف وكيف تفصل الاتصال."
+description: "اربط Claude أو ChatGPT أو Claude Code أو Cursor بسجلك في LifeWell عبر خادم MCP: صفحة الموافقة، وكيف يُؤكَّد الحذف، وكيف تقطع الاتصال."
 keywords: [خادم mcp لـlifewell, ربط claude بـlifewell, موصل chatgpt, claude code mcp, cursor mcp]
 topics: [developers, mcp, ai]
 sidebar_position: 4

@@ -1,9 +1,10 @@
 ---
-title: Extensión para navegador
-description: La extensión de LifeWell para Chrome y Firefox está construida, pero todavía no se ha publicado en ninguna de las dos tiendas. Lee qué conserva en el navegador y cómo se conecta a tu cuenta.
+title: "La extensión de navegador de LifeWell"
+description: "El complemento de LifeWell para Chrome y Firefox está construido pero aún no está en ninguna tienda. Qué guarda en tu navegador y cómo se conecta a tu cuenta de LifeWell."
 keywords: [extensión lifewell, extensión para navegador, extensión chrome, registro rápido]
 topics: [platforms, extension]
 sidebar_position: 4
+sidebar_label: "Extensión para navegador"
 ---
 
 # Extensión para navegador \{#browser-extension}

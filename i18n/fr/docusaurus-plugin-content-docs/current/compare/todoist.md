@@ -1,7 +1,7 @@
 ---
 sidebar_position: 20
 title: Passer de Todoist à LifeWell
-description: "Comment passer de Todoist à LifeWell, ce qui les distingue et ce qu'ils coûtent. Vérifié le 20 décembre 2026."
+description: "Comment passer de Todoist à LifeWell, ce qui les distingue et ce qu'ils coûtent. Vérifié le 20 décembre 2026. Todoist est une liste de tâches du jour ; LifeWell n’a aucune liste de tâches."
 topics: [comparison]
 last_update:
   date: 2026-12-20

@@ -1,6 +1,6 @@
 ---
 title: 工具与计算器
-description: LifeWell 的记录功能及 ZTools 单次计算器链接。旧计算器地址会重定向到相应的 ZTools 页面。
+description: "LifeWell 保存您的健康和家庭记录，一次性的计算器则放在另一个持续维护的网站 ZTools 上。旧的计算器地址会直接跳转过去。"
 keywords: [lifewell 工具, 健康计算器, bmi 计算器, 间歇计时器, 儿童生长]
 topics: [features, tools]
 sidebar_position: 11

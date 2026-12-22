@@ -1,9 +1,10 @@
 ---
-title: Android
-description: Android 版 LifeWell 的最低系统版本、权限、本地提醒、签名更新，以及等待商店发布的功能。
+title: "Android 版 LifeWell：您可以期待什么"
+description: "Android 版 LifeWell：与网页版相同的应用和记录，从 Google Play 获取。最低 Android 9、所需权限、本地提醒和签名更新。"
 keywords: [lifewell android, android 权限, 通讯录权限, minsdk 28, capacitor android, play store]
 topics: [platforms, android]
 sidebar_position: 2
+sidebar_label: "Android"
 ---
 
 # Android

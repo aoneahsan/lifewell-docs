@@ -1,6 +1,6 @@
 ---
 title: Tokens de acceso y autenticación
-description: "Cómo demuestra un programa o aplicación que puede leer tus datos de LifeWell: permisos de lectura, escritura y eliminación, plazo de 10 minutos para volver a mostrar un token, OAuth, límites y errores."
+description: "Cómo demuestra un script o una aplicación que puede leer tu registro de LifeWell: tokens con permisos de lectura, escritura y borrado, OAuth, límites de uso y códigos de error."
 keywords: [token de acceso de lifewell, autenticación api de lifewell, oauth de lifewell, permisos api, límites de solicitudes]
 topics: [developers, api, security]
 sidebar_position: 2

@@ -1,9 +1,10 @@
 ---
-title: Exporter une copie
-description: Exportez une période choisie en JSON ou en CSV, ou créez un résumé PDF. Chaque table est limitée à 5 000 lignes par export.
+title: "Exporter une copie de votre dossier LifeWell"
+description: "Exportez une période de votre dossier LifeWell en JSON ou en archive CSV, ou créez un résumé PDF. Chaque table est limitée à 5 000 lignes par fichier d’export."
 keywords: [export LifeWell, exporter mes informations, télécharger mes données, export JSON CSV PDF]
 topics: [your-data, export]
 sidebar_position: 1
+sidebar_label: "Exporter une copie"
 ---
 
 # Exporter une copie

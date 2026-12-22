@@ -1,5 +1,5 @@
 ---
-title: Autenticação em duas etapas
+title: "Autenticação em duas etapas com um app autenticador"
 description: Ative a autenticação em duas etapas com um aplicativo autenticador, guarde os códigos de recuperação e escolha se o navegador será lembrado por sete dias.
 keywords: [autenticação em duas etapas LifeWell, autenticação de dois fatores, aplicativo autenticador, códigos de recuperação]
 topics: [developers, security]
@@ -7,6 +7,7 @@ sidebar_position: 7
 last_update:
   date: 2026-11-19
   author: Equipe LifeWell
+sidebar_label: "Autenticação em duas etapas"
 ---
 
 # Autenticação em duas etapas

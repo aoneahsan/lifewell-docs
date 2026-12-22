@@ -1,6 +1,6 @@
 ---
 title: Perguntas sobre marca própria
-description: Respostas para organizações que consideram licenciar o LifeWell — código-fonte, exclusividade, iOS, atualizações e o que precisamos para começar.
+description: "Respostas ao que as organizações perguntam antes de licenciar o LifeWell: se o código-fonte vem junto, exclusividade, iOS, atualizações e o que precisamos para começar."
 keywords: [perguntas marca própria lifewell, dúvidas sobre licença lifewell]
 topics: [white-label, faq]
 sidebar_position: 6

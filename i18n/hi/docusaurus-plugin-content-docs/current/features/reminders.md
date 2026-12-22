@@ -1,9 +1,10 @@
 ---
-title: रिमाइंडर
+title: "रिमाइंडर: स्विच और शांत घंटे"
 description: LifeWell आपको क्या, कब और किस डिवाइस पर याद दिला सकता है—तीन मुख्य स्विच, शांत समय और Android पर सटीक अलार्म की अनुमति न माँगने का कारण।
 keywords: [lifewell रिमाइंडर, दवा रिमाइंडर, अपॉइंटमेंट रिमाइंडर, शांत समय]
 topics: [features, everyday]
 sidebar_position: 2
+sidebar_label: "रिमाइंडर"
 ---
 
 # रिमाइंडर

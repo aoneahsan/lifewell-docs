@@ -1,7 +1,7 @@
 ---
 sidebar_position: 13
 title: Passer de Monica à LifeWell
-description: "Comment passer de Monica à LifeWell, ce qui les distingue et leurs tarifs. Vérifié le 20 décembre 2026."
+description: "Comment passer de Monica à LifeWell, ce qui les distingue et leurs tarifs. Vérifié le 20 décembre 2026. Monica est un CRM personnel auto-hébergé ; LifeWell y ajoute souvenirs et santé."
 topics: [comparison]
 last_update:
   date: 2026-12-20

@@ -1,7 +1,7 @@
 ---
 sidebar_position: 18
 title: Migrar do Notion para o LifeWell
-description: "Como migrar do Notion para o LifeWell, as diferenças e os preços de cada um. Conferido em 20/12/2026."
+description: "Como migrar do Notion para o LifeWell, as diferenças e os preços de cada um. Conferido em 20/12/2026. O Notion é um espaço que você monta; o LifeWell já chega organizado."
 topics: [comparison]
 last_update:
   date: 2026-12-20

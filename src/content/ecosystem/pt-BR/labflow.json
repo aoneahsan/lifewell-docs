@@ -1,7 +1,7 @@
 {
   "card": "É o sistema em que um laboratório de análises roda quando cada amostra precisa ir do pedido ao resultado liberado num só lugar.",
   "title": "LabFlow para o percurso de um exame",
-  "intro": "O LabFlow acompanha o trabalho de um laboratório de diagnóstico: paciente, pedido, amostra, resultado e liberação. Cada passagem tem seu lugar.",
+  "intro": "O LabFlow acompanha o trabalho de um laboratório de diagnóstico do paciente e do pedido até a amostra, o resultado e a liberação. Cada etapa tem seu lugar e cada resultado é validado.",
   "sections": [
     {
       "heading": "Que trabalho o LabFlow cobre?",

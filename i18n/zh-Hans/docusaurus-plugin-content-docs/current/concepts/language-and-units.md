@@ -1,9 +1,10 @@
 ---
-title: 语言与单位
-description: LifeWell 的应用、文档和浏览器扩展程序提供十种语言。您选择的计量单位独立于语言设置。
+title: "十种语言，单位与语言分开"
+description: "LifeWell 在应用、文档和扩展中提供十种语言，阿拉伯语和乌尔都语采用从右到左的布局。计量单位与语言无关，可以单独设置。"
 keywords: [lifewell 语言, 翻译, i18n, 公制英制单位, en-GB]
 topics: [concepts, i18n, accessibility]
 sidebar_position: 6
+sidebar_label: "语言与单位"
 ---
 
 # 语言与单位

@@ -1,7 +1,7 @@
 {
   "card": "WooCommerce のストアオーナーが、ひとつのプラグインからストアのモジュールを有効にするために入れるのが、これです。",
   "title": "WooCommerceストアのためのEmpora",
-  "intro": "Emporaは店舗向けのツールを1つのWordPressプラグインにまとめます。販売者は、すべてを有効にする代わりに必要な機能だけを選べます。",
+  "intro": "Empora はお店の道具を WordPress 用の WooCommerce プラグイン一つにまとめます。店主はすべての機能を入れるのではなく、必要なモジュールだけを有効にします。",
   "sections": [
     {
       "heading": "Emporaには何がまとまっていますか？",

@@ -1,9 +1,10 @@
 ---
-title: "البنية التقنية"
-description: "تطبيق صفحة واحدة ثابت فوق Postgres، مع دوال طرفية حين لا يجوز للمتصفح حمل شيء. أين يعمل كل جزء ولماذا لا نشغّل خادماً خاصاً بنا."
+title: "البنية: ما الذي يعمل وأين في LifeWell"
+description: "تطبيق ثابت من صفحة واحدة فوق Postgres، مع دوال طرفية فقط حيث لا يجوز للمتصفح أن يحمل شيئاً: ما الذي يعمل وأين، ولماذا لا يوجد خادم خاص بنا."
 keywords: [بنية lifewell, supabase, react, vite, capacitor, الدوال الطرفية, تطبيق صفحة واحدة]
 topics: [concepts, architecture]
 sidebar_position: 1
+sidebar_label: "البنية التقنية"
 ---
 
 # البنية التقنية \{#architecture}

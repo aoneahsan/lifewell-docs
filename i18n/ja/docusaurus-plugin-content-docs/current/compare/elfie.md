@@ -1,7 +1,7 @@
 ---
 sidebar_position: 32
 title: ElfieからLifeWellへ移る
-description: "ElfieからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。"
+description: "ElfieからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。Elfie は健康習慣にコインを出し、LifeWell は素朴な記録を残します。"
 topics: [comparison]
 last_update:
   date: 2026-12-20

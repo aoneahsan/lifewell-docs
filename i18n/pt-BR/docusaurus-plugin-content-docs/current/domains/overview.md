@@ -1,9 +1,10 @@
 ---
-title: As sete áreas
-description: O LifeWell organiza sua vida em sete áreas ao redor de Você. Seis podem ser desativadas sem excluir dados; Compartilhamento precisa continuar visível.
+title: "As sete áreas de um registro LifeWell"
+description: "Sete áreas ao redor de Você: pessoas primeiro, depois memórias, dia a dia e compartilhamento, com saúde, mente e fases da vida em volta. Seis podem ser desligadas; o Compartilhamento, não."
 keywords: [áreas LifeWell, áreas da vida, desativar uma área, navegação LifeWell, compartilhamento LifeWell]
 topics: [concepts, domains]
 sidebar_position: 1
+sidebar_label: "As sete áreas"
 ---
 
 # As sete áreas

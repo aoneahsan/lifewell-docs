@@ -1,6 +1,6 @@
 ---
 title: カレンダーと予定
-description: 日付のある出来事と予定を一緒に置き、予定ごとに質問やメモの確認リストを残せます。
+description: "日付のある予定と予約を一つのカレンダーにまとめ、予約ごとに聞きたかった質問と受け取る検査結果のリストを持てます。"
 keywords: [lifewell calendar, appointment tracker, appointment checklist, health appointments, 予定]
 topics: [features, everyday]
 sidebar_position: 1
