@@ -1,7 +1,7 @@
 ---
 sidebar_position: 31
 title: Moving from Evergreen Life to LifeWell
-description: "How to move from Evergreen Life to LifeWell, how they differ and what each costs. Checked 2026-12-20."
+description: "How to move from Evergreen Life to LifeWell, and what each one costs, checked 2026-12-20. Evergreen Life links an English GP record and repeat prescriptions."
 topics: [comparison]
 last_update:
   date: 2026-12-20

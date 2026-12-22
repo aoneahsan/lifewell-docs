@@ -1,7 +1,7 @@
 ---
 sidebar_position: 29
 title: Moving from MyChart to LifeWell
-description: "How to move from MyChart to LifeWell, how they differ and what each costs. Checked 2026-12-22."
+description: "How to move from MyChart to LifeWell, and what each one costs, checked 2026-12-22. MyChart shows one Epic clinic's record; LifeWell keeps your own."
 topics: [comparison]
 last_update:
   date: 2026-12-22

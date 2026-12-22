@@ -1,7 +1,7 @@
 ---
 sidebar_position: 11
 title: Moving from Journey to LifeWell
-description: "How to move from Journey to LifeWell, how they differ and what each costs. Checked 2026-12-20."
+description: "How to move from Journey to LifeWell, and what each one costs, checked 2026-12-20. Journey is an encrypted diary; LifeWell keeps people and plans too."
 topics: [comparison]
 last_update:
   date: 2026-12-20

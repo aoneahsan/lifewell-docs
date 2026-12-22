@@ -1,6 +1,6 @@
 ---
 title: Connect an AI assistant (MCP)
-description: Connect Claude, ChatGPT, Claude Code or Cursor to your LifeWell record through the LifeWell MCP server — what the consent page asks, how deletes are confirmed, and how to disconnect.
+description: "Connect Claude, ChatGPT, Claude Code or Cursor to your LifeWell record through its MCP server: the consent page, how deletes are confirmed, how to disconnect."
 keywords: [lifewell mcp server, connect claude to lifewell, chatgpt connector, claude code mcp, cursor mcp]
 topics: [developers, mcp, ai]
 sidebar_position: 4

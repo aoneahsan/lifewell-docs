@@ -1,9 +1,10 @@
 ---
-title: The seven areas
-description: LifeWell is organised into seven areas around You — people first, then memories, everyday and sharing, with health, mind and life stages around them. Six can be switched off without deleting anything; Sharing cannot.
+title: "The seven areas of a LifeWell record"
+description: "Seven areas around You: people first, then memories, everyday and sharing, with health, mind and life stages around them. Six can be turned off, never Sharing."
 keywords: [lifewell domains, life areas, switch off a domain, lifewell navigation, lifewell sharing]
 topics: [concepts, domains]
 sidebar_position: 1
+sidebar_label: "The seven areas"
 ---
 
 # The seven areas

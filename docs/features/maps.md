@@ -1,9 +1,10 @@
 ---
-title: Maps and places
-description: Follow the connections among memories, notes, people, events and the place names you saved. Location history is a separate opt-in control.
+title: "Maps and places: the Connections view"
+description: "The Connections view links memories, notes, people, events and the place names you saved, read from the original records. Location history is a separate opt-in."
 keywords: [lifewell maps, memory map, saved places, location history, place tracking]
 topics: [features, people, memories]
 sidebar_position: 10
+sidebar_label: "Maps and places"
 ---
 
 # Maps and places

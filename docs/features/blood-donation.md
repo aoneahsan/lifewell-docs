@@ -1,9 +1,10 @@
 ---
-title: Blood donation
-description: A public directory of donors, requests that reach them, and a contact release that is given once to one person and can be withdrawn.
+title: "Blood donation: the donor directory"
+description: "A public directory of donors that shows a blood group and an area but never a phone number, requests that reach donors, and a contact release you can withdraw."
 keywords: [blood donor directory, blood donation, blood request, lifewell blood donors]
 topics: [features, people]
 sidebar_position: 6
+sidebar_label: "Blood donation"
 ---
 
 # Blood donation

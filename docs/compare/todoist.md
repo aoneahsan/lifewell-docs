@@ -1,7 +1,7 @@
 ---
 sidebar_position: 20
 title: Moving from Todoist to LifeWell
-description: "How to move from Todoist to LifeWell, how they differ and what each costs. Checked 2026-12-20."
+description: "How to move from Todoist to LifeWell, and what each one costs, checked 2026-12-20. Todoist is a to-do list for today; LifeWell has no task list at all."
 topics: [comparison]
 last_update:
   date: 2026-12-20

@@ -1,7 +1,7 @@
 ---
 sidebar_position: 2
 title: Moving from FamilySearch to LifeWell
-description: "How to move from FamilySearch to LifeWell, how they differ and what each costs. Checked 2026-12-20."
+description: "How to move from FamilySearch to LifeWell, and what each one costs, checked 2026-12-20. FamilySearch is one shared world tree; LifeWell keeps your own people."
 topics: [comparison]
 last_update:
   date: 2026-12-20

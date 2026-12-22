@@ -1,7 +1,7 @@
 ---
 sidebar_position: 5
 title: Moving from Findmypast to LifeWell
-description: "How to move from Findmypast to LifeWell, how they differ and what each costs. Checked 2026-12-22."
+description: "How to move from Findmypast to LifeWell, and what each one costs, checked 2026-12-22. Findmypast searches British and Irish records; LifeWell does no research."
 topics: [comparison]
 last_update:
   date: 2026-12-22

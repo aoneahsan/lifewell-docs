@@ -1,7 +1,7 @@
 ---
 sidebar_position: 28
 title: Moving from Apple Health to LifeWell
-description: "How to move from Apple Health to LifeWell, how they differ and what each costs. Checked 2026-12-20."
+description: "How to move from Apple Health to LifeWell, and what each one costs, checked 2026-12-20. Apple Health reads an Apple Watch; LifeWell runs on web and Android."
 topics: [comparison]
 last_update:
   date: 2026-12-20

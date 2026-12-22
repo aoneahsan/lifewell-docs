@@ -1,9 +1,10 @@
 ---
-title: Health
+title: "Health: trackers, medications and meals"
 description: Trackers, medications, food and meals, exercise and conditions — one area around the people in your life, there if you want it, and not the point of LifeWell.
 keywords: [lifewell health, health tracking, medication tracker, symptom tracker, vitals]
 topics: [domains, health]
 sidebar_position: 6
+sidebar_label: "Health"
 ---
 
 # Health

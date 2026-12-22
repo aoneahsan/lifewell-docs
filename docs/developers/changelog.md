@@ -1,6 +1,6 @@
 ---
 title: Developer changelog
-description: Every change to the LifeWell API, MCP server, webhooks and calendar feeds, newest first.
+description: "Every change to the LifeWell API, MCP server, webhooks and calendar feeds, newest first and dated. The API version sits in its address, under /v1 today."
 keywords: [lifewell api changelog, lifewell api changes, api versions]
 topics: [developers, changelog]
 sidebar_position: 8

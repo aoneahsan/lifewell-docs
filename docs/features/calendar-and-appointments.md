@@ -1,6 +1,6 @@
 ---
 title: Calendar and appointments
-description: Keep dated events and appointments together, with a checklist for questions and notes that belong to each appointment.
+description: "Keep dated events and appointments in one calendar, with a checklist on each appointment for the questions you meant to ask and the results to collect."
 keywords: [lifewell calendar, appointment tracker, appointment checklist, health appointments]
 topics: [features, everyday]
 sidebar_position: 1

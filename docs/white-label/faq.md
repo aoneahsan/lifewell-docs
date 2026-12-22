@@ -1,6 +1,6 @@
 ---
 title: White-label questions
-description: Answers to what organisations ask before licensing LifeWell — source code, exclusivity, iOS, updates and what we need to start.
+description: "Answers to what organisations ask before licensing LifeWell: whether the source code comes with it, exclusivity, iOS, updates and what we need to start."
 keywords: [lifewell white-label faq, white-label licence questions]
 topics: [white-label, faq]
 sidebar_position: 6

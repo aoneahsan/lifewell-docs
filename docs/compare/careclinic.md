@@ -1,7 +1,7 @@
 ---
 sidebar_position: 26
 title: Moving from CareClinic to LifeWell
-description: "How to move from CareClinic to LifeWell, how they differ and what each costs. Checked 2026-12-20."
+description: "How to move from CareClinic to LifeWell, and what each one costs, checked 2026-12-20. CareClinic manages a chronic condition; LifeWell keeps a whole life."
 topics: [comparison]
 last_update:
   date: 2026-12-20

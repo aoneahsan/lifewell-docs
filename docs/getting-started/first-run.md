@@ -1,9 +1,10 @@
 ---
-title: The first run
-description: What LifeWell asks the first time you sign in — five short steps, most of them skippable, and what each answer changes.
+title: "The first run: five setup steps"
+description: "What LifeWell asks the first time you sign in: five short steps, most of them skippable, what each answer changes, and where to change it in settings later."
 keywords: [lifewell onboarding, first time setup, lifewell setup]
 topics: [getting-started]
 sidebar_position: 3
+sidebar_label: "The first run"
 ---
 
 # The first run

@@ -1,12 +1,13 @@
 ---
-title: Verify a licence
-description: How to check that a copy of LifeWell is licensed, by its licence key or by its website, and what each answer means.
+title: "Verify a LifeWell white-label licence"
+description: "Check that a copy of LifeWell is licensed by its licence key or by the file on its website. The answer comes from our licensing service, never from the copy."
 keywords: [verify lifewell licence, check white-label licence, licence file]
 topics: [white-label]
 sidebar_position: 5
 last_update:
   date: 2026-11-13
   author: The LifeWell team
+sidebar_label: "Verify a licence"
 ---
 
 # Verify a licence

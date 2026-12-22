@@ -1,7 +1,7 @@
 ---
 sidebar_position: 17
 title: Moving from Cloze to LifeWell
-description: "How to move from Cloze to LifeWell, how they differ and what each costs. Checked 2026-12-20."
+description: "How to move from Cloze to LifeWell, and what each one costs, checked 2026-12-20. Cloze reads your inbox for you; LifeWell keeps only what you write."
 topics: [comparison]
 last_update:
   date: 2026-12-20

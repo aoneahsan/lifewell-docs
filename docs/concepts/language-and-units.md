@@ -1,9 +1,10 @@
 ---
-title: Language and units
-description: LifeWell offers ten languages across its app, docs and browser extension. Your unit choice stays separate from your language.
+title: "Ten languages, and units kept separate"
+description: "LifeWell offers ten languages across its app, docs and browser extension, with right-to-left layouts for Arabic and Urdu. Units stay separate from language."
 keywords: [lifewell language, translation, i18n, metric imperial units, en-GB]
 topics: [concepts, i18n, accessibility]
 sidebar_position: 6
+sidebar_label: "Language and units"
 ---
 
 # Language and units

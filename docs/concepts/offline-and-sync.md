@@ -1,9 +1,10 @@
 ---
-title: Offline and sync
-description: LifeWell pauses the app when the connection is lost, with an optional way to keep supported quick logs on this device until it returns.
+title: "Offline and sync: when the connection drops"
+description: "LifeWell pauses the app when the connection is lost and resumes without a reload when it returns, with an optional way to keep quick logs on this device."
 keywords: [lifewell offline, offline first, sync, no connection, works offline]
 topics: [concepts, offline]
 sidebar_position: 4
+sidebar_label: "Offline and sync"
 ---
 
 # Offline and sync

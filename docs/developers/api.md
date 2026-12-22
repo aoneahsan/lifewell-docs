@@ -1,12 +1,13 @@
 ---
-title: The LifeWell API
-description: The LifeWell REST API — its base address, cursor pagination at 20 rows a page by default and 50 at most, and the OpenAPI file that describes every route and field.
+title: "The LifeWell API: REST and OpenAPI"
+description: "The LifeWell REST API: one base address, cursor pagination at 20 rows a page by default and 50 at most, and the OpenAPI file that describes every route."
 keywords: [lifewell api, lifewell rest api, openapi, api pagination, next_cursor]
 topics: [developers, api, reference]
 sidebar_position: 3
 last_update:
   date: 2026-11-19
   author: The LifeWell team
+sidebar_label: "The LifeWell API"
 ---
 
 # The LifeWell API

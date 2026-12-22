@@ -1,7 +1,7 @@
 ---
 sidebar_position: 16
 title: Moving from Covve to LifeWell
-description: "How to move from Covve to LifeWell, how they differ and what each costs. Checked 2026-12-20."
+description: "How to move from Covve to LifeWell, and what each one costs, checked 2026-12-20. Covve scans business cards; LifeWell keeps family and friends."
 topics: [comparison]
 last_update:
   date: 2026-12-20

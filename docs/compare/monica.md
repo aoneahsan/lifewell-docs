@@ -1,7 +1,7 @@
 ---
 sidebar_position: 13
 title: Moving from Monica to LifeWell
-description: "How to move from Monica to LifeWell, how they differ and what each costs. Checked 2026-12-20."
+description: "How to move from Monica to LifeWell, and what each one costs, checked 2026-12-20. Monica is a self-hosted personal CRM; LifeWell adds memories and health."
 topics: [comparison]
 last_update:
   date: 2026-12-20

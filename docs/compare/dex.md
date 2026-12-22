@@ -1,7 +1,7 @@
 ---
 sidebar_position: 15
 title: Moving from Dex to LifeWell
-description: "How to move from Dex to LifeWell, how they differ and what each costs. Checked 2026-12-20."
+description: "How to move from Dex to LifeWell, and what each one costs, checked 2026-12-20. Dex syncs LinkedIn and email; LifeWell keeps the people you know well."
 topics: [comparison]
 last_update:
   date: 2026-12-20

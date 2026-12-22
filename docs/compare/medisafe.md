@@ -1,7 +1,7 @@
 ---
 sidebar_position: 24
 title: Moving from Medisafe to LifeWell
-description: "How to move from Medisafe to LifeWell, how they differ and what each costs. Checked 2026-12-20."
+description: "How to move from Medisafe to LifeWell, and what each one costs, checked 2026-12-20. Medisafe is built around doses on time; LifeWell keeps a wider record."
 topics: [comparison]
 last_update:
   date: 2026-12-20

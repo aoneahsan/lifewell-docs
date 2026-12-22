@@ -1,7 +1,7 @@
 ---
 sidebar_position: 7
 title: Moving from Day One to LifeWell
-description: "How to move from Day One to LifeWell, how they differ and what each costs. Checked 2026-12-20."
+description: "How to move from Day One to LifeWell, and what each one costs, checked 2026-12-20. Day One is a daily journal; LifeWell holds the people around it."
 topics: [comparison]
 last_update:
   date: 2026-12-20

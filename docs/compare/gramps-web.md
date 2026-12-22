@@ -1,7 +1,7 @@
 ---
 sidebar_position: 6
 title: Moving from Gramps Web to LifeWell
-description: "How to move from Gramps Web to LifeWell, how they differ and what each costs. Checked 2026-12-20."
+description: "How to move from Gramps Web to LifeWell, and what each one costs, checked 2026-12-20. Gramps Web is self-hosted genealogy; LifeWell keeps living family."
 topics: [comparison]
 last_update:
   date: 2026-12-20

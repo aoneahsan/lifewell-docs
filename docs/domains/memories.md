@@ -1,9 +1,10 @@
 ---
-title: Memories
-description: Photos, albums, a scrapbook and the captions that make them readable — with the files themselves in your own Google Drive.
+title: "Memories: photos, albums and captions"
+description: "Photos, albums, a scrapbook and the captions, dates and people that make them readable later, with the files themselves kept in your own Google Drive."
 keywords: [lifewell memories, photo album, scrapbook, google drive photos, memory keeping]
 topics: [domains, memories]
 sidebar_position: 3
+sidebar_label: "Memories"
 ---
 
 # Memories

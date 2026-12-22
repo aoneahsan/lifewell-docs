@@ -1,7 +1,7 @@
 ---
 sidebar_position: 3
 title: Moving from Ancestry to LifeWell
-description: "How to move from Ancestry to LifeWell, how they differ and what each costs. Checked 2026-12-20."
+description: "How to move from Ancestry to LifeWell, and what each one costs, checked 2026-12-20. Ancestry searches historical records; LifeWell keeps the people you know."
 topics: [comparison]
 last_update:
   date: 2026-12-20

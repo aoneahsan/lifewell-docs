@@ -1,6 +1,6 @@
 ---
 title: Tools and calculators
-description: LifeWell records and links to one-off calculators on ZTools. The old calculator addresses still redirect to their exact ZTools pages.
+description: "LifeWell keeps your health and family records and links one-off calculators on ZTools, a separate maintained site. The old calculator addresses redirect there."
 keywords: [lifewell tools, health calculators, bmi calculator, interval timer, child growth]
 topics: [features, tools]
 sidebar_position: 11

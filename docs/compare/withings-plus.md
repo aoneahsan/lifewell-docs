@@ -1,7 +1,7 @@
 ---
 sidebar_position: 30
 title: Moving from Withings+ to LifeWell
-description: "How to move from Withings+ to LifeWell, how they differ and what each costs. Checked 2026-12-20."
+description: "How to move from Withings+ to LifeWell, and what each one costs, checked 2026-12-20. Withings+ turns Withings scale and watch readings into daily scores."
 topics: [comparison]
 last_update:
   date: 2026-12-20

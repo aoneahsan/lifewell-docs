@@ -1,7 +1,7 @@
 ---
 sidebar_position: 33
 title: Moving from One Medical to LifeWell
-description: "How to move from One Medical to LifeWell, how they differ and what each costs. Checked 2026-12-20."
+description: "How to move from One Medical to LifeWell, and what each one costs, checked 2026-12-20. One Medical is a US doctor's office; LifeWell is your own record."
 topics: [comparison]
 last_update:
   date: 2026-12-20

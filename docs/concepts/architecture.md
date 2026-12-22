@@ -1,9 +1,10 @@
 ---
-title: Architecture
-description: A static single-page app over Postgres, with edge functions only where the browser must not hold something. What runs where, and why there is no server of our own.
+title: "Architecture: what runs where in LifeWell"
+description: "A static single-page app over Postgres, with edge functions only where the browser must not hold something: what runs where, and why there is no server."
 keywords: [lifewell architecture, supabase, react, vite, capacitor, edge functions, spa]
 topics: [concepts, architecture]
 sidebar_position: 1
+sidebar_label: "Architecture"
 ---
 
 # Architecture

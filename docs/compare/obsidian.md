@@ -1,7 +1,7 @@
 ---
 sidebar_position: 23
 title: Moving from Obsidian to LifeWell
-description: "How to move from Obsidian to LifeWell, how they differ and what each costs. Checked 2026-12-20."
+description: "How to move from Obsidian to LifeWell, and what each one costs, checked 2026-12-20. Obsidian keeps plain note files; LifeWell keeps a structured record."
 topics: [comparison]
 last_update:
   date: 2026-12-20

@@ -1,6 +1,6 @@
 ---
 title: Who builds LifeWell
-description: LifeWell is built and maintained by the LifeWell team, and the product is direct about what it cannot do.
+description: "LifeWell is built and maintained by the LifeWell team. Who reads your questions, what is not built yet, and why this documentation says so plainly."
 keywords: [lifewell team, who builds lifewell, contact lifewell, lifewell support]
 topics: [about]
 sidebar_position: 1

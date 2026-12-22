@@ -1,9 +1,10 @@
 ---
-title: Export a copy
-description: Export a selected date range as JSON or CSV, or make a PDF summary. Each table is capped at 5,000 rows per export.
+title: "Export a copy of your LifeWell record"
+description: "Export a selected date range of your LifeWell record as JSON or a CSV zip, or make a PDF summary. Each table is capped at 5,000 rows per export file."
 keywords: [lifewell export, export health data, download my data, json csv pdf export]
 topics: [your-data, export]
 sidebar_position: 1
+sidebar_label: "Export a copy"
 ---
 
 # Export a copy

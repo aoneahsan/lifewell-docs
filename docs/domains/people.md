@@ -1,9 +1,10 @@
 ---
-title: People
-description: Where LifeWell starts — you, the people who matter, and what you know about them. Family and work trees, connections, places, messages, community, professionals and blood donation.
+title: "People: family, friends and work"
+description: "Where LifeWell starts: you, the people who matter and what you know about them. Family and work trees, connections, places, messages, community and directories."
 keywords: [lifewell family tree, work tree, connections, contacts picker, identity card picture, community, chats, professionals directory, blood donors]
 topics: [domains, people]
 sidebar_position: 2
+sidebar_label: "People"
 ---
 
 # People

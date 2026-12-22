@@ -1,9 +1,10 @@
 ---
-title: Everyday
-description: Calendar, appointments, notes, saved places, reminders and the shopping list — the ordinary week that holds the rest together.
+title: "Everyday: calendar, notes and lists"
+description: "Calendar, appointments, notes, saved places, reminders and the shopping list: the ordinary week that holds the rest together, and the area opened most often."
 keywords: [lifewell calendar, appointments, notes app, reminders, shopping list]
 topics: [domains, everyday]
 sidebar_position: 4
+sidebar_label: "Everyday"
 ---
 
 # Everyday

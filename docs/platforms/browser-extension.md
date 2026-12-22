@@ -1,9 +1,10 @@
 ---
-title: Browser extension
-description: The LifeWell Chrome and Firefox companion is built, but it is not yet published in either store. Read what it keeps in your browser and how account connection works.
+title: "The LifeWell browser extension"
+description: "The LifeWell companion for Chrome and Firefox is built but not yet in either store. What it keeps in your browser, and how it connects to your LifeWell account."
 keywords: [lifewell extension, browser extension, chrome extension, quick tracking]
 topics: [platforms, extension]
 sidebar_position: 4
+sidebar_label: "Browser extension"
 ---
 
 # Browser extension

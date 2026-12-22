@@ -1,9 +1,10 @@
 ---
-title: The admin panel
+title: "The admin panel: roles, limits and audit"
 description: Ten screens, three roles, an audit log nobody can write to directly, and the controls that let plan limits and the referral programme change without a release.
 keywords: [lifewell admin, admin panel, platform administration, audit log, moderation, user management]
 topics: [admin]
 sidebar_position: 9
+sidebar_label: "The admin panel"
 ---
 
 # The admin panel

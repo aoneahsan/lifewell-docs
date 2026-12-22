@@ -1,9 +1,10 @@
 ---
-title: Search
+title: "Search across your whole record"
 description: One search across your whole record. The server half is built; the page is not finished yet, and the app says so rather than showing an empty result list.
 keywords: [lifewell search, search your record]
 topics: [features]
 sidebar_position: 3
+sidebar_label: "Search"
 ---
 
 # Search

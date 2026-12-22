@@ -1,9 +1,10 @@
 ---
-title: The shopping list
-description: A list built from your meals and recipes or written by hand, and shared as plain text so the person doing the shop needs no account.
+title: "The shopping list from meals and recipes"
+description: "A shopping list built from your meal plan, a saved meal or recipe, or written by hand, ticked off in the shop and shared as plain text that needs no account."
 keywords: [lifewell shopping list, meal planner shopping list, share shopping list]
 topics: [features, everyday, health]
 sidebar_position: 9
+sidebar_label: "The shopping list"
 ---
 
 # The shopping list

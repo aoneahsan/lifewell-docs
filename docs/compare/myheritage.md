@@ -1,7 +1,7 @@
 ---
 sidebar_position: 4
 title: Moving from MyHeritage to LifeWell
-description: "How to move from MyHeritage to LifeWell, how they differ and what each costs. Checked 2026-12-20."
+description: "How to move from MyHeritage to LifeWell, and what each one costs, checked 2026-12-20. MyHeritage goes back generations; LifeWell keeps the living ones."
 topics: [comparison]
 last_update:
   date: 2026-12-20

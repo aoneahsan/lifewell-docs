@@ -1,9 +1,10 @@
 ---
-title: The data model
-description: How LifeWell stores a life — one table per idea, one store behind every tracker, and the three decisions that shape everything above them.
+title: "The data model behind a LifeWell record"
+description: "How LifeWell stores a life in Postgres: one table per idea, one store behind every tracker, and the three decisions that shape everything built above them."
 keywords: [lifewell data model, postgres schema, metric entries, tracker data, database design]
 topics: [concepts, architecture]
 sidebar_position: 2
+sidebar_label: "The data model"
 ---
 
 # The data model

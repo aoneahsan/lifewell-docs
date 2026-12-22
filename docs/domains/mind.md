@@ -1,9 +1,10 @@
 ---
-title: Mind
-description: A journal, guided breathing and sleep sounds, mood, gratitude and desk wellness — kept where you can read them back, and never scored.
+title: "Mind: journal, breathing and sleep sounds"
+description: "A journal, guided breathing and sleep sounds, mood, gratitude and desk wellness, kept where you can read them back. Nothing in this area is ever scored."
 keywords: [lifewell mind, mood journal, gratitude journal, breathing exercise, mental health tracking]
 topics: [domains, mind]
 sidebar_position: 7
+sidebar_label: "Mind"
 ---
 
 # Mind

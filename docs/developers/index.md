@@ -1,6 +1,6 @@
 ---
 title: Connect LifeWell to other apps
-description: The four ways something outside LifeWell can reach your record — a calendar app through a feed, a script through an access token, an AI assistant through MCP, and another app through webhooks.
+description: "Four ways something outside LifeWell can reach your record: calendar feeds, access tokens, an AI assistant through MCP and webhooks, each one opened by you."
 keywords: [connect lifewell to other apps, lifewell api, lifewell mcp, lifewell webhooks, lifewell calendar feed]
 topics: [developers, api]
 sidebar_position: 1

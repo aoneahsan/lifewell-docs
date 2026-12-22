@@ -1,6 +1,6 @@
 ---
 title: Addresses that do not move
-description: The original ninety-nine public LifeWell addresses remain reachable; nineteen permanent redirects preserve moved URLs.
+description: "The original ninety-nine public LifeWell addresses still resolve after the rebuild, and nineteen permanent redirects keep moved URLs working for links."
 keywords: [lifewell urls, permanent links, redirects, sitemap, frozen urls]
 topics: [reference, seo]
 sidebar_position: 2

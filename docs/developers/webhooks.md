@@ -1,12 +1,13 @@
 ---
-title: Webhooks
-description: LifeWell webhooks tell your own server the moment something in your record changes — signed with Standard Webhooks, retried for just over a day, with verification code for Node, Python and PHP.
+title: "Webhooks: signed events for your server"
+description: "LifeWell webhooks tell your server when something in your record changes, signed with Standard Webhooks and retried for just over a day, with sample code."
 keywords: [lifewell webhooks, standard webhooks, webhook signature verification, webhook retries]
 topics: [developers, webhooks]
 sidebar_position: 5
 last_update:
   date: 2026-11-19
   author: The LifeWell team
+sidebar_label: "Webhooks"
 ---
 
 # Webhooks

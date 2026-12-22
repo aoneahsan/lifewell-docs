@@ -1,9 +1,10 @@
 ---
-title: Plans
-description: Free, Pro and Family — what each one includes, how Family seats work, how the free tier is drawn, and the two ways to pay. Prices in US dollars, monthly or yearly.
+title: "Plans: Free, Pro and Family"
+description: "Free, Pro and Family: what each plan includes, how Family seats work and the two ways to pay. Pro is $9.99 a month and Family $8.99 per seat, in US dollars."
 keywords: [lifewell plans, lifewell pricing, free plan, pro plan, family plan, family seats, google play billing]
 topics: [plans, account]
 sidebar_position: 8
+sidebar_label: "Plans"
 ---
 
 # Plans

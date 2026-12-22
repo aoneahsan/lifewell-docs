@@ -1,6 +1,6 @@
 ---
 title: What is delivered on each platform
-description: What a LifeWell white-label licence delivers on the web and on Android and iOS, and what we need from you for each.
+description: "What a LifeWell white-label licence delivers on the web and on Android: your domain, name, logo and colours, hosting and updates, and what we need from you."
 keywords: [lifewell white-label web app, lifewell white-label android, white-label ios]
 topics: [white-label]
 sidebar_position: 2

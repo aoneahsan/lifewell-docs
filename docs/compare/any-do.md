@@ -1,7 +1,7 @@
 ---
 sidebar_position: 22
 title: Moving from Any.do to LifeWell
-description: "How to move from Any.do to LifeWell, how they differ and what each costs. Checked 2026-12-20."
+description: "How to move from Any.do to LifeWell, and what each one costs, checked 2026-12-20. Any.do shares chores and groceries; LifeWell has no task list."
 topics: [comparison]
 last_update:
   date: 2026-12-20

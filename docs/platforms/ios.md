@@ -1,9 +1,10 @@
 ---
-title: iOS
-description: iOS was removed from LifeWell on 2026-07-16. It will be re-added when an Apple Developer account exists, and not before.
+title: "LifeWell on iOS: removed for now"
+description: "iOS was removed from LifeWell on 2026-07-16: no iPhone app, no TestFlight build and no waiting list. It returns once an Apple Developer account exists."
 keywords: [lifewell ios, iphone app, ipad, apple, ios support]
 topics: [platforms, ios]
 sidebar_position: 3
+sidebar_label: "iOS"
 ---
 
 # iOS

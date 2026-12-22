@@ -1,7 +1,7 @@
 ---
 sidebar_position: 32
 title: Moving from Elfie to LifeWell
-description: "How to move from Elfie to LifeWell, how they differ and what each costs. Checked 2026-12-20."
+description: "How to move from Elfie to LifeWell, and what each one costs, checked 2026-12-20. Elfie pays coins for healthy actions; LifeWell keeps a plain record."
 topics: [comparison]
 last_update:
   date: 2026-12-20

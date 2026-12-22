@@ -1,7 +1,7 @@
 ---
 sidebar_position: 25
 title: Moving from MyTherapy to LifeWell
-description: "How to move from MyTherapy to LifeWell, how they differ and what each costs. Checked 2026-12-20."
+description: "How to move from MyTherapy to LifeWell, and what each one costs, checked 2026-12-20. MyTherapy reminds you of doses; LifeWell keeps people and moments too."
 topics: [comparison]
 last_update:
   date: 2026-12-20

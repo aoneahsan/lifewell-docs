@@ -1,9 +1,10 @@
 ---
-title: Reminders
+title: "Reminders: switches and quiet hours"
 description: What LifeWell may send you, when, and on which device — three master switches, quiet hours, and why the app never asks Android for an exact alarm.
 keywords: [lifewell reminders, medication reminder, appointment reminder, quiet hours, android notifications]
 topics: [features, everyday]
 sidebar_position: 2
+sidebar_label: "Reminders"
 ---
 
 # Reminders

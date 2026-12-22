@@ -1,6 +1,6 @@
 ---
 title: Updates and renewals
-description: The six months of updates that come with every LifeWell licence and buyout, what counts as an update, and how to renew by licence key.
+description: "Every LifeWell licence and buyout includes six months of product updates from the day you buy: what counts as an update, and how to renew by licence key."
 keywords: [lifewell licence renewal, white-label updates, renew licence key]
 topics: [white-label]
 sidebar_position: 4

@@ -1,9 +1,10 @@
 ---
-title: Life stages
+title: "Life stages: cycle, pregnancy and early years"
 description: Cycle, trying to conceive, ovulation, PCOS, menopause, pregnancy and a child's early years — the six screens one profile answer decides you see.
 keywords: [lifewell cycle tracking, period tracker, fertility, menopause, baby tracker, growth chart]
 topics: [domains, stages]
 sidebar_position: 8
+sidebar_label: "Life stages"
 ---
 
 # Life stages

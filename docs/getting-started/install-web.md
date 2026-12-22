@@ -1,6 +1,6 @@
 ---
 title: Use LifeWell on the web
-description: Open LifeWell in any current browser, sign in with Google, and start recording. No download, no account form, nothing to configure.
+description: "Open LifeWell in any current browser and sign in with Google to start recording. There is no download, no password form and nothing to configure first."
 keywords: [lifewell web app, sign in with google, install lifewell]
 topics: [getting-started, web]
 sidebar_position: 1

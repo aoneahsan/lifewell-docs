@@ -1,9 +1,10 @@
 ---
-title: Web
-description: Use LifeWell in a browser, with the web-specific reminder, sharing and offline behavior explained.
+title: "LifeWell on the web: browsers and limits"
+description: "Use LifeWell in current Chrome, Edge, Firefox or Safari, with the same account as on Android, and read how reminders, sharing and offline behave in a browser."
 keywords: [lifewell web app, browser support, progressive web app, pwa]
 topics: [platforms, web]
 sidebar_position: 1
+sidebar_label: "Web"
 ---
 
 # Web

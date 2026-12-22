@@ -1,9 +1,10 @@
 ---
-title: Delete your record
+title: "Delete your LifeWell record or one area"
 description: Delete your whole account, or one of the seven areas and keep the rest. What each one removes, what it deliberately keeps, and where each stands today.
 keywords: [delete lifewell account, delete my data, gdpr deletion, account deletion]
 topics: [your-data, privacy]
 sidebar_position: 2
+sidebar_label: "Delete your record"
 ---
 
 # Delete your record

@@ -1,7 +1,7 @@
 ---
 sidebar_position: 27
 title: Moving from Bearable to LifeWell
-description: "How to move from Bearable to LifeWell, how they differ and what each costs. Checked 2026-12-20."
+description: "How to move from Bearable to LifeWell, and what each one costs, checked 2026-12-20. Bearable charts symptoms over months; LifeWell puts people first."
 topics: [comparison]
 last_update:
   date: 2026-12-20

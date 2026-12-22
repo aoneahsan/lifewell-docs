@@ -1,7 +1,7 @@
 ---
 sidebar_position: 18
 title: Moving from Notion to LifeWell
-description: "How to move from Notion to LifeWell, how they differ and what each costs. Checked 2026-12-20."
+description: "How to move from Notion to LifeWell, and what each one costs, checked 2026-12-20. Notion is a workspace you build; LifeWell comes already arranged."
 topics: [comparison]
 last_update:
   date: 2026-12-20

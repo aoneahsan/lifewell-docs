@@ -1,6 +1,6 @@
 ---
 title: White-label and licensing
-description: What a LifeWell white-label licence is, who it suits, what we run for you, and how it differs from buying the source code outright.
+description: "A LifeWell white-label licence lets an organisation offer LifeWell under its own name, logo and colours. We host it on your domain and keep it updated for you."
 keywords: [lifewell white-label, white-label licence, lifewell licensing, lifewell buyout]
 topics: [white-label]
 sidebar_position: 1

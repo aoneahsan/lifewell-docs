@@ -1,7 +1,7 @@
 ---
 sidebar_position: 8
 title: Moving from Storyworth to LifeWell
-description: "How to move from Storyworth to LifeWell, how they differ and what each costs. Checked 2026-12-20."
+description: "How to move from Storyworth to LifeWell, and what each one costs, checked 2026-12-20. Storyworth binds a year of a parent's answers into a hardcover book."
 topics: [comparison]
 last_update:
   date: 2026-12-20

@@ -1,7 +1,7 @@
 ---
 sidebar_position: 19
 title: Moving from Evernote to LifeWell
-description: "How to move from Evernote to LifeWell, how they differ and what each costs. Checked 2026-12-20."
+description: "How to move from Evernote to LifeWell, and what each one costs, checked 2026-12-20. Evernote is built for notes alone; LifeWell keeps them beside people."
 topics: [comparison]
 last_update:
   date: 2026-12-20
