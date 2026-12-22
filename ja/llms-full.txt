@@ -72,7 +72,7 @@
 - [リマインダー：スイッチと通知しない時間](https://lifewell-docs.aoneahsan.com/ja/features/reminders): LifeWellから何が、いつ、どの端末に届くか。3つの主な切り替え、通知しない時間、Androidで正確なアラーム権限を求めない理由を説明します。
 - [記録全体を検索する](https://lifewell-docs.aoneahsan.com/ja/features/search): 自分の記録全体を1か所から検索します。サーバー側は完成していますが、画面は未完成で、その状態をアプリ内にも示しています。
 - [コミュニティとチャット](https://lifewell-docs.aoneahsan.com/ja/features/community-and-chats): 投稿と返信があるグループ、つながりのあるアカウント間のメッセージ、ブロック、通報者を投稿者に知らせない管理経路を説明します。
-- [専門家名簿](https://lifewell-docs.aoneahsan.com/ja/features/professionals): 自分で掲載した専門家の名簿です。LifeWell は資格を確認しません。登録番号を表示し、登録機関へのリンクを示すので、ご自身で確認できます。
+- [専門家名簿](https://lifewell-docs.aoneahsan.com/ja/features/professionals): 自分で掲載した専門家の名簿です。登録簿の確認で分かるのは、表示された名前と番号だけです。評価はなく、誰も推薦しません。
 - [献血：献血者名簿](https://lifewell-docs.aoneahsan.com/ja/features/blood-donation): 血液型と地域は表示しても電話番号は決して表示しない公開の献血者名簿、献血者に届く依頼、そしてあなたが取り消せる連絡の許可について。
 - [紹介プログラム](https://lifewell-docs.aoneahsan.com/ja/features/referrals): 誰かを招待すると、確認済みの登録ごとにポイントとバッジ、一定数を超えると有料プランが一か月付きます。数値はすべて管理者の設定で、固定値ではありません。
 - [食事とレシピから作る買い物リスト](https://lifewell-docs.aoneahsan.com/ja/features/shopping-list): 食事プラン、保存した食事やレシピから作る、または手で書く買い物リスト。店でチェックし、アカウント不要のテキストとして共有できます。
