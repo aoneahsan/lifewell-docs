@@ -1,6 +1,6 @@
 ---
 title: "El directorio de profesionales"
-description: "Un directorio de profesionales que se inscribieron ellos mismos. LifeWell no verifica titulaciones: muestra el número de colegiación y enlaza el registro para que lo compruebes."
+description: "Un directorio de profesionales que se inscribieron ellos mismos. Una búsqueda en el registro solo confirma el nombre y número indicados."
 keywords: [profesionales de lifewell, directorio profesional, registro profesional, consulta]
 topics: [features, people]
 sidebar_position: 5
@@ -11,11 +11,11 @@ sidebar_label: "Profesionales"
 
 `/professionals` muestra a profesionales que publicaron su propia ficha. Si eres profesional, puedes crear la tuya desde `/profile`.
 
-## LifeWell no comprueba las credenciales profesionales \{#lifewell-does-not-check-anyones-qualifications}
+## Una búsqueda en el registro solo confirma el nombre y número indicados \{#a-register-check-confirms-only-the-number-and-name-shown}
 
 El directorio lo dice en su parte visible sin desplazarte. Es lo más importante que debes saber sobre estas fichas.
 
-Cada dato de una ficha lo escribió la persona que aparece en ella. Mostramos el número de registro completo y un enlace al registro público que lo emitió para que puedas comprobarlo por tu cuenta. No hay valoraciones ni recomendaciones.
+Los datos de estas fichas los escribió cada persona. Un número de inscripción solo aparece después de que lo encontremos a su nombre en el registro público que indicó. La ficha nombra ese registro para que puedas comprobarlo por tu cuenta en alrededor de un minuto. No hay valoraciones ni recomendaciones.
 
 ## Lo que nos dijeron y lo que se comprobó \{#what-they-told-us-and-what-anyone-checked}
 
@@ -23,7 +23,7 @@ Cada ficha tiene tres columnas: lo que la persona nos indicó, lo que LifeWell c
 
 Una marca de «verificado» podría mezclar cinco afirmaciones distintas: credenciales, inscripción, seguro, identidad y disponibilidad. Las tres columnas aclaran qué se sabe y a quién tendrías que acudir para confirmarlo. No hay una insignia de verificación en el directorio. La columna que escribe el administrador no puede modificarla el profesional.
 
-LifeWell solo confirma que se puede acceder a la dirección de correo, porque la persona abrió un enlace enviado allí. Solo el servidor puede registrar esa confirmación. No demuestra nada sobre sus credenciales.
+LifeWell también confirma que se puede acceder a la dirección de correo, porque la persona abrió un enlace enviado allí. Solo el servidor puede registrar esa confirmación. No demuestra nada sobre sus credenciales.
 
 :::note[Una afirmación sin registro no se puede aprobar]
 Un administrador puede anotar una comprobación contra un registro profesional identificado. Si una afirmación no indica registro alguno, solo puede rechazarla. La base de datos exige esta condición: la función produce un error en vez de guardar una comprobación sin respaldo.
@@ -39,7 +39,10 @@ No se puede eliminar un horario reservado mientras haya una consulta vinculada. 
 
 ## Consultas y tu plan \{#consultations-and-your-plan}
 
-Las consultas requieren un plan de pago. Las cuentas gratuitas no pueden abrirlas; el servidor aplica esa restricción. Consulta [Planes](../plans.md).
+- **Gratuito:** Solicita consultas a profesionales, con hasta 10 solicitudes pendientes a la vez; Pro elimina el límite
+- **Pro** y **Familiar:** Solicita consultas a profesionales sin límite de solicitudes pendientes
+
+El servidor rechaza la solicitud que supera el límite; no se limita a ocultar un botón. Consulta [Planes](../plans.md).
 
 ## Datos incluidos en la exportación \{#what-is-in-the-export}
 

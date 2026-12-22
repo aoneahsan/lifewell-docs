@@ -1,6 +1,6 @@
 ---
 title: "The professionals directory"
-description: "A directory of practitioners who listed themselves. LifeWell does not check qualifications; it prints the registration number and links the register to check."
+description: "A directory of practitioners who listed themselves. A register check confirms only the number and name shown."
 keywords: [lifewell professionals, practitioner directory, professional register, consultation]
 topics: [features, people]
 sidebar_position: 5
@@ -12,14 +12,15 @@ sidebar_label: "Professionals"
 `/professionals` is a directory of practitioners who have listed themselves. `/profile` is where you create
 your own listing if you are one.
 
-## LifeWell does not check anyone's qualifications
+## A register check confirms only the number and name shown
 
 That sentence is printed on the directory itself, above the fold, and it is the most important thing on this
 page.
 
-Everything on a listing was typed in by the person in it. The listing prints their registration number in
-full and links to the public register that issued it, so you can check it yourself in about a minute — that
-is the part LifeWell can honestly offer. There are no ratings here and nobody is recommended.
+Everything on these listings was typed in by the person themselves. A registration number appears only once we
+have found it, under their name, on the public register they named, and the listing names that register so you
+can check it yourself in about a minute — that is the part we can honestly offer. There are no ratings here
+and nobody is recommended.
 
 ## What they told us, and what anyone checked
 
@@ -31,7 +32,7 @@ identity and availability — into one symbol that stands for none of them. Thre
 which sentence you are trusting and who you would have to ask to confirm it. There is no verified badge in
 the directory, and the column an administrator writes cannot be set by the professional.
 
-The one thing LifeWell confirms is that the email address is reachable, because the person clicked a link
+LifeWell also confirms that the email address is reachable, because the person clicked a link
 sent to it. Only the server can write it, and it proves nothing about their qualifications.
 
 :::note[A claim with no register cannot be approved at all]
@@ -53,8 +54,11 @@ conversations first rather than orphaning them.
 
 ## Consultations and your plan
 
-Consultations are a paid-tier capability. Free accounts cannot open one, and that refusal is made by the
-server rather than by a button being hidden. See [Plans](../plans.md).
+- **Free:** Asking a professional for a consultation, with up to 10 requests waiting for an answer at a time — Pro removes the limit
+- **Pro** and **Family:** Asking a professional for a consultation, with no limit on requests waiting for an answer
+
+A request over the limit is refused by the server rather than by a button being hidden. See
+[Plans](../plans.md).
 
 ## What is in the export
 
