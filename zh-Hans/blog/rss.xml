@@ -1,20 +1,64 @@
 <?xml version="1.0" encoding="utf-8"?><?xml-stylesheet type="text/xsl" href="rss.xsl"?>
 <rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/">
     <channel>
-        <title>LifeWell · 博客</title>
+        <title>LifeWell · LifeWell 文档博客</title>
         <link>https://lifewell-docs.aoneahsan.com/zh-Hans/blog/</link>
-        <description>来自 LifeWell 团队的更新和发布说明：应用改了什么，以及为什么修改。</description>
-        <lastBuildDate>Tue, 08 Sep 2026 00:00:00 GMT</lastBuildDate>
+        <description>LifeWell 团队的动态和版本说明：应用和这份文档改了什么、为什么改，以及这对您保存的记录意味着什么。</description>
+        <lastBuildDate>Tue, 22 Dec 2026 00:00:00 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>zh-Hans</language>
         <copyright>© 2026 LifeWell · LifeWell — 由 Zaions 团队倾心开发。文档采用 CC BY 4.0 许可。</copyright>
         <item>
+            <title><![CDATA[日历订阅源、API、MCP 与 Webhook]]></title>
+            <link>https://lifewell-docs.aoneahsan.com/zh-Hans/blog/connect-lifewell-to-other-apps/</link>
+            <guid>https://lifewell-docs.aoneahsan.com/zh-Hans/blog/connect-lifewell-to-other-apps/</guid>
+            <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[自 2026 年 11 月 19 日起，您的 LifeWell 记录可以连接其他应用：日历订阅源、用于 API 的访问令牌、面向 AI 助手的 MCP 服务器，以及 Webhook。]]></description>
+            <content:encoded><![CDATA[<p>2026 年 11 月 19 日，LifeWell 开启了让应用之外的程序访问您记录的四种方式，同时推出了保护记录的两步登录。在您开启之前，它们都不会生效，每一种也都在同一个页面关闭。</p>
+<!-- -->
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="四扇门都由您来开">四扇门，都由您来开<a href="https://lifewell-docs.aoneahsan.com/zh-Hans/blog/connect-lifewell-to-other-apps/#%E5%9B%9B%E6%89%87%E9%97%A8%E9%83%BD%E7%94%B1%E6%82%A8%E6%9D%A5%E5%BC%80" class="hash-link" aria-label="直接链接到“四扇门，都由您来开”" title="直接链接到“四扇门，都由您来开”" translate="no">​</a></h2>
+<p>四种方式都在<strong>设置 → 其他应用</strong>中。</p>
+<ul>
+<li class=""><strong>日历订阅源。</strong> 一个只读地址，由您的日历应用订阅，让 LifeWell 的事件和您这一周的其他安排一起出现在 Google 日历、Apple 日历或 Outlook 里。日历应用无法修改它们。<a class="" href="https://lifewell-docs.aoneahsan.com/zh-Hans/developers/calendar-feeds/">日历订阅源</a>。</li>
+<li class=""><strong>访问令牌与 API。</strong> 您自己创建的令牌，权限和到期日由您决定，让脚本通过 <code>/v1</code> API 读取或修改您的记录。OpenAPI 文件描述了每一条路由。<a class="" href="https://lifewell-docs.aoneahsan.com/zh-Hans/developers/api/">LifeWell API</a>。</li>
+<li class=""><strong>通过 MCP 连接的 AI 助手。</strong> Claude、ChatGPT、Claude Code 或 Cursor 可以在您要求时读取和修改您的记录。您登录 LifeWell，并在授权页面选择它能做什么；删除会先请您确认。<a class="" href="https://lifewell-docs.aoneahsan.com/zh-Hans/developers/mcp/">连接 AI 助手</a>。</li>
+<li class=""><strong>Webhook。</strong> 每当记录有变化，就向您自己的地址发送一条签名消息；如果服务器没有响应，会重试一天多。<a class="" href="https://lifewell-docs.aoneahsan.com/zh-Hans/developers/webhooks/">Webhook</a>。</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="两步登录">两步登录<a href="https://lifewell-docs.aoneahsan.com/zh-Hans/blog/connect-lifewell-to-other-apps/#%E4%B8%A4%E6%AD%A5%E7%99%BB%E5%BD%95" class="hash-link" aria-label="直接链接到“两步登录”" title="直接链接到“两步登录”" translate="no">​</a></h2>
+<p>两步登录会在您用 Google 登录后，再要求输入验证器应用中的六位数字代码，所以即使有人进入了您的 Google 账号，也打不开您的记录。它对您是可选的，对每一位管理后台的人是必需的。在<strong>设置 → 安全</strong>中开启；<a class="" href="https://lifewell-docs.aoneahsan.com/zh-Hans/developers/two-step-sign-in/">两步登录</a>说明了具体步骤。</p>
+<p>这四扇门的每一次变更都按从新到旧列在<a class="" href="https://lifewell-docs.aoneahsan.com/zh-Hans/developers/changelog/">开发者更新日志</a>中。</p>]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[LifeWell 3.25：以人为先、导览与任务]]></title>
+            <link>https://lifewell-docs.aoneahsan.com/zh-Hans/blog/lifewell-3-25-people-first/</link>
+            <guid>https://lifewell-docs.aoneahsan.com/zh-Hans/blog/lifewell-3-25-people-first/</guid>
+            <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[2026 年 10 月 LifeWell 从 3.23 到 3.25 的变化：菜单从人物开始，页面有了简短导览，耗时较长的导出在任务列表里等待完成。]]></description>
+            <content:encoded><![CDATA[<p>3.25.0 版已在 Google Play 和网页上发布。网页应用会自动更新，Android 应用也会通过空中更新收到同样的改动，所以谁都不需要重新安装。</p>
+<p>您最先会注意到三处变化。</p>
+<!-- -->
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="菜单从人物开始">菜单从人物开始<a href="https://lifewell-docs.aoneahsan.com/zh-Hans/blog/lifewell-3-25-people-first/#%E8%8F%9C%E5%8D%95%E4%BB%8E%E4%BA%BA%E7%89%A9%E5%BC%80%E5%A7%8B" class="hash-link" aria-label="直接链接到“菜单从人物开始”" title="直接链接到“菜单从人物开始”" translate="no">​</a></h2>
+<p>首页现在写着“把您生活中的人和时刻留在同一个地方”。这句话一直是 LifeWell 的意义所在，而菜单曾经偏离了它。现在菜单从您自己、家人与工作关系开始，然后是回忆。手机底栏依次为今日、人物、说出来、回忆和更多。<a class="" href="https://lifewell-docs.aoneahsan.com/zh-Hans/domains/people/">人物</a>介绍了那里有什么。</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="重要页面有导览">重要页面有导览<a href="https://lifewell-docs.aoneahsan.com/zh-Hans/blog/lifewell-3-25-people-first/#%E9%87%8D%E8%A6%81%E9%A1%B5%E9%9D%A2%E6%9C%89%E5%AF%BC%E8%A7%88" class="hash-link" aria-label="直接链接到“重要页面有导览”" title="直接链接到“重要页面有导览”" translate="no">​</a></h2>
+<p>顶部有导览按钮，每个重要页面第一次打开时会显示一次提示。导览可以跳过、关闭，或从任意一步继续，手机和电脑上都可以。想一次看完整个应用，<a href="https://lifewell.aoneahsan.com/how-lifewell-works" target="_blank" rel="noopener">LifeWell 如何运作</a>用真实截图带您走完六个界面。详情见<a class="" href="https://lifewell-docs.aoneahsan.com/zh-Hans/getting-started/tours-and-walkthrough/">页面导览与操作演示</a>。</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="任务">任务<a href="https://lifewell-docs.aoneahsan.com/zh-Hans/blog/lifewell-3-25-people-first/#%E4%BB%BB%E5%8A%A1" class="hash-link" aria-label="直接链接到“任务”" title="直接链接到“任务”" translate="no">​</a></h2>
+<p>导出很长一段时间需要一些时间，“说出来”里的长录音也是如此。两者现在都列在 <code>/jobs</code>，导出完成时会收到通知，您可以先离开页面，之后再回来。参阅<a class="" href="https://lifewell-docs.aoneahsan.com/zh-Hans/your-data/export/#jobs">导出副本</a>。</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="小改动">小改动<a href="https://lifewell-docs.aoneahsan.com/zh-Hans/blog/lifewell-3-25-people-first/#%E5%B0%8F%E6%94%B9%E5%8A%A8" class="hash-link" aria-label="直接链接到“小改动”" title="直接链接到“小改动”" translate="no">​</a></h2>
+<ul>
+<li class="">公开页面在任何脚本运行之前就已经渲染好。</li>
+<li class="">“分享我的记录”会在聊天中发送一个即将到来的预约的链接，从不发送记录副本。</li>
+<li class="">在网页上，浏览器只会在您用“说出来”录音时请求麦克风。</li>
+<li class="">免费 AI 额度休息时，会由一个低成本的付费模型在您方案的正常额度内回答。不会额外赠送，也不会额外收费。</li>
+</ul>
+<p>完整列表，包括 10 月 27 日至 29 日的修复，见<a class="" href="https://lifewell-docs.aoneahsan.com/zh-Hans/about/changelog/">更新日志</a>。</p>]]></content:encoded>
+        </item>
+        <item>
             <title><![CDATA[文档写错了，所以我们重写了它]]></title>
             <link>https://lifewell-docs.aoneahsan.com/zh-Hans/blog/documentation-rewritten-for-3-0-0/</link>
             <guid>https://lifewell-docs.aoneahsan.com/zh-Hans/blog/documentation-rewritten-for-3-0-0/</guid>
             <pubDate>Tue, 08 Sep 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[LifeWell 3.0.0 基于新的后端重建，旧文档描述的已不再是现有产品。我们删除了每个页面，并对照代码重新撰写。]]></description>
+            <description><![CDATA[LifeWell 3.0.0 在新后端上重建，旧文档描述的是一个已不存在的产品，因此每一页都依据代码重新写过。]]></description>
             <content:encoded><![CDATA[<p>本站旧版文档描述了已移除的 iOS 应用、当时并未发布的浏览器扩展程序、应用已不再使用的数据库，以及与实际情况几乎相反的数据分析配置。</p>
 <p>这些内容并非有意误导。写下它们之后，产品继续变化，却没有人回来核对。</p>
 <!-- -->

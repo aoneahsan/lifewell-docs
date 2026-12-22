@@ -1,20 +1,20 @@
 # LifeWell
 
-> LifeWell के सार्वजनिक दस्तावेज़। ऐप आपकी ज़िंदगी के लोगों और पलों—परिवार, दोस्तों, यादों और योजनाओं—को उनकी सेहत और भलाई के साथ एक जगह रखता है। वेब और Android पर।
+> LifeWell के सार्वजनिक दस्तावेज़, जो आपके जीवन के लोगों और पलों को एक जगह रखता है: परिवार, दोस्त, यादें और योजनाएँ, वेब और Android पर।
 
 ## दस्तावेज़
 
-- [LifeWell](https://lifewell-docs.aoneahsan.com/hi/intro): LifeWell आपकी ज़िंदगी के लोगों और पलों—परिवार, दोस्त, उनके बारे में आपकी जानकारी, यादें और योजनाएँ—को सेहत व भलाई के साथ एक जगह रखता है। वेब और Android पर, आपके नियंत्रण में।
-- [प्लान](https://lifewell-docs.aoneahsan.com/hi/plans): Free, Pro और Family में क्या मिलता है, Family सीट कैसे काम करती है, मुफ़्त प्लान की सीमा और भुगतान के दो रास्ते। अमेरिकी डॉलर में मासिक या सालाना कीमतें।
-- [सात क्षेत्र](https://lifewell-docs.aoneahsan.com/hi/domains/overview): LifeWell ‘आप’ के आसपास सात क्षेत्रों में व्यवस्थित है—पहले लोग, फिर यादें, रोज़मर्रा और साझा करना; उनके आसपास स्वास्थ्य, मन और जीवन के पड़ाव। छह क्षेत्र बिना डेटा मिटाए बंद हो सकते हैं, साझा करना नहीं।
-- [लोग](https://lifewell-docs.aoneahsan.com/hi/domains/people): LifeWell की शुरुआत—आप, आपके लिए ज़रूरी लोग और उनके बारे में आपकी जानकारी। परिवार और काम के वृक्ष, संपर्क, जगहें, संदेश, समुदाय, पेशेवर और रक्तदान।
-- [यादें](https://lifewell-docs.aoneahsan.com/hi/domains/memories): फ़ोटो, एल्बम, स्क्रैपबुक और वे विवरण जिनसे उन्हें बाद में समझा जा सके—फ़ाइलें आपके अपने Google Drive में रहती हैं।
-- [रोज़मर्रा](https://lifewell-docs.aoneahsan.com/hi/domains/everyday): कैलेंडर, अपॉइंटमेंट, नोट्स, सहेजी जगहें, रिमाइंडर और ख़रीदारी सूची—वह सामान्य हफ़्ता जो बाकी सबको साथ रखता है।
-- [साझा करना](https://lifewell-docs.aoneahsan.com/hi/domains/sharing): बिना स्विच वाला एकमात्र क्षेत्र। लिंक क्या ले जा सकता है, किसके लिए है, पाने वाले को क्या दिखता है, इसे कैसे रोकें और आपके रिकॉर्ड से क्या कभी बाहर नहीं जाता।
-- [पूरा रिकॉर्ड एक्सपोर्ट करें](https://lifewell-docs.aoneahsan.com/hi/your-data/export): LifeWell से अपना पूरा रिकॉर्ड JSON, CSV या PDF में लें। फ़ाइल आपके डिवाइस पर बनती है और उसका फ़ॉर्मैट हर फ़ील्ड के साथ दर्ज है।
-- [LifeWell API](https://lifewell-docs.aoneahsan.com/hi/developers/api): LifeWell REST API का मुख्य पता, सामान्यतः 20 और अधिकतम 50 पंक्तियों के पेज, और हर रास्ते व फ़ील्ड को बताने वाली OpenAPI फ़ाइल।
-- [Zaions के उत्पाद](https://lifewell-docs.aoneahsan.com/hi/ecosystem): Zaions में Ahsan Mahmood के बनाए दूसरे उत्पाद और हर उत्पाद पर जाने का सीधा रास्ता।
-- [Ahsan Mahmood ने बनाया](https://lifewell-docs.aoneahsan.com/hi/about-developer): Ahsan Mahmood ने LifeWell क्यों बनाया, यह यहाँ तक कैसे पहुँचा और Zaions के साथ उनके काम को कहाँ देखें।
+- [LifeWell: लोग और पल एक जगह](https://lifewell-docs.aoneahsan.com/hi/intro): LifeWell आपके जीवन के लोगों और पलों को एक जगह रखता है: परिवार और दोस्त, उनके बारे में आप जो जानते हैं, आपकी यादें और योजनाएँ। वेब पर और Android पर।
+- [प्लान: फ़्री, Pro और फ़ैमिली](https://lifewell-docs.aoneahsan.com/hi/plans): फ़्री, Pro और फ़ैमिली: हर प्लान में क्या है, फ़ैमिली सीटें कैसे काम करती हैं, और भुगतान के दो तरीके। Pro की कीमत 9.99 अमेरिकी डॉलर महीना और फ़ैमिली 8.99 डॉलर प्रति सीट है।
+- [LifeWell रिकॉर्ड के सात हिस्से](https://lifewell-docs.aoneahsan.com/hi/domains/overview): आपके चारों ओर सात हिस्से: पहले लोग, फिर यादें, रोज़मर्रा और शेयरिंग, और उनके आसपास सेहत, मन और जीवन के पड़ाव। छह बंद किए जा सकते हैं, शेयरिंग कभी नहीं।
+- [लोग: परिवार, दोस्त और काम](https://lifewell-docs.aoneahsan.com/hi/domains/people): जहाँ से LifeWell शुरू होता है: आप, ज़रूरी लोग और उनके बारे में आप जो जानते हैं। परिवार और काम के ट्री, रिश्ते, जगहें, संदेश, समुदाय और डायरेक्टरी।
+- [यादें: फ़ोटो, एल्बम और कैप्शन](https://lifewell-docs.aoneahsan.com/hi/domains/memories): फ़ोटो, एल्बम, एक स्क्रैपबुक, और वे कैप्शन, तारीख़ें और लोग जो बाद में उन्हें समझने लायक बनाते हैं, जबकि फ़ाइलें आपकी अपनी Google Drive में रहती हैं।
+- [रोज़मर्रा: कैलेंडर, नोट्स और सूचियाँ](https://lifewell-docs.aoneahsan.com/hi/domains/everyday): कैलेंडर, अपॉइंटमेंट, नोट्स, सहेजी जगहें, रिमाइंडर और खरीदारी की सूची: आम हफ़्ता जो बाकी सब को थामे रखता है, और वह हिस्सा जो लोग सबसे ज़्यादा खोलते हैं।
+- [शेयरिंग: कौन क्या पढ़ सकता है, कब तक](https://lifewell-docs.aoneahsan.com/hi/domains/sharing): बिना स्विच वाला एकमात्र क्षेत्र। लिंक क्या ले जा सकता है, किसके लिए है, पाने वाले को क्या दिखता है, इसे कैसे रोकें और आपके रिकॉर्ड से क्या कभी बाहर नहीं जाता।
+- [अपने LifeWell रिकॉर्ड की कॉपी एक्सपोर्ट करें](https://lifewell-docs.aoneahsan.com/hi/your-data/export): अपने LifeWell रिकॉर्ड की कोई अवधि JSON या CSV की zip फ़ाइल में एक्सपोर्ट करें, या PDF सारांश बनाएँ। हर टेबल की सीमा प्रति एक्सपोर्ट फ़ाइल 5,000 पंक्तियाँ है।
+- [LifeWell API: REST और OpenAPI](https://lifewell-docs.aoneahsan.com/hi/developers/api): LifeWell का REST API: एक बेस पता, कर्सर पेजिंग जिसमें डिफ़ॉल्ट 20 और ज़्यादा से ज़्यादा 50 पंक्तियाँ, और OpenAPI फ़ाइल जो हर रूट बताती है।
+- [Zaions के उत्पाद](https://lifewell-docs.aoneahsan.com/hi/ecosystem): अहसन महमूद Zaions में जो दूसरे प्रोडक्ट बनाते हैं, गेम और मैसेजिंग से लेकर सफ़ाई टूल और डेवलपर पैकेज तक, हर एक के साफ़ लिंक के साथ।
+- [Ahsan Mahmood ने बनाया](https://lifewell-docs.aoneahsan.com/hi/about-developer): अहसन महमूद ने LifeWell क्यों बनाया, तारीख़ वाले पड़ाव जो इसे यहाँ तक लाए, यह कैसे बना है, और Zaions और aoneahsan.com पर उनका बाकी काम कहाँ देखें।
 
 - [साइटमैप](https://lifewell-docs.aoneahsan.com/hi/sitemap)
 - [फ़ीड](https://lifewell-docs.aoneahsan.com/hi/feed)

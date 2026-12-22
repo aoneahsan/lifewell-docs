@@ -1,20 +1,20 @@
 # LifeWell
 
-> LifeWellの公開ドキュメントです。家族、友人、思い出、予定を1か所に残し、その周りに日々の健康も置けます。ウェブとAndroidに対応しています。
+> 人生をともにする人と瞬間を一か所に残す LifeWell の公開ドキュメントです。家族、友人、思い出、予定を、ウェブと Android で。
 
 ## ドキュメント
 
-- [LifeWell](https://lifewell-docs.aoneahsan.com/ja/intro): LifeWellは、家族や友人、その人たちについて知っていること、思い出や予定を1か所に残します。その周りに健康に関することも置ける、ウェブとAndroidのアプリです。
-- [プラン](https://lifewell-docs.aoneahsan.com/ja/plans): 無料、Pro、Familyの内容、Familyの席の仕組み、無料プランの範囲、支払い方法を説明します。料金は米ドルで月払いと年払いがあります。
-- [7つの領域](https://lifewell-docs.aoneahsan.com/ja/domains/overview): LifeWellではあなたを中心に7つの領域があります。まず人、次に思い出、日々のこと、共有があり、健康、心、人生の段階が周りを支えます。共有以外の6つは記録を消さずにオフにできます。
-- [人](https://lifewell-docs.aoneahsan.com/ja/domains/people): LifeWellの出発点。あなた、大切な人、その人について知っていることを残します。家族と仕事の関係図、つながり、場所、会話、コミュニティ、専門職、献血者があります。
-- [思い出](https://lifewell-docs.aoneahsan.com/ja/domains/memories): 写真、アルバム、スクラップブック、あとで読み返せる説明文を残します。ファイル自体は自分のGoogle Driveに保存されます。
-- [日々のこと](https://lifewell-docs.aoneahsan.com/ja/domains/everyday): カレンダー、予定、メモ、保存した場所、リマインダー、買い物リスト。ほかの出来事を支える普段の1週間です。
-- [共有](https://lifewell-docs.aoneahsan.com/ja/domains/sharing): 切り替えのない唯一の領域です。リンクに含められる内容、相手の画面、終了方法、記録から決して出ないものを説明します。
-- [コピーをエクスポートする](https://lifewell-docs.aoneahsan.com/ja/your-data/export): 選んだ期間の記録をJSONまたはCSVでエクスポートするか、PDFの概要を作れます。各テーブルの上限は1回につき5,000行です。
-- [LifeWell API](https://lifewell-docs.aoneahsan.com/ja/developers/api): LifeWell REST APIのベースURL、既定20件・最大50件のカーソル式ページ分割、全ルートとフィールドを記述するOpenAPIファイル。
-- [Zaionsの製品](https://lifewell-docs.aoneahsan.com/ja/ecosystem): Ahsan MahmoodがZaionsで作るほかの製品と、その訪問先を紹介します。
-- [Ahsan Mahmoodが開発](https://lifewell-docs.aoneahsan.com/ja/about-developer): Ahsan MahmoodがLifeWellを作った理由、これまでの歩み、Zaionsでの仕事をご紹介します。
+- [LifeWell：人と瞬間を一か所に](https://lifewell-docs.aoneahsan.com/ja/intro): LifeWell は人生をともにする人と瞬間を一か所に残します。家族や友人、その人について知っていること、思い出や予定を。ウェブでも Android でも使えます。
+- [プラン：無料、Pro、ファミリー](https://lifewell-docs.aoneahsan.com/ja/plans): 無料、Pro、ファミリーの各プランに含まれるもの、ファミリーの席のしくみ、二つの支払い方法。Pro は月 9.99 米ドル、ファミリーは 1 席 8.99 米ドルです。
+- [LifeWell の記録を構成する七つの領域](https://lifewell-docs.aoneahsan.com/ja/domains/overview): あなたを中心に七つの領域。まず人、次に思い出、毎日、共有、そのまわりに健康、こころ、人生の段階。六つはオフにできますが、共有はオフにできません。
+- [人：家族、友人、仕事](https://lifewell-docs.aoneahsan.com/ja/domains/people): LifeWell の始まり。あなた、大切な人、そしてその人について知っていること。家族と仕事の関係図、つながり、場所、メッセージ、コミュニティ、名簿。
+- [思い出：写真、アルバム、キャプション](https://lifewell-docs.aoneahsan.com/ja/domains/memories): 写真、アルバム、スクラップブック、そして後で見返したときに意味がわかるキャプション、日付、人物。ファイル本体はあなた自身の Google ドライブに保存されます。
+- [毎日：カレンダー、メモ、リスト](https://lifewell-docs.aoneahsan.com/ja/domains/everyday): カレンダー、予約、メモ、保存した場所、リマインダー、買い物リスト。ほかのすべてを支える普段の一週間で、いちばんよく開かれる領域です。
+- [共有：誰が何をいつまで読めるか](https://lifewell-docs.aoneahsan.com/ja/domains/sharing): 切り替えのない唯一の領域です。リンクに含められる内容、相手の画面、終了方法、記録から決して出ないものを説明します。
+- [LifeWell の記録のコピーをエクスポートする](https://lifewell-docs.aoneahsan.com/ja/your-data/export): LifeWell の記録を期間を選んで JSON か CSV の zip でエクスポートするか、PDF の要約を作れます。エクスポートファイル 1 つにつき各テーブル 5,000 行が上限です。
+- [LifeWell API：REST と OpenAPI](https://lifewell-docs.aoneahsan.com/ja/developers/api): LifeWell の REST API。ベースアドレスは一つ、カーソル方式のページングは既定 20 行で最大 50 行、すべてのルートを記述した OpenAPI ファイル付き。
+- [Zaionsの製品](https://lifewell-docs.aoneahsan.com/ja/ecosystem): Ahsan Mahmood が Zaions で作っているほかの製品。ゲームやメッセージから掃除ツール、開発者向けパッケージまで、それぞれにわかりやすいリンク付き。
+- [Ahsan Mahmoodが開発](https://lifewell-docs.aoneahsan.com/ja/about-developer): Ahsan Mahmood が LifeWell を作った理由、ここまでの日付つきの歩み、どう作られているか、Zaions と aoneahsan.com でのほかの仕事を見られる場所。
 
 - [サイトマップ](https://lifewell-docs.aoneahsan.com/ja/sitemap)
 - [フィード](https://lifewell-docs.aoneahsan.com/ja/feed)

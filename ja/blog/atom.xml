@@ -1,19 +1,71 @@
 <?xml version="1.0" encoding="utf-8"?><?xml-stylesheet type="text/xsl" href="atom.xsl"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://lifewell-docs.aoneahsan.com/ja/blog/</id>
-    <title>LifeWell · ブログ</title>
-    <updated>2026-09-08T00:00:00.000Z</updated>
+    <title>LifeWell · LifeWell ドキュメントブログ</title>
+    <updated>2026-12-22T00:00:00.000Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <link rel="alternate" href="https://lifewell-docs.aoneahsan.com/ja/blog/"/>
-    <subtitle>LifeWellチームからのお知らせとリリースノート。アプリで変わったことと、その理由をお伝えします。</subtitle>
+    <subtitle>LifeWell チームからのお知らせとリリースノート。アプリとこのドキュメントで何が変わったか、なぜ変えたか、あなたの記録にとって何を意味するか。</subtitle>
     <icon>https://lifewell-docs.aoneahsan.com/ja/img/favicon.ico</icon>
     <rights>© 2026 LifeWell · LifeWell — Zaionsチームが心を込めて開発。ドキュメントはCC BY 4.0で提供しています。</rights>
+    <entry>
+        <title type="html"><![CDATA[カレンダーフィード、API、MCP、Webhook]]></title>
+        <id>https://lifewell-docs.aoneahsan.com/ja/blog/connect-lifewell-to-other-apps/</id>
+        <link href="https://lifewell-docs.aoneahsan.com/ja/blog/connect-lifewell-to-other-apps/"/>
+        <updated>2026-12-22T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[2026年11月19日から、LifeWell の記録をほかのアプリとつなげられます。カレンダーフィード、API 用のアクセストークン、AI アシスタント向けの MCP サーバー、Webhook。]]></summary>
+        <content type="html"><![CDATA[<p>2026年11月19日、LifeWell はアプリの外から記録に届く四つの方法と、それを守る二段階認証を有効にしました。どれもあなたが開くまでは動かず、同じページから閉じられます。</p>
+<!-- -->
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="四つの扉開けるのはあなた">四つの扉、開けるのはあなた<a href="https://lifewell-docs.aoneahsan.com/ja/blog/connect-lifewell-to-other-apps/#%E5%9B%9B%E3%81%A4%E3%81%AE%E6%89%89%E9%96%8B%E3%81%91%E3%82%8B%E3%81%AE%E3%81%AF%E3%81%82%E3%81%AA%E3%81%9F" class="hash-link" aria-label="四つの扉、開けるのはあなたへの直接リンク" title="四つの扉、開けるのはあなたへの直接リンク" translate="no">​</a></h2>
+<p>四つとも<strong>設定 → ほかのアプリ</strong>にあります。</p>
+<ul>
+<li class=""><strong>カレンダーフィード。</strong> カレンダーアプリが購読する読み取り専用のアドレスです。LifeWell の予定が Google カレンダー、Apple カレンダー、Outlook でほかの予定と並びます。カレンダーアプリからは変更できません。<a class="" href="https://lifewell-docs.aoneahsan.com/ja/developers/calendar-feeds/">カレンダーフィード</a>。</li>
+<li class=""><strong>アクセストークンと API。</strong> あなたが権限と有効期限を選んで作ったトークンで、スクリプトが <code>/v1</code> API から記録を読んだり変更したりできます。OpenAPI ファイルがすべてのルートを記述しています。<a class="" href="https://lifewell-docs.aoneahsan.com/ja/developers/api/">LifeWell API</a>。</li>
+<li class=""><strong>MCP 経由の AI アシスタント。</strong> Claude、ChatGPT、Claude Code、Cursor が、頼んだときに記録を読み、変更できます。LifeWell にログインし、同意ページで何を許すかを選びます。削除は先に確認されます。<a class="" href="https://lifewell-docs.aoneahsan.com/ja/developers/mcp/">AI アシスタントを接続する</a>。</li>
+<li class=""><strong>Webhook。</strong> 記録が変わるたびに、あなたのアドレスへ署名付きのメッセージを送ります。サーバーが応答しなければ一日少し再送します。<a class="" href="https://lifewell-docs.aoneahsan.com/ja/developers/webhooks/">Webhook</a>。</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="二段階認証">二段階認証<a href="https://lifewell-docs.aoneahsan.com/ja/blog/connect-lifewell-to-other-apps/#%E4%BA%8C%E6%AE%B5%E9%9A%8E%E8%AA%8D%E8%A8%BC" class="hash-link" aria-label="二段階認証への直接リンク" title="二段階認証への直接リンク" translate="no">​</a></h2>
+<p>二段階認証では、Google でログインしたあとに認証アプリの 6 桁のコードを求めます。誰かが Google アカウントに入っても、記録は開けません。あなたには任意で、管理パネルを扱う人には必須です。<strong>設定 → セキュリティ</strong>で有効にしてください。手順は<a class="" href="https://lifewell-docs.aoneahsan.com/ja/developers/two-step-sign-in/">二段階認証</a>にあります。</p>
+<p>この四つの扉の変更は、新しい順に<a class="" href="https://lifewell-docs.aoneahsan.com/ja/developers/changelog/">開発者向け変更履歴</a>に載っています。</p>]]></content>
+        <author>
+            <name>LifeWellチーム</name>
+            <uri>https://lifewell.aoneahsan.com</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[LifeWell 3.25：人から始まる構成、ツアー、ジョブ]]></title>
+        <id>https://lifewell-docs.aoneahsan.com/ja/blog/lifewell-3-25-people-first/</id>
+        <link href="https://lifewell-docs.aoneahsan.com/ja/blog/lifewell-3-25-people-first/"/>
+        <updated>2026-12-22T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[2026年10月の LifeWell 3.23 から 3.25 までの変更点。メニューは人から始まり、ページには短いツアーが付き、時間のかかるエクスポートはジョブで待ちます。]]></summary>
+        <content type="html"><![CDATA[<p>バージョン 3.25.0 を Google Play とウェブで公開しました。ウェブアプリは自動で更新され、Android アプリも同じ変更を無線アップデートで受け取るので、再インストールは必要ありません。</p>
+<p>最初に気づくのは次の三つの変更です。</p>
+<!-- -->
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="メニューは人から始まります">メニューは人から始まります<a href="https://lifewell-docs.aoneahsan.com/ja/blog/lifewell-3-25-people-first/#%E3%83%A1%E3%83%8B%E3%83%A5%E3%83%BC%E3%81%AF%E4%BA%BA%E3%81%8B%E3%82%89%E5%A7%8B%E3%81%BE%E3%82%8A%E3%81%BE%E3%81%99" class="hash-link" aria-label="メニューは人から始まりますへの直接リンク" title="メニューは人から始まりますへの直接リンク" translate="no">​</a></h2>
+<p>ホームページには「人生をともにする人と、その瞬間を一か所に」と表示されるようになりました。この一文はもともと LifeWell の目的でしたが、メニューはそこから離れていました。今は自分、家族と仕事、思い出から始まります。スマートフォンでは下部のバーに「今日」「人」「話す」「思い出」「その他」が並びます。何があるかは<a class="" href="https://lifewell-docs.aoneahsan.com/ja/domains/people/">人</a>で説明しています。</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="大切なページにツアー">大切なページにツアー<a href="https://lifewell-docs.aoneahsan.com/ja/blog/lifewell-3-25-people-first/#%E5%A4%A7%E5%88%87%E3%81%AA%E3%83%9A%E3%83%BC%E3%82%B8%E3%81%AB%E3%83%84%E3%82%A2%E3%83%BC" class="hash-link" aria-label="大切なページにツアーへの直接リンク" title="大切なページにツアーへの直接リンク" translate="no">​</a></h2>
+<p>ヘッダーにツアーボタンがあり、大切なページは初めて開いたときに一度だけヒントを表示します。ツアーはスマートフォンでもパソコンでも、スキップ、終了、どの手順からでも再開できます。アプリ全体を一度に見たいときは、<a href="https://lifewell.aoneahsan.com/how-lifewell-works" target="_blank" rel="noopener">LifeWell のしくみ</a>が実際の画面で六つの画面をたどります。詳しくは<a class="" href="https://lifewell-docs.aoneahsan.com/ja/getting-started/tours-and-walkthrough/">ページツアーと操作ガイド</a>をご覧ください。</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="ジョブ">ジョブ<a href="https://lifewell-docs.aoneahsan.com/ja/blog/lifewell-3-25-people-first/#%E3%82%B8%E3%83%A7%E3%83%96" class="hash-link" aria-label="ジョブへの直接リンク" title="ジョブへの直接リンク" translate="no">​</a></h2>
+<p>長い期間のエクスポートには時間がかかり、「話す」での長い録音も同じです。どちらも <code>/jobs</code> に表示され、エクスポートが完成すると通知が届くので、ページを離れてあとで戻れます。<a class="" href="https://lifewell-docs.aoneahsan.com/ja/your-data/export/#jobs">コピーをエクスポートする</a>をご覧ください。</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="小さな変更">小さな変更<a href="https://lifewell-docs.aoneahsan.com/ja/blog/lifewell-3-25-people-first/#%E5%B0%8F%E3%81%95%E3%81%AA%E5%A4%89%E6%9B%B4" class="hash-link" aria-label="小さな変更への直接リンク" title="小さな変更への直接リンク" translate="no">​</a></h2>
+<ul>
+<li class="">公開ページは、スクリプトが動く前からすでに描画された状態で届きます。</li>
+<li class="">「記録から共有」はチャットに次の予約へのリンクを送ります。記録のコピーを送ることはありません。</li>
+<li class="">ウェブでは、「話す」で録音している間だけブラウザーがマイクを求めます。</li>
+<li class="">無料の AI クレジットが休んでいるときは、低コストの有料モデルがプランの通常の枠内で答えます。追加で付与されることも、請求されることもありません。</li>
+</ul>
+<p>10月27日から29日の修正を含む全一覧は<a class="" href="https://lifewell-docs.aoneahsan.com/ja/about/changelog/">変更履歴</a>にあります。</p>]]></content>
+        <author>
+            <name>LifeWellチーム</name>
+            <uri>https://lifewell.aoneahsan.com</uri>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[ドキュメントの誤りを直すため、書き直しました]]></title>
         <id>https://lifewell-docs.aoneahsan.com/ja/blog/documentation-rewritten-for-3-0-0/</id>
         <link href="https://lifewell-docs.aoneahsan.com/ja/blog/documentation-rewritten-for-3-0-0/"/>
         <updated>2026-09-08T00:00:00.000Z</updated>
-        <summary type="html"><![CDATA[LifeWell 3.0.0は新しいバックエンドで再構築され、以前のドキュメントには現在の製品と異なる説明が残っていました。全ページを削除し、コードを確認して書き直しました。]]></summary>
+        <summary type="html"><![CDATA[LifeWell 3.0.0 は新しいバックエンドで作り直され、古いドキュメントはもう存在しない製品を説明していたため、すべてのページをコードをもとに書き直しました。]]></summary>
         <content type="html"><![CDATA[<p>以前のサイトには、すでに提供を終了したiOSアプリ、当時は公開されていなかったブラウザー拡張機能、アプリが使わなくなったデータベース、実態とはほぼ逆の分析ツール構成が書かれていました。</p>
 <p>意図して誤った内容を書いたわけではありません。書いたあとに製品が変わり、説明を見直さないままだったのです。</p>
 <!-- -->

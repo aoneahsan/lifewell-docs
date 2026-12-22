@@ -1,20 +1,20 @@
 # LifeWell
 
-> LifeWell 公共文档。它把家人、朋友、回忆和计划留在同一个地方，身心健康的内容围绕在旁。适用于网页和 Android。
+> LifeWell 的公开文档。LifeWell 把您生活中的人和时刻留在同一个地方：家人、朋友、回忆和计划，支持网页和 Android。
 
 ## 文档
 
-- [LifeWell](https://lifewell-docs.aoneahsan.com/zh-Hans/intro): LifeWell 把您生活中的人和时刻留在同一个地方——家人、朋友、您对他们的了解、回忆和计划，身心健康的内容围绕在旁。适用于网页和 Android，由您保管。
-- [方案](https://lifewell-docs.aoneahsan.com/zh-Hans/plans): Free、Pro 和 Family 各包含什么，Family 席位如何运作、免费方案的界限，以及两种付款方式。价格以美元按月或按年列出。
-- [七个领域](https://lifewell-docs.aoneahsan.com/zh-Hans/domains/overview): LifeWell 以您为中心，分为七个领域：人物优先，接着是回忆、日常和分享，健康、心灵与人生阶段围绕在旁。六个领域可以关闭而不删除内容；分享不能关闭。
-- [人物](https://lifewell-docs.aoneahsan.com/zh-Hans/domains/people): LifeWell 从您和重要的人开始，保存您对他们的了解。包括家人与工作关系树、联系人、地点、消息、社区、专业人员和献血者。
-- [回忆](https://lifewell-docs.aoneahsan.com/zh-Hans/domains/memories): 照片、相册、剪贴簿，以及让回忆以后仍能读懂的说明——文件本身留在您自己的 Google Drive 中。
-- [日常](https://lifewell-docs.aoneahsan.com/zh-Hans/domains/everyday): 日历、预约、笔记、收藏地点、提醒和购物清单——把生活中其他事情连在一起的普通一周。
-- [分享](https://lifewell-docs.aoneahsan.com/zh-Hans/domains/sharing): 唯一没有关闭开关的领域。了解链接能包含什么、给谁看、对方会看到什么、如何结束分享，以及哪些内容绝不会离开您的记录。
-- [导出副本](https://lifewell-docs.aoneahsan.com/zh-Hans/your-data/export): 将所选日期范围导出为 JSON 或 CSV，或生成 PDF 摘要。每次导出每张表最多包含 5,000 行。
-- [LifeWell API](https://lifewell-docs.aoneahsan.com/zh-Hans/developers/api): LifeWell REST API 的基础地址、默认每页 20 条且最多 50 条的游标分页，以及描述所有路由和字段的 OpenAPI 文件。
-- [Zaions 的产品](https://lifewell-docs.aoneahsan.com/zh-Hans/ecosystem): Ahsan Mahmood 在 Zaions 开发的其他产品，并提供清晰的访问入口。
-- [由 Ahsan Mahmood 创建](https://lifewell-docs.aoneahsan.com/zh-Hans/about-developer): 了解 Ahsan Mahmood 为何创建 LifeWell、项目走到今天的重要节点，以及他在 Zaions 的其他作品。
+- [LifeWell：把人和时刻留在一起](https://lifewell-docs.aoneahsan.com/zh-Hans/intro): LifeWell 把您生活中的人和时刻留在同一个地方：家人和朋友、您对他们的了解、您的回忆和计划。支持网页和 Android。
+- [方案：免费版、Pro 与家庭版](https://lifewell-docs.aoneahsan.com/zh-Hans/plans): 免费版、Pro 和家庭版各包含什么，家庭版席位如何运作，以及两种付款方式。Pro 每月 9.99 美元，家庭版每个席位 8.99 美元。
+- [LifeWell 记录的七个板块](https://lifewell-docs.aoneahsan.com/zh-Hans/domains/overview): 围绕“您”的七个板块：先是人物，然后是回忆、日常和共享，外围是健康、心灵和人生阶段。其中六个可以关闭，共享不能关闭。
+- [人物：家人、朋友与工作](https://lifewell-docs.aoneahsan.com/zh-Hans/domains/people): LifeWell 的起点：您自己、重要的人，以及您对他们的了解。家庭和工作关系图、关联、地点、消息、社区和名录。
+- [回忆：照片、相册与说明](https://lifewell-docs.aoneahsan.com/zh-Hans/domains/memories): 照片、相册、剪贴簿，以及让日后翻看时仍能看懂的说明、日期和人物。文件本身保存在您自己的 Google 云端硬盘里。
+- [日常：日历、笔记与清单](https://lifewell-docs.aoneahsan.com/zh-Hans/domains/everyday): 日历、预约、笔记、保存的地点、提醒和购物清单：撑起其他一切的普通一周，也是大家打开最多的板块。
+- [共享：谁能看什么，看到什么时候](https://lifewell-docs.aoneahsan.com/zh-Hans/domains/sharing): 唯一没有关闭开关的领域。了解链接能包含什么、给谁看、对方会看到什么、如何结束分享，以及哪些内容绝不会离开您的记录。
+- [导出您的 LifeWell 记录副本](https://lifewell-docs.aoneahsan.com/zh-Hans/your-data/export): 选择一段时间，把 LifeWell 记录导出为 JSON 或 CSV 压缩包，或生成 PDF 摘要。每个导出文件中每张表最多 5,000 行。
+- [LifeWell API：REST 与 OpenAPI](https://lifewell-docs.aoneahsan.com/zh-Hans/developers/api): LifeWell 的 REST API：一个基础地址，游标分页默认 20 行、最多 50 行，以及描述每条路由的 OpenAPI 文件。
+- [Zaions 的产品](https://lifewell-docs.aoneahsan.com/zh-Hans/ecosystem): Ahsan Mahmood 在 Zaions 开发的其他产品，从游戏和通讯到清理工具和开发者软件包，每一个都附有清晰的链接。
+- [由 Ahsan Mahmood 创建](https://lifewell-docs.aoneahsan.com/zh-Hans/about-developer): Ahsan Mahmood 为什么做 LifeWell，一路走来带日期的节点，它是怎么构建的，以及在哪里看到他在 Zaions 和 aoneahsan.com 上的其他作品。
 
 - [网站地图](https://lifewell-docs.aoneahsan.com/zh-Hans/sitemap)
 - [动态](https://lifewell-docs.aoneahsan.com/zh-Hans/feed)

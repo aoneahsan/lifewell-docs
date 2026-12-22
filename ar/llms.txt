@@ -1,20 +1,20 @@
 # LifeWell
 
-> التوثيق العام لـLifeWell، الذي يجمع الأشخاص واللحظات في حياتك: العائلة والأصدقاء والذكريات والخطط، مع جوانب العافية المحيطة بها. للويب وAndroid.
+> الوثائق العامة لـ LifeWell، الذي يحفظ الأشخاص واللحظات في حياتك في مكان واحد: العائلة والأصدقاء والذكريات والخطط، على الويب وعلى Android.
 
 ## التوثيق
 
-- [LifeWell](https://lifewell-docs.aoneahsan.com/ar/intro): يجمع LifeWell الأشخاص واللحظات في حياتك في مكان واحد: عائلتك وأصدقاءك وما تعرفه عنهم وذكرياتك وخططك، مع جوانب العافية حولهم. للويب وAndroid، وسجلك تحت سيطرتك.
-- [الخطط](https://lifewell-docs.aoneahsan.com/ar/plans): ما تتضمنه الخطط المجانية وPro وFamily، وكيف تعمل مقاعد Family، وطريقتا الدفع. الأسعار بالدولار الأمريكي شهرياً أو سنوياً.
-- [المجالات السبعة](https://lifewell-docs.aoneahsan.com/ar/domains/overview): ينتظم LifeWell في سبعة مجالات حولك: الأشخاص أولاً، ثم الذكريات واليوميات والمشاركة، وتحيط بها الصحة والذهن ومراحل الحياة. يمكن إيقاف ستة مجالات دون حذف شيء؛ المشاركة لا تُوقف.
-- [الأشخاص](https://lifewell-docs.aoneahsan.com/ar/domains/people): من هنا يبدأ LifeWell: أنت ومن يهمونك وما تعرفه عنهم. أشجار العائلة والعمل والاتصالات والأماكن والرسائل والمجتمع والمختصون والتبرع بالدم.
-- [الذكريات](https://lifewell-docs.aoneahsan.com/ar/domains/memories): صور وألبومات وسجل قصاصات وتعليقات تجعل الصور قابلة للفهم لاحقاً؛ الملفات نفسها في Google Drive الخاص بك.
-- [اليوميات](https://lifewell-docs.aoneahsan.com/ar/domains/everyday): التقويم والمواعيد والملاحظات والأماكن المحفوظة والتذكيرات وقائمة التسوق — الأسبوع العادي الذي يجمع بقية حياتك.
-- [المشاركة](https://lifewell-docs.aoneahsan.com/ar/domains/sharing): المجال الوحيد بلا مفتاح إيقاف. ما يستطيع الرابط حمله، ولمن يُرسل، وما يراه الطرف الآخر، وكيف توقفه، وما لا يغادر سجلك أبداً.
-- [تصدير كل شيء](https://lifewell-docs.aoneahsan.com/ar/your-data/export): أخرج سجلك كله من LifeWell بصيغة JSON أو CSV أو PDF. يُنشأ الملف على جهازك، وصيغته موثقة حقلاً حقلاً.
-- [واجهة LifeWell البرمجية](https://lifewell-docs.aoneahsan.com/ar/developers/api): واجهة REST لـLifeWell: عنوانها الأساسي، وتقسيم القوائم بمؤشر عند 20 صفاً افتراضياً و50 على الأكثر، وملف OpenAPI الذي يصف كل مسار وحقل.
-- [منتجات Zaions](https://lifewell-docs.aoneahsan.com/ar/ecosystem): المنتجات الأخرى التي يبنيها Ahsan Mahmood في Zaions، مع طريق واضح لزيارة كل منها.
-- [بناه Ahsan Mahmood](https://lifewell-docs.aoneahsan.com/ar/about-developer): لماذا أنشأ Ahsan Mahmood تطبيق LifeWell، وما المحطات التي أوصلته إلى هنا، وأين تجد عمله مع Zaions.
+- [LifeWell: الأشخاص واللحظات في مكان واحد](https://lifewell-docs.aoneahsan.com/ar/intro): يحفظ LifeWell الأشخاص واللحظات في حياتك في مكان واحد: العائلة والأصدقاء، وما تعرفه عنهم، وذكرياتك وخططك. على الويب وعلى Android.
+- [الخطط: المجانية وPro والعائلة](https://lifewell-docs.aoneahsan.com/ar/plans): المجانية وPro والعائلة: ما تتضمنه كل خطة، وكيف تعمل مقاعد العائلة، وطريقتا الدفع. تكلف Pro ‏9.99 دولاراً شهرياً، والعائلة 8.99 دولاراً لكل مقعد.
+- [الأقسام السبعة في سجل LifeWell](https://lifewell-docs.aoneahsan.com/ar/domains/overview): سبعة أقسام حولك أنت: الأشخاص أولاً، ثم الذكريات واليوميات والمشاركة، مع الصحة والعقل ومراحل الحياة حولها. يمكن إيقاف ستة منها، أما المشاركة فلا.
+- [الأشخاص: العائلة والأصدقاء والعمل](https://lifewell-docs.aoneahsan.com/ar/domains/people): حيث يبدأ LifeWell: أنت، والأشخاص المهمّون، وما تعرفه عنهم. شجرتا العائلة والعمل، والروابط، والأماكن، والرسائل، والمجتمع، والأدلة.
+- [الذكريات: الصور والألبومات والتعليقات](https://lifewell-docs.aoneahsan.com/ar/domains/memories): الصور والألبومات ودفتر القصاصات والتعليقات والتواريخ والأشخاص الذين يجعلونها مقروءة لاحقاً، مع بقاء الملفات نفسها في Google Drive الخاص بك.
+- [اليوميات: التقويم والملاحظات والقوائم](https://lifewell-docs.aoneahsan.com/ar/domains/everyday): التقويم والمواعيد والملاحظات والأماكن المحفوظة والتذكيرات وقائمة التسوق: الأسبوع العادي الذي يمسك بكل ما عداه، والقسم الذي يُفتح أكثر من غيره.
+- [المشاركة: من يقرأ ماذا، وحتى متى](https://lifewell-docs.aoneahsan.com/ar/domains/sharing): المجال الوحيد بلا مفتاح إيقاف. ما يستطيع الرابط حمله، ولمن يُرسل، وما يراه الطرف الآخر، وكيف توقفه، وما لا يغادر سجلك أبداً.
+- [تصدير نسخة من سجلك في LifeWell](https://lifewell-docs.aoneahsan.com/ar/your-data/export): صدّر فترة من سجلك في LifeWell بصيغة JSON أو ملف CSV مضغوط، أو أنشئ ملخصاً بصيغة PDF. لكل جدول حد أقصى قدره 5,000 صف في كل ملف تصدير.
+- [واجهة LifeWell البرمجية: REST وOpenAPI](https://lifewell-docs.aoneahsan.com/ar/developers/api): واجهة LifeWell البرمجية من نوع REST: عنوان أساسي واحد، وترقيم بالمؤشر بعشرين صفاً افتراضياً وخمسين كحد أقصى، وملف OpenAPI يصف كل مسار.
+- [منتجات Zaions](https://lifewell-docs.aoneahsan.com/ar/ecosystem): المنتجات الأخرى التي يبنيها أحسن محمود في Zaions، من الألعاب والمراسلة إلى أدوات التنظيف وحزم المطورين، ولكل منها رابط واضح لزيارته.
+- [بناه Ahsan Mahmood](https://lifewell-docs.aoneahsan.com/ar/about-developer): لماذا صنع أحسن محمود LifeWell، والمحطات المؤرخة التي أوصلته إلى هنا، وكيف بُني، وأين تجد أعماله الأخرى مع Zaions وعلى aoneahsan.com.
 
 - [خريطة الموقع](https://lifewell-docs.aoneahsan.com/ar/sitemap)
 - [الموجز](https://lifewell-docs.aoneahsan.com/ar/feed)

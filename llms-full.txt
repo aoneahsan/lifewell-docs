@@ -37,11 +37,171 @@ LifeWell keeps the people and moments of your life in one place. Ahsan Mahmood b
 
 Source: https://lifewell-docs.aoneahsan.com/
 
-Web app
+## What these guides are for
 
-### Rent Party
+These are the public guides to LifeWell, an app on the web and Android for keeping the people and moments of your life in one place. LifeWell starts with you and the people who matter, gives each of them a page, and keeps photos, notes and appointments with the people and days they belong to. Wellbeing, mind and life stages sit around that for anyone who wants them. The guides are written for three kinds of reader. If you are new, they take you from signing in to your first person and your first memory. If you already keep a record, they explain each of the seven areas, what a shared link actually shows, and how export and deletion work, limits included. If you build software, the developer pages cover calendar feeds, the API, webhooks and the MCP server. Nothing here needs an account. Each guide says what LifeWell does and also what it does not do, and each one shows the date it last changed. When a guide and the app disagree, the app is right and the guide is wrong. Go to the LifeWell app · LifeWell plans and prices · The LifeWell project page
 
-It's the one to start when friends want a property game they can stop mid-round and pick up later. Visit Rent Party Details
+## Start here
+
+- What LifeWell is — the seven areas around you, on one page.
+- Use it on the web — any current browser, a Google sign-in, nothing to install.
+- Install on Android — the same record, from Google Play.
+- The first run — five short steps, most of them skippable.
+
+## Popular guides
+
+- People — you, the people who matter, and the family and work trees.
+- Memories — photos, albums and captions, with the files in your own Google Drive.
+- Everyday — calendar, appointments, notes, reminders and the shopping list.
+- Sharing — what a link carries, who sees it and how to end it.
+- Export a copy — JSON, CSV or a PDF summary, capped at 5,000 rows a table.
+- Delete your record — the whole account, or one area while the rest stays.
+- Where your record lives — the database, your Google Drive and the device, named plainly.
+- Privacy and security — what leaves your device, and the claims LifeWell does not make.
+- Offline and sync — what keeps working without a connection, and what waits for one.
+- Plans — Free, Pro and Family, priced in US dollars.
+- Calendar feeds — a read-only feed for Google Calendar, Apple Calendar or Outlook.
+- Moving from another app — dated guides for the family tree, organiser and health record products people leave.
+
+## Questions about these docs
+
+Do I need an account to read these guides? No. Every page here is public. You need an account only to use LifeWell itself, and that is a Google sign-in on the web or in the Android app.
+Is LifeWell a health tracker? No. It starts with you and the people in your life. Health is one of seven areas, there if you want it, and LifeWell does not diagnose anything or give medical advice.
+How much does LifeWell cost? Free is permanent. Pro and Family are paid plans priced in US dollars, monthly or yearly, and the plans guide lists what each one includes.
+Can I get my record out? Yes. Export a chosen date range as JSON or CSV, or make a PDF summary. Each table is capped at 5,000 rows per export, so a long history may need more than one export.
+Is there an iPhone app? No. LifeWell runs in a current web browser and as an Android app on Google Play.
+Where do I report a mistake in a guide? Write through the contact page on the LifeWell site. Each guide also links to its own source on GitHub, where the text can be edited.
+
+## Your first hour, with the guide for each step
+
+The order most people take on their first day. Each step names the guide that explains it, so you can stop at any point and come back.
+- Sign in with Google — Open the app in a current browser or install it from Google Play. Google is the only way in, so there is no password to choose and none for LifeWell to keep.
+- Answer the five setup steps — A welcome, a few words about you, the areas you want, the reminders you might allow, and done. Most steps can be skipped and every answer changed later.
+- Add one person — A name and how they belong in your life is enough. Importing contacts brings names only, and adding someone never contacts them.
+- Keep one memory — Write what happened, with the date and the people in it. Connect Google Drive before you attach a photo, because the file goes to your own Drive.
+- Take the tour, if you like — Important pages carry a short tour you can start, skip or close. The walkthrough page shows the same ground with real screens.
+- Take a first copy — Export a date range as JSON or CSV, or make a PDF summary, so you know from day one that your record leaves with you.
+
+## How the guides are arranged
+
+The sidebar follows the same groups. Each group opens with the guide most people need first.
+- Getting started — Signing in on the web and on Android, the first run, and the tours. Read these once and you will not need them again.
+- The seven areas — One guide for each part of a life LifeWell holds, with what each screen does and what it leaves out.
+- Features — The tools that cross areas: the calendar and appointments, reminders, search, maps, the shopping list and referrals.
+- Concepts — How LifeWell is put together: the data model, privacy and security, offline behaviour, appearance, languages and units.
+- Your data — Where each kind of record is stored, how to export it, and what deleting an area or the whole account removes.
+- Plans and platforms — Free, Pro and Family with every limit written out, and what runs on the web, on Android and where there is no app.
+- Developers — The API, access keys, webhooks, calendar feeds and the MCP server for Claude and ChatGPT, each with its limits.
+- Comparisons — Dated pages on how LifeWell sits beside the apps people already use, with sources and the cases where the other app suits you better.
+
+## The seven areas in brief
+
+Six of them have a switch in settings. Sharing has none, because what you have shown other people must stay in view for you.
+- People — You first, then the people who matter, each with a page for what they told you and what they like. The family tree and the work tree are drawn from the relationships you enter; neither searches for relatives.
+- Memories — Dated entries with your words, the people and the place. Photos and videos live in your Google Drive under a scope that reaches only the files LifeWell created.
+- Everyday — One calendar for the dates already in your record, appointments that keep your questions, notes in one level of folders, reminders and a shopping list.
+- Sharing — A connection between two accounts carries nothing until you choose an item. A link can carry a tracker, your medications or a tree, and every share has its own Revoke.
+- Health — Readings you enter, medicines with inbox prompts, water and food. A reference range you set can sit beside a reading; the app never decides whether a result is safe.
+- Mind — Mood in five plain words, a journal, gratitude, breathing sessions and sleep. Days with nothing in them stay empty and cost you nothing.
+- Life stages — Cycle dates with an estimate that can be wrong when cycles vary, pregnancy week by week, and a baby's feeds, sleep, nappies and growth beside WHO reference curves.
+
+## The web app and the Android app
+
+They are the same application with the same account and the same record. A few things differ because a phone can do what a browser tab cannot.
+- On the web — Current versions of Chrome, Edge, Firefox and Safari. A browser too old to run the app says so at the start screen rather than showing something broken.
+- On Android — Android 9 or later, from Google Play. A device below that cannot install the app, and Play hides the listing rather than explaining why.
+- Reminders with the app closed — Android can deliver a reminder you set even when the app is closed and the phone is offline. A closed browser tab cannot, so on the web medicine prompts wait in the inbox.
+- Permissions on Android — Each one is asked for when you first use what needs it, never at start. Refuse the microphone and you can still type; refuse the camera and you can still pick a photo.
+
+## Where your record lives
+
+Three places hold parts of it. The guides below name each one, and say what LifeWell does not claim.
+- The database, your Drive and the device — Entries live in the database, encrypted in transit and at rest by its provider and read as you. Photos live in your own Drive. App lock and a few quick logs stay on the device. None of it is end-to-end encrypted.
+- Privacy and security — Google-only sign-in, optional two-step sign-in, the device lock and its limits, and the services that process anything at all, named.
+- Offline — When the connection drops, a full-screen message holds the page. With offline logging on, some readings, cycle days and symptoms wait on the device and are sent when it returns; everything else needs the service.
+- Export — A chosen date range as JSON or CSV, or a PDF summary. Each table is capped at 5,000 rows an export, and the file says so when a table reaches it.
+- Delete — Remove one area and keep the rest, or delete the whole live account. Encrypted manual backups may keep an earlier copy until they rotate.
+
+## If something is not working
+
+The questions that reach the contact page most, and the guide that answers each one.
+- A photo will not attach — Photos need Google Drive connected first. If the connection was removed in your Google account, connect it again from the memories screen.
+- A date is missing from my calendar app — Your calendar app decides when it checks a feed, and Google Calendar can take hours. A change in LifeWell appears there on its next check.
+- A shared link stopped opening — A link works until it is ended. Look for it in the sharing controls, where every person and every item sits in one list with a Revoke beside it.
+- The app says it is offline — The message lifts by itself once a real request reaches the app again, and the page carries on without reloading.
+- The language or units are wrong — Language and units are separate settings. Change the language from the menu at the top of any page, and units on your profile.
+- An export looks short — A table stops at 5,000 rows an export. Export a shorter date range, or several, to take a long history out in full.
+- Something else — Write through the contact page on the LifeWell site. Say what you pressed and what you expected, and leave out anything private.
+
+## Plans, in short
+
+Every plan has all seven areas and unlimited entries. Prices are in US dollars, monthly or yearly, and the limits are enforced by the server.
+- Free — Permanent, not a trial: 50 people, 5 GB for photos and files, export at any time and read-only sharing with a doctor or a relative.
+- Pro — $9.99 a month or $99.90 a year for one person: unlimited people, 50 GB, and a copy of your record emailed to you every week.
+- Family — $8.99 a seat a month or $89.90 a seat a year, from three seats, with 200 GB between them. Each seat keeps a private record of its own.
+- Paying — On the web a card payment goes through Polar as the reseller; LifeWell never sees the card number. Where the Android app offers a subscription, Google Play handles it.
+- If you stop paying — Your record stays. You return to the Free limits, so nothing new past them can be added, but nothing already recorded is deleted or hidden.
+
+## Ten languages
+
+The app, its site and these guides come in English, Simplified Chinese, Hindi, Spanish, Arabic, French, Brazilian Portuguese, Russian, Japanese and Urdu.
+- Choosing a language — Use the Language menu at the top of any page. The choice is remembered and follows your account.
+- Right to left — Arabic and Urdu read from right to left, and the whole layout turns with them, not only the text.
+- Units — Metric or imperial is a choice on your profile, kept apart from the language, so reading in English never decides how you weigh yourself.
+
+## What LifeWell does not do
+
+Said here once, so no guide has to bury it. Each line links to the guide that explains the limit.
+- No iPhone app — iOS was removed in July 2026. On an iPhone, the web app in Safari is the same application.
+- No diagnosis — LifeWell records what you enter. It does not diagnose anything, decide whether a reading is safe or give medical advice.
+- No search for relatives — The family tree holds the people and relationships you add. It does not search public records or use DNA.
+- No end-to-end encryption — Your record is encrypted in transit and at rest by the database provider, and every read runs as you. It is not end-to-end encrypted.
+- No booking — An appointment keeps what you arranged elsewhere, with your questions and what to bring. LifeWell does not book anything for you.
+- No offline app — Pages are not saved on the device. A page you have not opened needs a connection, and so does a first start.
+
+## Common tasks, and where they live in the app
+
+The paths below are the ones the guides use. Each guide walks through the screen in full, including what happens when something goes wrong.
+- Put your dates in another calendar — Open Settings, then Other apps, then Calendar feeds, and choose New feed. Copy the address and subscribe to it from Google Calendar, Apple Calendar or Outlook.
+- Show your medications to a doctor — Start a link from the medications page itself, or from the share links page in People. The doctor opens a read-only page, and you end the link when the visit is over.
+- See everything you have shared — The sharing controls page in People lists every person and every item in one place, with a Revoke beside each.
+- Turn on two-step sign-in — Open Settings, then Security, then Two-step sign-in, and scan the code with an authenticator app. Keep the recovery codes somewhere other than the phone.
+- Connect Claude or ChatGPT — Open Settings, then Other apps, then Connect an AI assistant. The address has a copy button, and you choose which parts of your record the assistant may read.
+- Remove one area — Open Settings, then Your data. Export sits above delete on that screen, on purpose, so a copy is one press away before anything goes.
+- Delete the whole account — From Your data, take a copy first, then choose Delete account and type DELETE to confirm. You are signed out when it finishes.
+
+## Words the guides use
+
+A few of them mean something narrower here than they do anywhere else. Record Everything you have written down in LifeWell, across every area. It is your own record, not a clinical one.
+Entry One thing written down: a reading, a note, a memory, a mood.
+Area One of the seven parts of a life LifeWell holds. Six can be switched off.
+Connection A link between two accounts, made by invitation. It carries nothing until you share an item through it.
+Share link A long, unguessable address for a tracker, your medications or a tree. Anyone holding it can open it until you end it.
+Speak it Saying something out loud so LifeWell can propose records from it. Nothing is saved until you read the proposals and press Save.
+Seat One person's place on a Family plan, with a private record of their own that the payer cannot read.
+Scope The part of your record an access key, an assistant or a feed may read. You choose it when you make one, and you can stop each on its own.
+
+## For developers
+
+LifeWell has an open platform. Everything on it acts as one signed-in person, reaches only what that person allowed, and has limits written on the plans page.
+- The API — Read and write your own record over HTTPS with an access key. The guide lists every endpoint, the response shape and the daily request limits.
+- Access keys — How a key is made and scoped, why delete is never implied by write, and the 10-minute rule for showing a key again.
+- Webhooks — Signed messages to your own server when something in your record changes, with retries and a delivery log.
+- The MCP server — Connect Claude or ChatGPT on LifeWell's own connect page and ask about your record in your own words.
+- Two-step sign-in — A six-digit code from an authenticator app on top of Google, recovery codes, and what to do when you change phones.
+
+## Finding your way around these guides
+
+Four ways in when the sidebar is not enough, each of them free to use without an account.
+- Search — The search box at the top looks through the guides, the blog and these pages in your browser, and opens the page you pick with your words highlighted.
+- Every page in one list — The sitemap page lists every guide, comparison and post in one place, which helps when you know roughly what you need but not where it sits.
+- The blog and its feed — Longer pieces on why LifeWell works the way it does. The RSS feed carries each new post to any feed reader you already use.
+- For AI assistants — Some AI assistants read the plain-text files llms.txt and llms-full.txt, which list these guides with a line on each. They make no difference to Google search and change nothing in the app.
+
+## How these guides are kept
+
+The guides are written by the LifeWell team in ten languages and published under CC BY 4.0. Every page shows the date it last changed and links to its own source on GitHub, where a correction can be suggested. When a guide and the app disagree, the app is right, and the guide is the one to fix.
+Last updated 22 December 2026 .
 
 ---
 
@@ -49,11 +209,35 @@ It's the one to start when friends want a property game they can stop mid-round 
 
 Source: https://lifewell-docs.aoneahsan.com/about-developer/
 
-Web app
+About the developer Ahsan built LifeWell after listening to his parents tell the stories of their lives. He wanted those moments kept in a place a family could return to. Visit Ahsan's portfolio Visit Zaions
 
-### Rent Party
+## Why did he make LifeWell?
 
-It's the one to start when friends want a property game they can stop mid-round and pick up later. Visit Rent Party Details
+His father told him stories. So did his mother. Ahsan wanted a way to hold on to those conversations and the people behind them. LifeWell grew from that wish into one place for relationships, memories and the ordinary things that sit beside them. The larger vision is a gift that could pass through generations. Some parts of that vision are still being built. Today, the app keeps a record you can return to, with sharing under your control.
+
+## How has it reached this point?
+
+- 25 August 2025 — the earliest commit in the LifeWell app repository.
+- 19 September 2026 — the rebuilt web app was verified live against its build.
+- 25 October 2026 — the owner confirmed version 3.25.0 live on Google Play.
+- 20 November 2026 — the released web, Android and docs routes were gathered under Get LifeWell.
+
+## How is it built?
+
+LifeWell is a React and TypeScript app on the web and Android. If you enable offline logging, a small set of quick entries can wait on your device until the connection returns. Sharing is a choice you make for each item, and the record remains yours to export.
+
+## Where can you find the other work?
+
+See the other products from Zaions , Ahsan's projects , or GitHub , or LinkedIn .
+
+## How can you contact the team?
+
+Use LifeWell's contact page . Your message belongs with the product it is about.
+
+## LifeWell
+
+The people and moments of your life, kept in one place.
+About LifeWell
 
 ---
 
@@ -259,7 +443,7 @@ Stated here in one place so nothing on this site has to be read hopefully:
 Push notifications Receive-only subscription for team broadcasts; no automatic account-event push Global search The query exists; the page is a declared placeholder Referral member screen The server half is live; there is no screen showing your code Google Play Billing Built and tested against recorded responses; not configured and switched off
 
 Edit this page
-Last updated on Nov 27, 2026
+Last updated on Dec 22, 2026
 
 ---
 
@@ -368,7 +552,7 @@ see Contributing .
 
 The app itself is closed source.
 Edit this page
-Last updated on Nov 27, 2026
+Last updated on Dec 22, 2026
 
 ---
 
@@ -452,7 +636,7 @@ the database.
 Voiding a referral is a server function with no interface, so it is done directly against the database. It
 refuses without a reason attached — a void nobody can explain is one nobody dares undo.
 Edit this page
-Last updated on Nov 27, 2026
+Last updated on Dec 22, 2026
 
 ---
 
@@ -460,18 +644,50 @@ Last updated on Nov 27, 2026
 
 Source: https://lifewell-docs.aoneahsan.com/apps/
 
-LifeWell web app
+One account, wherever you are. Start on the web, carry it on your phone, and keep these guides a tab away. LifeWell web app
 
 ## In your browser
 
 Your people, memories, notes and calendar on any computer. Sign in with Google and pick up where the phone left off.
-Open LifeWell
+Open LifeWell Google Play
+
+## On your Android phone
+
+Log a moment or check on someone from your pocket. The same account, kept in step with the web app.
+Get it on Google Play Documentation
+
+## These docs
+
+How each of the seven areas works, how to export your record, and what LifeWell keeps private.
+You are reading it
 
 ---
 
-# Blog
+# The LifeWell documentation blog
 
 Source: https://lifewell-docs.aoneahsan.com/blog/
+
+## Calendar feeds, the API, MCP and webhooks
+
+December 22, 2026 · 2 min read
+The LifeWell team
+The people who build and maintain LifeWell
+
+On 19 November 2026 LifeWell switched on four ways for something outside the app to reach your record, along with
+two-step sign-in to protect it. None of them is on until you open it, and each one closes from the same page.
+Read more
+
+## LifeWell 3.25: people first, tours and jobs
+
+December 22, 2026 · 2 min read
+The LifeWell team
+The people who build and maintain LifeWell
+
+Version 3.25.0 is on Google Play and on the web. The web app updates by itself, and the Android app takes the same
+changes as an over-the-air update, so nobody has to reinstall anything to get them.
+
+Three changes are the ones you will notice first.
+Read more
 
 ## The documentation was wrong, so it was rewritten
 
@@ -488,15 +704,58 @@ Read more
 
 ---
 
-# Archive
+# Every LifeWell documentation post
 
 Source: https://lifewell-docs.aoneahsan.com/blog/archive/
 
-Web app
+## 2026
 
-### Rent Party
+- September 8 - The documentation was wrong, so it was rewritten
+- December 22 - LifeWell 3.25: people first, tours and jobs
+- December 22 - Calendar feeds, the API, MCP and webhooks
 
-It's the one to start when friends want a property game they can stop mid-round and pick up later. Visit Rent Party Details
+---
+
+# Calendar feeds, the API, MCP and webhooks
+
+Source: https://lifewell-docs.aoneahsan.com/blog/connect-lifewell-to-other-apps/
+
+December 22, 2026 · 2 min read
+The LifeWell team
+The people who build and maintain LifeWell
+
+On 19 November 2026 LifeWell switched on four ways for something outside the app to reach your record, along with
+two-step sign-in to protect it. None of them is on until you open it, and each one closes from the same page.
+
+## Four doors, each opened by you
+
+All four live under Settings → Other apps .
+
+- Calendar feeds. A read-only address your calendar app subscribes to, so LifeWell's events show beside the rest
+of your week in Google Calendar, Apple Calendar or Outlook. The calendar app cannot change them.
+Calendar feeds .
+
+- Access tokens and the API. A token you create, with the scopes you choose and the expiry date you choose, lets
+a script read or change your record through the /v1 API. An OpenAPI file describes every route.
+The LifeWell API .
+
+- An AI assistant, through MCP. Claude, ChatGPT, Claude Code or Cursor can read and change your record when you
+ask it to. You sign in to LifeWell and choose on a consent page what it may do; deletes are confirmed first.
+Connect an AI assistant .
+
+- Webhooks. A signed message to an address you own each time something in your record changes, retried for just
+over a day if your server does not answer. Webhooks .
+
+## Two-step sign-in
+
+Two-step sign-in asks for a six-digit code from an authenticator app after you sign in with Google, so someone who
+gets into your Google account still cannot open your record. It is optional for you and required for everyone who
+runs the admin panel. Turn it on under Settings → Security ; Two-step sign-in
+walks through it.
+
+Every change to these four is listed, newest first, in the developer changelog .
+Edit this page
+Last updated on Dec 22, 2026
 
 ---
 
@@ -571,17 +830,105 @@ Firefox companion and its publication status.
 The iOS pages land on iOS , which gives the date it was removed and the condition for it
 coming back.
 Edit this page
-Last updated on Nov 27, 2026
+Last updated on Dec 22, 2026
 
 ---
 
-# Features
+# LifeWell 3.25: people first, tours and jobs
+
+Source: https://lifewell-docs.aoneahsan.com/blog/lifewell-3-25-people-first/
+
+December 22, 2026 · 2 min read
+The LifeWell team
+The people who build and maintain LifeWell
+
+Version 3.25.0 is on Google Play and on the web. The web app updates by itself, and the Android app takes the same
+changes as an over-the-air update, so nobody has to reinstall anything to get them.
+
+Three changes are the ones you will notice first.
+
+## The menus start with people
+
+The home page now reads "The people and moments of your life, in one place." That sentence was always the point
+of LifeWell, and the menus had drifted away from it. They now start with you, family and work, and memories. On a
+phone the bottom bar reads Today, People, Speak, Memories and More. People explains what lives
+there.
+
+## A tour on the pages that matter
+
+A tour button sits in the header, and each important page shows a one-time hint the first time you open it. A tour
+can be skipped, closed or jumped to any step, on a phone as well as a desktop. To see the whole app at once,
+How LifeWell works walks through it in six screens with real
+screenshots. The page tour and the walkthrough has the details.
+
+## Jobs
+
+An export of a long date range takes a while, and so does a long recording in Speak. Both are now listed on
+/jobs , and a notification arrives when an export is ready, so you can leave the page and come back to it. See
+Export a copy .
+
+## The smaller things
+
+- Public pages arrive already drawn, before any script runs.
+
+- Share something from my record sends a chat a link to an upcoming appointment, never a copy of your record.
+
+- On the web, the browser asks for the microphone only while you record in Speak.
+
+- When the free AI credit is resting, a low-cost paid model answers inside your plan's normal allowance. Nothing
+extra is granted or charged.
+
+The full list, with the fixes from 27 to 29 October, is in the changelog .
+Edit this page
+Last updated on Dec 22, 2026
+
+---
+
+# Features that cross every area
 
 Source: https://lifewell-docs.aoneahsan.com/category/features/
 
+The LifeWell features that cut across more than one area: calendar, reminders, search, chats, the directories, referrals, the shopping list, maps and tools.
+
 ## 📄️Calendar and appointments
 
-Keep dated events and appointments together, with a checklist for questions and notes that belong to each appointment.
+Keep dated events and appointments in one calendar, with a checklist on each appointment for the questions you meant to ask and the results to collect.
+
+## 📄️Reminders
+
+What LifeWell may send you, when, and on which device — three master switches, quiet hours, and why the app never asks Android for an exact alarm.
+
+## 📄️Search
+
+One search across your whole record. The server half is built; the page is not finished yet, and the app says so rather than showing an empty result list.
+
+## 📄️Community and chats
+
+Groups with posts and replies, one-to-one messages between connected accounts, blocking, and a moderation route that never tells an author who reported them.
+
+## 📄️Professionals
+
+A directory of practitioners who listed themselves. LifeWell does not check qualifications; it prints the registration number and links the register to check.
+
+## 📄️Blood donation
+
+A public directory of donors that shows a blood group and an area but never a phone number, requests that reach donors, and a contact release you can withdraw.
+
+## 📄️The referral programme
+
+Invite someone, and a confirmed sign-up earns points, a badge and, past a threshold, a month of a paid plan. Every number is an admin setting, not a constant.
+
+## 📄️The shopping list
+
+A shopping list built from your meal plan, a saved meal or recipe, or written by hand, ticked off in the shop and shared as plain text that needs no account.
+
+## 📄️Maps and places
+
+The Connections view links memories, notes, people, events and the place names you saved, read from the original records. Location history is a separate opt-in.
+
+## 📄️Tools and calculators
+
+LifeWell keeps your health and family records and links one-off calculators on ZTools, a separate maintained site. The old calculator addresses redirect there.
 
 ---
 
@@ -589,49 +936,123 @@ Keep dated events and appointments together, with a checklist for questions and 
 
 Source: https://lifewell-docs.aoneahsan.com/category/get-started/
 
+Open LifeWell, sign in with Google, and know what the first five screens are asking, on the web or Android, plus a short tour and the page walkthrough.
+
 ## 📄️Use LifeWell on the web
 
-Open LifeWell in any current browser, sign in with Google, and start recording. No download, no account form, nothing to configure.
+Open LifeWell in any current browser and sign in with Google to start recording. There is no download, no password form and nothing to configure first.
+
+## 📄️Install on Android
+
+LifeWell on Android is a Capacitor build of the same app. Get it from Google Play, sign in with Google, and the record is the same one the web build reads.
+
+## 📄️The first run
+
+What LifeWell asks the first time you sign in: five short steps, most of them skippable, what each answer changes, and where to change it in settings later.
+
+## 📄️A short tour
+
+The dashboard, the menu grouped by area, the top bar and the one control that changes how LifeWell looks: where things are before you go looking for them.
+
+## 📄️The page tour and the walkthrough
+
+Two ways to learn LifeWell: a short page tour from the signpost button in the top bar, and How LifeWell works, six screens with real screenshots of the app.
 
 ---
 
-# How it works
+# How LifeWell works underneath
 
 Source: https://lifewell-docs.aoneahsan.com/category/how-it-works/
 
+How LifeWell works underneath: the architecture, the data model, privacy and security, offline behaviour, the appearance panel, and language and units.
+
 ## 📄️Architecture
 
-A static single-page app over Postgres, with edge functions only where the browser must not hold something. What runs where, and why there is no server of our own.
+A static single-page app over Postgres, with edge functions only where the browser must not hold something: what runs where, and why there is no server.
+
+## 📄️The data model
+
+How LifeWell stores a life in Postgres: one table per idea, one store behind every tracker, and the three decisions that shape everything built above them.
+
+## 📄️Privacy and security
+
+What leaves your device and what does not: Google sign-in with no password, per-row database rules, scrubbed analytics, and the claims LifeWell does not make.
+
+## 📄️Offline and sync
+
+LifeWell pauses the app when the connection is lost and resumes without a reload when it returns, with an optional way to keep quick logs on this device.
+
+## 📄️Appearance
+
+One icon and one panel for theme, colour, corner radius, density, text size, typeface, surface style and motion. Applied before the first paint.
+
+## 📄️Language and units
+
+LifeWell offers ten languages across its app, docs and browser extension, with right-to-left layouts for Arabic and Urdu. Units stay separate from language.
 
 ---
 
-# Platforms
+# Platforms: web, Android and more
 
 Source: https://lifewell-docs.aoneahsan.com/category/platforms/
 
+Where LifeWell runs: the web app in current browsers, Android from Google Play, the built but unpublished browser extension, and why the iOS app was removed.
+
 ## 📄️Web
 
-Use LifeWell in a browser, with the web-specific reminder, sharing and offline behavior explained.
+Use LifeWell in current Chrome, Edge, Firefox or Safari, with the same account as on Android, and read how reminders, sharing and offline behave in a browser.
+
+## 📄️Android
+
+LifeWell on Android: the same app and record as the web, from Google Play. Minimum Android 9, the permissions it asks for, local reminders and signed updates.
+
+## 📄️iOS
+
+iOS was removed from LifeWell on 2026-07-16: no iPhone app, no TestFlight build and no waiting list. It returns once an Apple Developer account exists.
+
+## 📄️Browser extension
+
+The LifeWell companion for Chrome and Firefox is built but not yet in either store. What it keeps in your browser, and how it connects to your LifeWell account.
 
 ---
 
-# Reference
+# Reference: exports, addresses, services
 
 Source: https://lifewell-docs.aoneahsan.com/category/reference/
+
+Reference for LifeWell: the export file format, the ninety-nine frozen public addresses and their redirects, and every outside service the app talks to.
 
 ## 📄️The export file format
 
 What is in a LifeWell export, field by field and table by table — the JSON header, the CSV archive, what the PDF leaves out, and what no format ever contains.
 
+## 📄️Addresses that do not move
+
+The original ninety-nine public LifeWell addresses still resolve after the rebuild, and nineteen permanent redirects keep moved URLs working for links.
+
+## 📄️Third-party services
+
+Every outside service LifeWell talks to, from Supabase to Google sign-in: what each is for, what it receives, and why one with no key is skipped, not broken.
+
 ---
 
-# Your data
+# Your data: export, delete and locate
 
 Source: https://lifewell-docs.aoneahsan.com/category/your-data/
 
+Your LifeWell data: how to export a copy as JSON, CSV or PDF, how to delete your account or one area, and where each part of your record is kept.
+
 ## 📄️Export a copy
 
-Export a selected date range as JSON or CSV, or make a PDF summary. Each table is capped at 5,000 rows per export.
+Export a selected date range of your LifeWell record as JSON or a CSV zip, or make a PDF summary. Each table is capped at 5,000 rows per export file.
+
+## 📄️Delete your record
+
+Delete your whole account, or one of the seven areas and keep the rest. What each one removes, what it deliberately keeps, and where each stands today.
+
+## 📄️Where your record lives
+
+Your record lives in a Postgres database, photos in your Google Drive, and limited queued quick logs on your device when offline logging is enabled.
 
 ---
 
@@ -2056,7 +2477,7 @@ different appearance on your laptop and phone; that device keeps its own choice.
 AA contrast and a 44-pixel minimum touch target are the floors every screen is built to, along with visible
 focus, full keyboard operation and a layout that holds from 320 to 1920 pixels wide.
 Edit this page
-Last updated on Nov 27, 2026
+Last updated on Dec 22, 2026
 
 ---
 
@@ -2139,7 +2560,7 @@ Modals, tabs, filters, sorting, pagination and search terms live in the address 
 state. Refreshing a page does not lose your place, and a link to what you are looking at is a link to what you
 are looking at.
 Edit this page
-Last updated on Nov 27, 2026
+Last updated on Dec 22, 2026
 
 ---
 
@@ -2218,7 +2639,7 @@ and go stale on the first change.
 medications and trees — and none of them is location.
 
 Edit this page
-Last updated on Nov 27, 2026
+Last updated on Dec 22, 2026
 
 ---
 
@@ -2276,7 +2697,7 @@ reduced-motion setting that removes animation without removing information.
 
 Charts carry a readable table of the same numbers, so a chart is never the only way to reach a value.
 Edit this page
-Last updated on Nov 27, 2026
+Last updated on Dec 22, 2026
 
 ---
 
@@ -2331,7 +2752,7 @@ view. On reconnect, LifeWell replays queued writes and refreshes active reads wi
 There is no cached offline copy of the whole app and no background sync while the tab is closed. The supported
 quick-log queue is a narrow way to keep a small entry through a temporary loss of connection.
 Edit this page
-Last updated on Nov 27, 2026
+Last updated on Dec 22, 2026
 
 ---
 
@@ -2441,7 +2862,7 @@ Where your record lives .
 The legal pages are /privacy and
 /terms . They are written to be read, not to be survived.
 Edit this page
-Last updated on Nov 27, 2026
+Last updated on Dec 22, 2026
 
 ---
 
@@ -3131,7 +3552,7 @@ The app's menu puts Notes under Memories . This guide also covers them here beca
 ordinary details around an appointment or a place. They remain written notes in either context; opening
 them from the menu does not turn them into photos or scrapbook items.
 Edit this page
-Last updated on Dec 19, 2026
+Last updated on Dec 22, 2026
 
 ---
 
@@ -3212,7 +3633,7 @@ You can include health records from a selected date range in an export . JSON an
 CSV include the supported table fields, with a 5,000-row cap per table. The PDF is a shorter summary for an
 appointment; it leaves out some private fields and high-volume rows.
 Edit this page
-Last updated on Nov 27, 2026
+Last updated on Dec 22, 2026
 
 ---
 
@@ -3269,7 +3690,7 @@ there is no second geographic copy.
 
 To see how a memory connects to its people, date and place, read Maps and places .
 Edit this page
-Last updated on Dec 19, 2026
+Last updated on Dec 22, 2026
 
 ---
 
@@ -3317,7 +3738,7 @@ shows it back to you in a shape you can read; it does not have an opinion about 
 If a number would be useful to you, the trackers in Health will hold one — that is your choice
 to make rather than the app's.
 Edit this page
-Last updated on Nov 27, 2026
+Last updated on Dec 22, 2026
 
 ---
 
@@ -3386,7 +3807,7 @@ The first run .
 
 A person meeting both finds the same sentence in both places, which is deliberate.
 Edit this page
-Last updated on Nov 27, 2026
+Last updated on Dec 22, 2026
 
 ---
 
@@ -3512,7 +3933,7 @@ Blood donation .
 Everything above answers to one sharing model, which is an area of its own: Sharing .
 Nothing here is visible to another account unless you made it so.
 Edit this page
-Last updated on Nov 27, 2026
+Last updated on Dec 22, 2026
 
 ---
 
@@ -3674,7 +4095,7 @@ database to record a share of any of them.
 
 What each tree level and the medication box leave out is listed in What a link can carry .
 Edit this page
-Last updated on Nov 27, 2026
+Last updated on Dec 22, 2026
 
 ---
 
@@ -3728,7 +4149,7 @@ nothing about you.
 A partner or a family member can be given read access to part of this area rather than all of it. That is a
 sharing decision rather than a life-stage one — see Sharing .
 Edit this page
-Last updated on Nov 28, 2026
+Last updated on Dec 22, 2026
 
 ---
 
@@ -3736,11 +4157,129 @@ Last updated on Nov 28, 2026
 
 Source: https://lifewell-docs.aoneahsan.com/ecosystem/
 
+The other places Ahsan Mahmood builds more than LifeWell. Each of these Zaions products has its own job. Find the one you came for, or look around.
 Web app
 
 ## Rent Party
 
 It's the one to start when friends want a property game they can stop mid-round and pick up later. Visit Rent Party Details
+Web app and package
+
+## Native Update
+
+It's the one a Capacitor team reaches for when a fix cannot wait for store review. Visit Native Update Details
+Developer
+
+## Ahsan Mahmood
+
+It's the one that leads to a person: Ahsan Mahmood, whose every job comes with thirty days of bug fixes at no charge. Visit aoneahsan.com Details
+Web app
+
+## LabFlow
+
+It's the one a diagnostic lab runs on when every sample must travel from order to released result in one system. Visit LabFlow Details
+Browser extension
+
+## Video Controls Plus
+
+It's the one to install when a video needs slowing, looping and notes pinned to exact timestamps. Visit Video Controls Plus Details
+Web app
+
+## ZTools
+
+It's the one to bookmark when you need a quick converter and want to know whether your text leaves the browser. Visit ZTools Details
+Desktop app and CLI
+
+## windowsweep
+
+It's the one to run when a Windows machine has quietly lost disk space and you want each path named first. Visit windowsweep Details
+Web app
+
+## AchatAI
+
+It's the one you open when you want to talk to someone without giving them your phone number. Visit AchatAI Details
+Web app
+
+## ClearHire
+
+It's the one to point a recruiter at when you want a former employer to stand behind your title and dates. Visit ClearHire Details
+Mobile app
+
+## NetCage
+
+It's the one you turn to when a single Android app should lose its internet and nothing else should. Visit NetCage Details
+Web app
+
+## HabitForge
+
+It's the one to keep open when you want to see at a glance where you kept going and where you stopped. Visit HabitForge Details
+WordPress plugin and web app
+
+## Empora
+
+It's the one a WooCommerce shop owner installs to switch store modules on from a single plugin. Visit Empora Details
+Web app
+
+## Trizlink
+
+It's the one to use when a printed QR code must keep working after the page it points to changes. Visit Trizlink Details
+Mobile app
+
+## CallVault
+
+It's the one you need when a call you recorded on Android has to be found again, notes and all. Visit CallVault Details
+Web app
+
+## PregnancyPal
+
+It's the one to open as each pregnancy week arrives, with exercise and food for that stage beside your log. Visit PregnancyPal Details
+Web app
+
+## Tilawah
+
+It's the one to open when you want to learn Tajweed at your own pace and book a teacher for live recitation. Visit Tilawah Details
+Desktop app and CLI
+
+## macleanup
+
+It's the one to run when your Mac is short of space and you want a dry run before a single file is touched. Visit macleanup Details
+Desktop app and CLI
+
+## linux-cleanup
+
+It's the one to run when your Linux disk is filling with caches and you want the list before anything goes. Visit linux-cleanup Details
+Mobile app
+
+## Waylock
+
+It's the one being tested for a day of many stops in the right order; it is in internal testing, with no public install yet. Visit Waylock Details
+Package
+
+## Capacitor Auth Manager
+
+It's the one a Capacitor developer adds so that one Google sign-in works in a browser build and both phone builds. Visit Capacitor Auth Manager Details
+Mobile app
+
+## Eat This
+
+It's the one to ask when you know which nutrient you are short of and want the foods that carry it. Visit Eat This Details
+Web app
+
+## SlackVault
+
+It's the one with a single $0 plan: a Slack team can bring in its official export, then save one channel or everything as a file. Visit SlackVault Details
+Mobile app
+
+## SMS App
+
+It's the one to use when one message has to reach a long list of Pakistani mobile numbers from your own Android phone. Visit SMS App Details
+Package
+
+## Strata Storage
+
+It's the one a web or Capacitor developer installs when local data must sit behind one interface on every platform. Visit Strata Storage Details
+
+Who built LifeWell
 
 ---
 
@@ -3748,11 +4287,29 @@ It's the one to start when friends want a property game they can stop mid-round 
 
 Source: https://lifewell-docs.aoneahsan.com/ecosystem/achat/
 
-Web app
+More from Zaions AChat keeps a conversation close to the people you choose. A username, invite link or QR code can be enough to find them, with no phone number needed.
 
-### Rent Party
+## Who is AChat for?
 
-It's the one to start when friends want a property game they can stop mid-round and pick up later. Visit Rent Party Details
+It is a messaging app for the web and Android, centred on people you have chosen.
+
+## How can someone find you?
+
+A username works. So does an invite link or a QR code — no phone number is needed.
+
+## What if you want a room without an account?
+
+An anonymous room can be opened before anyone makes an account.
+
+## Where does AchatAI fit beside LifeWell?
+
+LifeWell keeps your own notes about people and moments. AChat is for talking with chosen people, including a room opened without an account.
+Visit AchatAI See all products from Zaions
+
+## At a glance
+
+AchatAI Web app Source checked 2026-11-25
+Read AchatAI docs
 
 ---
 
@@ -3760,11 +4317,29 @@ It's the one to start when friends want a property game they can stop mid-round 
 
 Source: https://lifewell-docs.aoneahsan.com/ecosystem/aoneahsan-portfolio/
 
-Web app
+More from Zaions Ahsan Mahmood is a full-stack developer in Lahore, Pakistan, and LifeWell is one of his products. His site, aoneahsan.com, shows the others and his services.
 
-### Rent Party
+## What can you look at first?
 
-It's the one to start when friends want a property game they can stop mid-round and pick up later. Visit Rent Party Details
+Start with his products: 29 are live, and each one is his own work from design to release. You will find them on the web, on Google Play and in three browser extension stores. His npm account adds 25 packages.
+
+## How does he build for several platforms?
+
+From one React and TypeScript codebase, which becomes a web app, an Android app and a browser extension.
+
+## What do you receive as a client?
+
+All of the code with the history of every change, and a README written so that another developer can take over. Bug fixes are free for thirty days. A small feature with clear limits starts at $800; any other work is quoted once you have talked it through on a call.
+
+## How does his site relate to LifeWell?
+
+The page about the developer in these docs tells why he made LifeWell. His own site is about the work he can do for you.
+Visit aoneahsan.com See all products from Zaions
+
+## At a glance
+
+Ahsan Mahmood Developer Source checked 2026-12-19
+Read aoneahsan.com docs
 
 ---
 
@@ -3772,11 +4347,29 @@ It's the one to start when friends want a property game they can stop mid-round 
 
 Source: https://lifewell-docs.aoneahsan.com/ecosystem/callvault/
 
-Web app
+More from Zaions CallVault gives an Android call a place in your phone library, where you can play it back, add a note and find it again. Recordings stay on your phone.
 
-### Rent Party
+## What does CallVault record?
 
-It's the one to start when friends want a property game they can stop mid-round and pick up later. Visit Rent Party Details
+On Android, the recording depends on the audio source your phone makes available.
+
+## How do you find a call later?
+
+The phone library lets you play, search, add notes and export. A detail is easier to return to when it has a place.
+
+## Where are recordings kept?
+
+They remain on your phone unless you choose private cloud backup.
+
+## Where does CallVault fit beside LifeWell?
+
+LifeWell keeps the people and moments around a call. CallVault keeps the Android recording itself in a phone library you can search.
+Visit CallVault See all products from Zaions
+
+## At a glance
+
+CallVault Mobile app Source checked 2026-11-25
+Read CallVault docs
 
 ---
 
@@ -3784,11 +4377,29 @@ It's the one to start when friends want a property game they can stop mid-round 
 
 Source: https://lifewell-docs.aoneahsan.com/ecosystem/capacitor-auth-manager/
 
-Web app
+More from Zaions Capacitor Auth Manager gives app makers one Google sign-in call across web, Android and iOS. The current provider scope is narrow and stated plainly.
 
-### Rent Party
+## What does the package handle?
 
-It's the one to start when friends want a property game they can stop mid-round and pick up later. Visit Rent Party Details
+The package gives web, Android and iOS apps a shared Google sign-in call.
+
+## Does it need Firebase?
+
+Firebase is not a required dependency for that call.
+
+## Which providers work in version 3.x?
+
+Google is the enabled provider in the 3.x line. That is the scope today.
+
+## Where does Capacitor Auth Manager fit beside LifeWell?
+
+LifeWell is an app you sign in to. This package is for the people building app sign-in, with Google as its current provider.
+Visit Capacitor Auth Manager See all products from Zaions
+
+## At a glance
+
+Capacitor Auth Manager Package Source checked 2026-11-25
+Read Capacitor Auth Manager docs
 
 ---
 
@@ -3796,11 +4407,29 @@ It's the one to start when friends want a property game they can stop mid-round 
 
 Source: https://lifewell-docs.aoneahsan.com/ecosystem/clearhire/
 
-Web app
+More from Zaions ClearHire turns your work history into a structured profile and an ATS-friendly resume, with tools for the job-search steps that take more than one draft.
 
-### Rent Party
+## What is ClearHire for?
 
-It's the one to start when friends want a property game they can stop mid-round and pick up later. Visit Rent Party Details
+It is a place to build a sharper resume and be discovered.
+
+## How is a resume put together?
+
+Your profile is structured, and the resume builder follows an ATS-friendly format.
+
+## What else is available?
+
+Its career tools cover steps such as bullet writing and ATS checks; the source lists more than 50.
+
+## Where does ClearHire fit beside LifeWell?
+
+LifeWell keeps people and work in your personal record. ClearHire turns work history toward a structured resume and job search.
+Visit ClearHire See all products from Zaions
+
+## At a glance
+
+ClearHire Web app Source checked 2026-12-16
+Read ClearHire docs
 
 ---
 
@@ -3808,11 +4437,29 @@ It's the one to start when friends want a property game they can stop mid-round 
 
 Source: https://lifewell-docs.aoneahsan.com/ecosystem/eatthis/
 
-Web app
+More from Zaions Eat This starts with the question you have about food (a nutrient, a feeling or the time of day), then shows what one serving gives and a cheaper pick.
 
-### Rent Party
+## How can you look for food?
 
-It's the one to start when friends want a property game they can stop mid-round and pick up later. Visit Rent Party Details
+Start with a nutrient, a feeling or a time of day. The food search follows that question.
+
+## What does a serving show?
+
+The result shows what one serving contributes, so the amount has context.
+
+## When should the question go elsewhere?
+
+It points out a cheaper pick and says when a question belongs with a doctor.
+
+## Where does Eat This fit beside LifeWell?
+
+LifeWell keeps food entries beside the rest of your record. Eat This starts with a question about what to eat and what one serving gives.
+Visit Eat This See all products from Zaions
+
+## At a glance
+
+Eat This Mobile app Source checked 2026-11-25
+Read Eat This docs
 
 ---
 
@@ -3820,11 +4467,29 @@ It's the one to start when friends want a property game they can stop mid-round 
 
 Source: https://lifewell-docs.aoneahsan.com/ecosystem/empora/
 
-Web app
+More from Zaions Empora puts store tools in one WooCommerce plugin for WordPress. A merchant chooses the modules to turn on, instead of carrying every option into the shop.
 
-### Rent Party
+## What does Empora bring together?
 
-It's the one to start when friends want a property game they can stop mid-round and pick up later. Visit Rent Party Details
+Store functions sit together in one WooCommerce WordPress plugin.
+
+## Can a merchant choose modules?
+
+A merchant switches on the modules the shop needs. The rest can stay off.
+
+## What does its dashboard handle?
+
+The web dashboard covers licences and optional connections to stores.
+
+## Where does Empora fit beside LifeWell?
+
+LifeWell is a personal place for people and moments. Empora has a different desk: a merchant choosing tools for a WooCommerce store.
+Visit Empora See all products from Zaions
+
+## At a glance
+
+Empora WordPress plugin and web app Source checked 2026-11-25
+Read Empora docs
 
 ---
 
@@ -3832,11 +4497,29 @@ It's the one to start when friends want a property game they can stop mid-round 
 
 Source: https://lifewell-docs.aoneahsan.com/ecosystem/habitforge/
 
-Web app
+More from Zaions HabitForge makes consistency visible as a rope. Each check-in thickens it and a gap leaves a visible fray, with friends, challenges and a way to leave them.
 
-### Rent Party
+## What is the rope for?
 
-It's the one to start when friends want a property game they can stop mid-round and pick up later. Visit Rent Party Details
+It turns repeated check-ins into a rope you can look at.
+
+## What changes with a check-in?
+
+A check-in thickens the rope; a gap leaves a visible fray.
+
+## Can other people take part?
+
+There are friends, challenges and a leaderboard — and a way to leave it.
+
+## Where does HabitForge fit beside LifeWell?
+
+LifeWell lets a record have gaps without turning them into a verdict. HabitForge makes the pattern of check-ins visible as a rope.
+Visit HabitForge See all products from Zaions
+
+## At a glance
+
+HabitForge Web app Source checked 2026-11-10
+Read HabitForge docs
 
 ---
 
@@ -3844,11 +4527,29 @@ It's the one to start when friends want a property game they can stop mid-round 
 
 Source: https://lifewell-docs.aoneahsan.com/ecosystem/labflow/
 
-Web app
+More from Zaions LabFlow follows diagnostic lab work from a patient and order through sample, result and release. Each hand-off has a place, and every result is validated.
 
-### Rent Party
+## What work does LabFlow cover?
 
-It's the one to start when friends want a property game they can stop mid-round and pick up later. Visit Rent Party Details
+Diagnostic lab work runs through it from start to finish.
+
+## What stays together in the system?
+
+Patient, order, sample and result records sit in the same system.
+
+## How does a result reach release?
+
+A result moves through validation from draft to release.
+
+## Where does LabFlow fit beside LifeWell?
+
+LifeWell keeps a person’s own health record. LabFlow follows the diagnostic lab’s order, sample, validation and result.
+Visit LabFlow See all products from Zaions
+
+## At a glance
+
+LabFlow Web app Source checked 2026-11-10
+Read LabFlow docs
 
 ---
 
@@ -3856,11 +4557,29 @@ It's the one to start when friends want a property game they can stop mid-round 
 
 Source: https://lifewell-docs.aoneahsan.com/ecosystem/linux-cleanup/
 
-Web app
+More from Zaions linux-cleanup clears Linux disk and cache space by first naming the paths it could touch. The dry-run lets you read the list before anything is removed.
 
-### Rent Party
+## What is linux-cleanup for?
 
-It's the one to start when friends want a property game they can stop mid-round and pick up later. Visit Rent Party Details
+It clears Linux disk and cache space with a developer-aware catalogue.
+
+## What does it show before a change?
+
+Before anything changes, it tells you which paths it would touch.
+
+## How is deletion controlled?
+
+A real dry-run and one deletion chokepoint keep the actual removal in a single place.
+
+## Where does linux-cleanup fit beside LifeWell?
+
+LifeWell keeps personal entries that can be read back. linux-cleanup deals with a different kind of keeping — deciding which disk paths may go.
+Visit linux-cleanup See all products from Zaions
+
+## At a glance
+
+linux-cleanup Desktop app and CLI Source checked 2026-11-26
+Read linux-cleanup docs
 
 ---
 
@@ -3868,11 +4587,29 @@ It's the one to start when friends want a property game they can stop mid-round 
 
 Source: https://lifewell-docs.aoneahsan.com/ecosystem/macleanup/
 
-Web app
+More from Zaions macleanup takes a cautious approach to a Mac: inspect the proposed cleanup before choosing anything to remove. Personal folders are refused outright.
 
-### Rent Party
+## What does macleanup maintain?
 
-It's the one to start when friends want a property game they can stop mid-round and pick up later. Visit Rent Party Details
+It handles macOS cleanup and maintenance with a cautious default.
+
+## How is cleanup previewed?
+
+The section catalogue lets you see the proposed work first.
+
+## Which folders stay out of reach?
+
+Personal folders are refused outright, regardless of the cleanup choice.
+
+## Where does macleanup fit beside LifeWell?
+
+LifeWell keeps a personal record. macleanup looks at files a Mac can clear and refuses to take personal folders with them.
+Visit macleanup See all products from Zaions
+
+## At a glance
+
+macleanup Desktop app and CLI Source checked 2026-12-16
+Read macleanup docs
 
 ---
 
@@ -3880,11 +4617,29 @@ It's the one to start when friends want a property game they can stop mid-round 
 
 Source: https://lifewell-docs.aoneahsan.com/ecosystem/native-update/
 
-Web app
+More from Zaions Native Update helps a Capacitor app carry a supported bundle update to the people using it. Store updates have their own path beside that flow.
 
-### Rent Party
+## What does Native Update ship?
 
-It's the one to start when friends want a property game they can stop mid-round and pick up later. Visit Rent Party Details
+It handles Capacitor app updates without waiting for a store release for every bundle.
+
+## How can a bundle reach users?
+
+A supported bundle can be delivered over the air.
+
+## What happens with store updates?
+
+The product also covers in-app prompts for a store update and review.
+
+## Where does Native Update fit beside LifeWell?
+
+LifeWell has a web and Android release path. Native Update is a tool for people shipping Capacitor app bundles and store prompts.
+Visit Native Update See all products from Zaions
+
+## At a glance
+
+Native Update Web app and package Source checked 2026-11-10
+Read Native Update docs
 
 ---
 
@@ -3892,11 +4647,29 @@ It's the one to start when friends want a property game they can stop mid-round 
 
 Source: https://lifewell-docs.aoneahsan.com/ecosystem/netcage/
 
-Web app
+More from Zaions NetCage lets you refuse a selected Android app access to Wi-Fi, mobile data or both while the rest of the phone stays online, with rules for days and times.
 
-### Rent Party
+## What can NetCage refuse?
 
-It's the one to start when friends want a property game they can stop mid-round and pick up later. Visit Rent Party Details
+It can block connections for a selected Android app while other apps stay online.
+
+## Can Wi-Fi and mobile data differ?
+
+Choose Wi-Fi, mobile data or both for a rule.
+
+## Can rules follow a schedule?
+
+Profiles group app rules and can apply them on selected days and times.
+
+## Where does NetCage fit beside LifeWell?
+
+LifeWell needs a connection for many of its screens. NetCage gives Android users a separate choice about which app may use Wi-Fi or mobile data.
+Visit NetCage See all products from Zaions
+
+## At a glance
+
+NetCage Mobile app Source checked 2026-11-25
+Read NetCage docs
 
 ---
 
@@ -3904,11 +4677,29 @@ It's the one to start when friends want a property game they can stop mid-round 
 
 Source: https://lifewell-docs.aoneahsan.com/ecosystem/pregnancypal/
 
-Web app
+More from Zaions PregnancyPal keeps week-by-week information and personal entries together during pregnancy. It gives a place for the details you want to remember.
 
-### Rent Party
+## What is PregnancyPal for?
 
-It's the one to start when friends want a property game they can stop mid-round and pick up later. Visit Rent Party Details
+It is a companion for the changing weeks of pregnancy.
+
+## What can you follow each week?
+
+Week-by-week information includes nutrition and exercise.
+
+## What can you write down?
+
+You can keep vitals, symptoms, mood and appointments in the same record.
+
+## Where does PregnancyPal fit beside LifeWell?
+
+LifeWell keeps life stages among the seven areas around you. PregnancyPal concentrates on the weeks of pregnancy and the details you choose to record there.
+Visit PregnancyPal See all products from Zaions
+
+## At a glance
+
+PregnancyPal Web app Source checked 2026-11-10
+Read PregnancyPal docs
 
 ---
 
@@ -3916,11 +4707,29 @@ It's the one to start when friends want a property game they can stop mid-round 
 
 Source: https://lifewell-docs.aoneahsan.com/ecosystem/rentparty/
 
-Web app
+More from Zaions Rent Party keeps a property game ready to resume. One phone, CPU players or an online room are different ways into the same board, and the deeds stay put.
 
-### Rent Party
+## What kind of game is Rent Party?
 
-It's the one to start when friends want a property game they can stop mid-round and pick up later. Visit Rent Party Details
+It is a property-trading game that lets you stop and return.
+
+## How can people play?
+
+Pass one phone around, play against CPU characters, or use an online room.
+
+## What stays in place when play pauses?
+
+The game handles the bank and keeps deeds where they were when play resumes.
+
+## Where does Rent Party fit beside LifeWell?
+
+LifeWell keeps the moments you share with people. Rent Party is a game to play together, then pause until everyone can return.
+Visit Rent Party See all products from Zaions
+
+## At a glance
+
+Rent Party Web app Source checked 2026-11-25
+Read Rent Party docs
 
 ---
 
@@ -3928,11 +4737,29 @@ It's the one to start when friends want a property game they can stop mid-round 
 
 Source: https://lifewell-docs.aoneahsan.com/ecosystem/slackvault/
 
-Web app
+More from Zaions SlackVault gives a team a read-only copy of the Slack messages it can still reach. The copy sits in a Firebase project that belongs to the team itself.
 
-### Rent Party
+## What is saved?
 
-It's the one to start when friends want a property game they can stop mid-round and pick up later. Visit Rent Party Details
+Messages, threads and reactions, as far as your Slack plan still returns them. You can also import an official Slack export.
+
+## How often does it run?
+
+Leave the browser open and it syncs every 15 minutes. The first sync after a break fills in the messages from that break.
+
+## What can it do in Slack?
+
+Read, and nothing more. None of the permissions it asks for allows posting, editing or deleting.
+
+## How does it sit beside LifeWell?
+
+LifeWell keeps what people told you, in your own words. SlackVault keeps what a team wrote to each other, and you can take it out as JSON, CSV, HTML or Markdown.
+Visit SlackVault See all products from Zaions
+
+## At a glance
+
+SlackVault Web app Source checked 2026-12-19
+Read SlackVault docs
 
 ---
 
@@ -3940,11 +4767,29 @@ It's the one to start when friends want a property game they can stop mid-round 
 
 Source: https://lifewell-docs.aoneahsan.com/ecosystem/smsapp/
 
-Web app
+More from Zaions SMS App sends single, batch and scheduled messages through an Android device you register. It keeps the sending phone in the workflow, managed from one place.
 
-### Rent Party
+## What can SMS App send?
 
-It's the one to start when friends want a property game they can stop mid-round and pick up later. Visit Rent Party Details
+Single messages, batches and scheduled sends are all supported.
+
+## Where are messages sent from?
+
+The Android device you register sends the SMS messages.
+
+## How are devices managed?
+
+Device registration and a volunteer pool are part of its management tools.
+
+## Where does SMS App fit beside LifeWell?
+
+LifeWell keeps reminders and people in one record. SMS App handles sending single, batch or scheduled texts from an Android device.
+Visit SMS App See all products from Zaions
+
+## At a glance
+
+SMS App Mobile app Source checked 2026-12-16
+Read SMS App docs
 
 ---
 
@@ -3952,11 +4797,29 @@ It's the one to start when friends want a property game they can stop mid-round 
 
 Source: https://lifewell-docs.aoneahsan.com/ecosystem/strata-storage/
 
-Web app
+More from Zaions Strata Storage gives app makers one API over several storage layers, from localStorage and IndexedDB to native storage on iOS and Android, with no dependencies.
 
-### Rent Party
+## What does its API cover?
 
-It's the one to start when friends want a property game they can stop mid-round and pick up later. Visit Rent Party Details
+One interface sits over localStorage, IndexedDB, cookies and native storage.
+
+## Where can an app use it?
+
+It covers the web as well as iOS and Android.
+
+## How many dependencies does it add?
+
+The package lists zero dependencies.
+
+## Where does Strata Storage fit beside LifeWell?
+
+LifeWell asks where a personal record should live and sync. Strata Storage addresses the app maker’s side: one interface over several storage layers.
+Visit Strata Storage See all products from Zaions
+
+## At a glance
+
+Strata Storage Package Source checked 2026-11-10
+Read Strata Storage docs
 
 ---
 
@@ -3964,11 +4827,28 @@ It's the one to start when friends want a property game they can stop mid-round 
 
 Source: https://lifewell-docs.aoneahsan.com/ecosystem/tilawah/
 
-Web app
+More from Zaions Tilawah brings recorded Tajweed and Tafseer lessons into a self-paced course. A learner can return to where they left off and book live recitation too.
 
-### Rent Party
+## What can you learn in Tilawah?
 
-It's the one to start when friends want a property game they can stop mid-round and pick up later. Visit Rent Party Details
+Recorded lessons cover Tajweed and Tafseer.
+
+## How does self-paced learning work?
+
+A learner follows lessons at their own pace and can track where they reached.
+
+## Can a learner book recitation?
+
+Live one-to-one recitation can be booked in the learner's own timezone.
+
+## Where does Tilawah fit beside LifeWell?
+
+LifeWell can hold your own notes and appointments. Tilawah keeps recorded Quran lessons, progress and booked recitation in a learning space.
+Visit Tilawah See all products from Zaions
+
+## At a glance
+
+Tilawah Web app Source checked 2026-11-25
 
 ---
 
@@ -3976,11 +4856,29 @@ It's the one to start when friends want a property game they can stop mid-round 
 
 Source: https://lifewell-docs.aoneahsan.com/ecosystem/trizlink/
 
-Web app
+More from Zaions Trizlink gives a shared link a shorter address and a place to see its clicks. A bio page can hold several destinations, on a custom slug or your own domain.
 
-### Rent Party
+## What does Trizlink make?
 
-It's the one to start when friends want a property game they can stop mid-round and pick up later. Visit Rent Party Details
+It makes shorter links and link-in-bio pages, with click analytics alongside them.
+
+## Can a link carry your own name?
+
+You can use a branded link with a custom slug.
+
+## How can you see what was opened?
+
+Click information sits beside link-in-bio pages and custom domains.
+
+## Where does Trizlink fit beside LifeWell?
+
+LifeWell keeps the people behind your links. Trizlink gives the links themselves short addresses, bio pages and click information.
+Visit Trizlink See all products from Zaions
+
+## At a glance
+
+Trizlink Web app Source checked 2026-11-10
+Read Trizlink docs
 
 ---
 
@@ -3988,11 +4886,29 @@ It's the one to start when friends want a property game they can stop mid-round 
 
 Source: https://lifewell-docs.aoneahsan.com/ecosystem/video-controls-plus/
 
-Web app
+More from Zaions Video Controls Plus puts playback controls beside HTML5 video across sites. Speed from 0.1× to 16×, A–B loops and frame steps give you a closer look.
 
-### Rent Party
+## Which videos can it control?
 
-It's the one to start when friends want a property game they can stop mid-round and pick up later. Visit Rent Party Details
+It works with HTML5 video on the web.
+
+## How precisely can playback change?
+
+Speed runs from 0.1× to 16×, with A–B loops and steps one frame at a time.
+
+## What can you change about the picture and sound?
+
+Audio boost, filters and colour correction are available too.
+
+## Where does Video Controls Plus fit beside LifeWell?
+
+LifeWell is a place to keep moments and notes. Video Controls Plus changes how you watch HTML5 video on another site.
+Visit Video Controls Plus See all products from Zaions
+
+## At a glance
+
+Video Controls Plus Browser extension Source checked 2026-11-10
+Read Video Controls Plus docs
 
 ---
 
@@ -4000,11 +4916,29 @@ It's the one to start when friends want a property game they can stop mid-round 
 
 Source: https://lifewell-docs.aoneahsan.com/ecosystem/waylock/
 
-Web app
+More from Zaions Waylock lets a driver hold chosen stops in place and reorder the rest, beside Google Maps on Android. A wrong turn does not erase the intended route.
 
-### Rent Party
+## Who is Waylock for?
 
-It's the one to start when friends want a property game they can stop mid-round and pick up later. Visit Rent Party Details
+Drivers and couriers use it on Android alongside Google Maps.
+
+## How are stops ordered?
+
+Hold the stops that matter in place, then arrange the others around them.
+
+## What happens after a wrong turn?
+
+If you stray, the route you chose remains on screen; you can return to it or accept another.
+
+## Where does Waylock fit beside LifeWell?
+
+LifeWell keeps appointments and saved places beside people. Waylock works on the drive itself, holding chosen stops in place as the route changes.
+Visit Waylock See all products from Zaions
+
+## At a glance
+
+Waylock Mobile app Source checked 2026-12-16
+Read Waylock docs
 
 ---
 
@@ -4012,11 +4946,28 @@ It's the one to start when friends want a property game they can stop mid-round 
 
 Source: https://lifewell-docs.aoneahsan.com/ecosystem/windowsweep/
 
-Web app
+More from Zaions windowsweep names the Windows paths it might clear and starts with a dry-run, run through npx with no install. Personal files are chosen one row at a time.
 
-### Rent Party
+## What is windowsweep for?
 
-It's the one to start when friends want a property game they can stop mid-round and pick up later. Visit Rent Party Details
+It is a Windows cleanup command you can run without an install through npx.
+
+## What happens before deletion?
+
+It shows the proposed paths in a real dry-run before deletion.
+
+## How are personal folders handled?
+
+Personal files are chosen one row at a time, rather than swept in with the rest.
+
+## Where does windowsweep fit beside LifeWell?
+
+LifeWell keeps a personal record. windowsweep helps you make a deliberate choice about which Windows disk paths to remove.
+Visit windowsweep See all products from Zaions
+
+## At a glance
+
+windowsweep Desktop app and CLI Source checked 2026-11-10
 
 ---
 
@@ -4024,11 +4975,29 @@ It's the one to start when friends want a property game they can stop mid-round 
 
 Source: https://lifewell-docs.aoneahsan.com/ecosystem/ztools/
 
-Web app
+More from Zaions ZTools keeps formatters, converters, encoders and generators in one browser toolbox. Pick the task and use its own page; your input stays in the browser.
 
-### Rent Party
+## What is in ZTools?
 
-It's the one to start when friends want a property game they can stop mid-round and pick up later. Visit Rent Party Details
+Formatters, converters, encoders and generators sit in one toolbox.
+
+## Where does a tool run?
+
+A tool runs in the browser, one page for the task you came to do.
+
+## What happens to your input?
+
+The product says input stays in the browser and is not uploaded.
+
+## Where does ZTools fit beside LifeWell?
+
+LifeWell keeps the record that matters to you. ZTools is for a single formatting, converting, encoding or generating task in the browser.
+Visit ZTools See all products from Zaions
+
+## At a glance
+
+ZTools Web app Source checked 2026-12-16
+Read ZTools docs
 
 ---
 
@@ -4201,7 +5170,7 @@ else's number is not.
 LifeWell does not arrange donations, verify eligibility, or contact a blood service. It is a directory and a
 way to ask. Everything after that happens between two people and a hospital.
 Edit this page
-Last updated on Nov 27, 2026
+Last updated on Dec 22, 2026
 
 ---
 
@@ -4251,7 +5220,7 @@ and nothing is written to one. An appointment in LifeWell is in LifeWell.
 What you can do is subscribe from one of them: a read-only LifeWell calendar feed shows your dates there, and nothing
 comes back the other way.
 Edit this page
-Last updated on Dec 19, 2026
+Last updated on Dec 22, 2026
 
 ---
 
@@ -4367,7 +5336,7 @@ Sharing .
 Saved place rows and location settings are in JSON and CSV. The PDF counts saved place rows instead of
 printing a list of coordinates.
 Edit this page
-Last updated on Nov 27, 2026
+Last updated on Dec 22, 2026
 
 ---
 
@@ -4426,7 +5395,7 @@ server rather than by a button being hidden. See Plans .
 Your own listing, what you told us about yourself, the times you offered, and the register checks against
 you. Somebody else's listing is somebody else's record.
 Edit this page
-Last updated on Nov 27, 2026
+Last updated on Dec 22, 2026
 
 ---
 
@@ -4486,7 +5455,7 @@ that shows you your code and your count. Until it does, there is nothing in the 
 When it arrives, what you invited and what it earned are in the
 export as People you invited and What your invitations earned .
 Edit this page
-Last updated on Nov 27, 2026
+Last updated on Dec 22, 2026
 
 ---
 
@@ -4549,7 +5518,7 @@ The medicine due-dose prompt stays in the LifeWell inbox. A supported event remi
 title on the lock screen, where somebody nearby may read it. Your phone's notification settings can hide
 content until it is unlocked; that control belongs to Android rather than to LifeWell.
 Edit this page
-Last updated on Nov 27, 2026
+Last updated on Dec 22, 2026
 
 ---
 
@@ -4577,7 +5546,7 @@ and are found through a search engine, not through this box.
 in a search index is an invitation to probe it.
 
 Edit this page
-Last updated on Nov 27, 2026
+Last updated on Dec 22, 2026
 
 ---
 
@@ -4615,7 +5584,7 @@ Shopping lists and their items are in the export , in the JSON and CSV
 formats. They are not in the PDF: a PDF is a document you hand to a clinician, and a shopping list is not for
 that reader.
 Edit this page
-Last updated on Nov 27, 2026
+Last updated on Dec 22, 2026
 
 ---
 
@@ -4657,7 +5626,7 @@ something real instead.
 /health/workout-timer and the guided sessions under Mind are part of
 the app rather than the tools directory, because they write to your record and the tools do not.
 Edit this page
-Last updated on Nov 28, 2026
+Last updated on Dec 22, 2026
 
 ---
 
@@ -4705,7 +5674,7 @@ Everything the setup asked lives in two places once you are through it:
 
 Nothing in the setup is a one-time decision that cannot be revisited.
 Edit this page
-Last updated on Nov 27, 2026
+Last updated on Dec 22, 2026
 
 ---
 
@@ -4750,7 +5719,7 @@ Google Play supplies native app updates. Compatible installs can also receive si
 for web assets. The in-app release notice tells you when a newer version requires an update. See
 Over-the-air updates .
 Edit this page
-Last updated on Nov 27, 2026
+Last updated on Dec 22, 2026
 
 ---
 
@@ -4794,7 +5763,7 @@ extra is downloaded and nothing changes about how the app works.
 If you want the Android build instead, with local reminders and the platform's own notification handling, see
 Install on Android .
 Edit this page
-Last updated on Nov 27, 2026
+Last updated on Dec 22, 2026
 
 ---
 
@@ -4851,7 +5820,7 @@ Four public pages carry the things people ask before they trust an app with a li
 They are written to be read, not to be survived — no defined terms in capital letters, no clause numbering,
 no sentence that needs a second reading.
 Edit this page
-Last updated on Nov 27, 2026
+Last updated on Dec 22, 2026
 
 ---
 
@@ -4899,7 +5868,7 @@ Some tasks take longer than a tap: an export, or a recording Speak is reading. L
 Jobs in the footer of the menu, each with its state — Waiting , Working , Ready or Did not finish .
 You can get on with your day while they run, and you are told when each one is ready.
 Edit this page
-Last updated on Nov 27, 2026
+Last updated on Dec 22, 2026
 
 ---
 
@@ -4967,7 +5936,7 @@ delete · the export file format
 - To connect LifeWell to a calendar app, a script or an AI assistant: Developers
 
 Edit this page
-Last updated on Nov 27, 2026
+Last updated on Dec 22, 2026
 
 ---
 
@@ -5067,7 +6036,7 @@ wired to nothing is worse than no button.
 Nothing about your record changes when a plan ends. You drop to Free limits for new writes; what you already
 recorded stays, and export is on every tier.
 Edit this page
-Last updated on Nov 27, 2026
+Last updated on Dec 22, 2026
 
 ---
 
@@ -5148,7 +6117,7 @@ version requires an update.
 
 Removed on 2026-07-16.
 Edit this page
-Last updated on Nov 27, 2026
+Last updated on Dec 22, 2026
 
 ---
 
@@ -5185,7 +6154,7 @@ to the store listings after publication.
 
 The web app is available in the meantime.
 Edit this page
-Last updated on Nov 27, 2026
+Last updated on Dec 22, 2026
 
 ---
 
@@ -5222,7 +6191,7 @@ account is ever set up, this page will say so and will name the version it lande
 Until then, treat any other mention of iOS support — in an old article, an old screenshot, or an earlier
 version of this documentation — as out of date.
 Edit this page
-Last updated on Nov 27, 2026
+Last updated on Dec 22, 2026
 
 ---
 
@@ -5270,7 +6239,7 @@ blood donor directory, the blog, the feature pages, and the four legal pages. Th
 rendered as real HTML rather than assembled by JavaScript after loading, so a search engine or an AI crawler
 reads the same words you do.
 Edit this page
-Last updated on Nov 27, 2026
+Last updated on Dec 22, 2026
 
 ---
 
@@ -5344,7 +6313,7 @@ about the area, and it stays wrong on purpose — see The seven areas .
 person's own records: there is nothing there for a crawler, and a search page in a search index is an
 invitation to probe it.
 Edit this page
-Last updated on Nov 28, 2026
+Last updated on Dec 22, 2026
 
 ---
 
@@ -5592,7 +6561,7 @@ defects this rebuild fixes is the read-quota exhaustion that took the 2.x app do
 - No external calendar. Nothing is read from or written to Google Calendar or any other.
 
 Edit this page
-Last updated on Nov 27, 2026
+Last updated on Dec 22, 2026
 
 ---
 
@@ -5860,7 +6829,7 @@ lives .
 outlive the account they describe, and they name an action rather than your record.
 
 Edit this page
-Last updated on Nov 27, 2026
+Last updated on Dec 22, 2026
 
 ---
 
@@ -5927,7 +6896,7 @@ no notification; Jobs shows it as Did not finish .
 Export and delete are on the same screen, in that order, deliberately. See
 Delete your record .
 Edit this page
-Last updated on Nov 27, 2026
+Last updated on Dec 22, 2026
 
 ---
 

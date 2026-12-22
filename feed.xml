@@ -5,17 +5,82 @@
         <title>LifeWell Documentation Blog</title>
         <link>https://lifewell-docs.aoneahsan.com/blog/</link>
         <description>Updates, release notes, and deep-dives from the LifeWell project.</description>
-        <lastBuildDate>Tue, 08 Sep 2026 00:00:00 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 22 Dec 2026 00:00:00 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>en</language>
         <copyright>Copyright © 2026 the LifeWell team. CC BY 4.0.</copyright>
         <item>
+            <title><![CDATA[Calendar feeds, the API, MCP and webhooks]]></title>
+            <link>https://lifewell-docs.aoneahsan.com/blog/connect-lifewell-to-other-apps/</link>
+            <guid>https://lifewell-docs.aoneahsan.com/blog/connect-lifewell-to-other-apps/</guid>
+            <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Since 19 November 2026 your LifeWell record can reach other apps: calendar feeds, access tokens for the API, an MCP server for AI assistants, and webhooks.]]></description>
+            <content:encoded><![CDATA[<p>On 19 November 2026 LifeWell switched on four ways for something outside the app to reach your record, along with
+two-step sign-in to protect it. None of them is on until you open it, and each one closes from the same page.</p>
+<!-- -->
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="four-doors-each-opened-by-you">Four doors, each opened by you<a href="https://lifewell-docs.aoneahsan.com/blog/connect-lifewell-to-other-apps/#four-doors-each-opened-by-you" class="hash-link" aria-label="Direct link to Four doors, each opened by you" title="Direct link to Four doors, each opened by you" translate="no">​</a></h2>
+<p>All four live under <strong>Settings → Other apps</strong>.</p>
+<ul>
+<li class=""><strong>Calendar feeds.</strong> A read-only address your calendar app subscribes to, so LifeWell's events show beside the rest
+of your week in Google Calendar, Apple Calendar or Outlook. The calendar app cannot change them.
+<a class="" href="https://lifewell-docs.aoneahsan.com/developers/calendar-feeds/">Calendar feeds</a>.</li>
+<li class=""><strong>Access tokens and the API.</strong> A token you create, with the scopes you choose and the expiry date you choose, lets
+a script read or change your record through the <code>/v1</code> API. An OpenAPI file describes every route.
+<a class="" href="https://lifewell-docs.aoneahsan.com/developers/api/">The LifeWell API</a>.</li>
+<li class=""><strong>An AI assistant, through MCP.</strong> Claude, ChatGPT, Claude Code or Cursor can read and change your record when you
+ask it to. You sign in to LifeWell and choose on a consent page what it may do; deletes are confirmed first.
+<a class="" href="https://lifewell-docs.aoneahsan.com/developers/mcp/">Connect an AI assistant</a>.</li>
+<li class=""><strong>Webhooks.</strong> A signed message to an address you own each time something in your record changes, retried for just
+over a day if your server does not answer. <a class="" href="https://lifewell-docs.aoneahsan.com/developers/webhooks/">Webhooks</a>.</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="two-step-sign-in">Two-step sign-in<a href="https://lifewell-docs.aoneahsan.com/blog/connect-lifewell-to-other-apps/#two-step-sign-in" class="hash-link" aria-label="Direct link to Two-step sign-in" title="Direct link to Two-step sign-in" translate="no">​</a></h2>
+<p>Two-step sign-in asks for a six-digit code from an authenticator app after you sign in with Google, so someone who
+gets into your Google account still cannot open your record. It is optional for you and required for everyone who
+runs the admin panel. Turn it on under <strong>Settings → Security</strong>; <a class="" href="https://lifewell-docs.aoneahsan.com/developers/two-step-sign-in/">Two-step sign-in</a>
+walks through it.</p>
+<p>Every change to these four is listed, newest first, in the <a class="" href="https://lifewell-docs.aoneahsan.com/developers/changelog/">developer changelog</a>.</p>]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[LifeWell 3.25: people first, tours and jobs]]></title>
+            <link>https://lifewell-docs.aoneahsan.com/blog/lifewell-3-25-people-first/</link>
+            <guid>https://lifewell-docs.aoneahsan.com/blog/lifewell-3-25-people-first/</guid>
+            <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[What changed from LifeWell 3.23 to 3.25 in October 2026: the menus start with people, pages carry a short tour, and long exports wait on a Jobs list.]]></description>
+            <content:encoded><![CDATA[<p>Version 3.25.0 is on Google Play and on the web. The web app updates by itself, and the Android app takes the same
+changes as an over-the-air update, so nobody has to reinstall anything to get them.</p>
+<p>Three changes are the ones you will notice first.</p>
+<!-- -->
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="the-menus-start-with-people">The menus start with people<a href="https://lifewell-docs.aoneahsan.com/blog/lifewell-3-25-people-first/#the-menus-start-with-people" class="hash-link" aria-label="Direct link to The menus start with people" title="Direct link to The menus start with people" translate="no">​</a></h2>
+<p>The home page now reads <em>"The people and moments of your life, in one place."</em> That sentence was always the point
+of LifeWell, and the menus had drifted away from it. They now start with you, family and work, and memories. On a
+phone the bottom bar reads Today, People, Speak, Memories and More. <a class="" href="https://lifewell-docs.aoneahsan.com/domains/people/">People</a> explains what lives
+there.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="a-tour-on-the-pages-that-matter">A tour on the pages that matter<a href="https://lifewell-docs.aoneahsan.com/blog/lifewell-3-25-people-first/#a-tour-on-the-pages-that-matter" class="hash-link" aria-label="Direct link to A tour on the pages that matter" title="Direct link to A tour on the pages that matter" translate="no">​</a></h2>
+<p>A tour button sits in the header, and each important page shows a one-time hint the first time you open it. A tour
+can be skipped, closed or jumped to any step, on a phone as well as a desktop. To see the whole app at once,
+<a href="https://lifewell.aoneahsan.com/how-lifewell-works" target="_blank" rel="noopener">How LifeWell works</a> walks through it in six screens with real
+screenshots. <a class="" href="https://lifewell-docs.aoneahsan.com/getting-started/tours-and-walkthrough/">The page tour and the walkthrough</a> has the details.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="jobs">Jobs<a href="https://lifewell-docs.aoneahsan.com/blog/lifewell-3-25-people-first/#jobs" class="hash-link" aria-label="Direct link to Jobs" title="Direct link to Jobs" translate="no">​</a></h2>
+<p>An export of a long date range takes a while, and so does a long recording in Speak. Both are now listed on
+<code>/jobs</code>, and a notification arrives when an export is ready, so you can leave the page and come back to it. See
+<a class="" href="https://lifewell-docs.aoneahsan.com/your-data/export/#jobs">Export a copy</a>.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="the-smaller-things">The smaller things<a href="https://lifewell-docs.aoneahsan.com/blog/lifewell-3-25-people-first/#the-smaller-things" class="hash-link" aria-label="Direct link to The smaller things" title="Direct link to The smaller things" translate="no">​</a></h2>
+<ul>
+<li class="">Public pages arrive already drawn, before any script runs.</li>
+<li class=""><em>Share something from my record</em> sends a chat a link to an upcoming appointment, never a copy of your record.</li>
+<li class="">On the web, the browser asks for the microphone only while you record in Speak.</li>
+<li class="">When the free AI credit is resting, a low-cost paid model answers inside your plan's normal allowance. Nothing
+extra is granted or charged.</li>
+</ul>
+<p>The full list, with the fixes from 27 to 29 October, is in the <a class="" href="https://lifewell-docs.aoneahsan.com/about/changelog/">changelog</a>.</p>]]></content:encoded>
+        </item>
+        <item>
             <title><![CDATA[The documentation was wrong, so it was rewritten]]></title>
             <link>https://lifewell-docs.aoneahsan.com/blog/documentation-rewritten-for-3-0-0/</link>
             <guid>https://lifewell-docs.aoneahsan.com/blog/documentation-rewritten-for-3-0-0/</guid>
             <pubDate>Tue, 08 Sep 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[LifeWell 3.0.0 is a rebuild on a new backend, and the old documentation described a product that no longer exists. Every page was deleted and rewritten against the code.]]></description>
+            <description><![CDATA[LifeWell 3.0.0 is a rebuild on a new backend, and the old documentation described a product that no longer exists, so every page was rewritten from the code.]]></description>
             <content:encoded><![CDATA[<p>The previous version of this site described an iOS app that had been removed, a browser extension that was
 not shipping at the time, a database the application no longer uses, and an analytics stack that was close to
 the opposite of the real one.</p>

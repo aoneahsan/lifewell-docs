@@ -2,20 +2,64 @@
 <rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom">
     <channel>
         <atom:link href="https://lifewell-docs.aoneahsan.com/pt-BR/feed.xml" rel="self" type="application/rss+xml"/>
-        <title>LifeWell · Blog</title>
+        <title>LifeWell · O blog da documentação do LifeWell</title>
         <link>https://lifewell-docs.aoneahsan.com/pt-BR/blog/</link>
-        <description>Atualizações e notas de versão da equipe LifeWell: o que mudou no aplicativo e por quê.</description>
-        <lastBuildDate>Tue, 08 Sep 2026 00:00:00 GMT</lastBuildDate>
+        <description>Novidades e notas de versão da equipe LifeWell: o que mudou no aplicativo e nesta documentação, por que mudou e o que isso significa para o registro que você guarda.</description>
+        <lastBuildDate>Tue, 22 Dec 2026 00:00:00 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>pt-BR</language>
         <copyright>© 2026 LifeWell · LifeWell — desenvolvido com carinho pela equipe Zaions. Documentação sob licença CC BY 4.0.</copyright>
         <item>
+            <title><![CDATA[Feeds de calendário, a API, MCP e webhooks]]></title>
+            <link>https://lifewell-docs.aoneahsan.com/pt-BR/blog/connect-lifewell-to-other-apps/</link>
+            <guid>https://lifewell-docs.aoneahsan.com/pt-BR/blog/connect-lifewell-to-other-apps/</guid>
+            <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Desde 19 de novembro de 2026 seu registro no LifeWell pode alcançar outros apps: feeds de calendário, tokens de acesso para a API, um servidor MCP para assistentes de IA e webhooks.]]></description>
+            <content:encoded><![CDATA[<p>Em 19 de novembro de 2026 o LifeWell ativou quatro formas de algo fora do app alcançar seu registro, junto com a autenticação em duas etapas para protegê-lo. Nenhuma fica ativa até você abrir, e cada uma se fecha pela mesma página.</p>
+<!-- -->
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="quatro-portas-cada-uma-aberta-por-você">Quatro portas, cada uma aberta por você<a href="https://lifewell-docs.aoneahsan.com/pt-BR/blog/connect-lifewell-to-other-apps/#quatro-portas-cada-uma-aberta-por-voc%C3%AA" class="hash-link" aria-label="Link direto para Quatro portas, cada uma aberta por você" title="Link direto para Quatro portas, cada uma aberta por você" translate="no">​</a></h2>
+<p>As quatro ficam em <strong>Configurações → Outros aplicativos</strong>.</p>
+<ul>
+<li class=""><strong>Feeds de calendário.</strong> Um endereço somente leitura que o seu app de calendário assina, para que os eventos do LifeWell apareçam com o resto da semana no Google Agenda, no Calendário da Apple ou no Outlook. O app de calendário não consegue alterá-los. <a class="" href="https://lifewell-docs.aoneahsan.com/pt-BR/developers/calendar-feeds/">Feeds de calendário</a>.</li>
+<li class=""><strong>Tokens de acesso e a API.</strong> Um token criado por você, com as permissões e a data de validade que você escolhe, deixa um script ler ou alterar seu registro pela API <code>/v1</code>. Um arquivo OpenAPI descreve cada rota. <a class="" href="https://lifewell-docs.aoneahsan.com/pt-BR/developers/api/">A API do LifeWell</a>.</li>
+<li class=""><strong>Um assistente de IA, via MCP.</strong> Claude, ChatGPT, Claude Code ou Cursor podem ler e alterar seu registro quando você pede. Você entra no LifeWell e escolhe numa página de consentimento o que ele pode fazer; exclusões são confirmadas antes. <a class="" href="https://lifewell-docs.aoneahsan.com/pt-BR/developers/mcp/">Conectar um assistente de IA</a>.</li>
+<li class=""><strong>Webhooks.</strong> Uma mensagem assinada para um endereço seu sempre que algo muda no seu registro, reenviada por pouco mais de um dia se o seu servidor não responder. <a class="" href="https://lifewell-docs.aoneahsan.com/pt-BR/developers/webhooks/">Webhooks</a>.</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="autenticação-em-duas-etapas">Autenticação em duas etapas<a href="https://lifewell-docs.aoneahsan.com/pt-BR/blog/connect-lifewell-to-other-apps/#autentica%C3%A7%C3%A3o-em-duas-etapas" class="hash-link" aria-label="Link direto para Autenticação em duas etapas" title="Link direto para Autenticação em duas etapas" translate="no">​</a></h2>
+<p>A autenticação em duas etapas pede um código de seis dígitos de um app autenticador depois do login com o Google, então quem entrar na sua conta Google ainda não consegue abrir seu registro. Ela é opcional para você e obrigatória para quem administra o painel de administração. Ative em <strong>Configurações → Segurança</strong>; <a class="" href="https://lifewell-docs.aoneahsan.com/pt-BR/developers/two-step-sign-in/">Autenticação em duas etapas</a> mostra o passo a passo.</p>
+<p>Cada mudança nessas quatro portas aparece, da mais recente à mais antiga, no <a class="" href="https://lifewell-docs.aoneahsan.com/pt-BR/developers/changelog/">histórico de mudanças para desenvolvedores</a>.</p>]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[LifeWell 3.25: pessoas primeiro, passeios e tarefas]]></title>
+            <link>https://lifewell-docs.aoneahsan.com/pt-BR/blog/lifewell-3-25-people-first/</link>
+            <guid>https://lifewell-docs.aoneahsan.com/pt-BR/blog/lifewell-3-25-people-first/</guid>
+            <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[O que mudou do LifeWell 3.23 ao 3.25 em outubro de 2026: os menus começam pelas pessoas, as páginas têm um passeio curto e as exportações longas aguardam em Tarefas.]]></description>
+            <content:encoded><![CDATA[<p>A versão 3.25.0 está no Google Play e na web. O app web se atualiza sozinho, e o app Android recebe as mesmas mudanças por atualização remota, então ninguém precisa reinstalar nada.</p>
+<p>Três mudanças são as que você vai notar primeiro.</p>
+<!-- -->
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="os-menus-começam-pelas-pessoas">Os menus começam pelas pessoas<a href="https://lifewell-docs.aoneahsan.com/pt-BR/blog/lifewell-3-25-people-first/#os-menus-come%C3%A7am-pelas-pessoas" class="hash-link" aria-label="Link direto para Os menus começam pelas pessoas" title="Link direto para Os menus começam pelas pessoas" translate="no">​</a></h2>
+<p>A página inicial agora diz <em>“As pessoas e os momentos da sua vida, em um só lugar.”</em> Essa frase sempre foi o sentido do LifeWell, e os menus tinham se afastado dela. Agora eles começam por você, família e trabalho, e memórias. No celular, a barra inferior mostra Hoje, Pessoas, Falar, Memórias e Mais. <a class="" href="https://lifewell-docs.aoneahsan.com/pt-BR/domains/people/">Pessoas</a> explica o que fica ali.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="um-passeio-nas-páginas-que-importam">Um passeio nas páginas que importam<a href="https://lifewell-docs.aoneahsan.com/pt-BR/blog/lifewell-3-25-people-first/#um-passeio-nas-p%C3%A1ginas-que-importam" class="hash-link" aria-label="Link direto para Um passeio nas páginas que importam" title="Link direto para Um passeio nas páginas que importam" translate="no">​</a></h2>
+<p>Há um botão de passeio no cabeçalho, e cada página importante mostra uma dica única na primeira vez que você a abre. O passeio pode ser pulado, fechado ou retomado em qualquer etapa, no celular e no computador. Para ver o app inteiro de uma vez, <a href="https://lifewell.aoneahsan.com/how-lifewell-works" target="_blank" rel="noopener">Como o LifeWell funciona</a> mostra tudo em seis telas com capturas reais. <a class="" href="https://lifewell-docs.aoneahsan.com/pt-BR/getting-started/tours-and-walkthrough/">O passeio pela página e o guia</a> traz os detalhes.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="tarefas">Tarefas<a href="https://lifewell-docs.aoneahsan.com/pt-BR/blog/lifewell-3-25-people-first/#tarefas" class="hash-link" aria-label="Link direto para Tarefas" title="Link direto para Tarefas" translate="no">​</a></h2>
+<p>Exportar um período longo leva um tempo, assim como uma gravação longa no Falar. As duas coisas agora aparecem em <code>/jobs</code>, e chega uma notificação quando uma exportação fica pronta, então você pode sair da página e voltar depois. Veja <a class="" href="https://lifewell-docs.aoneahsan.com/pt-BR/your-data/export/#tarefas">Exportar uma cópia</a>.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="as-coisas-menores">As coisas menores<a href="https://lifewell-docs.aoneahsan.com/pt-BR/blog/lifewell-3-25-people-first/#as-coisas-menores" class="hash-link" aria-label="Link direto para As coisas menores" title="Link direto para As coisas menores" translate="no">​</a></h2>
+<ul>
+<li class="">As páginas públicas chegam já desenhadas, antes de qualquer script rodar.</li>
+<li class=""><em>Compartilhar algo do meu registro</em> envia numa conversa um link para uma consulta próxima, nunca uma cópia do seu registro.</li>
+<li class="">Na web, o navegador pede o microfone só enquanto você grava no Falar.</li>
+<li class="">Quando o crédito gratuito de IA está em pausa, um modelo pago de baixo custo responde dentro da cota normal do seu plano. Nada extra é concedido nem cobrado.</li>
+</ul>
+<p>A lista completa, com as correções de 27 a 29 de outubro, está no <a class="" href="https://lifewell-docs.aoneahsan.com/pt-BR/about/changelog/">histórico de versões</a>.</p>]]></content:encoded>
+        </item>
+        <item>
             <title><![CDATA[A documentação estava errada. Por isso, foi reescrita]]></title>
             <link>https://lifewell-docs.aoneahsan.com/pt-BR/blog/documentation-rewritten-for-3-0-0/</link>
             <guid>https://lifewell-docs.aoneahsan.com/pt-BR/blog/documentation-rewritten-for-3-0-0/</guid>
             <pubDate>Tue, 08 Sep 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[O LifeWell 3.0.0 foi reconstruído sobre uma nova estrutura de dados, enquanto a documentação antiga descrevia um produto que já não existia. Todas as páginas foram reescritas com base no código.]]></description>
+            <description><![CDATA[O LifeWell 3.0.0 é uma reconstrução sobre um novo backend, e a documentação antiga descrevia um produto que não existe mais, então cada página foi reescrita a partir do código.]]></description>
             <content:encoded><![CDATA[<p>A versão anterior deste site descrevia um aplicativo iOS que havia sido removido, uma extensão de navegador que não era distribuída naquele momento, um banco de dados que o aplicativo não usava mais e um conjunto de ferramentas de análise quase oposto ao real.</p>
 <p>Ninguém escreveu aquilo para enganar. O produto mudou e ninguém voltou para conferir o texto.</p>
 <!-- -->

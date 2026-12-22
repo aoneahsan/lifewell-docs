@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunklifewell_docs=self.webpackChunklifewell_docs||[]).push([["3220"],{1912(e){e.exports=JSON.parse('{"blogBasePath":"/ar/blog","blogTitle":"\u0645\u062F\u0648\u0646\u0629 \u0648\u062B\u0627\u0626\u0642 LifeWell","authorsListPath":"/ar/blog/authors"}')}}]);
