@@ -11,6 +11,7 @@
 - [回忆：照片、相册与说明](https://lifewell-docs.aoneahsan.com/zh-Hans/domains/memories): 照片、相册、剪贴簿，以及让日后翻看时仍能看懂的说明、日期和人物。文件本身保存在您自己的 Google 云端硬盘里。
 - [日常：日历、笔记与清单](https://lifewell-docs.aoneahsan.com/zh-Hans/domains/everyday): 日历、预约、笔记、保存的地点、提醒和购物清单：撑起其他一切的普通一周，也是大家打开最多的板块。
 - [共享：谁能看什么，看到什么时候](https://lifewell-docs.aoneahsan.com/zh-Hans/domains/sharing): 唯一没有关闭开关的领域。了解链接能包含什么、给谁看、对方会看到什么、如何结束分享，以及哪些内容绝不会离开您的记录。
+- [白标与授权](https://lifewell-docs.aoneahsan.com/zh-Hans/white-label/overview): 白标授权让机构以自己的名称、标志和颜色提供 LifeWell。我们在您的域名上托管，并为您保持更新。
 - [导出您的 LifeWell 记录副本](https://lifewell-docs.aoneahsan.com/zh-Hans/your-data/export): 选择一段时间，把 LifeWell 记录导出为 JSON 或 CSV 压缩包，或生成 PDF 摘要。每个导出文件中每张表最多 5,000 行。
 - [LifeWell API：REST 与 OpenAPI](https://lifewell-docs.aoneahsan.com/zh-Hans/developers/api): LifeWell 的 REST API：一个基础地址，游标分页默认 20 行、最多 50 行，以及描述每条路由的 OpenAPI 文件。
 - [Zaions 的产品](https://lifewell-docs.aoneahsan.com/zh-Hans/ecosystem): Ahsan Mahmood 在 Zaions 开发的其他产品，从游戏和通讯到清理工具和开发者软件包，每一个都附有清晰的链接。

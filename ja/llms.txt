@@ -11,6 +11,7 @@
 - [思い出：写真、アルバム、キャプション](https://lifewell-docs.aoneahsan.com/ja/domains/memories): 写真、アルバム、スクラップブック、そして後で見返したときに意味がわかるキャプション、日付、人物。ファイル本体はあなた自身の Google ドライブに保存されます。
 - [毎日：カレンダー、メモ、リスト](https://lifewell-docs.aoneahsan.com/ja/domains/everyday): カレンダー、予約、メモ、保存した場所、リマインダー、買い物リスト。ほかのすべてを支える普段の一週間で、いちばんよく開かれる領域です。
 - [共有：誰が何をいつまで読めるか](https://lifewell-docs.aoneahsan.com/ja/domains/sharing): 切り替えのない唯一の領域です。リンクに含められる内容、相手の画面、終了方法、記録から決して出ないものを説明します。
+- [ホワイトラベルとライセンス](https://lifewell-docs.aoneahsan.com/ja/white-label/overview): ホワイトラベルライセンスなら、組織は LifeWell を自社の名前、ロゴ、色で提供できます。私たちがあなたのドメインでホストし、最新の状態に保ちます。
 - [LifeWell の記録のコピーをエクスポートする](https://lifewell-docs.aoneahsan.com/ja/your-data/export): LifeWell の記録を期間を選んで JSON か CSV の zip でエクスポートするか、PDF の要約を作れます。エクスポートファイル 1 つにつき各テーブル 5,000 行が上限です。
 - [LifeWell API：REST と OpenAPI](https://lifewell-docs.aoneahsan.com/ja/developers/api): LifeWell の REST API。ベースアドレスは一つ、カーソル方式のページングは既定 20 行で最大 50 行、すべてのルートを記述した OpenAPI ファイル付き。
 - [Zaionsの製品](https://lifewell-docs.aoneahsan.com/ja/ecosystem): Ahsan Mahmood が Zaions で作っているほかの製品。ゲームやメッセージから掃除ツール、開発者向けパッケージまで、それぞれにわかりやすいリンク付き。
