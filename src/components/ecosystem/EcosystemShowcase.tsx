@@ -55,8 +55,14 @@ export default function EcosystemShowcase() {
       firstRender.current = false;
       return;
     }
-    const item = trackRef.current?.children[index] as HTMLElement | undefined;
-    if (item) item.scrollIntoView({inline: 'start', block: 'nearest', behavior: reducedMotion ? 'auto' : 'smooth'});
+    const track = trackRef.current;
+    const slide = track?.children[index];
+    if (!track || !slide) return;
+    // Only the track moves. `scrollIntoView` also moved the page, under somebody who was reading above the band.
+    const from = track.getBoundingClientRect();
+    const to = slide.getBoundingClientRect();
+    const rtl = document.documentElement.dir === 'rtl';
+    track.scrollBy({left: rtl ? to.right - from.right : to.left - from.left, behavior: reducedMotion ? 'auto' : 'smooth'});
   }, [index, reducedMotion]);
 
   return (

@@ -1,7 +1,7 @@
-import {themes as prismThemes} from 'prism-react-renderer';
 import type {Config} from '@docusaurus/types';
 import type * as Preset from '@docusaurus/preset-classic';
 import sitePages, {withLastmod, withoutLocale} from './plugins/site-pages';
+import {darkCodeTheme, lightCodeTheme} from './src/data/codeThemes';
 import {OTHER_PLATFORMS} from './src/data/platforms';
 import {seoRedirects} from './plugins/seo-redirects';
 
@@ -341,8 +341,8 @@ const config: Config = {
       copyright: `© ${new Date().getFullYear()} LifeWell · LifeWell — developed with love by the <a href="https://zaions.com" target="_blank" rel="noopener">Zaions team</a>. Documentation licensed CC BY 4.0.`,
     },
     prism: {
-      theme: prismThemes.github,
-      darkTheme: prismThemes.dracula,
+      theme: lightCodeTheme,
+      darkTheme: darkCodeTheme,
       additionalLanguages: ['bash', 'json', 'tsx', 'typescript', 'yaml', 'diff'],
     },
     mermaid: {

@@ -24,14 +24,18 @@ html[lang='ja'] { --ifm-font-family-base: 'LifeWell Noto Sans JP', sans-serif; }
 html[lang='ru'] { --ifm-font-family-base: 'LifeWell Noto Sans', sans-serif; }
 
 :root {
-  /* Primary — Emerald (LifeWell brand) */
-  --ifm-color-primary: #10b981;
-  --ifm-color-primary-dark: #0fa674;
-  --ifm-color-primary-darker: #0e9d6e;
-  --ifm-color-primary-darkest: #0b815b;
-  --ifm-color-primary-light: #20c48f;
-  --ifm-color-primary-lighter: #2bcb96;
-  --ifm-color-primary-lightest: #4fd5a5;
+  /* The brand's emerald, #10b981, is too pale for words on white (2.5 : 1). Links and filled buttons take a deeper step
+     of the same green (5.5 : 1); the emerald itself stays in the mark and in lines nobody has to read. */
+  --ifm-color-primary: #047857;
+  --ifm-color-primary-dark: #046c4e;
+  --ifm-color-primary-darker: #03664a;
+  --ifm-color-primary-darkest: #03543d;
+  --ifm-color-primary-light: #048460;
+  --ifm-color-primary-lighter: #058a64;
+  --ifm-color-primary-lightest: #059d72;
+
+  /* Words on a filled button. */
+  --lifewell-on-primary: #ffffff;
 
   /* Secondary — Cyan accent */
   --lifewell-cyan: #06b6d4;
@@ -53,6 +57,9 @@ html[lang='ru'] { --ifm-font-family-base: 'LifeWell Noto Sans', sans-serif; }
   --ifm-h1-font-size: 2.25rem;
   --ifm-h2-font-size: 1.625rem;
 
+  /* The word and the key hint inside the search box: the theme's own grey is 1.5 : 1. */
+  --ifm-navbar-search-input-placeholder-color: var(--ifm-color-emphasis-800);
+
   /* Layout */
   --ifm-navbar-height: 64px;
   --ifm-container-width-xl: 1320px;
@@ -67,6 +74,7 @@ html[lang='ru'] { --ifm-font-family-base: 'LifeWell Noto Sans', sans-serif; }
   --ifm-color-primary-light: #4ddca7;
   --ifm-color-primary-lighter: #58dfb1;
   --ifm-color-primary-lightest: #75e5be;
+  --lifewell-on-primary: #08251d;
 
   --lifewell-cyan: #22d3ee;
   --lifewell-cyan-light: #67e8f9;
@@ -77,16 +85,22 @@ html[lang='ru'] { --ifm-font-family-base: 'LifeWell Noto Sans', sans-serif; }
   --docusaurus-highlighted-code-line-bg: rgba(52, 211, 153, 0.18);
 }
 
-/* Subtle gradient accent for hero / landing buttons */
+/* A link in running text is told by its line too, not by its colour alone. */
+:where(.markdown, .eco-detail-section) :where(p, li, td, dd) a:where(:not(.button)) {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+/* Subtle gradient accent for landing buttons */
 .button--primary {
-  background: linear-gradient(135deg, #10b981 0%, #06b6d4 100%);
+  background: linear-gradient(135deg, #047857 0%, #0e7490 100%);
   border: none;
   transition: transform 0.15s ease, box-shadow 0.15s ease;
 }
 
 .button--primary:hover {
   transform: translateY(-1px);
-  box-shadow: 0 8px 22px -8px rgba(16, 185, 129, 0.55);
+  box-shadow: 0 8px 22px -8px rgba(4, 120, 87, 0.55);
 }
 
 [data-theme='dark'] .button--primary {
@@ -99,6 +113,14 @@ html[lang='ru'] { --ifm-font-family-base: 'LifeWell Noto Sans', sans-serif; }
   --ifm-footer-background-color: #0f172a;
   --ifm-footer-color: #e2e8f0;
   --ifm-footer-link-color: #94a3b8;
+  --ifm-footer-link-hover-color: #34d399;
+}
+
+/* A link inside a sentence, on the footer's own dark ground in both looks. */
+.footer__copyright a {
+  color: #34d399;
+  text-decoration: underline;
+  text-underline-offset: 3px;
 }
 
 .footer__title {

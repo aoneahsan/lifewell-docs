@@ -1,6 +1,6 @@
 /**
  * Landing-page hero styling.
- * Brand gradient: emerald (#10B981) → cyan (#06B6D4).
+ * The brand's gradient, emerald to cyan, in the deeper steps that white words can be read on.
  */
 
 .heroBanner {
@@ -9,10 +9,6 @@
   position: relative;
   overflow: hidden;
   color: #ffffff;
-  background: linear-gradient(135deg, #10b981 0%, #06b6d4 100%);
-}
-
-[data-theme='dark'] .heroBanner {
   background: linear-gradient(135deg, #047857 0%, #0e7490 100%);
 }
 
@@ -21,8 +17,8 @@
   position: absolute;
   inset: 0;
   background:
-    radial-gradient(800px circle at 10% 20%, rgba(255, 255, 255, 0.18), transparent 50%),
-    radial-gradient(600px circle at 90% 80%, rgba(255, 255, 255, 0.12), transparent 50%);
+    radial-gradient(800px circle at 10% 20%, rgba(255, 255, 255, 0.08), transparent 50%),
+    radial-gradient(600px circle at 90% 80%, rgba(255, 255, 255, 0.06), transparent 50%);
   pointer-events: none;
 }
 
@@ -41,7 +37,6 @@
   font-size: 1.25rem;
   max-width: 720px;
   margin: 0 auto 2rem;
-  opacity: 0.95;
 }
 
 @media screen and (max-width: 996px) {
@@ -64,10 +59,23 @@
   flex-wrap: wrap;
 }
 
+/* On the gradient the first button is the white one; with the gradient of its own it melted into the banner. */
+.buttons :global(.button--primary) {
+  color: #065f46;
+  background: #ffffff;
+}
+.buttons :global(.button--secondary) {
+  color: #ffffff;
+  background: transparent;
+  border-color: #ffffff;
+}
+.buttons :global(.button--secondary:hover) {
+  background: rgba(255, 255, 255, 0.14);
+}
+
 .builtBy {
   margin-top: 2.25rem;
   font-size: 0.95rem;
-  opacity: 0.92;
 }
 
 .builtBy a {
@@ -80,9 +88,8 @@
 /* Hero "also on" row: every other released surface, small, above the fold (2026-11-20). */
 .also { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: .4rem 1rem; margin: 1.25rem 0 0; }
 .also a { color: #ffffff; text-decoration: underline; min-height: 2.75rem; display: inline-flex; align-items: center; }
-.also span { opacity: .85; }
 /* AMENDMENT 344: the definition under the tagline, quieter than it. */
-.definition { max-width: 640px; margin: -1rem auto 2rem; font-size: 1rem; opacity: .9; }
+.definition { max-width: 640px; margin: -1rem auto 2rem; font-size: 1rem; }
 
 /* The home's reading column (AMENDMENT 342): intro, start here, popular guides, questions, last updated. */
 .home { max-width: 52rem; padding-block: 3rem 4rem; }
