@@ -33,7 +33,7 @@ Comprobado el 20 de diciembre de 2026. Comparación: [LifeWell y CareClinic](htt
 | Citas con recordatorio | Sí | Parcialmente (<a href="https://careclinic.io/" target="_blank" rel="noopener noreferrer nofollow">su página</a>) |
 | Medicamentos, condiciones y resultados | Sí | Sí (<a href="https://careclinic.io/" target="_blank" rel="noopener noreferrer nofollow">su página</a>) |
 | Descargar tus datos | Sí | Parcialmente (<a href="https://careclinic.io/" target="_blank" rel="noopener noreferrer nofollow">su página</a>) |
-| Aplicación para Android | Sí | Sí (<a href="https://careclinic.io/pricing/" target="_blank" rel="noopener noreferrer nofollow">su página</a>) |
+| Aplicación para Android | Sí | Sí (<a href="https://careclinic.io/getting-started/" target="_blank" rel="noopener noreferrer nofollow">su página</a>) |
 | Plan gratuito permanente | Sí | Sí (<a href="https://careclinic.io/getting-started/" target="_blank" rel="noopener noreferrer nofollow">su página</a>) |
 
 La guía de inicio de CareClinic indica que la mayoría de sus funciones son gratuitas, pero las páginas consultadas no publican el precio premium. No mencionaban registros por persona, árbol familiar, recuerdos, dictado, notas ni un plan para el hogar.

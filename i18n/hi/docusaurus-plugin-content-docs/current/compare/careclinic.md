@@ -33,7 +33,7 @@ LifeWell मुफ़्त प्लान पर दवाओं, नतीज
 | रिमाइंडर के साथ मुलाक़ातें | हाँ | आंशिक रूप से (<a href="https://careclinic.io/" target="_blank" rel="noopener noreferrer nofollow">उनका पृष्ठ</a>) |
 | दवाएँ, बीमारियाँ और जाँच के नतीजे रखना | हाँ | हाँ (<a href="https://careclinic.io/" target="_blank" rel="noopener noreferrer nofollow">उनका पृष्ठ</a>) |
 | अपना डेटा डाउनलोड करना | हाँ | आंशिक रूप से (<a href="https://careclinic.io/" target="_blank" rel="noopener noreferrer nofollow">उनका पृष्ठ</a>) |
-| Android ऐप | हाँ | हाँ (<a href="https://careclinic.io/pricing/" target="_blank" rel="noopener noreferrer nofollow">उनका पृष्ठ</a>) |
+| Android ऐप | हाँ | हाँ (<a href="https://careclinic.io/getting-started/" target="_blank" rel="noopener noreferrer nofollow">उनका पृष्ठ</a>) |
 | स्थायी मुफ़्त प्लान | हाँ | हाँ (<a href="https://careclinic.io/getting-started/" target="_blank" rel="noopener noreferrer nofollow">उनका पृष्ठ</a>) |
 
 CareClinic का शुरुआत वाला पृष्ठ कहता है कि ज़्यादातर सुविधाएँ मुफ़्त हैं, लेकिन जाँचे गए पृष्ठों पर सशुल्क सुविधाओं की कीमत नहीं बताई गई थी। वहाँ हर व्यक्ति का अलग रिकॉर्ड, वंशवृक्ष, यादें, बोलकर दर्ज करना, नोट्स या पूरे परिवार का प्लान भी नहीं बताया गया था।

@@ -33,7 +33,7 @@ LifeWellでは、薬、検査結果、予定をより簡潔な形で無料プラ
 | リマインダー付きの予定 | あり | 一部あり（<a href="https://careclinic.io/" target="_blank" rel="noopener noreferrer nofollow">出典</a>） |
 | 薬、健康状態、検査結果の記録 | あり | あり（<a href="https://careclinic.io/" target="_blank" rel="noopener noreferrer nofollow">出典</a>） |
 | 自分のデータをダウンロード | あり | 一部あり（<a href="https://careclinic.io/" target="_blank" rel="noopener noreferrer nofollow">出典</a>） |
-| Androidアプリ | あり | あり（<a href="https://careclinic.io/pricing/" target="_blank" rel="noopener noreferrer nofollow">出典</a>） |
+| Androidアプリ | あり | あり（<a href="https://careclinic.io/getting-started/" target="_blank" rel="noopener noreferrer nofollow">出典</a>） |
 | ずっと無料で使えるプラン | あり | あり（<a href="https://careclinic.io/getting-started/" target="_blank" rel="noopener noreferrer nofollow">出典</a>） |
 
 CareClinicの開始案内には、ほとんどの機能が無料とありますが、確認したページにプレミアムの価格はありませんでした。人物ごとの記録、家系図、思い出、声での入力、メモ、家族向けプランへの言及もありませんでした。

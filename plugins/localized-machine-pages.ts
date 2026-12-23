@@ -82,7 +82,8 @@ export async function writeLocalizedMachinePages({
   const all = pages.groups.flatMap((group) => group.pages);
   const featured = new Set([
     '/intro', '/domains/overview', '/domains/people', '/domains/memories', '/domains/everyday',
-    '/domains/sharing', '/your-data/export', '/plans', '/developers/api', '/ecosystem', '/about-developer',
+    '/domains/sharing', '/your-data/export', '/plans', '/developers/api', '/white-label/overview', '/ecosystem',
+    '/about-developer',
   ]);
   const selected = all.filter((page) => featured.has(stripLocale(new URL(page.permalink, siteUrl).pathname)));
   if (selected.length !== featured.size) throw new Error(`site-pages: ${locale} machine index is missing a featured route`);
