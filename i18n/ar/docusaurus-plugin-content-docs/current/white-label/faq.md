@@ -13,7 +13,7 @@ last_update:
 
 ## هل نحصل على الشيفرة المصدرية مع الترخيص؟ \{#do-we-get-the-source-code-with-a-licence}
 
-لا. يتيح الترخيص تشغيل LifeWell لك تحت اسمك. لا تنتقل ملكية الشيفرة المصدرية إلا عبر [شراء المنتج بالكامل](https://lifewell.aoneahsan.com/white-label/buyout).
+لا. يتيح الترخيص تشغيل LifeWell لك تحت اسمك. لا تنتقل ملكية الشيفرة المصدرية إلا عبر [شراء المنتج بالكامل](https://lifewellapp.com/white-label/buyout).
 
 ## هل يمكن بيع LifeWell لجهة أخرى أيضاً؟ \{#can-you-sell-lifewell-to-someone-else-as-well}
 
@@ -21,7 +21,7 @@ last_update:
 
 ## هل توجد مدفوعات بعد الشراء الكامل؟ \{#is-there-anything-to-pay-after-a-buyout}
 
-نعم، إتاوة. يدفع المشتري لنا 7% من إجمالي الإيراد الذي يحققه LifeWell، دون ضريبة المبيعات أو القيمة المضافة المحصلة، كل ربع سنة مع بيان بالإيرادات. تستمر الإتاوة ما دام LifeWell يحقق إيراداً، وتبقى مستحقة حتى بعد إعادة بيعه. تشرح [شروط الترخيص](https://lifewell.aoneahsan.com/white-label/license-terms#wlt-buyout) التفاصيل.
+نعم، إتاوة. يدفع المشتري لنا 7% من إجمالي الإيراد الذي يحققه LifeWell، دون ضريبة المبيعات أو القيمة المضافة المحصلة، كل ربع سنة مع بيان بالإيرادات. تستمر الإتاوة ما دام LifeWell يحقق إيراداً، وتبقى مستحقة حتى بعد إعادة بيعه. تشرح [شروط الترخيص](https://lifewellapp.com/white-label/license-terms#wlt-buyout) التفاصيل.
 
 ## كيف ندفع؟ \{#how-do-we-pay}
 
@@ -41,4 +41,4 @@ last_update:
 
 ## هل يمكننا السؤال قبل الشراء؟ \{#can-we-ask-before-buying}
 
-نعم. يمكنك [طلب عرض سعر أو عمل مخصص أو مكالمة](https://lifewell.aoneahsan.com/white-label/custom-work).
+نعم. يمكنك [طلب عرض سعر أو عمل مخصص أو مكالمة](https://lifewellapp.com/white-label/custom-work).

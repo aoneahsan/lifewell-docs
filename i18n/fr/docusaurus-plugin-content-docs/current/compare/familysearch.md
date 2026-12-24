@@ -14,7 +14,7 @@ FamilySearch est un site gratuit d’histoire familiale, géré par une organisa
 
 LifeWell s’adresse à la famille que vous pouvez encore appeler. Vous gardez votre arbre en privé ; les mêmes personnes ont leurs souvenirs, rendez-vous et dossiers de santé.
 
-Dernière vérification le 20 décembre 2026. Les deux produits côte à côte, avec leurs sources : [LifeWell et FamilySearch](https://lifewell.aoneahsan.com/compare/familysearch).
+Dernière vérification le 20 décembre 2026. Les deux produits côte à côte, avec leurs sources : [LifeWell et FamilySearch](https://lifewellapp.com/compare/familysearch).
 
 ## Reprendre votre branche familiale \{#bringing-your-branch-across}
 
@@ -43,6 +43,6 @@ LifeWell affiche son arbre à l’écran uniquement. Il ne peut pas l’imprimer
 |---|---|---|
 | FamilySearch | Gratuit (pour tout le monde, financé par une Église) | <a href="https://www.familysearch.org/en/home/about" target="_blank" rel="noopener noreferrer nofollow">leur page</a> |
 
-FamilySearch est gratuit et LifeWell propose aussi une offre gratuite. Pro et Family figurent sur la [page des offres](https://lifewell.aoneahsan.com/plans).
+FamilySearch est gratuit et LifeWell propose aussi une offre gratuite. Pro et Family figurent sur la [page des offres](https://lifewellapp.com/plans).
 
 Les pages de FamilySearch : <a href="https://www.familysearch.org/" target="_blank" rel="noopener noreferrer nofollow">site de FamilySearch</a>.

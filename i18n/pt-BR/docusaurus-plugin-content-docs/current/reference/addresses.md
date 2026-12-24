@@ -8,7 +8,7 @@ sidebar_position: 2
 
 # Endereços permanentes
 
-Noventa e seis endereços públicos em [lifewell.aoneahsan.com](https://lifewell.aoneahsan.com) foram preservados na reconstrução. Todos abrem na versão 3.0.0, sem mudanças. Mais três foram adicionados depois e receberam a mesma garantia: `/features/professionals`, `/changelog` e `/how-lifewell-works`. São 99 ao todo.
+Noventa e seis endereços públicos em [lifewellapp.com](https://lifewellapp.com) foram preservados na reconstrução. Todos abrem na versão 3.0.0, sem mudanças. Mais três foram adicionados depois e receberam a mesma garantia: `/features/professionals`, `/changelog` e `/how-lifewell-works`. São 99 ao todo.
 
 Eles permanecem porque já são públicos: indexados por buscadores, usados por aplicativos instalados ou vinculados em lugares que não controlamos. **A reconstrução muda o código, não os compromissos com esses endereços.**
 

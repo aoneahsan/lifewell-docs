@@ -9,7 +9,7 @@ sidebar_label: "Planos"
 
 # Planos
 
-Três opções. A página [`/plans`](https://lifewell.aoneahsan.com/plans) no aplicativo mostra os valores atuais a partir da mesma tabela usada pelo servidor para aplicar os limites.
+Três opções. A página [`/plans`](https://lifewellapp.com/plans) no aplicativo mostra os valores atuais a partir da mesma tabela usada pelo servidor para aplicar os limites.
 
 Os preços estão em dólares americanos.
 

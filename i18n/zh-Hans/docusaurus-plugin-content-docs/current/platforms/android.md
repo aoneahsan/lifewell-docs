@@ -24,7 +24,7 @@ sidebar_label: "Android"
 
 ## 权限
 
-应用会在 [`/permissions`](https://lifewell.aoneahsan.com/permissions) 逐一说明声明的权限。
+应用会在 [`/permissions`](https://lifewellapp.com/permissions) 逐一说明声明的权限。
 
 | 权限 | 原因 |
 |---|---|

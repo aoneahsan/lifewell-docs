@@ -14,7 +14,7 @@ Notion ایک ایسی کام کرنے کی جگہ ہے جسے آپ خود بن�
 
 LifeWell پہلے سے ترتیب دیا گیا ہے۔ لوگ، یادداشتیں، شجرہ، صحت اور ملاقاتیں ایک دوسرے سے جڑی صورت میں ملتی ہیں؛ کچھ ڈیزائن نہیں کرنا پڑتا۔
 
-آخری جانچ 2026-12-20 کو ہوئی۔ موازنہ: [LifeWell اور Notion](https://lifewell.aoneahsan.com/compare/notion)۔
+آخری جانچ 2026-12-20 کو ہوئی۔ موازنہ: [LifeWell اور Notion](https://lifewellapp.com/compare/notion)۔
 
 ## Notion کے ڈیٹابیس سے نکلنا
 
@@ -44,6 +44,6 @@ Notion کے قیمتوں والے صفحے میں ہر شخص کا ریکارڈ�
 | Business | $20 ماہانہ فی رکن | <a href="https://www.notion.com/pricing" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
 | Enterprise | قیمت درج نہیں؛ رابطے پر بتائی جاتی ہے | <a href="https://www.notion.com/pricing" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
 
-LifeWell میں ادائیگی اور اس کی رقم منتخب منصوبے پر منحصر ہے۔ [منصوبے](https://lifewell.aoneahsan.com/plans) دیکھیں۔
+LifeWell میں ادائیگی اور اس کی رقم منتخب منصوبے پر منحصر ہے۔ [منصوبے](https://lifewellapp.com/plans) دیکھیں۔
 
 Notion کی اپنی ویب سائٹ: <a href="https://www.notion.com/" target="_blank" rel="noopener noreferrer nofollow">Notion</a>۔

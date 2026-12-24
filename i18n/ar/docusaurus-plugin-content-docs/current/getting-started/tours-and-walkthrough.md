@@ -29,7 +29,7 @@ sidebar_position: 5
 5. ما يساعد حياتك على المضي جيداً.
 6. ما تملكه وتستطيع الاحتفاظ به أو حذفه.
 
-تصل إليه من أسفل القائمة الجانبية على الحاسوب، أو قائمة **المزيد** على الهاتف، أو من [lifewell.aoneahsan.com/how-lifewell-works](https://lifewell.aoneahsan.com/how-lifewell-works).
+تصل إليه من أسفل القائمة الجانبية على الحاسوب، أو قائمة **المزيد** على الهاتف، أو من [lifewellapp.com/how-lifewell-works](https://lifewellapp.com/how-lifewell-works).
 
 ## المهام \{#jobs}
 

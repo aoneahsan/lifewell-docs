@@ -45,6 +45,6 @@ sidebar_label: "جولة قصيرة"
 
 ## أين تجد الإجابات الصريحة؟ \{#where-the-honest-answers-are}
 
-أربع صفحات عامة تجيب عما يسأله الناس قبل أن يأتمنوا تطبيقاً على تفاصيل حياتهم: [الخصوصية](https://lifewell.aoneahsan.com/privacy) · [الشروط](https://lifewell.aoneahsan.com/terms) · [الأذونات](https://lifewell.aoneahsan.com/permissions) · [حذف الحساب](https://lifewell.aoneahsan.com/delete-account).
+أربع صفحات عامة تجيب عما يسأله الناس قبل أن يأتمنوا تطبيقاً على تفاصيل حياتهم: [الخصوصية](https://lifewellapp.com/privacy) · [الشروط](https://lifewellapp.com/terms) · [الأذونات](https://lifewellapp.com/permissions) · [حذف الحساب](https://lifewellapp.com/delete-account).
 
 كُتبت لتُقرأ بوضوح، دون مصطلحات معرّفة بأحرف كبيرة أو ترقيم بنود أو جمل تضطر إلى قراءتها مرتين.

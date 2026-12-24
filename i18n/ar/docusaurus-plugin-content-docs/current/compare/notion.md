@@ -14,7 +14,7 @@ Notion مساحة عمل تبنيها بنفسك: صفحات وقواعد بيا
 
 LifeWell جاهز للاستخدام: الأشخاص والذكريات والشجرة والصحة والمواعيد مترابطة دون أن تصمم بنيتها.
 
-آخر مراجعة في 2026-12-20. [Notion بجانب LifeWell](https://lifewell.aoneahsan.com/compare/notion).
+آخر مراجعة في 2026-12-20. [Notion بجانب LifeWell](https://lifewellapp.com/compare/notion).
 
 ## الخروج من قاعدة بيانات Notion \{#out-of-a-notion-database}
 
@@ -44,6 +44,6 @@ LifeWell جاهز للاستخدام: الأشخاص والذكريات والش
 | Business | $20 شهرياً للعضو | <a href="https://www.notion.com/pricing" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
 | Enterprise | غير مذكور؛ السعر بعرض مخصص | <a href="https://www.notion.com/pricing" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
 
-تعتمد تكلفة LifeWell على خطتك؛ راجع [صفحة الخطط](https://lifewell.aoneahsan.com/plans).
+تعتمد تكلفة LifeWell على خطتك؛ راجع [صفحة الخطط](https://lifewellapp.com/plans).
 
 مصدر أسعار Notion: <a href="https://www.notion.com/" target="_blank" rel="noopener noreferrer nofollow">موقع Notion</a>.

@@ -24,7 +24,7 @@ sidebar_label: "اینڈرائیڈ"
 
 ## اجازتیں
 
-ایپ اپنی تمام ظاہر کردہ اجازتوں کی وضاحت [`/permissions`](https://lifewell.aoneahsan.com/permissions) پر کرتی ہے۔
+ایپ اپنی تمام ظاہر کردہ اجازتوں کی وضاحت [`/permissions`](https://lifewellapp.com/permissions) پر کرتی ہے۔
 
 | اجازت | وجہ |
 |---|---|

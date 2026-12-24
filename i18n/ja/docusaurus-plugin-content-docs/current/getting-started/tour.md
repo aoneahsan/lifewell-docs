@@ -45,6 +45,6 @@ sidebar_label: "短いツアー"
 
 ## 信頼する前に読める説明
 
-人生の記録を預ける前に知りたいことは、公開された次の4ページで確認できます。[プライバシー](https://lifewell.aoneahsan.com/privacy) · [利用規約](https://lifewell.aoneahsan.com/terms) · [権限](https://lifewell.aoneahsan.com/permissions) · [アカウント削除](https://lifewell.aoneahsan.com/delete-account)。
+人生の記録を預ける前に知りたいことは、公開された次の4ページで確認できます。[プライバシー](https://lifewellapp.com/privacy) · [利用規約](https://lifewellapp.com/terms) · [権限](https://lifewellapp.com/permissions) · [アカウント削除](https://lifewellapp.com/delete-account)。
 
 定義語を大文字で並べたり、条項番号を付けたり、読み直さないと分からない文にしたりせず、読める説明を目指しています。

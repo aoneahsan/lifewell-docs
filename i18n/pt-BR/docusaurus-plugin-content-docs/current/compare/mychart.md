@@ -14,7 +14,7 @@ O MyChart é o portal oferecido por hospitais e clínicas que usam Epic. Resulta
 
 O LifeWell é um registro que você mantém por conta própria, abrangendo várias clínicas, junto das pessoas e memórias da sua vida.
 
-Última conferência: 26/11/2026. Veja [LifeWell e MyChart](https://lifewell.aoneahsan.com/compare/mychart).
+Última conferência: 26/11/2026. Veja [LifeWell e MyChart](https://lifewellapp.com/compare/mychart).
 
 ## Manter uma cópia sua ao lado do MyChart
 

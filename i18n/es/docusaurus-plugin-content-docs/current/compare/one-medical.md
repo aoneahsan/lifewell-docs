@@ -14,7 +14,7 @@ One Medical es un servicio de atención primaria de Estados Unidos con membresí
 
 LifeWell no presta atención médica. Ofrece gratuitamente tu propio registro de citas y datos de salud de distintas clínicas, junto a las personas de tu vida.
 
-Comprobado el 20 de diciembre de 2026. Comparación con fuentes: [LifeWell y One Medical](https://lifewell.aoneahsan.com/compare/one-medical).
+Comprobado el 20 de diciembre de 2026. Comparación con fuentes: [LifeWell y One Medical](https://lifewellapp.com/compare/one-medical).
 
 ## Llevar tu propio registro de consultas \{#keeping-your-own-record-of-one-medical-visits}
 
@@ -41,6 +41,6 @@ La página de membresía de One Medical no mencionaba registros por persona, ár
 |---|---|---|
 | Membership | $99 al año con Amazon Prime, o $27 por 3 meses; las visitas en consulta y por vídeo se facturan aparte, a usted o a su seguro | <a href="https://www.onemedical.com/membership/" target="_blank" rel="noopener noreferrer nofollow">su página</a> |
 
-LifeWell es gratuito con Free. Pro y Family aparecen en la [página de planes](https://lifewell.aoneahsan.com/plans).
+LifeWell es gratuito con Free. Pro y Family aparecen en la [página de planes](https://lifewellapp.com/plans).
 
 Membresía de One Medical: <a href="https://www.onemedical.com/" target="_blank" rel="noopener noreferrer nofollow">sitio de One Medical</a>.

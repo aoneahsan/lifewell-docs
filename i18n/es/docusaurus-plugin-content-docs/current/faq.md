@@ -32,7 +32,7 @@ El navegador crea el archivo a partir de una lectura autenticada de tu cuenta. L
 
 ## ¿Puedo eliminarlo todo? \{#can-i-delete-everything}
 
-Puedes eliminar la cuenta activa desde **Configuración → Tus datos** después de confirmar la acción. Las copias de seguridad manuales cifradas pueden conservar datos anteriores hasta su rotación. Si no puedes iniciar sesión, la página pública [`/delete-account`](https://lifewell.aoneahsan.com/delete-account) explica cómo pedir ayuda. Consulta [Eliminar tus datos](./your-data/delete.md).
+Puedes eliminar la cuenta activa desde **Configuración → Tus datos** después de confirmar la acción. Las copias de seguridad manuales cifradas pueden conservar datos anteriores hasta su rotación. Si no puedes iniciar sesión, la página pública [`/delete-account`](https://lifewellapp.com/delete-account) explica cómo pedir ayuda. Consulta [Eliminar tus datos](./your-data/delete.md).
 
 También puedes eliminar un área y conservar las demás desde **Configuración → Tus datos → Eliminar un área**. La aplicación muestra cuántos elementos se eliminaron de cada tabla. Consulta [Eliminar un área](./your-data/delete.md#delete-one-area).
 
@@ -90,4 +90,4 @@ El equipo de LifeWell. Explica claramente lo que aún no puede hacer, como en gr
 
 ## Encontré un problema \{#something-is-wrong}
 
-Escríbenos desde [`/contact`](https://lifewell.aoneahsan.com/contact) o [`/support`](https://lifewell.aoneahsan.com/support).
+Escríbenos desde [`/contact`](https://lifewellapp.com/contact) o [`/support`](https://lifewellapp.com/support).

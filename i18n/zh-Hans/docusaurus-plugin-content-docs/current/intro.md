@@ -37,7 +37,7 @@ LifeWell 不是健康追踪工具。健康只是围绕生活中那些人的一�
 
 | 平台 | 说明 |
 |---|---|
-| 网页 | 在 [lifewell.aoneahsan.com](https://lifewell.aoneahsan.com) 使用任意当前版本的浏览器 |
+| 网页 | 在 [lifewellapp.com](https://lifewellapp.com) 使用任意当前版本的浏览器 |
 | Android | 同一应用的 Capacitor 构建版本——参阅 [Android](./platforms/android.md) |
 | iOS | 已于 [2026年7月16日移除](./platforms/ios.md)。项目没有对应的 Apple Developer 账号 |
 | 浏览器扩展程序 | [Chrome 和 Firefox 版已建成](./platforms/browser-extension.md)，尚未在应用商店上架 |

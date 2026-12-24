@@ -37,7 +37,7 @@ LifeWell صحت کا ٹریکر نہیں۔ صحت آپ کی زندگی کے لو
 
 | | |
 |---|---|
-| ویب | کوئی بھی موجودہ براؤزر، [lifewell.aoneahsan.com](https://lifewell.aoneahsan.com) پر |
+| ویب | کوئی بھی موجودہ براؤزر، [lifewellapp.com](https://lifewellapp.com) پر |
 | Android | اسی ایپ کا Capacitor بلڈ؛ [Android](./platforms/android.md) دیکھیں۔ |
 | iOS | [2026-07-16 کو ہٹا دیا گیا](./platforms/ios.md)۔ اس کے لیے Apple Developer اکاؤنٹ موجود نہیں۔ |
 | براؤزر ایکسٹینشن | [Chrome اور Firefox کے لیے بن چکی ہے](./platforms/browser-extension.md)، مگر ابھی کسی اسٹور میں نہیں۔ |

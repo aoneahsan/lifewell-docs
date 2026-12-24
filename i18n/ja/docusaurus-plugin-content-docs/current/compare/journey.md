@@ -14,7 +14,7 @@ Journeyは日記アプリです。期限なく使える無料版と、エンド�
 
 LifeWellは日々だけでなく人についても記録します。思い出は写っている人に結び付けられ、その人の家系図、健康、予定の横に置かれます。
 
-最終確認日：2026-12-20。アプリ上の比較は[LifeWellとJourney](https://lifewell.aoneahsan.com/compare/journey)をご覧ください。
+最終確認日：2026-12-20。アプリ上の比較は[LifeWellとJourney](https://lifewellapp.com/compare/journey)をご覧ください。
 
 ## 日記から人物の記録へ
 
@@ -44,6 +44,6 @@ JourneyのWebリンクは日記の1件を表示します。LifeWellのリンク�
 | 無料版 | 無料（期限なく利用可能） | <a href="https://journey.cloud/membership" target="_blank" rel="noopener noreferrer nofollow">出典</a> |
 | Journey Membership | 月額$4.17（年払い） | <a href="https://journey.cloud/membership" target="_blank" rel="noopener noreferrer nofollow">出典</a> |
 
-LifeWellの料金は[プランページ](https://lifewell.aoneahsan.com/plans)をご覧ください。
+LifeWellの料金は[プランページ](https://lifewellapp.com/plans)をご覧ください。
 
 Journeyの会員ページ：<a href="https://journey.cloud/" target="_blank" rel="noopener noreferrer nofollow">JourneyのWebサイト</a>。

@@ -29,7 +29,7 @@ Cada página importante tem um **botão com uma placa** na barra superior, ao la
 5. O que ajuda sua vida a correr bem
 6. Seus dados, para guardar ou excluir
 
-O guia fica no rodapé do menu lateral no computador e no menu **Mais** no celular. Você também pode abri-lo em [lifewell.aoneahsan.com/how-lifewell-works](https://lifewell.aoneahsan.com/how-lifewell-works).
+O guia fica no rodapé do menu lateral no computador e no menu **Mais** no celular. Você também pode abri-lo em [lifewellapp.com/how-lifewell-works](https://lifewellapp.com/how-lifewell-works).
 
 ## Tarefas
 

@@ -14,7 +14,7 @@ last_update:
 
 LifeWell للأشخاص الذين ليسوا عملاء محتملين: العائلة والأصدقاء، مع ذكرياتهم وشجرتهم وصحتهم في سجل مجاني واحد.
 
-آخر مراجعة في 2026-12-20. [المقارنة الكاملة بين LifeWell وCovve](https://lifewell.aoneahsan.com/compare/covve).
+آخر مراجعة في 2026-12-20. [المقارنة الكاملة بين LifeWell وCovve](https://lifewellapp.com/compare/covve).
 
 ## إخراج جهات الاتصال الشخصية من Covve \{#taking-the-personal-contacts-out-of-covve}
 
@@ -43,6 +43,6 @@ LifeWell للأشخاص الذين ليسوا عملاء محتملين: الع�
 | Pro | $16.59 شهرياً للمقعد بفوترة سنوية، أو $20 شهرياً للمقعد بفوترة شهرية | <a href="https://www.covve.com/pricing" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
 | Enterprise | غير مذكور؛ السعر بعرض مخصص | <a href="https://www.covve.com/pricing" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
 
-أسعار LifeWell، ومنها المجانية، في [صفحة الخطط](https://lifewell.aoneahsan.com/plans).
+أسعار LifeWell، ومنها المجانية، في [صفحة الخطط](https://lifewellapp.com/plans).
 
 مصدر أسعار Covve: <a href="https://www.covve.com/" target="_blank" rel="noopener noreferrer nofollow">موقع Covve</a>.

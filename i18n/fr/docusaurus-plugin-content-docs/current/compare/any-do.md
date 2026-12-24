@@ -14,7 +14,7 @@ Any.do offre au foyer un espace partagé pour les tâches ménagères, les cours
 
 La différence de LifeWell tient à ce que contient la fiche d’une personne : l’arbre familial, les souvenirs, les notes de santé et les rendez-vous.
 
-Dernière vérification le 20 décembre 2026. Les deux produits sur une page : [LifeWell et Any.do](https://lifewell.aoneahsan.com/compare/any-do).
+Dernière vérification le 20 décembre 2026. Les deux produits sur une page : [LifeWell et Any.do](https://lifewellapp.com/compare/any-do).
 
 ## Répartir les usages familiaux \{#splitting-the-family-space}
 
@@ -42,6 +42,6 @@ La page des tarifs d’Any.do ne précisait pas s’il existe une fiche par pers
 | Family | 8,33 $ par mois (pour 4 membres, facturation annuelle) | <a href="https://www.any.do/pricing" target="_blank" rel="noopener noreferrer nofollow">leur page</a> |
 | Teams | 4,99 $ par mois (par membre, facturation annuelle) | <a href="https://www.any.do/pricing" target="_blank" rel="noopener noreferrer nofollow">leur page</a> |
 
-L’offre Family de LifeWell et les autres figurent sur la [page des offres](https://lifewell.aoneahsan.com/plans).
+L’offre Family de LifeWell et les autres figurent sur la [page des offres](https://lifewellapp.com/plans).
 
 Les tarifs d’Any.do : <a href="https://www.any.do/" target="_blank" rel="noopener noreferrer nofollow">site d’Any.do</a>.

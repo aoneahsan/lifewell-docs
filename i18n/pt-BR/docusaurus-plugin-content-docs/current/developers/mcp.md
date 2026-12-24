@@ -63,7 +63,7 @@ O Cursor pedirá que você entre na primeira vez que usar a conexão.
 
 ## O que a página de consentimento pergunta?
 
-Antes de qualquer acesso do assistente, o LifeWell mostra em `https://lifewell.aoneahsan.com/oauth/consent`:
+Antes de qualquer acesso do assistente, o LifeWell mostra em `https://lifewellapp.com/oauth/consent`:
 
 - **qual aplicativo está pedindo acesso** e o endereço para o qual você voltará;
 - **qual conta LifeWell** será acessada, algo importante se você tem mais de uma;

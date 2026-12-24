@@ -49,7 +49,7 @@ Una versión anterior de esta documentación decía que Firebase Analytics estab
 
 ## Permisos \{#permissions}
 
-[`/permissions`](https://lifewell.aoneahsan.com/permissions) enumera los permisos declarados por la aplicación y explica su función. La lista se comprueba contra el manifiesto combinado de Android, no solo contra lo que planeamos solicitar: los complementos pueden añadir permisos sin que resulte evidente.
+[`/permissions`](https://lifewellapp.com/permissions) enumera los permisos declarados por la aplicación y explica su función. La lista se comprueba contra el manifiesto combinado de Android, no solo contra lo que planeamos solicitar: los complementos pueden añadir permisos sin que resulte evidente.
 
 No se solicita acceso a SMS ni al registro de llamadas.
 
@@ -76,4 +76,4 @@ Una plaza de un plan Family cambia el plan que utilizas y nada más. Quien paga 
 
 [Exportar todo](../your-data/export.md) · [Eliminar tus datos](../your-data/delete.md) · [Dónde viven tus datos](../your-data/where-it-lives.md).
 
-Las páginas legales son [`/privacy`](https://lifewell.aoneahsan.com/privacy) y [`/terms`](https://lifewell.aoneahsan.com/terms). Están escritas para entenderse.
+Las páginas legales son [`/privacy`](https://lifewellapp.com/privacy) y [`/terms`](https://lifewellapp.com/terms). Están escritas para entenderse.

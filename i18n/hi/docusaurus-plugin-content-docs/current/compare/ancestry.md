@@ -14,7 +14,7 @@ Ancestry परिवार के इतिहास पर शोध करन
 
 LifeWell ऐतिहासिक शोध नहीं करता। यह उन लोगों का रिकॉर्ड मुफ़्त में रखता है जिन्हें आप आज जानते हैं, और उनके साथ यादें व मुलाक़ातें जोड़ता है।
 
-पिछली जाँच 2026-12-20 को हुई थी। नीचे हर पंक्ति में उसके स्रोत का लिंक है। पूरा मिलान [LifeWell और Ancestry](https://lifewell.aoneahsan.com/compare/ancestry) पर है।
+पिछली जाँच 2026-12-20 को हुई थी। नीचे हर पंक्ति में उसके स्रोत का लिंक है। पूरा मिलान [LifeWell और Ancestry](https://lifewellapp.com/compare/ancestry) पर है।
 
 ## Ancestry के वंशवृक्ष से LifeWell के रिकॉर्ड तक
 
@@ -48,6 +48,6 @@ Speak it की रिकॉर्डिंग आपके लिए निज�
 | World Explorer | $39.99 प्रति माह; 6 महीने की प्रतिबद्धता पर मौजूदा ऑफ़र $24.83 प्रति माह (सामान्य दाम $32.99), बिल हर महीने बनेगा | <a href="https://www.ancestry.com/offers/subscribe" target="_blank" rel="noopener noreferrer nofollow">उनका पृष्ठ</a> |
 | All Access | मौजूदा मासिक ऑफ़र $54.99 (सामान्य दाम $59.99); 6 महीने की प्रतिबद्धता पर $39.83 प्रति माह का ऑफ़र (सामान्य दाम $49.99), बिल हर महीने बनेगा | <a href="https://www.ancestry.com/offers/subscribe" target="_blank" rel="noopener noreferrer nofollow">उनका पृष्ठ</a> |
 
-LifeWell के अपने दाम, मुफ़्त प्लान सहित, [प्लान पृष्ठ](https://lifewell.aoneahsan.com/plans) पर हैं।
+LifeWell के अपने दाम, मुफ़्त प्लान सहित, [प्लान पृष्ठ](https://lifewellapp.com/plans) पर हैं।
 
 Ancestry अपने ऑफ़र अक्सर बदलता है। ताज़ा जानकारी सीधे <a href="https://www.ancestry.com/" target="_blank" rel="noopener noreferrer nofollow">Ancestry की वेबसाइट</a> पर देखें।

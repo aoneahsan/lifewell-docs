@@ -4,7 +4,7 @@ title: "موجزات التقويم والواجهة البرمجية وMCP وخ
 authors:
   - name: "فريق LifeWell"
     title: "الأشخاص الذين يبنون LifeWell ويصونونه"
-    url: https://lifewell.aoneahsan.com
+    url: https://lifewellapp.com
     image_url: /img/logo.svg
 topics: [lifewell, release]
 description: "منذ 19 نوفمبر 2026 يمكن لسجلك في LifeWell أن يصل إلى تطبيقات أخرى: موجزات التقويم، ورموز الوصول للواجهة البرمجية، وخادم MCP لمساعدي الذكاء الاصطناعي، وخطافات الويب."

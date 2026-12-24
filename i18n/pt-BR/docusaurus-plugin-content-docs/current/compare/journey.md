@@ -14,7 +14,7 @@ O Journey é um diário com uma versão gratuita por tempo indeterminado. A assi
 
 No LifeWell, as pessoas têm tanta importância quanto os dias. Cada memória é ligada a quem participou dela, ao lado da árvore de família, saúde e compromissos.
 
-Última conferência: 20/12/2026. Compare os dois em [LifeWell e Journey](https://lifewell.aoneahsan.com/compare/journey).
+Última conferência: 20/12/2026. Compare os dois em [LifeWell e Journey](https://lifewellapp.com/compare/journey).
 
 ## Das entradas do diário para as pessoas
 
@@ -44,6 +44,6 @@ Um link web do Journey mostra uma entrada do diário. Um link LifeWell mostra á
 | Versão gratuita | Grátis por tempo indeterminado | <a href="https://journey.cloud/membership" target="_blank" rel="noopener noreferrer nofollow">página oficial</a> |
 | Journey Membership | US$ 4,17 por mês, com cobrança anual | <a href="https://journey.cloud/membership" target="_blank" rel="noopener noreferrer nofollow">página oficial</a> |
 
-Os preços do LifeWell estão na [página de planos](https://lifewell.aoneahsan.com/plans).
+Os preços do LifeWell estão na [página de planos](https://lifewellapp.com/plans).
 
 Fonte: <a href="https://journey.cloud/" target="_blank" rel="noopener noreferrer nofollow">site do Journey</a>.

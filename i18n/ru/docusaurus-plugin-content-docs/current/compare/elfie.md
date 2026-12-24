@@ -14,7 +14,7 @@ Elfie — бесплатное приложение для жизненных п
 
 LifeWell не выдаёт монеты или серии достижений за действия со здоровьем. Он хранит спокойный журнал здоровья рядом с людьми, воспоминаниями и встречами. Необязательные баллы за приглашения отделены от показателей здоровья.
 
-Последняя проверка: 20 декабря 2026 г. Сравнение в приложении: [LifeWell и Elfie](https://lifewell.aoneahsan.com/compare/elfie).
+Последняя проверка: 20 декабря 2026 г. Сравнение в приложении: [LifeWell и Elfie](https://lifewellapp.com/compare/elfie).
 
 ## Перенос показаний
 
@@ -40,6 +40,6 @@ LifeWell не выдаёт монеты или серии достижений �
 |---|---|---|
 | Elfie | Бесплатно для всех пользователей, в том числе членов семьи | <a href="https://www.elfie.co/" target="_blank" rel="noopener noreferrer nofollow">страница сервиса</a> |
 
-Планы LifeWell описаны на [странице планов](https://lifewell.aoneahsan.com/plans).
+Планы LifeWell описаны на [странице планов](https://lifewellapp.com/plans).
 
 Сайт Elfie: <a href="https://www.elfie.co/" target="_blank" rel="noopener noreferrer nofollow">elfie.co</a>.

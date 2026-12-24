@@ -49,7 +49,7 @@ sidebar_position: 3
 
 ## الأذونات \{#permissions}
 
-تسرد [`/permissions`](https://lifewell.aoneahsan.com/permissions) كل إذن يعلنه التطبيق والغرض منه. القائمة قصيرة وتُراجع مقابل ملف Android النهائي بعد دمج الإضافات، لا مقابل النوايا؛ فقد تضيف الإضافات أذونات لم يخترها أحد.
+تسرد [`/permissions`](https://lifewellapp.com/permissions) كل إذن يعلنه التطبيق والغرض منه. القائمة قصيرة وتُراجع مقابل ملف Android النهائي بعد دمج الإضافات، لا مقابل النوايا؛ فقد تضيف الإضافات أذونات لم يخترها أحد.
 
 لا يطلب التطبيق الرسائل النصية أو سجل المكالمات.
 
@@ -76,4 +76,4 @@ sidebar_position: 3
 
 [تصدير كل شيء](../your-data/export.md) · [حذف سجلك](../your-data/delete.md) · [أين يعيش سجلك](../your-data/where-it-lives.md).
 
-الصفحتان القانونيتان هما [الخصوصية](https://lifewell.aoneahsan.com/privacy) و[الشروط](https://lifewell.aoneahsan.com/terms). كُتبتا لتُقرآ بوضوح.
+الصفحتان القانونيتان هما [الخصوصية](https://lifewellapp.com/privacy) و[الشروط](https://lifewellapp.com/terms). كُتبتا لتُقرآ بوضوح.

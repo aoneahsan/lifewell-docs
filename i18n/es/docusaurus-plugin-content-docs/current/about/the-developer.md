@@ -19,12 +19,12 @@ El equipo habla con claridad sobre los límites del producto:
 
 ## Contacto \{#contact}
 
-Usa [`/contact`](https://lifewell.aoneahsan.com/contact) en la aplicación o
-[`/support`](https://lifewell.aoneahsan.com/support).
+Usa [`/contact`](https://lifewellapp.com/contact) en la aplicación o
+[`/support`](https://lifewellapp.com/support).
 
 ## Participa \{#get-involved}
 
-[`/get-involved`](https://lifewell.aoneahsan.com/get-involved) es el punto de partida si quieres ayudar:
+[`/get-involved`](https://lifewellapp.com/get-involved) es el punto de partida si quieres ayudar:
 probando, revisando textos, mirando el diseño o aportando algo que nadie ha pensado todavía.
 
 ## Esta documentación \{#this-documentation}

@@ -14,7 +14,7 @@ Bearableは、長期的な健康状態と向き合う人が、症状、気分、
 
 LifeWellでは健康記録を、人、思い出、予定など生活のほかの部分と一緒に保管します。
 
-最終確認日：2026-12-20。両者を並べた比較は[LifeWellとBearable](https://lifewell.aoneahsan.com/compare/bearable)をご覧ください。
+最終確認日：2026-12-20。両者を並べた比較は[LifeWellとBearable](https://lifewellapp.com/compare/bearable)をご覧ください。
 
 ## 履歴を残してBearableから移る
 
@@ -42,6 +42,6 @@ Bearableのページには、人物ごとの記録、家系図、思い出、声
 | Free | 無料（ほとんどの機能） | <a href="https://bearable.app/pricing" target="_blank" rel="noopener noreferrer nofollow">出典</a> |
 | Subscription | 年額$34.99（月払いは月額$6.99。年額は$18.99に割引されることがよくあります） | <a href="https://bearable.app/pricing" target="_blank" rel="noopener noreferrer nofollow">出典</a> |
 
-LifeWellの料金は[プランページ](https://lifewell.aoneahsan.com/plans)をご覧ください。
+LifeWellの料金は[プランページ](https://lifewellapp.com/plans)をご覧ください。
 
 Bearableの価格ページ：<a href="https://bearable.app/" target="_blank" rel="noopener noreferrer nofollow">BearableのWebサイト</a>。

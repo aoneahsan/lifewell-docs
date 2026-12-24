@@ -9,7 +9,7 @@ sidebar_label: "ウェブ"
 
 # ウェブ
 
-[lifewell.aoneahsan.com](https://lifewell.aoneahsan.com)からブラウザーでLifeWellを開けます。Android版とアカウントと記録は共通ですが、端末通知や共有の動作は環境によって異なります。
+[lifewellapp.com](https://lifewellapp.com)からブラウザーでLifeWellを開けます。Android版とアカウントと記録は共通ですが、端末通知や共有の動作は環境によって異なります。
 
 ## ブラウザー
 

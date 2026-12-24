@@ -14,7 +14,7 @@ O Day One é um diário para escrever todos os dias. Oferece criptografia de pon
 
 O LifeWell organiza uma memória junto das pessoas a quem ela se refere, e seu plano gratuito não limita cada entrada a uma foto.
 
-Última conferência: 20/12/2026. Veja os dois em [LifeWell e Day One](https://lifewell.aoneahsan.com/compare/day-one).
+Última conferência: 20/12/2026. Veja os dois em [LifeWell e Day One](https://lifewellapp.com/compare/day-one).
 
 ## Transformar entradas do diário em memórias
 
@@ -48,6 +48,6 @@ O áudio enviado ao Speak permanece privado até você excluí-lo. Não há apli
 | Silver | US$ 49,99 por ano | <a href="https://dayoneapp.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">página oficial</a> |
 | Gold | US$ 74,99 por ano | <a href="https://dayoneapp.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">página oficial</a> |
 
-Os planos e limites do LifeWell estão na [página de planos](https://lifewell.aoneahsan.com/plans).
+Os planos e limites do LifeWell estão na [página de planos](https://lifewellapp.com/plans).
 
 Confira os valores atuais: <a href="https://dayoneapp.com/" target="_blank" rel="noopener noreferrer nofollow">site do Day One</a>.

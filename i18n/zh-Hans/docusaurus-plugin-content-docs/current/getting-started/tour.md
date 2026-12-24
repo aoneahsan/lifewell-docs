@@ -45,6 +45,6 @@ sidebar_label: "简短导览"
 
 ## 哪里能找到坦白的说明
 
-有四个公开页面，回答一个人将生活记录交给应用之前会问的问题：[`/privacy`](https://lifewell.aoneahsan.com/privacy) · [`/terms`](https://lifewell.aoneahsan.com/terms) · [`/permissions`](https://lifewell.aoneahsan.com/permissions) · [`/delete-account`](https://lifewell.aoneahsan.com/delete-account)。
+有四个公开页面，回答一个人将生活记录交给应用之前会问的问题：[`/privacy`](https://lifewellapp.com/privacy) · [`/terms`](https://lifewellapp.com/terms) · [`/permissions`](https://lifewellapp.com/permissions) · [`/delete-account`](https://lifewellapp.com/delete-account)。
 
 这些页面是写给人读的，不是写给人硬着头皮读完的。没有全大写的定义术语，没有条款编号，也没有需要读第二遍才能懂的句子。

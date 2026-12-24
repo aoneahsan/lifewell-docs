@@ -8,13 +8,13 @@ sidebar_position: 1
 
 # 在网页上使用 LifeWell
 
-无需安装。打开 [lifewell.aoneahsan.com](https://lifewell.aoneahsan.com)，然后登录即可。
+无需安装。打开 [lifewellapp.com](https://lifewellapp.com)，然后登录即可。
 
 ## 登录
 
 **只能使用 Google 登录。** 应用没有邮箱加密码的表单。这是有意设计，并非功能尚未完成：既然没有密码，LifeWell 便不会看到或保存您的密码。
 
-1. 打开 [lifewell.aoneahsan.com](https://lifewell.aoneahsan.com)。
+1. 打开 [lifewellapp.com](https://lifewellapp.com)。
 2. 选择**使用 Google 继续**。
 3. 选择要用来保存记录的 Google 账号。
 

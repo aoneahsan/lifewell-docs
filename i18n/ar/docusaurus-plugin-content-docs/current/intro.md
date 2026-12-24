@@ -37,7 +37,7 @@ LifeWell ليس متتبعاً للصحة. الصحة أحد المجالات ا
 
 | المنصة | التفاصيل |
 |---|---|
-| الويب | أي متصفح حديث، على [lifewell.aoneahsan.com](https://lifewell.aoneahsan.com) |
+| الويب | أي متصفح حديث، على [lifewellapp.com](https://lifewellapp.com) |
 | Android | نسخة Capacitor من التطبيق نفسه؛ راجع [Android](./platforms/android.md) |
 | iOS | [أُزيل في 2026-07-16](./platforms/ios.md)، ولا يوجد حساب Apple Developer له |
 | إضافة المتصفح | [بُنيت لـChrome وFirefox](./platforms/browser-extension.md)، لكنها لم تُنشر في المتجرين بعد |

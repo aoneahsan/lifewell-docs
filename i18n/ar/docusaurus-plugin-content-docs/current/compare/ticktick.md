@@ -14,7 +14,7 @@ last_update:
 
 تقويم LifeWell للمواعيد المرتبطة بالأشخاص، ومعهم الذكريات والشجرة والسجلات الصحية.
 
-آخر مراجعة في 2026-12-20. [مقارنة LifeWell وTickTick صفاً بصف](https://lifewell.aoneahsan.com/compare/ticktick).
+آخر مراجعة في 2026-12-20. [مقارنة LifeWell وTickTick صفاً بصف](https://lifewellapp.com/compare/ticktick).
 
 ## استخدام TickTick وLifeWell معاً \{#using-ticktick-and-lifewell-together}
 
@@ -45,6 +45,6 @@ last_update:
 | مجاني | مجاني (9 قوائم و99 مهمة في كل قائمة) | <a href="https://ticktick.com/about/upgrade" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
 | Premium | $49.99 سنوياً | <a href="https://ticktick.com/about/upgrade" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
 
-أسعار LifeWell في [صفحة الخطط](https://lifewell.aoneahsan.com/plans).
+أسعار LifeWell في [صفحة الخطط](https://lifewellapp.com/plans).
 
 صفحة ترقية TickTick: <a href="https://ticktick.com/" target="_blank" rel="noopener noreferrer nofollow">موقع TickTick</a>.

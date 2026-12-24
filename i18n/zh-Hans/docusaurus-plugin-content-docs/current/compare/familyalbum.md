@@ -14,7 +14,7 @@ FamilyAlbum 是按月份整理、可与亲友分享的儿童照片和视频相�
 
 LifeWell 则把相册放进整个家庭的记录里，照片旁边还有家族树、健康笔记和预约。
 
-最后核查：2026-12-20。完整对比见 [LifeWell 与 FamilyAlbum](https://lifewell.aoneahsan.com/compare/familyalbum)。
+最后核查：2026-12-20。完整对比见 [LifeWell 与 FamilyAlbum](https://lifewellapp.com/compare/familyalbum)。
 
 ## 整理孩子的相册
 
@@ -44,6 +44,6 @@ FamilyAlbum 的页面没有说明是否支持每人一份记录、家族树、�
 | Premium Family | 每月 $5.99（或每年 $59） | <a href="https://family-album.com/premium" target="_blank" rel="noopener noreferrer nofollow">来源</a> |
 | Premium Family Pro | 每月 $10.99（或每年 $109） | <a href="https://family-album.com/premium" target="_blank" rel="noopener noreferrer nofollow">来源</a> |
 
-LifeWell 的 Free、Pro、Family 方案及各自额度见[方案页面](https://lifewell.aoneahsan.com/plans)。
+LifeWell 的 Free、Pro、Family 方案及各自额度见[方案页面](https://lifewellapp.com/plans)。
 
 FamilyAlbum 网站：<a href="https://family-album.com/" target="_blank" rel="noopener noreferrer nofollow">FamilyAlbum</a>。

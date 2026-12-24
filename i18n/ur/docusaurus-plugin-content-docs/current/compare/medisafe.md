@@ -14,7 +14,7 @@ Medisafe وقت پر دوا لینے اور دیکھ بھال کرنے والے 
 
 LifeWell میں دوائیں ایک وسیع ریکارڈ کا حصہ ہیں، جس میں آپ کی زندگی کے لوگ، یادیں اور ملاقاتیں بھی ہیں۔ اس کی قیمتیں شائع ہیں۔
 
-آخری جانچ 2026-12-20 کو ہوئی۔ ایک صفحے پر دونوں: [LifeWell اور Medisafe](https://lifewell.aoneahsan.com/compare/medisafe)۔
+آخری جانچ 2026-12-20 کو ہوئی۔ ایک صفحے پر دونوں: [LifeWell اور Medisafe](https://lifewellapp.com/compare/medisafe)۔
 
 ## دواؤں کی فہرست منتقل کرنا {/* #moving-a-medicine-list */}
 

@@ -8,7 +8,7 @@ sidebar_position: 11
 
 # ツールと計算機
 
-[ツール一覧](https://lifewell.aoneahsan.com/tools)にある多くの計算機は、別サイトの[ZTools](https://ztools.zaions.com)で動きます。カードからそのページへ進めます。
+[ツール一覧](https://lifewellapp.com/tools)にある多くの計算機は、別サイトの[ZTools](https://ztools.zaions.com)で動きます。カードからそのページへ進めます。
 
 意図してそうしています。すでに保守されている計算機を、ここで重ねて作りません。
 
@@ -33,7 +33,7 @@ LifeWellには、あなたが保存を選んだ健康と家族の記録が残り
 
 ## `/health-tools`
 
-[健康関連ツール](https://lifewell.aoneahsan.com/health-tools)は、健康に関する計算機の一覧です。
+[健康関連ツール](https://lifewellapp.com/health-tools)は、健康に関する計算機の一覧です。
 
 :::note[人気度の数字は削除しました]
 2.x版は、各ツールの横に*3.2M*のような出典のない検索数を表示し、その数字で並べていました。数字は作られたものでした。3.0.0には含めず、実際に確認できる基準で並べています。

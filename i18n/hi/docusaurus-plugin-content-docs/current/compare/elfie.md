@@ -14,7 +14,7 @@ Elfie स्वास्थ्य संबंधी माप और दवा�
 
 LifeWell स्वास्थ्य संबंधी कामों के लिए सिक्के या लगातार दिनों का इनाम नहीं देता। यह स्वास्थ्य का शांत रिकॉर्ड है, जो जीवन के लोगों, यादों और मुलाक़ातों के साथ रखा जाता है। इसके वैकल्पिक रेफ़रल अंक स्वास्थ्य रिकॉर्ड से अलग हैं।
 
-पिछली जाँच 2026-12-20 को हुई थी। दोनों की तुलना देखें: [LifeWell और Elfie](https://lifewell.aoneahsan.com/compare/elfie)।
+पिछली जाँच 2026-12-20 को हुई थी। दोनों की तुलना देखें: [LifeWell और Elfie](https://lifewellapp.com/compare/elfie)।
 
 ## अपनी रीडिंग दर्ज करना
 
@@ -40,6 +40,6 @@ Elfie के मुखपृष्ठ पर हर व्यक्ति का
 |---|---|---|
 | Elfie | मुफ़्त; सभी उपयोगकर्ताओं और परिवार के सदस्यों के लिए मुफ़्त | <a href="https://www.elfie.co/" target="_blank" rel="noopener noreferrer nofollow">उनका पृष्ठ</a> |
 
-LifeWell के प्लान [प्लान पृष्ठ](https://lifewell.aoneahsan.com/plans) पर हैं।
+LifeWell के प्लान [प्लान पृष्ठ](https://lifewellapp.com/plans) पर हैं।
 
 Elfie की अपनी साइट: <a href="https://www.elfie.co/" target="_blank" rel="noopener noreferrer nofollow">Elfie वेबसाइट</a>।

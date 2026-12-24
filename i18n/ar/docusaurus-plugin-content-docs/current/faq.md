@@ -32,7 +32,7 @@ sidebar_position: 10
 
 ## هل أستطيع حذف كل شيء؟ \{#can-i-delete-everything}
 
-يمكن حذف الحساب الحي من **الإعدادات ← بياناتك** بعد تأكيد الإجراء. قد تحتفظ النسخ الاحتياطية اليدوية المشفرة ببيانات أقدم حتى استبدالها. إذا تعذّر تسجيل الدخول، تشرح صفحة [`/delete-account`](https://lifewell.aoneahsan.com/delete-account) العامة طريقة طلب المساعدة. اقرأ [حذف سجلك](./your-data/delete.md).
+يمكن حذف الحساب الحي من **الإعدادات ← بياناتك** بعد تأكيد الإجراء. قد تحتفظ النسخ الاحتياطية اليدوية المشفرة ببيانات أقدم حتى استبدالها. إذا تعذّر تسجيل الدخول، تشرح صفحة [`/delete-account`](https://lifewellapp.com/delete-account) العامة طريقة طلب المساعدة. اقرأ [حذف سجلك](./your-data/delete.md).
 
 يمكن أيضاً حذف مجال واحد مع الاحتفاظ بالبقية من **الإعدادات ← بياناتك ← حذف مجال واحد**. يعرض التطبيق عدد العناصر المحذوفة من كل جدول. اقرأ [حذف مجال واحد](./your-data/delete.md#delete-one-area).
 
@@ -90,4 +90,4 @@ sidebar_position: 10
 
 ## وجدت مشكلة \{#something-is-wrong}
 
-يمكنك مراسلتنا عبر [`/contact`](https://lifewell.aoneahsan.com/contact) في التطبيق، أو [`/support`](https://lifewell.aoneahsan.com/support).
+يمكنك مراسلتنا عبر [`/contact`](https://lifewellapp.com/contact) في التطبيق، أو [`/support`](https://lifewellapp.com/support).

@@ -14,7 +14,7 @@ Dex एक डिजिटल संपर्क पुस्तिका है
 
 LifeWell आपके महत्वपूर्ण लोगों का मुफ़्त रिकॉर्ड है। हर नाम के साथ वंशवृक्ष, स्वास्थ्य जानकारी और मुलाक़ातें रखी जा सकती हैं।
 
-पिछली जाँच 2026-12-20 को हुई थी। दोनों का मिलान एक पृष्ठ पर देखें: [LifeWell और Dex](https://lifewell.aoneahsan.com/compare/dex)।
+पिछली जाँच 2026-12-20 को हुई थी। दोनों का मिलान एक पृष्ठ पर देखें: [LifeWell और Dex](https://lifewellapp.com/compare/dex)।
 
 ## संपर्क पुस्तिका से लोगों के रिकॉर्ड तक
 
@@ -47,6 +47,6 @@ Speak it की हर रिकॉर्डिंग सिर्फ़ आप�
 | Professional | $20 प्रति माह, सालाना बिल; तिमाही बिल पर $27 और मासिक बिल पर $34 | <a href="https://getdex.com/pricing" target="_blank" rel="noopener noreferrer nofollow">उनका पृष्ठ</a> |
 | Team | प्रति सीट $39 प्रति माह, सालाना बिल ($468 सालाना); मासिक बिल पर $49 | <a href="https://getdex.com/pricing" target="_blank" rel="noopener noreferrer nofollow">उनका पृष्ठ</a> |
 
-LifeWell की कीमतें [प्लान पृष्ठ](https://lifewell.aoneahsan.com/plans) पर हैं।
+LifeWell की कीमतें [प्लान पृष्ठ](https://lifewellapp.com/plans) पर हैं।
 
 Dex की कीमतों का स्रोत: <a href="https://getdex.com/" target="_blank" rel="noopener noreferrer nofollow">Dex वेबसाइट</a>।

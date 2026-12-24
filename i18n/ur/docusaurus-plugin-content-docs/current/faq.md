@@ -32,7 +32,7 @@ Family منصوبے کی حدیں ملتی ہیں، آپ کے ریکارڈ کی 
 
 ## کیا سب کچھ حذف کر سکتا ہوں؟
 
-تصدیق کے بعد **Settings → Your data** سے فعال اکاؤنٹ حذف کر سکتے ہیں۔ خفیہ کردہ دستی بیک اپ میں پرانی نقل اگلی تبدیلی تک رہ سکتی ہے۔ لاگ اِن نہ کر سکیں تو عوامی [`/delete-account`](https://lifewell.aoneahsan.com/delete-account) صفحہ مدد کا راستہ بتاتا ہے۔ [اپنا ریکارڈ حذف کریں](./your-data/delete.md) دیکھیں۔
+تصدیق کے بعد **Settings → Your data** سے فعال اکاؤنٹ حذف کر سکتے ہیں۔ خفیہ کردہ دستی بیک اپ میں پرانی نقل اگلی تبدیلی تک رہ سکتی ہے۔ لاگ اِن نہ کر سکیں تو عوامی [`/delete-account`](https://lifewellapp.com/delete-account) صفحہ مدد کا راستہ بتاتا ہے۔ [اپنا ریکارڈ حذف کریں](./your-data/delete.md) دیکھیں۔
 
 **Settings → Your data → Delete a single domain** سے ایک شعبہ حذف کر کے باقی رکھ سکتے ہیں۔ ایپ جدول بہ جدول بتاتی ہے کیا ہٹا۔ [ایک شعبہ حذف کریں](./your-data/delete.md#delete-one-area) دیکھیں۔
 
@@ -90,4 +90,4 @@ LifeWell کی ٹیم۔ یہ اپنی حدود کے بارے میں صاف بات
 
 ## کوئی چیز غلط ہے
 
-ایپ میں [`/contact`](https://lifewell.aoneahsan.com/contact) یا [`/support`](https://lifewell.aoneahsan.com/support) کھولیں۔
+ایپ میں [`/contact`](https://lifewellapp.com/contact) یا [`/support`](https://lifewellapp.com/support) کھولیں۔

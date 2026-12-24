@@ -12,7 +12,7 @@ sidebar_label: "Vérifier une licence"
 
 # Vérifier une licence
 
-Chaque copie de LifeWell sous licence possède une clé et sert un fichier `/.well-known/lifewell-white-label-license.json` sur son site. Vous pouvez vérifier l’un ou l’autre sur [la page de vérification](https://lifewell.aoneahsan.com/verify-license). La réponse vient de notre service de licences, jamais de la copie vérifiée.
+Chaque copie de LifeWell sous licence possède une clé et sert un fichier `/.well-known/lifewell-white-label-license.json` sur son site. Vous pouvez vérifier l’un ou l’autre sur [la page de vérification](https://lifewellapp.com/verify-license). La réponse vient de notre service de licences, jamais de la copie vérifiée.
 
 ## Avec la clé \{#by-key}
 

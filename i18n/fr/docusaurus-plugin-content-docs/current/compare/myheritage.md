@@ -14,7 +14,7 @@ MyHeritage construit de grands arbres généalogiques — gratuits jusqu’à 25
 
 LifeWell s’occupe des générations qui vivent aujourd’hui. Leurs souvenirs, informations de santé et rendez-vous figurent dans les mêmes fiches que l’arbre.
 
-Dernière vérification le 20 décembre 2026. Les mêmes faits présentés dans l’application : [LifeWell et MyHeritage](https://lifewell.aoneahsan.com/compare/myheritage).
+Dernière vérification le 20 décembre 2026. Les mêmes faits présentés dans l’application : [LifeWell et MyHeritage](https://lifewellapp.com/compare/myheritage).
 
 ## Reprendre les personnes que vous voyez encore \{#moving-the-people-you-still-talk-to}
 
@@ -48,6 +48,6 @@ LifeWell affiche son arbre à l’écran et ne peut pas l’imprimer.
 | Complete | 299 $ par an (199 $ la 1re année) | <a href="https://www.myheritage.com/pricing" target="_blank" rel="noopener noreferrer nofollow">leur page</a> |
 | Omni | 399 $ par an (239 $ la 1re année) | <a href="https://www.myheritage.com/pricing" target="_blank" rel="noopener noreferrer nofollow">leur page</a> |
 
-Pour LifeWell, consultez la [page des offres](https://lifewell.aoneahsan.com/plans).
+Pour LifeWell, consultez la [page des offres](https://lifewellapp.com/plans).
 
 Les tarifs de première année sont une offre de MyHeritage : vérifiez-les sur le <a href="https://www.myheritage.com/" target="_blank" rel="noopener noreferrer nofollow">site de MyHeritage</a>.

@@ -14,7 +14,7 @@ Evernote وہاں کام آتا ہے جہاں اصل کام نوٹس ہی ہوں
 
 LifeWell میں نوٹس لوگوں کے بارے میں بنے ریکارڈ کا ایک حصہ ہیں۔ یادداشتیں، صحت اور ملاقاتیں بھی ساتھ رہتی ہیں۔
 
-آخری جانچ 2026-12-20 کو ہوئی۔ موازنہ: [LifeWell اور Evernote](https://lifewell.aoneahsan.com/compare/evernote)۔
+آخری جانچ 2026-12-20 کو ہوئی۔ موازنہ: [LifeWell اور Evernote](https://lifewellapp.com/compare/evernote)۔
 
 ## نوٹ بکس سے لوگوں تک
 
@@ -46,6 +46,6 @@ Evernote کے منصوبوں والے صفحے پر ہر شخص کا ریکار�
 
 جانچے گئے صفحے پر Teams کی قیمت نہیں دی گئی، اس لیے یہاں بھی کوئی قیمت منسوب نہیں کی گئی۔
 
-LifeWell کی قیمتیں [منصوبوں کے صفحے](https://lifewell.aoneahsan.com/plans) پر ہیں۔
+LifeWell کی قیمتیں [منصوبوں کے صفحے](https://lifewellapp.com/plans) پر ہیں۔
 
 Evernote کی اپنی ویب سائٹ: <a href="https://evernote.com/" target="_blank" rel="noopener noreferrer nofollow">Evernote</a>۔

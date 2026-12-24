@@ -14,7 +14,7 @@ Monica est un gestionnaire de relations personnelles libre, gratuit sur votre pr
 
 LifeWell est une application hébergée que vous pouvez utiliser dès maintenant, sur Android ou sur le web. Elle associe souvenirs, arbre familial et dossiers de santé aux mêmes personnes.
 
-Dernière vérification le 20 décembre 2026. Les deux produits et leurs sources : [LifeWell et Monica](https://lifewell.aoneahsan.com/compare/monica).
+Dernière vérification le 20 décembre 2026. Les deux produits et leurs sources : [LifeWell et Monica](https://lifewellapp.com/compare/monica).
 
 ## Reprendre vos proches depuis Monica \{#moving-your-people-out-of-monica}
 
@@ -48,6 +48,6 @@ LifeWell n’a pas d’application iPhone.
 | Version hébergée | 9 $ par mois ou 90 $ par an, pour un nombre illimité de contacts et de rappels | <a href="https://www.monicahq.com/en/pricing/" target="_blank" rel="noopener noreferrer nofollow">leur page</a> |
 | Accès à vie | 250 $ en un seul paiement pour la version hébergée | <a href="https://www.monicahq.com/en/pricing/" target="_blank" rel="noopener noreferrer nofollow">leur page</a> |
 
-Les offres de LifeWell figurent sur la [page des offres](https://lifewell.aoneahsan.com/plans).
+Les offres de LifeWell figurent sur la [page des offres](https://lifewellapp.com/plans).
 
 Le site de Monica : <a href="https://www.monicahq.com/" target="_blank" rel="noopener noreferrer nofollow">site de Monica</a>.

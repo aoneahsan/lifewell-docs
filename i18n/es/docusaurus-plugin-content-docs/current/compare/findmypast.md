@@ -14,7 +14,7 @@ Findmypast es una suscripción de genealogía centrada en Gran Bretaña e Irland
 
 LifeWell no busca en archivos históricos. Su plan gratuito guarda la familia que tienes hoy y el árbol muestra solo a quienes añades.
 
-Comprobado el 26 de noviembre de 2026. Comparación: [LifeWell y Findmypast](https://lifewell.aoneahsan.com/compare/findmypast).
+Comprobado el 26 de noviembre de 2026. Comparación: [LifeWell y Findmypast](https://lifewellapp.com/compare/findmypast).
 
 ## Comenzar con un árbol de Findmypast \{#starting-from-a-findmypast-tree}
 
@@ -44,6 +44,6 @@ LifeWell no puede imprimir el árbol que muestra.
 | Explore | Desde £10.83 al mes, equivalente mensual de facturación semestral | <a href="https://www.findmypast.co.uk/subscribe" target="_blank" rel="noopener noreferrer nofollow">su página</a> |
 | Everything | Desde £14.16 al mes, equivalente mensual con facturación anual | <a href="https://www.findmypast.co.uk/subscribe" target="_blank" rel="noopener noreferrer nofollow">su página</a> |
 
-Precios de LifeWell, incluido Free: [página de planes](https://lifewell.aoneahsan.com/plans).
+Precios de LifeWell, incluido Free: [página de planes](https://lifewellapp.com/plans).
 
 Páginas de Findmypast: <a href="https://www.findmypast.co.uk/" target="_blank" rel="noopener noreferrer nofollow">sitio de Findmypast</a>.

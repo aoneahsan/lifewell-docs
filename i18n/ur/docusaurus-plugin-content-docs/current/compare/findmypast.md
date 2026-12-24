@@ -14,7 +14,7 @@ Findmypast برطانیہ اور آئرلینڈ کی خاندانی تاریخ �
 
 LifeWell کسی آرکائیو میں تلاش نہیں کرتا۔ یہ مفت پلان پر آپ کے موجودہ خاندان کا ریکارڈ رکھتا ہے، اور اس کا شجرہ صرف انہی لوگوں کو دکھاتا ہے جنہیں آپ شامل کریں۔
 
-آخری جانچ 2026-12-22 کو ہوئی۔ ایک صفحے پر دونوں: [LifeWell اور Findmypast](https://lifewell.aoneahsan.com/compare/findmypast)۔
+آخری جانچ 2026-12-22 کو ہوئی۔ ایک صفحے پر دونوں: [LifeWell اور Findmypast](https://lifewellapp.com/compare/findmypast)۔
 
 ## Findmypast کے شجرے سے آغاز {/* #starting-from-a-findmypast-tree */}
 
@@ -44,6 +44,6 @@ LifeWell اپنا بنایا شجرہ چھاپ نہیں سکتا۔
 | Explore | £10.83 ماہانہ سے (چھ ماہ کا بل دینے پر ماہانہ اوسط) | <a href="https://www.findmypast.co.uk/subscribe" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
 | Everything | £14.16 ماہانہ سے (سالانہ بل دینے پر ماہانہ اوسط) | <a href="https://www.findmypast.co.uk/subscribe" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
 
-LifeWell کی قیمتیں، مفت پلان سے شروع ہو کر، [پلانز کے صفحے](https://lifewell.aoneahsan.com/plans) پر ہیں۔
+LifeWell کی قیمتیں، مفت پلان سے شروع ہو کر، [پلانز کے صفحے](https://lifewellapp.com/plans) پر ہیں۔
 
 Findmypast کی ویب سائٹ: <a href="https://www.findmypast.co.uk/" target="_blank" rel="noopener noreferrer nofollow">Findmypast</a>۔

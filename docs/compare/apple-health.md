@@ -14,11 +14,11 @@ Apple Health lives on iPhone and iPad. With an Apple Watch it gathers heart, sle
 
 LifeWell is for someone on Android or the web who wants the health record kept with the people, memories and appointments of their life.
 
-Last checked 2026-12-20. The comparison with sources: [LifeWell and Apple Health](https://lifewell.aoneahsan.com/compare/apple-health).
+Last checked 2026-12-20. The comparison with sources: [LifeWell and Apple Health](https://lifewellapp.com/compare/apple-health).
 
 ## From an iPhone record to LifeWell
 
-1. Install the [Android app](/getting-started/install-android), or on an iPhone open [lifewell.aoneahsan.com](https://lifewell.aoneahsan.com) in Safari. There is no iPhone app.
+1. Install the [Android app](/getting-started/install-android), or on an iPhone open [lifewellapp.com](https://lifewellapp.com) in Safari. There is no iPhone app.
 2. [Sign in](/getting-started/first-run).
 3. Copy your medications from Apple Health into [health](/domains/health), with the dose and schedule.
 4. Readings you want to keep — weight, blood pressure, heart rate — are entered by hand on their trackers. LifeWell reads nothing from Apple Health or a watch.

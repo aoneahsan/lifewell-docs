@@ -14,7 +14,7 @@ Monica کھلے ماخذ کا ذاتی رابطہ نظام ہے۔ اپنے سر�
 
 LifeWell ایسی تیار ایپ ہے جسے آج اینڈرائیڈ یا ویب پر استعمال کر سکتے ہیں۔ انہی لوگوں کے ساتھ یادداشتیں، خاندانی شجرہ اور صحت کا ریکارڈ بھی رکھتی ہے۔
 
-آخری جانچ 2026-12-20 کو ہوئی۔ ماخذوں سمیت موازنہ: [LifeWell اور Monica](https://lifewell.aoneahsan.com/compare/monica)۔
+آخری جانچ 2026-12-20 کو ہوئی۔ ماخذوں سمیت موازنہ: [LifeWell اور Monica](https://lifewellapp.com/compare/monica)۔
 
 ## Monica سے اپنے لوگوں کا ریکارڈ نکالنا
 
@@ -48,6 +48,6 @@ LifeWell کی iPhone ایپ نہیں۔
 | کمپنی کے سرور پر | $9 ماہانہ یا $90 سالانہ، لامحدود رابطوں اور یاد دہانیوں کے لیے | <a href="https://www.monicahq.com/en/pricing/" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
 | تاحیات | کمپنی کے سرور پر رسائی کے لیے ایک بار $250 | <a href="https://www.monicahq.com/en/pricing/" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
 
-LifeWell کے منصوبے [یہاں](https://lifewell.aoneahsan.com/plans) ہیں۔
+LifeWell کے منصوبے [یہاں](https://lifewellapp.com/plans) ہیں۔
 
 Monica کی اپنی ویب سائٹ: <a href="https://www.monicahq.com/" target="_blank" rel="noopener noreferrer nofollow">Monica</a>۔

@@ -14,7 +14,7 @@ Storyworth envoie une question par semaine à un parent ou un grand-parent, par 
 
 LifeWell garde gratuitement les histoires telles que vous les entendez, classées sous le nom de la personne qui les a racontées, aussi longtemps que vous conservez sa fiche.
 
-Dernière vérification le 20 décembre 2026. Retrouvez la comparaison sur [LifeWell et Storyworth](https://lifewell.aoneahsan.com/compare/storyworth).
+Dernière vérification le 20 décembre 2026. Retrouvez la comparaison sur [LifeWell et Storyworth](https://lifewellapp.com/compare/storyworth).
 
 ## Garder les histoires après le livre \{#keeping-the-stories-after-the-book}
 
@@ -46,6 +46,6 @@ LifeWell garde chaque enregistrement de Parlez, c’est écrit en privé jusqu�
 | Unlimited | Offre de fin d’année actuelle à 179 $ (au lieu de 199 $), avec deux livres reliés en couleur pour au moins deux personnes racontant leurs histoires | <a href="https://welcome.storyworth.com/" target="_blank" rel="noopener noreferrer nofollow">leur page</a> |
 | Livre couleur supplémentaire, jusqu’à 300 pages | 79 $ en une fois | <a href="https://welcome.storyworth.com/faq" target="_blank" rel="noopener noreferrer nofollow">leur page</a> |
 
-Les tarifs de LifeWell figurent sur la [page des offres](https://lifewell.aoneahsan.com/plans).
+Les tarifs de LifeWell figurent sur la [page des offres](https://lifewellapp.com/plans).
 
 Les offres de Storyworth à la source : <a href="https://welcome.storyworth.com/" target="_blank" rel="noopener noreferrer nofollow">site de Storyworth</a>.

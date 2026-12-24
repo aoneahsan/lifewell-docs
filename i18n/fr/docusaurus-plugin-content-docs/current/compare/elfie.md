@@ -14,7 +14,7 @@ Elfie est une application gratuite pour noter ses mesures et ses médicaments. E
 
 LifeWell n’attribue ni pièces ni récompenses pour les séries d’actions de santé. C’est un dossier de santé discret, conservé avec les personnes, les souvenirs et les rendez-vous de votre vie. Ses points de parrainage facultatifs sont distincts du suivi de santé.
 
-Dernière vérification le 20 décembre 2026. Le tableau dans l’application : [LifeWell et Elfie](https://lifewell.aoneahsan.com/compare/elfie).
+Dernière vérification le 20 décembre 2026. Le tableau dans l’application : [LifeWell et Elfie](https://lifewellapp.com/compare/elfie).
 
 ## Reprendre vos mesures \{#moving-your-readings}
 
@@ -40,6 +40,6 @@ La page d’accueil d’Elfie ne mentionnait ni dossier par personne, ni arbre f
 |---|---|---|
 | Elfie | Gratuit (pour tous les utilisateurs et les membres de leur famille) | <a href="https://www.elfie.co/" target="_blank" rel="noopener noreferrer nofollow">leur page</a> |
 
-Les formules de LifeWell figurent sur la [page des tarifs](https://lifewell.aoneahsan.com/plans).
+Les formules de LifeWell figurent sur la [page des tarifs](https://lifewellapp.com/plans).
 
 Site d’Elfie : <a href="https://www.elfie.co/" target="_blank" rel="noopener noreferrer nofollow">site d’Elfie</a>.

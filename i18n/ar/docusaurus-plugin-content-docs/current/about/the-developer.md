@@ -18,11 +18,11 @@ sidebar_position: 1
 
 ## التواصل \{#contact}
 
-استخدم [`/contact`](https://lifewell.aoneahsan.com/contact) في التطبيق أو [`/support`](https://lifewell.aoneahsan.com/support).
+استخدم [`/contact`](https://lifewellapp.com/contact) في التطبيق أو [`/support`](https://lifewellapp.com/support).
 
 ## المشاركة \{#get-involved}
 
-إذا أردت المساعدة في الاختبار أو الكتابة أو مراجعة التصميم أو شيء لم يخطر لنا، فابدأ من [`/get-involved`](https://lifewell.aoneahsan.com/get-involved).
+إذا أردت المساعدة في الاختبار أو الكتابة أو مراجعة التصميم أو شيء لم يخطر لنا، فابدأ من [`/get-involved`](https://lifewellapp.com/get-involved).
 
 ## هذا التوثيق \{#this-documentation}
 

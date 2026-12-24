@@ -14,7 +14,7 @@ Day One is a daily journal — encrypted end to end, with prompts, audio, locati
 
 LifeWell files a memory under the people it belongs to, and its free plan does not stop at one photo.
 
-Last checked 2026-12-20. See both on one page: [LifeWell and Day One](https://lifewell.aoneahsan.com/compare/day-one).
+Last checked 2026-12-20. See both on one page: [LifeWell and Day One](https://lifewellapp.com/compare/day-one).
 
 ## Turning journal entries into memories
 
@@ -48,6 +48,6 @@ Audio you give Speak it stays private to you until you delete it. There is no iP
 | Silver | $49.99 a year | <a href="https://dayoneapp.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">their page</a> |
 | Gold | $74.99 a year | <a href="https://dayoneapp.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">their page</a> |
 
-LifeWell's plans are listed with their limits on the [plans page](https://lifewell.aoneahsan.com/plans).
+LifeWell's plans are listed with their limits on the [plans page](https://lifewellapp.com/plans).
 
 Day One's own pricing: <a href="https://dayoneapp.com/" target="_blank" rel="noopener noreferrer nofollow">Day One website</a>.

@@ -50,7 +50,7 @@ The saved growth chart uses the WHO reference table within LifeWell. The former 
 
 ## Baby names
 
-[`/baby-names`](https://lifewell.aoneahsan.com/baby-names) is a public page. It needs no account and stores
+[`/baby-names`](https://lifewellapp.com/baby-names) is a public page. It needs no account and stores
 nothing about you.
 
 ## Sharing a stage with someone

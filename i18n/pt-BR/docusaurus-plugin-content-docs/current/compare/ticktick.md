@@ -14,7 +14,7 @@ O TickTick reúne tarefas, hábitos e calendário em um aplicativo para várias 
 
 O calendário do LifeWell é para compromissos relacionados às pessoas do seu registro. Essas pessoas também têm memórias, uma árvore genealógica e registros de saúde.
 
-Última verificação: 2026-12-20. Compare item por item em [LifeWell e TickTick](https://lifewell.aoneahsan.com/compare/ticktick).
+Última verificação: 2026-12-20. Compare item por item em [LifeWell e TickTick](https://lifewellapp.com/compare/ticktick).
 
 ## Usar TickTick e LifeWell juntos
 
@@ -45,6 +45,6 @@ As gravações feitas com o recurso de ditado permanecem privadas até você exc
 | Free | Gratuito (9 listas, 99 tarefas por lista) | <a href="https://ticktick.com/about/upgrade" target="_blank" rel="noopener noreferrer nofollow">página deles</a> |
 | Premium | US$ 49,99 por ano | <a href="https://ticktick.com/about/upgrade" target="_blank" rel="noopener noreferrer nofollow">página deles</a> |
 
-Preços do LifeWell: [página de planos](https://lifewell.aoneahsan.com/plans).
+Preços do LifeWell: [página de planos](https://lifewellapp.com/plans).
 
 Página de planos do TickTick: <a href="https://ticktick.com/" target="_blank" rel="noopener noreferrer nofollow">site do TickTick</a>.

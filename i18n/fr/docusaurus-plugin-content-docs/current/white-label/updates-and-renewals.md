@@ -15,10 +15,10 @@ Chaque licence et chaque rachat comprend **six mois** de mises à jour du produi
 
 ## Ce qui compte comme mise à jour \{#what-counts-as-an-update}
 
-Les corrections, améliorations et nouvelles fonctions reçues par LifeWell lui-même, que nous appliquons à votre copie. Les changements réalisés uniquement pour vous ne sont pas des mises à jour ; ils relèvent d’un [travail personnalisé](https://lifewell.aoneahsan.com/white-label/custom-work).
+Les corrections, améliorations et nouvelles fonctions reçues par LifeWell lui-même, que nous appliquons à votre copie. Les changements réalisés uniquement pour vous ne sont pas des mises à jour ; ils relèvent d’un [travail personnalisé](https://lifewellapp.com/white-label/custom-work).
 
 ## Après six mois \{#after-the-six-months}
 
 Votre copie continue de fonctionner avec sa dernière version. Un renouvellement de trois, six ou douze mois rétablit les mises à jour. Il commence à la fin de votre période en cours, ou aujourd’hui si celle-ci est déjà terminée.
 
-Renouvelez depuis [la page des mises à jour](https://lifewell.aoneahsan.com/white-label/updates) avec votre clé de licence et l’adresse e-mail à laquelle elle a été délivrée. Les prix de renouvellement y figurent.
+Renouvelez depuis [la page des mises à jour](https://lifewellapp.com/white-label/updates) avec votre clé de licence et l’adresse e-mail à laquelle elle a été délivrée. Les prix de renouvellement y figurent.

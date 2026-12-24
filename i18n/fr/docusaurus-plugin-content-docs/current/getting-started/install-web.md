@@ -8,13 +8,13 @@ sidebar_position: 1
 
 # Utiliser LifeWell sur le Web
 
-Rien à installer. Ouvrez [lifewell.aoneahsan.com](https://lifewell.aoneahsan.com) et connectez-vous.
+Rien à installer. Ouvrez [lifewellapp.com](https://lifewellapp.com) et connectez-vous.
 
 ## Se connecter \{#signing-in}
 
 **Google est le seul moyen de connexion.** Il n’y a pas de formulaire avec adresse e-mail et mot de passe. Ce choix est délibéré : nous ne voyons ni ne conservons aucun mot de passe, puisqu’il n’y en a pas à conserver.
 
-1. Ouvrez [lifewell.aoneahsan.com](https://lifewell.aoneahsan.com).
+1. Ouvrez [lifewellapp.com](https://lifewellapp.com).
 2. Choisissez **Continuer avec Google**.
 3. Sélectionnez le compte Google auquel vous souhaitez associer votre dossier.
 

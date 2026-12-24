@@ -14,7 +14,7 @@ Remento met la voix d’un parent au centre. Sans application ni connexion, il l
 
 LifeWell n’est pas un projet de livre. C’est un même lieu gratuit pour les personnes, leurs souvenirs, l’arbre familial et les rendez-vous.
 
-Dernière vérification le 20 décembre 2026. Chaque fait figure aussi sur [LifeWell et Remento](https://lifewell.aoneahsan.com/compare/remento).
+Dernière vérification le 20 décembre 2026. Chaque fait figure aussi sur [LifeWell et Remento](https://lifewellapp.com/compare/remento).
 
 ## Une fois les chapitres écrits \{#after-the-chapters-are-written}
 
@@ -44,6 +44,6 @@ LifeWell n’imprime ni livre ni arbre.
 |---|---|---|
 | Life Story Book | 84 $ par an (offre de fêtes actuelle, prix habituel 99 $ ; première année avec un livre relié ; renouvellement à 99 $/an ou 12 $/mois ; livres supplémentaires à 69 $) | <a href="https://www.remento.co/" target="_blank" rel="noopener noreferrer nofollow">leur page</a> |
 
-LifeWell propose une offre gratuite ; les offres payantes figurent sur la [page des offres](https://lifewell.aoneahsan.com/plans).
+LifeWell propose une offre gratuite ; les offres payantes figurent sur la [page des offres](https://lifewellapp.com/plans).
 
 La page de Remento : <a href="https://www.remento.co/" target="_blank" rel="noopener noreferrer nofollow">site de Remento</a>.

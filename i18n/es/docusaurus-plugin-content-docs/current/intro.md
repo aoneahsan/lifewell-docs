@@ -43,7 +43,7 @@ para ti.
 
 | | |
 |---|---|
-| Web | Cualquier navegador actual en [lifewell.aoneahsan.com](https://lifewell.aoneahsan.com) |
+| Web | Cualquier navegador actual en [lifewellapp.com](https://lifewellapp.com) |
 | Android | La misma aplicación en Capacitor; consulta [Android](./platforms/android.md) |
 | iOS | [Retirada el 16 de julio de 2026](./platforms/ios.md). No hay una cuenta de Apple Developer para publicarla |
 | Extensión para navegador | [Construida para Chrome y Firefox](./platforms/browser-extension.md); aún no publicada en sus tiendas |

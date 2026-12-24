@@ -16,7 +16,7 @@ export type GuideSection = {
   readonly items: readonly (GuideLink | GuideTerm)[];
 };
 
-const APP = 'https://lifewell.aoneahsan.com';
+const APP = 'https://lifewellapp.com';
 
 /** The definition that opens the page, right under the title. */
 export const HOME_DEFINITION = {

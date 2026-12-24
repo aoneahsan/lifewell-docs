@@ -14,7 +14,7 @@ CareClinic is for managing a chronic condition: symptoms, medications, labs, vac
 
 LifeWell keeps a plainer record of medications, results and appointments on a free plan, alongside the people in your life.
 
-Last checked 2026-12-20. The side-by-side is on [LifeWell and CareClinic](https://lifewell.aoneahsan.com/compare/careclinic).
+Last checked 2026-12-20. The side-by-side is on [LifeWell and CareClinic](https://lifewellapp.com/compare/careclinic).
 
 ## Moving records out of CareClinic
 

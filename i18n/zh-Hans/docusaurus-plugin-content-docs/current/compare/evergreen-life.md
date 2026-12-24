@@ -14,7 +14,7 @@ Evergreen Life 是面向在英格兰注册全科医生的人的英国免费应�
 
 LifeWell 适合英格兰以外的用户，也适合想亲手为每位关心的人写记录，并把回忆和家族树放在旁边的人。
 
-最后核查：2026-12-20。逐项对比见 [LifeWell 与 Evergreen Life](https://lifewell.aoneahsan.com/compare/evergreen-life)。
+最后核查：2026-12-20。逐项对比见 [LifeWell 与 Evergreen Life](https://lifewellapp.com/compare/evergreen-life)。
 
 ## 与全科医生记录一起使用
 
@@ -42,6 +42,6 @@ Evergreen Life 首页没有说明是否支持每人一份记录、家族树、�
 |---|---|---|
 | Evergreen Life app | 免费（网站称其为免费应用） | <a href="https://www.evergreen-life.co.uk/" target="_blank" rel="noopener noreferrer nofollow">来源</a> |
 
-LifeWell 可以免费开始使用。Pro 和 Family 方案见[方案页面](https://lifewell.aoneahsan.com/plans)。
+LifeWell 可以免费开始使用。Pro 和 Family 方案见[方案页面](https://lifewellapp.com/plans)。
 
 Evergreen Life 网站：<a href="https://www.evergreen-life.co.uk/" target="_blank" rel="noopener noreferrer nofollow">Evergreen Life</a>。

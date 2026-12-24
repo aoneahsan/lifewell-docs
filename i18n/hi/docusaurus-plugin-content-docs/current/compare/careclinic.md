@@ -14,7 +14,7 @@ CareClinic लंबे समय से चली आ रही स्वास
 
 LifeWell मुफ़्त प्लान पर दवाओं, नतीजों और मुलाक़ातों का सरल रिकॉर्ड रखता है, आपके जीवन के लोगों के साथ।
 
-पिछली जाँच 2026-12-20 को हुई थी। दोनों की तुलना [LifeWell और CareClinic](https://lifewell.aoneahsan.com/compare/careclinic) पर है।
+पिछली जाँच 2026-12-20 को हुई थी। दोनों की तुलना [LifeWell और CareClinic](https://lifewellapp.com/compare/careclinic) पर है।
 
 ## CareClinic से रिकॉर्ड लाना
 

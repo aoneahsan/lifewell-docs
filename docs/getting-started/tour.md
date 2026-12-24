@@ -52,10 +52,10 @@ table, which is why a glass logged in one appears in the other two immediately.
 ## Where the honest answers are
 
 Four public pages carry the things people ask before they trust an app with a life:
-[`/privacy`](https://lifewell.aoneahsan.com/privacy) ·
-[`/terms`](https://lifewell.aoneahsan.com/terms) ·
-[`/permissions`](https://lifewell.aoneahsan.com/permissions) ·
-[`/delete-account`](https://lifewell.aoneahsan.com/delete-account).
+[`/privacy`](https://lifewellapp.com/privacy) ·
+[`/terms`](https://lifewellapp.com/terms) ·
+[`/permissions`](https://lifewellapp.com/permissions) ·
+[`/delete-account`](https://lifewellapp.com/delete-account).
 
 They are written to be read, not to be survived — no defined terms in capital letters, no clause numbering,
 no sentence that needs a second reading.

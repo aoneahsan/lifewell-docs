@@ -17,7 +17,7 @@ LifeWell guarda los medicamentos como una página dentro de un registro más amp
 recuerdos y las citas de tu vida. Sus precios sí están publicados.
 
 Última revisión: 20 de diciembre de 2026. Ambas aplicaciones en una página:
-[LifeWell y Medisafe](https://lifewell.aoneahsan.com/compare/medisafe).
+[LifeWell y Medisafe](https://lifewellapp.com/compare/medisafe).
 
 ## Pasar una lista de medicamentos \{#moving-a-medicine-list}
 

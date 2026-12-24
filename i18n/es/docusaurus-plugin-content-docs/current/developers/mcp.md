@@ -63,7 +63,7 @@ Cursor te pedirá iniciar sesión la primera vez que lo utilice.
 
 ## ¿Qué pide la página de consentimiento? \{#what-does-the-consent-page-ask}
 
-Antes de permitir acceso a tus datos, LifeWell muestra en `https://lifewell.aoneahsan.com/oauth/consent`:
+Antes de permitir acceso a tus datos, LifeWell muestra en `https://lifewellapp.com/oauth/consent`:
 
 - **qué aplicación solicita acceso** y la dirección a la que te devolverá;
 - **a qué cuenta de LifeWell** se conectará, por si tienes más de una;

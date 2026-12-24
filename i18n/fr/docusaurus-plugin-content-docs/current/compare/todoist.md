@@ -14,7 +14,7 @@ Todoist est une liste de tâches : celles d’aujourd’hui, les projets et le
 
 LifeWell sert à noter des rendez-vous liés à des personnes, et à garder leurs souvenirs, leur arbre familial et leurs informations de santé.
 
-Dernière vérification le 20 décembre 2026. La comparaison avec ses sources : [LifeWell et Todoist](https://lifewell.aoneahsan.com/compare/todoist).
+Dernière vérification le 20 décembre 2026. La comparaison avec ses sources : [LifeWell et Todoist](https://lifewellapp.com/compare/todoist).
 
 ## Utiliser les deux \{#running-both}
 
@@ -40,6 +40,6 @@ La page des tarifs de Todoist ne disait rien d’un dossier par personne, d’un
 | Pro | $5 par mois ($60 facturés à l’année) | <a href="https://www.todoist.com/pricing" target="_blank" rel="noopener noreferrer nofollow">leur page</a> |
 | Business | $8 par mois (par utilisateur, $96 facturés à l’année, plus taxes locales) | <a href="https://www.todoist.com/pricing" target="_blank" rel="noopener noreferrer nofollow">leur page</a> |
 
-Les tarifs de LifeWell sont sur la [page des tarifs](https://lifewell.aoneahsan.com/plans).
+Les tarifs de LifeWell sont sur la [page des tarifs](https://lifewellapp.com/plans).
 
 Page des tarifs de Todoist : <a href="https://www.todoist.com/" target="_blank" rel="noopener noreferrer nofollow">site de Todoist</a>.

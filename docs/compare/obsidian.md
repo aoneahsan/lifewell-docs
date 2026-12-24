@@ -14,7 +14,7 @@ Obsidian keeps notes as plain files on your own device, free without limits, wit
 
 LifeWell gives you structure you did not have to design. People, a tree, memories, health and appointments come already linked.
 
-Last checked 2026-12-20. See the comparison on [LifeWell and Obsidian](https://lifewell.aoneahsan.com/compare/obsidian).
+Last checked 2026-12-20. See the comparison on [LifeWell and Obsidian](https://lifewellapp.com/compare/obsidian).
 
 ## From a vault to a record
 
@@ -47,6 +47,6 @@ Your LifeWell record lives in its database, not as files on your device. You can
 | Catalyst | $25 once | <a href="https://obsidian.md/pricing" target="_blank" rel="noopener noreferrer nofollow">their page</a> |
 | Commercial | $50 a year (per user) | <a href="https://obsidian.md/pricing" target="_blank" rel="noopener noreferrer nofollow">their page</a> |
 
-LifeWell's Free, Pro and Family plans: the [plans page](https://lifewell.aoneahsan.com/plans).
+LifeWell's Free, Pro and Family plans: the [plans page](https://lifewellapp.com/plans).
 
 Obsidian's pricing page: <a href="https://obsidian.md/" target="_blank" rel="noopener noreferrer nofollow">Obsidian website</a>.

@@ -9,7 +9,7 @@ sidebar_label: "Planes"
 
 # Planes \{#plans}
 
-Hay tres niveles. La página [`/plans`](https://lifewell.aoneahsan.com/plans) de la aplicación muestra los valores actuales desde la misma tabla que utiliza el servidor para aplicar los límites.
+Hay tres niveles. La página [`/plans`](https://lifewellapp.com/plans) de la aplicación muestra los valores actuales desde la misma tabla que utiliza el servidor para aplicar los límites.
 
 Los precios están en dólares estadounidenses.
 

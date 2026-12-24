@@ -23,7 +23,7 @@ the end of it.
 
 ## What to use instead
 
-**The web app.** [lifewell.aoneahsan.com](https://lifewell.aoneahsan.com) runs in Safari on an iPhone and an
+**The web app.** [lifewellapp.com](https://lifewellapp.com) runs in Safari on an iPhone and an
 iPad, and it is the same application with the same record.
 
 Add it to your home screen and it gets an icon and a full-screen window. What you lose against a native build

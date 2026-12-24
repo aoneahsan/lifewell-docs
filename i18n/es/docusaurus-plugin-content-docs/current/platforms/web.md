@@ -9,7 +9,7 @@ sidebar_label: "Web"
 
 # Web \{#web}
 
-[lifewell.aoneahsan.com](https://lifewell.aoneahsan.com) abre LifeWell en un navegador. La aplicación Android comparte la cuenta y los registros; las notificaciones del dispositivo y la forma de compartir dependen de la plataforma.
+[lifewellapp.com](https://lifewellapp.com) abre LifeWell en un navegador. La aplicación Android comparte la cuenta y los registros; las notificaciones del dispositivo y la forma de compartir dependen de la plataforma.
 
 ## Navegadores \{#browsers}
 

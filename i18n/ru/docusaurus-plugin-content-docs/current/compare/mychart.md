@@ -14,7 +14,7 @@ MyChart — портал пациента больницы или клиники
 
 LifeWell — журнал, который ведёте вы сами, независимо от клиники, рядом со сведениями о людях и воспоминаниями вашей жизни.
 
-Последняя проверка: 26 ноября 2026 г. Сравнение: [LifeWell и MyChart](https://lifewell.aoneahsan.com/compare/mychart).
+Последняя проверка: 26 ноября 2026 г. Сравнение: [LifeWell и MyChart](https://lifewellapp.com/compare/mychart).
 
 ## Своя копия рядом с MyChart
 

@@ -4,7 +4,7 @@ title: "Календарные подписки, API, MCP и вебхуки"
 authors:
   - name: "Команда LifeWell"
     title: "Люди, которые создают и поддерживают LifeWell"
-    url: https://lifewell.aoneahsan.com
+    url: https://lifewellapp.com
     image_url: /img/logo.svg
 topics: [lifewell, release]
 description: "С 19 ноября 2026 года ваша запись LifeWell может работать с другими приложениями: календарные подписки, токены доступа к API, сервер MCP для ИИ-помощников и вебхуки."

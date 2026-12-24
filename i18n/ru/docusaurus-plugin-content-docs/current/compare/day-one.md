@@ -14,7 +14,7 @@ Day One — ежедневный дневник со сквозным шифро
 
 LifeWell связывает воспоминание с людьми, к которым оно относится, а его бесплатный план не ограничивается одной фотографией.
 
-Последняя проверка: 20 декабря 2026 г. Сравнение: [LifeWell и Day One](https://lifewell.aoneahsan.com/compare/day-one).
+Последняя проверка: 20 декабря 2026 г. Сравнение: [LifeWell и Day One](https://lifewellapp.com/compare/day-one).
 
 ## От дневниковых записей к воспоминаниям
 
@@ -48,6 +48,6 @@ LifeWell связывает воспоминание с людьми, к кот�
 | Silver | $49.99 в год | <a href="https://dayoneapp.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">страница цен</a> |
 | Gold | $74.99 в год | <a href="https://dayoneapp.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">страница цен</a> |
 
-Планы LifeWell с пределами описаны на [странице планов](https://lifewell.aoneahsan.com/plans).
+Планы LifeWell с пределами описаны на [странице планов](https://lifewellapp.com/plans).
 
 Страница Day One: <a href="https://dayoneapp.com/" target="_blank" rel="noopener noreferrer nofollow">dayoneapp.com</a>.

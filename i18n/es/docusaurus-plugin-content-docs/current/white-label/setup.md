@@ -11,7 +11,7 @@ last_update:
 
 # Preparar una copia con licencia \{#setting-up-a-licensed-copy}
 
-1. **Pagas** en la [página de precios](https://lifewell.aoneahsan.com/white-label/pricing), o te enviamos un presupuesto
+1. **Pagas** en la [página de precios](https://lifewellapp.com/white-label/pricing), o te enviamos un presupuesto
    si el pago todavía no está abierto. Pagas por transferencia bancaria a nuestra cuenta Wise y nos envías la
    referencia; emitimos la licencia cuando confirmamos el pago. Después vuelves a una página que consulta tu pedido una vez.
 2. **Recibes un correo** con la clave de licencia y su certificado. Guárdalo: lo necesitarás para renovar.

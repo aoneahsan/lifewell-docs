@@ -14,7 +14,7 @@ One Medical خود ڈاکٹر کی خدمت ہے: امریکہ میں بنیاد
 
 LifeWell طبی نگہداشت نہیں۔ یہ مختلف کلینکس کی ملاقاتوں اور صحت کا آپ کا اپنا مفت ریکارڈ ہے، جو آپ کی زندگی کے لوگوں کے ساتھ رہتا ہے۔
 
-آخری جانچ 2026-12-20 کو ہوئی۔ ماخذ کے ساتھ دونوں مصنوعات: [LifeWell اور One Medical](https://lifewell.aoneahsan.com/compare/one-medical)۔
+آخری جانچ 2026-12-20 کو ہوئی۔ ماخذ کے ساتھ دونوں مصنوعات: [LifeWell اور One Medical](https://lifewellapp.com/compare/one-medical)۔
 
 ## One Medical کے دوروں کا اپنا ریکارڈ رکھنا {/* #keeping-your-own-record-of-one-medical-visits */}
 
@@ -41,6 +41,6 @@ One Medical کے رکنیت والے صفحے پر ہر شخص کا الگ ری�
 |---|---|---|
 | Membership | $99 سالانہ (Amazon Prime کے ساتھ، یا 3 ماہ کے $27؛ کلینک اور ویڈیو ملاقاتوں کا بل آپ سے یا آپ کے بیمے سے الگ) | <a href="https://www.onemedical.com/membership/" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
 
-LifeWell کا Free پلان مفت ہے؛ Pro اور Family کی قیمتیں [پلانز کے صفحے](https://lifewell.aoneahsan.com/plans) پر ہیں۔
+LifeWell کا Free پلان مفت ہے؛ Pro اور Family کی قیمتیں [پلانز کے صفحے](https://lifewellapp.com/plans) پر ہیں۔
 
 One Medical کا صفحہ: <a href="https://www.onemedical.com/" target="_blank" rel="noopener noreferrer nofollow">One Medical</a>۔

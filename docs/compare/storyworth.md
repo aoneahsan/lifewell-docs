@@ -14,7 +14,7 @@ Storyworth sends a parent or grandparent one question a week, by email or phone,
 
 LifeWell keeps the stories as you hear them, free, filed under the person who told them, for as long as you keep the record.
 
-Last checked 2026-12-20. The side-by-side is on [LifeWell and Storyworth](https://lifewell.aoneahsan.com/compare/storyworth).
+Last checked 2026-12-20. The side-by-side is on [LifeWell and Storyworth](https://lifewellapp.com/compare/storyworth).
 
 ## Keeping the stories after the book
 
@@ -46,6 +46,6 @@ LifeWell keeps each Speak it recording privately until you delete it. It prints 
 | Unlimited | Current holiday offer $179 (usual $199), with two full-colour books for two or more storytellers | <a href="https://welcome.storyworth.com/" target="_blank" rel="noopener noreferrer nofollow">their page</a> |
 | Extra colour book, up to 300 pages | $79 once | <a href="https://welcome.storyworth.com/faq" target="_blank" rel="noopener noreferrer nofollow">their page</a> |
 
-LifeWell's prices: the [plans page](https://lifewell.aoneahsan.com/plans).
+LifeWell's prices: the [plans page](https://lifewellapp.com/plans).
 
 Storyworth's plans in their own words: <a href="https://welcome.storyworth.com/" target="_blank" rel="noopener noreferrer nofollow">Storyworth website</a>.

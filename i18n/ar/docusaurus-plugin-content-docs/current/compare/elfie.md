@@ -14,7 +14,7 @@ Elfie تطبيق مجاني لقراءات الجسم والأدوية يمنح 
 
 لا يمنح LifeWell عملات أو مكافآت على تتابع الأيام مقابل تسجيل الأفعال الصحية. إنه سجل هادئ للصحة بجانب الأشخاص والذكريات والمواعيد في حياتك. نقاط الإحالة الاختيارية منفصلة عن متابعة الصحة.
 
-آخر مراجعة في 2026-12-20. [مقارنة LifeWell وElfie](https://lifewell.aoneahsan.com/compare/elfie).
+آخر مراجعة في 2026-12-20. [مقارنة LifeWell وElfie](https://lifewellapp.com/compare/elfie).
 
 ## نقل قراءاتك \{#moving-your-readings}
 
@@ -40,6 +40,6 @@ Elfie تطبيق مجاني لقراءات الجسم والأدوية يمنح 
 |---|---|---|
 | Elfie | مجاني لجميع المستخدمين وأفراد العائلة | <a href="https://www.elfie.co/" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
 
-خطط LifeWell في [صفحة الخطط](https://lifewell.aoneahsan.com/plans).
+خطط LifeWell في [صفحة الخطط](https://lifewellapp.com/plans).
 
 موقع Elfie: <a href="https://www.elfie.co/" target="_blank" rel="noopener noreferrer nofollow">Elfie</a>.

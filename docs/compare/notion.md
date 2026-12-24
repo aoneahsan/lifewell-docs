@@ -14,7 +14,7 @@ Notion is a workspace you build yourself — pages, databases, a calendar — an
 
 LifeWell is already built. People, memories, a tree, health and appointments are shaped and linked to each other, with nothing to design.
 
-Last checked 2026-12-20. Notion beside LifeWell, on the app: [LifeWell and Notion](https://lifewell.aoneahsan.com/compare/notion).
+Last checked 2026-12-20. Notion beside LifeWell, on the app: [LifeWell and Notion](https://lifewellapp.com/compare/notion).
 
 ## Out of a Notion database
 
@@ -44,6 +44,6 @@ Notion's pricing page did not state a record per person, a family tree, memories
 | Business | $20 a month (per member) | <a href="https://www.notion.com/pricing" target="_blank" rel="noopener noreferrer nofollow">their page</a> |
 | Enterprise | Not stated (Quote only) | <a href="https://www.notion.com/pricing" target="_blank" rel="noopener noreferrer nofollow">their page</a> |
 
-What LifeWell charges, if anything, depends on the plan — see the [plans page](https://lifewell.aoneahsan.com/plans).
+What LifeWell charges, if anything, depends on the plan — see the [plans page](https://lifewellapp.com/plans).
 
 Notion's pricing page: <a href="https://www.notion.com/" target="_blank" rel="noopener noreferrer nofollow">Notion website</a>.

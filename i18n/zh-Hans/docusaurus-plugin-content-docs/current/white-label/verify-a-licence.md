@@ -12,7 +12,7 @@ sidebar_label: "核验许可证"
 
 # 核验许可证
 
-每份 LifeWell 授权版本都带有许可证密钥，并在自己的网站提供 `/.well-known/lifewell-white-label-license.json` 文件。您可以在[核验页面](https://lifewell.aoneahsan.com/verify-license)使用其中任意一项检查。结果来自我们的授权服务，而不是被检查的版本自身。
+每份 LifeWell 授权版本都带有许可证密钥，并在自己的网站提供 `/.well-known/lifewell-white-label-license.json` 文件。您可以在[核验页面](https://lifewellapp.com/verify-license)使用其中任意一项检查。结果来自我们的授权服务，而不是被检查的版本自身。
 
 ## 按密钥核查
 

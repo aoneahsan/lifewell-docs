@@ -37,7 +37,7 @@ LifeWell — не просто приложение для показателе�
 
 | | |
 |---|---|
-| Веб | Любой актуальный браузер по адресу [lifewell.aoneahsan.com](https://lifewell.aoneahsan.com) |
+| Веб | Любой актуальный браузер по адресу [lifewellapp.com](https://lifewellapp.com) |
 | Android | Сборка того же приложения на Capacitor — см. [Android](./platforms/android.md) |
 | iOS | [Удалено 16 июля 2026 г.](./platforms/ios.md). За приложением нет учётной записи Apple Developer |
 | Расширение браузера | [Создано для Chrome и Firefox](./platforms/browser-extension.md), но ещё не опубликовано в магазинах |

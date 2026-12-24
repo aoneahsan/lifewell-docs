@@ -49,7 +49,7 @@ Uma versão anterior desta documentação dizia que Firebase Analytics era proib
 
 ## Permissões
 
-[`/permissions`](https://lifewell.aoneahsan.com/permissions) lista todas as permissões declaradas pelo aplicativo e sua finalidade. A lista é curta e conferida contra o manifesto Android final, não apenas contra a intenção da equipe: componentes externos podem adicionar permissões, e um manifesto não verificado acaba pedindo algo que ninguém escolheu.
+[`/permissions`](https://lifewellapp.com/permissions) lista todas as permissões declaradas pelo aplicativo e sua finalidade. A lista é curta e conferida contra o manifesto Android final, não apenas contra a intenção da equipe: componentes externos podem adicionar permissões, e um manifesto não verificado acaba pedindo algo que ninguém escolheu.
 
 Nada pede acesso a SMS ou registros de chamadas.
 
@@ -76,4 +76,4 @@ Uma vaga no plano Família de outra pessoa muda seu plano, e só isso. Quem paga
 
 [Exportar uma cópia](../your-data/export.md) · [Excluir seus dados](../your-data/delete.md) · [Onde seus dados ficam](../your-data/where-it-lives.md).
 
-As páginas legais são [`/privacy`](https://lifewell.aoneahsan.com/privacy) e [`/terms`](https://lifewell.aoneahsan.com/terms). Foram escritas para serem lidas com clareza.
+As páginas legais são [`/privacy`](https://lifewellapp.com/privacy) e [`/terms`](https://lifewellapp.com/terms). Foram escritas para serem lidas com clareza.

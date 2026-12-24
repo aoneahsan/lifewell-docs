@@ -14,7 +14,7 @@ O Withings+ complementa as balanças e os relógios da Withings. Ele transforma 
 
 O LifeWell é para quem registra as informações manualmente e não precisa desses aparelhos. Os registros de saúde ficam junto das pessoas e das memórias da sua vida.
 
-Última verificação: 2026-12-20. Compare em [LifeWell e Withings+](https://lifewell.aoneahsan.com/compare/withings-plus).
+Última verificação: 2026-12-20. Compare em [LifeWell e Withings+](https://lifewellapp.com/compare/withings-plus).
 
 ## Se você vai deixar de usar os aparelhos
 
@@ -42,6 +42,6 @@ A página do Withings+ não mencionava registro por pessoa, árvore genealógica
 | Aplicativo Withings | Gratuito (versão gratuita indicada na tabela comparativa) | <a href="https://www.withings.com/us/en/withings-plus" target="_blank" rel="noopener noreferrer nofollow">página deles</a> |
 | Withings+ | US$ 9,95 por mês (ou US$ 99,50 por ano; primeiro mês gratuito para novos assinantes) | <a href="https://www.withings.com/us/en/withings-plus" target="_blank" rel="noopener noreferrer nofollow">página deles</a> |
 
-Você não precisa comprar nenhum aparelho para usar o LifeWell. Consulte a [página de planos](https://lifewell.aoneahsan.com/plans).
+Você não precisa comprar nenhum aparelho para usar o LifeWell. Consulte a [página de planos](https://lifewellapp.com/plans).
 
 Página do Withings+: <a href="https://www.withings.com/us/en/withings-plus" target="_blank" rel="noopener noreferrer nofollow">site do Withings+</a>.

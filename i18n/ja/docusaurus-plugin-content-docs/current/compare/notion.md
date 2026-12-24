@@ -14,7 +14,7 @@ Notionはページ、データベース、カレンダーを自分で組み立�
 
 LifeWellはすでに形ができています。人、思い出、家系図、健康、予定が結び付いており、自分で設計する必要はありません。
 
-最終確認日：2026-12-20。比較は[LifeWellとNotion](https://lifewell.aoneahsan.com/compare/notion)をご覧ください。
+最終確認日：2026-12-20。比較は[LifeWellとNotion](https://lifewellapp.com/compare/notion)をご覧ください。
 
 ## Notionのデータベースから移す
 
@@ -44,6 +44,6 @@ Notionの価格ページには、人物ごとの記録、家系図、思い出�
 | Business | 1人あたり月額$20 | <a href="https://www.notion.com/pricing" target="_blank" rel="noopener noreferrer nofollow">出典</a> |
 | Enterprise | 価格の記載なし（見積もりのみ） | <a href="https://www.notion.com/pricing" target="_blank" rel="noopener noreferrer nofollow">出典</a> |
 
-LifeWellの料金はプランによります。[プランページ](https://lifewell.aoneahsan.com/plans)をご覧ください。
+LifeWellの料金はプランによります。[プランページ](https://lifewellapp.com/plans)をご覧ください。
 
 Notionの価格ページ：<a href="https://www.notion.com/" target="_blank" rel="noopener noreferrer nofollow">NotionのWebサイト</a>。

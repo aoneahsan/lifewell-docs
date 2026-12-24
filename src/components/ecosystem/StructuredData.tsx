@@ -5,7 +5,7 @@ import {isDeveloperPage, products, type EcosystemProduct} from '@site/src/data/e
 import {ecosystemWords} from './words';
 import ownerProfile from '@site/src/data/owner-profile.json';
 
-const DOCS_URL = 'https://lifewell-docs.aoneahsan.com';
+const DOCS_URL = 'https://docs.lifewellapp.com';
 const person = {'@id': `${ownerProfile.person.url}/#person`};
 
 /** A product is an application; the portfolio is the owner's own site, so it is his profile page. */

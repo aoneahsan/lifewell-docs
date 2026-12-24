@@ -14,7 +14,7 @@ Evergreen Life is a free UK app for people registered with a GP in England. It p
 
 LifeWell suits someone outside England, or anyone who wants a record they write themselves for every person they care for, with memories and the tree beside it.
 
-Last checked 2026-12-20. Both, row by row: [LifeWell and Evergreen Life](https://lifewell.aoneahsan.com/compare/evergreen-life).
+Last checked 2026-12-20. Both, row by row: [LifeWell and Evergreen Life](https://lifewellapp.com/compare/evergreen-life).
 
 ## Using it alongside your GP record
 
@@ -42,6 +42,6 @@ Evergreen Life's home page did not state a record per person, a family tree, mem
 |---|---|---|
 | Evergreen Life app | Free (described as the FREE Evergreen Life app) | <a href="https://www.evergreen-life.co.uk/" target="_blank" rel="noopener noreferrer nofollow">their page</a> |
 
-LifeWell is free to start. Pro and Family are explained on the [plans page](https://lifewell.aoneahsan.com/plans).
+LifeWell is free to start. Pro and Family are explained on the [plans page](https://lifewellapp.com/plans).
 
 Evergreen Life's own site: <a href="https://www.evergreen-life.co.uk/" target="_blank" rel="noopener noreferrer nofollow">Evergreen Life website</a>.

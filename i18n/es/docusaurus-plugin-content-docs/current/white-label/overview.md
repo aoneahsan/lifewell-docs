@@ -15,7 +15,7 @@ Una licencia de marca blanca permite que una organización ofrezca LifeWell a su
 logotipo y colores en cada pantalla. Lo alojamos, lo publicamos en tu dominio y lo mantenemos actualizado.
 El código fuente sigue siendo nuestro, a menos que lo compres por completo.
 
-Los precios y el formulario de compra están en [las páginas de marca blanca](https://lifewell.aoneahsan.com/white-label).
+Los precios y el formulario de compra están en [las páginas de marca blanca](https://lifewellapp.com/white-label).
 Esta sección explica lo que recibes; no repite las cifras porque la página de precios las consulta en vivo.
 
 ## A quién le sirve \{#who-it-suits}
@@ -32,9 +32,9 @@ personal, o una comunidad u organización religiosa.
 | Quién lo opera | Nosotros | Tú |
 | Exclusividad | No; podemos dar licencias a otras personas | Sí; dejamos de vender LifeWell a otras personas |
 | Actualizaciones | Seis meses; después, renovaciones | Seis meses; después, renovaciones |
-| Precio | [Por plataforma](https://lifewell.aoneahsan.com/white-label/pricing) | [Pago único](https://lifewell.aoneahsan.com/white-label/buyout), más una regalía del 7 % de los ingresos brutos mientras los genere |
+| Precio | [Por plataforma](https://lifewellapp.com/white-label/pricing) | [Pago único](https://lifewellapp.com/white-label/buyout), más una regalía del 7 % de los ingresos brutos mientras los genere |
 
-Los cambios exclusivos para tu copia son [trabajo a medida](https://lifewell.aoneahsan.com/white-label/custom-work)
+Los cambios exclusivos para tu copia son [trabajo a medida](https://lifewellapp.com/white-label/custom-work)
 y se presupuestan aparte.
 
 ## Lo que no cambia \{#what-does-not-change}
@@ -44,5 +44,5 @@ pertenece, pueden exportarlo todo y pueden borrar su cuenta por sí mismos. Life
 rastreador médico, un dispositivo médico ni un historial clínico; una copia con licencia tampoco puede
 presentarse como tal.
 
-La licencia en palabras sencillas: [términos de la licencia](https://lifewell.aoneahsan.com/white-label/license-terms).
-El acuerdo completo: [Términos de servicio](https://lifewell.aoneahsan.com/terms#t-whitelabel).
+La licencia en palabras sencillas: [términos de la licencia](https://lifewellapp.com/white-label/license-terms).
+El acuerdo completo: [Términos de servicio](https://lifewellapp.com/terms#t-whitelabel).

@@ -14,7 +14,7 @@ Evernote подходит, когда главная задача — замет
 
 В LifeWell заметки — одна часть журнала о людях. Рядом с ними находятся воспоминания, сведения о здоровье и встречи.
 
-Последняя проверка: 20 декабря 2026 г. Сравнение: [LifeWell и Evernote](https://lifewell.aoneahsan.com/compare/evernote).
+Последняя проверка: 20 декабря 2026 г. Сравнение: [LifeWell и Evernote](https://lifewellapp.com/compare/evernote).
 
 ## От блокнотов к людям
 
@@ -46,6 +46,6 @@ Evernote подходит, когда главная задача — замет
 
 Проверенная страница не называет цену Teams, поэтому мы её не приписываем.
 
-Цены LifeWell — на [странице планов](https://lifewell.aoneahsan.com/plans).
+Цены LifeWell — на [странице планов](https://lifewellapp.com/plans).
 
 Страница Evernote: <a href="https://evernote.com/" target="_blank" rel="noopener noreferrer nofollow">evernote.com</a>.

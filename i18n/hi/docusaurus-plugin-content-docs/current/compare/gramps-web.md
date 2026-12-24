@@ -14,7 +14,7 @@ Gramps Web मुफ़्त, खुले स्रोत वाला वं�
 
 LifeWell उन लोगों के लिए है जो सर्वर की देखभाल नहीं करना चाहते। यह होस्ट की गई सेवा है, इसका Android ऐप है और उन्हीं लोगों के साथ यादें, मुलाक़ातें व स्वास्थ्य रिकॉर्ड रखता है।
 
-पिछली जाँच 2026-12-20 को हुई थी। स्रोतों के साथ तुलना [LifeWell और Gramps Web](https://lifewell.aoneahsan.com/compare/gramps-web) पर है।
+पिछली जाँच 2026-12-20 को हुई थी। स्रोतों के साथ तुलना [LifeWell और Gramps Web](https://lifewellapp.com/compare/gramps-web) पर है।
 
 ## अपने सर्वर से जानकारी लाना
 
@@ -46,6 +46,6 @@ LifeWell अपना वंशवृक्ष प्रिंट नहीं �
 |---|---|---|
 | अपने सर्वर पर चलाएँ | मुफ़्त और खुले स्रोत वाला सॉफ़्टवेयर; सर्वर आपको देना होगा | <a href="https://www.grampsweb.org/" target="_blank" rel="noopener noreferrer nofollow">उनका पृष्ठ</a> |
 
-LifeWell होस्ट की गई सेवा है। इसका मुफ़्त प्लान और सशुल्क प्लान [प्लान पृष्ठ](https://lifewell.aoneahsan.com/plans) पर हैं।
+LifeWell होस्ट की गई सेवा है। इसका मुफ़्त प्लान और सशुल्क प्लान [प्लान पृष्ठ](https://lifewellapp.com/plans) पर हैं।
 
 Gramps Web परियोजना: <a href="https://www.grampsweb.org/" target="_blank" rel="noopener noreferrer nofollow">Gramps Web वेबसाइट</a>।

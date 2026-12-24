@@ -49,7 +49,7 @@ sidebar_position: 3
 
 ## 権限 \{#permissions}
 
-[権限ページ](https://lifewell.aoneahsan.com/permissions)には、アプリが宣言するすべての権限と用途を載せています。意図だけでなく、統合後のAndroidマニフェストと照合します。プラグインから権限が加わることがあるため、確認せずにいると誰も選んでいない権限を求めかねません。
+[権限ページ](https://lifewellapp.com/permissions)には、アプリが宣言するすべての権限と用途を載せています。意図だけでなく、統合後のAndroidマニフェストと照合します。プラグインから権限が加わることがあるため、確認せずにいると誰も選んでいない権限を求めかねません。
 
 SMSや通話履歴の権限は求めません。
 
@@ -76,4 +76,4 @@ SMSや通話履歴の権限は求めません。
 
 [コピーをエクスポート](../your-data/export.md) · [記録を削除](../your-data/delete.md) · [記録の保存先](../your-data/where-it-lives.md)。
 
-法的な説明は[プライバシーポリシー](https://lifewell.aoneahsan.com/privacy)と[利用規約](https://lifewell.aoneahsan.com/terms)にあります。読者が理解できる言葉で書いています。
+法的な説明は[プライバシーポリシー](https://lifewellapp.com/privacy)と[利用規約](https://lifewellapp.com/terms)にあります。読者が理解できる言葉で書いています。

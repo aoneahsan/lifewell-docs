@@ -19,7 +19,7 @@ La raison est simple et n’est pas technique. Publier sur l’App Store demande
 
 ## Qu’utiliser à la place \{#what-to-use-instead}
 
-**L’application Web.** [lifewell.aoneahsan.com](https://lifewell.aoneahsan.com) fonctionne dans Safari sur iPhone et iPad. C’est la même application, avec le même dossier.
+**L’application Web.** [lifewellapp.com](https://lifewellapp.com) fonctionne dans Safari sur iPhone et iPad. C’est la même application, avec le même dossier.
 
 Ajoutez-la à votre écran d’accueil pour obtenir une icône et une fenêtre plein écran. Par rapport à une application native, vous perdez les rappels locaux : Android les programme avec son système d’exploitation, tandis que Safari ne propose pas d’équivalent.
 

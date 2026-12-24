@@ -14,7 +14,7 @@ FamilySearch एक गैर-लाभकारी संस्था की �
 
 LifeWell उस परिवार के लिए है जिससे आप आज भी फ़ोन पर बात कर सकते हैं। आपका वंशवृक्ष निजी रहता है, और उन्हीं लोगों के साथ उनकी यादें, मुलाक़ातें और स्वास्थ्य रिकॉर्ड रहते हैं।
 
-पिछली जाँच 2026-12-20 को हुई थी। हर स्रोत के साथ तुलना देखें: [LifeWell और FamilySearch](https://lifewell.aoneahsan.com/compare/familysearch)।
+पिछली जाँच 2026-12-20 को हुई थी। हर स्रोत के साथ तुलना देखें: [LifeWell और FamilySearch](https://lifewellapp.com/compare/familysearch)।
 
 ## परिवार की अपनी शाखा लाना
 
@@ -43,6 +43,6 @@ LifeWell वंशवृक्ष केवल स्क्रीन पर द�
 |---|---|---|
 | FamilySearch | सबके लिए मुफ़्त; एक चर्च से वित्तपोषित | <a href="https://www.familysearch.org/en/home/about" target="_blank" rel="noopener noreferrer nofollow">उनका पृष्ठ</a> |
 
-FamilySearch मुफ़्त है और LifeWell में भी मुफ़्त प्लान है। Pro और Family की जानकारी [प्लान पृष्ठ](https://lifewell.aoneahsan.com/plans) पर है।
+FamilySearch मुफ़्त है और LifeWell में भी मुफ़्त प्लान है। Pro और Family की जानकारी [प्लान पृष्ठ](https://lifewellapp.com/plans) पर है।
 
 FamilySearch के अपने पृष्ठ: <a href="https://www.familysearch.org/" target="_blank" rel="noopener noreferrer nofollow">FamilySearch वेबसाइट</a>।

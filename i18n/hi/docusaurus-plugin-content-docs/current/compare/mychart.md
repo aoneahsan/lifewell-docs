@@ -14,7 +14,7 @@ last_update:
 
 LifeWell वह रिकॉर्ड है जिसे आप खुद रखते हैं, अलग-अलग क्लिनिक की जानकारी के लिए। साथ में आपके जीवन के लोग और यादें भी रहती हैं।
 
-पिछली जाँच 2026-12-22 को हुई थी। दोनों की तुलना [LifeWell और MyChart](https://lifewell.aoneahsan.com/compare/mychart) पर देखें।
+पिछली जाँच 2026-12-22 को हुई थी। दोनों की तुलना [LifeWell और MyChart](https://lifewellapp.com/compare/mychart) पर देखें।
 
 ## MyChart के साथ अपनी प्रति रखना
 

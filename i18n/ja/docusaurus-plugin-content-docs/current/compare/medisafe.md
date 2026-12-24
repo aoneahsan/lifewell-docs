@@ -14,7 +14,7 @@ Medisafeは薬を時間どおりに飲むことを中心に作られ、介護す
 
 LifeWellでは薬を、人、思い出、予定を含むもっと広い記録の1ページとして保管します。LifeWellの料金は公開されています。
 
-最終確認日：2026-12-20。[LifeWellとMedisafe](https://lifewell.aoneahsan.com/compare/medisafe)で両者を比較できます。
+最終確認日：2026-12-20。[LifeWellとMedisafe](https://lifewellapp.com/compare/medisafe)で両者を比較できます。
 
 ## 薬の一覧を移す
 

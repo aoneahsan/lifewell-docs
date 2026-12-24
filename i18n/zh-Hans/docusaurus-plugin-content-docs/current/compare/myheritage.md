@@ -14,7 +14,7 @@ MyHeritage 用于建立延伸到祖先的庞大家族树，250 人以内免费�
 
 LifeWell 关注现在还在世的几代人，把他们的回忆、健康记录和预约放在家族树旁。
 
-最后核查：2026-12-20。应用内的事实对比见 [LifeWell 与 MyHeritage](https://lifewell.aoneahsan.com/compare/myheritage)。
+最后核查：2026-12-20。应用内的事实对比见 [LifeWell 与 MyHeritage](https://lifewellapp.com/compare/myheritage)。
 
 ## 转移您仍常联系的人
 
@@ -48,6 +48,6 @@ LifeWell 只能在屏幕上展示家族树，不能打印。
 | Complete | 每年 $299（首年 $199） | <a href="https://www.myheritage.com/pricing" target="_blank" rel="noopener noreferrer nofollow">来源</a> |
 | Omni | 每年 $399（首年 $239） | <a href="https://www.myheritage.com/pricing" target="_blank" rel="noopener noreferrer nofollow">来源</a> |
 
-LifeWell 的费用见[方案页面](https://lifewell.aoneahsan.com/plans)。
+LifeWell 的费用见[方案页面](https://lifewellapp.com/plans)。
 
 首年价格是 MyHeritage 自己提供的优惠，请以来源为准：<a href="https://www.myheritage.com/" target="_blank" rel="noopener noreferrer nofollow">MyHeritage 网站</a>。

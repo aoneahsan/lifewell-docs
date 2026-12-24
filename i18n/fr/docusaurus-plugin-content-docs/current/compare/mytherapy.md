@@ -14,7 +14,7 @@ MyTherapy propose gratuitement des rappels de médicaments et un journal des pri
 
 LifeWell conserve les médicaments avec la personne concernée — ses souvenirs, l’arbre familial et ce que vous souhaitez garder du reste de votre vie.
 
-Dernière vérification le 20 décembre 2026. Les deux produits et leurs sources : [LifeWell et MyTherapy](https://lifewell.aoneahsan.com/compare/mytherapy).
+Dernière vérification le 20 décembre 2026. Les deux produits et leurs sources : [LifeWell et MyTherapy](https://lifewellapp.com/compare/mytherapy).
 
 ## Du plan MyTherapy à LifeWell \{#from-mytherapys-plan-to-lifewell}
 
@@ -42,6 +42,6 @@ La page d’accueil de MyTherapy ne mentionnait ni dossier par personne, ni arbr
 |---|---|---|
 | MyTherapy | Gratuit (service toujours gratuit, financé par des partenaires, dont des entreprises pharmaceutiques) | <a href="https://www.mytherapyapp.com/" target="_blank" rel="noopener noreferrer nofollow">leur page</a> |
 
-LifeWell possède également une formule gratuite ; les autres figurent sur la [page des tarifs](https://lifewell.aoneahsan.com/plans).
+LifeWell possède également une formule gratuite ; les autres figurent sur la [page des tarifs](https://lifewellapp.com/plans).
 
 Site de MyTherapy : <a href="https://www.mytherapyapp.com/" target="_blank" rel="noopener noreferrer nofollow">site de MyTherapy</a>.

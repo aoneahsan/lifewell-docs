@@ -40,7 +40,7 @@ sidebar_label: "更新日志"
 - **身份卡照片可以保存，也可以移除。** 为记录中的人物添加卡片正反面时，两张照片现在都会保存；移除卡片时也会删除。参阅[身份卡照片](../domains/people.md#identity-card-pictures)。
 - **Family 席位通知能够送达。** 把席位分配给家庭联系人或收回时，对方现在会收到邮件。
 - **姓名太长会得到明确提示。** 姓名最多可输入 60 个字符；超过时，页面现在会提示“超过 60 个字符。名字或 Ammi 这样的称呼就够了”。
-- **权限页面增加三类说明。** Android 在安装应用时授予的图标角标、接收通知和 Google Play 购买权限，现在都列在 [`/permissions`](https://lifewell.aoneahsan.com/permissions)。
+- **权限页面增加三类说明。** Android 在安装应用时授予的图标角标、接收通知和 Google Play 购买权限，现在都列在 [`/permissions`](https://lifewellapp.com/permissions)。
 - **新应用图标。** 应用图标、浏览器标签页和 Android 启动画面现在使用与应用顶部一致的标志。Android 应用会在下一次 Google Play 更新后显示它。
 
 ## 2026年10月：3.23 至 3.25
@@ -48,12 +48,12 @@ sidebar_label: "更新日志"
 3.25.0 已在 Google Play 和网页上线。网页应用会自行更新；Android 应用通过无线更新获得相同变更。
 
 - **以人为先。** 首页现在写着“把您生活中的人和时刻留在同一个地方”。菜单从您自己、家人与工作关系、回忆开始；手机底栏依次为今日、人物、说出来、回忆和更多。参阅[人物](../domains/people.md)。
-- **重要页面有导览。** 顶部有导览按钮，每页会显示一次提示。无论在手机还是电脑上，您都可以跳过、关闭，或跳到任意步骤。[`/how-lifewell-works`](https://lifewell.aoneahsan.com/how-lifewell-works)使用真实页面带您走完整个应用。参阅[导览与操作演示](../getting-started/tours-and-walkthrough.md)。
+- **重要页面有导览。** 顶部有导览按钮，每页会显示一次提示。无论在手机还是电脑上，您都可以跳过、关闭，或跳到任意步骤。[`/how-lifewell-works`](https://lifewellapp.com/how-lifewell-works)使用真实页面带您走完整个应用。参阅[导览与操作演示](../getting-started/tours-and-walkthrough.md)。
 - **任务列表。** 导出任务和“说出来”正在读取的录音列在 `/jobs`；导出完成时会收到通知。参阅[任务](../your-data/export.md#jobs)。
 - **首屏更快显示。** 公开页面在任何脚本运行前就已呈现内容。
 - **在聊天中分享预约。** “分享我的记录”会发送即将到来的预约链接，不会发送记录副本。参阅[在聊天中分享预约](../features/community-and-chats.md#sharing-an-appointment-in-a-chat)。
-- **权限页面说明麦克风用途。** 在网页上，只有使用“说出来”录音时，浏览器才会请求麦克风权限。参阅 [`/permissions`](https://lifewell.aoneahsan.com/permissions)。
-- **免费 AI 额度暂不可用时，功能仍可工作。** 免费 AI 额度按小时分配；暂时不可用时，应用会在您方案原有额度内使用低成本付费模型回答，不会额外授予额度或收费。[隐私政策](https://lifewell.aoneahsan.com/privacy)列出了涉及的每项 AI 服务。
+- **权限页面说明麦克风用途。** 在网页上，只有使用“说出来”录音时，浏览器才会请求麦克风权限。参阅 [`/permissions`](https://lifewellapp.com/permissions)。
+- **免费 AI 额度暂不可用时，功能仍可工作。** 免费 AI 额度按小时分配；暂时不可用时，应用会在您方案原有额度内使用低成本付费模型回答，不会额外授予额度或收费。[隐私政策](https://lifewellapp.com/privacy)列出了涉及的每项 AI 服务。
 
 ## 2026年9月25日
 

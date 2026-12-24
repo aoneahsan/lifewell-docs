@@ -14,7 +14,7 @@ Monica — персональная CRM с открытым исходным к�
 
 LifeWell размещён для вас и доступен сейчас на Android и в браузере. К записям о тех же людях он добавляет воспоминания, семейное дерево и данные о здоровье.
 
-Последняя проверка — 20 декабря 2026 г. Сравнение с источниками: [LifeWell и Monica](https://lifewell.aoneahsan.com/compare/monica).
+Последняя проверка — 20 декабря 2026 г. Сравнение с источниками: [LifeWell и Monica](https://lifewellapp.com/compare/monica).
 
 ## Перенесите людей из Monica
 
@@ -48,6 +48,6 @@ LifeWell размещён для вас и доступен сейчас на An
 | Hosted | $9 в месяц или $90 в год, без ограничений по числу контактов и напоминаний | <a href="https://www.monicahq.com/en/pricing/" target="_blank" rel="noopener noreferrer nofollow">страница сервиса</a> |
 | Lifetime | $250 единовременно за доступ к размещённой версии | <a href="https://www.monicahq.com/en/pricing/" target="_blank" rel="noopener noreferrer nofollow">страница сервиса</a> |
 
-Планы LifeWell — на [странице планов](https://lifewell.aoneahsan.com/plans).
+Планы LifeWell — на [странице планов](https://lifewellapp.com/plans).
 
 Сайт Monica: <a href="https://www.monicahq.com/" target="_blank" rel="noopener noreferrer nofollow">Monica</a>.

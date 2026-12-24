@@ -14,7 +14,7 @@ Evergreen Life تطبيق مجاني في المملكة المتحدة للمس
 
 قد يناسب LifeWell من يعيش خارج إنجلترا، أو من يريد سجلاً يكتبه بنفسه لكل من يعتني بهم، إلى جانب الذكريات والشجرة.
 
-آخر مراجعة في 2026-12-20. [مقارنة LifeWell وEvergreen Life صفاً بصف](https://lifewell.aoneahsan.com/compare/evergreen-life).
+آخر مراجعة في 2026-12-20. [مقارنة LifeWell وEvergreen Life صفاً بصف](https://lifewellapp.com/compare/evergreen-life).
 
 ## استخدامه بجانب سجل الطبيب العام \{#using-it-alongside-your-gp-record}
 
@@ -42,6 +42,6 @@ Evergreen Life تطبيق مجاني في المملكة المتحدة للمس
 |---|---|---|
 | Evergreen Life app | مجاني؛ تصفه الصفحة بأنه تطبيق Evergreen Life المجاني | <a href="https://www.evergreen-life.co.uk/" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
 
-يمكنك بدء LifeWell مجاناً؛ تُشرح Pro وFamily في [صفحة الخطط](https://lifewell.aoneahsan.com/plans).
+يمكنك بدء LifeWell مجاناً؛ تُشرح Pro وFamily في [صفحة الخطط](https://lifewellapp.com/plans).
 
 موقع Evergreen Life: <a href="https://www.evergreen-life.co.uk/" target="_blank" rel="noopener noreferrer nofollow">Evergreen Life</a>.

@@ -14,7 +14,7 @@ Gramps Web — бесплатный генеалогический проект 
 
 LifeWell подойдёт, если вы не хотите обслуживать сервер. Сервис размещён для вас, у него есть приложение для Android, а рядом с людьми в записях живут воспоминания, встречи и данные о здоровье.
 
-Последняя проверка — 20 декабря 2026 г. Сравнение с источниками: [LifeWell и Gramps Web](https://lifewell.aoneahsan.com/compare/gramps-web).
+Последняя проверка — 20 декабря 2026 г. Сравнение с источниками: [LifeWell и Gramps Web](https://lifewellapp.com/compare/gramps-web).
 
 ## Если вы уходите со своего сервера
 
@@ -46,6 +46,6 @@ LifeWell не умеет печатать дерево и не создаёт к
 |---|---|---|
 | Размещение на своём сервере | Бесплатно (проект бесплатный и с открытым исходным кодом; сервер предоставляете вы) | <a href="https://www.grampsweb.org/" target="_blank" rel="noopener noreferrer nofollow">страница проекта</a> |
 
-LifeWell размещён для вас. Бесплатный и платные планы описаны на [странице планов](https://lifewell.aoneahsan.com/plans).
+LifeWell размещён для вас. Бесплатный и платные планы описаны на [странице планов](https://lifewellapp.com/plans).
 
 О проекте Gramps Web: <a href="https://www.grampsweb.org/" target="_blank" rel="noopener noreferrer nofollow">сайт Gramps Web</a>.

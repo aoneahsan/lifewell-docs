@@ -14,7 +14,7 @@ FamilySearch — бесплатный некоммерческий сайт ис
 
 LifeWell — для родственников, которым вы ещё можете позвонить. Дерево остаётся личным, а рядом с людьми хранятся воспоминания, встречи и сведения о здоровье.
 
-Последняя проверка: 20 декабря 2026 г. Сравнение с источниками: [LifeWell и FamilySearch](https://lifewell.aoneahsan.com/compare/familysearch).
+Последняя проверка: 20 декабря 2026 г. Сравнение с источниками: [LifeWell и FamilySearch](https://lifewellapp.com/compare/familysearch).
 
 ## Перенос своей ветви
 
@@ -43,6 +43,6 @@ LifeWell показывает дерево только на экране. Ра�
 |---|---|---|
 | FamilySearch | Бесплатно для всех; расходы покрывает церковь | <a href="https://www.familysearch.org/en/home/about" target="_blank" rel="noopener noreferrer nofollow">страница сервиса</a> |
 
-FamilySearch бесплатен, и у LifeWell тоже есть бесплатный план. Pro и Family описаны на [странице планов](https://lifewell.aoneahsan.com/plans).
+FamilySearch бесплатен, и у LifeWell тоже есть бесплатный план. Pro и Family описаны на [странице планов](https://lifewellapp.com/plans).
 
 Сайт FamilySearch: <a href="https://www.familysearch.org/" target="_blank" rel="noopener noreferrer nofollow">familysearch.org</a>.

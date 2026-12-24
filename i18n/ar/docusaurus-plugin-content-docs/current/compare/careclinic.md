@@ -14,7 +14,7 @@ last_update:
 
 يحفظ LifeWell سجلاً أبسط للأدوية والنتائج والمواعيد ضمن خطته المجانية، إلى جانب الأشخاص في حياتك.
 
-آخر تحقق: 2026-12-20. المقارنة المباشرة في [LifeWell وCareClinic](https://lifewell.aoneahsan.com/compare/careclinic).
+آخر تحقق: 2026-12-20. المقارنة المباشرة في [LifeWell وCareClinic](https://lifewellapp.com/compare/careclinic).
 
 ## نقل السجلات من CareClinic \{#moving-records-out-of-careclinic}
 

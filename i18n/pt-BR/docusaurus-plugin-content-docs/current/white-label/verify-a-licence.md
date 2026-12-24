@@ -12,7 +12,7 @@ sidebar_label: "Verificar uma licença"
 
 # Verificar uma licença
 
-Cada versão licenciada do LifeWell tem uma chave e publica o arquivo `/.well-known/lifewell-white-label-license.json` no próprio site. Você pode conferir qualquer um dos dois na [página de verificação](https://lifewell.aoneahsan.com/verify-license). A resposta vem do nosso serviço de licenças, nunca da versão que está sendo verificada.
+Cada versão licenciada do LifeWell tem uma chave e publica o arquivo `/.well-known/lifewell-white-label-license.json` no próprio site. Você pode conferir qualquer um dos dois na [página de verificação](https://lifewellapp.com/verify-license). A resposta vem do nosso serviço de licenças, nunca da versão que está sendo verificada.
 
 ## Pela chave
 

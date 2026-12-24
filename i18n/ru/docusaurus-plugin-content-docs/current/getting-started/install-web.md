@@ -8,13 +8,13 @@ sidebar_position: 1
 
 # LifeWell в браузере
 
-Устанавливать ничего не нужно. Откройте [lifewell.aoneahsan.com](https://lifewell.aoneahsan.com) и войдите.
+Устанавливать ничего не нужно. Откройте [lifewellapp.com](https://lifewellapp.com) и войдите.
 
 ## Вход
 
 **Войти можно только через Google.** Отдельной формы с адресом электронной почты и паролем нет — это сделано намеренно. Мы не видим и не храним пароль, потому что в LifeWell его нет.
 
-1. Откройте [lifewell.aoneahsan.com](https://lifewell.aoneahsan.com).
+1. Откройте [lifewellapp.com](https://lifewellapp.com).
 2. Выберите **Продолжить через Google**.
 3. Выберите учётную запись Google, с которой будут связаны ваши записи.
 

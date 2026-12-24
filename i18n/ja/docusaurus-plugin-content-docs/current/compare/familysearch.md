@@ -14,7 +14,7 @@ FamilySearchは非営利で運営される無料の家族史サイトです。�
 
 LifeWellは、今も電話をかけられる家族のためのものです。家系図を非公開で保管し、同じ人たちに思い出、予定、健康記録を結び付けます。
 
-最終確認日：2026-12-20。出典付きの比較は[LifeWellとFamilySearch](https://lifewell.aoneahsan.com/compare/familysearch)をご覧ください。
+最終確認日：2026-12-20。出典付きの比較は[LifeWellとFamilySearch](https://lifewellapp.com/compare/familysearch)をご覧ください。
 
 ## 自分につながる家族を移す
 
@@ -43,6 +43,6 @@ LifeWellの家系図は画面に表示するだけで、壁に飾るための印
 |---|---|---|
 | FamilySearch | 無料（誰でも無料。教会による資金提供） | <a href="https://www.familysearch.org/en/home/about" target="_blank" rel="noopener noreferrer nofollow">出典</a> |
 
-FamilySearchは無料で、LifeWellにも無料プランがあります。ProとFamilyは[プランページ](https://lifewell.aoneahsan.com/plans)をご覧ください。
+FamilySearchは無料で、LifeWellにも無料プランがあります。ProとFamilyは[プランページ](https://lifewellapp.com/plans)をご覧ください。
 
 FamilySearchのページ：<a href="https://www.familysearch.org/" target="_blank" rel="noopener noreferrer nofollow">FamilySearchのWebサイト</a>。

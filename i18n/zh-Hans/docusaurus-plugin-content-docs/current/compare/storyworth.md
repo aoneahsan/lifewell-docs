@@ -14,7 +14,7 @@ Storyworth 每周通过邮件或电话向父母、祖父母问一个问题，一
 
 LifeWell 免费保存您听到的故事，将它们放在讲述者名下，只要您保留记录，它们就一直留在那里。
 
-最后核查：2026-12-20。并列对比见 [LifeWell 与 Storyworth](https://lifewell.aoneahsan.com/compare/storyworth)。
+最后核查：2026-12-20。并列对比见 [LifeWell 与 Storyworth](https://lifewellapp.com/compare/storyworth)。
 
 ## 在书完成后保存故事
 
@@ -46,6 +46,6 @@ LifeWell 会私下保存每段“说出来”录音，直到您删除；它不�
 | Unlimited | 当前节日优惠价 $179（通常为 $199），包括供两位或更多讲述者使用的两本全彩书 | <a href="https://welcome.storyworth.com/" target="_blank" rel="noopener noreferrer nofollow">来源</a> |
 | 额外彩色书，最多 300 页 | 一次性 $79 | <a href="https://welcome.storyworth.com/faq" target="_blank" rel="noopener noreferrer nofollow">来源</a> |
 
-LifeWell 的价格见[方案页面](https://lifewell.aoneahsan.com/plans)。
+LifeWell 的价格见[方案页面](https://lifewellapp.com/plans)。
 
 Storyworth 方案原文：<a href="https://welcome.storyworth.com/" target="_blank" rel="noopener noreferrer nofollow">Storyworth 网站</a>。

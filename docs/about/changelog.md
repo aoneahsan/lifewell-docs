@@ -54,7 +54,7 @@ The rest of this page is the long version of those points.
   characters. A first name or Ammi is enough."*
 - **The permissions page names three more groups** that Android grants when the app is installed: a count on the
   app icon, receiving notifications and Google Play purchases. See
-  [`/permissions`](https://lifewell.aoneahsan.com/permissions).
+  [`/permissions`](https://lifewellapp.com/permissions).
 - **A new app icon.** The icon, the browser tab and the Android launch screen now carry the mark from the app's
   header. The Android app shows it from its next update on Google Play.
 
@@ -68,7 +68,7 @@ changes as an over-the-air update.
   Memories and More. See [People](../domains/people.md).
 - **A tour on the pages that matter.** A tour button sits in the header, and each page shows a one-time hint.
   You can skip a tour, close it or jump to any step, on a phone as well as a desktop.
-  [`/how-lifewell-works`](https://lifewell.aoneahsan.com/how-lifewell-works) walks through the whole app with real
+  [`/how-lifewell-works`](https://lifewellapp.com/how-lifewell-works) walks through the whole app with real
   screens. See [Tours and the walkthrough](../getting-started/tours-and-walkthrough.md).
 - **Jobs.** Exports and the recordings Speak is reading are listed on `/jobs`, with a notification when an export
   is ready. See [Jobs](../your-data/export.md#jobs).
@@ -76,10 +76,10 @@ changes as an over-the-air update.
 - **Share an appointment in a chat.** *Share something from my record* sends a link to an upcoming appointment,
   never a copy of your record. See [Sharing an appointment in a chat](../features/community-and-chats.md#sharing-an-appointment-in-a-chat).
 - **The permissions page names the microphone.** On the web, the browser asks for the microphone only while you
-  record in Speak it. See [`/permissions`](https://lifewell.aoneahsan.com/permissions).
+  record in Speak it. See [`/permissions`](https://lifewellapp.com/permissions).
 - **AI keeps working when the free credit rests.** The free AI credit is spent in hourly allowances. When it is
   unavailable, a low-cost paid model answers inside your plan's normal allowance, so nothing extra is granted or
-  charged. The [privacy policy](https://lifewell.aoneahsan.com/privacy) names every AI service involved.
+  charged. The [privacy policy](https://lifewellapp.com/privacy) names every AI service involved.
 
 ## 25 September 2026
 

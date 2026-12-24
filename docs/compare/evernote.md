@@ -14,7 +14,7 @@ Evernote is for when notes are the whole job: notebooks, clipping, scanning and 
 
 In LifeWell, notes are one part of a record about people. Memories, health and appointments are kept beside them.
 
-Last checked 2026-12-20. Both side by side: [LifeWell and Evernote](https://lifewell.aoneahsan.com/compare/evernote).
+Last checked 2026-12-20. Both side by side: [LifeWell and Evernote](https://lifewellapp.com/compare/evernote).
 
 ## From notebooks to people
 
@@ -46,6 +46,6 @@ Evernote's plans page did not mention a record per person, a family tree, memori
 
 The checked plan page does not state a Teams price, so this comparison does not assign one.
 
-LifeWell's prices: the [plans page](https://lifewell.aoneahsan.com/plans).
+LifeWell's prices: the [plans page](https://lifewellapp.com/plans).
 
 Evernote's plans at the source: <a href="https://evernote.com/" target="_blank" rel="noopener noreferrer nofollow">Evernote website</a>.

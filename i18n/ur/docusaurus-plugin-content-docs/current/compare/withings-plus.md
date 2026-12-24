@@ -14,7 +14,7 @@ Withings+، Withings کی وزن ناپنے والی مشینوں اور گھڑ�
 
 LifeWell ان لوگوں کے لیے ہے جو ریکارڈ خود لکھتے ہیں اور یہ آلات نہیں رکھتے۔ صحت کو زندگی کے لوگوں اور یادداشتوں کے ساتھ رکھا جاتا ہے۔
 
-آخری جانچ 2026-12-20 کو ہوئی۔ موازنہ [LifeWell اور Withings+](https://lifewell.aoneahsan.com/compare/withings-plus) پر ہے۔
+آخری جانچ 2026-12-20 کو ہوئی۔ موازنہ [LifeWell اور Withings+](https://lifewellapp.com/compare/withings-plus) پر ہے۔
 
 ## اگر آلات استعمال کرنا چھوڑ رہے ہیں
 
@@ -42,6 +42,6 @@ Withings+ کے صفحے میں ہر شخص کا ریکارڈ، خاندانی ش
 | Withings ایپ | مفت (موازنہ جدول میں مفت سطح دکھائی گئی ہے) | <a href="https://www.withings.com/us/en/withings-plus" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
 | Withings+ | $9.95 ماہانہ (یا $99.50 سالانہ؛ نئے صارفین کے لیے پہلا مہینہ مفت) | <a href="https://www.withings.com/us/en/withings-plus" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
 
-LifeWell کے لیے کوئی آلہ خریدنے کی ضرورت نہیں۔ منصوبے [یہاں](https://lifewell.aoneahsan.com/plans) ہیں۔
+LifeWell کے لیے کوئی آلہ خریدنے کی ضرورت نہیں۔ منصوبے [یہاں](https://lifewellapp.com/plans) ہیں۔
 
 Withings+ کا اپنا صفحہ: <a href="https://www.withings.com/us/en/withings-plus" target="_blank" rel="noopener noreferrer nofollow">Withings+</a>۔

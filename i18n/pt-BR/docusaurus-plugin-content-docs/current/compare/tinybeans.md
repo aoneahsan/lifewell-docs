@@ -14,7 +14,7 @@ O Tinybeans é um diário privado de fotos da infância. Os avós acompanham por
 
 O LifeWell acompanha a família além da infância. As mesmas pessoas passam a ter sua árvore genealógica, suas memórias e seus registros de saúde, e o plano gratuito está descrito por completo.
 
-Última verificação: 2026-12-20. Veja a comparação no aplicativo: [LifeWell e Tinybeans](https://lifewell.aoneahsan.com/compare/tinybeans).
+Última verificação: 2026-12-20. Veja a comparação no aplicativo: [LifeWell e Tinybeans](https://lifewellapp.com/compare/tinybeans).
 
 ## Quando as fotos do bebê viram um registro da família
 

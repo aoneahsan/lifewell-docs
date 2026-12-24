@@ -18,11 +18,11 @@ A equipe fala com clareza sobre o que o produto não faz:
 
 ## Fale com a equipe
 
-Use [`/contact`](https://lifewell.aoneahsan.com/contact) no aplicativo ou [`/support`](https://lifewell.aoneahsan.com/support).
+Use [`/contact`](https://lifewellapp.com/contact) no aplicativo ou [`/support`](https://lifewellapp.com/support).
 
 ## Participe
 
-Se você quiser ajudar com testes, texto, design ou algo que ainda não pensamos, comece em [`/get-involved`](https://lifewell.aoneahsan.com/get-involved).
+Se você quiser ajudar com testes, texto, design ou algo que ainda não pensamos, comece em [`/get-involved`](https://lifewellapp.com/get-involved).
 
 ## Sobre esta documentação
 

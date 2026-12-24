@@ -14,7 +14,7 @@ Monica is an open-source personal CRM, free to run on your own server, with a ho
 
 LifeWell is a hosted app you can use today, on Android or the web. It puts memories, a family tree and health records on those same people.
 
-Last checked 2026-12-20. Both, with sources, on [LifeWell and Monica](https://lifewell.aoneahsan.com/compare/monica).
+Last checked 2026-12-20. Both, with sources, on [LifeWell and Monica](https://lifewellapp.com/compare/monica).
 
 ## Moving your people out of Monica
 
@@ -48,6 +48,6 @@ There is no LifeWell iPhone app.
 | Hosted | $9 a month or $90 a year, for unlimited contacts and reminders | <a href="https://www.monicahq.com/en/pricing/" target="_blank" rel="noopener noreferrer nofollow">their page</a> |
 | Lifetime | $250 once for hosted access | <a href="https://www.monicahq.com/en/pricing/" target="_blank" rel="noopener noreferrer nofollow">their page</a> |
 
-LifeWell's plans: the [plans page](https://lifewell.aoneahsan.com/plans).
+LifeWell's plans: the [plans page](https://lifewellapp.com/plans).
 
 Monica's own site: <a href="https://www.monicahq.com/" target="_blank" rel="noopener noreferrer nofollow">Monica website</a>.

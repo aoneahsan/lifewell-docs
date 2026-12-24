@@ -14,7 +14,7 @@ Storyworth माता-पिता या दादा-दादी, नान
 
 LifeWell कहानियाँ सुनते ही मुफ़्त में दर्ज करने देता है। वे सुनाने वाले व्यक्ति के रिकॉर्ड में तब तक रहती हैं जब तक आप वह रिकॉर्ड रखते हैं।
 
-पिछली जाँच 2026-12-20 को हुई थी। दोनों की तुलना [LifeWell और Storyworth](https://lifewell.aoneahsan.com/compare/storyworth) पर है।
+पिछली जाँच 2026-12-20 को हुई थी। दोनों की तुलना [LifeWell और Storyworth](https://lifewellapp.com/compare/storyworth) पर है।
 
 ## किताब के बाद कहानियाँ सँभालना
 
@@ -46,6 +46,6 @@ LifeWell Speak it की हर रिकॉर्डिंग आपके म�
 | Unlimited | मौजूदा त्योहारी ऑफ़र $179 (सामान्य दाम $199), दो या अधिक कहानी सुनाने वालों के लिए दो पूरी रंगीन किताबें | <a href="https://welcome.storyworth.com/" target="_blank" rel="noopener noreferrer nofollow">उनका पृष्ठ</a> |
 | अतिरिक्त रंगीन किताब, अधिकतम 300 पृष्ठ | एक बार $79 | <a href="https://welcome.storyworth.com/faq" target="_blank" rel="noopener noreferrer nofollow">उनका पृष्ठ</a> |
 
-LifeWell की कीमतें [प्लान पृष्ठ](https://lifewell.aoneahsan.com/plans) पर हैं।
+LifeWell की कीमतें [प्लान पृष्ठ](https://lifewellapp.com/plans) पर हैं।
 
 Storyworth के अपने शब्दों में प्लान: <a href="https://welcome.storyworth.com/" target="_blank" rel="noopener noreferrer nofollow">Storyworth वेबसाइट</a>।

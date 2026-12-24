@@ -14,9 +14,9 @@ export interface Platform {
 }
 
 export const PLATFORMS: readonly Platform[] = [
-  {id: 'web', name: 'LifeWell web app', href: 'https://lifewell.aoneahsan.com', primary: true, verified: '2026-11-20'},
+  {id: 'web', name: 'LifeWell web app', href: 'https://lifewellapp.com', primary: true, verified: '2026-11-20'},
   {id: 'android', name: 'Google Play', href: 'https://play.google.com/store/apps/details?id=com.aoneahsan.lifewell', verified: '2026-11-20'},
-  {id: 'docs', name: 'Documentation', href: 'https://lifewell-docs.aoneahsan.com', verified: '2026-11-20'},
+  {id: 'docs', name: 'Documentation', href: 'https://docs.lifewellapp.com', verified: '2026-11-20'},
 ];
 
 /** This site is the docs surface. */

@@ -19,12 +19,12 @@ The team is direct about what the product cannot do:
 
 ## Contact
 
-[`/contact`](https://lifewell.aoneahsan.com/contact) in the app, or
-[`/support`](https://lifewell.aoneahsan.com/support).
+[`/contact`](https://lifewellapp.com/contact) in the app, or
+[`/support`](https://lifewellapp.com/support).
 
 ## Get involved
 
-[`/get-involved`](https://lifewell.aoneahsan.com/get-involved) is the way in if you want to help — testing,
+[`/get-involved`](https://lifewellapp.com/get-involved) is the way in if you want to help — testing,
 copy, an eye on the design, or something nobody has thought of.
 
 ## This documentation

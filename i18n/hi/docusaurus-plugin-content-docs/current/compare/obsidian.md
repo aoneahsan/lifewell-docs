@@ -14,7 +14,7 @@ Obsidian आपके अपने डिवाइस पर नोट्स क
 
 LifeWell आपको पहले से बना ढाँचा देता है। लोग, वंशवृक्ष, यादें, स्वास्थ्य और मुलाक़ातें शुरू से आपस में जुड़ी हैं।
 
-पिछली जाँच 2026-12-20 को हुई थी। तुलना [LifeWell और Obsidian](https://lifewell.aoneahsan.com/compare/obsidian) पर देखें।
+पिछली जाँच 2026-12-20 को हुई थी। तुलना [LifeWell और Obsidian](https://lifewellapp.com/compare/obsidian) पर देखें।
 
 ## अपनी फ़ाइलों से एक रिकॉर्ड तक
 
@@ -47,6 +47,6 @@ LifeWell का रिकॉर्ड उसके डेटाबेस मे�
 | Catalyst | एक बार $25 | <a href="https://obsidian.md/pricing" target="_blank" rel="noopener noreferrer nofollow">उनका पृष्ठ</a> |
 | Commercial | प्रति उपयोगकर्ता $50 सालाना | <a href="https://obsidian.md/pricing" target="_blank" rel="noopener noreferrer nofollow">उनका पृष्ठ</a> |
 
-LifeWell के Free, Pro और Family प्लान [प्लान पृष्ठ](https://lifewell.aoneahsan.com/plans) पर हैं।
+LifeWell के Free, Pro और Family प्लान [प्लान पृष्ठ](https://lifewellapp.com/plans) पर हैं।
 
 Obsidian की कीमतों का स्रोत: <a href="https://obsidian.md/" target="_blank" rel="noopener noreferrer nofollow">Obsidian वेबसाइट</a>।

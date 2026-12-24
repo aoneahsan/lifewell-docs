@@ -15,10 +15,10 @@ Cada licença e cada compra do código inclui **seis meses** de atualizações d
 
 ## O que conta como atualização
 
-Correções, melhorias e novos recursos recebidos pelo próprio LifeWell e aplicados por nós à sua versão. Mudanças feitas apenas para você não são atualizações; são [trabalho personalizado](https://lifewell.aoneahsan.com/white-label/custom-work).
+Correções, melhorias e novos recursos recebidos pelo próprio LifeWell e aplicados por nós à sua versão. Mudanças feitas apenas para você não são atualizações; são [trabalho personalizado](https://lifewellapp.com/white-label/custom-work).
 
 ## Depois dos seis meses
 
 Sua versão continua funcionando na última edição recebida. Uma renovação de três, seis ou doze meses retoma as atualizações. O novo período começa quando o atual termina, ou hoje, se ele já terminou.
 
-Renove na [página de atualizações](https://lifewell.aoneahsan.com/white-label/updates) com sua chave de licença e o endereço de e-mail no qual a licença foi emitida. Os preços de renovação estão nessa página.
+Renove na [página de atualizações](https://lifewellapp.com/white-label/updates) com sua chave de licença e o endereço de e-mail no qual a licença foi emitida. Os preços de renovação estão nessa página.

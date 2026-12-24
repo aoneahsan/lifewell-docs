@@ -14,7 +14,7 @@ Storyworth envía una pregunta semanal a un padre, madre o abuelo por correo o t
 
 LifeWell guarda las historias cuando las escuchas, gratis, bajo el registro de quien las contó, durante el tiempo que conserves sus datos.
 
-Comprobado el 20 de diciembre de 2026. Comparación directa: [LifeWell y Storyworth](https://lifewell.aoneahsan.com/compare/storyworth).
+Comprobado el 20 de diciembre de 2026. Comparación directa: [LifeWell y Storyworth](https://lifewellapp.com/compare/storyworth).
 
 ## Conservar las historias después del libro \{#keeping-the-stories-after-the-book}
 
@@ -46,6 +46,6 @@ LifeWell conserva en privado cada grabación de dictado hasta que la eliminas. N
 | Unlimited | Oferta navideña actual de $179 (precio habitual: $199), con dos libros a todo color para dos o más personas que cuentan historias | <a href="https://welcome.storyworth.com/" target="_blank" rel="noopener noreferrer nofollow">su página</a> |
 | Libro adicional a color, hasta 300 páginas | $79 una sola vez | <a href="https://welcome.storyworth.com/faq" target="_blank" rel="noopener noreferrer nofollow">su página</a> |
 
-Precios de LifeWell: [página de planes](https://lifewell.aoneahsan.com/plans).
+Precios de LifeWell: [página de planes](https://lifewellapp.com/plans).
 
 Planes de Storyworth en su sitio: <a href="https://welcome.storyworth.com/" target="_blank" rel="noopener noreferrer nofollow">Storyworth</a>.

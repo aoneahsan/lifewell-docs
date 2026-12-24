@@ -14,7 +14,7 @@ Findmypast is a genealogy subscription centred on Britain and Ireland: censuses,
 
 LifeWell searches no archive. It records the family you have now, on a free plan, and its tree shows only the people you put in.
 
-Last checked 2026-12-22. Both products on one page: [LifeWell and Findmypast](https://lifewell.aoneahsan.com/compare/findmypast).
+Last checked 2026-12-22. Both products on one page: [LifeWell and Findmypast](https://lifewellapp.com/compare/findmypast).
 
 ## Starting from a Findmypast tree
 
@@ -44,6 +44,6 @@ LifeWell cannot print the tree it draws.
 | Explore | £10.83 a month (from; monthly equivalent when billed half-yearly) | <a href="https://www.findmypast.co.uk/subscribe" target="_blank" rel="noopener noreferrer nofollow">their page</a> |
 | Everything | From £14.16 a month, the monthly equivalent when billed annually | <a href="https://www.findmypast.co.uk/subscribe" target="_blank" rel="noopener noreferrer nofollow">their page</a> |
 
-What LifeWell costs, free plan first, is on the [plans page](https://lifewell.aoneahsan.com/plans).
+What LifeWell costs, free plan first, is on the [plans page](https://lifewellapp.com/plans).
 
 Findmypast's own pages: <a href="https://www.findmypast.co.uk/" target="_blank" rel="noopener noreferrer nofollow">Findmypast website</a>.

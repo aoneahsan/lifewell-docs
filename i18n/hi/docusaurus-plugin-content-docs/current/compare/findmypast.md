@@ -14,7 +14,7 @@ Findmypast ब्रिटेन और आयरलैंड पर कें�
 
 LifeWell किसी अभिलेखागार में खोज नहीं करता। यह आपके आज के परिवार का रिकॉर्ड मुफ़्त प्लान पर रखता है। इसका वंशवृक्ष केवल आपके जोड़े हुए लोगों को दिखाता है।
 
-पिछली जाँच 2026-12-22 को हुई थी। दोनों का मिलान एक पृष्ठ पर है: [LifeWell और Findmypast](https://lifewell.aoneahsan.com/compare/findmypast)।
+पिछली जाँच 2026-12-22 को हुई थी। दोनों का मिलान एक पृष्ठ पर है: [LifeWell और Findmypast](https://lifewellapp.com/compare/findmypast)।
 
 ## Findmypast के वंशवृक्ष से शुरुआत
 
@@ -44,6 +44,6 @@ LifeWell में दिखने वाले वंशवृक्ष को 
 | Explore | £10.83 प्रति माह से शुरू; छह महीनों का बिल देने पर मासिक औसत | <a href="https://www.findmypast.co.uk/subscribe" target="_blank" rel="noopener noreferrer nofollow">उनका पृष्ठ</a> |
 | Everything | £14.16 प्रति माह से शुरू; सालाना बिल देने पर मासिक औसत | <a href="https://www.findmypast.co.uk/subscribe" target="_blank" rel="noopener noreferrer nofollow">उनका पृष्ठ</a> |
 
-मुफ़्त प्लान से शुरू होने वाली LifeWell की कीमतें [प्लान पृष्ठ](https://lifewell.aoneahsan.com/plans) पर हैं।
+मुफ़्त प्लान से शुरू होने वाली LifeWell की कीमतें [प्लान पृष्ठ](https://lifewellapp.com/plans) पर हैं।
 
 Findmypast के अपने पृष्ठ: <a href="https://www.findmypast.co.uk/" target="_blank" rel="noopener noreferrer nofollow">Findmypast वेबसाइट</a>।

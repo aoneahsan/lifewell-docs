@@ -14,7 +14,7 @@ Cloze reads your email and calendar and fills in the contact history for you, wi
 
 LifeWell works the other way round. You write the record yourself, it is free, and family memories and health records sit on the same people.
 
-Last checked 2026-12-20. Both products, with sources: [LifeWell and Cloze](https://lifewell.aoneahsan.com/compare/cloze).
+Last checked 2026-12-20. Both products, with sources: [LifeWell and Cloze](https://lifewellapp.com/compare/cloze).
 
 ## Writing it yourself, after Cloze
 
@@ -43,6 +43,6 @@ Cloze's pricing page did not mention a family tree, memories, speaking an entry,
 | Business, growing business | $29 a month (per user, billed annually; or $34.99 month-to-month) | <a href="https://www.cloze.com/app/pricing" target="_blank" rel="noopener noreferrer nofollow">their page</a> |
 | Business Platinum | $42 a month (per user, billed annually; or $49.99 month-to-month) | <a href="https://www.cloze.com/app/pricing" target="_blank" rel="noopener noreferrer nofollow">their page</a> |
 
-What LifeWell costs is on the [plans page](https://lifewell.aoneahsan.com/plans).
+What LifeWell costs is on the [plans page](https://lifewellapp.com/plans).
 
 Cloze's pricing at the source: <a href="https://www.cloze.com/" target="_blank" rel="noopener noreferrer nofollow">Cloze website</a>.

@@ -14,7 +14,7 @@ Day One دفتر يومي مشفر من طرف إلى طرف، يوفر أسئل
 
 يربط LifeWell الذكرى بالأشخاص الذين تخصهم، ولا تقف خطته المجانية عند صورة واحدة.
 
-آخر مراجعة في 2026-12-20. [مقارنة LifeWell وDay One](https://lifewell.aoneahsan.com/compare/day-one).
+آخر مراجعة في 2026-12-20. [مقارنة LifeWell وDay One](https://lifewellapp.com/compare/day-one).
 
 ## تحويل اليوميات إلى ذكريات \{#turning-journal-entries-into-memories}
 
@@ -48,6 +48,6 @@ Day One دفتر يومي مشفر من طرف إلى طرف، يوفر أسئل
 | Silver | $49.99 سنوياً | <a href="https://dayoneapp.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
 | Gold | $74.99 سنوياً | <a href="https://dayoneapp.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
 
-تجد خطط LifeWell وحدودها في [صفحة الخطط](https://lifewell.aoneahsan.com/plans).
+تجد خطط LifeWell وحدودها في [صفحة الخطط](https://lifewellapp.com/plans).
 
 مصدر أسعار Day One: <a href="https://dayoneapp.com/" target="_blank" rel="noopener noreferrer nofollow">موقع Day One</a>.

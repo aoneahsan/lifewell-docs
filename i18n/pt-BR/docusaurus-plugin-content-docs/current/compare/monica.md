@@ -14,7 +14,7 @@ O Monica é um gerenciador pessoal de relacionamentos de código aberto. Você p
 
 O LifeWell é hospedado e pode ser usado hoje no Android ou na web. Ele liga memórias, árvore familiar e informações de saúde às mesmas pessoas.
 
-Última conferência: 20/12/2026. Veja os dois com fontes em [LifeWell e Monica](https://lifewell.aoneahsan.com/compare/monica).
+Última conferência: 20/12/2026. Veja os dois com fontes em [LifeWell e Monica](https://lifewellapp.com/compare/monica).
 
 ## Levar suas pessoas do Monica
 
@@ -48,6 +48,6 @@ O LifeWell não tem aplicativo para iPhone.
 | Hospedado | US$ 9 por mês ou US$ 90 por ano, com contatos e lembretes ilimitados | <a href="https://www.monicahq.com/en/pricing/" target="_blank" rel="noopener noreferrer nofollow">página oficial</a> |
 | Vitalício | US$ 250 pagos uma vez pelo acesso hospedado | <a href="https://www.monicahq.com/en/pricing/" target="_blank" rel="noopener noreferrer nofollow">página oficial</a> |
 
-Veja os planos do LifeWell na [página de planos](https://lifewell.aoneahsan.com/plans).
+Veja os planos do LifeWell na [página de planos](https://lifewellapp.com/plans).
 
 Fonte: <a href="https://www.monicahq.com/" target="_blank" rel="noopener noreferrer nofollow">site do Monica</a>.

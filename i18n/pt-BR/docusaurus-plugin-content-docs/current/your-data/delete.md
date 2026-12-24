@@ -17,7 +17,7 @@ Essa opção remove os registros e a conta que os guarda.
 
 O caminho é: **Seus dados** → **Exportar uma cópia** → **Excluir conta** → digitar `DELETE` para confirmar → saída imediata da conta e remoção dos registros ativos.
 
-Não há um arquivo oculto dos dados da conta ativa. Backups manuais criptografados podem manter informações anteriores até sua substituição, conforme explica a página de privacidade. O aplicativo envia o pedido ao serviço de exclusão usando sua sessão autenticada; você não precisa informar um ID de conta. Se não conseguir entrar, a página pública [`/delete-account`](https://lifewell.aoneahsan.com/delete-account) explica como pedir ajuda.
+Não há um arquivo oculto dos dados da conta ativa. Backups manuais criptografados podem manter informações anteriores até sua substituição, conforme explica a página de privacidade. O aplicativo envia o pedido ao serviço de exclusão usando sua sessão autenticada; você não precisa informar um ID de conta. Se não conseguir entrar, a página pública [`/delete-account`](https://lifewellapp.com/delete-account) explica como pedir ajuda.
 
 ## Excluir uma área \{#delete-one-area}
 

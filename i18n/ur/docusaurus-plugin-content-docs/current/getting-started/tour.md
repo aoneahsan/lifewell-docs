@@ -46,9 +46,9 @@ sidebar_label: "مختصر تعارف"
 ## صاف جواب کہاں ہیں؟
 
 چار عوامی صفحات وہ باتیں بتاتے ہیں جو کوئی اپنی زندگی کا ریکارڈ ایپ میں رکھنے سے پہلے پوچھتا ہے:
-[`/privacy`](https://lifewell.aoneahsan.com/privacy) ·
-[`/terms`](https://lifewell.aoneahsan.com/terms) ·
-[`/permissions`](https://lifewell.aoneahsan.com/permissions) ·
-[`/delete-account`](https://lifewell.aoneahsan.com/delete-account)۔
+[`/privacy`](https://lifewellapp.com/privacy) ·
+[`/terms`](https://lifewellapp.com/terms) ·
+[`/permissions`](https://lifewellapp.com/permissions) ·
+[`/delete-account`](https://lifewellapp.com/delete-account)۔
 
 یہ صفحات پڑھنے کے لیے لکھے گئے ہیں، صرف قانونی خانہ پُری کے لیے نہیں: مشکل اصطلاحات یا شقوں کی گنتی نہیں، اور ایسا جملہ نہیں جسے دو بار پڑھنا پڑے۔

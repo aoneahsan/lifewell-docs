@@ -46,9 +46,9 @@ El menú lateral se organiza en las [siete áreas](../domains/overview.md). Solo
 ## Dónde encontrar respuestas claras \{#where-the-honest-answers-are}
 
 Cuatro páginas públicas responden a lo que conviene saber antes de confiarle tus datos a una aplicación:
-[`/privacy`](https://lifewell.aoneahsan.com/privacy) ·
-[`/terms`](https://lifewell.aoneahsan.com/terms) ·
-[`/permissions`](https://lifewell.aoneahsan.com/permissions) ·
-[`/delete-account`](https://lifewell.aoneahsan.com/delete-account).
+[`/privacy`](https://lifewellapp.com/privacy) ·
+[`/terms`](https://lifewellapp.com/terms) ·
+[`/permissions`](https://lifewellapp.com/permissions) ·
+[`/delete-account`](https://lifewellapp.com/delete-account).
 
 Están escritas para que puedas entenderlas: sin términos definidos en mayúsculas, cláusulas numeradas ni frases que tengas que leer dos veces.

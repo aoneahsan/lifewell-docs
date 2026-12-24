@@ -14,7 +14,7 @@ O Elfie é um aplicativo gratuito para acompanhar sinais vitais e medicamentos q
 
 O LifeWell não oferece moedas nem recompensa sequências de ações de saúde. Ele guarda essas informações sem julgamentos, junto das pessoas, memórias e compromissos da sua vida. Os pontos opcionais de indicação são separados do acompanhamento de saúde.
 
-Última conferência: 20/12/2026. Veja [LifeWell e Elfie](https://lifewell.aoneahsan.com/compare/elfie).
+Última conferência: 20/12/2026. Veja [LifeWell e Elfie](https://lifewellapp.com/compare/elfie).
 
 ## Levar suas medições
 
@@ -40,6 +40,6 @@ A página inicial do Elfie não mencionava registro por pessoa, árvore genealó
 |---|---|---|
 | Elfie | Gratuito para todos os usuários e familiares | <a href="https://www.elfie.co/" target="_blank" rel="noopener noreferrer nofollow">página oficial</a> |
 
-Veja os planos do LifeWell na [página de planos](https://lifewell.aoneahsan.com/plans).
+Veja os planos do LifeWell na [página de planos](https://lifewellapp.com/plans).
 
 Fonte: <a href="https://www.elfie.co/" target="_blank" rel="noopener noreferrer nofollow">site do Elfie</a>.

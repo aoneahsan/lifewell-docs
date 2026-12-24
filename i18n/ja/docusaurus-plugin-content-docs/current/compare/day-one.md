@@ -14,7 +14,7 @@ Day Oneは毎日書くための日記アプリです。エンドツーエンド�
 
 LifeWellでは思い出を関係する人物と結び付けます。無料プランでも写真を1枚に制限しません。
 
-最終確認日：2026-12-20。[LifeWellとDay One](https://lifewell.aoneahsan.com/compare/day-one)で両者を並べています。
+最終確認日：2026-12-20。[LifeWellとDay One](https://lifewellapp.com/compare/day-one)で両者を並べています。
 
 ## 日記を思い出として残す
 
@@ -48,6 +48,6 @@ Day Oneの価格ページには、人物ごとの記録、家系図、予定、�
 | Silver | 年額$49.99 | <a href="https://dayoneapp.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">出典</a> |
 | Gold | 年額$74.99 | <a href="https://dayoneapp.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">出典</a> |
 
-LifeWellのプランと上限は[プランページ](https://lifewell.aoneahsan.com/plans)にあります。
+LifeWellのプランと上限は[プランページ](https://lifewellapp.com/plans)にあります。
 
 Day Oneの価格情報：<a href="https://dayoneapp.com/" target="_blank" rel="noopener noreferrer nofollow">Day OneのWebサイト</a>。

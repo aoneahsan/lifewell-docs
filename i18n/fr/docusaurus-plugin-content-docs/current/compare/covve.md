@@ -14,7 +14,7 @@ Covve s’adresse aux personnes qui rentrent d’un événement avec une pile de
 
 LifeWell s’adresse aux personnes qui ne sont pas des prospects : la famille et les amis, avec leurs souvenirs, leur arbre familial et leurs informations de santé dans une fiche gratuite.
 
-Dernière vérification le 20 décembre 2026. La comparaison complète figure sur [LifeWell et Covve](https://lifewell.aoneahsan.com/compare/covve).
+Dernière vérification le 20 décembre 2026. La comparaison complète figure sur [LifeWell et Covve](https://lifewellapp.com/compare/covve).
 
 ## Sortir les contacts personnels de Covve \{#taking-the-personal-contacts-out-of-covve}
 
@@ -43,6 +43,6 @@ La page des tarifs de Covve ne précisait pas s’il existe un arbre familial, d
 | Pro | 16,59 $ par poste et par mois avec facturation annuelle, ou 20 $ par poste et par mois avec facturation mensuelle | <a href="https://www.covve.com/pricing" target="_blank" rel="noopener noreferrer nofollow">leur page</a> |
 | Enterprise | Tarif non indiqué (sur devis) | <a href="https://www.covve.com/pricing" target="_blank" rel="noopener noreferrer nofollow">leur page</a> |
 
-Les tarifs de LifeWell, y compris l’offre gratuite, figurent sur la [page des offres](https://lifewell.aoneahsan.com/plans).
+Les tarifs de LifeWell, y compris l’offre gratuite, figurent sur la [page des offres](https://lifewellapp.com/plans).
 
 Les tarifs de Covve à la source : <a href="https://www.covve.com/" target="_blank" rel="noopener noreferrer nofollow">site de Covve</a>.

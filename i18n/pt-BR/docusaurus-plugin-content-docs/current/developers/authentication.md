@@ -59,7 +59,7 @@ Excluir sua conta LifeWell revoga todos os tokens, aplicativos conectados, webho
 
 ## Como um aplicativo se conecta sem token?
 
-Com OAuth 2.1, o mesmo acesso usado por assistentes de IA. O aplicativo encaminha você para `https://lifewell.aoneahsan.com/oauth/consent`, onde aparecem:
+Com OAuth 2.1, o mesmo acesso usado por assistentes de IA. O aplicativo encaminha você para `https://lifewellapp.com/oauth/consent`, onde aparecem:
 
 - o nome do aplicativo e o endereço para o qual você voltará;
 - a conta LifeWell que será conectada;

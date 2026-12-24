@@ -49,7 +49,7 @@ Une ancienne version de cette documentation prétendait que Firebase Analytics �
 
 ## Autorisations \{#permissions}
 
-[`/permissions`](https://lifewell.aoneahsan.com/permissions) liste toutes les autorisations déclarées et leur raison. La liste est courte et vérifiée dans le manifeste Android fusionné, pas seulement dans les intentions du projet : les extensions ajoutent parfois des autorisations sans qu’une personne les ait choisies.
+[`/permissions`](https://lifewellapp.com/permissions) liste toutes les autorisations déclarées et leur raison. La liste est courte et vérifiée dans le manifeste Android fusionné, pas seulement dans les intentions du projet : les extensions ajoutent parfois des autorisations sans qu’une personne les ait choisies.
 
 Aucune autorisation n’est demandée pour les SMS ou l’historique des appels.
 
@@ -76,4 +76,4 @@ Une place payée par quelqu’un d’autre change votre offre, rien de plus. La 
 
 [Exporter une copie](../your-data/export.md) · [Supprimer votre dossier](../your-data/delete.md) · [Où se trouve votre dossier](../your-data/where-it-lives.md).
 
-Les pages juridiques sont [`/privacy`](https://lifewell.aoneahsan.com/privacy) et [`/terms`](https://lifewell.aoneahsan.com/terms). Elles sont écrites pour être lues, pas pour être endurées.
+Les pages juridiques sont [`/privacy`](https://lifewellapp.com/privacy) et [`/terms`](https://lifewellapp.com/terms). Elles sont écrites pour être lues, pas pour être endurées.

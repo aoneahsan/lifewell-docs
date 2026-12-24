@@ -17,7 +17,7 @@ Cette action concerne tout le dossier et le compte qui le porte.
 
 Le parcours est le suivant : **Vos données** → **Exporter une copie** → **Supprimer le compte** → saisir `DELETE` pour confirmer → déconnexion immédiate et suppression du dossier actif.
 
-Il n’y a pas d’archive récupérable dans le compte actif. Des sauvegardes manuelles chiffrées peuvent conserver des données antérieures jusqu’à leur rotation, comme l’explique la page de confidentialité. L’application transmet la demande au service de suppression avec votre session connectée ; elle ne vous demande pas de saisir un identifiant de compte. Si vous ne pouvez pas vous connecter, la page publique [`/delete-account`](https://lifewell.aoneahsan.com/delete-account) explique comment demander de l’aide.
+Il n’y a pas d’archive récupérable dans le compte actif. Des sauvegardes manuelles chiffrées peuvent conserver des données antérieures jusqu’à leur rotation, comme l’explique la page de confidentialité. L’application transmet la demande au service de suppression avec votre session connectée ; elle ne vous demande pas de saisir un identifiant de compte. Si vous ne pouvez pas vous connecter, la page publique [`/delete-account`](https://lifewellapp.com/delete-account) explique comment demander de l’aide.
 
 ## Supprimer un espace \{#delete-one-area}
 

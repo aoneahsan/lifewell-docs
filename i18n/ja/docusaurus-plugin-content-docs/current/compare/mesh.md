@@ -14,7 +14,7 @@ Meshは大きな仕事上の人脈を保つためのサービスです。メー�
 
 LifeWellは人脈管理ではなく、家族や友人のためのものです。人物ごとに思い出と健康を置け、無料プランにカードは要りません。
 
-最終確認日：2026-12-20。両者を並べた[LifeWellとMesh](https://lifewell.aoneahsan.com/compare/mesh)をご覧ください。
+最終確認日：2026-12-20。両者を並べた[LifeWellとMesh](https://lifewellapp.com/compare/mesh)をご覧ください。
 
 ## Meshから家族と友人を選ぶ
 
@@ -44,6 +44,6 @@ MeshにはiOSアプリがあります。LifeWellにはなく、iPhoneではSafar
 | Team | 1座席あたり月額$40（18%引きと表示） | <a href="https://me.sh/pricing" target="_blank" rel="noopener noreferrer nofollow">出典</a> |
 | Enterprise | 価格の記載なし（見積もりのみ） | <a href="https://me.sh/pricing" target="_blank" rel="noopener noreferrer nofollow">出典</a> |
 
-LifeWellのFreeにはカードは不要です。有料プランは[プランページ](https://lifewell.aoneahsan.com/plans)をご覧ください。
+LifeWellのFreeにはカードは不要です。有料プランは[プランページ](https://lifewellapp.com/plans)をご覧ください。
 
 Meshの価格情報：<a href="https://me.sh/" target="_blank" rel="noopener noreferrer nofollow">MeshのWebサイト</a>。

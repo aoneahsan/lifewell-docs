@@ -14,7 +14,7 @@ Evergreen Life — бесплатное британское приложени�
 
 LifeWell подойдёт тем, кто живёт за пределами Англии, и тем, кто хочет вести собственные записи о каждом близком человеке, сохраняя рядом воспоминания и семейное дерево.
 
-Последняя проверка — 20 декабря 2026 г. Построчное сравнение: [LifeWell и Evergreen Life](https://lifewell.aoneahsan.com/compare/evergreen-life).
+Последняя проверка — 20 декабря 2026 г. Построчное сравнение: [LifeWell и Evergreen Life](https://lifewellapp.com/compare/evergreen-life).
 
 ## Дополнение к медицинской карте у врача
 
@@ -42,6 +42,6 @@ LifeWell подойдёт тем, кто живёт за пределами Ан
 |---|---|---|
 | Приложение Evergreen Life | Бесплатно (на сайте названо бесплатным) | <a href="https://www.evergreen-life.co.uk/" target="_blank" rel="noopener noreferrer nofollow">страница сервиса</a> |
 
-Начать пользоваться LifeWell можно бесплатно. Планы Pro и Family описаны на [странице планов](https://lifewell.aoneahsan.com/plans).
+Начать пользоваться LifeWell можно бесплатно. Планы Pro и Family описаны на [странице планов](https://lifewellapp.com/plans).
 
 Сайт Evergreen Life: <a href="https://www.evergreen-life.co.uk/" target="_blank" rel="noopener noreferrer nofollow">Evergreen Life</a>.

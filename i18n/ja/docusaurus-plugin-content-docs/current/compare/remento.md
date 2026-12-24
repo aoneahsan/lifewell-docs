@@ -14,7 +14,7 @@ Rementoが残すのは親の声です。アプリもログインも必要ない�
 
 LifeWellは本を作るサービスではありません。人、思い出、家系図、予定を一か所に無料で保管します。
 
-最終確認日：2026-12-20。ここにある事実は[LifeWellとRemento](https://lifewell.aoneahsan.com/compare/remento)でも確認できます。
+最終確認日：2026-12-20。ここにある事実は[LifeWellとRemento](https://lifewellapp.com/compare/remento)でも確認できます。
 
 ## 章を書き終えたら
 
@@ -44,6 +44,6 @@ LifeWellは本も家系図も印刷しません。
 |---|---|---|
 | Life Story Book | 年額$84（現在のホリデーセール価格、通常$99。初年度はハードカバー本1冊付き。更新は年額$99または月額$12。追加の本は$69） | <a href="https://www.remento.co/" target="_blank" rel="noopener noreferrer nofollow">出典</a> |
 
-LifeWellには無料プランがあります。有料プランは[プランページ](https://lifewell.aoneahsan.com/plans)をご覧ください。
+LifeWellには無料プランがあります。有料プランは[プランページ](https://lifewellapp.com/plans)をご覧ください。
 
 Rementoのページ：<a href="https://www.remento.co/" target="_blank" rel="noopener noreferrer nofollow">RementoのWebサイト</a>。

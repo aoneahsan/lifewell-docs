@@ -9,7 +9,7 @@ sidebar_label: "वेब"
 
 # वेब
 
-[lifewell.aoneahsan.com](https://lifewell.aoneahsan.com) ब्राउज़र में LifeWell खोलता है। Android ऐप वही खाता और रिकॉर्ड साझा करता है; डिवाइस की सूचनाएँ और साझा करने का तरीका प्लेटफ़ॉर्म पर निर्भर हैं।
+[lifewellapp.com](https://lifewellapp.com) ब्राउज़र में LifeWell खोलता है। Android ऐप वही खाता और रिकॉर्ड साझा करता है; डिवाइस की सूचनाएँ और साझा करने का तरीका प्लेटफ़ॉर्म पर निर्भर हैं।
 
 ## ब्राउज़र
 

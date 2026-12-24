@@ -34,4 +34,4 @@ La licencia cubre las plataformas que pagas. LifeWell publica dos hoy y solo esa
   [comprobarla](./verify-a-licence.md).
 - Seis meses de actualizaciones desde el día de la compra ([actualizaciones y renovaciones](./updates-and-renewals.md)).
 
-Precios por plataforma: [página de precios](https://lifewell.aoneahsan.com/white-label/pricing).
+Precios por plataforma: [página de precios](https://lifewellapp.com/white-label/pricing).

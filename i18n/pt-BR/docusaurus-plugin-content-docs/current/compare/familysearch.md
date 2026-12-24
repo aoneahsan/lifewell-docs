@@ -14,7 +14,7 @@ O FamilySearch é um site gratuito de história da família, administrado por um
 
 O LifeWell serve para a família com quem você ainda pode conversar. A árvore fica privada, e as mesmas pessoas têm memórias, compromissos e informações de saúde ligados a elas.
 
-Última conferência: 20/12/2026. Veja os dois, com as fontes, em [LifeWell e FamilySearch](https://lifewell.aoneahsan.com/compare/familysearch).
+Última conferência: 20/12/2026. Veja os dois, com as fontes, em [LifeWell e FamilySearch](https://lifewellapp.com/compare/familysearch).
 
 ## Trazer seu ramo da árvore
 
@@ -43,6 +43,6 @@ O LifeWell desenha a árvore na tela, mas não a imprime para pendurar na parede
 |---|---|---|
 | FamilySearch | Gratuito para todos, financiado por uma igreja | <a href="https://www.familysearch.org/en/home/about" target="_blank" rel="noopener noreferrer nofollow">página oficial</a> |
 
-O FamilySearch não cobra, e o LifeWell também tem um plano gratuito. Pro e Família aparecem na [página de planos](https://lifewell.aoneahsan.com/plans).
+O FamilySearch não cobra, e o LifeWell também tem um plano gratuito. Pro e Família aparecem na [página de planos](https://lifewellapp.com/plans).
 
 Fonte: <a href="https://www.familysearch.org/" target="_blank" rel="noopener noreferrer nofollow">site do FamilySearch</a>.

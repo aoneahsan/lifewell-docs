@@ -14,7 +14,7 @@ Storyworth раз в неделю задаёт родителю или стар�
 
 LifeWell бесплатно хранит истории, когда вы их слышите, рядом с человеком, который их рассказал, столько, сколько вы ведёте журнал.
 
-Последняя проверка: 20 декабря 2026 г. Сравнение: [LifeWell и Storyworth](https://lifewell.aoneahsan.com/compare/storyworth).
+Последняя проверка: 20 декабря 2026 г. Сравнение: [LifeWell и Storyworth](https://lifewellapp.com/compare/storyworth).
 
 ## Как сохранить истории после книги
 
@@ -46,6 +46,6 @@ LifeWell хранит каждую запись Speak it закрытой для
 | Unlimited | Текущее праздничное предложение $179, обычная цена $199; две цветные книги для двух или более рассказчиков | <a href="https://welcome.storyworth.com/" target="_blank" rel="noopener noreferrer nofollow">страница сервиса</a> |
 | Дополнительная цветная книга до 300 страниц | Разовый платёж $79 | <a href="https://welcome.storyworth.com/faq" target="_blank" rel="noopener noreferrer nofollow">вопросы сервиса</a> |
 
-Цены LifeWell — на [странице планов](https://lifewell.aoneahsan.com/plans).
+Цены LifeWell — на [странице планов](https://lifewellapp.com/plans).
 
 Планы Storyworth: <a href="https://welcome.storyworth.com/" target="_blank" rel="noopener noreferrer nofollow">welcome.storyworth.com</a>.

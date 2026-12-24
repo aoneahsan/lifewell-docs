@@ -49,7 +49,7 @@ sidebar_position: 3
 
 ## 权限 \{#permissions}
 
-[`/permissions`](https://lifewell.aoneahsan.com/permissions) 列出应用声明的每项权限和用途。清单不长，而且会对照最终合并后的 Android 清单核查，而不是只看原本意图。插件可能注入权限；若不审查最终清单，应用就可能请求无人主动选择的权限。
+[`/permissions`](https://lifewellapp.com/permissions) 列出应用声明的每项权限和用途。清单不长，而且会对照最终合并后的 Android 清单核查，而不是只看原本意图。插件可能注入权限；若不审查最终清单，应用就可能请求无人主动选择的权限。
 
 应用不会请求短信或通话记录权限。
 
@@ -76,4 +76,4 @@ sidebar_position: 3
 
 [导出副本](../your-data/export.md) · [删除您的记录](../your-data/delete.md) · [记录保存在哪里](../your-data/where-it-lives.md)。
 
-法律页面位于 [`/privacy`](https://lifewell.aoneahsan.com/privacy) 和 [`/terms`](https://lifewell.aoneahsan.com/terms)。这些页面是写给人读的，不是写给人硬着头皮读完的。
+法律页面位于 [`/privacy`](https://lifewellapp.com/privacy) 和 [`/terms`](https://lifewellapp.com/terms)。这些页面是写给人读的，不是写给人硬着头皮读完的。

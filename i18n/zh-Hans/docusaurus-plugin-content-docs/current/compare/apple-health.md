@@ -14,11 +14,11 @@ Apple Health 在 iPhone 和 iPad 上运行。配合 Apple Watch，它能自动�
 
 LifeWell 适合使用 Android 或网页版，希望把健康记录与生活中的人、回忆和预约放在一起的人。
 
-最后核查：2026-12-20。附来源的对比见 [LifeWell 与 Apple Health](https://lifewell.aoneahsan.com/compare/apple-health)。
+最后核查：2026-12-20。附来源的对比见 [LifeWell 与 Apple Health](https://lifewellapp.com/compare/apple-health)。
 
 ## 从 iPhone 记录转到 LifeWell
 
-1. 安装 [Android 应用](/getting-started/install-android)，或在 iPhone 上用 Safari 打开 [lifewell.aoneahsan.com](https://lifewell.aoneahsan.com)。LifeWell 没有 iPhone 应用。
+1. 安装 [Android 应用](/getting-started/install-android)，或在 iPhone 上用 Safari 打开 [lifewellapp.com](https://lifewellapp.com)。LifeWell 没有 iPhone 应用。
 2. [登录](/getting-started/first-run)。
 3. 把 Apple Health 中的用药信息复制到[健康](/domains/health)，包括剂量和用药时间。
 4. 想保留的体重、血压和心率数据，需要手动输入对应的记录工具。LifeWell 不会从 Apple Health 或手表读取内容。

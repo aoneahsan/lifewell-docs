@@ -14,7 +14,7 @@ Cloze lee tu correo y calendario para completar automáticamente el historial de
 
 LifeWell funciona de otra forma. Escribes los datos tú mismo, dispone de un plan gratuito y reúne recuerdos familiares y datos de salud junto a las personas.
 
-Comprobado el 20 de diciembre de 2026. Comparación con fuentes: [LifeWell y Cloze](https://lifewell.aoneahsan.com/compare/cloze).
+Comprobado el 20 de diciembre de 2026. Comparación con fuentes: [LifeWell y Cloze](https://lifewellapp.com/compare/cloze).
 
 ## Registrar los datos por tu cuenta \{#writing-it-yourself-after-cloze}
 
@@ -43,6 +43,6 @@ La página de precios de Cloze no mencionaba árbol familiar, recuerdos, dictado
 | Business, empresas en crecimiento | $29 al mes por usuario, facturado anualmente; o $34.99 mes a mes | <a href="https://www.cloze.com/app/pricing" target="_blank" rel="noopener noreferrer nofollow">su página</a> |
 | Business Platinum | $42 al mes por usuario, facturado anualmente; o $49.99 mes a mes | <a href="https://www.cloze.com/app/pricing" target="_blank" rel="noopener noreferrer nofollow">su página</a> |
 
-Precios de LifeWell: [página de planes](https://lifewell.aoneahsan.com/plans).
+Precios de LifeWell: [página de planes](https://lifewellapp.com/plans).
 
 Precios originales de Cloze: <a href="https://www.cloze.com/" target="_blank" rel="noopener noreferrer nofollow">sitio de Cloze</a>.

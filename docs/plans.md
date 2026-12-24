@@ -9,7 +9,7 @@ sidebar_label: "Plans"
 
 # Plans
 
-Three tiers. [`/plans`](https://lifewell.aoneahsan.com/plans) in the app is the live version of this page, and
+Three tiers. [`/plans`](https://lifewellapp.com/plans) in the app is the live version of this page, and
 it renders from the same table the server gates on.
 
 Prices are in US dollars.

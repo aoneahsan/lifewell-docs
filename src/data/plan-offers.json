@@ -13,7 +13,7 @@
       {
         "@type": "Offer",
         "name": "Free",
-        "url": "https://lifewell.aoneahsan.com/plans",
+        "url": "https://lifewellapp.com/plans",
         "priceCurrency": "USD",
         "price": "0.00",
         "availability": "https://schema.org/InStock",
@@ -29,7 +29,7 @@
       {
         "@type": "Offer",
         "name": "Pro",
-        "url": "https://lifewell.aoneahsan.com/plans",
+        "url": "https://lifewellapp.com/plans",
         "priceCurrency": "USD",
         "price": "9.99",
         "availability": "https://schema.org/InStock",
@@ -45,7 +45,7 @@
       {
         "@type": "Offer",
         "name": "Family",
-        "url": "https://lifewell.aoneahsan.com/plans",
+        "url": "https://lifewellapp.com/plans",
         "priceCurrency": "USD",
         "price": "8.99",
         "availability": "https://schema.org/InStock",

@@ -29,7 +29,7 @@ LifeWell सीखने के दो तरीके हैं। पेज �
 5. वे चीज़ें जो आपकी ज़िंदगी को सँभालती हैं
 6. अपना रिकॉर्ड रखें या मिटाएँ
 
-इसे मेन्यू के नीचे से खोलें—कंप्यूटर पर साइडबार और फ़ोन पर **और** मेन्यू में। सीधे [lifewell.aoneahsan.com/how-lifewell-works](https://lifewell.aoneahsan.com/how-lifewell-works) पर भी जा सकते हैं।
+इसे मेन्यू के नीचे से खोलें—कंप्यूटर पर साइडबार और फ़ोन पर **और** मेन्यू में। सीधे [lifewellapp.com/how-lifewell-works](https://lifewellapp.com/how-lifewell-works) पर भी जा सकते हैं।
 
 ## कार्य
 

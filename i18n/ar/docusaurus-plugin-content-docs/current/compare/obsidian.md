@@ -14,7 +14,7 @@ last_update:
 
 يعطيك LifeWell بنية جاهزة: أشخاص وشجرة وذكريات وصحة ومواعيد مترابطة دون أن تصممها.
 
-آخر مراجعة في 2026-12-20. [مقارنة LifeWell وObsidian](https://lifewell.aoneahsan.com/compare/obsidian).
+آخر مراجعة في 2026-12-20. [مقارنة LifeWell وObsidian](https://lifewellapp.com/compare/obsidian).
 
 ## من خزنة ملفات إلى سجل \{#from-a-vault-to-a-record}
 
@@ -47,6 +47,6 @@ last_update:
 | Catalyst | $25 مرة واحدة | <a href="https://obsidian.md/pricing" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
 | Commercial | $50 سنوياً للمستخدم | <a href="https://obsidian.md/pricing" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
 
-خطط LifeWell المجانية وPro وFamily في [صفحة الخطط](https://lifewell.aoneahsan.com/plans).
+خطط LifeWell المجانية وPro وFamily في [صفحة الخطط](https://lifewellapp.com/plans).
 
 مصدر أسعار Obsidian: <a href="https://obsidian.md/" target="_blank" rel="noopener noreferrer nofollow">موقع Obsidian</a>.

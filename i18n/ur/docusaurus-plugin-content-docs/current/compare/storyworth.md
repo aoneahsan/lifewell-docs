@@ -14,7 +14,7 @@ Storyworth والدین یا دادا دادی اور نانا نانی کو ہ�
 
 LifeWell کہانیاں سنتے وقت ہی مفت محفوظ کرتا ہے، انہیں سنانے والے شخص کے تحت رکھتا ہے، اور ریکارڈ رکھنے تک انہیں آپ کے پاس رہنے دیتا ہے۔
 
-آخری جانچ 2026-12-20 کو ہوئی۔ دونوں کا موازنہ: [LifeWell اور Storyworth](https://lifewell.aoneahsan.com/compare/storyworth)۔
+آخری جانچ 2026-12-20 کو ہوئی۔ دونوں کا موازنہ: [LifeWell اور Storyworth](https://lifewellapp.com/compare/storyworth)۔
 
 ## کتاب کے بعد کہانیاں محفوظ رکھنا {/* #keeping-the-stories-after-the-book */}
 
@@ -46,6 +46,6 @@ LifeWell ہر Speak it ریکارڈنگ آپ کے لیے نجی رکھتا ہے�
 | Unlimited | موجودہ تہوار کی پیشکش $179 (عام قیمت $199)، دو یا زیادہ کہانی سنانے والوں کے لیے دو رنگین کتابوں کے ساتھ | <a href="https://welcome.storyworth.com/" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
 | اضافی رنگین کتاب، 300 صفحات تک | ایک بار $79 | <a href="https://welcome.storyworth.com/faq" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
 
-LifeWell کی قیمتیں [پلانز کے صفحے](https://lifewell.aoneahsan.com/plans) پر ہیں۔
+LifeWell کی قیمتیں [پلانز کے صفحے](https://lifewellapp.com/plans) پر ہیں۔
 
 Storyworth کے پلان ان کے اپنے الفاظ میں: <a href="https://welcome.storyworth.com/" target="_blank" rel="noopener noreferrer nofollow">Storyworth</a>۔

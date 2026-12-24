@@ -51,7 +51,7 @@ sidebar_position: 3
 
 ## अनुमतियाँ
 
-[`/permissions`](https://lifewell.aoneahsan.com/permissions) ऐप की हर घोषित अनुमति और उसका कारण बताता है। सूची छोटी है और जो इरादा था उससे नहीं, अंतिम जुड़े हुए Android manifest से मिलाकर जाँची जाती है। प्लगइन अनुमतियाँ जोड़ सकते हैं; बिना जाँच के ऐप अनचाही अनुमति माँगने लग सकता है।
+[`/permissions`](https://lifewellapp.com/permissions) ऐप की हर घोषित अनुमति और उसका कारण बताता है। सूची छोटी है और जो इरादा था उससे नहीं, अंतिम जुड़े हुए Android manifest से मिलाकर जाँची जाती है। प्लगइन अनुमतियाँ जोड़ सकते हैं; बिना जाँच के ऐप अनचाही अनुमति माँगने लग सकता है।
 
 SMS या कॉल रिकॉर्ड की अनुमति नहीं माँगी जाती।
 
@@ -78,4 +78,4 @@ SMS या कॉल रिकॉर्ड की अनुमति नही�
 
 [पूरा एक्सपोर्ट](../your-data/export.md) · [रिकॉर्ड मिटाएँ](../your-data/delete.md) · [रिकॉर्ड कहाँ रहता है](../your-data/where-it-lives.md)।
 
-कानूनी पेज [`/privacy`](https://lifewell.aoneahsan.com/privacy) और [`/terms`](https://lifewell.aoneahsan.com/terms) हैं। वे पढ़ने के लिए लिखे गए हैं, केवल किसी तरह पार करने के लिए नहीं।
+कानूनी पेज [`/privacy`](https://lifewellapp.com/privacy) और [`/terms`](https://lifewellapp.com/terms) हैं। वे पढ़ने के लिए लिखे गए हैं, केवल किसी तरह पार करने के लिए नहीं।

@@ -14,7 +14,7 @@ Ancestry — платный сервис для исследований. Его
 
 LifeWell совсем не проводит исторических исследований. Он бесплатно хранит сведения о знакомых вам людях вместе с их воспоминаниями и встречами.
 
-Последняя проверка: 20 декабря 2026 г. Каждая строка ниже ссылается на свой источник; полное сравнение — на странице [LifeWell и Ancestry](https://lifewell.aoneahsan.com/compare/ancestry).
+Последняя проверка: 20 декабря 2026 г. Каждая строка ниже ссылается на свой источник; полное сравнение — на странице [LifeWell и Ancestry](https://lifewellapp.com/compare/ancestry).
 
 ## От дерева Ancestry к журналу LifeWell
 
@@ -48,6 +48,6 @@ LifeWell совсем не проводит исторических иссле�
 | World Explorer | $39.99 в месяц; шестимесячное предложение — $24.83 в месяц с помесячной оплатой и обязательством на шесть месяцев, обычная цена $32.99 | <a href="https://www.ancestry.com/offers/subscribe" target="_blank" rel="noopener noreferrer nofollow">страница подписки</a> |
 | All Access | Текущее предложение $54.99 в месяц, обычная цена $59.99; на шесть месяцев — $39.83 в месяц, обычно $49.99, с помесячной оплатой и обязательством на шесть месяцев | <a href="https://www.ancestry.com/offers/subscribe" target="_blank" rel="noopener noreferrer nofollow">страница подписки</a> |
 
-Цены LifeWell, включая бесплатный план, — на [странице планов](https://lifewell.aoneahsan.com/plans).
+Цены LifeWell, включая бесплатный план, — на [странице планов](https://lifewellapp.com/plans).
 
 Предложения Ancestry часто меняются. Сверяйте их с источником: <a href="https://www.ancestry.com/" target="_blank" rel="noopener noreferrer nofollow">ancestry.com</a>.

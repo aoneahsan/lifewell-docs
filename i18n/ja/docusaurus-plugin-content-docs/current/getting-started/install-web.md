@@ -8,13 +8,13 @@ sidebar_position: 1
 
 # ウェブでLifeWellを使う
 
-インストールは不要です。[lifewell.aoneahsan.com](https://lifewell.aoneahsan.com)を開き、ログインしてください。
+インストールは不要です。[lifewellapp.com](https://lifewellapp.com)を開き、ログインしてください。
 
 ## ログイン
 
 **ログイン方法はGoogleのみです。** メールアドレスとパスワードのフォームがないのは未完成だからではありません。保存するパスワード自体がないため、私たちがパスワードを見たり保存したりすることもありません。
 
-1. [lifewell.aoneahsan.com](https://lifewell.aoneahsan.com)を開きます。
+1. [lifewellapp.com](https://lifewellapp.com)を開きます。
 2. **Googleで続ける**を選びます。
 3. 記録を保存するGoogleアカウントを選びます。
 

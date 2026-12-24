@@ -24,7 +24,7 @@ sidebar_label: "Android"
 
 ## अनुमतियाँ
 
-ऐप अपनी घोषित अनुमतियाँ [`/permissions`](https://lifewell.aoneahsan.com/permissions) पर समझाता है।
+ऐप अपनी घोषित अनुमतियाँ [`/permissions`](https://lifewellapp.com/permissions) पर समझाता है।
 
 | अनुमति | क्यों |
 |---|---|

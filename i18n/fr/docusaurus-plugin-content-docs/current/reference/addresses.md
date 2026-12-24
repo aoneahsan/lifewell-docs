@@ -8,7 +8,7 @@ sidebar_position: 2
 
 # Adresses qui ne changent pas
 
-Quatre-vingt-seize adresses publiques de [lifewell.aoneahsan.com](https://lifewell.aoneahsan.com) ont été fixées lors de la reconstruction. Elles fonctionnent toutes avec la version 3.0.0, sans changement. Trois autres se sont ajoutées depuis : `/features/professionals`, `/changelog` et `/how-lifewell-works`. Elles sont fixes elles aussi, soit quatre-vingt-dix-neuf adresses au total.
+Quatre-vingt-seize adresses publiques de [lifewellapp.com](https://lifewellapp.com) ont été fixées lors de la reconstruction. Elles fonctionnent toutes avec la version 3.0.0, sans changement. Trois autres se sont ajoutées depuis : `/features/professionals`, `/changelog` et `/how-lifewell-works`. Elles sont fixes elles aussi, soit quatre-vingt-dix-neuf adresses au total.
 
 Elles étaient déjà publiques : indexées par les moteurs de recherche, intégrées à des applications installées ou reprises dans des liens que nous ne contrôlons pas. **La reconstruction change le code, pas ces engagements.**
 

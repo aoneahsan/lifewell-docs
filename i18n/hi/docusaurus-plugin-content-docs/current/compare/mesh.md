@@ -14,7 +14,7 @@ Mesh बड़े पेशेवर संपर्क समूह से ज�
 
 LifeWell पेशेवर नेटवर्क की जगह परिवार और दोस्तों के लिए है। हर व्यक्ति के साथ यादें और स्वास्थ्य जानकारी रहती हैं। मुफ़्त प्लान के लिए कार्ड की ज़रूरत नहीं है।
 
-पिछली जाँच 2026-12-20 को हुई थी। दोनों की तुलना [LifeWell और Mesh](https://lifewell.aoneahsan.com/compare/mesh) पर देखें।
+पिछली जाँच 2026-12-20 को हुई थी। दोनों की तुलना [LifeWell और Mesh](https://lifewellapp.com/compare/mesh) पर देखें।
 
 ## Mesh से परिवार और दोस्त चुनना
 
@@ -44,6 +44,6 @@ Mesh का iOS ऐप है। LifeWell का नहीं; iPhone पर य
 | Team | प्रति उपयोगकर्ता $40 प्रति माह; 18% छूट के साथ दिखाया गया था | <a href="https://me.sh/pricing" target="_blank" rel="noopener noreferrer nofollow">उनका पृष्ठ</a> |
 | Enterprise | दाम नहीं बताया गया; कोटेशन लेना पड़ता है | <a href="https://me.sh/pricing" target="_blank" rel="noopener noreferrer nofollow">उनका पृष्ठ</a> |
 
-LifeWell के मुफ़्त प्लान के लिए कार्ड नहीं चाहिए। सशुल्क प्लान [प्लान पृष्ठ](https://lifewell.aoneahsan.com/plans) पर हैं।
+LifeWell के मुफ़्त प्लान के लिए कार्ड नहीं चाहिए। सशुल्क प्लान [प्लान पृष्ठ](https://lifewellapp.com/plans) पर हैं।
 
 Mesh की कीमतों का स्रोत: <a href="https://me.sh/" target="_blank" rel="noopener noreferrer nofollow">Mesh वेबसाइट</a>।

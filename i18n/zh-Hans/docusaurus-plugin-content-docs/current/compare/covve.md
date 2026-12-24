@@ -14,7 +14,7 @@ Covve 适合参加活动后带回一叠名片的人。它可以扫描名片、�
 
 LifeWell 保存的则是那些不属于销售线索的人：家人与朋友，连同他们的回忆、关系树和健康内容，放在一份免费记录里。
 
-最后核查：2026-12-20。完整对比见 [LifeWell 与 Covve](https://lifewell.aoneahsan.com/compare/covve)。
+最后核查：2026-12-20。完整对比见 [LifeWell 与 Covve](https://lifewellapp.com/compare/covve)。
 
 ## 从 Covve 移出私人联系人
 
@@ -43,6 +43,6 @@ Covve 定价页没有说明是否支持家族树、回忆、语音写入、分�
 | Pro | 按年付费时每席每月 $16.59；按月付费时每席每月 $20 | <a href="https://www.covve.com/pricing" target="_blank" rel="noopener noreferrer nofollow">来源</a> |
 | Enterprise | 未标价（需询价） | <a href="https://www.covve.com/pricing" target="_blank" rel="noopener noreferrer nofollow">来源</a> |
 
-LifeWell 包括免费方案在内的价格见[方案页面](https://lifewell.aoneahsan.com/plans)。
+LifeWell 包括免费方案在内的价格见[方案页面](https://lifewellapp.com/plans)。
 
 Covve 定价来源：<a href="https://www.covve.com/" target="_blank" rel="noopener noreferrer nofollow">Covve 网站</a>。

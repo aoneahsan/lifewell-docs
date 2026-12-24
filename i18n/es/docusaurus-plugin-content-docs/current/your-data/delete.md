@@ -17,7 +17,7 @@ Esto elimina todos tus registros y la cuenta a la que pertenecen.
 
 El proceso es: **Tus datos** → **Exportar una copia** → **Eliminar cuenta** → escribir `DELETE` para confirmar → cierre de sesión inmediato y eliminación de los registros activos.
 
-No queda un archivo recuperable en la cuenta activa. Las copias de seguridad manuales cifradas pueden conservar datos anteriores hasta su rotación, como explica la página de privacidad. La aplicación envía la solicitud al servicio de eliminación con tu sesión iniciada; no te pide introducir un ID de cuenta. Si no puedes iniciar sesión, la página pública [`/delete-account`](https://lifewell.aoneahsan.com/delete-account) explica cómo pedir ayuda.
+No queda un archivo recuperable en la cuenta activa. Las copias de seguridad manuales cifradas pueden conservar datos anteriores hasta su rotación, como explica la página de privacidad. La aplicación envía la solicitud al servicio de eliminación con tu sesión iniciada; no te pide introducir un ID de cuenta. Si no puedes iniciar sesión, la página pública [`/delete-account`](https://lifewellapp.com/delete-account) explica cómo pedir ayuda.
 
 ## Eliminar un área \{#delete-one-area}
 

@@ -33,4 +33,4 @@ last_update:
 - ライセンスキーと`/.well-known/lifewell-white-label-license.json`のライセンスファイル。誰でも[確認](./verify-a-licence.md)できます。
 - 購入日から6か月間の更新（[更新と期間延長](./updates-and-renewals.md)）。
 
-プラットフォームごとの料金は[料金ページ](https://lifewell.aoneahsan.com/white-label/pricing)をご覧ください。
+プラットフォームごとの料金は[料金ページ](https://lifewellapp.com/white-label/pricing)をご覧ください。

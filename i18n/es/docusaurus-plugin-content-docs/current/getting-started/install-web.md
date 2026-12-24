@@ -8,14 +8,14 @@ sidebar_position: 1
 
 # Usar LifeWell en la web \{#use-lifewell-on-the-web}
 
-No tienes que instalar nada. Abre [lifewell.aoneahsan.com](https://lifewell.aoneahsan.com) e inicia sesión.
+No tienes que instalar nada. Abre [lifewellapp.com](https://lifewellapp.com) e inicia sesión.
 
 ## Iniciar sesión \{#signing-in}
 
 **Google es la única forma de entrar.** No hay formulario de correo y contraseña. Es una decisión deliberada:
 no vemos ni guardamos una contraseña porque no existe una contraseña de LifeWell que guardar.
 
-1. Abre [lifewell.aoneahsan.com](https://lifewell.aoneahsan.com).
+1. Abre [lifewellapp.com](https://lifewellapp.com).
 2. Elige **Continuar con Google**.
 3. Elige la cuenta de Google bajo la que quieres guardar tu registro.
 

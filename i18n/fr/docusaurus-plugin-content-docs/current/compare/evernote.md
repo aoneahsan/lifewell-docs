@@ -14,7 +14,7 @@ Evernote est conçu pour celles et ceux qui vivent dans leurs notes : carnets,
 
 Dans LifeWell, les notes font partie d’une fiche sur une personne. Ses souvenirs, ses informations de santé et ses rendez-vous restent à côté.
 
-Dernière vérification le 20 décembre 2026. Les deux produits côte à côte : [LifeWell et Evernote](https://lifewell.aoneahsan.com/compare/evernote).
+Dernière vérification le 20 décembre 2026. Les deux produits côte à côte : [LifeWell et Evernote](https://lifewellapp.com/compare/evernote).
 
 ## Des carnets aux personnes \{#from-notebooks-to-people}
 
@@ -46,6 +46,6 @@ La page des offres d’Evernote ne mentionnait pas de fiche par personne, d’ar
 
 La page des offres consultée ne donne pas le prix de Teams ; cette comparaison ne lui en attribue donc pas.
 
-Les tarifs de LifeWell : la [page des offres](https://lifewell.aoneahsan.com/plans).
+Les tarifs de LifeWell : la [page des offres](https://lifewellapp.com/plans).
 
 Les offres d’Evernote à la source : <a href="https://evernote.com/" target="_blank" rel="noopener noreferrer nofollow">site d’Evernote</a>.

@@ -14,7 +14,7 @@ Obsidianはメモを自分の端末に通常のファイルとして保存しま
 
 LifeWellでは自分で設計しなくても、人、家系図、思い出、健康、予定が結び付いた構成を使えます。
 
-最終確認日：2026-12-20。[LifeWellとObsidian](https://lifewell.aoneahsan.com/compare/obsidian)で比較できます。
+最終確認日：2026-12-20。[LifeWellとObsidian](https://lifewellapp.com/compare/obsidian)で比較できます。
 
 ## ファイルの保管庫から人物の記録へ
 
@@ -47,6 +47,6 @@ LifeWellの記録は端末上のファイルではなくデータベースにあ
 | Catalyst | 一括$25 | <a href="https://obsidian.md/pricing" target="_blank" rel="noopener noreferrer nofollow">出典</a> |
 | Commercial | 1人あたり年額$50 | <a href="https://obsidian.md/pricing" target="_blank" rel="noopener noreferrer nofollow">出典</a> |
 
-LifeWellのFree、Pro、Familyは[プランページ](https://lifewell.aoneahsan.com/plans)をご覧ください。
+LifeWellのFree、Pro、Familyは[プランページ](https://lifewellapp.com/plans)をご覧ください。
 
 Obsidianの価格ページ：<a href="https://obsidian.md/" target="_blank" rel="noopener noreferrer nofollow">ObsidianのWebサイト</a>。

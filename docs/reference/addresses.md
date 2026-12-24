@@ -8,7 +8,7 @@ sidebar_position: 2
 
 # Addresses that do not move
 
-Ninety-six public addresses on [lifewell.aoneahsan.com](https://lifewell.aoneahsan.com) were frozen at the
+Ninety-six public addresses on [lifewellapp.com](https://lifewellapp.com) were frozen at the
 rebuild. Every one of them resolves in 3.0.0, and none of them changed. Three have been added since and are frozen
 the same way: `/features/professionals`, `/changelog` and `/how-lifewell-works` — ninety-nine in all.
 

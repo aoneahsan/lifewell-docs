@@ -14,7 +14,7 @@ Bearable помогает людям с длительными состояни�
 
 LifeWell хранит сведения о здоровье рядом с остальной жизнью: людьми, воспоминаниями и встречами.
 
-Последняя проверка: 20 декабря 2026 г. Оба продукта на одной странице: [LifeWell и Bearable](https://lifewell.aoneahsan.com/compare/bearable).
+Последняя проверка: 20 декабря 2026 г. Оба продукта на одной странице: [LifeWell и Bearable](https://lifewellapp.com/compare/bearable).
 
 ## Как уйти из Bearable со своей историей
 
@@ -42,6 +42,6 @@ LifeWell хранит сведения о здоровье рядом с ост�
 | Бесплатный | Бесплатно, большинство возможностей | <a href="https://bearable.app/pricing" target="_blank" rel="noopener noreferrer nofollow">страница цен</a> |
 | Подписка | $34.99 в год или $6.99 в месяц; годовая цена часто снижена до $18.99 | <a href="https://bearable.app/pricing" target="_blank" rel="noopener noreferrer nofollow">страница цен</a> |
 
-Цены LifeWell — на [странице планов](https://lifewell.aoneahsan.com/plans).
+Цены LifeWell — на [странице планов](https://lifewellapp.com/plans).
 
 Сайт Bearable: <a href="https://bearable.app/" target="_blank" rel="noopener noreferrer nofollow">bearable.app</a>.

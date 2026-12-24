@@ -63,7 +63,7 @@ claude mcp add --transport http lifewell https://mednqghfhaazsikbmtiz.supabase.c
 
 ## اجازت کا صفحہ کیا پوچھتا ہے؟ {/* #what-does-the-consent-page-ask */}
 
-کوئی معاون آپ کے ریکارڈ تک پہنچنے سے پہلے LifeWell، `https://lifewell.aoneahsan.com/oauth/consent` پر دکھاتا ہے:
+کوئی معاون آپ کے ریکارڈ تک پہنچنے سے پہلے LifeWell، `https://lifewellapp.com/oauth/consent` پر دکھاتا ہے:
 
 - **کون سی ایپ درخواست کر رہی ہے،** اور کس پتے پر آپ کو واپس لے جائے گی؛
 - **کون سا LifeWell اکاؤنٹ** جڑنے والا ہے؛ ایک سے زیادہ ہوں تو دیکھ لیں؛

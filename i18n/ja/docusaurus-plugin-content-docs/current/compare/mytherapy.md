@@ -14,7 +14,7 @@ MyTherapyは無料の服薬リマインダーと服薬日記です。製薬会�
 
 LifeWellでは薬の記録をその人に結び付け、思い出、家系図、生活のほかの情報と一緒に保管します。
 
-最終確認日：2026-12-20。出典付きの比較は[LifeWellとMyTherapy](https://lifewell.aoneahsan.com/compare/mytherapy)をご覧ください。
+最終確認日：2026-12-20。出典付きの比較は[LifeWellとMyTherapy](https://lifewellapp.com/compare/mytherapy)をご覧ください。
 
 ## MyTherapyの計画からLifeWellへ
 
@@ -42,6 +42,6 @@ MyTherapyのホームページには、人物ごとの記録、家系図、思�
 |---|---|---|
 | MyTherapy | 無料（常に無料。製薬会社などの提携先による資金提供） | <a href="https://www.mytherapyapp.com/" target="_blank" rel="noopener noreferrer nofollow">出典</a> |
 
-LifeWellにも無料プランがあります。ほかのプランは[プランページ](https://lifewell.aoneahsan.com/plans)をご覧ください。
+LifeWellにも無料プランがあります。ほかのプランは[プランページ](https://lifewellapp.com/plans)をご覧ください。
 
 MyTherapyのページ：<a href="https://www.mytherapyapp.com/" target="_blank" rel="noopener noreferrer nofollow">MyTherapyのWebサイト</a>。

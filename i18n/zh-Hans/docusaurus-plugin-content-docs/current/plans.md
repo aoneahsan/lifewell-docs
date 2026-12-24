@@ -9,7 +9,7 @@ sidebar_label: "方案"
 
 # 方案
 
-共有三个等级。应用内的 [`/plans`](https://lifewell.aoneahsan.com/plans) 是此页的实时版本，读取的也是服务器执行限制时使用的同一张表。
+共有三个等级。应用内的 [`/plans`](https://lifewellapp.com/plans) 是此页的实时版本，读取的也是服务器执行限制时使用的同一张表。
 
 价格以美元计。
 

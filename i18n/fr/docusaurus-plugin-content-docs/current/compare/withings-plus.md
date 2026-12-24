@@ -14,7 +14,7 @@ Withings+ complète les balances et les montres Withings. Il transforme leurs me
 
 LifeWell s’adresse aux personnes qui saisissent leurs mesures à la main, sans posséder ces appareils, et gardent leur santé à côté des personnes et des souvenirs de leur vie.
 
-Dernière vérification le 20 décembre 2026. Comparez les deux produits dans [LifeWell et Withings+](https://lifewell.aoneahsan.com/compare/withings-plus).
+Dernière vérification le 20 décembre 2026. Comparez les deux produits dans [LifeWell et Withings+](https://lifewellapp.com/compare/withings-plus).
 
 ## Si vous cessez d’utiliser ces appareils \{#if-you-are-moving-off-the-devices}
 
@@ -42,6 +42,6 @@ La page de Withings+ ne mentionnait ni dossier par personne, ni arbre familial, 
 | Withings app | Gratuit (formule gratuite indiquée dans le tableau comparatif) | <a href="https://www.withings.com/us/en/withings-plus" target="_blank" rel="noopener noreferrer nofollow">leur page</a> |
 | Withings+ | $9.95 par mois (ou $99.50 par an ; premier mois gratuit pour les nouveaux abonnés) | <a href="https://www.withings.com/us/en/withings-plus" target="_blank" rel="noopener noreferrer nofollow">leur page</a> |
 
-LifeWell ne demande aucun achat d’appareil. Ses formules sont sur la [page des tarifs](https://lifewell.aoneahsan.com/plans).
+LifeWell ne demande aucun achat d’appareil. Ses formules sont sur la [page des tarifs](https://lifewellapp.com/plans).
 
 Page de Withings+ : <a href="https://www.withings.com/us/en/withings-plus" target="_blank" rel="noopener noreferrer nofollow">site de Withings+</a>.

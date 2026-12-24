@@ -33,4 +33,4 @@ last_update:
 - مفتاح ترخيص وملف ترخيص في `/.well-known/lifewell-white-label-license.json`، حتى يستطيع أي شخص [التحقق منه](./verify-a-licence.md).
 - ستة أشهر من التحديثات من يوم الشراء؛ راجع [التحديثات والتجديد](./updates-and-renewals.md).
 
-أسعار كل منصة في [صفحة الأسعار](https://lifewell.aoneahsan.com/white-label/pricing).
+أسعار كل منصة في [صفحة الأسعار](https://lifewellapp.com/white-label/pricing).

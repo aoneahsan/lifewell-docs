@@ -64,7 +64,7 @@ the analytics stack, and the sentence claiming otherwise misinformed readers abo
 
 ## Permissions
 
-[`/permissions`](https://lifewell.aoneahsan.com/permissions) lists every permission the app declares and what
+[`/permissions`](https://lifewellapp.com/permissions) lists every permission the app declares and what
 it is for. The list is short and it is checked against the merged Android manifest rather than against
 intentions — plugins inject permissions, and an unaudited manifest is how an app ends up asking for something
 nobody chose.
@@ -108,5 +108,5 @@ date you took it. See [Family seats](../plans.md#family-seats).
 [Export a copy](../your-data/export.md) · [Delete your record](../your-data/delete.md) ·
 [Where your record lives](../your-data/where-it-lives.md).
 
-The legal pages are [`/privacy`](https://lifewell.aoneahsan.com/privacy) and
-[`/terms`](https://lifewell.aoneahsan.com/terms). They are written to be read, not to be survived.
+The legal pages are [`/privacy`](https://lifewellapp.com/privacy) and
+[`/terms`](https://lifewellapp.com/terms). They are written to be read, not to be survived.

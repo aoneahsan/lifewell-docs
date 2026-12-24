@@ -14,7 +14,7 @@ Journey — дневник с бесплатной версией без сро�
 
 LifeWell хранит записи не только по дням, но и рядом с людьми, о которых они. Воспоминание связано с человеком, семейным деревом, сведениями о здоровье и встречами.
 
-Последняя проверка: 20 декабря 2026 г. Сравнение в приложении: [LifeWell и Journey](https://lifewell.aoneahsan.com/compare/journey).
+Последняя проверка: 20 декабря 2026 г. Сравнение в приложении: [LifeWell и Journey](https://lifewellapp.com/compare/journey).
 
 ## От дневника к людям
 
@@ -44,6 +44,6 @@ LifeWell хранит записи не только по дням, но и ря
 | Бесплатная версия | Бесплатно, без срока окончания | <a href="https://journey.cloud/membership" target="_blank" rel="noopener noreferrer nofollow">страница подписки</a> |
 | Journey Membership | $4.17 в месяц при оплате за год | <a href="https://journey.cloud/membership" target="_blank" rel="noopener noreferrer nofollow">страница подписки</a> |
 
-Планы LifeWell — на [странице планов](https://lifewell.aoneahsan.com/plans).
+Планы LifeWell — на [странице планов](https://lifewellapp.com/plans).
 
 Страница Journey: <a href="https://journey.cloud/" target="_blank" rel="noopener noreferrer nofollow">journey.cloud</a>.

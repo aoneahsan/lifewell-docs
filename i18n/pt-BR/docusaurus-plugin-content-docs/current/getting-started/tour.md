@@ -46,9 +46,9 @@ O menu à esquerda é organizado pelas [sete áreas](../domains/overview.md). El
 ## Respostas para antes de confiar seus dados
 
 Quatro páginas públicas respondem às perguntas que você pode ter antes de guardar sua vida em um aplicativo:
-[`/privacy`](https://lifewell.aoneahsan.com/privacy) ·
-[`/terms`](https://lifewell.aoneahsan.com/terms) ·
-[`/permissions`](https://lifewell.aoneahsan.com/permissions) ·
-[`/delete-account`](https://lifewell.aoneahsan.com/delete-account).
+[`/privacy`](https://lifewellapp.com/privacy) ·
+[`/terms`](https://lifewellapp.com/terms) ·
+[`/permissions`](https://lifewellapp.com/permissions) ·
+[`/delete-account`](https://lifewellapp.com/delete-account).
 
 Elas foram escritas para serem lidas: sem termos definidos em maiúsculas, cláusulas numeradas ou frases que exijam uma segunda leitura.

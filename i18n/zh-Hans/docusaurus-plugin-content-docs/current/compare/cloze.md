@@ -14,7 +14,7 @@ Cloze 读取您的邮件和日历，自动补全联系历史，还会提醒回�
 
 LifeWell 的做法相反。记录由您亲手写下，可免费使用；家人朋友的回忆和健康记录都放在同一个人物名下。
 
-最后核查：2026-12-20。附来源的对比见 [LifeWell 与 Cloze](https://lifewell.aoneahsan.com/compare/cloze)。
+最后核查：2026-12-20。附来源的对比见 [LifeWell 与 Cloze](https://lifewellapp.com/compare/cloze)。
 
 ## 离开 Cloze 后亲手整理记录
 
@@ -43,6 +43,6 @@ Cloze 定价页没有说明是否支持家族树、回忆、语音写入、分�
 | Business, growing business | 每月 $29（每位用户，按年付款；逐月付款为 $34.99） | <a href="https://www.cloze.com/app/pricing" target="_blank" rel="noopener noreferrer nofollow">来源</a> |
 | Business Platinum | 每月 $42（每位用户，按年付款；逐月付款为 $49.99） | <a href="https://www.cloze.com/app/pricing" target="_blank" rel="noopener noreferrer nofollow">来源</a> |
 
-LifeWell 的费用见[方案页面](https://lifewell.aoneahsan.com/plans)。
+LifeWell 的费用见[方案页面](https://lifewellapp.com/plans)。
 
 Cloze 定价来源：<a href="https://www.cloze.com/" target="_blank" rel="noopener noreferrer nofollow">Cloze 网站</a>。

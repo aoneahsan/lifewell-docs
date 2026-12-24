@@ -33,4 +33,4 @@ last_update:
 - ایک لائسنس کلید اور `/.well-known/lifewell-white-label-license.json` پر لائسنس فائل، تاکہ کوئی بھی [اس کی تصدیق](./verify-a-licence.md) کر سکے۔
 - خریداری کے دن سے چھ ماہ کی اپ ڈیٹس ([اپ ڈیٹس اور تجدید](./updates-and-renewals.md))۔
 
-ہر پلیٹ فارم کی قیمت: [قیمتوں کا صفحہ](https://lifewell.aoneahsan.com/white-label/pricing)۔
+ہر پلیٹ فارم کی قیمت: [قیمتوں کا صفحہ](https://lifewellapp.com/white-label/pricing)۔

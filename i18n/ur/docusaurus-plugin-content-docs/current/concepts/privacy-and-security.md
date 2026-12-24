@@ -49,7 +49,7 @@ sidebar_position: 3
 
 ## اجازتیں {/* #permissions */}
 
-[`/permissions`](https://lifewell.aoneahsan.com/permissions) پر ایپ کی ہر اجازت اور اس کا مقصد درج ہے۔ یہ فہرست صرف ارادے سے نہیں بنائی گئی؛ اسے Android کے یکجا manifest سے ملایا گیا ہے، کیونکہ پلگ اِن بھی اجازتیں شامل کر سکتے ہیں۔
+[`/permissions`](https://lifewellapp.com/permissions) پر ایپ کی ہر اجازت اور اس کا مقصد درج ہے۔ یہ فہرست صرف ارادے سے نہیں بنائی گئی؛ اسے Android کے یکجا manifest سے ملایا گیا ہے، کیونکہ پلگ اِن بھی اجازتیں شامل کر سکتے ہیں۔
 
 ایپ SMS یا کال لاگ کی اجازت نہیں مانگتی۔
 
@@ -76,4 +76,4 @@ sidebar_position: 3
 
 [نقل ایکسپورٹ کریں](../your-data/export.md) · [اپنا ریکارڈ حذف کریں](../your-data/delete.md) · [آپ کا ریکارڈ کہاں رہتا ہے](../your-data/where-it-lives.md)۔
 
-قانونی صفحات [`/privacy`](https://lifewell.aoneahsan.com/privacy) اور [`/terms`](https://lifewell.aoneahsan.com/terms) ہیں۔ انہیں اس طرح لکھا گیا ہے کہ آپ پڑھ کر سمجھ سکیں۔
+قانونی صفحات [`/privacy`](https://lifewellapp.com/privacy) اور [`/terms`](https://lifewellapp.com/terms) ہیں۔ انہیں اس طرح لکھا گیا ہے کہ آپ پڑھ کر سمجھ سکیں۔

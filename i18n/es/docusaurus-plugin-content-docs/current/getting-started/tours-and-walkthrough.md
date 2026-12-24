@@ -33,7 +33,7 @@ para avanzar por un recorrido breve de esa página, paso a paso.
 6. Tuyo para conservarlo o borrarlo
 
 Puedes abrirla desde el pie del menú —la barra lateral en una computadora o **Más** en el teléfono— o en
-[lifewell.aoneahsan.com/how-lifewell-works](https://lifewell.aoneahsan.com/how-lifewell-works).
+[lifewellapp.com/how-lifewell-works](https://lifewellapp.com/how-lifewell-works).
 
 ## Trabajos \{#jobs}
 

@@ -9,7 +9,7 @@ sidebar_label: "الويب"
 
 # الويب \{#web}
 
-يفتح [lifewell.aoneahsan.com](https://lifewell.aoneahsan.com) تطبيق LifeWell في المتصفح. يستخدم تطبيق Android الحساب والسجلات نفسها، بينما تختلف إشعارات الجهاز وطريقة المشاركة بحسب المنصة.
+يفتح [lifewellapp.com](https://lifewellapp.com) تطبيق LifeWell في المتصفح. يستخدم تطبيق Android الحساب والسجلات نفسها، بينما تختلف إشعارات الجهاز وطريقة المشاركة بحسب المنصة.
 
 ## المتصفحات \{#browsers}
 

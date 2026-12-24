@@ -14,7 +14,7 @@ Journey 是日记应用：免费版可一直使用，会员方案增加端到端
 
 LifeWell 同样看重日子里的人。一段回忆会放在其中人物的记录下，旁边是家族树、健康记录和预约。
 
-最后核查：2026-12-20。应用内的两款产品对比见 [LifeWell 与 Journey](https://lifewell.aoneahsan.com/compare/journey)。
+最后核查：2026-12-20。应用内的两款产品对比见 [LifeWell 与 Journey](https://lifewellapp.com/compare/journey)。
 
 ## 从日记条目转到人物
 
@@ -44,6 +44,6 @@ Journey 的网页链接展示一条日记；LifeWell 链接则可展示关系树
 | Free version | 免费（可长期使用） | <a href="https://journey.cloud/membership" target="_blank" rel="noopener noreferrer nofollow">来源</a> |
 | Journey Membership | 每月 $4.17（按年付款） | <a href="https://journey.cloud/membership" target="_blank" rel="noopener noreferrer nofollow">来源</a> |
 
-LifeWell 的费用见[方案页面](https://lifewell.aoneahsan.com/plans)。
+LifeWell 的费用见[方案页面](https://lifewellapp.com/plans)。
 
 Journey 会员页：<a href="https://journey.cloud/" target="_blank" rel="noopener noreferrer nofollow">Journey 网站</a>。

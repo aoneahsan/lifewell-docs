@@ -33,4 +33,4 @@ last_update:
 - Ключ и файл лицензии по адресу `/.well-known/lifewell-white-label-license.json`, чтобы любой мог [проверить лицензию](./verify-a-licence.md).
 - Шесть месяцев обновлений со дня покупки. Подробнее — в разделе [Обновления и продление](./updates-and-renewals.md).
 
-Цены по платформам указаны на [странице цен](https://lifewell.aoneahsan.com/white-label/pricing).
+Цены по платформам указаны на [странице цен](https://lifewellapp.com/white-label/pricing).

@@ -63,7 +63,7 @@ Cursorで初めて使うときにサインインを求められます。
 
 ## 同意画面では何を聞かれますか？ \{#what-does-the-consent-page-ask}
 
-アシスタントが記録にアクセスする前に、LifeWellは`https://lifewell.aoneahsan.com/oauth/consent`で次を表示します。
+アシスタントが記録にアクセスする前に、LifeWellは`https://lifewellapp.com/oauth/consent`で次を表示します。
 
 - **接続を求めるアプリ**と、承認後に戻るURL。
 - **接続先のLifeWellアカウント**。複数ある場合は確認してください。

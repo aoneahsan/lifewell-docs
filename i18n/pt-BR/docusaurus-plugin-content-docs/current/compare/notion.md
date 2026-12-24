@@ -14,7 +14,7 @@ O Notion é um espaço que você monta: páginas, bancos de dados e calendário,
 
 O LifeWell já vem organizado. Pessoas, memórias, árvore familiar, saúde e compromissos estão estruturados e ligados entre si, sem precisar desenhar o sistema.
 
-Última conferência: 20/12/2026. Veja [Notion e LifeWell lado a lado](https://lifewell.aoneahsan.com/compare/notion).
+Última conferência: 20/12/2026. Veja [Notion e LifeWell lado a lado](https://lifewellapp.com/compare/notion).
 
 ## Sair de um banco de dados do Notion
 
@@ -44,6 +44,6 @@ A página de preços do Notion não declarava registro por pessoa, árvore genea
 | Business | US$ 20 por mês por pessoa | <a href="https://www.notion.com/pricing" target="_blank" rel="noopener noreferrer nofollow">página oficial</a> |
 | Enterprise | Valor não informado; somente orçamento | <a href="https://www.notion.com/pricing" target="_blank" rel="noopener noreferrer nofollow">página oficial</a> |
 
-O preço do LifeWell depende do plano escolhido; veja a [página de planos](https://lifewell.aoneahsan.com/plans).
+O preço do LifeWell depende do plano escolhido; veja a [página de planos](https://lifewellapp.com/plans).
 
 Fonte: <a href="https://www.notion.com/" target="_blank" rel="noopener noreferrer nofollow">site do Notion</a>.

@@ -14,7 +14,7 @@ Notion — рабочее пространство, которое челове�
 
 LifeWell уже устроен. Люди, воспоминания, дерево, здоровье и встречи связаны между собой; проектировать структуру не нужно.
 
-Последняя проверка: 20 декабря 2026 г. Сравнение в приложении: [LifeWell и Notion](https://lifewell.aoneahsan.com/compare/notion).
+Последняя проверка: 20 декабря 2026 г. Сравнение в приложении: [LifeWell и Notion](https://lifewellapp.com/compare/notion).
 
 ## Из базы Notion
 
@@ -44,6 +44,6 @@ LifeWell уже устроен. Люди, воспоминания, дерево
 | Business | $20 в месяц на участника | <a href="https://www.notion.com/pricing" target="_blank" rel="noopener noreferrer nofollow">страница цен</a> |
 | Enterprise | Цена не указана, по запросу | <a href="https://www.notion.com/pricing" target="_blank" rel="noopener noreferrer nofollow">страница цен</a> |
 
-Стоимость LifeWell зависит от плана; см. [страницу планов](https://lifewell.aoneahsan.com/plans).
+Стоимость LifeWell зависит от плана; см. [страницу планов](https://lifewellapp.com/plans).
 
 Страница Notion: <a href="https://www.notion.com/" target="_blank" rel="noopener noreferrer nofollow">notion.com</a>.

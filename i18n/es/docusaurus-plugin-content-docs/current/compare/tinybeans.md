@@ -17,7 +17,7 @@ LifeWell está pensado para continuar después de la infancia. Las mismas person
 recuerdos y su salud. Los límites del plan Free están publicados en detalle.
 
 Última revisión: 20 de diciembre de 2026. La comparación en la aplicación:
-[LifeWell y Tinybeans](https://lifewell.aoneahsan.com/compare/tinybeans).
+[LifeWell y Tinybeans](https://lifewellapp.com/compare/tinybeans).
 
 ## Cuando las fotos del bebé pasan a un registro familiar \{#when-the-baby-photos-become-a-family-record}
 

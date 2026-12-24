@@ -24,7 +24,7 @@ sidebar_label: "Android"
 
 ## Разрешения
 
-Приложение объясняет заявленные разрешения на странице [`/permissions`](https://lifewell.aoneahsan.com/permissions).
+Приложение объясняет заявленные разрешения на странице [`/permissions`](https://lifewellapp.com/permissions).
 
 | Разрешение | Для чего нужно |
 |---|---|

@@ -8,13 +8,13 @@ sidebar_position: 1
 
 # ویب پر LifeWell استعمال کریں
 
-کچھ انسٹال کرنے کی ضرورت نہیں۔ [lifewell.aoneahsan.com](https://lifewell.aoneahsan.com) کھولیں اور لاگ اِن کریں۔
+کچھ انسٹال کرنے کی ضرورت نہیں۔ [lifewellapp.com](https://lifewellapp.com) کھولیں اور لاگ اِن کریں۔
 
 ## لاگ اِن
 
 **Google ہی لاگ اِن کا طریقہ ہے۔** ای میل اور پاس ورڈ کا فارم موجود نہیں۔ یہ ادھورا کام نہیں بلکہ دانستہ فیصلہ ہے: کوئی پاس ورڈ ہوتا ہی نہیں جسے ہم دیکھیں یا محفوظ کریں۔
 
-1. [lifewell.aoneahsan.com](https://lifewell.aoneahsan.com) کھولیں۔
+1. [lifewellapp.com](https://lifewellapp.com) کھولیں۔
 2. **Continue with Google** منتخب کریں۔
 3. وہ Google اکاؤنٹ چنیں جس کے تحت اپنا ریکارڈ رکھنا چاہتے ہیں۔
 

@@ -14,7 +14,7 @@ Bearable shows how symptoms, mood, sleep and medication move together over month
 
 LifeWell keeps the health record next to the rest of life: the people, the memories and the appointments.
 
-Last checked 2026-12-20. Bearable and LifeWell on one page: [LifeWell and Bearable](https://lifewell.aoneahsan.com/compare/bearable).
+Last checked 2026-12-20. Bearable and LifeWell on one page: [LifeWell and Bearable](https://lifewellapp.com/compare/bearable).
 
 ## Leaving Bearable with your history
 
@@ -42,6 +42,6 @@ Bearable's pages did not state a record per person, a family tree, memories, spe
 | Free | Free (most features) | <a href="https://bearable.app/pricing" target="_blank" rel="noopener noreferrer nofollow">their page</a> |
 | Subscription | $34.99 a year (or $6.99/month; the annual price is frequently discounted to $18.99) | <a href="https://bearable.app/pricing" target="_blank" rel="noopener noreferrer nofollow">their page</a> |
 
-LifeWell's prices: the [plans page](https://lifewell.aoneahsan.com/plans).
+LifeWell's prices: the [plans page](https://lifewellapp.com/plans).
 
 Bearable's pricing page: <a href="https://bearable.app/" target="_blank" rel="noopener noreferrer nofollow">Bearable website</a>.

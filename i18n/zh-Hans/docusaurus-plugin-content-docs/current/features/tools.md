@@ -8,7 +8,7 @@ sidebar_position: 11
 
 # 工具与计算器
 
-[`/tools`](https://lifewell.aoneahsan.com/tools) 是工具目录。其中大多数工具位于独立网站 [ZTools](https://ztools.zaions.com)；点击卡片会带您前往对应页面。
+[`/tools`](https://lifewellapp.com/tools) 是工具目录。其中大多数工具位于独立网站 [ZTools](https://ztools.zaions.com)；点击卡片会带您前往对应页面。
 
 这是有意安排。已有维护中的计算器，无须在这里再写一次。
 
@@ -33,7 +33,7 @@ LifeWell 原有的四个计算器地址现永久重定向到 ZTools：
 
 ## `/health-tools`
 
-[`/health-tools`](https://lifewell.aoneahsan.com/health-tools) 列出您可以在 LifeWell 保存的健康记录。
+[`/health-tools`](https://lifewellapp.com/health-tools) 列出您可以在 LifeWell 保存的健康记录。
 
 :::note[已移除热度数字]
 2.x 版本曾在每款工具旁显示搜索量，例如 *3.2M*，并按这些数字排序。那些数字没有来源，是编造的。3.0.0 已删除它们，改用有实际依据的方式排序。

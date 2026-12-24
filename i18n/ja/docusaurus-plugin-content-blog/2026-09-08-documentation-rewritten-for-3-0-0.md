@@ -4,7 +4,7 @@ title: ドキュメントの誤りを直すため、書き直しました
 authors:
   - name: "LifeWellチーム"
     title: "LifeWellを開発・保守するチーム"
-    url: https://lifewell.aoneahsan.com
+    url: https://lifewellapp.com
     image_url: /img/logo.svg
 topics: [announcement, lifewell, docs, release]
 description: "LifeWell 3.0.0 は新しいバックエンドで作り直され、古いドキュメントはもう存在しない製品を説明していたため、すべてのページをコードをもとに書き直しました。"

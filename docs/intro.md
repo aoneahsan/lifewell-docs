@@ -42,7 +42,7 @@ Sharing has no switch, because what you have let other people read has to stay v
 
 | | |
 |---|---|
-| Web | Any current browser, at [lifewell.aoneahsan.com](https://lifewell.aoneahsan.com) |
+| Web | Any current browser, at [lifewellapp.com](https://lifewellapp.com) |
 | Android | A Capacitor build of the same app — see [Android](./platforms/android.md) |
 | iOS | [Removed on 2026-07-16](./platforms/ios.md). There is no Apple Developer account behind it |
 | Browser extension | [Built for Chrome and Firefox](./platforms/browser-extension.md), not yet in either store |

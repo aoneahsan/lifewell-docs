@@ -14,7 +14,7 @@ Withings+ 配合 Withings 的体重秤和手表使用，把测量结果变成每
 
 LifeWell 适合没有这些硬件、亲手记录数据的人，把健康内容放在生活中的人和回忆旁边。
 
-最后核查：2026-12-20。对比见 [LifeWell 与 Withings+](https://lifewell.aoneahsan.com/compare/withings-plus)。
+最后核查：2026-12-20。对比见 [LifeWell 与 Withings+](https://lifewellapp.com/compare/withings-plus)。
 
 ## 不再使用设备时
 
@@ -42,6 +42,6 @@ Withings+ 页面没有说明是否支持每人一份记录、家族树、回忆�
 | Withings app | 免费（对比表中列出的免费方案） | <a href="https://www.withings.com/us/en/withings-plus" target="_blank" rel="noopener noreferrer nofollow">来源</a> |
 | Withings+ | 每月 $9.95（或每年 $99.50；新订阅用户首月免费） | <a href="https://www.withings.com/us/en/withings-plus" target="_blank" rel="noopener noreferrer nofollow">来源</a> |
 
-使用 LifeWell 不需要购买设备。各方案见[方案页面](https://lifewell.aoneahsan.com/plans)。
+使用 LifeWell 不需要购买设备。各方案见[方案页面](https://lifewellapp.com/plans)。
 
 Withings+ 页面：<a href="https://www.withings.com/us/en/withings-plus" target="_blank" rel="noopener noreferrer nofollow">Withings+ 网站</a>。

@@ -90,7 +90,7 @@ export async function writeLocalizedMachinePages({
   const full = `# LifeWell\n\n> ${message('home.description')}\n\n${pages.groups.map((group) => `## ${group.kind === 'category' ? group.label : message('docs.sitemap.group.docs')}\n\n${group.pages.map(line).join('\n')}`).join('\n\n')}\n\n## ${message('docs.sitemap.group.posts')}\n\n${pages.posts.map(line).join('\n')}\n`;
   const plansSource = await readFile(path.join(siteDir, 'i18n', locale, 'docusaurus-plugin-content-docs', 'current', 'plans.md'), 'utf8');
   const plans = plansSource.replace(/^---\s*\n[\s\S]*?\n---\s*\n/, '').trim()
-    .replaceAll('https://lifewell.aoneahsan.com/plans', `https://lifewell.aoneahsan.com/${locale}/plans`)
+    .replaceAll('https://lifewellapp.com/plans', `https://lifewellapp.com/${locale}/plans`)
     .replace(/\]\(\.\/([^)#]+)\.md(#[^)]+)?\)/g, (_match, route: string, fragment: string | undefined) =>
       `](${absolute(`/${route}`)}${fragment ?? ''})`);
   if (!plans.startsWith('# ') || !plans.includes('|')) throw new Error(`site-pages: ${locale} plans cannot make pricing.md`);
@@ -101,6 +101,34 @@ export async function writeLocalizedMachinePages({
   ]);
 }
 
+/** The posts published while these docs were at their first address. Feed readers know each one by the id it had there. */
+const FIRST_ORIGIN = 'https://lifewell-docs.aoneahsan.com';
+const POSTS_FROM_FIRST_ORIGIN = ['connect-lifewell-to-other-apps', 'lifewell-3-25-people-first', 'documentation-rewritten-for-3-0-0'];
+
+/** Gives those posts their published id back, or every reader shows them as new. Their links keep the current address. */
+function keepFirstPostIds(xml: string): string {
+  return xml.replace(/<(guid|id)>https:\/\/[^/<]+(\/[^<]*)<\/\1>/g, (whole: string, tag: string, route: string) => {
+    if (!POSTS_FROM_FIRST_ORIGIN.some((slug) => route.endsWith(`/blog/${slug}/`))) return whole;
+    return `<${tag}${tag === 'guid' ? ' isPermaLink="false"' : ''}>${FIRST_ORIGIN}${route}</${tag}>`;
+  });
+}
+
+/** Reads the blog plugin's Atom file once it is complete: the plugin may still be writing it. */
+async function readWrittenAtom(atomFile: string): Promise<string> {
+  const deadline = Date.now() + RSS_WAIT_MS;
+  let atom = '';
+  while (!atom.trimEnd().endsWith('</feed>')) {
+    atom = await readFile(atomFile, 'utf8').catch((error: unknown) => {
+      if (isMissingFile(error)) return '';
+      throw error;
+    });
+    if (atom.trimEnd().endsWith('</feed>')) break;
+    if (Date.now() >= deadline) throw new Error(`site-pages: ${atomFile} was not completed by the blog plugin`);
+    await delay(RSS_POLL_MS);
+  }
+  return atom;
+}
+
 /** Docusaurus uses English feedOptions for every locale; localize the emitted RSS and Atom channel metadata. */
 export async function localizeFeedMetadata({outDir, siteDir, locale, blogPath}: {
   readonly outDir: string;
@@ -109,8 +137,13 @@ export async function localizeFeedMetadata({outDir, siteDir, locale, blogPath}: 
   readonly blogPath: string;
 }): Promise<string> {
   const rssFile = path.join(outDir, blogPath, 'rss.xml');
-  const rss = await readWrittenRss(rssFile);
-  if (locale === 'en') return rss;
+  const atomFile = path.join(outDir, blogPath, 'atom.xml');
+  const rss = keepFirstPostIds(await readWrittenRss(rssFile));
+  if (locale === 'en') {
+    await writeFile(rssFile, rss, 'utf8');
+    await writeFile(atomFile, keepFirstPostIds(await readWrittenAtom(atomFile)), 'utf8');
+    return rss;
+  }
   const options = JSON.parse(readFileSync(path.join(siteDir, 'i18n', locale, 'docusaurus-plugin-content-blog', 'options.json'), 'utf8')) as Record<string, {message: string}>;
   const footer = JSON.parse(readFileSync(path.join(siteDir, 'i18n', locale, 'docusaurus-theme-classic', 'footer.json'), 'utf8')) as Record<string, {message: string}>;
   const title = `LifeWell · ${options.title?.message ?? ''}`;
@@ -123,18 +156,7 @@ export async function localizeFeedMetadata({outDir, siteDir, locale, blogPath}: 
     .replace(new RegExp(`(<${copyrightTag}>)[^<]*(<\\/${copyrightTag}>)`), `$1${escapeXmlAttribute(copyright)}$2`);
   const localizedRss = replaceHead(rss, 'description', 'copyright');
   await writeFile(rssFile, localizedRss, 'utf8');
-  const atomFile = path.join(outDir, blogPath, 'atom.xml');
-  const deadline = Date.now() + RSS_WAIT_MS;
-  let atom = '';
-  while (!atom.trimEnd().endsWith('</feed>')) {
-    atom = await readFile(atomFile, 'utf8').catch((error: unknown) => {
-      if (isMissingFile(error)) return '';
-      throw error;
-    });
-    if (atom.trimEnd().endsWith('</feed>')) break;
-    if (Date.now() >= deadline) throw new Error(`site-pages: ${atomFile} was not completed by the blog plugin`);
-    await delay(RSS_POLL_MS);
-  }
+  const atom = keepFirstPostIds(await readWrittenAtom(atomFile));
   await writeFile(atomFile, replaceHead(atom, 'subtitle', 'rights'), 'utf8');
   return localizedRss;
 }

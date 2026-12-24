@@ -14,7 +14,7 @@ Cloze आपके ईमेल और कैलेंडर को पढ़क
 
 LifeWell में आप रिकॉर्ड खुद लिखते हैं। यह मुफ़्त है, और परिवार की यादें तथा स्वास्थ्य रिकॉर्ड उन्हीं लोगों से जुड़े रहते हैं।
 
-पिछली जाँच 2026-12-20 को हुई थी। स्रोतों सहित दोनों की तुलना देखें: [LifeWell और Cloze](https://lifewell.aoneahsan.com/compare/cloze)।
+पिछली जाँच 2026-12-20 को हुई थी। स्रोतों सहित दोनों की तुलना देखें: [LifeWell और Cloze](https://lifewellapp.com/compare/cloze)।
 
 ## Cloze के बाद अपना रिकॉर्ड खुद लिखना
 
@@ -43,6 +43,6 @@ Cloze के कीमत वाले पृष्ठ पर वंशवृक
 | Business, बढ़ते कारोबार | प्रति उपयोगकर्ता सालाना बिल पर $29 प्रति माह; महीने-दर-महीने $34.99 | <a href="https://www.cloze.com/app/pricing" target="_blank" rel="noopener noreferrer nofollow">उनका पृष्ठ</a> |
 | Business Platinum | प्रति उपयोगकर्ता सालाना बिल पर $42 प्रति माह; महीने-दर-महीने $49.99 | <a href="https://www.cloze.com/app/pricing" target="_blank" rel="noopener noreferrer nofollow">उनका पृष्ठ</a> |
 
-LifeWell के दाम [प्लान पृष्ठ](https://lifewell.aoneahsan.com/plans) पर हैं।
+LifeWell के दाम [प्लान पृष्ठ](https://lifewellapp.com/plans) पर हैं।
 
 Cloze की कीमतों का स्रोत: <a href="https://www.cloze.com/" target="_blank" rel="noopener noreferrer nofollow">Cloze वेबसाइट</a>।

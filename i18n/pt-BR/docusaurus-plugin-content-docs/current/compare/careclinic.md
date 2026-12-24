@@ -14,7 +14,7 @@ O CareClinic ajuda a acompanhar uma condição crônica: sintomas, medicamentos,
 
 O LifeWell guarda registros mais simples de medicamentos, resultados e compromissos num plano gratuito, ao lado das pessoas da sua vida.
 
-Última conferência: 20/12/2026. Veja a [comparação lado a lado](https://lifewell.aoneahsan.com/compare/careclinic).
+Última conferência: 20/12/2026. Veja a [comparação lado a lado](https://lifewellapp.com/compare/careclinic).
 
 ## Levar registros do CareClinic
 

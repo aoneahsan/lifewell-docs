@@ -14,7 +14,7 @@ Notion 是由您自己搭建的工作空间：页面、数据库和日历，也�
 
 LifeWell 已经搭好。人物、回忆、家族树、健康记录和预约都有现成的结构，并且彼此相连，无须自行设计。
 
-最后核查：2026-12-20。应用内对比见 [LifeWell 与 Notion](https://lifewell.aoneahsan.com/compare/notion)。
+最后核查：2026-12-20。应用内对比见 [LifeWell 与 Notion](https://lifewellapp.com/compare/notion)。
 
 ## 从 Notion 数据库移出
 
@@ -44,6 +44,6 @@ Notion 定价页没有说明是否支持每人一份记录、家族树、回忆�
 | Business | 每月每位成员 $20 | <a href="https://www.notion.com/pricing" target="_blank" rel="noopener noreferrer nofollow">来源</a> |
 | Enterprise | 未标价（需询价） | <a href="https://www.notion.com/pricing" target="_blank" rel="noopener noreferrer nofollow">来源</a> |
 
-LifeWell 是否收费及具体费用取决于方案，见[方案页面](https://lifewell.aoneahsan.com/plans)。
+LifeWell 是否收费及具体费用取决于方案，见[方案页面](https://lifewellapp.com/plans)。
 
 Notion 定价页：<a href="https://www.notion.com/" target="_blank" rel="noopener noreferrer nofollow">Notion 网站</a>。

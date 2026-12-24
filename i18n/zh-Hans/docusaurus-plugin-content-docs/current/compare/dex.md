@@ -14,7 +14,7 @@ Dex 是电子版人脉卡片盒。它把 LinkedIn、邮件和日历同步到一�
 
 LifeWell 免费保存您在意的人，姓名旁可看到家族树、健康记录和预约。
 
-最后核查：2026-12-20。并列对比见 [LifeWell 与 Dex](https://lifewell.aoneahsan.com/compare/dex)。
+最后核查：2026-12-20。并列对比见 [LifeWell 与 Dex](https://lifewellapp.com/compare/dex)。
 
 ## 从人脉卡片盒转到人物记录
 
@@ -47,6 +47,6 @@ Dex 定价页没有说明是否支持家族树、回忆、分享链接、健康�
 | Professional | 每月 $20（按年付款；按季付款为每月 $27，按月付款为每月 $34） | <a href="https://getdex.com/pricing" target="_blank" rel="noopener noreferrer nofollow">来源</a> |
 | Team | 每月 $39（每个席位，按年付款，即每年 $468；按月付款为 $49） | <a href="https://getdex.com/pricing" target="_blank" rel="noopener noreferrer nofollow">来源</a> |
 
-LifeWell 的价格见[方案页面](https://lifewell.aoneahsan.com/plans)。
+LifeWell 的价格见[方案页面](https://lifewellapp.com/plans)。
 
 Dex 定价页：<a href="https://getdex.com/" target="_blank" rel="noopener noreferrer nofollow">Dex 网站</a>。

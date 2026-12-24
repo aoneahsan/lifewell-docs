@@ -24,7 +24,7 @@ Une ancienne version de cette documentation indiquait Android 7.0. C’était un
 
 ## Autorisations \{#permissions}
 
-Les autorisations déclarées sont expliquées sous [`/permissions`](https://lifewell.aoneahsan.com/permissions).
+Les autorisations déclarées sont expliquées sous [`/permissions`](https://lifewellapp.com/permissions).
 
 | Autorisation | Pourquoi |
 |---|---|

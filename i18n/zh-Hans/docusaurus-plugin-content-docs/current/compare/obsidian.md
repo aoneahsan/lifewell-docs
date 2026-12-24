@@ -14,7 +14,7 @@ Obsidian 将笔记作为普通文件保存在您自己的设备上，免费使�
 
 LifeWell 提供不必自己设计的结构。人物、家族树、回忆、健康记录和预约已经彼此相连。
 
-最后核查：2026-12-20。对比见 [LifeWell 与 Obsidian](https://lifewell.aoneahsan.com/compare/obsidian)。
+最后核查：2026-12-20。对比见 [LifeWell 与 Obsidian](https://lifewellapp.com/compare/obsidian)。
 
 ## 从知识库转到人物记录
 
@@ -47,6 +47,6 @@ LifeWell 记录保存在数据库中，不是设备上的普通文件。您可�
 | Catalyst | 一次性 $25 | <a href="https://obsidian.md/pricing" target="_blank" rel="noopener noreferrer nofollow">来源</a> |
 | Commercial | 每年每位用户 $50 | <a href="https://obsidian.md/pricing" target="_blank" rel="noopener noreferrer nofollow">来源</a> |
 
-LifeWell 的 Free、Pro 和 Family 方案见[方案页面](https://lifewell.aoneahsan.com/plans)。
+LifeWell 的 Free、Pro 和 Family 方案见[方案页面](https://lifewellapp.com/plans)。
 
 Obsidian 定价页：<a href="https://obsidian.md/" target="_blank" rel="noopener noreferrer nofollow">Obsidian 网站</a>。

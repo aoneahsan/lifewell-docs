@@ -19,7 +19,7 @@ iPhoneやiPad向けのアプリはなく、TestFlightビルドも、順番待ち
 
 ## 代わりに使えるもの
 
-**ウェブアプリ**を使えます。[lifewell.aoneahsan.com](https://lifewell.aoneahsan.com)はiPhoneとiPadのSafariで動き、同じ記録を開ける同じアプリです。
+**ウェブアプリ**を使えます。[lifewellapp.com](https://lifewellapp.com)はiPhoneとiPadのSafariで動き、同じ記録を開ける同じアプリです。
 
 ホーム画面に追加すると、アイコンと全画面のウィンドウで開けます。ネイティブ版と比べて使えないのはローカルのリマインダーです。Android版ではOSが予定を設定しますが、Safariに同じ機能はありません。
 

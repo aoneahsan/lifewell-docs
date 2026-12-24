@@ -14,11 +14,11 @@ Apple HealthはiPhoneとiPadで使います。Apple Watchがあれば、心拍�
 
 LifeWellは、AndroidやWebで健康記録を、人生に関わる人、思い出、予定と一緒に保管したい人向けです。
 
-最終確認日：2026-12-20。出典付きの比較は[LifeWellとApple Health](https://lifewell.aoneahsan.com/compare/apple-health)をご覧ください。
+最終確認日：2026-12-20。出典付きの比較は[LifeWellとApple Health](https://lifewellapp.com/compare/apple-health)をご覧ください。
 
 ## iPhoneの記録からLifeWellへ
 
-1. [Androidアプリ](/getting-started/install-android)をインストールするか、iPhoneならSafariで[lifewell.aoneahsan.com](https://lifewell.aoneahsan.com)を開きます。iPhoneアプリはありません。
+1. [Androidアプリ](/getting-started/install-android)をインストールするか、iPhoneならSafariで[lifewellapp.com](https://lifewellapp.com)を開きます。iPhoneアプリはありません。
 2. [サインイン](/getting-started/first-run)します。
 3. Apple Healthに登録した薬を、用量と服用予定とともに[健康](/domains/health)へ入力します。
 4. 残したい体重、血圧、心拍数などの測定値を、各トラッカーに手動で入力します。LifeWellはApple Healthや時計からデータを読み取りません。

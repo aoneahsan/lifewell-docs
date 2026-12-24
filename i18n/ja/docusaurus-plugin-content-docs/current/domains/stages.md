@@ -46,7 +46,7 @@ sidebar_label: "人生の段階"
 
 ## 赤ちゃんの名前
 
-[赤ちゃんの名前](https://lifewell.aoneahsan.com/baby-names)は公開ページです。アカウントは不要で、あなたについての情報も保存しません。
+[赤ちゃんの名前](https://lifewellapp.com/baby-names)は公開ページです。アカウントは不要で、あなたについての情報も保存しません。
 
 ## 人生の段階を共有する
 

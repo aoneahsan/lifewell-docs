@@ -46,7 +46,7 @@ La courbe de croissance enregistrée utilise la table de référence de l’OMS 
 
 ## Prénoms \{#baby-names}
 
-[`/baby-names`](https://lifewell.aoneahsan.com/baby-names) est une page publique. Elle ne nécessite aucun compte et n’enregistre rien à votre sujet.
+[`/baby-names`](https://lifewellapp.com/baby-names) est une page publique. Elle ne nécessite aucun compte et n’enregistre rien à votre sujet.
 
 ## Partager une étape de vie \{#sharing-a-stage-with-someone}
 

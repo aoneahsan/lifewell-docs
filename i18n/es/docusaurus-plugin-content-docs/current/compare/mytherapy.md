@@ -14,7 +14,7 @@ MyTherapy ofrece gratis recordatorios de medicación y un diario de tomas. Se fi
 
 LifeWell guarda los medicamentos junto al registro de la persona: recuerdos, árbol familiar y otros datos de su vida.
 
-Comprobado el 20 de diciembre de 2026. Comparación con fuentes: [LifeWell y MyTherapy](https://lifewell.aoneahsan.com/compare/mytherapy).
+Comprobado el 20 de diciembre de 2026. Comparación con fuentes: [LifeWell y MyTherapy](https://lifewellapp.com/compare/mytherapy).
 
 ## Del plan de MyTherapy a LifeWell \{#from-mytherapys-plan-to-lifewell}
 
@@ -42,6 +42,6 @@ La página principal de MyTherapy no mencionaba registros por persona, árbol fa
 |---|---|---|
 | MyTherapy | Gratis para siempre; financiado por socios como empresas farmacéuticas | <a href="https://www.mytherapyapp.com/" target="_blank" rel="noopener noreferrer nofollow">su página</a> |
 
-LifeWell también tiene un plan gratuito. Los demás aparecen en la [página de planes](https://lifewell.aoneahsan.com/plans).
+LifeWell también tiene un plan gratuito. Los demás aparecen en la [página de planes](https://lifewellapp.com/plans).
 
 Sitio de MyTherapy: <a href="https://www.mytherapyapp.com/" target="_blank" rel="noopener noreferrer nofollow">MyTherapy</a>.

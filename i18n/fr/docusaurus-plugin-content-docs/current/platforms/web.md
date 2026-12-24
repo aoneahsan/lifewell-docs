@@ -9,7 +9,7 @@ sidebar_label: "Web"
 
 # Web
 
-[lifewell.aoneahsan.com](https://lifewell.aoneahsan.com) ouvre LifeWell dans un navigateur. L’application Android partage le compte et les enregistrements ; les notifications de l’appareil et le partage varient selon la plateforme.
+[lifewellapp.com](https://lifewellapp.com) ouvre LifeWell dans un navigateur. L’application Android partage le compte et les enregistrements ; les notifications de l’appareil et le partage varient selon la plateforme.
 
 ## Navigateurs \{#browsers}
 

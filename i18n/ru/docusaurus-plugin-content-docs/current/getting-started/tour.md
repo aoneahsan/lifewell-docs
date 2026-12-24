@@ -46,9 +46,9 @@ sidebar_label: "Короткий обзор"
 ## Где найти прямые ответы
 
 Четыре публичные страницы отвечают на вопросы, которые возникают перед тем, как доверить приложению личные записи:
-[`/privacy`](https://lifewell.aoneahsan.com/privacy) ·
-[`/terms`](https://lifewell.aoneahsan.com/terms) ·
-[`/permissions`](https://lifewell.aoneahsan.com/permissions) ·
-[`/delete-account`](https://lifewell.aoneahsan.com/delete-account).
+[`/privacy`](https://lifewellapp.com/privacy) ·
+[`/terms`](https://lifewellapp.com/terms) ·
+[`/permissions`](https://lifewellapp.com/permissions) ·
+[`/delete-account`](https://lifewellapp.com/delete-account).
 
 Они написаны для чтения: без заглавных букв для определяемых терминов, нумерации пунктов и предложений, которые приходится перечитывать дважды.

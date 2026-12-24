@@ -14,7 +14,7 @@ last_update:
 
 يضع LifeWell السجل الصحي بجانب بقية الحياة: الأشخاص والذكريات والمواعيد.
 
-آخر مراجعة في 2026-12-20. [Bearable وLifeWell في مقارنة واحدة](https://lifewell.aoneahsan.com/compare/bearable).
+آخر مراجعة في 2026-12-20. [Bearable وLifeWell في مقارنة واحدة](https://lifewellapp.com/compare/bearable).
 
 ## مغادرة Bearable مع الاحتفاظ بتاريخك \{#leaving-bearable-with-your-history}
 
@@ -42,6 +42,6 @@ last_update:
 | مجاني | مجاني لمعظم الميزات | <a href="https://bearable.app/pricing" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
 | اشتراك | $34.99 سنوياً أو $6.99 شهرياً؛ غالباً يُخفض السنوي إلى $18.99 | <a href="https://bearable.app/pricing" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
 
-أسعار LifeWell في [صفحة الخطط](https://lifewell.aoneahsan.com/plans).
+أسعار LifeWell في [صفحة الخطط](https://lifewellapp.com/plans).
 
 مصدر أسعار Bearable: <a href="https://bearable.app/" target="_blank" rel="noopener noreferrer nofollow">موقع Bearable</a>.

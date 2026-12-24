@@ -14,7 +14,7 @@ Dexはデジタルの住所録です。LinkedIn、メール、カレンダーを
 
 LifeWellは、大切な人の無料の記録です。各人の名前の横に、家系図、健康、予定を置けます。
 
-最終確認日：2026-12-20。両者を並べた比較は[LifeWellとDex](https://lifewell.aoneahsan.com/compare/dex)をご覧ください。
+最終確認日：2026-12-20。両者を並べた比較は[LifeWellとDex](https://lifewellapp.com/compare/dex)をご覧ください。
 
 ## 住所録から人物の記録へ
 
@@ -47,6 +47,6 @@ Dexの価格ページには、家系図、思い出、共有リンク、健康�
 | Professional | 月額$20（年払い。四半期払いは月額$27、月払いは月額$34） | <a href="https://getdex.com/pricing" target="_blank" rel="noopener noreferrer nofollow">出典</a> |
 | Team | 1席あたり月額$39（年払い、年額$468。月払いは$49） | <a href="https://getdex.com/pricing" target="_blank" rel="noopener noreferrer nofollow">出典</a> |
 
-LifeWellの料金は[プランページ](https://lifewell.aoneahsan.com/plans)をご覧ください。
+LifeWellの料金は[プランページ](https://lifewellapp.com/plans)をご覧ください。
 
 Dexの価格ページ：<a href="https://getdex.com/" target="_blank" rel="noopener noreferrer nofollow">DexのWebサイト</a>。

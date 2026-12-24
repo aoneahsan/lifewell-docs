@@ -14,7 +14,7 @@ O Evernote serve quando as notas são a atividade principal: cadernos, recortes 
 
 No LifeWell, as notas são parte dos registros sobre pessoas. Memórias, saúde e compromissos ficam junto delas.
 
-Última conferência: 20/12/2026. Veja [LifeWell e Evernote lado a lado](https://lifewell.aoneahsan.com/compare/evernote).
+Última conferência: 20/12/2026. Veja [LifeWell e Evernote lado a lado](https://lifewellapp.com/compare/evernote).
 
 ## Dos cadernos para as pessoas
 
@@ -46,6 +46,6 @@ A página de planos do Evernote não mencionava registro por pessoa, árvore gen
 
 A página de planos conferida não informava o preço do Teams; por isso, esta comparação não atribui um valor.
 
-Os preços do LifeWell estão na [página de planos](https://lifewell.aoneahsan.com/plans).
+Os preços do LifeWell estão na [página de planos](https://lifewellapp.com/plans).
 
 Confira os valores atuais: <a href="https://evernote.com/" target="_blank" rel="noopener noreferrer nofollow">site do Evernote</a>.

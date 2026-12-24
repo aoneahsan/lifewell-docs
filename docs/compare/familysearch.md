@@ -14,7 +14,7 @@ FamilySearch is a free family history site, run as a nonprofit, with one shared 
 
 LifeWell is for the family you can still phone. You keep the tree privately, and the same people carry their memories, their appointments and their health records.
 
-Last checked 2026-12-20. The two side by side, with every source: [LifeWell and FamilySearch](https://lifewell.aoneahsan.com/compare/familysearch).
+Last checked 2026-12-20. The two side by side, with every source: [LifeWell and FamilySearch](https://lifewellapp.com/compare/familysearch).
 
 ## Bringing your branch across
 
@@ -43,6 +43,6 @@ LifeWell draws its tree on screen only. It cannot print one for a wall.
 |---|---|---|
 | FamilySearch | Free (Free to everyone, funded by a church) | <a href="https://www.familysearch.org/en/home/about" target="_blank" rel="noopener noreferrer nofollow">their page</a> |
 
-FamilySearch costs nothing, and LifeWell has a free plan too. Pro and Family are listed on the [plans page](https://lifewell.aoneahsan.com/plans).
+FamilySearch costs nothing, and LifeWell has a free plan too. Pro and Family are listed on the [plans page](https://lifewellapp.com/plans).
 
 FamilySearch's own pages: <a href="https://www.familysearch.org/" target="_blank" rel="noopener noreferrer nofollow">FamilySearch website</a>.

@@ -8,13 +8,13 @@ sidebar_position: 1
 
 # استخدام LifeWell على الويب \{#use-lifewell-on-the-web}
 
-ليس عليك تثبيت شيء. افتح [lifewell.aoneahsan.com](https://lifewell.aoneahsan.com) وسجل الدخول.
+ليس عليك تثبيت شيء. افتح [lifewellapp.com](https://lifewellapp.com) وسجل الدخول.
 
 ## تسجيل الدخول \{#signing-in}
 
 **الدخول عبر Google هو الطريقة الوحيدة.** لا يوجد نموذج للبريد الإلكتروني وكلمة المرور. هذا قرار مقصود: لا نرى كلمة مرورك ولا نخزنها، لأنه لا توجد كلمة مرور للتطبيق أصلاً.
 
-1. افتح [lifewell.aoneahsan.com](https://lifewell.aoneahsan.com).
+1. افتح [lifewellapp.com](https://lifewellapp.com).
 2. اختر **المتابعة باستخدام Google**.
 3. اختر حساب Google الذي تريد أن ينتمي إليه السجل.
 

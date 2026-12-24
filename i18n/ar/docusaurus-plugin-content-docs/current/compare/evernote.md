@@ -14,7 +14,7 @@ last_update:
 
 في LifeWell الملاحظات جزء من سجل الأشخاص، وتبقى بجانب ذكرياتهم وصحتهم ومواعيدهم.
 
-آخر مراجعة في 2026-12-20. [مقارنة LifeWell وEvernote](https://lifewell.aoneahsan.com/compare/evernote).
+آخر مراجعة في 2026-12-20. [مقارنة LifeWell وEvernote](https://lifewellapp.com/compare/evernote).
 
 ## من الدفاتر إلى الأشخاص \{#from-notebooks-to-people}
 
@@ -46,6 +46,6 @@ last_update:
 
 لا تذكر صفحة الخطط التي راجعناها سعر Teams، لذلك لا ننسب إليه سعراً هنا.
 
-أسعار LifeWell في [صفحة الخطط](https://lifewell.aoneahsan.com/plans).
+أسعار LifeWell في [صفحة الخطط](https://lifewellapp.com/plans).
 
 مصدر خطط Evernote: <a href="https://evernote.com/" target="_blank" rel="noopener noreferrer nofollow">موقع Evernote</a>.

@@ -14,7 +14,7 @@ One Medical 本身就是医疗机构：美国的初级医疗会员服务，提�
 
 LifeWell 不提供医疗服务。它让您免费自行保存跨诊所的预约和健康记录，并放在生活中的人旁边。
 
-最后核查：2026-12-20。附来源的对比见 [LifeWell 与 One Medical](https://lifewell.aoneahsan.com/compare/one-medical)。
+最后核查：2026-12-20。附来源的对比见 [LifeWell 与 One Medical](https://lifewellapp.com/compare/one-medical)。
 
 ## 保存 One Medical 就诊的个人记录
 
@@ -41,6 +41,6 @@ One Medical 会员页没有说明是否支持每人一份记录、家族树、�
 |---|---|---|
 | Membership | 每年 $99（需有 Amazon Prime，或每 3 个月 $27；到店和视频就诊费用另向您或您的保险结算） | <a href="https://www.onemedical.com/membership/" target="_blank" rel="noopener noreferrer nofollow">来源</a> |
 
-LifeWell 的 Free 方案免费；Pro 和 Family 见[方案页面](https://lifewell.aoneahsan.com/plans)。
+LifeWell 的 Free 方案免费；Pro 和 Family 见[方案页面](https://lifewellapp.com/plans)。
 
 One Medical 会员页：<a href="https://www.onemedical.com/" target="_blank" rel="noopener noreferrer nofollow">One Medical 网站</a>。

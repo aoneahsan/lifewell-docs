@@ -14,7 +14,7 @@ MyTherapy دواؤں کی مفت یاد دہانیاں اور خوراک لین�
 
 LifeWell دواؤں کا ریکارڈ متعلقہ شخص کے ساتھ رکھتا ہے: اس کی یادداشتیں، خاندانی شجرہ اور زندگی کے دوسرے اندراجات بھی ساتھ ہوتے ہیں۔
 
-آخری جانچ 2026-12-20 کو ہوئی۔ ماخذوں سمیت موازنہ: [LifeWell اور MyTherapy](https://lifewell.aoneahsan.com/compare/mytherapy)۔
+آخری جانچ 2026-12-20 کو ہوئی۔ ماخذوں سمیت موازنہ: [LifeWell اور MyTherapy](https://lifewellapp.com/compare/mytherapy)۔
 
 ## MyTherapy کے منصوبے سے LifeWell تک
 
@@ -42,6 +42,6 @@ MyTherapy کے ہوم صفحے میں ہر شخص کا ریکارڈ، خاندا
 |---|---|---|
 | MyTherapy | مفت (ہمیشہ مفت؛ دوا ساز کمپنیوں جیسے شراکت دار مالی مدد کرتے ہیں) | <a href="https://www.mytherapyapp.com/" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
 
-LifeWell کا بھی مفت منصوبہ ہے؛ دوسرے [یہاں](https://lifewell.aoneahsan.com/plans) ہیں۔
+LifeWell کا بھی مفت منصوبہ ہے؛ دوسرے [یہاں](https://lifewellapp.com/plans) ہیں۔
 
 MyTherapy کی اپنی ویب سائٹ: <a href="https://www.mytherapyapp.com/" target="_blank" rel="noopener noreferrer nofollow">MyTherapy</a>۔

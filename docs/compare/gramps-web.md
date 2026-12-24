@@ -14,7 +14,7 @@ Gramps Web is free, open-source genealogy that you run on your own server. It re
 
 LifeWell is for someone who would rather not look after a server. It is hosted, it has an Android app, and the same people carry memories, appointments and health records.
 
-Last checked 2026-12-20. The comparison with sources is on [LifeWell and Gramps Web](https://lifewell.aoneahsan.com/compare/gramps-web).
+Last checked 2026-12-20. The comparison with sources is on [LifeWell and Gramps Web](https://lifewellapp.com/compare/gramps-web).
 
 ## Leaving a server you look after
 
@@ -46,6 +46,6 @@ LifeWell cannot print its tree, and it makes no book report.
 |---|---|---|
 | Self-hosted | Free (Free and open source; you provide the server) | <a href="https://www.grampsweb.org/" target="_blank" rel="noopener noreferrer nofollow">their page</a> |
 
-LifeWell is hosted, with a free plan and paid plans on the [plans page](https://lifewell.aoneahsan.com/plans).
+LifeWell is hosted, with a free plan and paid plans on the [plans page](https://lifewellapp.com/plans).
 
 The Gramps Web project: <a href="https://www.grampsweb.org/" target="_blank" rel="noopener noreferrer nofollow">Gramps Web website</a>.

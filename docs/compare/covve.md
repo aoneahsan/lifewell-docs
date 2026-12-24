@@ -14,7 +14,7 @@ Covve is for people who come home from events with a stack of business cards. It
 
 LifeWell is for the people who are not leads. Family and friends, with their memories, tree and health in one free record.
 
-Last checked 2026-12-20. The full comparison is on [LifeWell and Covve](https://lifewell.aoneahsan.com/compare/covve).
+Last checked 2026-12-20. The full comparison is on [LifeWell and Covve](https://lifewellapp.com/compare/covve).
 
 ## Taking the personal contacts out of Covve
 
@@ -43,6 +43,6 @@ Covve's pricing page did not state a family tree, memories, speaking an entry, s
 | Pro | $16.59 per seat a month billed annually, or $20 per seat a month billed monthly | <a href="https://www.covve.com/pricing" target="_blank" rel="noopener noreferrer nofollow">their page</a> |
 | Enterprise | Not stated (Quote only) | <a href="https://www.covve.com/pricing" target="_blank" rel="noopener noreferrer nofollow">their page</a> |
 
-LifeWell's, free plan included: the [plans page](https://lifewell.aoneahsan.com/plans).
+LifeWell's, free plan included: the [plans page](https://lifewellapp.com/plans).
 
 Covve's own pricing: <a href="https://www.covve.com/" target="_blank" rel="noopener noreferrer nofollow">Covve website</a>.

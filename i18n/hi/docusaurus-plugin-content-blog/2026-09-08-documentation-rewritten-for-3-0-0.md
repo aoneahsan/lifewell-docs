@@ -4,7 +4,7 @@ title: दस्तावेज़ ग़लत थे, इसलिए उन�
 authors:
   - name: "LifeWell टीम"
     title: "LifeWell बनाने और सँभालने वाले लोग"
-    url: https://lifewell.aoneahsan.com
+    url: https://lifewellapp.com
     image_url: /img/logo.svg
 topics: [announcement, lifewell, docs, release]
 description: "LifeWell 3.0.0 नए बैकएंड पर दोबारा बना है, और पुराने दस्तावेज़ ऐसे प्रोडक्ट के बारे में थे जो अब नहीं है, इसलिए हर पेज कोड के आधार पर दोबारा लिखा गया।"

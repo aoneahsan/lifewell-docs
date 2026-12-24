@@ -14,7 +14,7 @@ Monica es un gestor personal de relaciones de código abierto. Puedes alojarlo g
 
 LifeWell es una aplicación alojada que puedes usar hoy en Android o la web. Añade recuerdos, árbol familiar y datos de salud a los registros de esas personas.
 
-Comprobado el 20 de diciembre de 2026. Comparación con fuentes: [LifeWell y Monica](https://lifewell.aoneahsan.com/compare/monica).
+Comprobado el 20 de diciembre de 2026. Comparación con fuentes: [LifeWell y Monica](https://lifewellapp.com/compare/monica).
 
 ## Pasar tus contactos desde Monica \{#moving-your-people-out-of-monica}
 
@@ -48,6 +48,6 @@ LifeWell no tiene aplicación para iPhone.
 | Versión alojada | $9 al mes o $90 al año, con contactos y recordatorios ilimitados | <a href="https://www.monicahq.com/en/pricing/" target="_blank" rel="noopener noreferrer nofollow">su página</a> |
 | Acceso de por vida | $250 una sola vez por acceso alojado | <a href="https://www.monicahq.com/en/pricing/" target="_blank" rel="noopener noreferrer nofollow">su página</a> |
 
-Planes de LifeWell: [página de planes](https://lifewell.aoneahsan.com/plans).
+Planes de LifeWell: [página de planes](https://lifewellapp.com/plans).
 
 Sitio de Monica: <a href="https://www.monicahq.com/" target="_blank" rel="noopener noreferrer nofollow">Monica</a>.

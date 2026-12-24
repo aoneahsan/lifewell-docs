@@ -14,7 +14,7 @@ Mesh keeps a large professional network warm. It imports contacts from email, Li
 
 LifeWell is for family and friends rather than a network. Memories and health sit with each person, and the free plan needs no card.
 
-Last checked 2026-12-20. See the two side by side on [LifeWell and Mesh](https://lifewell.aoneahsan.com/compare/mesh).
+Last checked 2026-12-20. See the two side by side on [LifeWell and Mesh](https://lifewellapp.com/compare/mesh).
 
 ## Picking family and friends out of Mesh
 
@@ -44,6 +44,6 @@ Mesh has an iOS app. LifeWell does not; on an iPhone it runs in Safari.
 | Team | $40 a month (per seat; shown with -18%) | <a href="https://me.sh/pricing" target="_blank" rel="noopener noreferrer nofollow">their page</a> |
 | Enterprise | Not stated (Quote only) | <a href="https://me.sh/pricing" target="_blank" rel="noopener noreferrer nofollow">their page</a> |
 
-LifeWell asks for no card on Free. The paid plans: [plans page](https://lifewell.aoneahsan.com/plans).
+LifeWell asks for no card on Free. The paid plans: [plans page](https://lifewellapp.com/plans).
 
 Mesh's pricing at the source: <a href="https://me.sh/" target="_blank" rel="noopener noreferrer nofollow">Mesh website</a>.

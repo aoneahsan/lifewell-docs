@@ -8,7 +8,7 @@ sidebar_position: 2
 
 # عناوين لا تتغير \{#addresses-that-do-not-move}
 
-ثُبّت ستة وتسعون عنواناً عاماً على [lifewell.aoneahsan.com](https://lifewell.aoneahsan.com) عند إعادة البناء. تعمل كلها في 3.0.0 ولم تتغير. أضيفت بعدها ثلاثة وثُبتت بالطريقة نفسها: `/features/professionals` و`/changelog` و`/how-lifewell-works`؛ المجموع تسعة وتسعون.
+ثُبّت ستة وتسعون عنواناً عاماً على [lifewellapp.com](https://lifewellapp.com) عند إعادة البناء. تعمل كلها في 3.0.0 ولم تتغير. أضيفت بعدها ثلاثة وثُبتت بالطريقة نفسها: `/features/professionals` و`/changelog` و`/how-lifewell-works`؛ المجموع تسعة وتسعون.
 
 ثُبتت لأنها منشورة: فهرستها محركات البحث، أو وصلت إلى تطبيقات مثبّتة، أو ربطت بها مواقع لا نتحكم فيها. **تغير إعادة البناء الشيفرة، لا الالتزامات التي تمثلها العناوين.**
 

@@ -14,7 +14,7 @@ Evernote se centra en las notas: libretas, recortes, escaneo y búsqueda de docu
 
 En LifeWell, las notas forman parte de un registro de personas. Los recuerdos, datos de salud y citas se guardan junto a ellas.
 
-Comprobado el 20 de diciembre de 2026. Comparación directa: [LifeWell y Evernote](https://lifewell.aoneahsan.com/compare/evernote).
+Comprobado el 20 de diciembre de 2026. Comparación directa: [LifeWell y Evernote](https://lifewellapp.com/compare/evernote).
 
 ## De libretas a personas \{#from-notebooks-to-people}
 
@@ -45,6 +45,6 @@ La página de planes de Evernote no mencionaba un registro por persona, árbol f
 | Advanced | $249.99 al año o $24.99 al mes | <a href="https://evernote.com/compare-plans" target="_blank" rel="noopener noreferrer nofollow">su página</a> |
 La página de planes consultada no indica el precio de Teams, así que esta comparación no le asigna uno.
 
-Precios de LifeWell: [página de planes](https://lifewell.aoneahsan.com/plans).
+Precios de LifeWell: [página de planes](https://lifewellapp.com/plans).
 
 Planes de Evernote en la fuente: <a href="https://evernote.com/" target="_blank" rel="noopener noreferrer nofollow">sitio de Evernote</a>.

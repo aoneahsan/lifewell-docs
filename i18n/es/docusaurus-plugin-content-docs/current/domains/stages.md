@@ -50,7 +50,7 @@ La gráfica de crecimiento guardada usa la referencia de la OMS dentro de LifeWe
 
 ## Nombres de bebés \{#baby-names}
 
-[`/baby-names`](https://lifewell.aoneahsan.com/baby-names) es una página pública. No requiere cuenta ni
+[`/baby-names`](https://lifewellapp.com/baby-names) es una página pública. No requiere cuenta ni
 guarda nada sobre ti.
 
 ## Compartir una etapa con alguien \{#sharing-a-stage-with-someone}

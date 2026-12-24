@@ -14,7 +14,7 @@ MyTherapy दवा लेने के मुफ़्त रिमाइंड
 
 LifeWell दवाओं का रिकॉर्ड व्यक्ति के साथ रखता है — उसकी यादों, परिवार के वंशवृक्ष और जीवन की बाकी दर्ज बातों के पास।
 
-पिछली जाँच 2026-12-20 को हुई थी। स्रोतों सहित दोनों की तुलना देखें: [LifeWell और MyTherapy](https://lifewell.aoneahsan.com/compare/mytherapy)।
+पिछली जाँच 2026-12-20 को हुई थी। स्रोतों सहित दोनों की तुलना देखें: [LifeWell और MyTherapy](https://lifewellapp.com/compare/mytherapy)।
 
 ## MyTherapy की योजना से LifeWell तक
 
@@ -42,6 +42,6 @@ MyTherapy के मुखपृष्ठ पर हर व्यक्ति �
 |---|---|---|
 | MyTherapy | हमेशा मुफ़्त; दवा कंपनियों जैसे साझेदारों से वित्तपोषित | <a href="https://www.mytherapyapp.com/" target="_blank" rel="noopener noreferrer nofollow">उनका पृष्ठ</a> |
 
-LifeWell में भी मुफ़्त प्लान है। दूसरे प्लान [प्लान पृष्ठ](https://lifewell.aoneahsan.com/plans) पर हैं।
+LifeWell में भी मुफ़्त प्लान है। दूसरे प्लान [प्लान पृष्ठ](https://lifewellapp.com/plans) पर हैं।
 
 MyTherapy की अपनी साइट: <a href="https://www.mytherapyapp.com/" target="_blank" rel="noopener noreferrer nofollow">MyTherapy वेबसाइट</a>।

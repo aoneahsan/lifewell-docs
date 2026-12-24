@@ -14,7 +14,7 @@ TickTick puts tasks, habits and a calendar in one app on every platform, free, w
 
 LifeWell's calendar is for the people in it, and those people carry memories, a tree and health records.
 
-Last checked 2026-12-20. Both, row by row: [LifeWell and TickTick](https://lifewell.aoneahsan.com/compare/ticktick).
+Last checked 2026-12-20. Both, row by row: [LifeWell and TickTick](https://lifewellapp.com/compare/ticktick).
 
 ## Using TickTick and LifeWell together
 
@@ -45,6 +45,6 @@ Recordings made with Speak it stay private until you delete them.
 | Free | Free (9 lists, 99 tasks per list) | <a href="https://ticktick.com/about/upgrade" target="_blank" rel="noopener noreferrer nofollow">their page</a> |
 | Premium | $49.99 a year | <a href="https://ticktick.com/about/upgrade" target="_blank" rel="noopener noreferrer nofollow">their page</a> |
 
-LifeWell's prices: the [plans page](https://lifewell.aoneahsan.com/plans).
+LifeWell's prices: the [plans page](https://lifewellapp.com/plans).
 
 TickTick's upgrade page: <a href="https://ticktick.com/" target="_blank" rel="noopener noreferrer nofollow">TickTick website</a>.

@@ -45,6 +45,6 @@ sidebar_label: "छोटा परिचय"
 
 ## भरोसा करने से पहले सीधे जवाब कहाँ मिलेंगे
 
-चार सार्वजनिक पेज उन बातों का जवाब देते हैं जिन्हें लोग अपने जीवन का रिकॉर्ड ऐप को देने से पहले पूछते हैं: [`/privacy`](https://lifewell.aoneahsan.com/privacy) · [`/terms`](https://lifewell.aoneahsan.com/terms) · [`/permissions`](https://lifewell.aoneahsan.com/permissions) · [`/delete-account`](https://lifewell.aoneahsan.com/delete-account)।
+चार सार्वजनिक पेज उन बातों का जवाब देते हैं जिन्हें लोग अपने जीवन का रिकॉर्ड ऐप को देने से पहले पूछते हैं: [`/privacy`](https://lifewellapp.com/privacy) · [`/terms`](https://lifewellapp.com/terms) · [`/permissions`](https://lifewellapp.com/permissions) · [`/delete-account`](https://lifewellapp.com/delete-account)।
 
 ये पढ़ने के लिए लिखे गए हैं—भारी कानूनी शब्द, धारा की गिनती या दोबारा पढ़ना पड़े ऐसा वाक्य नहीं।

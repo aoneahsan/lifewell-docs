@@ -8,10 +8,10 @@ family, work, memories, and the everyday things that hold them together. Web and
 > its seventh area since 2026-09-11. The previous documentation described a removed platform, an unshipped
 > browser extension, a database the app no longer uses and an inverted analytics stack; all 108 pages were
 > deleted on 2026-09-08 and rewritten against the application's own source.
-> See [What changed in 3.0.0](https://lifewell-docs.aoneahsan.com/about/changelog).
+> See [What changed in 3.0.0](https://docs.lifewellapp.com/about/changelog).
 
-- **Live site**: <https://lifewell-docs.aoneahsan.com>
-- **App**: <https://lifewell.aoneahsan.com>
+- **Live site**: <https://docs.lifewellapp.com>
+- **App**: <https://lifewellapp.com>
 - **Developer**: Ahsan Mahmood — [aoneahsan@gmail.com](mailto:aoneahsan@gmail.com) · [aoneahsan.com](https://aoneahsan.com) · [LinkedIn](https://linkedin.com/in/aoneahsan)
 
 This repository contains **only the documentation source** (Docusaurus markdown and assets). The LifeWell
@@ -44,10 +44,10 @@ one place on the changelog.
 
 ## More from Zaions
 
-LifeWell keeps your people and moments together. The [other Zaions products](https://lifewell-docs.aoneahsan.com/ecosystem)
+LifeWell keeps your people and moments together. The [other Zaions products](https://docs.lifewellapp.com/ecosystem)
 each have their own job, from a call you want to find again to a route whose chosen stops need to stay put. The
 directory has grid, list and table views, with a page for each product. Read [why Ahsan Mahmood built
-LifeWell](https://lifewell-docs.aoneahsan.com/about-developer) and where the work has reached so far.
+LifeWell](https://docs.lifewellapp.com/about-developer) and where the work has reached so far.
 
 LifeWell — developed with love by the [Zaions team](https://zaions.com).
 
@@ -57,7 +57,7 @@ LifeWell — developed with love by the [Zaions team](https://zaions.com).
 - Local search via `@easyops-cn/docusaurus-search-local`.
 - Custom CSS using LifeWell's emerald/cyan brand palette, light and dark.
 - Yarn 4 with the `node-modules` linker.
-- Deployed to **GitHub Pages** (custom domain) by `deploy-pages.yml` — a push to `main` deploys.
+- Published by hand to **GitHub Pages** (custom domain) from the `gh-pages` branch. A push to `main` publishes nothing.
 
 ## Build and check
 
@@ -74,8 +74,8 @@ rather than shipping. There is no dev-server step in this project's workflow; in
 
 ## Deploy
 
-Pushing to `main` runs `.github/workflows/deploy-pages.yml`, which builds and publishes to GitHub Pages at
-`lifewell-docs.aoneahsan.com`. There is no manual deploy step and no Firebase project.
+Build, look at the build in a browser, then push the contents of `build/` to the `gh-pages` branch. GitHub Pages serves it at
+`docs.lifewellapp.com` (`static/CNAME`). There is no workflow: GitHub Actions is off in this repository.
 
 One search-discovery finding on this site is still open, and it is **owner-only**: the sitemap has not been
 submitted to Search Console. Every build publishes `/sitemap.xml` with 63 URLs, so it is a submission gap
@@ -90,7 +90,7 @@ rather than a build problem, and no agent can close it — it is row 3 of `docs/
 ## Contributing
 
 Improvements are welcome — typo fixes, clarifications, corrections. The guide is at
-[About → Contributing](https://lifewell-docs.aoneahsan.com/about/contributing). Open a PR or an issue.
+[About → Contributing](https://docs.lifewellapp.com/about/contributing). Open a PR or an issue.
 
 The one rule: **a page may only describe what the product actually does.**
 

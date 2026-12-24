@@ -22,14 +22,14 @@ everything else around them to help your life go well* (people first, OD-113, 20
 wellness app", OD-25). Built with **Docusaurus 3**. This repo is **documentation source only** and is itself **public**
 (CC-BY-4.0 content; no secrets, no private tooling names, ever).
 
-- Live docs: https://lifewell-docs.aoneahsan.com · App: https://lifewell.aoneahsan.com (`com.aoneahsan.lifewell`)
+- Live docs: https://docs.lifewellapp.com · App: https://lifewellapp.com (`com.aoneahsan.lifewell`)
 - Repo: https://github.com/aoneahsan/lifewell-docs (`main`, remote `o`)
 - License: content **CC-BY-4.0**; embedded snippets MIT; "LifeWell" name/logo reserved.
 
 ## 🔴 Four things that will break if you do not know them
 
 1. 🔴 **THE DOCS ARE SERVED FROM THE SITE ROOT — `routeBasePath: '/'`, and it is load-bearing.** The app
-   links to `https://lifewell-docs.aoneahsan.com/reference/export-format` from its export screen
+   links to `https://docs.lifewellapp.com/reference/export-format` from its export screen
    (`../lifewell/src/features/export/components/states.tsx`). That link **already ships**, so with the
    default `docs` base the page would sit at `/docs/reference/export-format` and the shipped link would 404
    in production. Never restore the `docs` prefix. Every old `/docs/**` address is redirected by

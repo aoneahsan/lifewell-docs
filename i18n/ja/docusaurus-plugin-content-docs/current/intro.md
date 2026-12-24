@@ -37,7 +37,7 @@ LifeWellは健康管理だけを目的としたアプリではありません。
 
 | | |
 |---|---|
-| ウェブ | [lifewell.aoneahsan.com](https://lifewell.aoneahsan.com)を現在のブラウザーで開けます。 |
+| ウェブ | [lifewellapp.com](https://lifewellapp.com)を現在のブラウザーで開けます。 |
 | Android | 同じアプリのCapacitorビルドです。詳しくは[Android](./platforms/android.md)をご覧ください。 |
 | iOS | [2026年7月16日に提供を終了しました](./platforms/ios.md)。Apple Developerアカウントもありません。 |
 | ブラウザー拡張機能 | [ChromeとFirefox向けに完成しています](./platforms/browser-extension.md)が、どちらのストアでもまだ公開されていません。 |

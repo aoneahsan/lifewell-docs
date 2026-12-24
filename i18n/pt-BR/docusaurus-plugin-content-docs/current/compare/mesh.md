@@ -14,7 +14,7 @@ O Mesh ajuda a manter uma rede profissional ativa. Importa contatos de e-mail, L
 
 O LifeWell é para familiares e amigos, não para uma rede profissional. Memórias e saúde ficam junto de cada pessoa, e o plano gratuito dispensa cartão.
 
-Última conferência: 20/12/2026. Compare os dois em [LifeWell e Mesh](https://lifewell.aoneahsan.com/compare/mesh).
+Última conferência: 20/12/2026. Compare os dois em [LifeWell e Mesh](https://lifewellapp.com/compare/mesh).
 
 ## Escolher familiares e amigos entre os contatos do Mesh
 
@@ -44,6 +44,6 @@ O Mesh tem aplicativo iOS. O LifeWell não; no iPhone, funciona pelo Safari.
 | Team | US$ 40 por mês por vaga, mostrado com 18% de desconto | <a href="https://me.sh/pricing" target="_blank" rel="noopener noreferrer nofollow">página oficial</a> |
 | Enterprise | Valor não informado; somente orçamento | <a href="https://me.sh/pricing" target="_blank" rel="noopener noreferrer nofollow">página oficial</a> |
 
-O plano Gratuito do LifeWell não pede cartão. Veja os pagos na [página de planos](https://lifewell.aoneahsan.com/plans).
+O plano Gratuito do LifeWell não pede cartão. Veja os pagos na [página de planos](https://lifewellapp.com/plans).
 
 Fonte: <a href="https://me.sh/" target="_blank" rel="noopener noreferrer nofollow">site do Mesh</a>.

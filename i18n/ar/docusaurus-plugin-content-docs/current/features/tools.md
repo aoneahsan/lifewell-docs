@@ -8,7 +8,7 @@ sidebar_position: 11
 
 # الأدوات والحاسبات \{#tools-and-calculators}
 
-صفحة [`/tools`](https://lifewell.aoneahsan.com/tools) دليل. معظم أدواتها موجودة على [ZTools](https://ztools.zaions.com)، وهو موقع منفصل لحاسبات لا تحفظ سجلاً، وتنقلك البطاقة إلى الأداة هناك.
+صفحة [`/tools`](https://lifewellapp.com/tools) دليل. معظم أدواتها موجودة على [ZTools](https://ztools.zaions.com)، وهو موقع منفصل لحاسبات لا تحفظ سجلاً، وتنقلك البطاقة إلى الأداة هناك.
 
 هذا مقصود. لا نعيد بناء حاسبة موجودة في مكان يُصان بالفعل.
 
@@ -33,7 +33,7 @@ sidebar_position: 11
 
 ## `/health-tools`
 
-يفهرس [`/health-tools`](https://lifewell.aoneahsan.com/health-tools) السجلات الصحية التي يمكنك حفظها في LifeWell.
+يفهرس [`/health-tools`](https://lifewellapp.com/health-tools) السجلات الصحية التي يمكنك حفظها في LifeWell.
 
 :::note[أُزيلت أرقام الشعبية]
 كانت نسخة 2.x تعرض بجانب كل أداة رقماً لحجم البحث، مثل *3.2M*، وترتب القائمة بناء عليه. لم تكن لهذه الأرقام مصادر؛ اختُلقت. أُزيلت من 3.0.0، وصار الترتيب مبنياً على معلومات فعلية.

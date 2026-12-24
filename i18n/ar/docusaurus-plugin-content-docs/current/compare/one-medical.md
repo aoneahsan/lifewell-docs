@@ -14,7 +14,7 @@ One Medical عيادة بحد ذاتها: عضوية للرعاية الأولي
 
 LifeWell ليس خدمة علاج. إنه سجلك الشخصي المجاني للمواعيد والصحة عبر العيادات، بجانب الأشخاص في حياتك.
 
-آخر مراجعة في 2026-12-20. [مقارنة LifeWell وOne Medical بالمصادر](https://lifewell.aoneahsan.com/compare/one-medical).
+آخر مراجعة في 2026-12-20. [مقارنة LifeWell وOne Medical بالمصادر](https://lifewellapp.com/compare/one-medical).
 
 ## حفظ سجل زيارات One Medical بنفسك \{#keeping-your-own-record-of-one-medical-visits}
 
@@ -41,6 +41,6 @@ LifeWell ليس خدمة علاج. إنه سجلك الشخصي المجاني �
 |---|---|---|
 | Membership | $99 سنوياً مع Amazon Prime، أو $27 لكل 3 أشهر؛ تُفوتر الزيارات في العيادة وعبر الفيديو بصورة منفصلة، عليك أو على تأمينك | <a href="https://www.onemedical.com/membership/" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
 
-LifeWell مجاني في فئته المجانية؛ تظهر Pro وFamily في [صفحة الخطط](https://lifewell.aoneahsan.com/plans).
+LifeWell مجاني في فئته المجانية؛ تظهر Pro وFamily في [صفحة الخطط](https://lifewellapp.com/plans).
 
 صفحة عضوية One Medical: <a href="https://www.onemedical.com/" target="_blank" rel="noopener noreferrer nofollow">موقع One Medical</a>.

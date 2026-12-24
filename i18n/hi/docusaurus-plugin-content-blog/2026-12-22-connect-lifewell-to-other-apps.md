@@ -4,7 +4,7 @@ title: "कैलेंडर फ़ीड, API, MCP और वेबहुक"
 authors:
   - name: "LifeWell टीम"
     title: "LifeWell बनाने और सँभालने वाले लोग"
-    url: https://lifewell.aoneahsan.com
+    url: https://lifewellapp.com
     image_url: /img/logo.svg
 topics: [lifewell, release]
 description: "19 नवंबर 2026 से आपका LifeWell रिकॉर्ड दूसरे ऐप तक पहुँच सकता है: कैलेंडर फ़ीड, API के लिए एक्सेस टोकन, AI सहायकों के लिए MCP सर्वर, और वेबहुक।"

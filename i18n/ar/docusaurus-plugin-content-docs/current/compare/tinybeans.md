@@ -14,7 +14,7 @@ Tinybeans دفتر صور خاص لأيام الطفل. يتابع الأجدا�
 
 صُمم LifeWell ليستمر بعد الطفولة. يرافق الأشخاص أنفسهم بشجرة عائلتهم وذكرياتهم وصحتهم، وتفاصيل خطته المجانية منشورة كاملة.
 
-آخر تحقق: 2026-12-20. المقارنة في التطبيق: [LifeWell وTinybeans](https://lifewell.aoneahsan.com/compare/tinybeans).
+آخر تحقق: 2026-12-20. المقارنة في التطبيق: [LifeWell وTinybeans](https://lifewellapp.com/compare/tinybeans).
 
 ## حين تصبح صور الطفل سجلاً للأسرة \{#when-the-baby-photos-become-a-family-record}
 

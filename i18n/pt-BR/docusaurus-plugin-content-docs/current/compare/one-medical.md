@@ -14,7 +14,7 @@ O One Medical é o próprio consultório: uma assinatura de atenção primária 
 
 O LifeWell não presta atendimento. É um registro que você mantém de compromissos e saúde em diferentes clínicas, gratuitamente, junto das pessoas da sua vida.
 
-Última conferência: 20/12/2026. Veja os dois com fontes em [LifeWell e One Medical](https://lifewell.aoneahsan.com/compare/one-medical).
+Última conferência: 20/12/2026. Veja os dois com fontes em [LifeWell e One Medical](https://lifewellapp.com/compare/one-medical).
 
 ## Guardar seu próprio registro das consultas
 
@@ -41,6 +41,6 @@ A página da assinatura One Medical não declarava registro por pessoa, árvore 
 |---|---|---|
 | Membership | US$ 99 por ano com Amazon Prime, ou US$ 27 por 3 meses; consultas presenciais e por vídeo são cobradas separadamente, de você ou do seu seguro | <a href="https://www.onemedical.com/membership/" target="_blank" rel="noopener noreferrer nofollow">página oficial</a> |
 
-O plano Gratuito do LifeWell não cobra. Pro e Família estão na [página de planos](https://lifewell.aoneahsan.com/plans).
+O plano Gratuito do LifeWell não cobra. Pro e Família estão na [página de planos](https://lifewellapp.com/plans).
 
 Fonte: <a href="https://www.onemedical.com/" target="_blank" rel="noopener noreferrer nofollow">site do One Medical</a>.

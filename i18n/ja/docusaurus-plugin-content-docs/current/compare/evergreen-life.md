@@ -14,7 +14,7 @@ Evergreen Lifeは、イングランドのかかりつけ医に登録している
 
 LifeWellはイングランド以外に住む人や、自分で記録を書き、大切な人それぞれの情報を思い出や家系図とともに置きたい人に向いています。
 
-最終確認日：2026-12-20。項目ごとの比較は[LifeWellとEvergreen Life](https://lifewell.aoneahsan.com/compare/evergreen-life)をご覧ください。
+最終確認日：2026-12-20。項目ごとの比較は[LifeWellとEvergreen Life](https://lifewellapp.com/compare/evergreen-life)をご覧ください。
 
 ## かかりつけ医の記録と併用する
 
@@ -42,6 +42,6 @@ Evergreen Lifeのホームページには、人物ごとの記録、家系図、
 |---|---|---|
 | Evergreen Lifeアプリ | 無料（無料アプリと明記） | <a href="https://www.evergreen-life.co.uk/" target="_blank" rel="noopener noreferrer nofollow">出典</a> |
 
-LifeWellは無料で始められます。ProとFamilyは[プランページ](https://lifewell.aoneahsan.com/plans)で説明しています。
+LifeWellは無料で始められます。ProとFamilyは[プランページ](https://lifewellapp.com/plans)で説明しています。
 
 Evergreen Lifeのページ：<a href="https://www.evergreen-life.co.uk/" target="_blank" rel="noopener noreferrer nofollow">Evergreen LifeのWebサイト</a>。

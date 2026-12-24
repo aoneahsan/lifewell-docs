@@ -14,7 +14,7 @@ TickTick कामों, आदतों और कैलेंडर को �
 
 LifeWell का कैलेंडर उसमें जुड़े लोगों के लिए है। उन्हीं लोगों के साथ यादें, वंशवृक्ष और स्वास्थ्य रिकॉर्ड भी रहते हैं।
 
-पिछली जाँच 2026-12-20 को हुई थी। पंक्ति-दर-पंक्ति मिलान देखें: [LifeWell और TickTick](https://lifewell.aoneahsan.com/compare/ticktick)।
+पिछली जाँच 2026-12-20 को हुई थी। पंक्ति-दर-पंक्ति मिलान देखें: [LifeWell और TickTick](https://lifewellapp.com/compare/ticktick)।
 
 ## TickTick और LifeWell साथ इस्तेमाल करना
 
@@ -45,6 +45,6 @@ Speak it से बनी रिकॉर्डिंग आपके मिट�
 | Free | मुफ़्त; 9 सूचियाँ, हर सूची में 99 काम | <a href="https://ticktick.com/about/upgrade" target="_blank" rel="noopener noreferrer nofollow">उनका पृष्ठ</a> |
 | Premium | $49.99 सालाना | <a href="https://ticktick.com/about/upgrade" target="_blank" rel="noopener noreferrer nofollow">उनका पृष्ठ</a> |
 
-LifeWell की कीमतें [प्लान पृष्ठ](https://lifewell.aoneahsan.com/plans) पर हैं।
+LifeWell की कीमतें [प्लान पृष्ठ](https://lifewellapp.com/plans) पर हैं।
 
 TickTick के अपग्रेड पृष्ठ का स्रोत: <a href="https://ticktick.com/" target="_blank" rel="noopener noreferrer nofollow">TickTick वेबसाइट</a>।

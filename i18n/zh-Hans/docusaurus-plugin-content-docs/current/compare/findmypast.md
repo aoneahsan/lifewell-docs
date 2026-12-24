@@ -14,7 +14,7 @@ Findmypast 是以英国和爱尔兰为中心的家谱订阅服务，收录人口
 
 LifeWell 不搜索档案。它用免费方案记录您现在的家人，家族树只显示您亲手加入的人。
 
-最后核查：2026-12-22。两款产品的对比见 [LifeWell 与 Findmypast](https://lifewell.aoneahsan.com/compare/findmypast)。
+最后核查：2026-12-22。两款产品的对比见 [LifeWell 与 Findmypast](https://lifewellapp.com/compare/findmypast)。
 
 ## 从 Findmypast 家族树开始
 
@@ -44,6 +44,6 @@ LifeWell 不能打印它绘制的家族树。
 | Explore | 每月 £10.83 起（按半年付款折算的月费） | <a href="https://www.findmypast.co.uk/subscribe" target="_blank" rel="noopener noreferrer nofollow">来源</a> |
 | Everything | 每月 £14.16 起，为按年付款折算的月费 | <a href="https://www.findmypast.co.uk/subscribe" target="_blank" rel="noopener noreferrer nofollow">来源</a> |
 
-LifeWell 从免费方案起的费用见[方案页面](https://lifewell.aoneahsan.com/plans)。
+LifeWell 从免费方案起的费用见[方案页面](https://lifewellapp.com/plans)。
 
 Findmypast 官方页面：<a href="https://www.findmypast.co.uk/" target="_blank" rel="noopener noreferrer nofollow">Findmypast</a>。

@@ -14,7 +14,7 @@ MyTherapy is free medication reminders and an intake diary, paid for through par
 
 LifeWell keeps the medication record with the person — their memories, the family tree, and everything else you keep about your life.
 
-Last checked 2026-12-20. Both, with sources: [LifeWell and MyTherapy](https://lifewell.aoneahsan.com/compare/mytherapy).
+Last checked 2026-12-20. Both, with sources: [LifeWell and MyTherapy](https://lifewellapp.com/compare/mytherapy).
 
 ## From MyTherapy's plan to LifeWell
 
@@ -42,6 +42,6 @@ MyTherapy's home page did not mention a record per person, a family tree, memori
 |---|---|---|
 | MyTherapy | Free (always free; funded through partners such as pharmaceutical companies) | <a href="https://www.mytherapyapp.com/" target="_blank" rel="noopener noreferrer nofollow">their page</a> |
 
-LifeWell has a free plan as well; the rest are on the [plans page](https://lifewell.aoneahsan.com/plans).
+LifeWell has a free plan as well; the rest are on the [plans page](https://lifewellapp.com/plans).
 
 MyTherapy's own site: <a href="https://www.mytherapyapp.com/" target="_blank" rel="noopener noreferrer nofollow">MyTherapy website</a>.

@@ -14,7 +14,7 @@ One Medical is the doctor's office itself: a US primary-care membership with in-
 
 LifeWell is not care. It is your own record of appointments and health across every clinic, free, kept with the people in your life.
 
-Last checked 2026-12-20. Both products, with sources: [LifeWell and One Medical](https://lifewell.aoneahsan.com/compare/one-medical).
+Last checked 2026-12-20. Both products, with sources: [LifeWell and One Medical](https://lifewellapp.com/compare/one-medical).
 
 ## Keeping your own record of One Medical visits
 
@@ -41,6 +41,6 @@ One Medical's membership page did not state a record per person, a family tree, 
 |---|---|---|
 | Membership | $99 a year (with Amazon Prime, or $27 for 3 months; in-office and video visits are billed separately to you or your insurance) | <a href="https://www.onemedical.com/membership/" target="_blank" rel="noopener noreferrer nofollow">their page</a> |
 
-LifeWell costs nothing on Free; Pro and Family are on the [plans page](https://lifewell.aoneahsan.com/plans).
+LifeWell costs nothing on Free; Pro and Family are on the [plans page](https://lifewellapp.com/plans).
 
 One Medical's membership page: <a href="https://www.onemedical.com/" target="_blank" rel="noopener noreferrer nofollow">One Medical website</a>.

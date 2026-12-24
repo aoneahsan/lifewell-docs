@@ -46,7 +46,7 @@ sidebar_label: "مراحل الحياة"
 
 ## أسماء الأطفال \{#baby-names}
 
-[`/baby-names`](https://lifewell.aoneahsan.com/baby-names) صفحة عامة، لا تحتاج إلى حساب ولا تحفظ عنك شيئاً.
+[`/baby-names`](https://lifewellapp.com/baby-names) صفحة عامة، لا تحتاج إلى حساب ولا تحفظ عنك شيئاً.
 
 ## مشاركة مرحلة مع شخص \{#sharing-a-stage-with-someone}
 

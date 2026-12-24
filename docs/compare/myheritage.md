@@ -14,7 +14,7 @@ MyHeritage builds a large ancestral tree — free up to 250 people — and sells
 
 LifeWell is made for the generations who are alive now. Their memories, health and appointments sit in the same record as the tree.
 
-Last checked 2026-12-20. The same facts, laid out on the app: [LifeWell and MyHeritage](https://lifewell.aoneahsan.com/compare/myheritage).
+Last checked 2026-12-20. The same facts, laid out on the app: [LifeWell and MyHeritage](https://lifewellapp.com/compare/myheritage).
 
 ## Moving the people you still talk to
 
@@ -48,6 +48,6 @@ LifeWell shows its tree on screen and cannot print it.
 | Complete | $299 a year (1st year $199) | <a href="https://www.myheritage.com/pricing" target="_blank" rel="noopener noreferrer nofollow">their page</a> |
 | Omni | $399 a year (1st year $239) | <a href="https://www.myheritage.com/pricing" target="_blank" rel="noopener noreferrer nofollow">their page</a> |
 
-For LifeWell, see the [plans page](https://lifewell.aoneahsan.com/plans).
+For LifeWell, see the [plans page](https://lifewellapp.com/plans).
 
 The first-year prices are MyHeritage's own offer — check them here: <a href="https://www.myheritage.com/" target="_blank" rel="noopener noreferrer nofollow">MyHeritage website</a>.

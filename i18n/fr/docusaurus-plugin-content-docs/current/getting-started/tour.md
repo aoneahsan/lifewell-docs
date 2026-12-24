@@ -45,6 +45,6 @@ Le menu de gauche suit les [sept espaces](../domains/overview.md). Il ne montre 
 
 ## Les réponses sans détour \{#where-the-honest-answers-are}
 
-Quatre pages publiques répondent aux questions à se poser avant de confier une partie de sa vie à une application : [`/privacy`](https://lifewell.aoneahsan.com/privacy) · [`/terms`](https://lifewell.aoneahsan.com/terms) · [`/permissions`](https://lifewell.aoneahsan.com/permissions) · [`/delete-account`](https://lifewell.aoneahsan.com/delete-account).
+Quatre pages publiques répondent aux questions à se poser avant de confier une partie de sa vie à une application : [`/privacy`](https://lifewellapp.com/privacy) · [`/terms`](https://lifewellapp.com/terms) · [`/permissions`](https://lifewellapp.com/permissions) · [`/delete-account`](https://lifewellapp.com/delete-account).
 
 Elles sont écrites pour être lues : aucun terme défini en majuscules, aucune suite de clauses numérotées, aucune phrase qui oblige à revenir en arrière.

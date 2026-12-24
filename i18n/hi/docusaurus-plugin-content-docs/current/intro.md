@@ -37,7 +37,7 @@ LifeWell स्वास्थ्य ट्रैकर नहीं है। �
 
 | | |
 |---|---|
-| वेब | मौजूदा ब्राउज़र में [lifewell.aoneahsan.com](https://lifewell.aoneahsan.com) पर |
+| वेब | मौजूदा ब्राउज़र में [lifewellapp.com](https://lifewellapp.com) पर |
 | Android | उसी ऐप का Capacitor बिल्ड—[Android](./platforms/android.md) देखें |
 | iOS | [2026-07-16 को हटाया गया](./platforms/ios.md); उसके लिए Apple Developer खाता नहीं है |
 | ब्राउज़र एक्सटेंशन | [Chrome और Firefox के लिए बना है](./platforms/browser-extension.md), अभी किसी स्टोर में नहीं |

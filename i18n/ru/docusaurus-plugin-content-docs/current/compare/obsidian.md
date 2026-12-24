@@ -14,7 +14,7 @@ Obsidian хранит заметки обычными файлами на ваш
 
 LifeWell даёт готовую структуру: люди, дерево, воспоминания, здоровье и встречи уже связаны между собой.
 
-Последняя проверка: 20 декабря 2026 г. Сравнение: [LifeWell и Obsidian](https://lifewell.aoneahsan.com/compare/obsidian).
+Последняя проверка: 20 декабря 2026 г. Сравнение: [LifeWell и Obsidian](https://lifewellapp.com/compare/obsidian).
 
 ## От хранилища заметок к журналу
 
@@ -47,6 +47,6 @@ LifeWell даёт готовую структуру: люди, дерево, в�
 | Catalyst | Разовый платёж $25 | <a href="https://obsidian.md/pricing" target="_blank" rel="noopener noreferrer nofollow">страница цен</a> |
 | Commercial | $50 в год на человека | <a href="https://obsidian.md/pricing" target="_blank" rel="noopener noreferrer nofollow">страница цен</a> |
 
-Планы LifeWell Free, Pro и Family — на [странице планов](https://lifewell.aoneahsan.com/plans).
+Планы LifeWell Free, Pro и Family — на [странице планов](https://lifewellapp.com/plans).
 
 Страница Obsidian: <a href="https://obsidian.md/" target="_blank" rel="noopener noreferrer nofollow">obsidian.md</a>.

@@ -14,7 +14,7 @@ Remento сохраняет голос родителя. Он присылает 
 
 LifeWell не создаёт книгу. Это бесплатное место для людей, их воспоминаний, дерева и встреч.
 
-Последняя проверка: 20 декабря 2026 г. Все приведённые факты также есть в сравнении [LifeWell и Remento](https://lifewell.aoneahsan.com/compare/remento).
+Последняя проверка: 20 декабря 2026 г. Все приведённые факты также есть в сравнении [LifeWell и Remento](https://lifewellapp.com/compare/remento).
 
 ## После того как главы записаны
 
@@ -44,6 +44,6 @@ LifeWell не печатает книги или деревья.
 |---|---|---|
 | Life Story Book | $84 в год по текущему праздничному предложению, обычно $99: первый год с одной книгой в твёрдом переплёте; продление за $99 в год или $12 в месяц; дополнительные книги по $69 | <a href="https://www.remento.co/" target="_blank" rel="noopener noreferrer nofollow">страница сервиса</a> |
 
-У LifeWell есть бесплатный план; платные — на [странице планов](https://lifewell.aoneahsan.com/plans).
+У LifeWell есть бесплатный план; платные — на [странице планов](https://lifewellapp.com/plans).
 
 Страница Remento: <a href="https://www.remento.co/" target="_blank" rel="noopener noreferrer nofollow">remento.co</a>.

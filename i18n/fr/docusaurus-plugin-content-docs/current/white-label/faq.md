@@ -13,7 +13,7 @@ last_update:
 
 ## Recevons-nous le code source avec une licence ? \{#do-we-get-the-source-code-with-a-licence}
 
-Non. Une licence donne accès à une copie de LifeWell exploitée pour vous, à votre nom. Le code source n’est transmis qu’en cas de [rachat](https://lifewell.aoneahsan.com/white-label/buyout).
+Non. Une licence donne accès à une copie de LifeWell exploitée pour vous, à votre nom. Le code source n’est transmis qu’en cas de [rachat](https://lifewellapp.com/white-label/buyout).
 
 ## Pouvez-vous aussi vendre LifeWell à une autre organisation ? \{#can-you-sell-lifewell-to-someone-else-as-well}
 
@@ -21,7 +21,7 @@ Oui, tant que personne ne l’a racheté intégralement. Une licence n’est pas
 
 ## Faut-il encore payer après un rachat ? \{#is-there-anything-to-pay-after-a-buyout}
 
-Oui, une redevance. L’acheteur nous verse chaque trimestre 7 % du chiffre d’affaires brut généré par LifeWell, hors taxe sur les ventes ou TVA collectée, avec un relevé des recettes. Elle reste due tant que LifeWell génère des revenus, même après une revente. Les [conditions de licence](https://lifewell.aoneahsan.com/white-label/license-terms#wlt-buyout) le précisent.
+Oui, une redevance. L’acheteur nous verse chaque trimestre 7 % du chiffre d’affaires brut généré par LifeWell, hors taxe sur les ventes ou TVA collectée, avec un relevé des recettes. Elle reste due tant que LifeWell génère des revenus, même après une revente. Les [conditions de licence](https://lifewellapp.com/white-label/license-terms#wlt-buyout) le précisent.
 
 ## Comment payons-nous ? \{#how-do-we-pay}
 
@@ -41,4 +41,4 @@ De votre domaine, du nom à afficher, d’un logo — de préférence en SVG —
 
 ## Pouvons-nous vous contacter avant d’acheter ? \{#can-we-ask-before-buying}
 
-Oui. Vous pouvez [demander un devis, un travail personnalisé ou un appel](https://lifewell.aoneahsan.com/white-label/custom-work).
+Oui. Vous pouvez [demander un devis, un travail personnalisé ou un appel](https://lifewellapp.com/white-label/custom-work).

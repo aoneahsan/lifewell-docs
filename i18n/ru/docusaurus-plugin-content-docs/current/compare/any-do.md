@@ -14,7 +14,7 @@ Any.do даёт семье общее место для домашних дел,
 
 LifeWell отличается составом семейного журнала: дерево, воспоминания, заметки о здоровье и встречи каждого человека.
 
-Последняя проверка: 20 декабря 2026 г. Оба продукта на одной странице: [LifeWell и Any.do](https://lifewell.aoneahsan.com/compare/any-do).
+Последняя проверка: 20 декабря 2026 г. Оба продукта на одной странице: [LifeWell и Any.do](https://lifewellapp.com/compare/any-do).
 
 ## Как разделить семейные сведения
 
@@ -42,6 +42,6 @@ LifeWell отличается составом семейного журнала
 | Family | $8.33 в месяц за четверых при оплате за год | <a href="https://www.any.do/pricing" target="_blank" rel="noopener noreferrer nofollow">страница цен</a> |
 | Teams | $4.99 в месяц на человека при оплате за год | <a href="https://www.any.do/pricing" target="_blank" rel="noopener noreferrer nofollow">страница цен</a> |
 
-План Family и другие планы LifeWell описаны на [странице планов](https://lifewell.aoneahsan.com/plans).
+План Family и другие планы LifeWell описаны на [странице планов](https://lifewellapp.com/plans).
 
 Страница Any.do: <a href="https://www.any.do/" target="_blank" rel="noopener noreferrer nofollow">any.do</a>.

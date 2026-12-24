@@ -13,7 +13,7 @@ last_update:
 
 ## 购买许可证会得到源码吗？
 
-不会。许可证让 LifeWell 以您的名称运行；只有[买断](https://lifewell.aoneahsan.com/white-label/buyout)才会转交源码。
+不会。许可证让 LifeWell 以您的名称运行；只有[买断](https://lifewellapp.com/white-label/buyout)才会转交源码。
 
 ## Zaions 还会把 LifeWell 卖给其他人吗？
 
@@ -21,7 +21,7 @@ last_update:
 
 ## 买断后还需付款吗？
 
-需要支付特许权使用费。买方每季度提交收入报表，并向我们支付 LifeWell 所产生总收入的 7%，不计代收的销售税或增值税。只要 LifeWell 继续产生收入，这项费用就持续存在；再次转售后仍须支付。详见[许可条款](https://lifewell.aoneahsan.com/white-label/license-terms#wlt-buyout)。
+需要支付特许权使用费。买方每季度提交收入报表，并向我们支付 LifeWell 所产生总收入的 7%，不计代收的销售税或增值税。只要 LifeWell 继续产生收入，这项费用就持续存在；再次转售后仍须支付。详见[许可条款](https://lifewellapp.com/white-label/license-terms#wlt-buyout)。
 
 ## 如何付款？
 
@@ -41,4 +41,4 @@ last_update:
 
 ## 购买前可以先咨询吗？
 
-可以。您可以[索取报价、咨询定制工作或预约通话](https://lifewell.aoneahsan.com/white-label/custom-work)。
+可以。您可以[索取报价、咨询定制工作或预约通话](https://lifewellapp.com/white-label/custom-work)。

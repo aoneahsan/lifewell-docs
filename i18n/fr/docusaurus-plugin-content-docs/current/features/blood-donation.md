@@ -11,7 +11,7 @@ sidebar_label: "Don de sang"
 
 ## L’annuaire \{#the-directory}
 
-[`/blood-donors`](https://lifewell.aoneahsan.com/blood-donors) est public. Aucun compte n’est nécessaire pour le consulter.
+[`/blood-donors`](https://lifewellapp.com/blood-donors) est public. Aucun compte n’est nécessaire pour le consulter.
 
 Une fiche affiche un groupe sanguin et une zone géographique générale. **Elle ne montre pas de numéro de téléphone.** C’est un choix de conception, pas une fonction encore à ajouter.
 

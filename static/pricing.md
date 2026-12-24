@@ -1,6 +1,6 @@
 # LifeWell plans
 
-LifeWell has Free, Pro and Family plans. Prices are in US dollars. The [plans guide](https://lifewell-docs.aoneahsan.com/plans) explains each limit and the current purchase paths; the [app plans page](https://lifewell.aoneahsan.com/plans) is the live version.
+LifeWell has Free, Pro and Family plans. Prices are in US dollars. The [plans guide](https://docs.lifewellapp.com/plans) explains each limit and the current purchase paths; the [app plans page](https://lifewellapp.com/plans) is the live version.
 
 | Plan | Monthly | Yearly | Seats |
 | --- | ---: | ---: | ---: |

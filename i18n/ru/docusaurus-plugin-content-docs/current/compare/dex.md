@@ -14,7 +14,7 @@ Dex — цифровая картотека контактов. Она соби�
 
 LifeWell — бесплатный журнал о важных вам людях: рядом с каждым именем могут быть семейное дерево, сведения о здоровье и встречи.
 
-Последняя проверка: 20 декабря 2026 г. Сравнение: [LifeWell и Dex](https://lifewell.aoneahsan.com/compare/dex).
+Последняя проверка: 20 декабря 2026 г. Сравнение: [LifeWell и Dex](https://lifewellapp.com/compare/dex).
 
 ## От картотеки к журналу
 
@@ -47,6 +47,6 @@ LifeWell — бесплатный журнал о важных вам людях
 | Professional | $20 в месяц при оплате за год; $27 при оплате за квартал, $34 при помесячной оплате | <a href="https://getdex.com/pricing" target="_blank" rel="noopener noreferrer nofollow">страница цен</a> |
 | Team | $39 в месяц за место при оплате за год ($468 в год); $49 при помесячной оплате | <a href="https://getdex.com/pricing" target="_blank" rel="noopener noreferrer nofollow">страница цен</a> |
 
-Цены LifeWell — на [странице планов](https://lifewell.aoneahsan.com/plans).
+Цены LifeWell — на [странице планов](https://lifewellapp.com/plans).
 
 Страница Dex: <a href="https://getdex.com/" target="_blank" rel="noopener noreferrer nofollow">getdex.com</a>.

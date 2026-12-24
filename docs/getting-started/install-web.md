@@ -8,14 +8,14 @@ sidebar_position: 1
 
 # Use LifeWell on the web
 
-There is nothing to install. Open [lifewell.aoneahsan.com](https://lifewell.aoneahsan.com) and sign in.
+There is nothing to install. Open [lifewellapp.com](https://lifewellapp.com) and sign in.
 
 ## Signing in
 
 **Google is the only way in.** There is no email-and-password form, and that is deliberate rather than
 unfinished: we never see or store a password, because there is no password to store.
 
-1. Open [lifewell.aoneahsan.com](https://lifewell.aoneahsan.com).
+1. Open [lifewellapp.com](https://lifewellapp.com).
 2. Choose **Continue with Google**.
 3. Pick the Google account you want the record kept under.
 

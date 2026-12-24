@@ -14,7 +14,7 @@ O Any.do oferece à família um espaço compartilhado gratuito para tarefas dom�
 
 A diferença está no que os registros de uma família guardam: árvore, memórias, informações de saúde e compromissos de cada pessoa.
 
-Última conferência: 20/12/2026. Veja os dois lado a lado em [LifeWell e Any.do](https://lifewell.aoneahsan.com/compare/any-do).
+Última conferência: 20/12/2026. Veja os dois lado a lado em [LifeWell e Any.do](https://lifewellapp.com/compare/any-do).
 
 ## Dividir o espaço da família
 
@@ -42,6 +42,6 @@ A página de preços do Any.do não mencionava registro por pessoa, árvore gene
 | Family | US$ 8,33 por mês para quatro pessoas, com cobrança anual | <a href="https://www.any.do/pricing" target="_blank" rel="noopener noreferrer nofollow">página oficial</a> |
 | Teams | US$ 4,99 por mês por pessoa, com cobrança anual | <a href="https://www.any.do/pricing" target="_blank" rel="noopener noreferrer nofollow">página oficial</a> |
 
-O plano Família e os demais planos do LifeWell estão na [página de planos](https://lifewell.aoneahsan.com/plans).
+O plano Família e os demais planos do LifeWell estão na [página de planos](https://lifewellapp.com/plans).
 
 Confira o preço atual na fonte: <a href="https://www.any.do/" target="_blank" rel="noopener noreferrer nofollow">site do Any.do</a>.

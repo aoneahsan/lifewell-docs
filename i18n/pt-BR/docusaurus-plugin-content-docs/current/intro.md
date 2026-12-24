@@ -37,7 +37,7 @@ Seis das sete áreas podem ser [desativadas](./domains/overview.md#desativar-uma
 
 | | |
 |---|---|
-| Web | Em qualquer navegador atual, em [lifewell.aoneahsan.com](https://lifewell.aoneahsan.com) |
+| Web | Em qualquer navegador atual, em [lifewellapp.com](https://lifewellapp.com) |
 | Android | A mesma aplicação, empacotada com Capacitor. Veja [Android](./platforms/android.md) |
 | iOS | [Removido em 16 de julho de 2026](./platforms/ios.md). Não há uma conta de desenvolvedor Apple para o aplicativo |
 | Extensão do navegador | [Criada para Chrome e Firefox](./platforms/browser-extension.md), mas ainda fora das lojas |

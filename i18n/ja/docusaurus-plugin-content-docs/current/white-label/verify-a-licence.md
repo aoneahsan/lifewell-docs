@@ -12,7 +12,7 @@ sidebar_label: "ライセンスを確認する"
 
 # ライセンスを確認する
 
-LifeWellのライセンス版にはキーがあり、そのウェブサイトの`/.well-known/lifewell-white-label-license.json`にライセンスファイルが置かれます。[確認ページ](https://lifewell.aoneahsan.com/verify-license)では、どちらからでも調べられます。答えは確認対象のコピーではなく、私たちのライセンスサービスから届きます。
+LifeWellのライセンス版にはキーがあり、そのウェブサイトの`/.well-known/lifewell-white-label-license.json`にライセンスファイルが置かれます。[確認ページ](https://lifewellapp.com/verify-license)では、どちらからでも調べられます。答えは確認対象のコピーではなく、私たちのライセンスサービスから届きます。
 
 ## キーで調べる
 
