@@ -42,11 +42,11 @@ LifeWell اپنا شجرہ اسکرین پر دکھاتا ہے، چھاپ نہی
 | پلان | قیمت | ماخذ |
 |---|---|---|
 | Free | مفت (250 لوگوں تک خاندانی شجرہ) | <a href="https://www.myheritage.com/pricing" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
-| Premium | $129 سالانہ (پہلا سال $89؛ شجرہ 2,500 لوگوں تک) | <a href="https://www.myheritage.com/pricing" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
-| PremiumPlus | $209 سالانہ (پہلا سال $149) | <a href="https://www.myheritage.com/pricing" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
-| Data | $189 سالانہ (پہلا سال $129) | <a href="https://www.myheritage.com/pricing" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
-| Complete | $299 سالانہ (پہلا سال $199) | <a href="https://www.myheritage.com/pricing" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
-| Omni | $399 سالانہ (پہلا سال $239) | <a href="https://www.myheritage.com/pricing" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
+| Premium | ‎$129 سالانہ (پہلا سال ‎$89؛ شجرہ 2,500 لوگوں تک) | <a href="https://www.myheritage.com/pricing" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
+| PremiumPlus | ‎$209 سالانہ (پہلا سال ‎$149) | <a href="https://www.myheritage.com/pricing" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
+| Data | ‎$189 سالانہ (پہلا سال ‎$129) | <a href="https://www.myheritage.com/pricing" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
+| Complete | ‎$299 سالانہ (پہلا سال ‎$199) | <a href="https://www.myheritage.com/pricing" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
+| Omni | ‎$399 سالانہ (پہلا سال ‎$239) | <a href="https://www.myheritage.com/pricing" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
 
 LifeWell کے لیے [پلانز کا صفحہ](https://lifewell.aoneahsan.com/plans) دیکھیں۔
 

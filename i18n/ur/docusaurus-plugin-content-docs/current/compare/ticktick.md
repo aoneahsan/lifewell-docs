@@ -43,7 +43,7 @@ Speak it کی ریکارڈنگ آپ کے حذف کرنے تک نجی رہتی ہ
 | منصوبہ | قیمت | ماخذ |
 |---|---|---|
 | Free | مفت (9 فہرستیں، ہر فہرست میں 99 کام) | <a href="https://ticktick.com/about/upgrade" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
-| Premium | $49.99 سالانہ | <a href="https://ticktick.com/about/upgrade" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
+| Premium | ‎$49.99 سالانہ | <a href="https://ticktick.com/about/upgrade" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
 
 LifeWell کی قیمتیں [منصوبوں کے صفحے](https://lifewell.aoneahsan.com/plans) پر ہیں۔
 

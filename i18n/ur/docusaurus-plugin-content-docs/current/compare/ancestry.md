@@ -44,9 +44,9 @@ Speak it کی ریکارڈنگ آپ کے لیے نجی رکھی جاتی ہے ا
 
 | منصوبہ | قیمت | ماخذ |
 |---|---|---|
-| U.S. Discovery | $24.99 ماہانہ؛ چھ ماہ کا اختیار $21.99 ماہانہ، ہر ماہ بل کے ساتھ چھ ماہ کی پابندی | <a href="https://www.ancestry.com/offers/subscribe" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
-| World Explorer | $39.99 ماہانہ؛ چھ ماہ کی پیشکش $24.83 ماہانہ، ہر ماہ بل کے ساتھ چھ ماہ کی پابندی (عام قیمت $32.99) | <a href="https://www.ancestry.com/offers/subscribe" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
-| All Access | موجودہ ماہانہ پیشکش $54.99 (عام قیمت $59.99)؛ چھ ماہ کی پیشکش $39.83 ماہانہ (عام قیمت $49.99)، ہر ماہ بل کے ساتھ چھ ماہ کی پابندی | <a href="https://www.ancestry.com/offers/subscribe" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
+| U.S. Discovery | ‎$24.99 ماہانہ؛ چھ ماہ کا اختیار ‎$21.99 ماہانہ، ہر ماہ بل کے ساتھ چھ ماہ کی پابندی | <a href="https://www.ancestry.com/offers/subscribe" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
+| World Explorer | ‎$39.99 ماہانہ؛ چھ ماہ کی پیشکش ‎$24.83 ماہانہ، ہر ماہ بل کے ساتھ چھ ماہ کی پابندی (عام قیمت ‎$32.99) | <a href="https://www.ancestry.com/offers/subscribe" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
+| All Access | موجودہ ماہانہ پیشکش ‎$54.99 (عام قیمت ‎$59.99)؛ چھ ماہ کی پیشکش ‎$39.83 ماہانہ (عام قیمت ‎$49.99)، ہر ماہ بل کے ساتھ چھ ماہ کی پابندی | <a href="https://www.ancestry.com/offers/subscribe" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
 
 LifeWell کی اپنی قیمتیں، مفت منصوبے سمیت، [منصوبوں کے صفحے](https://lifewell.aoneahsan.com/plans) پر ہیں۔
 

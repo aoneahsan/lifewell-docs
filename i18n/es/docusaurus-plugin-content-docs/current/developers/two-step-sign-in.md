@@ -25,7 +25,7 @@ Después de iniciar sesión con Google, LifeWell te pide un código de seis díg
 Al activar la función, LifeWell muestra **10 códigos de recuperación** una sola vez. Cada uno te permite entrar una vez si pierdes el teléfono o se borra. Descárgalos o guárdalos en un lugar distinto del teléfono.
 
 - Cada código solo sirve una vez.
-- Usar uno desactiva el inicio de sesión en dos pasos y te lleva directamente a configurarlo de nuevo en tu teléfono nuevo.
+- Usar uno te lleva directamente a configurar de nuevo el inicio de sesión en dos pasos en tu teléfono nuevo.
 - **Crear códigos nuevos** sustituye todo el conjunto y anula los anteriores. Antes tendrás que introducir un código actual.
 
 ## ¿Qué hace «Recordar este navegador durante 7 días»? \{#what-does-remember-this-browser-for-7-days-do}
@@ -35,9 +35,9 @@ Tras introducir un código, la pantalla ofrece **Recordar este navegador durante
 - **Desmarcada:** LifeWell vuelve a pedirte un código en el siguiente inicio de sesión.
 - **Marcada:** este navegador, en este dispositivo, omite el código durante 7 días desde ese momento. Otro navegador o dispositivo seguirá pidiéndolo.
 
-Cerrar sesión termina la confianza en ese navegador. **Ajustes → Seguridad → Navegadores de confianza** muestra cada navegador recordado, cuándo se añadió y cuándo vence. **Olvidar** elimina uno; **Olvidar todos** los elimina todos. Desactivar el inicio en dos pasos también los elimina.
+Cerrar sesión termina la confianza en ese navegador. **Ajustes → Seguridad → Navegadores que omiten el código** muestra cada navegador recordado, cuándo se añadió y cuándo vence. **Olvidar este navegador** elimina uno; **Olvidar todos los navegadores** los elimina todos. Desactivar el inicio en dos pasos también los elimina.
 
-Un navegador recordado sigue pidiendo un código para mostrar un token de acceso o el secreto de un webhook, cambiar la configuración de dos pasos y entrar en el panel de administración.
+Un navegador recordado sigue pidiendo un código para mostrar un token de acceso o el secreto de un webhook y para cambiar la configuración de dos pasos.
 
 ## ¿En qué otros momentos se pide un código? \{#where-else-does-it-ask-for-a-code}
 
@@ -47,4 +47,4 @@ Un navegador recordado sigue pidiendo un código para mostrar un token de acceso
 
 ## ¿Es obligatorio para administradores? \{#do-admins-have-to-use-it}
 
-Sí. Nadie puede abrir el [panel de administración](../admin.md) sin introducir un código en esa sesión. Un navegador recordado no basta.
+Sí. Las [páginas de administración](../admin.md) controlan cuentas y planes. Por eso, el personal inicia sesión con un código de una app de autenticación además de Google. El navegador que le pediste a LifeWell que recordara no lo pide durante 7 días, y aquí tampoco.

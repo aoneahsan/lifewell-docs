@@ -42,7 +42,7 @@ Journey کا ویب لنک ڈائری کا اندراج دکھاتا ہے۔ Life
 | پلان | قیمت | ماخذ |
 |---|---|---|
 | مفت نسخہ | مفت (غیر معینہ مدت تک استعمال ہو سکتا ہے) | <a href="https://journey.cloud/membership" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
-| Journey Membership | $4.17 ماہانہ (سالانہ بل) | <a href="https://journey.cloud/membership" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
+| Journey Membership | ‎$4.17 ماہانہ (سالانہ بل) | <a href="https://journey.cloud/membership" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
 
 LifeWell کے پلان [پلانز کے صفحے](https://lifewell.aoneahsan.com/plans) پر ہیں۔
 

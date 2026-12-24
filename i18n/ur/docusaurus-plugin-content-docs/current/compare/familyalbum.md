@@ -40,9 +40,9 @@ FamilyAlbum کے صفحات پر ہر شخص کا الگ ریکارڈ، خاند
 | پلان | قیمت | ماخذ |
 |---|---|---|
 | Free | مفت (غیر محدود ذخیرہ) | <a href="https://family-album.com/" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
-| Premium One | $2.99 ماہانہ (صرف رکن کے لیے) | <a href="https://family-album.com/premium" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
-| Premium Family | $5.99 ماہانہ (یا $59 سالانہ) | <a href="https://family-album.com/premium" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
-| Premium Family Pro | $10.99 ماہانہ (یا $109 سالانہ) | <a href="https://family-album.com/premium" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
+| Premium One | ‎$2.99 ماہانہ (صرف رکن کے لیے) | <a href="https://family-album.com/premium" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
+| Premium Family | ‎$5.99 ماہانہ (یا ‎$59 سالانہ) | <a href="https://family-album.com/premium" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
+| Premium Family Pro | ‎$10.99 ماہانہ (یا ‎$109 سالانہ) | <a href="https://family-album.com/premium" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
 
 LifeWell کے Free، Pro اور Family پلانز کی تفصیل [پلانز کے صفحے](https://lifewell.aoneahsan.com/plans) پر ہے۔
 

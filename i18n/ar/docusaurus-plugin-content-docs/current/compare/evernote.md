@@ -41,8 +41,8 @@ last_update:
 | الخطة | السعر | المصدر |
 |---|---|---|
 | مجاني | مجاني، بحد 50 ملاحظة وجهاز واحد تتم مزامنته | <a href="https://evernote.com/compare-plans" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
-| Starter | $99 سنوياً أو $14.99 شهرياً؛ حتى 1,000 ملاحظة و3 أجهزة | <a href="https://evernote.com/compare-plans" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
-| Advanced | $249.99 سنوياً أو $24.99 شهرياً | <a href="https://evernote.com/compare-plans" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
+| Starter | ‎$99 سنوياً أو ‎$14.99 شهرياً؛ حتى 1,000 ملاحظة و3 أجهزة | <a href="https://evernote.com/compare-plans" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
+| Advanced | ‎$249.99 سنوياً أو ‎$24.99 شهرياً | <a href="https://evernote.com/compare-plans" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
 
 لا تذكر صفحة الخطط التي راجعناها سعر Teams، لذلك لا ننسب إليه سعراً هنا.
 

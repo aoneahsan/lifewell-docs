@@ -63,8 +63,10 @@ get it back is a product with a hostage.
 
 ### On the web
 
-`/profile/premium` shows the plans and how to pay. Payment is arranged manually rather than through a card
-form: you pay, you tell us, and an administrator applies the plan against your claim with an end date.
+`/profile/premium` shows the plans and how to pay. Card payments go through Polar, which takes the payment as
+the reseller and sends your invoices. LifeWell never sees your card number. The plan renews until you cancel,
+and cancelling keeps it until the end of the period you paid for. Where it is offered, you can also transfer
+the money and tell us instead.
 
 ### On Android
 
@@ -72,13 +74,8 @@ On Android, purchases go through **Google Play Billing**, because Google require
 be sold that way. There is never a link inside the app to pay somewhere else, and the Android panel never
 shows a web price or compares the two.
 
-:::warning[Play Billing is built and not switched on]
-The purchase flow, the server verification and Google's renewal notifications are written, compiled and
-tested against recorded responses. **No real purchase has been made yet**, the Play service account is not
-configured, and the platform switch that turns the Play path on defaults to off. Until an internal-testing
-build has been through a genuine purchase on a device, treat the Android path as unproven — billing cannot be
-exercised at all outside a Play-signed build.
-:::
+When subscriptions are available in the app, Google Play handles the purchase in your currency. Your LifeWell
+plan follows your account, and you can manage that subscription in Google Play.
 
 ## What a plan actually gates
 
@@ -99,7 +96,9 @@ A [referral reward](./features/referrals.md) extends a paid plan rather than rep
 
 ## Changing or stopping
 
-- **Web** — the plan runs to its end date. There is no auto-renewal to cancel.
+- **Web** — A card subscription renews every month or every year until you cancel it, and cancelling keeps the
+  plan until the end of the period you paid for. A payment by bank transfer buys one period and does not renew
+  by itself — the plan steps back down on the date shown, unless you pay for another one.
 - **Android** — manage or cancel the subscription in Google Play, which is where the transaction lives.
   LifeWell has no cancel control of its own, because Google holds the transaction and a button
   wired to nothing is worse than no button.

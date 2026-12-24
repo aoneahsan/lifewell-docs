@@ -30,7 +30,7 @@ When you turn it on, LifeWell shows **10 recovery codes**, once. Each one gets y
 phone is lost or wiped. Download them or copy them somewhere that is not your phone.
 
 - Each code works once.
-- Using one turns two-step sign-in off and takes you straight to setting it up again, on your new phone.
+- Using one takes you straight to setting two-step sign-in up again, on your new phone.
 - **Make new codes** replaces the whole set, and the old codes stop working. It asks for a current code first.
 
 ## What does "Remember this browser for 7 days" do?
@@ -42,12 +42,12 @@ it stays that way unless you tick it.
 - **Ticked** — this browser, on this device, skips the code for 7 days from now. Another browser, or another
   device, still asks.
 
-Signing out ends it for that browser. **Settings → Security → Trusted browsers** lists every remembered
-browser with when it was remembered and when that runs out; **Forget** ends one, **Forget all** ends every
-one. Turning two-step sign-in off forgets them all.
+Signing out ends it for that browser. **Settings → Security → Browsers that skip the code** lists every
+remembered browser with when it was remembered and when that runs out; **Forget this browser** ends one,
+**Forget every browser** ends every one. Turning two-step sign-in off forgets them all.
 
-A remembered browser still asks for a code to show an access token or a webhook secret, to change two-step
-sign-in itself, and to open the admin panel.
+A remembered browser still asks for a code to show an access token or a webhook secret, and to change
+two-step sign-in itself.
 
 ## Where else does it ask for a code?
 
@@ -57,5 +57,5 @@ sign-in itself, and to open the admin panel.
 
 ## Do admins have to use it?
 
-Yes. Nobody can open the LifeWell [admin panel](../admin.md) without a code entered in that session — a
-remembered browser is not enough for admin screens.
+Yes. [Admin pages](../admin.md) include account and plan controls, so staff sign in with a code from an
+authenticator app as well as Google. A browser you asked LifeWell to remember skips it for 7 days, here too.

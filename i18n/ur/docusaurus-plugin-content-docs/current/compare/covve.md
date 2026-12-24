@@ -39,8 +39,8 @@ Covve کے قیمتوں والے صفحے میں خاندانی شجرہ، یا�
 
 | منصوبہ | قیمت | ماخذ |
 |---|---|---|
-| Essential | سالانہ بل پر $9.92 فی نشست ماہانہ، یا ماہانہ بل پر $12 فی نشست ماہانہ | <a href="https://www.covve.com/pricing" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
-| Pro | سالانہ بل پر $16.59 فی نشست ماہانہ، یا ماہانہ بل پر $20 فی نشست ماہانہ | <a href="https://www.covve.com/pricing" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
+| Essential | سالانہ بل پر ‎$9.92 فی نشست ماہانہ، یا ماہانہ بل پر ‎$12 فی نشست ماہانہ | <a href="https://www.covve.com/pricing" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
+| Pro | سالانہ بل پر ‎$16.59 فی نشست ماہانہ، یا ماہانہ بل پر ‎$20 فی نشست ماہانہ | <a href="https://www.covve.com/pricing" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
 | Enterprise | قیمت درج نہیں؛ رابطے پر بتائی جاتی ہے | <a href="https://www.covve.com/pricing" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
 
 LifeWell کی قیمتیں، مفت منصوبے سمیت، [منصوبوں کے صفحے](https://lifewell.aoneahsan.com/plans) پر ہیں۔

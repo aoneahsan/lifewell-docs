@@ -40,7 +40,7 @@ LifeWell لمن يسجلون يدوياً ولا يملكون تلك الأجه�
 | الخطة | السعر | المصدر |
 |---|---|---|
 | Withings app | مجاني؛ تظهر الفئة المجانية في جدول المقارنة | <a href="https://www.withings.com/us/en/withings-plus" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
-| Withings+ | $9.95 شهرياً أو $99.50 سنوياً؛ الشهر الأول مجاني للمشتركين الجدد | <a href="https://www.withings.com/us/en/withings-plus" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
+| Withings+ | ‎$9.95 شهرياً أو ‎$99.50 سنوياً؛ الشهر الأول مجاني للمشتركين الجدد | <a href="https://www.withings.com/us/en/withings-plus" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
 
 لا تحتاج إلى شراء جهاز لاستخدام LifeWell. تجد خططه في [صفحة الخطط](https://lifewell.aoneahsan.com/plans).
 

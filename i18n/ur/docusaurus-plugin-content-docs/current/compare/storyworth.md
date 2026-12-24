@@ -41,10 +41,10 @@ LifeWell ہر Speak it ریکارڈنگ آپ کے لیے نجی رکھتا ہے�
 
 | پلان | قیمت | ماخذ |
 |---|---|---|
-| Basic | ایک سال کے ہفتہ وار سوالات اور ایک سیاہ و سفید سخت جلد والی کتاب کے لیے $69 | <a href="https://welcome.storyworth.com/" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
-| Color | موجودہ تہوار کی پیشکش $89 (عام قیمت $99)، ایک مکمل رنگین سخت جلد والی کتاب کے ساتھ | <a href="https://welcome.storyworth.com/" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
-| Unlimited | موجودہ تہوار کی پیشکش $179 (عام قیمت $199)، دو یا زیادہ کہانی سنانے والوں کے لیے دو رنگین کتابوں کے ساتھ | <a href="https://welcome.storyworth.com/" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
-| اضافی رنگین کتاب، 300 صفحات تک | ایک بار $79 | <a href="https://welcome.storyworth.com/faq" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
+| Basic | ایک سال کے ہفتہ وار سوالات اور ایک سیاہ و سفید سخت جلد والی کتاب کے لیے ‎$69 | <a href="https://welcome.storyworth.com/" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
+| Color | موجودہ تہوار کی پیشکش ‎$89 (عام قیمت ‎$99)، ایک مکمل رنگین سخت جلد والی کتاب کے ساتھ | <a href="https://welcome.storyworth.com/" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
+| Unlimited | موجودہ تہوار کی پیشکش ‎$179 (عام قیمت ‎$199)، دو یا زیادہ کہانی سنانے والوں کے لیے دو رنگین کتابوں کے ساتھ | <a href="https://welcome.storyworth.com/" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
+| اضافی رنگین کتاب، 300 صفحات تک | ایک بار ‎$79 | <a href="https://welcome.storyworth.com/faq" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
 
 LifeWell کی قیمتیں [پلانز کے صفحے](https://lifewell.aoneahsan.com/plans) پر ہیں۔
 

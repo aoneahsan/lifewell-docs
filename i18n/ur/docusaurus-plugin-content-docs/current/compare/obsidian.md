@@ -42,10 +42,10 @@ Obsidian کے قیمتوں والے صفحے میں ہر شخص کا ریکار�
 | منصوبہ | قیمت | ماخذ |
 |---|---|---|
 | Obsidian | مفت (بغیر حد، رجسٹریشن کے بغیر) | <a href="https://obsidian.md/pricing" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
-| Sync | $4 ماہانہ فی صارف، سالانہ بل | <a href="https://obsidian.md/pricing" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
-| Publish | $8 ماہانہ فی ویب سائٹ، سالانہ بل | <a href="https://obsidian.md/pricing" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
-| Catalyst | ایک بار $25 | <a href="https://obsidian.md/pricing" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
-| Commercial | $50 سالانہ فی صارف | <a href="https://obsidian.md/pricing" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
+| Sync | ‎$4 ماہانہ فی صارف، سالانہ بل | <a href="https://obsidian.md/pricing" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
+| Publish | ‎$8 ماہانہ فی ویب سائٹ، سالانہ بل | <a href="https://obsidian.md/pricing" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
+| Catalyst | ایک بار ‎$25 | <a href="https://obsidian.md/pricing" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
+| Commercial | ‎$50 سالانہ فی صارف | <a href="https://obsidian.md/pricing" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
 
 LifeWell کے Free، Pro اور Family منصوبے [یہاں](https://lifewell.aoneahsan.com/plans) ہیں۔
 

@@ -40,7 +40,7 @@ Withings+ کے صفحے میں ہر شخص کا ریکارڈ، خاندانی ش
 | منصوبہ | قیمت | ماخذ |
 |---|---|---|
 | Withings ایپ | مفت (موازنہ جدول میں مفت سطح دکھائی گئی ہے) | <a href="https://www.withings.com/us/en/withings-plus" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
-| Withings+ | $9.95 ماہانہ (یا $99.50 سالانہ؛ نئے صارفین کے لیے پہلا مہینہ مفت) | <a href="https://www.withings.com/us/en/withings-plus" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
+| Withings+ | ‎$9.95 ماہانہ (یا ‎$99.50 سالانہ؛ نئے صارفین کے لیے پہلا مہینہ مفت) | <a href="https://www.withings.com/us/en/withings-plus" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
 
 LifeWell کے لیے کوئی آلہ خریدنے کی ضرورت نہیں۔ منصوبے [یہاں](https://lifewell.aoneahsan.com/plans) ہیں۔
 

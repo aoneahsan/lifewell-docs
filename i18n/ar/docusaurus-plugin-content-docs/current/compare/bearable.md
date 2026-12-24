@@ -40,7 +40,7 @@ last_update:
 | الخطة | السعر | المصدر |
 |---|---|---|
 | مجاني | مجاني لمعظم الميزات | <a href="https://bearable.app/pricing" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
-| اشتراك | $34.99 سنوياً أو $6.99 شهرياً؛ غالباً يُخفض السنوي إلى $18.99 | <a href="https://bearable.app/pricing" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
+| اشتراك | ‎$34.99 سنوياً أو ‎$6.99 شهرياً؛ غالباً يُخفض السنوي إلى ‎$18.99 | <a href="https://bearable.app/pricing" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
 
 أسعار LifeWell في [صفحة الخطط](https://lifewell.aoneahsan.com/plans).
 

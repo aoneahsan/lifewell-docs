@@ -25,19 +25,19 @@ Après la connexion avec Google, LifeWell peut demander un code à six chiffres 
 Lors de l’activation, LifeWell affiche **10 codes de secours**, une seule fois. Chacun permet une connexion unique si votre téléphone est perdu ou effacé. Téléchargez-les ou copiez-les ailleurs que sur ce téléphone.
 
 - Chaque code ne fonctionne qu’une fois.
-- Utiliser un code désactive la connexion en deux étapes et vous conduit aussitôt à sa reconfiguration sur votre nouveau téléphone.
+- Utiliser un code vous conduit aussitôt à la reconfiguration de la connexion en deux étapes sur votre nouveau téléphone.
 - **Créer de nouveaux codes** remplace la série entière ; les anciens cessent de fonctionner. Un code actuel est d’abord demandé.
 
-## Que fait « Reconnaître ce navigateur pendant sept jours » ? \{#what-does-remember-this-browser-for-7-days-do}
+## Que fait « Mémoriser ce navigateur pendant 7 jours » ? \{#what-does-remember-this-browser-for-7-days-do}
 
-Après la saisie du code, l’écran propose **Reconnaître ce navigateur pendant sept jours**. La case est décochée et le reste tant que vous ne la cochez pas.
+Après la saisie du code, l’écran propose **Mémoriser ce navigateur pendant 7 jours**. La case est décochée et le reste tant que vous ne la cochez pas.
 
 - **Non cochée** — LifeWell redemande un code à la prochaine connexion.
 - **Cochée** — ce navigateur, sur cet appareil, évite le code pendant sept jours. Un autre navigateur ou appareil le demande toujours.
 
-Se déconnecter met fin à cette reconnaissance sur ce navigateur. **Paramètres → Sécurité → Navigateurs de confiance** les liste avec leurs dates de début et d’expiration. **Oublier** en retire un ; **Tout oublier** les retire tous. Désactiver la connexion en deux étapes les oublie également.
+Se déconnecter met fin à cette reconnaissance sur ce navigateur. **Paramètres → Sécurité → Navigateurs qui n’exigent plus le code** les liste avec leurs dates de début et d’expiration. **Oublier ce navigateur** en retire un ; **Oublier tous les navigateurs** les retire tous. Désactiver la connexion en deux étapes les oublie également.
 
-Même reconnu, un navigateur demande encore un code pour afficher un jeton d’accès ou le secret d’un webhook, modifier la connexion en deux étapes ou ouvrir le panneau d’administration.
+Même reconnu, un navigateur demande encore un code pour afficher un jeton d’accès ou le secret d’un webhook et pour modifier la connexion en deux étapes.
 
 ## Où un code est-il également demandé ? \{#where-else-does-it-ask-for-a-code}
 
@@ -47,4 +47,4 @@ Même reconnu, un navigateur demande encore un code pour afficher un jeton d’a
 
 ## Est-elle obligatoire pour l’administration ? \{#do-admins-have-to-use-it}
 
-Oui. Personne ne peut ouvrir le [panneau d’administration LifeWell](../admin.md) sans avoir saisi un code pendant cette session. Un navigateur reconnu ne suffit pas pour les écrans d’administration.
+Oui. Les [pages d’administration](../admin.md) donnent accès aux réglages des comptes et des offres. Le personnel se connecte donc avec un code d’une application d’authentification en plus de Google. Un navigateur que vous avez demandé à LifeWell de mémoriser en est dispensé pendant 7 jours, ici aussi.

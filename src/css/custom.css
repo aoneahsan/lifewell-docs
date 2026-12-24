@@ -174,7 +174,6 @@ html[lang='ru'] { --ifm-font-family-base: 'LifeWell Noto Sans', sans-serif; }
 .eco-kicker { display: block; font-size: .76rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; opacity: .72; }
 .eco-track { display: flex; gap: 1rem; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; padding: 0 0 .75rem; margin: 0; list-style: none; }
 .eco-track::-webkit-scrollbar { display: none; }
-[dir='rtl'] .eco-track { direction: rtl; }
 [dir='rtl'] .eco-control[data-eco-arrow] { transform: scaleX(-1); }
 .eco-slide { flex: 0 0 min(88vw, 21rem); scroll-snap-align: start; min-width: 0; }
 .eco-carousel-controls { justify-content: center; margin-block-start: 1rem; }
@@ -227,3 +226,14 @@ html[lang='ru'] { --ifm-font-family-base: 'LifeWell Noto Sans', sans-serif; }
 @media (max-width: 800px) { .eco-list .eco-card { flex-direction: column; align-items: stretch; } .eco-list .eco-card__head { min-width: 0; } .eco-detail-grid { grid-template-columns: 1fr; gap: 1rem; } }
 @media (max-width: 480px) { .eco-page { padding-block: 2.5rem 3rem; } .eco-detail-head { flex-direction: column; } .eco-actions .eco-action { width: 100%; } }
 @media (prefers-reduced-motion: reduce) { .eco-track { scroll-behavior: auto; } }
+
+/* Code keeps its own direction inside Arabic and Urdu sentences. Without this the last bracket of `<token>` jumps to the front.
+   Never `direction: ltr` here: the right-to-left build mirrors every `direction`, so it would arrive as `rtl`. */
+[dir='rtl'] :not(pre) > code {
+  unicode-bidi: plaintext;
+}
+
+/* A Japanese heading breaks between words, not inside one, where the browser knows them. */
+html[lang='ja'] :is(h1, h2, h3) {
+  word-break: auto-phrase;
+}

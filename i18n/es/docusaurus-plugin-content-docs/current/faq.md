@@ -16,7 +16,7 @@ Presentarla como un monitor de salud daría una idea equivocada del producto.
 
 ## ¿Cuánto cuesta? \{#what-does-it-cost}
 
-Hay un plan Free y dos de pago en dólares estadounidenses: Pro cuesta $9.99 al mes o $99.90 al año; Family cuesta $8.99 por plaza al mes o $89.90 por plaza al año, con un mínimo de tres plazas. La compra en Android usa Google Play Billing, pero aún no está activada; la aplicación no enlaza a otra caja. Consulta la comparación completa en [Planes](./plans.md).
+Hay un plan Free y dos de pago en dólares estadounidenses: Pro cuesta $9.99 al mes o $99.90 al año; Family cuesta $8.99 por plaza al mes o $89.90 por plaza al año, con un mínimo de tres plazas. Los pagos con tarjeta se procesan en Polar, que cobra como revendedor y te envía las facturas. Cuando hay suscripciones disponibles dentro de la app, Google Play procesa la compra en tu moneda. Consulta la comparación completa en [Planes](./plans.md).
 
 **Puedes exportar tus datos en cualquier plan, incluso Free.** No deberías pagar para obtener una copia de tu propia vida.
 

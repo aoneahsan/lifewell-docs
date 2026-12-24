@@ -53,15 +53,13 @@ Los niveles no separan el producto por partes. Los límites responden al **costo
 
 ### En la web \{#on-the-web}
 
-`/profile/premium` muestra los planes y las instrucciones de pago. El pago se organiza manualmente, sin formulario de tarjeta: pagas, nos avisas y un administrador aplica el plan a tu solicitud con una fecha de vencimiento.
+`/profile/premium` muestra los planes y las instrucciones de pago. Los pagos con tarjeta se procesan en Polar, que cobra como revendedor y te envía las facturas. LifeWell no ve el número de tu tarjeta. El plan se renueva hasta que canceles; al cancelar, lo conservas hasta el final del período pagado. Donde esté disponible, también puedes transferir el dinero y avisarnos.
 
 ### En Android \{#on-android}
 
 Las compras en Android utilizan **Google Play Billing**, como exige Google para los productos digitales vendidos en esa plataforma. La aplicación no enlaza a otra forma de pago. El panel de Android tampoco muestra precios de la web ni los compara.
 
-:::warning[Play Billing está desarrollado, pero desactivado]
-El flujo de compra, la verificación del servidor y las notificaciones de renovación de Google están implementados, compilados y probados con respuestas registradas. **Todavía no se ha realizado una compra real**. La cuenta de servicio de Play no está configurada y el control de la plataforma que activa este flujo permanece desactivado. Hasta completar una compra auténtica en un dispositivo con una compilación de pruebas internas, el pago en Android sigue sin estar comprobado. Solo puede probarse con una compilación firmada por Play.
-:::
+Cuando hay suscripciones disponibles dentro de la app, Google Play procesa la compra en tu moneda. Tu plan de LifeWell sigue asociado a tu cuenta y puedes gestionar la suscripción en Google Play.
 
 ## Cómo se aplican los límites del plan \{#what-a-plan-actually-gates}
 
@@ -77,7 +75,7 @@ Una [recompensa por invitación](./features/referrals.md) amplía un plan de pag
 
 ## Cambiar o terminar un plan \{#changing-or-stopping}
 
-- **Web:** el plan continúa hasta su fecha de vencimiento. No hay renovación automática que cancelar.
+- **Web:** Una suscripción con tarjeta se renueva cada mes o año hasta que la canceles. Al cancelar, conservas el plan hasta que termine el período pagado. Una transferencia bancaria compra un solo período y no se renueva sola: el plan vuelve al nivel indicado en la fecha mostrada salvo que pagues otro período.
 - **Android:** administra o cancela la suscripción desde Google Play, donde se gestiona la compra. LifeWell no muestra un botón de cancelación propio que no pueda controlar la transacción.
 
 Tus datos permanecen igual cuando termina un plan. Los límites de Free se aplican a los registros nuevos; conservas lo que ya registraste y puedes [exportarlo](./your-data/export.md) con cualquier nivel.

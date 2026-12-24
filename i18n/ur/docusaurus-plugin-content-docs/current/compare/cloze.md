@@ -38,10 +38,10 @@ Cloze کے قیمتوں والے صفحے میں خاندانی شجرہ، یا�
 
 | منصوبہ | قیمت | ماخذ |
 |---|---|---|
-| Cloze Pro | $17 ماہانہ (سالانہ بل؛ یا ہر ماہ الگ ادائیگی پر $19.99) | <a href="https://www.cloze.com/app/pricing" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
-| Business، چھوٹے کاروبار | $21 ماہانہ فی صارف (سالانہ بل؛ یا ہر ماہ الگ ادائیگی پر $24.99) | <a href="https://www.cloze.com/app/pricing" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
-| Business، بڑھتا ہوا کاروبار | $29 ماہانہ فی صارف (سالانہ بل؛ یا ہر ماہ الگ ادائیگی پر $34.99) | <a href="https://www.cloze.com/app/pricing" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
-| Business Platinum | $42 ماہانہ فی صارف (سالانہ بل؛ یا ہر ماہ الگ ادائیگی پر $49.99) | <a href="https://www.cloze.com/app/pricing" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
+| Cloze Pro | ‎$17 ماہانہ (سالانہ بل؛ یا ہر ماہ الگ ادائیگی پر ‎$19.99) | <a href="https://www.cloze.com/app/pricing" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
+| Business، چھوٹے کاروبار | ‎$21 ماہانہ فی صارف (سالانہ بل؛ یا ہر ماہ الگ ادائیگی پر ‎$24.99) | <a href="https://www.cloze.com/app/pricing" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
+| Business، بڑھتا ہوا کاروبار | ‎$29 ماہانہ فی صارف (سالانہ بل؛ یا ہر ماہ الگ ادائیگی پر ‎$34.99) | <a href="https://www.cloze.com/app/pricing" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
+| Business Platinum | ‎$42 ماہانہ فی صارف (سالانہ بل؛ یا ہر ماہ الگ ادائیگی پر ‎$49.99) | <a href="https://www.cloze.com/app/pricing" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
 
 LifeWell کی قیمتیں [منصوبوں کے صفحے](https://lifewell.aoneahsan.com/plans) پر ہیں۔
 

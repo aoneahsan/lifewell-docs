@@ -42,7 +42,7 @@ Journey دفتر يوميات: نسخة مجانية يمكن استخدامها
 | الخطة | السعر | المصدر |
 |---|---|---|
 | النسخة المجانية | مجاني بلا حد زمني | <a href="https://journey.cloud/membership" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
-| Journey Membership | $4.17 شهرياً بفوترة سنوية | <a href="https://journey.cloud/membership" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
+| Journey Membership | ‎$4.17 شهرياً بفوترة سنوية | <a href="https://journey.cloud/membership" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
 
 أسعار LifeWell في [صفحة الخطط](https://lifewell.aoneahsan.com/plans).
 

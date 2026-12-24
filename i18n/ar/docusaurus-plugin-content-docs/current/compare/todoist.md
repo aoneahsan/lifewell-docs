@@ -37,8 +37,8 @@ LifeWell للمواعيد التي تخص أشخاصاً، وللأشخاص ال
 | الخطة | السعر | المصدر |
 |---|---|---|
 | Beginner | مجاني (خمسة مشروعات شخصية) | <a href="https://www.todoist.com/pricing" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
-| Pro | $5 شهرياً، بدفع $60 سنوياً | <a href="https://www.todoist.com/pricing" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
-| Business | $8 شهرياً للمستخدم، بدفع $96 سنوياً إضافة إلى الضريبة المحلية | <a href="https://www.todoist.com/pricing" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
+| Pro | ‎$5 شهرياً، بدفع ‎$60 سنوياً | <a href="https://www.todoist.com/pricing" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
+| Business | ‎$8 شهرياً للمستخدم، بدفع ‎$96 سنوياً إضافة إلى الضريبة المحلية | <a href="https://www.todoist.com/pricing" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
 
 أسعار LifeWell في [صفحة الخطط](https://lifewell.aoneahsan.com/plans).
 

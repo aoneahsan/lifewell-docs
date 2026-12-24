@@ -38,9 +38,9 @@ Any.do کے قیمتوں والے صفحے میں ہر شخص کا ریکارڈ�
 | منصوبہ | قیمت | ماخذ |
 |---|---|---|
 | Personal | مفت (ہمیشہ، کریڈٹ کارڈ کے بغیر) | <a href="https://www.any.do/pricing" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
-| Premium | $4.99 ماہانہ (سالانہ بل) | <a href="https://www.any.do/pricing" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
-| Family | $8.33 ماہانہ (4 ارکان، سالانہ بل) | <a href="https://www.any.do/pricing" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
-| Teams | $4.99 ماہانہ (فی رکن، سالانہ بل) | <a href="https://www.any.do/pricing" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
+| Premium | ‎$4.99 ماہانہ (سالانہ بل) | <a href="https://www.any.do/pricing" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
+| Family | ‎$8.33 ماہانہ (4 ارکان، سالانہ بل) | <a href="https://www.any.do/pricing" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
+| Teams | ‎$4.99 ماہانہ (فی رکن، سالانہ بل) | <a href="https://www.any.do/pricing" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
 
 LifeWell کا Family منصوبہ اور دوسرے منصوبے [قیمتوں کے صفحے](https://lifewell.aoneahsan.com/plans) پر ہیں۔
 

@@ -40,7 +40,7 @@ Bearable کے صفحات پر ہر شخص کا الگ ریکارڈ، خاندا�
 | پلان | قیمت | ماخذ |
 |---|---|---|
 | Free | مفت (زیادہ تر خصوصیات) | <a href="https://bearable.app/pricing" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
-| Subscription | $34.99 سالانہ (یا $6.99 ماہانہ؛ سالانہ قیمت اکثر رعایت سے $18.99 ہو جاتی ہے) | <a href="https://bearable.app/pricing" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
+| Subscription | ‎$34.99 سالانہ (یا ‎$6.99 ماہانہ؛ سالانہ قیمت اکثر رعایت سے ‎$18.99 ہو جاتی ہے) | <a href="https://bearable.app/pricing" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
 
 LifeWell کی قیمتیں [پلانز کے صفحے](https://lifewell.aoneahsan.com/plans) پر ہیں۔
 

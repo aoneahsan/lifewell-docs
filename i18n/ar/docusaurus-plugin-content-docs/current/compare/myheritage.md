@@ -42,11 +42,11 @@ last_update:
 | الخطة | السعر | المصدر |
 |---|---|---|
 | مجاني | مجاني لشجرة حتى 250 شخصاً | <a href="https://www.myheritage.com/pricing" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
-| Premium | $129 سنوياً (السنة الأولى $89؛ شجرة حتى 2,500 شخص) | <a href="https://www.myheritage.com/pricing" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
-| PremiumPlus | $209 سنوياً (السنة الأولى $149) | <a href="https://www.myheritage.com/pricing" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
-| Data | $189 سنوياً (السنة الأولى $129) | <a href="https://www.myheritage.com/pricing" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
-| Complete | $299 سنوياً (السنة الأولى $199) | <a href="https://www.myheritage.com/pricing" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
-| Omni | $399 سنوياً (السنة الأولى $239) | <a href="https://www.myheritage.com/pricing" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
+| Premium | ‎$129 سنوياً (السنة الأولى ‎$89؛ شجرة حتى 2,500 شخص) | <a href="https://www.myheritage.com/pricing" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
+| PremiumPlus | ‎$209 سنوياً (السنة الأولى ‎$149) | <a href="https://www.myheritage.com/pricing" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
+| Data | ‎$189 سنوياً (السنة الأولى ‎$129) | <a href="https://www.myheritage.com/pricing" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
+| Complete | ‎$299 سنوياً (السنة الأولى ‎$199) | <a href="https://www.myheritage.com/pricing" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
+| Omni | ‎$399 سنوياً (السنة الأولى ‎$239) | <a href="https://www.myheritage.com/pricing" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
 
 خطط LifeWell في [صفحة الخطط](https://lifewell.aoneahsan.com/plans).
 

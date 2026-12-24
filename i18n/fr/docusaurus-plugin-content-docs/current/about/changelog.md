@@ -123,6 +123,4 @@ Cette liste est rassemblée ici pour éviter toute ambiguïté ailleurs sur le s
 | Fonctionnalité | État |
 |---|---|
 | Notifications push | Inscription pour recevoir les messages généraux de l’équipe ; aucun push automatique pour les événements du compte |
-| Recherche globale | La requête existe ; la page est explicitement provisoire |
-| Écran de parrainage | La partie serveur fonctionne ; aucun écran ne montre encore votre code |
 | Paiement Google Play | Développé et testé à partir de réponses enregistrées ; non configuré et désactivé |

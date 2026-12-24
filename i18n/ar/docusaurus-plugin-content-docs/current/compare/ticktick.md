@@ -43,7 +43,7 @@ last_update:
 | الخطة | السعر | المصدر |
 |---|---|---|
 | مجاني | مجاني (9 قوائم و99 مهمة في كل قائمة) | <a href="https://ticktick.com/about/upgrade" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
-| Premium | $49.99 سنوياً | <a href="https://ticktick.com/about/upgrade" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
+| Premium | ‎$49.99 سنوياً | <a href="https://ticktick.com/about/upgrade" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
 
 أسعار LifeWell في [صفحة الخطط](https://lifewell.aoneahsan.com/plans).
 

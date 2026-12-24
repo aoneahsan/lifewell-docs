@@ -210,6 +210,17 @@ function checkEnglishSource(): void {
   }
 }
 
+/** After Arabic letters a dollar sign moves to the other side of its number. The invisible left-to-right mark before it keeps "$8.99" whole. */
+function checkPrices(locale: string): void {
+  if (locale !== 'ar' && locale !== 'ur') return;
+  for (const directory of [`i18n/${locale}`, `src/content/ecosystem/${locale}`]) {
+    for (const name of filesIn(directory, (entry) => /\.(?:mdx?|json|yml)$/.test(entry))) {
+      const bare = read(`${directory}/${name}`).match(/(?<!\u200e)\$\d/g)?.length ?? 0;
+      if (bare > 0) issues.push(`${directory}/${name}: ${bare} price(s) without the mark (U+200E) that keeps the dollar sign on its side`);
+    }
+  }
+}
+
 checkEnglishSource();
 const requestedLocale = process.argv.includes('--locale') ? process.argv[process.argv.indexOf('--locale') + 1] : undefined;
 if (requestedLocale && !LOCALES.includes(requestedLocale as typeof LOCALES[number])) issues.push(`unknown locale ${requestedLocale}`);
@@ -220,6 +231,7 @@ if (!englishOnly) {
     for (const relative of JSON_CATALOGUES) compareCatalogue(relative, locale);
     compareContent('docs', `i18n/${locale}/docusaurus-plugin-content-docs/current`, locale, new Set(['MANUAL-TASKS.md', 'PACKAGES.md']));
     compareDocsTaxonomy(locale);
+    checkPrices(locale);
     compareContent('blog', `i18n/${locale}/docusaurus-plugin-content-blog`, locale);
     compareBlogTaxonomy(locale);
     const productDir = `src/content/ecosystem/${locale}`;

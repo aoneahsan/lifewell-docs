@@ -40,8 +40,8 @@ LifeWell للعائلة والأصدقاء أكثر من الشبكات المه
 | الخطة | السعر | المصدر |
 |---|---|---|
 | Personal | مجاني مع بطاقة دفع، حتى 1,000 جهة اتصال | <a href="https://me.sh/pricing" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
-| Pro | $10 شهرياً (مع خصم معروض بنسبة 50%) | <a href="https://me.sh/pricing" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
-| Team | $40 شهرياً للمقعد؛ يظهر خصم 18% | <a href="https://me.sh/pricing" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
+| Pro | ‎$10 شهرياً (مع خصم معروض بنسبة 50%) | <a href="https://me.sh/pricing" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
+| Team | ‎$40 شهرياً للمقعد؛ يظهر خصم 18% | <a href="https://me.sh/pricing" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
 | Enterprise | غير مذكور؛ السعر بعرض مخصص | <a href="https://me.sh/pricing" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
 
 لا تتطلب مجانية LifeWell بطاقة؛ تجد الخطط المدفوعة في [صفحة الخطط](https://lifewell.aoneahsan.com/plans).
