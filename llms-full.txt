@@ -443,7 +443,7 @@ Stated here in one place so nothing on this site has to be read hopefully:
 Push notifications Receive-only subscription for team broadcasts; no automatic account-event push Google Play Billing Built and tested against recorded responses; not configured and switched off
 
 Edit this page
-Last updated on Dec 22, 2026
+Last updated on Dec 24, 2026
 
 ---
 
@@ -3357,7 +3357,7 @@ two-step sign-in itself.
 Yes. Admin pages include account and plan controls, so staff sign in with a code from an
 authenticator app as well as Google. A browser you asked LifeWell to remember skips it for 7 days, here too.
 Edit this page
-Last updated on Nov 19, 2026
+Last updated on Dec 24, 2026
 
 ---
 
@@ -5126,7 +5126,7 @@ see Who builds LifeWell .
 /contact in the app, or
 /support .
 Edit this page
-Last updated on Nov 27, 2026
+Last updated on Dec 24, 2026
 
 ---
 
@@ -6041,7 +6041,7 @@ wired to nothing is worse than no button.
 Nothing about your record changes when a plan ends. You drop to Free limits for new writes; what you already
 recorded stays, and export is on every tier.
 Edit this page
-Last updated on Dec 22, 2026
+Last updated on Dec 24, 2026
 
 ---
 
