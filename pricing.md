@@ -10,4 +10,4 @@ LifeWell has Free, Pro and Family plans. Prices are in US dollars. The [plans gu
 
 Export is available on every plan. The Free plan includes 50 people, unlimited entries, 5 GB of storage and up to 10 active consultations. Pro and Family include unlimited people, entries and active consultations, plus scheduled exports. Pro includes 50 GB of storage; Family includes 200 GB.
 
-On the web, payment is arranged manually and an administrator applies the plan. The Android Google Play Billing path is built but not switched on; no real purchase has been made through it yet.
+Card payments go through Polar, which takes the payment as the reseller and sends your invoices. LifeWell never sees your card number. The plan renews until you cancel, and cancelling keeps it until the end of the period you paid for. Where it is offered, you can also transfer the money and tell us instead. When subscriptions are available in the app, Google Play handles the purchase in your currency. Your LifeWell plan follows your account, and you can manage that subscription in Google Play.

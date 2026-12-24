@@ -44,15 +44,13 @@ La différence entre offres ne dépend pas de la quantité de produit que vous v
 
 ### Sur le Web \{#on-the-web}
 
-`/profile/premium` affiche les offres et les moyens de paiement. Le paiement se règle manuellement plutôt que dans un formulaire de carte : vous payez, nous l’indiquez, puis un administrateur applique l’offre à votre demande avec une date de fin.
+`/profile/premium` affiche les offres et les moyens de paiement. Les paiements par carte passent par Polar, qui encaisse en tant que revendeur et vous envoie les factures. LifeWell ne voit jamais votre numéro de carte. L’offre se renouvelle jusqu’à sa résiliation ; après résiliation, elle reste active jusqu’à la fin de la période payée. Là où cette option est proposée, vous pouvez aussi faire un virement et nous le signaler.
 
 ### Sur Android \{#on-android}
 
 Sur Android, les achats passent par **Google Play Billing**, car Google exige ce système pour les biens numériques. L’application ne propose aucun lien vers un paiement ailleurs ; le panneau Android n’affiche pas non plus les prix Web ni une comparaison entre les deux.
 
-:::warning[La facturation Google Play est construite mais désactivée]
-Le parcours d’achat, la vérification côté serveur et les avis de renouvellement Google sont écrits, compilés et testés avec des réponses enregistrées. **Aucun achat réel n’a encore été effectué**, le compte de service Play n’est pas configuré et l’interrupteur de la plateforme est désactivé par défaut. Tant qu’une version de test interne n’a pas effectué un véritable achat sur un appareil, le parcours Android reste non prouvé. Il ne peut pas être exercé hors d’une version signée pour Google Play.
-:::
+Lorsque l’abonnement est disponible dans l’application, Google Play gère l’achat dans votre devise. Votre offre LifeWell est liée à votre compte et vous pouvez gérer cet abonnement dans Google Play.
 
 ## Ce que les offres limitent réellement \{#what-a-plan-actually-gates}
 
@@ -68,7 +66,7 @@ Une [récompense de parrainage](https://lifewell-docs.aoneahsan.com/fr/features/
 
 ## Modifier ou arrêter une offre \{#changing-or-stopping}
 
-- **Web** — l’offre reste active jusqu’à sa date de fin. Aucun renouvellement automatique n’est à annuler.
+- **Web** — Un abonnement par carte se renouvelle chaque mois ou chaque année jusqu’à sa résiliation. Après résiliation, l’offre reste active jusqu’à la fin de la période payée. Un virement bancaire paie une seule période, sans renouvellement automatique : l’offre revient au niveau indiqué à la date affichée, sauf si vous réglez une nouvelle période.
 - **Android** — gérez ou annulez l’abonnement dans Google Play, où se trouve la transaction. LifeWell ne propose pas de faux bouton d’annulation sans effet.
 
 Votre dossier ne change pas lorsque l’offre se termine. Les limites Free s’appliquent aux nouvelles écritures ; tout ce qui est déjà enregistré reste, et [l’exportation](https://lifewell-docs.aoneahsan.com/fr/your-data/export) demeure disponible.

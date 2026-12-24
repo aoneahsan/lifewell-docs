@@ -44,15 +44,13 @@ Os planos não são divididos pela quantidade de recursos do produto, mas pelo *
 
 ### Na web
 
-`/profile/premium` mostra os planos e as instruções de pagamento. O pagamento é combinado manualmente, sem formulário de cartão: você paga, informa a equipe, e um administrador aplica o plano ao seu pedido com uma data de término.
+`/profile/premium` mostra os planos e as instruções de pagamento. Pagamentos com cartão passam pela Polar, que recebe o valor como revendedora e envia as faturas. O LifeWell nunca vê o número do cartão. O plano renova até você cancelar; o cancelamento mantém o acesso até o fim do período pago. Onde estiver disponível, você também pode fazer uma transferência e nos avisar.
 
 ### No Android
 
 No Android, as compras passam pelo **Google Play Billing**, pois o Google exige esse caminho para bens digitais. O aplicativo não leva você a outro lugar para pagar; o painel Android não mostra o preço web nem compara as duas formas.
 
-:::warning[Google Play Billing foi construído, mas está desligado]
-O fluxo de compra, a verificação no servidor e os avisos de renovação do Google foram escritos, compilados e testados com respostas registradas. **Nenhuma compra real foi feita ainda**, a conta de serviço Play não está configurada e o controle que ativa o caminho começa desligado. Até uma compra real ser feita num dispositivo com uma versão de teste interno, trate o caminho Android como não comprovado. Não é possível testar a cobrança fora de uma versão assinada para o Play.
-:::
+Quando as assinaturas estão disponíveis no aplicativo, o Google Play processa a compra na sua moeda. Seu plano LifeWell acompanha sua conta, e você pode gerenciar a assinatura no Google Play.
 
 ## Como os limites são aplicados
 
@@ -68,7 +66,7 @@ Uma [recompensa por indicação](https://lifewell-docs.aoneahsan.com/pt-BR/featu
 
 ## Alterar ou encerrar
 
-- **Web** — o plano vai até o término. Não há renovação automática a cancelar.
+- **Web** — Uma assinatura por cartão renova a cada mês ou ano até você cancelar. O cancelamento mantém o plano até o fim do período pago. Uma transferência bancária compra um período e não renova sozinha: na data mostrada, o plano volta ao nível anterior, a menos que você pague por outro período.
 - **Android** — gerencie ou cancele a assinatura no Google Play, onde está a transação. O LifeWell não mostra um botão próprio de cancelamento, pois o Google controla a compra; um botão sem efeito seria pior que a ausência dele.
 
 Se o plano terminar, seus registros não mudam. Os limites do Gratuito se aplicam às novas gravações; o que você já registrou continua disponível, e a [exportação](https://lifewell-docs.aoneahsan.com/pt-BR/your-data/export) existe em todos os planos.
