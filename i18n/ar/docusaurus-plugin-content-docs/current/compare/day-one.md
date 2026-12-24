@@ -45,8 +45,8 @@ Day One دفتر يومي مشفر من طرف إلى طرف، يوفر أسئل
 | الخطة | السعر | المصدر |
 |---|---|---|
 | Basic | مجاني (صورة واحدة لكل إدخال) | <a href="https://dayoneapp.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
-| Silver | $49.99 سنوياً | <a href="https://dayoneapp.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
-| Gold | $74.99 سنوياً | <a href="https://dayoneapp.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
+| Silver | ‎$49.99 سنوياً | <a href="https://dayoneapp.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
+| Gold | ‎$74.99 سنوياً | <a href="https://dayoneapp.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
 
 تجد خطط LifeWell وحدودها في [صفحة الخطط](https://lifewellapp.com/plans).
 

@@ -38,10 +38,10 @@ last_update:
 
 | الخطة | السعر | المصدر |
 |---|---|---|
-| Cloze Pro | $17 شهرياً بفوترة سنوية، أو $19.99 شهراً بشهر | <a href="https://www.cloze.com/app/pricing" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
-| Business, small businesses | $21 شهرياً للمستخدم بفوترة سنوية، أو $24.99 شهراً بشهر | <a href="https://www.cloze.com/app/pricing" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
-| Business, growing business | $29 شهرياً للمستخدم بفوترة سنوية، أو $34.99 شهراً بشهر | <a href="https://www.cloze.com/app/pricing" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
-| Business Platinum | $42 شهرياً للمستخدم بفوترة سنوية، أو $49.99 شهراً بشهر | <a href="https://www.cloze.com/app/pricing" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
+| Cloze Pro | ‎$17 شهرياً بفوترة سنوية، أو ‎$19.99 شهراً بشهر | <a href="https://www.cloze.com/app/pricing" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
+| Business, small businesses | ‎$21 شهرياً للمستخدم بفوترة سنوية، أو ‎$24.99 شهراً بشهر | <a href="https://www.cloze.com/app/pricing" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
+| Business, growing business | ‎$29 شهرياً للمستخدم بفوترة سنوية، أو ‎$34.99 شهراً بشهر | <a href="https://www.cloze.com/app/pricing" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
+| Business Platinum | ‎$42 شهرياً للمستخدم بفوترة سنوية، أو ‎$49.99 شهراً بشهر | <a href="https://www.cloze.com/app/pricing" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
 
 تجد أسعار LifeWell في [صفحة الخطط](https://lifewellapp.com/plans).
 

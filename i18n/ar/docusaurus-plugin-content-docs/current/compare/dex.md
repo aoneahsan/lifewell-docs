@@ -43,9 +43,9 @@ LifeWell سجل مجاني للأشخاص المهمين في حياتك، مع 
 
 | الخطة | السعر | المصدر |
 |---|---|---|
-| Premium | $12 شهرياً بفوترة سنوية؛ $16 بفوترة كل ثلاثة أشهر و$20 بفوترة شهرية | <a href="https://getdex.com/pricing" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
-| Professional | $20 شهرياً بفوترة سنوية؛ $27 بفوترة كل ثلاثة أشهر و$34 بفوترة شهرية | <a href="https://getdex.com/pricing" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
-| Team | $39 شهرياً للمستخدم بفوترة سنوية ($468 في السنة)؛ $49 بفوترة شهرية | <a href="https://getdex.com/pricing" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
+| Premium | ‎$12 شهرياً بفوترة سنوية؛ ‎$16 بفوترة كل ثلاثة أشهر و‎$20 بفوترة شهرية | <a href="https://getdex.com/pricing" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
+| Professional | ‎$20 شهرياً بفوترة سنوية؛ ‎$27 بفوترة كل ثلاثة أشهر و‎$34 بفوترة شهرية | <a href="https://getdex.com/pricing" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
+| Team | ‎$39 شهرياً للمستخدم بفوترة سنوية (‎$468 في السنة)؛ ‎$49 بفوترة شهرية | <a href="https://getdex.com/pricing" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
 
 أسعار LifeWell في [صفحة الخطط](https://lifewellapp.com/plans).
 

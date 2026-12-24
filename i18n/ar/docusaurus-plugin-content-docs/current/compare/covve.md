@@ -39,8 +39,8 @@ LifeWell للأشخاص الذين ليسوا عملاء محتملين: الع�
 
 | الخطة | السعر | المصدر |
 |---|---|---|
-| Essential | $9.92 شهرياً للمقعد بفوترة سنوية، أو $12 شهرياً للمقعد بفوترة شهرية | <a href="https://www.covve.com/pricing" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
-| Pro | $16.59 شهرياً للمقعد بفوترة سنوية، أو $20 شهرياً للمقعد بفوترة شهرية | <a href="https://www.covve.com/pricing" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
+| Essential | ‎$9.92 شهرياً للمقعد بفوترة سنوية، أو ‎$12 شهرياً للمقعد بفوترة شهرية | <a href="https://www.covve.com/pricing" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
+| Pro | ‎$16.59 شهرياً للمقعد بفوترة سنوية، أو ‎$20 شهرياً للمقعد بفوترة شهرية | <a href="https://www.covve.com/pricing" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
 | Enterprise | غير مذكور؛ السعر بعرض مخصص | <a href="https://www.covve.com/pricing" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
 
 أسعار LifeWell، ومنها المجانية، في [صفحة الخطط](https://lifewellapp.com/plans).

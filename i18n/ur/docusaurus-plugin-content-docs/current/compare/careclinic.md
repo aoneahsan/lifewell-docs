@@ -33,7 +33,7 @@ LifeWell مفت منصوبے میں دواؤں، نتائج اور ملاقات�
 | یاد دہانی کے ساتھ ملاقاتیں | ہاں | جزوی طور پر (<a href="https://careclinic.io/" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a>) |
 | دواؤں، طبی حالتوں اور نتائج کا ریکارڈ | ہاں | ہاں (<a href="https://careclinic.io/" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a>) |
 | اپنا ڈیٹا ڈاؤن لوڈ کرنا | ہاں | جزوی طور پر (<a href="https://careclinic.io/" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a>) |
-| اینڈرائیڈ ایپ | ہاں | ہاں (<a href="https://careclinic.io/pricing/" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a>) |
+| اینڈرائیڈ ایپ | ہاں | ہاں (<a href="https://careclinic.io/getting-started/" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a>) |
 | ہمیشہ مفت رہنے والا منصوبہ | ہاں | ہاں (<a href="https://careclinic.io/getting-started/" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a>) |
 
 CareClinic کے ابتدائی رہنما کے مطابق زیادہ تر سہولتیں مفت ہیں، مگر جانچے گئے صفحات پر Premium کی قیمت نہیں دی گئی۔ ان میں ہر شخص کا الگ ریکارڈ، خاندانی شجرہ، یادداشتیں، بول کر اندراج، نوٹس یا گھر والوں کے منصوبے کا ذکر بھی نہیں تھا۔

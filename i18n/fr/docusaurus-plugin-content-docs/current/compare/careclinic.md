@@ -33,7 +33,7 @@ Dernière vérification le 20 décembre 2026. Le tableau côte à côte se trouv
 | Rendez-vous avec rappel | Oui | En partie (<a href="https://careclinic.io/" target="_blank" rel="noopener noreferrer nofollow">leur page</a>) |
 | Médicaments, affections et résultats conservés | Oui | Oui (<a href="https://careclinic.io/" target="_blank" rel="noopener noreferrer nofollow">leur page</a>) |
 | Télécharger ses propres données | Oui | En partie (<a href="https://careclinic.io/" target="_blank" rel="noopener noreferrer nofollow">leur page</a>) |
-| Application Android | Oui | Oui (<a href="https://careclinic.io/pricing/" target="_blank" rel="noopener noreferrer nofollow">leur page</a>) |
+| Application Android | Oui | Oui (<a href="https://careclinic.io/getting-started/" target="_blank" rel="noopener noreferrer nofollow">leur page</a>) |
 | Offre gratuite sans limite de durée | Oui | Oui (<a href="https://careclinic.io/getting-started/" target="_blank" rel="noopener noreferrer nofollow">leur page</a>) |
 
 Selon la page de démarrage de CareClinic, la plupart des fonctionnalités sont gratuites, mais les pages consultées ne précisent aucun tarif Premium. Elles ne mentionnent pas de fiche par personne, d’arbre familial, de souvenirs, de dictée d’une entrée, de notes ou d’offre pour le foyer.

@@ -33,7 +33,7 @@ Last checked 2026-12-20. The side-by-side is on [LifeWell and CareClinic](https:
 | Appointments with a reminder | Yes | Partly (<a href="https://careclinic.io/" target="_blank" rel="noopener noreferrer nofollow">their page</a>) |
 | Medications, conditions and results kept | Yes | Yes (<a href="https://careclinic.io/" target="_blank" rel="noopener noreferrer nofollow">their page</a>) |
 | Download your own data | Yes | Partly (<a href="https://careclinic.io/" target="_blank" rel="noopener noreferrer nofollow">their page</a>) |
-| Android app | Yes | Yes (<a href="https://careclinic.io/pricing/" target="_blank" rel="noopener noreferrer nofollow">their page</a>) |
+| Android app | Yes | Yes (<a href="https://careclinic.io/getting-started/" target="_blank" rel="noopener noreferrer nofollow">their page</a>) |
 | A free plan that stays free | Yes | Yes (<a href="https://careclinic.io/getting-started/" target="_blank" rel="noopener noreferrer nofollow">their page</a>) |
 
 CareClinic's getting-started page says most features are free, but the checked pages do not state a premium price. They did not mention a record per person, a family tree, memories, speaking an entry, notes or a household plan.

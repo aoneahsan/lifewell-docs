@@ -21,9 +21,9 @@ Introducing it as a health tracker gets the product wrong.
 ## What does it cost?
 
 There is a Free tier and two paid ones, priced in US dollars — Pro at $9.99 a month or $99.90 a year, and
-Family at $8.99 per seat a month or $89.90 per seat a year, from three seats. The Android purchase path uses
-Google Play Billing, but it is not switched on yet; the app does not link to another checkout. The full
-comparison and current payment status are on [Plans](./plans.md).
+Family at $8.99 per seat a month or $89.90 per seat a year, from three seats. Card payments go through
+Polar, which takes the payment as the reseller and sends your invoices. When subscriptions are available in
+the app, Google Play handles the purchase in your currency. The full comparison is on [Plans](./plans.md).
 
 **Export is on every tier, including Free.** A product that holds your life and charges you to get a copy of
 it is a product with a hostage.

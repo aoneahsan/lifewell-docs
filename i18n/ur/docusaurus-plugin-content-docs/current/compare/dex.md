@@ -43,9 +43,9 @@ Speak it کی ہر ریکارڈنگ صرف آپ کی ہے اور آپ کے حذ�
 
 | منصوبہ | قیمت | ماخذ |
 |---|---|---|
-| Premium | $12 ماہانہ (سالانہ بل؛ سہ ماہی بل پر $16 ماہانہ، ماہانہ بل پر $20) | <a href="https://getdex.com/pricing" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
-| Professional | $20 ماہانہ (سالانہ بل؛ سہ ماہی بل پر $27 ماہانہ، ماہانہ بل پر $34) | <a href="https://getdex.com/pricing" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
-| Team | $39 ماہانہ فی نشست، سالانہ بل ($468 سالانہ)؛ ماہانہ بل پر $49 فی نشست | <a href="https://getdex.com/pricing" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
+| Premium | ‎$12 ماہانہ (سالانہ بل؛ سہ ماہی بل پر ‎$16 ماہانہ، ماہانہ بل پر ‎$20) | <a href="https://getdex.com/pricing" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
+| Professional | ‎$20 ماہانہ (سالانہ بل؛ سہ ماہی بل پر ‎$27 ماہانہ، ماہانہ بل پر ‎$34) | <a href="https://getdex.com/pricing" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
+| Team | ‎$39 ماہانہ فی نشست، سالانہ بل (‎$468 سالانہ)؛ ماہانہ بل پر ‎$49 فی نشست | <a href="https://getdex.com/pricing" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
 
 LifeWell کی قیمتیں [منصوبوں کے صفحے](https://lifewellapp.com/plans) پر ہیں۔
 

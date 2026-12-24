@@ -181,6 +181,4 @@ Stated here in one place so nothing on this site has to be read hopefully:
 | | |
 |---|---|
 | Push notifications | Receive-only subscription for team broadcasts; no automatic account-event push |
-| Global search | The query exists; the page is a declared placeholder |
-| Referral member screen | The server half is live; there is no screen showing your code |
 | Google Play Billing | Built and tested against recorded responses; not configured and switched off |

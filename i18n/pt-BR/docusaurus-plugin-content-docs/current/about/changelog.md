@@ -123,6 +123,4 @@ Esta lista reúne o estado real dos recursos para que ninguém precise tentar ad
 | Recurso | Estado |
 |---|---|
 | Notificações push | Inscrição para receber mensagens gerais da equipe; sem push automático por eventos da conta |
-| Busca global | A consulta existe; a página é uma estrutura provisória declarada |
-| Tela de indicações para membros | A parte do servidor está ativa; ainda não há tela mostrando seu código |
 | Google Play Billing | Construído e testado com respostas registradas; não configurado e desligado |

@@ -8,7 +8,7 @@
 
 | # | Task | Why account access is needed | Detailed runbook | Status |
 |---|---|---|---|---|
-| 3 | **Desktop agent: verify the docs sitemap in Google Search Console.** Check the property covering `https://lifewell-docs.aoneahsan.com/`, submit `https://lifewell-docs.aoneahsan.com/sitemap.xml` if absent, and record the processing state and date. This is search-discovery finding `fnd-sitemap-not-submitted-ac34c86428`. | The signed-in Chrome profile holds the Search Console property and its reports. | `../SEARCH-ENGINE-DESKTOP-HANDOFF.md` → Google Search Console and evidence return path. | ⏳ Pending desktop evidence; submission is not indexing. |
+| 3 | **Desktop agent: verify the docs sitemap in Google Search Console.** Check the property covering `https://docs.lifewellapp.com/`, submit `https://docs.lifewellapp.com/sitemap.xml` if absent, and record the processing state and date. This is search-discovery finding `fnd-sitemap-not-submitted-ac34c86428`. | The signed-in Chrome profile holds the Search Console property and its reports. | `../SEARCH-ENGINE-DESKTOP-HANDOFF.md` → Google Search Console and evidence return path. | ⏳ Pending desktop evidence; submission is not indexing. |
 
 ## ✅ Completed
 

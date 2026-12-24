@@ -199,7 +199,7 @@ export default function SitemapPage({ site }: SitemapPageProps): ReactNode {
         </search>
 
         {shown.map((group) => (
-          <section key={group.key} className={styles.group} aria-labelledby={groupId(group.key)}>
+          <section key={group.key} className={styles.group}>
             <h2 id={groupId(group.key)} className={styles.groupTitle}>
               <GroupIcon name={group.icon} className={styles.groupIcon} />
               {group.label}

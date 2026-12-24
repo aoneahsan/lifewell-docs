@@ -33,7 +33,7 @@ LifeWell 的 Free 方案提供较简洁的用药、检查结果和预约记录�
 | 带提醒的预约 | 有 | 部分支持（<a href="https://careclinic.io/" target="_blank" rel="noopener noreferrer nofollow">来源</a>） |
 | 保存用药、疾病和检查结果 | 有 | 有（<a href="https://careclinic.io/" target="_blank" rel="noopener noreferrer nofollow">来源</a>） |
 | 下载自己的数据 | 有 | 部分支持（<a href="https://careclinic.io/" target="_blank" rel="noopener noreferrer nofollow">来源</a>） |
-| Android 应用 | 有 | 有（<a href="https://careclinic.io/pricing/" target="_blank" rel="noopener noreferrer nofollow">来源</a>） |
+| Android 应用 | 有 | 有（<a href="https://careclinic.io/getting-started/" target="_blank" rel="noopener noreferrer nofollow">来源</a>） |
 | 长期免费的方案 | 有 | 有（<a href="https://careclinic.io/getting-started/" target="_blank" rel="noopener noreferrer nofollow">来源</a>） |
 
 CareClinic 的入门页面称大部分功能免费，但核查的页面没有列出高级版价格。页面也没有说明是否支持每人一份记录、家族树、回忆、语音写入、笔记或家庭方案。

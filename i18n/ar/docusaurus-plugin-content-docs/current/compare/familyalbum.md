@@ -40,9 +40,9 @@ FamilyAlbum ألبوم مجاني غير محدود لصور الطفل وفيد
 | الخطة | السعر | المصدر |
 |---|---|---|
 | مجاني | مجاني بتخزين غير محدود | <a href="https://family-album.com/" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
-| Premium One | $2.99 شهرياً للمشترك وحده | <a href="https://family-album.com/premium" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
-| Premium Family | $5.99 شهرياً أو $59 سنوياً | <a href="https://family-album.com/premium" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
-| Premium Family Pro | $10.99 شهرياً (أو $109 سنوياً) | <a href="https://family-album.com/premium" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
+| Premium One | ‎$2.99 شهرياً للمشترك وحده | <a href="https://family-album.com/premium" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
+| Premium Family | ‎$5.99 شهرياً أو ‎$59 سنوياً | <a href="https://family-album.com/premium" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
+| Premium Family Pro | ‎$10.99 شهرياً (أو ‎$109 سنوياً) | <a href="https://family-album.com/premium" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
 
 تجد المجانية وPro وFamily وما تتضمنه كل منها في [خطط LifeWell](https://lifewellapp.com/plans).
 

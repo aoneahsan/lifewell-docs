@@ -123,6 +123,4 @@ Estas son las funciones que aún no están listas:
 | Función | Estado |
 |---|---|
 | Notificaciones push | Suscripción de recepción para avisos generales del equipo; sin push automático por eventos de la cuenta |
-| Búsqueda general | La consulta existe; la página es una pantalla provisional declarada |
-| Pantalla de invitaciones para miembros | El servidor funciona; no hay una pantalla con tu código |
 | Google Play Billing | Implementado y probado con respuestas registradas; sin configurar y desactivado |

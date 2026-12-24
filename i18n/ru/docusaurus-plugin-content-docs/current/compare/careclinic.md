@@ -33,7 +33,7 @@ LifeWell хранит более простой журнал лекарств, �
 | Встречи с напоминанием | Да | Частично (<a href="https://careclinic.io/" target="_blank" rel="noopener noreferrer nofollow">страница сервиса</a>) |
 | Хранение лекарств, состояний и результатов | Да | Да (<a href="https://careclinic.io/" target="_blank" rel="noopener noreferrer nofollow">страница сервиса</a>) |
 | Скачивание своих данных | Да | Частично (<a href="https://careclinic.io/" target="_blank" rel="noopener noreferrer nofollow">страница сервиса</a>) |
-| Приложение Android | Да | Да (<a href="https://careclinic.io/pricing/" target="_blank" rel="noopener noreferrer nofollow">страница сервиса</a>) |
+| Приложение Android | Да | Да (<a href="https://careclinic.io/getting-started/" target="_blank" rel="noopener noreferrer nofollow">страница сервиса</a>) |
 | Бесплатный план без срока окончания | Да | Да (<a href="https://careclinic.io/getting-started/" target="_blank" rel="noopener noreferrer nofollow">страница сервиса</a>) |
 
 На странице начала работы CareClinic сказано, что большинство возможностей бесплатны, но проверенные страницы не называют цену премиума. Там не упоминались отдельный журнал для каждого человека, семейное дерево, воспоминания, запись голосом, заметки или семейный план.

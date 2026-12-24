@@ -41,10 +41,10 @@ last_update:
 
 | الخطة | السعر | المصدر |
 |---|---|---|
-| Basic | $69 لسنة من الأسئلة الأسبوعية وكتاب واحد بغلاف صلب بالأبيض والأسود | <a href="https://welcome.storyworth.com/" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
-| Color | عرض العطلات الحالي $89 بدلاً من $99، مع كتاب واحد ملون بغلاف صلب | <a href="https://welcome.storyworth.com/" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
-| Unlimited | عرض العطلات الحالي $179 بدلاً من $199، مع كتابين ملونين لراويين أو أكثر | <a href="https://welcome.storyworth.com/" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
-| Extra colour book, up to 300 pages | $79 مرة واحدة | <a href="https://welcome.storyworth.com/faq" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
+| Basic | ‎$69 لسنة من الأسئلة الأسبوعية وكتاب واحد بغلاف صلب بالأبيض والأسود | <a href="https://welcome.storyworth.com/" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
+| Color | عرض العطلات الحالي ‎$89 بدلاً من ‎$99، مع كتاب واحد ملون بغلاف صلب | <a href="https://welcome.storyworth.com/" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
+| Unlimited | عرض العطلات الحالي ‎$179 بدلاً من ‎$199، مع كتابين ملونين لراويين أو أكثر | <a href="https://welcome.storyworth.com/" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
+| Extra colour book, up to 300 pages | ‎$79 مرة واحدة | <a href="https://welcome.storyworth.com/faq" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
 
 أسعار LifeWell في [صفحة الخطط](https://lifewellapp.com/plans).
 

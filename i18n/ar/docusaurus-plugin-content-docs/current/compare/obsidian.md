@@ -42,10 +42,10 @@ last_update:
 | الخطة | السعر | المصدر |
 |---|---|---|
 | Obsidian | مجاني بلا حدود أو تسجيل | <a href="https://obsidian.md/pricing" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
-| Sync | $4 شهرياً للمستخدم بفوترة سنوية | <a href="https://obsidian.md/pricing" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
-| Publish | $8 شهرياً لكل موقع بفوترة سنوية | <a href="https://obsidian.md/pricing" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
-| Catalyst | $25 مرة واحدة | <a href="https://obsidian.md/pricing" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
-| Commercial | $50 سنوياً للمستخدم | <a href="https://obsidian.md/pricing" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
+| Sync | ‎$4 شهرياً للمستخدم بفوترة سنوية | <a href="https://obsidian.md/pricing" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
+| Publish | ‎$8 شهرياً لكل موقع بفوترة سنوية | <a href="https://obsidian.md/pricing" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
+| Catalyst | ‎$25 مرة واحدة | <a href="https://obsidian.md/pricing" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
+| Commercial | ‎$50 سنوياً للمستخدم | <a href="https://obsidian.md/pricing" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
 
 خطط LifeWell المجانية وPro وFamily في [صفحة الخطط](https://lifewellapp.com/plans).
 

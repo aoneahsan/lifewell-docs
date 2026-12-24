@@ -141,7 +141,7 @@
 
 .button {
   background: var(--ifm-color-primary);
-  color: var(--rp-cta-ink);
+  color: var(--lifewell-on-primary);
 }
 
 .button:hover {
@@ -156,7 +156,7 @@
 
 .buttonOutline:hover {
   background: var(--ifm-color-primary);
-  color: var(--rp-cta-ink);
+  color: var(--lifewell-on-primary);
   text-decoration: none;
 }
 

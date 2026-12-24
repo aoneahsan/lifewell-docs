@@ -40,8 +40,8 @@ Mesh کی iOS ایپ ہے۔ LifeWell کی نہیں؛ iPhone پر یہ Safari م�
 | منصوبہ | قیمت | ماخذ |
 |---|---|---|
 | Personal | مفت (کارڈ درکار؛ زیادہ سے زیادہ 1,000 رابطے) | <a href="https://me.sh/pricing" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
-| Pro | $10 ماہانہ (50% رعایت کے ساتھ دکھایا گیا) | <a href="https://me.sh/pricing" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
-| Team | $40 ماہانہ فی نشست (18% رعایت کے ساتھ دکھایا گیا) | <a href="https://me.sh/pricing" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
+| Pro | ‎$10 ماہانہ (50% رعایت کے ساتھ دکھایا گیا) | <a href="https://me.sh/pricing" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
+| Team | ‎$40 ماہانہ فی نشست (18% رعایت کے ساتھ دکھایا گیا) | <a href="https://me.sh/pricing" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
 | Enterprise | قیمت درج نہیں؛ رابطے پر بتائی جاتی ہے | <a href="https://me.sh/pricing" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
 
 LifeWell کے مفت منصوبے کے لیے کارڈ نہیں چاہیے۔ ادا شدہ منصوبے [یہاں](https://lifewellapp.com/plans) ہیں۔

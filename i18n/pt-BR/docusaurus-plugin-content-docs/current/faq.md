@@ -16,7 +16,7 @@ Chamado de rastreador de saúde, o produto seria descrito de forma errada.
 
 ## Quanto custa?
 
-Há um plano Gratuito e dois pagos, em dólares americanos. Pro custa US$ 9,99 por mês ou US$ 99,90 por ano. Família custa US$ 8,99 por vaga por mês ou US$ 89,90 por vaga por ano, a partir de três vagas. A compra no Android usa a cobrança pelo Google Play, mas ela ainda não está ativada; o aplicativo não leva você a outro pagamento. Veja a comparação em [Planos](./plans.md).
+Há um plano Gratuito e dois pagos, em dólares americanos. Pro custa US$ 9,99 por mês ou US$ 99,90 por ano. Família custa US$ 8,99 por vaga por mês ou US$ 89,90 por vaga por ano, a partir de três vagas. Pagamentos com cartão passam pela Polar, que recebe o valor como revendedora e envia as faturas. Quando as assinaturas estão disponíveis no aplicativo, o Google Play processa a compra na sua moeda. Veja a comparação em [Planos](./plans.md).
 
 **Exportar está disponível em todos os planos, inclusive o Gratuito.** Seus registros não devem ficar presos por uma cobrança.
 

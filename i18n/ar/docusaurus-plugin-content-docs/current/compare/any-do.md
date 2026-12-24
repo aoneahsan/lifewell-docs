@@ -38,9 +38,9 @@ last_update:
 | الخطة | السعر | المصدر |
 |---|---|---|
 | Personal | مجانية دائماً، بلا بطاقة دفع | <a href="https://www.any.do/pricing" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
-| Premium | $4.99 شهرياً عند الدفع السنوي | <a href="https://www.any.do/pricing" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
-| Family | $8.33 شهرياً لأربعة أعضاء عند الدفع السنوي | <a href="https://www.any.do/pricing" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
-| Teams | $4.99 شهرياً لكل عضو عند الدفع السنوي | <a href="https://www.any.do/pricing" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
+| Premium | ‎$4.99 شهرياً عند الدفع السنوي | <a href="https://www.any.do/pricing" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
+| Family | ‎$8.33 شهرياً لأربعة أعضاء عند الدفع السنوي | <a href="https://www.any.do/pricing" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
+| Teams | ‎$4.99 شهرياً لكل عضو عند الدفع السنوي | <a href="https://www.any.do/pricing" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
 
 تجد خطة Family وغيرها في LifeWell على [صفحة الخطط](https://lifewellapp.com/plans).
 

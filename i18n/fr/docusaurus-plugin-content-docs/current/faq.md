@@ -16,7 +16,7 @@ Présenter LifeWell comme un suivi de santé serait inexact.
 
 ## Quel est son prix ? \{#what-does-it-cost}
 
-Il existe une offre Free et deux offres payantes en dollars américains : Pro à 9,99 $ par mois ou 99,90 $ par an, Family à 8,99 $ par place et par mois ou 89,90 $ par place et par an, à partir de trois places. Le parcours d’achat Android utilise la facturation Google Play, mais il n’est pas encore activé ; l’application ne renvoie pas vers une autre caisse. Voir [Offres](./plans.md).
+Il existe une offre Free et deux offres payantes en dollars américains : Pro à 9,99 $ par mois ou 99,90 $ par an, Family à 8,99 $ par place et par mois ou 89,90 $ par place et par an, à partir de trois places. Les paiements par carte passent par Polar, qui encaisse en tant que revendeur et vous envoie les factures. Lorsque l’abonnement est disponible dans l’application, Google Play gère l’achat dans votre devise. Voir [Offres](./plans.md).
 
 **L’exportation est disponible avec toutes les offres, Free compris.** Une application qui conserve votre vie ne doit pas vous faire payer pour en récupérer une copie.
 

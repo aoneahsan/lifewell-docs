@@ -40,8 +40,8 @@ Notion کے قیمتوں والے صفحے میں ہر شخص کا ریکارڈ�
 | منصوبہ | قیمت | ماخذ |
 |---|---|---|
 | Free | مفت | <a href="https://www.notion.com/pricing" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
-| Plus | $10 ماہانہ فی رکن | <a href="https://www.notion.com/pricing" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
-| Business | $20 ماہانہ فی رکن | <a href="https://www.notion.com/pricing" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
+| Plus | ‎$10 ماہانہ فی رکن | <a href="https://www.notion.com/pricing" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
+| Business | ‎$20 ماہانہ فی رکن | <a href="https://www.notion.com/pricing" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
 | Enterprise | قیمت درج نہیں؛ رابطے پر بتائی جاتی ہے | <a href="https://www.notion.com/pricing" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
 
 LifeWell میں ادائیگی اور اس کی رقم منتخب منصوبے پر منحصر ہے۔ [منصوبے](https://lifewellapp.com/plans) دیکھیں۔

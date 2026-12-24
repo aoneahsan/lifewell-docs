@@ -45,8 +45,8 @@ Speak it کو دی گئی آواز آپ کے لیے نجی رہتی ہے، جب 
 | منصوبہ | قیمت | ماخذ |
 |---|---|---|
 | Basic | مفت (ہر اندراج میں ایک تصویر) | <a href="https://dayoneapp.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
-| Silver | $49.99 سالانہ | <a href="https://dayoneapp.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
-| Gold | $74.99 سالانہ | <a href="https://dayoneapp.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
+| Silver | ‎$49.99 سالانہ | <a href="https://dayoneapp.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
+| Gold | ‎$74.99 سالانہ | <a href="https://dayoneapp.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
 
 LifeWell کے منصوبے اور ان کی حدیں [منصوبوں کے صفحے](https://lifewellapp.com/plans) پر ہیں۔
 

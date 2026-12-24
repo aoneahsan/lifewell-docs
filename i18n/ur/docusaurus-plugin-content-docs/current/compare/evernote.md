@@ -41,8 +41,8 @@ Evernote کے منصوبوں والے صفحے پر ہر شخص کا ریکار�
 | منصوبہ | قیمت | ماخذ |
 |---|---|---|
 | Free | مفت، 50 نوٹس اور ہم آہنگ ہونے والا ایک آلہ | <a href="https://evernote.com/compare-plans" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
-| Starter | $99 سالانہ یا $14.99 ماہانہ؛ زیادہ سے زیادہ 1,000 نوٹس اور تین آلات | <a href="https://evernote.com/compare-plans" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
-| Advanced | $249.99 سالانہ یا $24.99 ماہانہ | <a href="https://evernote.com/compare-plans" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
+| Starter | ‎$99 سالانہ یا ‎$14.99 ماہانہ؛ زیادہ سے زیادہ 1,000 نوٹس اور تین آلات | <a href="https://evernote.com/compare-plans" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
+| Advanced | ‎$249.99 سالانہ یا ‎$24.99 ماہانہ | <a href="https://evernote.com/compare-plans" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
 
 جانچے گئے صفحے پر Teams کی قیمت نہیں دی گئی، اس لیے یہاں بھی کوئی قیمت منسوب نہیں کی گئی۔
 

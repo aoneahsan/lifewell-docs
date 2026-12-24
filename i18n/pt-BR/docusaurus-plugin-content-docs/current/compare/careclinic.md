@@ -33,7 +33,7 @@ O LifeWell guarda registros mais simples de medicamentos, resultados e compromis
 | Compromissos com lembrete | Sim | Parcialmente (<a href="https://careclinic.io/" target="_blank" rel="noopener noreferrer nofollow">página oficial</a>) |
 | Medicamentos, condições e resultados guardados | Sim | Sim (<a href="https://careclinic.io/" target="_blank" rel="noopener noreferrer nofollow">página oficial</a>) |
 | Download dos próprios dados | Sim | Parcialmente (<a href="https://careclinic.io/" target="_blank" rel="noopener noreferrer nofollow">página oficial</a>) |
-| Aplicativo Android | Sim | Sim (<a href="https://careclinic.io/pricing/" target="_blank" rel="noopener noreferrer nofollow">página oficial</a>) |
+| Aplicativo Android | Sim | Sim (<a href="https://careclinic.io/getting-started/" target="_blank" rel="noopener noreferrer nofollow">página oficial</a>) |
 | Plano gratuito permanente | Sim | Sim (<a href="https://careclinic.io/getting-started/" target="_blank" rel="noopener noreferrer nofollow">página oficial</a>) |
 
 A página inicial do CareClinic diz que a maioria dos recursos é gratuita, mas as páginas conferidas não informavam o preço premium. Elas também não mencionavam registro por pessoa, árvore genealógica, memórias, entrada por voz, notas ou plano familiar.

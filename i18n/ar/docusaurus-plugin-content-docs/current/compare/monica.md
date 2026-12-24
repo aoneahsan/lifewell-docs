@@ -45,8 +45,8 @@ LifeWell تطبيق مستضاف على Android والويب. يربط الأش�
 | الخطة | السعر | المصدر |
 |---|---|---|
 | استضافة ذاتية | مجاني؛ توفر الخادم بنفسك | <a href="https://www.monicahq.com/" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
-| مستضاف | $9 شهرياً أو $90 سنوياً، مع جهات اتصال وتذكيرات غير محدودة | <a href="https://www.monicahq.com/en/pricing/" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
-| Lifetime | $250 مرة واحدة للوصول إلى النسخة المستضافة | <a href="https://www.monicahq.com/en/pricing/" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
+| مستضاف | ‎$9 شهرياً أو ‎$90 سنوياً، مع جهات اتصال وتذكيرات غير محدودة | <a href="https://www.monicahq.com/en/pricing/" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
+| Lifetime | ‎$250 مرة واحدة للوصول إلى النسخة المستضافة | <a href="https://www.monicahq.com/en/pricing/" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
 
 خطط LifeWell في [صفحة الخطط](https://lifewellapp.com/plans).
 

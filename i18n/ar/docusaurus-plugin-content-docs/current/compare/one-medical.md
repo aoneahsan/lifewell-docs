@@ -39,7 +39,7 @@ LifeWell ليس خدمة علاج. إنه سجلك الشخصي المجاني �
 
 | الخطة | السعر | المصدر |
 |---|---|---|
-| Membership | $99 سنوياً مع Amazon Prime، أو $27 لكل 3 أشهر؛ تُفوتر الزيارات في العيادة وعبر الفيديو بصورة منفصلة، عليك أو على تأمينك | <a href="https://www.onemedical.com/membership/" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
+| Membership | ‎$99 سنوياً مع Amazon Prime، أو ‎$27 لكل 3 أشهر؛ تُفوتر الزيارات في العيادة وعبر الفيديو بصورة منفصلة، عليك أو على تأمينك | <a href="https://www.onemedical.com/membership/" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
 
 LifeWell مجاني في فئته المجانية؛ تظهر Pro وFamily في [صفحة الخطط](https://lifewellapp.com/plans).
 

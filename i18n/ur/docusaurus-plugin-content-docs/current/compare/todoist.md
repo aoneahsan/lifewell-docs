@@ -37,8 +37,8 @@ Todoist کے قیمت والے صفحے پر ہر شخص کا الگ ریکار�
 | پلان | قیمت | ماخذ |
 |---|---|---|
 | Beginner | مفت (5 ذاتی منصوبے) | <a href="https://www.todoist.com/pricing" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
-| Pro | $5 ماہانہ ($60 سالانہ بل) | <a href="https://www.todoist.com/pricing" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
-| Business | $8 ماہانہ (فی صارف، $96 سالانہ بل، مقامی ٹیکس الگ) | <a href="https://www.todoist.com/pricing" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
+| Pro | ‎$5 ماہانہ (‎$60 سالانہ بل) | <a href="https://www.todoist.com/pricing" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
+| Business | ‎$8 ماہانہ (فی صارف، ‎$96 سالانہ بل، مقامی ٹیکس الگ) | <a href="https://www.todoist.com/pricing" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
 
 LifeWell کی قیمتوں کے لیے [پلانز کا صفحہ](https://lifewellapp.com/plans) کھولیں۔
 

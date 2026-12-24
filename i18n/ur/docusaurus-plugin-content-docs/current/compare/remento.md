@@ -42,7 +42,7 @@ LifeWell کتاب یا شجرہ نہیں چھاپتا۔
 
 | پلان | قیمت | ماخذ |
 |---|---|---|
-| Life Story Book | $84 سالانہ (موجودہ تعطیلات کی پیشکش؛ عام قیمت $99؛ پہلے سال ایک سخت جلد والی کتاب؛ تجدید $99 سالانہ یا $12 ماہانہ؛ اضافی کتابیں $69) | <a href="https://www.remento.co/" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
+| Life Story Book | ‎$84 سالانہ (موجودہ تعطیلات کی پیشکش؛ عام قیمت ‎$99؛ پہلے سال ایک سخت جلد والی کتاب؛ تجدید ‎$99 سالانہ یا ‎$12 ماہانہ؛ اضافی کتابیں ‎$69) | <a href="https://www.remento.co/" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
 
 LifeWell کا مفت پلان ہے؛ ادا شدہ پلان [پلانز کے صفحے](https://lifewellapp.com/plans) پر ہیں۔
 

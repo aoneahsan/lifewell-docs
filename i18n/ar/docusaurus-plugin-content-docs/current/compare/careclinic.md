@@ -33,7 +33,7 @@ last_update:
 | مواعيد مع تذكير | نعم | جزئياً (<a href="https://careclinic.io/" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a>) |
 | حفظ الأدوية والحالات والنتائج | نعم | نعم (<a href="https://careclinic.io/" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a>) |
 | تنزيل بياناتك | نعم | جزئياً (<a href="https://careclinic.io/" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a>) |
-| تطبيق Android | نعم | نعم (<a href="https://careclinic.io/pricing/" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a>) |
+| تطبيق Android | نعم | نعم (<a href="https://careclinic.io/getting-started/" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a>) |
 | خطة مجانية دائمة | نعم | نعم (<a href="https://careclinic.io/getting-started/" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a>) |
 
 تقول صفحة البدء في CareClinic إن معظم الميزات مجانية، لكن الصفحات التي راجعناها لا تذكر سعر الخطة المدفوعة. ولم تذكر سجلاً لكل شخص أو شجرة عائلة أو ذكريات أو إدخالاً صوتياً أو ملاحظات أو خطة للأسرة.

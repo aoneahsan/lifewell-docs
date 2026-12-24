@@ -40,8 +40,8 @@ LifeWell جاهز للاستخدام: الأشخاص والذكريات والش
 | الخطة | السعر | المصدر |
 |---|---|---|
 | مجاني | مجاني | <a href="https://www.notion.com/pricing" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
-| Plus | $10 شهرياً للعضو | <a href="https://www.notion.com/pricing" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
-| Business | $20 شهرياً للعضو | <a href="https://www.notion.com/pricing" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
+| Plus | ‎$10 شهرياً للعضو | <a href="https://www.notion.com/pricing" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
+| Business | ‎$20 شهرياً للعضو | <a href="https://www.notion.com/pricing" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
 | Enterprise | غير مذكور؛ السعر بعرض مخصص | <a href="https://www.notion.com/pricing" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
 
 تعتمد تكلفة LifeWell على خطتك؛ راجع [صفحة الخطط](https://lifewellapp.com/plans).

@@ -42,7 +42,7 @@ LifeWell ليس مشروع كتاب؛ إنه مكان مجاني للأشخاص 
 
 | الخطة | السعر | المصدر |
 |---|---|---|
-| Life Story Book | $84 للسنة الأولى ضمن عرض العطلات الحالي (المعتاد $99) مع كتاب واحد بغلاف صلب؛ التجديد $99 سنوياً أو $12 شهرياً، والكتاب الإضافي $69 | <a href="https://www.remento.co/" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
+| Life Story Book | ‎$84 للسنة الأولى ضمن عرض العطلات الحالي (المعتاد ‎$99) مع كتاب واحد بغلاف صلب؛ التجديد ‎$99 سنوياً أو ‎$12 شهرياً، والكتاب الإضافي ‎$69 | <a href="https://www.remento.co/" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
 
 لدى LifeWell خطة مجانية؛ الخطط المدفوعة في [صفحة الخطط](https://lifewellapp.com/plans).
 

@@ -44,9 +44,9 @@ Ancestry خدمة بحث مدفوعة، قوتها أرشيف سجلات من أ
 
 | الخطة | السعر | المصدر |
 |---|---|---|
-| U.S. Discovery | $24.99 شهرياً؛ خيار الستة أشهر بسعر $21.99 شهرياً، يُفوتر كل شهر مع التزام لستة أشهر | <a href="https://www.ancestry.com/offers/subscribe" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
-| World Explorer | $39.99 شهرياً؛ عرض الستة أشهر بسعر $24.83 شهرياً بدلاً من $32.99 المعتادة، يُفوتر كل شهر مع التزام لستة أشهر | <a href="https://www.ancestry.com/offers/subscribe" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
-| All Access | العرض الشهري الحالي $54.99 بدلاً من $59.99؛ وعرض الستة أشهر $39.83 شهرياً بدلاً من $49.99، يُفوتر كل شهر مع التزام لستة أشهر | <a href="https://www.ancestry.com/offers/subscribe" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
+| U.S. Discovery | ‎$24.99 شهرياً؛ خيار الستة أشهر بسعر ‎$21.99 شهرياً، يُفوتر كل شهر مع التزام لستة أشهر | <a href="https://www.ancestry.com/offers/subscribe" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
+| World Explorer | ‎$39.99 شهرياً؛ عرض الستة أشهر بسعر ‎$24.83 شهرياً بدلاً من ‎$32.99 المعتادة، يُفوتر كل شهر مع التزام لستة أشهر | <a href="https://www.ancestry.com/offers/subscribe" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
+| All Access | العرض الشهري الحالي ‎$54.99 بدلاً من ‎$59.99؛ وعرض الستة أشهر ‎$39.83 شهرياً بدلاً من ‎$49.99، يُفوتر كل شهر مع التزام لستة أشهر | <a href="https://www.ancestry.com/offers/subscribe" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
 
 أسعار LifeWell، بما فيها الخطة المجانية، في [صفحة الخطط](https://lifewellapp.com/plans).
 

@@ -45,8 +45,8 @@ LifeWell کی iPhone ایپ نہیں۔
 | منصوبہ | قیمت | ماخذ |
 |---|---|---|
 | اپنے سرور پر | مفت؛ سرور آپ فراہم کرتے ہیں | <a href="https://www.monicahq.com/" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
-| کمپنی کے سرور پر | $9 ماہانہ یا $90 سالانہ، لامحدود رابطوں اور یاد دہانیوں کے لیے | <a href="https://www.monicahq.com/en/pricing/" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
-| تاحیات | کمپنی کے سرور پر رسائی کے لیے ایک بار $250 | <a href="https://www.monicahq.com/en/pricing/" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
+| کمپنی کے سرور پر | ‎$9 ماہانہ یا ‎$90 سالانہ، لامحدود رابطوں اور یاد دہانیوں کے لیے | <a href="https://www.monicahq.com/en/pricing/" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
+| تاحیات | کمپنی کے سرور پر رسائی کے لیے ایک بار ‎$250 | <a href="https://www.monicahq.com/en/pricing/" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
 
 LifeWell کے منصوبے [یہاں](https://lifewellapp.com/plans) ہیں۔
 

@@ -1,6 +1,6 @@
 # Packages — LifeWell docs
 
-**Last Updated:** 2026-12-02
+**Last Updated:** 2026-12-22 — `react-aria-components` 1.23.0, `@types/react` 19.3.4, Biome 2.6.11 and TypeScript 7.1.2. Typecheck, lint and the ten-locale build passed on them. Prior 2026-12-02.
 
 Node 26.14.0 (`.nvmrc`, `engines.node >=26.14.0`), Yarn 4.19.0 (`packageManager`), `npmMinimalAgeGate: 0`.
 Direct packages match the latest stable registry versions; compatible transitive versions were refreshed with
@@ -15,12 +15,12 @@ Direct packages match the latest stable registry versions; compatible transitive
 | `clsx` | ^2.1.1 | runtime | Class names in the custom components |
 | `prism-react-renderer` | ^2.4.1 | runtime | Code highlighting |
 | `react` / `react-dom` | ^19.3.1 | runtime | The UI runtime |
-| `react-aria-components` | ^1.22.1 | runtime | Accessible carousel controls and the ecosystem directory view switcher |
+| `react-aria-components` | ^1.23.0 | runtime | Accessible carousel controls and the ecosystem directory view switcher |
 | `@docusaurus/module-type-aliases`, `types` | 3.10.2 | dev | Types for `yarn typecheck` |
-| `@types/react` | ^19.3.3 | dev | React types |
-| `@biomejs/biome` | ^2.6.9 | dev | Lint TypeScript, React and CSS source with `yarn lint` |
+| `@types/react` | ^19.3.4 | dev | React types |
+| `@biomejs/biome` | ^2.6.11 | dev | Lint TypeScript, React and CSS source with `yarn lint` |
 | `cheerio` | ^1.2.0 | dev | Parse rendered HTML anchors in the post-build link-policy gate |
-| `typescript` | ~7.0.2 | dev | Strict `yarn typecheck:clean`. The site runs no `typescript-eslint` and no Capacitor CLI, the two tools that hold the rest of the fleet on 6.0 |
+| `typescript` | ~7.1.2 | dev | Strict `yarn typecheck:clean`. The site runs no `typescript-eslint` and no Capacitor CLI, the two tools that hold the rest of the fleet on 6.0 |
 
 `yarn gates` runs clean TypeScript, Biome lint and the ten-locale build with its i18n and SEO contract gates.
 `@docusaurus/plugin-ideal-image` was removed: no source or docs page imported its `IdealImage` component or an

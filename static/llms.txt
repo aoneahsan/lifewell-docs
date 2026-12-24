@@ -1,6 +1,6 @@
 # LifeWell documentation
 
-> LifeWell keeps the people and moments of your life in one place. Start with yourself, add the people who matter, and keep their stories, your plans and the ordinary details around them. The public guide is at https://docs.lifewellapp.com. Last updated: 2026-11-26.
+> LifeWell keeps the people and moments of your life in one place. Start with yourself, add the people who matter, and keep their stories, your plans and the ordinary details around them. The public guide is at https://docs.lifewellapp.com. Last updated: 2026-12-23.
 
 LifeWell is made by the LifeWell team at Zaions. Ahsan Mahmood (aoneahsan) began it after listening to his parents tell the stories of their lives. The app is not a medical device and does not diagnose, treat or interpret a condition.
 
@@ -29,6 +29,15 @@ In Android 3.31.0 or later, you can opt in to approximate background location re
 - [Developer API](https://docs.lifewellapp.com/developers/api): account-authorised access.
 - [MCP](https://docs.lifewellapp.com/developers/mcp): connect an assistant to an account with permission.
 - [Webhooks](https://docs.lifewellapp.com/developers/webhooks): signed delivery to your own endpoint.
+
+## White-label and licensing
+
+- [White-label and licensing](https://docs.lifewellapp.com/white-label/overview): A LifeWell white-label licence lets an organisation offer LifeWell under its own name, logo and colours. We host it on your domain and keep it updated for you.
+- [What is delivered on each platform](https://docs.lifewellapp.com/white-label/what-you-get): What a LifeWell white-label licence delivers on the web and on Android: your domain, name, logo and colours, hosting and updates, and what we need from you.
+- [Setting up a licensed copy](https://docs.lifewellapp.com/white-label/setup): The steps from payment to a live LifeWell copy under your name: the Wise transfer, the licence email and certificate, your domain and branding, and deployment.
+- [Updates and renewals](https://docs.lifewellapp.com/white-label/updates-and-renewals): Every LifeWell licence and buyout includes six months of product updates from the day you buy: what counts as an update, and how to renew by licence key.
+- [Verify a LifeWell white-label licence](https://docs.lifewellapp.com/white-label/verify-a-licence): Check that a copy of LifeWell is licensed by its licence key or by the file on its website. The answer comes from our licensing service, never from the copy.
+- [White-label questions](https://docs.lifewellapp.com/white-label/faq): Answers to what organisations ask before licensing LifeWell: whether the source code comes with it, exclusivity, iOS, updates and what we need to start.
 
 ## Who builds this
 
