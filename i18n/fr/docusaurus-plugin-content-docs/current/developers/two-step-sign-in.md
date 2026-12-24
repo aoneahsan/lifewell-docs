@@ -5,7 +5,7 @@ keywords: [LifeWell connexion en deux étapes, authentification à deux facteurs
 topics: [developers, security]
 sidebar_position: 7
 last_update:
-  date: 2026-11-19
+  date: 2026-12-24
   author: L’équipe LifeWell
 sidebar_label: "Connexion en deux étapes"
 ---

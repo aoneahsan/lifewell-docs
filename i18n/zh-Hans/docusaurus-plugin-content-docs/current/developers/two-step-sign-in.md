@@ -5,7 +5,7 @@ keywords: [lifewell 两步登录, 双重身份验证, 身份验证器应用, 恢
 topics: [developers, security]
 sidebar_position: 7
 last_update:
-  date: 2026-11-19
+  date: 2026-12-24
   author: LifeWell 团队
 sidebar_label: "两步登录"
 ---

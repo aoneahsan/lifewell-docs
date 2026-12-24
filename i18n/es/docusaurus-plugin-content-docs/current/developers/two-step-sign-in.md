@@ -5,7 +5,7 @@ keywords: [inicio de sesión en dos pasos de lifewell, autenticación de dos fac
 topics: [developers, security]
 sidebar_position: 7
 last_update:
-  date: 2026-11-19
+  date: 2026-12-24
   author: El equipo de LifeWell
 sidebar_label: "Inicio de sesión en dos pasos"
 ---

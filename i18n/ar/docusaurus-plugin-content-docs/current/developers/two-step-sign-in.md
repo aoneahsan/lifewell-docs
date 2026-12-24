@@ -5,7 +5,7 @@ keywords: [تسجيل الدخول بخطوتين lifewell, مصادقة ثنا�
 topics: [developers, security]
 sidebar_position: 7
 last_update:
-  date: 2026-11-19
+  date: 2026-12-24
   author: فريق LifeWell
 sidebar_label: "تسجيل الدخول بخطوتين"
 ---

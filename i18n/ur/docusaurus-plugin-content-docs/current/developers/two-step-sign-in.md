@@ -5,7 +5,7 @@ keywords: [lifewell two-step sign-in, two-factor authentication, authenticator a
 topics: [developers, security]
 sidebar_position: 7
 last_update:
-  date: 2026-11-19
+  date: 2026-12-24
   author: The LifeWell team
 sidebar_label: "دو مرحلہ لاگ اِن"
 ---

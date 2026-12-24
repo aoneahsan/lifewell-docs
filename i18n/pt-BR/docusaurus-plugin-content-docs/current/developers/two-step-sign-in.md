@@ -5,7 +5,7 @@ keywords: [autenticação em duas etapas LifeWell, autenticação de dois fatore
 topics: [developers, security]
 sidebar_position: 7
 last_update:
-  date: 2026-11-19
+  date: 2026-12-24
   author: Equipe LifeWell
 sidebar_label: "Autenticação em duas etapas"
 ---
