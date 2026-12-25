@@ -1,0 +1,2 @@
+html[lang='ar'] { --ifm-font-family-base: 'LifeWell Noto Sans Arabic', sans-serif; }
+@font-face { font-family: 'LifeWell Noto Sans Arabic'; src: url('./ar/noto-sans-arabic.woff2') format('woff2'); font-display: swap; }

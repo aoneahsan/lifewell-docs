@@ -1,0 +1,2 @@
+html[lang='hi'] { --ifm-font-family-base: 'LifeWell Noto Sans Devanagari', sans-serif; }
+@font-face { font-family: 'LifeWell Noto Sans Devanagari'; src: url('./hi/noto-sans-devanagari.woff2') format('woff2'); font-display: swap; }

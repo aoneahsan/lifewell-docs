@@ -9,20 +9,6 @@
  *   Danger    = Red 500       #EF4444
  */
 
-@font-face { font-family: 'LifeWell Noto Sans'; src: url('/fonts/noto-sans.ttf') format('truetype'); font-display: swap; }
-@font-face { font-family: 'LifeWell Noto Sans SC'; src: url('/fonts/noto-sans-sc.ttf') format('truetype'); font-display: swap; }
-@font-face { font-family: 'LifeWell Noto Sans JP'; src: url('/fonts/noto-sans-jp.ttf') format('truetype'); font-display: swap; }
-@font-face { font-family: 'LifeWell Noto Sans Devanagari'; src: url('/fonts/noto-sans-devanagari.ttf') format('truetype'); font-display: swap; }
-@font-face { font-family: 'LifeWell Noto Sans Arabic'; src: url('/fonts/noto-sans-arabic.ttf') format('truetype'); font-display: swap; }
-@font-face { font-family: 'LifeWell Noto Nastaliq Urdu'; src: url('/fonts/noto-nastaliq-urdu.ttf') format('truetype'); font-display: swap; }
-
-html[lang='zh-Hans'] { --ifm-font-family-base: 'LifeWell Noto Sans SC', sans-serif; }
-html[lang='hi'] { --ifm-font-family-base: 'LifeWell Noto Sans Devanagari', sans-serif; }
-html[lang='ar'] { --ifm-font-family-base: 'LifeWell Noto Sans Arabic', sans-serif; }
-html[lang='ur'] { --ifm-font-family-base: 'LifeWell Noto Nastaliq Urdu', serif; }
-html[lang='ja'] { --ifm-font-family-base: 'LifeWell Noto Sans JP', sans-serif; }
-html[lang='ru'] { --ifm-font-family-base: 'LifeWell Noto Sans', sans-serif; }
-
 :root {
   /* The brand's emerald, #10b981, is too pale for words on white (2.5 : 1). Links and filled buttons take a deeper step
      of the same green (5.5 : 1); the emerald itself stays in the mark and in lines nobody has to read. */
@@ -127,6 +113,89 @@ html[lang='ru'] { --ifm-font-family-base: 'LifeWell Noto Sans', sans-serif; }
   color: #f1f5f9;
 }
 
+/* On a phone every footer link is as wide as its words. A long one breaks instead of making the page wider. */
+.footer__link-item {
+  max-width: 100%;
+}
+
+/* The site's name is as long as three words in some languages. Short of room it takes two short lines instead of ending
+   in dots, and no link in the bar breaks. */
+.navbar__title {
+  line-height: 1.2;
+  text-wrap: balance;
+  white-space: normal;
+}
+
+.navbar__link {
+  white-space: nowrap;
+}
+
+@media (max-width: 359px) {
+  .navbar__title {
+    font-size: 0.875rem;
+  }
+}
+
+/* From the width where the links stand in the bar until there is room for all of them, the search field is shorter and
+   leaves its key hint out. */
+@media (min-width: 997px) and (max-width: 1239px) {
+  .navbar {
+    --ifm-navbar-item-padding-horizontal: 0.5rem;
+  }
+
+  .navbar__search-input {
+    width: 9rem;
+  }
+
+  .navbar__search [class*='searchHintContainer'] {
+    display: none;
+  }
+}
+
+/* The search field carries its own right-to-left rules, and the right-to-left build mirrors those once more: the word ended up
+   under the key hint. Written here for a left-to-right page, they arrive mirrored once, as they should. */
+[dir='rtl'] .navbar__search .navbar__search-input {
+  padding: 0 0.5rem 0 2.25rem;
+  text-align: left;
+}
+
+[dir='rtl'] .navbar__search [class*='searchHintContainer'] {
+  left: auto;
+  right: 10px;
+}
+
+/* What lies below the first screens waits. The browser keeps its place and lays it out when somebody comes near, and
+   `src/clientModules/layOutInTurns.ts` gives each block its true size once the page answers. `--entries` is how many
+   lines of a list it holds: that decides the place kept for it. */
+[data-later]:not([data-laid-out]) {
+  content-visibility: auto;
+  contain-intrinsic-block-size: auto calc(9.5rem + var(--entries, 4) * 6.5rem);
+}
+
+@media (min-width: 768px) {
+  [data-later]:not([data-laid-out]) {
+    contain-intrinsic-block-size: auto calc(7.5rem + var(--entries, 5) * 3.6rem);
+  }
+}
+
+@media print {
+  [data-later] {
+    content-visibility: visible;
+  }
+}
+
+/* The phone's side menu is on the page from the start. While it is closed nobody sees it, so its lines are laid out when it
+   opens; on closing they stay until the panel has gone. */
+.navbar-sidebar {
+  content-visibility: hidden;
+  transition-behavior: allow-discrete;
+  transition-property: opacity, visibility, transform, content-visibility;
+}
+
+.navbar-sidebar--show .navbar-sidebar {
+  content-visibility: visible;
+}
+
 /* Article reading polish */
 .markdown h2 {
   border-bottom: 1px solid var(--ifm-color-emphasis-200);
@@ -178,9 +247,11 @@ html[lang='ru'] { --ifm-font-family-base: 'LifeWell Noto Sans', sans-serif; }
 .eco-slide { flex: 0 0 min(88vw, 21rem); scroll-snap-align: start; min-width: 0; }
 .eco-carousel-controls { justify-content: center; margin-block-start: 1rem; }
 .eco-control, .eco-view-button { border: 1px solid currentColor; border-radius: .4rem; background: transparent; color: inherit; font: inherit; min-width: 44px; min-height: 44px; padding: .45rem .8rem; }
-.eco-control[data-hovered], .eco-view-button[data-hovered] { background: rgba(16, 185, 129, .18); }
-.eco-control[data-pressed], .eco-view-button[data-selected] { background: #10b981; border-color: #10b981; color: #08251d; }
-.eco-control[data-focus-visible], .eco-view-button[data-focus-visible] { outline: 3px solid #06b6d4; outline-offset: 3px; }
+.eco-control { cursor: pointer; }
+.eco-view-button[data-hovered] { background: rgba(16, 185, 129, .18); }
+@media (hover: hover) { .eco-control:hover { background: rgba(16, 185, 129, .18); } }
+.eco-control:active, .eco-view-button[data-selected] { background: #10b981; border-color: #10b981; color: #08251d; }
+.eco-control:focus-visible, .eco-view-button[data-focus-visible] { outline: 3px solid #06b6d4; outline-offset: 3px; }
 .eco-card { border: 1px solid var(--ifm-color-emphasis-300); border-radius: .7rem; background: var(--ifm-background-surface-color); color: var(--ifm-font-color-base); padding: 1.4rem; display: flex; flex-direction: column; min-width: 0; }
 .ecosystem-showcase .eco-card { height: 100%; background: #f8fcfa; color: #16372f; border: 0; }
 .eco-card__head { align-items: flex-start; }

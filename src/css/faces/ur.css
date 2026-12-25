@@ -1,0 +1,2 @@
+html[lang='ur'] { --ifm-font-family-base: 'LifeWell Noto Nastaliq Urdu', serif; }
+@font-face { font-family: 'LifeWell Noto Nastaliq Urdu'; src: url('./ur/noto-nastaliq-urdu.woff2') format('woff2'); font-display: swap; }

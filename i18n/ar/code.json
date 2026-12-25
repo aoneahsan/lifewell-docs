@@ -1511,5 +1511,13 @@
   "docs.sitemap.meta.title": {
     "message": "خريطة الموقع: كل صفحات وثائق LifeWell",
     "description": "The <title> of the page, longer than its h1"
+  },
+  "nav.language.button": {
+    "message": "اللغة",
+    "description": "The name of the globe button in the header and of the language button in the footer"
+  },
+  "nav.language.menu": {
+    "message": "اختيار لغة",
+    "description": "The name of the list of the ten languages"
   }
 }

@@ -28,7 +28,6 @@
 
 .heroBanner :global(.hero__title) {
   font-size: 3rem;
-  font-weight: 800;
   margin-bottom: 0.6rem;
   letter-spacing: -0.02em;
 }
@@ -82,7 +81,7 @@
   color: #ffffff;
   text-decoration: underline;
   text-underline-offset: 3px;
-  font-weight: 600;
+  font-weight: 700;
 }
 
 /* Hero "also on" row: every other released surface, small, above the fold (2026-11-20). */
@@ -94,12 +93,14 @@
 /* The home's reading column (AMENDMENT 342): intro, start here, popular guides, questions, last updated. */
 .home { max-width: 52rem; padding-block: 3rem 4rem; }
 .home section { margin-block-end: 2.75rem; }
+/* The room under a section is its own, so a waiting section and a finished one are the same height. */
+.home section > :last-child { margin-block-end: 0; }
 .home h2 { margin-block-end: 1rem; }
 .links { display: flex; flex-wrap: wrap; align-items: center; gap: .25rem .5rem; }
 .links a { min-height: 2.75rem; display: inline-flex; align-items: center; }
 .guides { padding-inline-start: 1.25rem; }
 .guides li { margin-block-end: .6rem; line-height: 1.6; }
-.guides a { font-weight: 600; }
+.guides a { font-weight: 700; }
 .faq dt { font-weight: 700; margin-block-start: 1.25rem; }
 .faq dd { margin-inline-start: 0; margin-block-start: .35rem; color: var(--ifm-color-emphasis-800); }
 .updated { color: var(--ifm-color-emphasis-700); font-size: .95rem; }

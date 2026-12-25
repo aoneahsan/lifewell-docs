@@ -1,4 +1,4 @@
-import type {ReactNode} from 'react';
+import type {CSSProperties, ReactNode} from 'react';
 import Link from '@docusaurus/Link';
 import Heading from '@theme/Heading';
 import {translate} from '@docusaurus/Translate';
@@ -11,6 +11,11 @@ const say = (id: string, message: string): string => translate({id, message});
 
 function isTerm(item: GuideLink | GuideTerm): item is GuideTerm {
   return 'term' in item;
+}
+
+/** For a section below the first screens: it is laid out later, and keeps a place as large as its number of entries. */
+export function later(entries: number): {'data-later': string; style: CSSProperties} {
+  return {'data-later': '', style: {'--entries': entries} as CSSProperties};
 }
 
 /** One section's body, laid out as its data says. */
@@ -46,13 +51,13 @@ export default function HomeGuide(): ReactNode {
   return (
     <>
       {HOME_GUIDE.map((section) => (
-        <section key={section.id} aria-labelledby={`home-${section.id}`}>
+        <section key={section.id} aria-labelledby={`home-${section.id}`} {...later(section.items.length)}>
           <Heading as="h2" id={`home-${section.id}`}>{say(guideId(section.id, null, 'title'), section.title)}</Heading>
           <p>{say(guideId(section.id, null, 'lede'), section.lede)}</p>
           <Items section={section} />
         </section>
       ))}
-      <section aria-labelledby="home-keeping">
+      <section aria-labelledby="home-keeping" {...later(0)}>
         <Heading as="h2" id="home-keeping">{say(HOME_KEEPING.title.id, HOME_KEEPING.title.message)}</Heading>
         <p>{say(HOME_KEEPING.body.id, HOME_KEEPING.body.message)}</p>
       </section>

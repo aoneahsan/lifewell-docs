@@ -16,7 +16,7 @@ import type { BlogContent } from '@docusaurus/plugin-content-blog';
 import type { LoadedContent as DocsContent } from '@docusaurus/plugin-content-docs';
 import type { AllContent, LoadContext, Plugin, PluginModule } from '@docusaurus/types';
 import { APPS_LASTMOD } from '../src/data/platforms';
-import { products } from '../src/data/ecosystemRoster';
+import { products, releasedElsewhere } from '../src/data/ecosystemRoster';
 import {isOwnedDestination} from '../src/data/linkPolicy';
 import {consolidateLocaleSitemaps} from './locale-sitemap';
 import {loadTopicLabels, topicsOf} from './topics';
@@ -53,7 +53,7 @@ function assertLinkPolicy(outDir: string): void {
         const href = $(element).attr('href');
         if (!href || !/^https?:\/\//i.test(href)) return;
         const rel = new Set(($(element).attr('rel') ?? '').toLowerCase().split(/\s+/));
-        const owned = isOwnedDestination(href);
+        const owned = isOwnedDestination(href, releasedElsewhere);
         if (owned && (rel.has('nofollow') || rel.has('ugc') || rel.has('sponsored'))) {
           throw new Error(`site-pages: owned link marked nofollow in ${path.relative(outDir, file)}: ${href}`);
         }

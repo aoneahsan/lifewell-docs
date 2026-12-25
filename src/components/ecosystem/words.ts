@@ -1,5 +1,9 @@
 import {translate} from '@docusaurus/Translate';
-import {isDeveloperPage, type EcosystemProduct} from '@site/src/data/ecosystemRoster';
+import type {EcosystemProduct} from '@site/src/data/ecosystemRoster';
+
+type KeyOf<Union> = Union extends unknown ? keyof Union : never;
+/** Every key a product's `platforms` carries. The type check fails while one of them has no name below. */
+type PlatformKey = KeyOf<EcosystemProduct['platforms']>;
 
 /** Shared navigation and action copy for the LifeWell ecosystem pages. */
 export function ecosystemWords() {
@@ -45,27 +49,32 @@ export function ecosystemWords() {
       'saas-package': translate({id: 'ecosystem.category.saas_package', message: 'Web app and package'}),
       'browser-extension': translate({id: 'ecosystem.category.browser_extension', message: 'Browser extension'}),
     },
+    /** `null` is the product's own site or docs: the links beside the names carry those. */
     platformNames: {
       playStore: 'Google Play',
       npm: 'npm',
+      npmReactNative: 'npm',
+      pubDev: 'pub.dev',
+      github: 'GitHub',
       chromeWebStore: translate({id: 'ecosystem.platform.chrome_web_store', message: 'Chrome Web Store'}),
-    },
+      desktop: translate({id: 'ecosystem.category.desktop_app_cli', message: 'Desktop app and CLI'}),
+      web: null,
+      docs: null,
+    } satisfies Record<PlatformKey, string | null>,
   };
 }
 
-/** Translate the roster's stable category code; the portfolio is labelled as the person it belongs to. */
-export function ecosystemCategory(product: EcosystemProduct): string {
-  const category = isDeveloperPage(product.id) ? 'developer' : product.category;
+/** Translate a summary's category code. */
+export function ecosystemCategory(category: string): string {
   const labels = ecosystemWords().categories;
   const label = labels[category as keyof typeof labels];
   if (!label) throw new Error(`Unknown ecosystem category: ${category}`);
   return label;
 }
 
-/** Translate the roster's released platform code. */
-export function ecosystemPlatform(platform: string): string {
-  const labels = ecosystemWords().platformNames;
-  const label = labels[platform as keyof typeof labels];
-  if (!label) throw new Error(`Unknown ecosystem platform: ${platform}`);
-  return label;
+/** Where a product is released, each place once. One with no store or registry shows what kind of product it is. */
+export function ecosystemPlatforms(platforms: readonly string[], category: string): string {
+  const labels: Partial<Record<string, string | null>> = ecosystemWords().platformNames;
+  const names = new Set(platforms.map((platform) => labels[platform]).filter((name) => typeof name === 'string'));
+  return names.size ? [...names].join(' · ') : ecosystemCategory(category);
 }

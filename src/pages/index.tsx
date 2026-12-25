@@ -9,7 +9,7 @@ import {translate} from '@docusaurus/Translate';
 
 import {OTHER_PLATFORMS, PRIMARY_PLATFORM} from '@site/src/data/platforms';
 import {HOME_DEFINITION} from '@site/src/data/home-guide';
-import HomeGuide from '@site/src/components/HomeGuide';
+import HomeGuide, {later} from '@site/src/components/HomeGuide';
 import styles from './index.module.css';
 
 /** The day these words last changed (AMENDMENT 342 and 344, `docs-home.html`). Bump it with any edit below. */
@@ -136,12 +136,12 @@ export default function Home(): ReactNode {
           <GuideList items={START} ordered />
         </section>
 
-        <section aria-labelledby="home-popular">
+        <section aria-labelledby="home-popular" {...later(POPULAR.length / 2)}>
           <Heading as="h2" id="home-popular">{translate({id: 'home.popular.title', message: 'Popular guides'})}</Heading>
           <GuideList items={POPULAR} />
         </section>
 
-        <section aria-labelledby="home-faq">
+        <section aria-labelledby="home-faq" {...later(FAQ.length)}>
           <Heading as="h2" id="home-faq">{translate({id: 'home.faq.title', message: 'Questions about these docs'})}</Heading>
           <dl className={styles.faq}>
             {FAQ.map((item) => (

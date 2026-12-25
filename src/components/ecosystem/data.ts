@@ -1,4 +1,3 @@
-import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
 import {products, type EcosystemProduct} from '@site/src/data/ecosystemRoster';
 
 export type ProductId = EcosystemProduct['id'];
@@ -19,25 +18,20 @@ declare global {
   }
 }
 
-// Rspack includes one source file per product and locale. The locale gate rejects
-// missing files before the multilingual build, so a published page never falls back to English.
-const content = import.meta.webpackContext('../../content/ecosystem', {
-  recursive: true,
+// This language's folder and no other (plugins/ecosystem-copy.ts). The locale gate rejects missing files before the
+// multilingual build, so a published page never falls back to English.
+const content = import.meta.webpackContext('@ecosystem-copy', {
+  recursive: false,
   regExp: /\.json$/,
   mode: 'sync',
 });
 
-/** Return copy from the current locale's source file. */
-export function getCopy(id: ProductId, locale: string): ProductCopy {
-  const key = `./${locale}/${id}.json`;
+/** A product's whole text, in the language of the page. */
+export function getCopy(id: ProductId): ProductCopy {
+  const key = `./${id}.json`;
   if (!content.keys().includes(key)) throw new Error(`Missing ecosystem translation: ${key}`);
   const value = content(key);
   return 'default' in value && value.default ? value.default : value as ProductCopy;
 }
 
 export const getProduct = (id: ProductId) => products.find((product) => product.id === id);
-
-/** The page build's locale, rather than the browser's language. */
-export function useEcosystemLocale(): string {
-  return useDocusaurusContext().i18n.currentLocale;
-}

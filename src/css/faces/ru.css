@@ -1,0 +1,3 @@
+html[lang='ru'] { --ifm-font-family-base: 'LifeWell Noto Sans', sans-serif; }
+@font-face { font-family: 'LifeWell Noto Sans'; src: url('./ru/noto-sans-001.woff2') format('woff2'); font-display: swap; unicode-range: U+20-FF, U+400-45F, U+200B, U+2010-2044, U+20AC, U+2116, U+2122; }
+@font-face { font-family: 'LifeWell Noto Sans'; src: url('./ru/noto-sans-002.woff2') format('woff2'); font-display: swap; unicode-range: U+0-D, U+100-3FF, U+460-52F, U+1AB0-1AC0, U+1C80-200A, U+200C-200F, U+2045-20AB, U+20AD-2115, U+2117-2121, U+2123-2189, U+25CC, U+2C60-2E52, U+A640-A92E, U+AB30-AB6B, U+FB00-FB06, U+FE00-FFFD; }

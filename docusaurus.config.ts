@@ -1,5 +1,7 @@
 import type {Config} from '@docusaurus/types';
 import type * as Preset from '@docusaurus/preset-classic';
+import codeColours from './plugins/code-colours';
+import ecosystemCopy from './plugins/ecosystem-copy';
 import sitePages, {withLastmod, withoutLocale} from './plugins/site-pages';
 import {darkCodeTheme, lightCodeTheme} from './src/data/codeThemes';
 import {OTHER_PLATFORMS} from './src/data/platforms';
@@ -7,6 +9,10 @@ import {seoRedirects} from './plugins/seo-redirects';
 
 const SITE_URL = 'https://lifewell-docs.aoneahsan.com';
 const LOCALES = ['en', 'zh-Hans', 'hi', 'es', 'ar', 'fr', 'pt-BR', 'ru', 'ja', 'ur'];
+/** The language this build is for. Docusaurus reads this file once for each, and sets it first. */
+const LOCALE = process.env.DOCUSAURUS_CURRENT_LOCALE ?? 'en';
+/** These bring their own letters; the others are set in the device's. Only the page's own language loads any. */
+const LOCALES_WITH_A_FACE = ['zh-Hans', 'hi', 'ar', 'ur', 'ja', 'ru'];
 const APP_URL = 'https://lifewell.aoneahsan.com';
 const GITHUB_REPO = 'https://github.com/aoneahsan/lifewell-docs';
 const BLOG_PATH = '/blog';
@@ -64,10 +70,15 @@ const config: Config = {
     },
   },
   themes: ['@docusaurus/theme-mermaid'],
+  // What waits below the first screens gets its true size in turns, once the page answers.
+  clientModules: ['./src/clientModules/layOutInTurns.ts'],
 
   plugins: [
     // `/sitemap` and `/feed` for people, and `/feed.xml` beside `/sitemap.xml` for machines.
     sitePages({blogPath: BLOG_PATH}),
+    // The other products' texts of this language only, and the code highlighter only where there is code.
+    ecosystemCopy,
+    codeColours,
     [
       // The 2.x documentation lived under /docs/**. 3.0.0 moved the docs to the
       // site root (see `routeBasePath` below), so every old address is redirected
@@ -208,7 +219,7 @@ const config: Config = {
           onUntruncatedBlogPosts: 'warn',
         },
         theme: {
-          customCss: './src/css/custom.css',
+          customCss: ['./src/css/custom.css', ...(LOCALES_WITH_A_FACE.includes(LOCALE) ? [`./src/css/faces/${LOCALE}.css`] : [])],
         },
         sitemap: {
           // Every URL carries a truthful lastmod and nothing else: search engines ignore changefreq and priority.
@@ -266,7 +277,6 @@ const config: Config = {
         },
         {to: '/blog', label: 'Blog', position: 'left'},
         {to: '/about/the-developer', label: 'About', position: 'left'},
-        {type: 'localeDropdown', position: 'right'},
         {
           type: 'dropdown',
           label: 'Get LifeWell',
@@ -281,6 +291,8 @@ const config: Config = {
           label: 'GitHub',
           position: 'right',
         },
+        // The globe, last of these so that it stands beside the appearance button (src/components/LanguageSwitch).
+        {type: 'localeDropdown', position: 'right'},
       ],
     },
     footer: {
