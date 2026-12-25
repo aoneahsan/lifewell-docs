@@ -1,6 +1,6 @@
 # Offres
 
-Trois offres. La page [`/plans`](https://lifewell.aoneahsan.com/fr/plans) de l’application en donne les valeurs actuelles, lues dans la même table que celle utilisée par le serveur pour appliquer les limites.
+Trois offres. La page [`/plans`](https://lifewellapp.com/fr/plans) de l’application en donne les valeurs actuelles, lues dans la même table que celle utilisée par le serveur pour appliquer les limites.
 
 Les prix sont en dollars américains.
 
@@ -24,7 +24,7 @@ Family commence à trois places : 26,97 $ par mois pour trois. Vous choisiss
 
 Une place change l’offre d’une personne, rien d’autre.
 
-- **À qui l’attribuer.** À une personne déjà reliée à vous comme famille dans LifeWell et présente dans votre [groupe Famille](https://lifewell-docs.aoneahsan.com/fr/domains/people#connections-and-groups). Pas à une personne inconnue.
+- **À qui l’attribuer.** À une personne déjà reliée à vous comme famille dans LifeWell et présente dans votre [groupe Famille](https://docs.lifewellapp.com/fr/domains/people#connections-and-groups). Pas à une personne inconnue.
 - **Aucun partage implicite.** Une place ne vous donne accès ni au dossier, ni aux entrées, ni aux proches, ni aux fichiers de la personne qui la reçoit. Elle ne voit pas non plus les vôtres. Vous voyez seulement qu’elle occupe une place et depuis quand.
 - **Chaque partie peut y mettre fin**, à tout moment.
 - **Si l’offre s’arrête, toutes les places s’arrêtent.** Chaque dossier reste intact. Ce qui dépasse les limites de Free passe en lecture seule jusqu’à ce que la personne choisisse sa propre offre.
@@ -62,11 +62,11 @@ Les limites sont conservées dans la ligne de l’offre et peuvent changer sans 
 
 Une offre appliquée par un administrateur porte sa date de fin et sa raison. Une attribution déjà expirée est refusée, car elle serait invisible sur chaque écran sans produire d’erreur.
 
-Une [récompense de parrainage](https://lifewell-docs.aoneahsan.com/fr/features/referrals) prolonge une offre payante au lieu de la remplacer.
+Une [récompense de parrainage](https://docs.lifewellapp.com/fr/features/referrals) prolonge une offre payante au lieu de la remplacer.
 
 ## Modifier ou arrêter une offre \{#changing-or-stopping}
 
 - **Web** — Un abonnement par carte se renouvelle chaque mois ou chaque année jusqu’à sa résiliation. Après résiliation, l’offre reste active jusqu’à la fin de la période payée. Un virement bancaire paie une seule période, sans renouvellement automatique : l’offre revient au niveau indiqué à la date affichée, sauf si vous réglez une nouvelle période.
 - **Android** — gérez ou annulez l’abonnement dans Google Play, où se trouve la transaction. LifeWell ne propose pas de faux bouton d’annulation sans effet.
 
-Votre dossier ne change pas lorsque l’offre se termine. Les limites Free s’appliquent aux nouvelles écritures ; tout ce qui est déjà enregistré reste, et [l’exportation](https://lifewell-docs.aoneahsan.com/fr/your-data/export) demeure disponible.
+Votre dossier ne change pas lorsque l’offre se termine. Les limites Free s’appliquent aux nouvelles écritures ; tout ce qui est déjà enregistré reste, et [l’exportation](https://docs.lifewellapp.com/fr/your-data/export) demeure disponible.

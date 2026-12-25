@@ -4,18 +4,18 @@
 
 ## Documentação
 
-- [LifeWell: pessoas e momentos em um só lugar](https://lifewell-docs.aoneahsan.com/pt-BR/intro): O LifeWell guarda as pessoas e os momentos da sua vida em um só lugar: família e amigos, o que você sabe sobre eles, suas memórias e seus planos. Na web e no Android.
-- [Planos: Grátis, Pro e Família](https://lifewell-docs.aoneahsan.com/pt-BR/plans): Grátis, Pro e Família: o que cada plano inclui, como funcionam as vagas do Família e as duas formas de pagar. O Pro custa US$ 9,99 por mês e o Família US$ 8,99 por vaga.
-- [As sete áreas de um registro LifeWell](https://lifewell-docs.aoneahsan.com/pt-BR/domains/overview): Sete áreas ao redor de Você: pessoas primeiro, depois memórias, dia a dia e compartilhamento, com saúde, mente e fases da vida em volta. Seis podem ser desligadas; o Compartilhamento, não.
-- [Pessoas: família, amigos e trabalho](https://lifewell-docs.aoneahsan.com/pt-BR/domains/people): Onde o LifeWell começa: você, as pessoas que importam e o que você sabe sobre elas. Árvores da família e do trabalho, conexões, lugares, mensagens, comunidade e diretórios.
-- [Memórias: fotos, álbuns e legendas](https://lifewell-docs.aoneahsan.com/pt-BR/domains/memories): Fotos, álbuns, um álbum de recortes e as legendas, datas e pessoas que tornam tudo legível depois, com os arquivos guardados no seu próprio Google Drive.
-- [Dia a dia: calendário, notas e listas](https://lifewell-docs.aoneahsan.com/pt-BR/domains/everyday): Calendário, consultas, notas, lugares salvos, lembretes e a lista de compras: a semana comum que segura todo o resto, e a área que as pessoas mais abrem.
-- [Compartilhamento: quem lê o quê, e até quando](https://lifewell-docs.aoneahsan.com/pt-BR/domains/sharing): A única área sem controle para desativar. Veja o que um link pode mostrar, quem pode usá-lo, como encerrá-lo e o que nunca sai dos seus dados.
-- [Marca própria e licenciamento](https://lifewell-docs.aoneahsan.com/pt-BR/white-label/overview): Uma licença white-label permite que uma organização ofereça o LifeWell com o próprio nome, logo e cores. Nós hospedamos no seu domínio e mantemos tudo atualizado.
-- [Exportar uma cópia do seu registro no LifeWell](https://lifewell-docs.aoneahsan.com/pt-BR/your-data/export): Exporte um período do seu registro no LifeWell como JSON ou um zip de CSV, ou gere um resumo em PDF. Cada tabela tem limite de 5.000 linhas por arquivo exportado.
-- [A API do LifeWell: REST e OpenAPI](https://lifewell-docs.aoneahsan.com/pt-BR/developers/api): A API REST do LifeWell: um endereço base, paginação por cursor com 20 linhas por padrão e no máximo 50, e o arquivo OpenAPI que descreve cada rota.
-- [Produtos da Zaions](https://lifewell-docs.aoneahsan.com/pt-BR/ecosystem): Os outros produtos que Ahsan Mahmood cria na Zaions, de jogos e mensagens a ferramentas de limpeza e pacotes para desenvolvedores, cada um com um link claro.
-- [Criado por Ahsan Mahmood](https://lifewell-docs.aoneahsan.com/pt-BR/about-developer): Por que Ahsan Mahmood criou o LifeWell, os marcos datados que o trouxeram até aqui, como ele é construído e onde ver seus outros trabalhos com a Zaions e no aoneahsan.com.
+- [LifeWell: pessoas e momentos em um só lugar](https://docs.lifewellapp.com/pt-BR/intro): O LifeWell guarda as pessoas e os momentos da sua vida em um só lugar: família e amigos, o que você sabe sobre eles, suas memórias e seus planos. Na web e no Android.
+- [Planos: Grátis, Pro e Família](https://docs.lifewellapp.com/pt-BR/plans): Grátis, Pro e Família: o que cada plano inclui, como funcionam as vagas do Família e as duas formas de pagar. O Pro custa US$ 9,99 por mês e o Família US$ 8,99 por vaga.
+- [As sete áreas de um registro LifeWell](https://docs.lifewellapp.com/pt-BR/domains/overview): Sete áreas ao redor de Você: pessoas primeiro, depois memórias, dia a dia e compartilhamento, com saúde, mente e fases da vida em volta. Seis podem ser desligadas; o Compartilhamento, não.
+- [Pessoas: família, amigos e trabalho](https://docs.lifewellapp.com/pt-BR/domains/people): Onde o LifeWell começa: você, as pessoas que importam e o que você sabe sobre elas. Árvores da família e do trabalho, conexões, lugares, mensagens, comunidade e diretórios.
+- [Memórias: fotos, álbuns e legendas](https://docs.lifewellapp.com/pt-BR/domains/memories): Fotos, álbuns, um álbum de recortes e as legendas, datas e pessoas que tornam tudo legível depois, com os arquivos guardados no seu próprio Google Drive.
+- [Dia a dia: calendário, notas e listas](https://docs.lifewellapp.com/pt-BR/domains/everyday): Calendário, consultas, notas, lugares salvos, lembretes e a lista de compras: a semana comum que segura todo o resto, e a área que as pessoas mais abrem.
+- [Compartilhamento: quem lê o quê, e até quando](https://docs.lifewellapp.com/pt-BR/domains/sharing): A única área sem controle para desativar. Veja o que um link pode mostrar, quem pode usá-lo, como encerrá-lo e o que nunca sai dos seus dados.
+- [Marca própria e licenciamento](https://docs.lifewellapp.com/pt-BR/white-label/overview): Uma licença white-label permite que uma organização ofereça o LifeWell com o próprio nome, logo e cores. Nós hospedamos no seu domínio e mantemos tudo atualizado.
+- [Exportar uma cópia do seu registro no LifeWell](https://docs.lifewellapp.com/pt-BR/your-data/export): Exporte um período do seu registro no LifeWell como JSON ou um zip de CSV, ou gere um resumo em PDF. Cada tabela tem limite de 5.000 linhas por arquivo exportado.
+- [A API do LifeWell: REST e OpenAPI](https://docs.lifewellapp.com/pt-BR/developers/api): A API REST do LifeWell: um endereço base, paginação por cursor com 20 linhas por padrão e no máximo 50, e o arquivo OpenAPI que descreve cada rota.
+- [Produtos da Zaions](https://docs.lifewellapp.com/pt-BR/ecosystem): Os outros produtos que Ahsan Mahmood cria na Zaions, de jogos e mensagens a ferramentas de limpeza e pacotes para desenvolvedores, cada um com um link claro.
+- [Criado por Ahsan Mahmood](https://docs.lifewellapp.com/pt-BR/about-developer): Por que Ahsan Mahmood criou o LifeWell, os marcos datados que o trouxeram até aqui, como ele é construído e onde ver seus outros trabalhos com a Zaions e no aoneahsan.com.
 
-- [Mapa do site](https://lifewell-docs.aoneahsan.com/pt-BR/sitemap)
-- [Feed](https://lifewell-docs.aoneahsan.com/pt-BR/feed)
+- [Mapa do site](https://docs.lifewellapp.com/pt-BR/sitemap)
+- [Feed](https://docs.lifewellapp.com/pt-BR/feed)

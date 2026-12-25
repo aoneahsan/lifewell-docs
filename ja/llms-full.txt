@@ -4,170 +4,170 @@
 
 ## ドキュメント
 
-- [LifeWell：人と瞬間を一か所に](https://lifewell-docs.aoneahsan.com/ja/intro): LifeWell は人生をともにする人と瞬間を一か所に残します。家族や友人、その人について知っていること、思い出や予定を。ウェブでも Android でも使えます。
-- [プラン：無料、Pro、ファミリー](https://lifewell-docs.aoneahsan.com/ja/plans): 無料、Pro、ファミリーの各プランに含まれるもの、ファミリーの席のしくみ、二つの支払い方法。Pro は月 9.99 米ドル、ファミリーは 1 席 8.99 米ドルです。
-- [管理パネル：ロール、上限、監査ログ](https://lifewell-docs.aoneahsan.com/ja/admin): 10画面、3つの役割、誰も直接書き込めない監査記録、リリースなしで変更できるプラン上限と紹介制度を説明します。
-- [よくある質問](https://lifewell-docs.aoneahsan.com/ja/faq): 人生の記録をアプリに預ける前に知りたい、料金、プライバシー、持ち出し、オフラインでの利用、LifeWellがしないことについて答えます。
+- [LifeWell：人と瞬間を一か所に](https://docs.lifewellapp.com/ja/intro): LifeWell は人生をともにする人と瞬間を一か所に残します。家族や友人、その人について知っていること、思い出や予定を。ウェブでも Android でも使えます。
+- [プラン：無料、Pro、ファミリー](https://docs.lifewellapp.com/ja/plans): 無料、Pro、ファミリーの各プランに含まれるもの、ファミリーの席のしくみ、二つの支払い方法。Pro は月 9.99 米ドル、ファミリーは 1 席 8.99 米ドルです。
+- [管理パネル：ロール、上限、監査ログ](https://docs.lifewellapp.com/ja/admin): 10画面、3つの役割、誰も直接書き込めない監査記録、リリースなしで変更できるプラン上限と紹介制度を説明します。
+- [よくある質問](https://docs.lifewellapp.com/ja/faq): 人生の記録をアプリに預ける前に知りたい、料金、プライバシー、持ち出し、オフラインでの利用、LifeWellがしないことについて答えます。
 
 ## LifeWellへの移行
 
-- [ほかのアプリからLifeWellへ移る](https://lifewell-docs.aoneahsan.com/ja/compare): 家系図、整理アプリ、健康記録の 32 製品から LifeWell へ移るための手順ガイド。どれも各製品自身のページをもとにまとめ、確認日を記しています。
-- [FamilySearchからLifeWellへ移る](https://lifewell-docs.aoneahsan.com/ja/compare/familysearch): FamilySearchからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。FamilySearch は世界で共有する家系図で、LifeWell は自分の家族を残します。
-- [AncestryからLifeWellへ移る](https://lifewell-docs.aoneahsan.com/ja/compare/ancestry): AncestryからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。Ancestry は歴史記録を探し、LifeWell は知っている人を残します。
-- [MyHeritageからLifeWellへ移る](https://lifewell-docs.aoneahsan.com/ja/compare/myheritage): MyHeritageからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。MyHeritage は何世代もさかのぼり、LifeWell は今を生きる人を残します。
-- [FindmypastからLifeWellへ移る](https://lifewell-docs.aoneahsan.com/ja/compare/findmypast): FindmypastからLifeWellへ移る方法、両者の違いと費用。2026-12-22確認。Findmypast は英国とアイルランドの記録を探し、LifeWell は調査をしません。
-- [Gramps WebからLifeWellへ移る](https://lifewell-docs.aoneahsan.com/ja/compare/gramps-web): Gramps WebからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。Gramps Web は自前ホストの家系研究で、LifeWell は今の家族を残します。
-- [Day OneからLifeWellへ移る](https://lifewell-docs.aoneahsan.com/ja/compare/day-one): Day OneからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。Day One は毎日の日記で、LifeWell はそのまわりの人を残します。
-- [StoryworthからLifeWellへ移る](https://lifewell-docs.aoneahsan.com/ja/compare/storyworth): StoryworthからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。Storyworth は親の一年分の回答をハードカバーの本に綴じます。
-- [RementoからLifeWellへ移る](https://lifewell-docs.aoneahsan.com/ja/compare/remento): RementoからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。Remento は親の声を本にし、LifeWell は思い出を残します。
-- [FamilyAlbumからLifeWellへ移る](https://lifewell-docs.aoneahsan.com/ja/compare/familyalbum): FamilyAlbumからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。FamilyAlbum は子どもの写真を共有し、LifeWell は記録として残します。
-- [JourneyからLifeWellへ移る](https://lifewell-docs.aoneahsan.com/ja/compare/journey): JourneyからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。Journey は暗号化日記で、LifeWell は人と予定も残します。
-- [TinybeansからLifeWellへ移る](https://lifewell-docs.aoneahsan.com/ja/compare/tinybeans): TinybeansからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。Tinybeans は子どもの写真日記で、LifeWell は家族全員を残します。
-- [MonicaからLifeWellへ移る](https://lifewell-docs.aoneahsan.com/ja/compare/monica): MonicaからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。Monica は自前ホストの個人 CRM で、LifeWell は思い出と健康も加えます。
-- [MeshからLifeWellへ移る](https://lifewell-docs.aoneahsan.com/ja/compare/mesh): MeshからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。Mesh は大きな人脈を保ち、LifeWell は身近な人を残します。
-- [DexからLifeWellへ移る](https://lifewell-docs.aoneahsan.com/ja/compare/dex): DexからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。Dex は LinkedIn とメールを同期し、LifeWell はよく知る人を残します。
-- [CovveからLifeWellへ移る](https://lifewell-docs.aoneahsan.com/ja/compare/covve): CovveからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。Covve は名刺を読み取り、LifeWell は家族と友人を残します。
-- [ClozeからLifeWellへ移る](https://lifewell-docs.aoneahsan.com/ja/compare/cloze): ClozeからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。Cloze はあなたの代わりにメールを読み、LifeWell は書いたものだけを残します。
-- [NotionからLifeWellへ移る](https://lifewell-docs.aoneahsan.com/ja/compare/notion): NotionからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。Notion は自分で組み立てる場所で、LifeWell は最初から整っています。
-- [EvernoteからLifeWellへ移る](https://lifewell-docs.aoneahsan.com/ja/compare/evernote): EvernoteからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。Evernote はメモ専用で、LifeWell はメモを人と並べて残します。
-- [TodoistからLifeWellへ移る](https://lifewell-docs.aoneahsan.com/ja/compare/todoist): TodoistからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。Todoist は今日の ToDo リストで、LifeWell には ToDo リストがありません。
-- [TickTickからLifeWellへ移る](https://lifewell-docs.aoneahsan.com/ja/compare/ticktick): TickTickからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。TickTick はタスク、習慣、カレンダーをまとめ、LifeWell には ToDo がありません。
-- [Any.doからLifeWellへ移る](https://lifewell-docs.aoneahsan.com/ja/compare/any-do): Any.doからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。Any.do は家事と買い物を分担し、LifeWell には ToDo リストがありません。
-- [ObsidianからLifeWellへ移る](https://lifewell-docs.aoneahsan.com/ja/compare/obsidian): ObsidianからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。Obsidian は素のメモファイルを持ち、LifeWell は構造化された記録を持ちます。
-- [MedisafeからLifeWellへ移る](https://lifewell-docs.aoneahsan.com/ja/compare/medisafe): MedisafeからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。Medisafe は時間どおりの服薬が中心で、LifeWell はもっと広い記録を残します。
-- [MyTherapyからLifeWellへ移る](https://lifewell-docs.aoneahsan.com/ja/compare/mytherapy): MyTherapyからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。MyTherapy は服薬を知らせ、LifeWell は人と瞬間も残します。
-- [CareClinicからLifeWellへ移る](https://lifewell-docs.aoneahsan.com/ja/compare/careclinic): CareClinicからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。CareClinic は慢性疾患を管理し、LifeWell は人生全体を残します。
-- [BearableからLifeWellへ移る](https://lifewell-docs.aoneahsan.com/ja/compare/bearable): BearableからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。Bearable は症状を何か月も記録し、LifeWell は人を先に置きます。
-- [Apple HealthからLifeWellへ移る](https://lifewell-docs.aoneahsan.com/ja/compare/apple-health): Apple HealthからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。Apple のヘルスケアは Apple Watch を読み、LifeWell はウェブと Android で動きます。
-- [MyChartからLifeWellへ移る](https://lifewell-docs.aoneahsan.com/ja/compare/mychart): MyChartからLifeWellへ移る方法、両者の違いと費用。2026-12-22確認。MyChart は Epic を使う一つの病院の記録を見せ、LifeWell は自分の記録を残します。
-- [Withings+からLifeWellへ移る](https://lifewell-docs.aoneahsan.com/ja/compare/withings-plus): Withings+からLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。Withings+ は Withings の体重計と時計の測定値を毎日のスコアにします。
-- [Evergreen LifeからLifeWellへ移る](https://lifewell-docs.aoneahsan.com/ja/compare/evergreen-life): Evergreen LifeからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。Evergreen Life はイングランドの GP 記録と定期処方をつなぎます。
-- [ElfieからLifeWellへ移る](https://lifewell-docs.aoneahsan.com/ja/compare/elfie): ElfieからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。Elfie は健康習慣にコインを出し、LifeWell は素朴な記録を残します。
-- [One MedicalからLifeWellへ移る](https://lifewell-docs.aoneahsan.com/ja/compare/one-medical): One MedicalからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。One Medical は米国のクリニックで、LifeWell はあなた自身の記録です。
+- [ほかのアプリからLifeWellへ移る](https://docs.lifewellapp.com/ja/compare): 家系図、整理アプリ、健康記録の 32 製品から LifeWell へ移るための手順ガイド。どれも各製品自身のページをもとにまとめ、確認日を記しています。
+- [FamilySearchからLifeWellへ移る](https://docs.lifewellapp.com/ja/compare/familysearch): FamilySearchからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。FamilySearch は世界で共有する家系図で、LifeWell は自分の家族を残します。
+- [AncestryからLifeWellへ移る](https://docs.lifewellapp.com/ja/compare/ancestry): AncestryからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。Ancestry は歴史記録を探し、LifeWell は知っている人を残します。
+- [MyHeritageからLifeWellへ移る](https://docs.lifewellapp.com/ja/compare/myheritage): MyHeritageからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。MyHeritage は何世代もさかのぼり、LifeWell は今を生きる人を残します。
+- [FindmypastからLifeWellへ移る](https://docs.lifewellapp.com/ja/compare/findmypast): FindmypastからLifeWellへ移る方法、両者の違いと費用。2026-12-22確認。Findmypast は英国とアイルランドの記録を探し、LifeWell は調査をしません。
+- [Gramps WebからLifeWellへ移る](https://docs.lifewellapp.com/ja/compare/gramps-web): Gramps WebからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。Gramps Web は自前ホストの家系研究で、LifeWell は今の家族を残します。
+- [Day OneからLifeWellへ移る](https://docs.lifewellapp.com/ja/compare/day-one): Day OneからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。Day One は毎日の日記で、LifeWell はそのまわりの人を残します。
+- [StoryworthからLifeWellへ移る](https://docs.lifewellapp.com/ja/compare/storyworth): StoryworthからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。Storyworth は親の一年分の回答をハードカバーの本に綴じます。
+- [RementoからLifeWellへ移る](https://docs.lifewellapp.com/ja/compare/remento): RementoからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。Remento は親の声を本にし、LifeWell は思い出を残します。
+- [FamilyAlbumからLifeWellへ移る](https://docs.lifewellapp.com/ja/compare/familyalbum): FamilyAlbumからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。FamilyAlbum は子どもの写真を共有し、LifeWell は記録として残します。
+- [JourneyからLifeWellへ移る](https://docs.lifewellapp.com/ja/compare/journey): JourneyからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。Journey は暗号化日記で、LifeWell は人と予定も残します。
+- [TinybeansからLifeWellへ移る](https://docs.lifewellapp.com/ja/compare/tinybeans): TinybeansからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。Tinybeans は子どもの写真日記で、LifeWell は家族全員を残します。
+- [MonicaからLifeWellへ移る](https://docs.lifewellapp.com/ja/compare/monica): MonicaからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。Monica は自前ホストの個人 CRM で、LifeWell は思い出と健康も加えます。
+- [MeshからLifeWellへ移る](https://docs.lifewellapp.com/ja/compare/mesh): MeshからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。Mesh は大きな人脈を保ち、LifeWell は身近な人を残します。
+- [DexからLifeWellへ移る](https://docs.lifewellapp.com/ja/compare/dex): DexからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。Dex は LinkedIn とメールを同期し、LifeWell はよく知る人を残します。
+- [CovveからLifeWellへ移る](https://docs.lifewellapp.com/ja/compare/covve): CovveからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。Covve は名刺を読み取り、LifeWell は家族と友人を残します。
+- [ClozeからLifeWellへ移る](https://docs.lifewellapp.com/ja/compare/cloze): ClozeからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。Cloze はあなたの代わりにメールを読み、LifeWell は書いたものだけを残します。
+- [NotionからLifeWellへ移る](https://docs.lifewellapp.com/ja/compare/notion): NotionからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。Notion は自分で組み立てる場所で、LifeWell は最初から整っています。
+- [EvernoteからLifeWellへ移る](https://docs.lifewellapp.com/ja/compare/evernote): EvernoteからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。Evernote はメモ専用で、LifeWell はメモを人と並べて残します。
+- [TodoistからLifeWellへ移る](https://docs.lifewellapp.com/ja/compare/todoist): TodoistからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。Todoist は今日の ToDo リストで、LifeWell には ToDo リストがありません。
+- [TickTickからLifeWellへ移る](https://docs.lifewellapp.com/ja/compare/ticktick): TickTickからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。TickTick はタスク、習慣、カレンダーをまとめ、LifeWell には ToDo がありません。
+- [Any.doからLifeWellへ移る](https://docs.lifewellapp.com/ja/compare/any-do): Any.doからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。Any.do は家事と買い物を分担し、LifeWell には ToDo リストがありません。
+- [ObsidianからLifeWellへ移る](https://docs.lifewellapp.com/ja/compare/obsidian): ObsidianからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。Obsidian は素のメモファイルを持ち、LifeWell は構造化された記録を持ちます。
+- [MedisafeからLifeWellへ移る](https://docs.lifewellapp.com/ja/compare/medisafe): MedisafeからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。Medisafe は時間どおりの服薬が中心で、LifeWell はもっと広い記録を残します。
+- [MyTherapyからLifeWellへ移る](https://docs.lifewellapp.com/ja/compare/mytherapy): MyTherapyからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。MyTherapy は服薬を知らせ、LifeWell は人と瞬間も残します。
+- [CareClinicからLifeWellへ移る](https://docs.lifewellapp.com/ja/compare/careclinic): CareClinicからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。CareClinic は慢性疾患を管理し、LifeWell は人生全体を残します。
+- [BearableからLifeWellへ移る](https://docs.lifewellapp.com/ja/compare/bearable): BearableからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。Bearable は症状を何か月も記録し、LifeWell は人を先に置きます。
+- [Apple HealthからLifeWellへ移る](https://docs.lifewellapp.com/ja/compare/apple-health): Apple HealthからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。Apple のヘルスケアは Apple Watch を読み、LifeWell はウェブと Android で動きます。
+- [MyChartからLifeWellへ移る](https://docs.lifewellapp.com/ja/compare/mychart): MyChartからLifeWellへ移る方法、両者の違いと費用。2026-12-22確認。MyChart は Epic を使う一つの病院の記録を見せ、LifeWell は自分の記録を残します。
+- [Withings+からLifeWellへ移る](https://docs.lifewellapp.com/ja/compare/withings-plus): Withings+からLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。Withings+ は Withings の体重計と時計の測定値を毎日のスコアにします。
+- [Evergreen LifeからLifeWellへ移る](https://docs.lifewellapp.com/ja/compare/evergreen-life): Evergreen LifeからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。Evergreen Life はイングランドの GP 記録と定期処方をつなぎます。
+- [ElfieからLifeWellへ移る](https://docs.lifewellapp.com/ja/compare/elfie): ElfieからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。Elfie は健康習慣にコインを出し、LifeWell は素朴な記録を残します。
+- [One MedicalからLifeWellへ移る](https://docs.lifewellapp.com/ja/compare/one-medical): One MedicalからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。One Medical は米国のクリニックで、LifeWell はあなた自身の記録です。
 
 ## はじめに
 
-- [LifeWellを始める](https://lifewell-docs.aoneahsan.com/ja/category/get-started): LifeWell を開き、Google でログインし、最初の五つの画面が何を尋ねるかを理解しましょう。ウェブでも Android でも、短いツアーとページの紹介付きです。
-- [ウェブでLifeWellを使う](https://lifewell-docs.aoneahsan.com/ja/getting-started/install-web): 最新のブラウザーで LifeWell を開き、Google でログインすれば記録を始められます。ダウンロードもパスワードの入力欄もなく、先に設定することもありません。
-- [Android に LifeWell をインストールする](https://lifewell-docs.aoneahsan.com/ja/getting-started/install-android): Android版LifeWellは同じアプリのCapacitorビルドです。Google Playから入手し、Googleでログインすると、ウェブ版と同じ記録を開けます。
-- [初回起動：五つの設定ステップ](https://lifewell-docs.aoneahsan.com/ja/getting-started/first-run): 初めてログインしたときに LifeWell が尋ねること。ほとんど省略できる短い五つのステップ、各回答で変わること、あとで設定から変更する場所。
-- [アプリの短いツアー](https://lifewell-docs.aoneahsan.com/ja/getting-started/tour): ダッシュボード、領域ごとにまとまったメニュー、上部バー、そして LifeWell の見た目を変える唯一の設定。探し始める前に、どこに何があるかを紹介します。
-- [ページツアーと操作ガイド](https://lifewell-docs.aoneahsan.com/ja/getting-started/tours-and-walkthrough): LifeWell を覚える二つの方法。上部バーのボタンから始める短いページツアーと、実際のアプリ画面で六つの画面をたどる「LifeWell のしくみ」。
+- [LifeWellを始める](https://docs.lifewellapp.com/ja/category/get-started): LifeWell を開き、Google でログインし、最初の五つの画面が何を尋ねるかを理解しましょう。ウェブでも Android でも、短いツアーとページの紹介付きです。
+- [ウェブでLifeWellを使う](https://docs.lifewellapp.com/ja/getting-started/install-web): 最新のブラウザーで LifeWell を開き、Google でログインすれば記録を始められます。ダウンロードもパスワードの入力欄もなく、先に設定することもありません。
+- [Android に LifeWell をインストールする](https://docs.lifewellapp.com/ja/getting-started/install-android): Android版LifeWellは同じアプリのCapacitorビルドです。Google Playから入手し、Googleでログインすると、ウェブ版と同じ記録を開けます。
+- [初回起動：五つの設定ステップ](https://docs.lifewellapp.com/ja/getting-started/first-run): 初めてログインしたときに LifeWell が尋ねること。ほとんど省略できる短い五つのステップ、各回答で変わること、あとで設定から変更する場所。
+- [アプリの短いツアー](https://docs.lifewellapp.com/ja/getting-started/tour): ダッシュボード、領域ごとにまとまったメニュー、上部バー、そして LifeWell の見た目を変える唯一の設定。探し始める前に、どこに何があるかを紹介します。
+- [ページツアーと操作ガイド](https://docs.lifewellapp.com/ja/getting-started/tours-and-walkthrough): LifeWell を覚える二つの方法。上部バーのボタンから始める短いページツアーと、実際のアプリ画面で六つの画面をたどる「LifeWell のしくみ」。
 
 ## 7つの領域
 
-- [LifeWell の記録を構成する七つの領域](https://lifewell-docs.aoneahsan.com/ja/domains/overview): あなたを中心に七つの領域。まず人、次に思い出、毎日、共有、そのまわりに健康、こころ、人生の段階。六つはオフにできますが、共有はオフにできません。
-- [人：家族、友人、仕事](https://lifewell-docs.aoneahsan.com/ja/domains/people): LifeWell の始まり。あなた、大切な人、そしてその人について知っていること。家族と仕事の関係図、つながり、場所、メッセージ、コミュニティ、名簿。
-- [思い出：写真、アルバム、キャプション](https://lifewell-docs.aoneahsan.com/ja/domains/memories): 写真、アルバム、スクラップブック、そして後で見返したときに意味がわかるキャプション、日付、人物。ファイル本体はあなた自身の Google ドライブに保存されます。
-- [毎日：カレンダー、メモ、リスト](https://lifewell-docs.aoneahsan.com/ja/domains/everyday): カレンダー、予約、メモ、保存した場所、リマインダー、買い物リスト。ほかのすべてを支える普段の一週間で、いちばんよく開かれる領域です。
-- [共有：誰が何をいつまで読めるか](https://lifewell-docs.aoneahsan.com/ja/domains/sharing): 切り替えのない唯一の領域です。リンクに含められる内容、相手の画面、終了方法、記録から決して出ないものを説明します。
-- [健康：記録、薬、食事](https://lifewell-docs.aoneahsan.com/ja/domains/health): 測定、薬、食事、運動、症状は、大切な人の周りにある1つの領域です。必要なら使えますが、LifeWellの中心ではありません。
-- [こころ：日記、呼吸、眠りのための音](https://lifewell-docs.aoneahsan.com/ja/domains/mind): 日記、呼吸のガイド、眠りのための音、気分、感謝、デスクでのウェルビーイングを、読み返せる場所に残します。この領域のものには点数をつけません。
-- [人生の段階：周期、妊娠、小さな子ども時代](https://lifewell-docs.aoneahsan.com/ja/domains/stages): 月経周期、妊娠を考えること、排卵、PCOS、更年期、妊娠、子どもの幼い時期を扱います。6つの画面はプロフィールの答えで表示が変わります。
+- [LifeWell の記録を構成する七つの領域](https://docs.lifewellapp.com/ja/domains/overview): あなたを中心に七つの領域。まず人、次に思い出、毎日、共有、そのまわりに健康、こころ、人生の段階。六つはオフにできますが、共有はオフにできません。
+- [人：家族、友人、仕事](https://docs.lifewellapp.com/ja/domains/people): LifeWell の始まり。あなた、大切な人、そしてその人について知っていること。家族と仕事の関係図、つながり、場所、メッセージ、コミュニティ、名簿。
+- [思い出：写真、アルバム、キャプション](https://docs.lifewellapp.com/ja/domains/memories): 写真、アルバム、スクラップブック、そして後で見返したときに意味がわかるキャプション、日付、人物。ファイル本体はあなた自身の Google ドライブに保存されます。
+- [毎日：カレンダー、メモ、リスト](https://docs.lifewellapp.com/ja/domains/everyday): カレンダー、予約、メモ、保存した場所、リマインダー、買い物リスト。ほかのすべてを支える普段の一週間で、いちばんよく開かれる領域です。
+- [共有：誰が何をいつまで読めるか](https://docs.lifewellapp.com/ja/domains/sharing): 切り替えのない唯一の領域です。リンクに含められる内容、相手の画面、終了方法、記録から決して出ないものを説明します。
+- [健康：記録、薬、食事](https://docs.lifewellapp.com/ja/domains/health): 測定、薬、食事、運動、症状は、大切な人の周りにある1つの領域です。必要なら使えますが、LifeWellの中心ではありません。
+- [こころ：日記、呼吸、眠りのための音](https://docs.lifewellapp.com/ja/domains/mind): 日記、呼吸のガイド、眠りのための音、気分、感謝、デスクでのウェルビーイングを、読み返せる場所に残します。この領域のものには点数をつけません。
+- [人生の段階：周期、妊娠、小さな子ども時代](https://docs.lifewellapp.com/ja/domains/stages): 月経周期、妊娠を考えること、排卵、PCOS、更年期、妊娠、子どもの幼い時期を扱います。6つの画面はプロフィールの答えで表示が変わります。
 
 ## 機能
 
-- [すべての領域にまたがる機能](https://lifewell-docs.aoneahsan.com/ja/category/features): 複数の領域にまたがる LifeWell の機能。カレンダー、リマインダー、検索、チャット、名簿、紹介、買い物リスト、地図、ツール。
-- [カレンダーと予定](https://lifewell-docs.aoneahsan.com/ja/features/calendar-and-appointments): 日付のある予定と予約を一つのカレンダーにまとめ、予約ごとに聞きたかった質問と受け取る検査結果のリストを持てます。
-- [リマインダー：スイッチと通知しない時間](https://lifewell-docs.aoneahsan.com/ja/features/reminders): LifeWellから何が、いつ、どの端末に届くか。3つの主な切り替え、通知しない時間、Androidで正確なアラーム権限を求めない理由を説明します。
-- [記録全体を検索する](https://lifewell-docs.aoneahsan.com/ja/features/search): 自分の記録全体を1か所から検索します。サーバー側は完成していますが、画面は未完成で、その状態をアプリ内にも示しています。
-- [コミュニティとチャット](https://lifewell-docs.aoneahsan.com/ja/features/community-and-chats): 投稿と返信があるグループ、つながりのあるアカウント間のメッセージ、ブロック、通報者を投稿者に知らせない管理経路を説明します。
-- [専門家名簿](https://lifewell-docs.aoneahsan.com/ja/features/professionals): 自分で掲載した専門家の名簿です。登録簿の確認で分かるのは、表示された名前と番号だけです。評価はなく、誰も推薦しません。
-- [献血：献血者名簿](https://lifewell-docs.aoneahsan.com/ja/features/blood-donation): 血液型と地域は表示しても電話番号は決して表示しない公開の献血者名簿、献血者に届く依頼、そしてあなたが取り消せる連絡の許可について。
-- [紹介プログラム](https://lifewell-docs.aoneahsan.com/ja/features/referrals): 誰かを招待すると、確認済みの登録ごとにポイントとバッジ、一定数を超えると有料プランが一か月付きます。数値はすべて管理者の設定で、固定値ではありません。
-- [食事とレシピから作る買い物リスト](https://lifewell-docs.aoneahsan.com/ja/features/shopping-list): 食事プラン、保存した食事やレシピから作る、または手で書く買い物リスト。店でチェックし、アカウント不要のテキストとして共有できます。
-- [地図と場所：つながりビュー](https://lifewell-docs.aoneahsan.com/ja/features/maps): つながりビューは、思い出、メモ、人、予定、保存した場所の名前を元の記録から読み取って結びます。位置情報の履歴は別のオプトインです。
-- [ツールと計算機](https://lifewell-docs.aoneahsan.com/ja/features/tools): LifeWell は健康と家族の記録を保ち、単発の計算ツールは別に保守されているサイト ZTools に案内します。以前の計算ツールのアドレスはそちらへ転送されます。
+- [すべての領域にまたがる機能](https://docs.lifewellapp.com/ja/category/features): 複数の領域にまたがる LifeWell の機能。カレンダー、リマインダー、検索、チャット、名簿、紹介、買い物リスト、地図、ツール。
+- [カレンダーと予定](https://docs.lifewellapp.com/ja/features/calendar-and-appointments): 日付のある予定と予約を一つのカレンダーにまとめ、予約ごとに聞きたかった質問と受け取る検査結果のリストを持てます。
+- [リマインダー：スイッチと通知しない時間](https://docs.lifewellapp.com/ja/features/reminders): LifeWellから何が、いつ、どの端末に届くか。3つの主な切り替え、通知しない時間、Androidで正確なアラーム権限を求めない理由を説明します。
+- [記録全体を検索する](https://docs.lifewellapp.com/ja/features/search): 自分の記録全体を1か所から検索します。サーバー側は完成していますが、画面は未完成で、その状態をアプリ内にも示しています。
+- [コミュニティとチャット](https://docs.lifewellapp.com/ja/features/community-and-chats): 投稿と返信があるグループ、つながりのあるアカウント間のメッセージ、ブロック、通報者を投稿者に知らせない管理経路を説明します。
+- [専門家名簿](https://docs.lifewellapp.com/ja/features/professionals): 自分で掲載した専門家の名簿です。登録簿の確認で分かるのは、表示された名前と番号だけです。評価はなく、誰も推薦しません。
+- [献血：献血者名簿](https://docs.lifewellapp.com/ja/features/blood-donation): 血液型と地域は表示しても電話番号は決して表示しない公開の献血者名簿、献血者に届く依頼、そしてあなたが取り消せる連絡の許可について。
+- [紹介プログラム](https://docs.lifewellapp.com/ja/features/referrals): 誰かを招待すると、確認済みの登録ごとにポイントとバッジ、一定数を超えると有料プランが一か月付きます。数値はすべて管理者の設定で、固定値ではありません。
+- [食事とレシピから作る買い物リスト](https://docs.lifewellapp.com/ja/features/shopping-list): 食事プラン、保存した食事やレシピから作る、または手で書く買い物リスト。店でチェックし、アカウント不要のテキストとして共有できます。
+- [地図と場所：つながりビュー](https://docs.lifewellapp.com/ja/features/maps): つながりビューは、思い出、メモ、人、予定、保存した場所の名前を元の記録から読み取って結びます。位置情報の履歴は別のオプトインです。
+- [ツールと計算機](https://docs.lifewellapp.com/ja/features/tools): LifeWell は健康と家族の記録を保ち、単発の計算ツールは別に保守されているサイト ZTools に案内します。以前の計算ツールのアドレスはそちらへ転送されます。
 
 ## ホワイトラベルとライセンス
 
-- [ホワイトラベルとライセンス](https://lifewell-docs.aoneahsan.com/ja/white-label/overview): ホワイトラベルライセンスなら、組織は LifeWell を自社の名前、ロゴ、色で提供できます。私たちがあなたのドメインでホストし、最新の状態に保ちます。
-- [プラットフォームごとの提供内容](https://lifewell-docs.aoneahsan.com/ja/white-label/what-you-get): LifeWell のホワイトラベルライセンスでウェブと Android に届くもの。あなたのドメイン、名前、ロゴ、色、ホスティングと更新、そして私たちが必要とするもの。
-- [ライセンス版を設定する](https://lifewell-docs.aoneahsan.com/ja/white-label/setup): 支払いから、あなたの名前で動く LifeWell までの手順。Wise での送金、ライセンスのメールと証明書、ドメインとブランド、そして公開。
-- [更新と期間延長](https://lifewell-docs.aoneahsan.com/ja/white-label/updates-and-renewals): LifeWell のライセンスと買い取りには、購入日から六か月間の更新が含まれます。何が更新にあたるか、ライセンスキーでの更新方法。
-- [LifeWell ホワイトラベルのライセンスを確認する](https://lifewell-docs.aoneahsan.com/ja/white-label/verify-a-licence): LifeWell のコピーがライセンスを受けているかを、ライセンスキーかそのサイトのファイルで確認できます。答えはコピー自身ではなく、私たちのライセンスサービスが返します。
-- [ホワイトラベルについての質問](https://lifewell-docs.aoneahsan.com/ja/white-label/faq): LifeWell のライセンス前に組織からよく聞かれる質問への回答。ソースコードは含まれるか、独占契約、iOS、更新、開始に必要なもの。
+- [ホワイトラベルとライセンス](https://docs.lifewellapp.com/ja/white-label/overview): ホワイトラベルライセンスなら、組織は LifeWell を自社の名前、ロゴ、色で提供できます。私たちがあなたのドメインでホストし、最新の状態に保ちます。
+- [プラットフォームごとの提供内容](https://docs.lifewellapp.com/ja/white-label/what-you-get): LifeWell のホワイトラベルライセンスでウェブと Android に届くもの。あなたのドメイン、名前、ロゴ、色、ホスティングと更新、そして私たちが必要とするもの。
+- [ライセンス版を設定する](https://docs.lifewellapp.com/ja/white-label/setup): 支払いから、あなたの名前で動く LifeWell までの手順。Wise での送金、ライセンスのメールと証明書、ドメインとブランド、そして公開。
+- [更新と期間延長](https://docs.lifewellapp.com/ja/white-label/updates-and-renewals): LifeWell のライセンスと買い取りには、購入日から六か月間の更新が含まれます。何が更新にあたるか、ライセンスキーでの更新方法。
+- [LifeWell ホワイトラベルのライセンスを確認する](https://docs.lifewellapp.com/ja/white-label/verify-a-licence): LifeWell のコピーがライセンスを受けているかを、ライセンスキーかそのサイトのファイルで確認できます。答えはコピー自身ではなく、私たちのライセンスサービスが返します。
+- [ホワイトラベルについての質問](https://docs.lifewellapp.com/ja/white-label/faq): LifeWell のライセンス前に組織からよく聞かれる質問への回答。ソースコードは含まれるか、独占契約、iOS、更新、開始に必要なもの。
 
 ## あなたの記録
 
-- [あなたのデータ：エクスポート、削除、保存場所](https://lifewell-docs.aoneahsan.com/ja/category/your-data): LifeWell のあなたのデータ。JSON、CSV、PDF でのコピーのエクスポート、アカウントや領域の削除、記録の各部分が保存されている場所。
-- [LifeWell の記録のコピーをエクスポートする](https://lifewell-docs.aoneahsan.com/ja/your-data/export): LifeWell の記録を期間を選んで JSON か CSV の zip でエクスポートするか、PDF の要約を作れます。エクスポートファイル 1 つにつき各テーブル 5,000 行が上限です。
-- [LifeWell の記録や領域を削除する](https://lifewell-docs.aoneahsan.com/ja/your-data/delete): アカウント全体、または7つの領域の1つだけを削除できます。何が消え、何が残り、現時点でどこまで削除できるかを説明します。
-- [記録の保存先](https://lifewell-docs.aoneahsan.com/ja/your-data/where-it-lives): 記録はPostgres、写真は自分のGoogle Driveに保存されます。オフライン記録を有効にすると、一部の簡単な入力が端末内で待機します。
+- [あなたのデータ：エクスポート、削除、保存場所](https://docs.lifewellapp.com/ja/category/your-data): LifeWell のあなたのデータ。JSON、CSV、PDF でのコピーのエクスポート、アカウントや領域の削除、記録の各部分が保存されている場所。
+- [LifeWell の記録のコピーをエクスポートする](https://docs.lifewellapp.com/ja/your-data/export): LifeWell の記録を期間を選んで JSON か CSV の zip でエクスポートするか、PDF の要約を作れます。エクスポートファイル 1 つにつき各テーブル 5,000 行が上限です。
+- [LifeWell の記録や領域を削除する](https://docs.lifewellapp.com/ja/your-data/delete): アカウント全体、または7つの領域の1つだけを削除できます。何が消え、何が残り、現時点でどこまで削除できるかを説明します。
+- [記録の保存先](https://docs.lifewellapp.com/ja/your-data/where-it-lives): 記録はPostgres、写真は自分のGoogle Driveに保存されます。オフライン記録を有効にすると、一部の簡単な入力が端末内で待機します。
 
 ## 仕組み
 
-- [LifeWell の内側のしくみ](https://lifewell-docs.aoneahsan.com/ja/category/how-it-works): LifeWell の内側のしくみ。アーキテクチャ、データモデル、プライバシーとセキュリティ、オフライン時の動き、外観パネル、言語と単位。
-- [アーキテクチャ：LifeWell のどこで何が動くか](https://lifewell-docs.aoneahsan.com/ja/concepts/architecture): Postgres の上で動く静的なシングルページアプリで、ブラウザーに持たせてはいけない処理だけを edge 関数に置いています。どこで何が動くか、独自サーバーがない理由。
-- [LifeWell の記録を支えるデータモデル](https://lifewell-docs.aoneahsan.com/ja/concepts/data-model): LifeWell が人生を Postgres にどう保存するか。考え方ごとに一つのテーブル、すべての記録機能の裏に一つの保存先、その上のすべてを形づくる三つの決定。
-- [プライバシーとセキュリティ](https://lifewell-docs.aoneahsan.com/ja/concepts/privacy-and-security): 端末の外に出るものと出ないもの。パスワード不要の Google ログイン、行ごとのデータベースルール、整理された分析データ、そして LifeWell が主張しないこと。
-- [オフラインと同期：接続が切れたとき](https://lifewell-docs.aoneahsan.com/ja/concepts/offline-and-sync): 接続が切れると LifeWell はアプリを一時停止し、戻れば再読み込みなしで続きから動きます。その間、クイック記録をこの端末に保存しておく設定もあります。
-- [外観：テーマ、色、文字、動き](https://lifewell-docs.aoneahsan.com/ja/concepts/appearance): 1つのアイコンとパネルから、テーマ、色、角の丸み、密度、文字サイズ、書体、パネルの見た目、動きを変更できます。描画前に適用されます。
-- [10 の言語と、言語から独立した単位](https://lifewell-docs.aoneahsan.com/ja/concepts/language-and-units): LifeWell はアプリ、ドキュメント、拡張機能で 10 言語に対応し、アラビア語とウルドゥー語は右から左のレイアウトで表示します。単位は言語とは別に選べます。
+- [LifeWell の内側のしくみ](https://docs.lifewellapp.com/ja/category/how-it-works): LifeWell の内側のしくみ。アーキテクチャ、データモデル、プライバシーとセキュリティ、オフライン時の動き、外観パネル、言語と単位。
+- [アーキテクチャ：LifeWell のどこで何が動くか](https://docs.lifewellapp.com/ja/concepts/architecture): Postgres の上で動く静的なシングルページアプリで、ブラウザーに持たせてはいけない処理だけを edge 関数に置いています。どこで何が動くか、独自サーバーがない理由。
+- [LifeWell の記録を支えるデータモデル](https://docs.lifewellapp.com/ja/concepts/data-model): LifeWell が人生を Postgres にどう保存するか。考え方ごとに一つのテーブル、すべての記録機能の裏に一つの保存先、その上のすべてを形づくる三つの決定。
+- [プライバシーとセキュリティ](https://docs.lifewellapp.com/ja/concepts/privacy-and-security): 端末の外に出るものと出ないもの。パスワード不要の Google ログイン、行ごとのデータベースルール、整理された分析データ、そして LifeWell が主張しないこと。
+- [オフラインと同期：接続が切れたとき](https://docs.lifewellapp.com/ja/concepts/offline-and-sync): 接続が切れると LifeWell はアプリを一時停止し、戻れば再読み込みなしで続きから動きます。その間、クイック記録をこの端末に保存しておく設定もあります。
+- [外観：テーマ、色、文字、動き](https://docs.lifewellapp.com/ja/concepts/appearance): 1つのアイコンとパネルから、テーマ、色、角の丸み、密度、文字サイズ、書体、パネルの見た目、動きを変更できます。描画前に適用されます。
+- [10 の言語と、言語から独立した単位](https://docs.lifewellapp.com/ja/concepts/language-and-units): LifeWell はアプリ、ドキュメント、拡張機能で 10 言語に対応し、アラビア語とウルドゥー語は右から左のレイアウトで表示します。単位は言語とは別に選べます。
 
 ## 対応環境
 
-- [プラットフォーム：ウェブ、Android ほか](https://lifewell-docs.aoneahsan.com/ja/category/platforms): LifeWell が動く場所。最新ブラウザーのウェブアプリ、Google Play の Android、できあがっていて未公開の拡張機能、そして iOS アプリを終了した理由。
-- [ウェブ版 LifeWell：対応ブラウザーと制限](https://lifewell-docs.aoneahsan.com/ja/platforms/web): 最新の Chrome、Edge、Firefox、Safari で、Android と同じアカウントのまま LifeWell を使えます。ブラウザーでのリマインダー、共有、オフライン時の動きも説明します。
-- [Android 版 LifeWell：知っておくこと](https://lifewell-docs.aoneahsan.com/ja/platforms/android): Android 版 LifeWell は、ウェブと同じアプリと記録を Google Play から使えます。Android 9 以上、求める権限、端末内のリマインダー、署名付きの更新について。
-- [iOS 版 LifeWell：現在は提供を終了](https://lifewell-docs.aoneahsan.com/ja/platforms/ios): 2026-07-16 に iOS 版の提供を終了しました。iPhone アプリも TestFlight 版も順番待ちリストもありません。Apple Developer アカウントができたら戻ってきます。
-- [LifeWell のブラウザー拡張機能](https://lifewell-docs.aoneahsan.com/ja/platforms/browser-extension): Chrome と Firefox 向けの LifeWell の拡張機能はできあがっていますが、まだどのストアにも公開していません。ブラウザーに保存するものとアカウントへの接続方法。
+- [プラットフォーム：ウェブ、Android ほか](https://docs.lifewellapp.com/ja/category/platforms): LifeWell が動く場所。最新ブラウザーのウェブアプリ、Google Play の Android、できあがっていて未公開の拡張機能、そして iOS アプリを終了した理由。
+- [ウェブ版 LifeWell：対応ブラウザーと制限](https://docs.lifewellapp.com/ja/platforms/web): 最新の Chrome、Edge、Firefox、Safari で、Android と同じアカウントのまま LifeWell を使えます。ブラウザーでのリマインダー、共有、オフライン時の動きも説明します。
+- [Android 版 LifeWell：知っておくこと](https://docs.lifewellapp.com/ja/platforms/android): Android 版 LifeWell は、ウェブと同じアプリと記録を Google Play から使えます。Android 9 以上、求める権限、端末内のリマインダー、署名付きの更新について。
+- [iOS 版 LifeWell：現在は提供を終了](https://docs.lifewellapp.com/ja/platforms/ios): 2026-07-16 に iOS 版の提供を終了しました。iPhone アプリも TestFlight 版も順番待ちリストもありません。Apple Developer アカウントができたら戻ってきます。
+- [LifeWell のブラウザー拡張機能](https://docs.lifewellapp.com/ja/platforms/browser-extension): Chrome と Firefox 向けの LifeWell の拡張機能はできあがっていますが、まだどのストアにも公開していません。ブラウザーに保存するものとアカウントへの接続方法。
 
 ## リファレンス
 
-- [リファレンス：エクスポート、アドレス、サービス](https://lifewell-docs.aoneahsan.com/ja/category/reference): LifeWell のリファレンス。エクスポートファイルの形式、固定された 99 件の公開アドレスとそのリダイレクト、アプリがやり取りする外部サービス。
-- [エクスポートファイルの形式](https://lifewell-docs.aoneahsan.com/ja/reference/export-format): LifeWellのエクスポートに含まれる内容をフィールドとテーブルごとに説明します。JSONのヘッダー、CSVのアーカイブ、PDFで省かれる情報、どの形式にも含まれない情報。
-- [変わらないURL](https://lifewell-docs.aoneahsan.com/ja/reference/addresses): LifeWell の元の公開アドレス 99 件は作り直しの後もすべて動き、19 件の恒久的なリダイレクトが移動したリンクを生かし続けています。
-- [外部サービス](https://lifewell-docs.aoneahsan.com/ja/reference/integrations): Supabase から Google ログインまで、LifeWell がやり取りする外部サービスの一覧。用途、受け取るデータ、キーのないサービスが壊れずに読み飛ばされる理由。
+- [リファレンス：エクスポート、アドレス、サービス](https://docs.lifewellapp.com/ja/category/reference): LifeWell のリファレンス。エクスポートファイルの形式、固定された 99 件の公開アドレスとそのリダイレクト、アプリがやり取りする外部サービス。
+- [エクスポートファイルの形式](https://docs.lifewellapp.com/ja/reference/export-format): LifeWellのエクスポートに含まれる内容をフィールドとテーブルごとに説明します。JSONのヘッダー、CSVのアーカイブ、PDFで省かれる情報、どの形式にも含まれない情報。
+- [変わらないURL](https://docs.lifewellapp.com/ja/reference/addresses): LifeWell の元の公開アドレス 99 件は作り直しの後もすべて動き、19 件の恒久的なリダイレクトが移動したリンクを生かし続けています。
+- [外部サービス](https://docs.lifewellapp.com/ja/reference/integrations): Supabase から Google ログインまで、LifeWell がやり取りする外部サービスの一覧。用途、受け取るデータ、キーのないサービスが壊れずに読み飛ばされる理由。
 
 ## 開発者向け
 
-- [LifeWellをほかのアプリにつなぐ](https://lifewell-docs.aoneahsan.com/ja/developers): 外部から LifeWell の記録に届く四つの方法。カレンダーフィード、アクセストークン、MCP 経由の AI アシスタント、Webhook。どれもあなたが開いたときだけ使えます。
-- [アクセストークンと認証](https://lifewell-docs.aoneahsan.com/ja/developers/authentication): スクリプトやアプリが LifeWell の記録を読めることを証明する方法。読み取り、書き込み、削除の権限を持つトークン、アプリ向け OAuth、レート制限、エラーコード。
-- [LifeWell API：REST と OpenAPI](https://lifewell-docs.aoneahsan.com/ja/developers/api): LifeWell の REST API。ベースアドレスは一つ、カーソル方式のページングは既定 20 行で最大 50 行、すべてのルートを記述した OpenAPI ファイル付き。
-- [AIアシスタントを接続する（MCP）](https://lifewell-docs.aoneahsan.com/ja/developers/mcp): Claude、ChatGPT、Claude Code、Cursor を MCP サーバー経由で LifeWell の記録につなぐ方法。同意ページ、削除の確認方法、接続の解除。
-- [Webhook：サーバーへ署名付きイベントを送る](https://lifewell-docs.aoneahsan.com/ja/developers/webhooks): LifeWell の Webhook は記録が変わるとあなたのサーバーに知らせます。Standard Webhooks で署名され、応答がなければ一日少し再送します。サンプルコード付き。
-- [Google、Apple、Outlook 向けカレンダーフィード](https://lifewell-docs.aoneahsan.com/ja/developers/calendar-feeds): 読み取り専用のフィードURLを使い、Google Calendar、Apple Calendar、OutlookでLifeWellのカレンダーを購読し、いつでも取り消せます。
-- [認証アプリを使った二段階認証](https://lifewell-docs.aoneahsan.com/ja/developers/two-step-sign-in): 認証アプリでLifeWellの二段階認証を有効にし、復旧コードを保管し、ブラウザーを7日間記憶するか選びます。
-- [開発者向け変更履歴](https://lifewell-docs.aoneahsan.com/ja/developers/changelog): LifeWell API、MCP サーバー、Webhook、カレンダーフィードの変更をすべて、新しい順に日付付きで記録しています。API のバージョンはアドレスに含まれ、現在は /v1 です。
+- [LifeWellをほかのアプリにつなぐ](https://docs.lifewellapp.com/ja/developers): 外部から LifeWell の記録に届く四つの方法。カレンダーフィード、アクセストークン、MCP 経由の AI アシスタント、Webhook。どれもあなたが開いたときだけ使えます。
+- [アクセストークンと認証](https://docs.lifewellapp.com/ja/developers/authentication): スクリプトやアプリが LifeWell の記録を読めることを証明する方法。読み取り、書き込み、削除の権限を持つトークン、アプリ向け OAuth、レート制限、エラーコード。
+- [LifeWell API：REST と OpenAPI](https://docs.lifewellapp.com/ja/developers/api): LifeWell の REST API。ベースアドレスは一つ、カーソル方式のページングは既定 20 行で最大 50 行、すべてのルートを記述した OpenAPI ファイル付き。
+- [AIアシスタントを接続する（MCP）](https://docs.lifewellapp.com/ja/developers/mcp): Claude、ChatGPT、Claude Code、Cursor を MCP サーバー経由で LifeWell の記録につなぐ方法。同意ページ、削除の確認方法、接続の解除。
+- [Webhook：サーバーへ署名付きイベントを送る](https://docs.lifewellapp.com/ja/developers/webhooks): LifeWell の Webhook は記録が変わるとあなたのサーバーに知らせます。Standard Webhooks で署名され、応答がなければ一日少し再送します。サンプルコード付き。
+- [Google、Apple、Outlook 向けカレンダーフィード](https://docs.lifewellapp.com/ja/developers/calendar-feeds): 読み取り専用のフィードURLを使い、Google Calendar、Apple Calendar、OutlookでLifeWellのカレンダーを購読し、いつでも取り消せます。
+- [認証アプリを使った二段階認証](https://docs.lifewellapp.com/ja/developers/two-step-sign-in): 認証アプリでLifeWellの二段階認証を有効にし、復旧コードを保管し、ブラウザーを7日間記憶するか選びます。
+- [開発者向け変更履歴](https://docs.lifewellapp.com/ja/developers/changelog): LifeWell API、MCP サーバー、Webhook、カレンダーフィードの変更をすべて、新しい順に日付付きで記録しています。API のバージョンはアドレスに含まれ、現在は /v1 です。
 
 ## LifeWellについて
 
-- [LifeWellを作っている人](https://lifewell-docs.aoneahsan.com/ja/about/the-developer): LifeWell は LifeWell チームが作り、保守しています。質問を読むのは誰か、まだできていないものは何か、そしてこのドキュメントがそれを率直に書く理由。
-- [変更履歴：LifeWell 3.0 以降](https://lifewell-docs.aoneahsan.com/ja/about/changelog): LifeWell 3.0（バージョン 3.22.0）は新しいバックエンドでの全面的な作り直しで、2026年10月に 3.23 から 3.25 が続きました。新機能、削除、修正、そして作り直しの内容です。
-- [このドキュメントへの協力](https://lifewell-docs.aoneahsan.com/ja/about/contributing): ページの訂正方法、ここに書くべき内容、そして製品が実際にできることだけを説明するという基準を紹介します。
+- [LifeWellを作っている人](https://docs.lifewellapp.com/ja/about/the-developer): LifeWell は LifeWell チームが作り、保守しています。質問を読むのは誰か、まだできていないものは何か、そしてこのドキュメントがそれを率直に書く理由。
+- [変更履歴：LifeWell 3.0 以降](https://docs.lifewellapp.com/ja/about/changelog): LifeWell 3.0（バージョン 3.22.0）は新しいバックエンドでの全面的な作り直しで、2026年10月に 3.23 から 3.25 が続きました。新機能、削除、修正、そして作り直しの内容です。
+- [このドキュメントへの協力](https://docs.lifewellapp.com/ja/about/contributing): ページの訂正方法、ここに書くべき内容、そして製品が実際にできることだけを説明するという基準を紹介します。
 
 ## Zaionsのほかの製品
 
-- [Zaionsの製品](https://lifewell-docs.aoneahsan.com/ja/ecosystem): Ahsan Mahmood が Zaions で作っているほかの製品。ゲームやメッセージから掃除ツール、開発者向けパッケージまで、それぞれにわかりやすいリンク付き。
-- [Ahsan Mahmoodが開発](https://lifewell-docs.aoneahsan.com/ja/about-developer): Ahsan Mahmood が LifeWell を作った理由、ここまでの日付つきの歩み、どう作られているか、Zaions と aoneahsan.com でのほかの仕事を見られる場所。
-- [続きから遊べるRent Party](https://lifewell-docs.aoneahsan.com/ja/ecosystem/rentparty): 途中で止めて後から続けられる不動産ゲームを友だちと遊びたいときに始めるのが、これです。
-- [アプリ更新のためのNative Update](https://lifewell-docs.aoneahsan.com/ja/ecosystem/native-update): ストアの審査を待てない修正があるとき、Capacitor のチームが手に取るのが、これです。
-- [作ってほしいものがあるときのAhsan Mahmood](https://lifewell-docs.aoneahsan.com/ja/ecosystem/aoneahsan-portfolio): 頼める開発者を探しているときに開くのが、これです。Ahsan Mahmoodの仕事には、30日間の無償バグ修正が必ず付きます。
-- [検査室の流れを支えるLabFlow](https://lifewell-docs.aoneahsan.com/ja/ecosystem/labflow): すべての検体を依頼から結果の報告まで 1 つのシステムで運ぶ必要がある検査室が使うのが、これです。
-- [ウェブ動画のためのVideo Controls Plus](https://lifewell-docs.aoneahsan.com/ja/ecosystem/video-controls-plus): 動画をゆっくりにしたり、繰り返したり、正確な時刻にメモを付けたりしたいときに入れるのが、これです。
-- [今必要な小さなツールのためのZTools](https://lifewell-docs.aoneahsan.com/ja/ecosystem/ztools): 手早く変換したいとき、入力がブラウザの外に出るかどうかも知りたいならブックマークしておくのが、これです。
-- [ディスク整理の前に使うwindowsweep](https://lifewell-docs.aoneahsan.com/ja/ecosystem/windowsweep): Windows のディスクがいつの間にか減っていて、まずすべてのパスを確かめたいときに実行するのが、これです。
-- [選んだ相手と話すためのAchatAI](https://lifewell-docs.aoneahsan.com/ja/ecosystem/achat): 電話番号を教えずに誰かと話したいときに開くのが、これです。
-- [次の履歴書を作るClearHire](https://lifewell-docs.aoneahsan.com/ja/ecosystem/clearhire): 以前の勤務先に役職と期間を保証してほしいとき、採用担当者に見せるのが、これです。
-- [通信を止めたいアプリのためのNetCage](https://lifewell-docs.aoneahsan.com/ja/ecosystem/netcage): ひとつの Android アプリだけインターネットから切り離し、ほかはそのままにしたいときに使うのが、これです。
-- [続けた形が見えるHabitForge](https://lifewell-docs.aoneahsan.com/ja/ecosystem/habitforge): どこで続けられて、どこで止まったかを一目で見たいときに開いておくのが、これです。
-- [WooCommerceストアのためのEmpora](https://lifewell-docs.aoneahsan.com/ja/ecosystem/empora): WooCommerce のストアオーナーが、ひとつのプラグインからストアのモジュールを有効にするために入れるのが、これです。
-- [共有するリンクのためのTrizlink](https://lifewell-docs.aoneahsan.com/ja/ecosystem/trizlink): 印刷した QR コードを、リンク先のページが変わったあとも使い続けたいときに使うのが、これです。
-- [探したい通話を残すCallVault](https://lifewell-docs.aoneahsan.com/ja/ecosystem/callvault): Android で録音した通話を、メモごとまた見つけ出したいときに必要なのが、これです。
-- [週ごとに使うPregnancyPal](https://lifewell-docs.aoneahsan.com/ja/ecosystem/pregnancypal): 妊娠の週が進むたびに開き、その時期の運動と食事を記録の横で見られるのが、これです。
-- [クルアーンを学ぶTilawah](https://lifewell-docs.aoneahsan.com/ja/ecosystem/tilawah): 自分のペースでタジュウィードを学び、ライブの読誦を先生と予約したいときに開くのが、これです。
-- [削除前に確認できるmacleanup](https://lifewell-docs.aoneahsan.com/ja/ecosystem/macleanup): Mac の空きが足りず、ファイルにひとつも触れる前にドライランしたいときに実行するのが、これです。
-- [対象を確認できるlinux-cleanup](https://lifewell-docs.aoneahsan.com/ja/ecosystem/linux-cleanup): Linux のディスクがキャッシュでいっぱいになり、何かを消す前に一覧を見たいときに実行するのが、これです。
-- [大切な立ち寄り先を守るWaylock](https://lifewell-docs.aoneahsan.com/ja/ecosystem/waylock): 立ち寄り先の多い 1 日を正しい順で回るために試されているのが、これです。いまは内部テスト中で、一般向けのインストールはまだありません。
-- [ログインを実装するCapacitor Auth Manager](https://lifewell-docs.aoneahsan.com/ja/ecosystem/capacitor-auth-manager): ブラウザ版と 2 つのスマホ版でひとつの Google サインインを動かしたい Capacitor 開発者が加えるのが、これです。
-- [食べ物について考えるEat This](https://lifewell-docs.aoneahsan.com/ja/ecosystem/eatthis): 足りない栄養素が分かっていて、それを含む食べ物を知りたいときに聞くのが、これです。
-- [チームの古いスレッドを残すSlackVault](https://lifewell-docs.aoneahsan.com/ja/ecosystem/slackvault): Slack公式のエクスポートを取り込み、チャンネル1つまたは全体をファイルに残したいチームが使うのが、これです。プランは0ドルの1つだけです。
-- [自分の端末から送るSMS App](https://lifewell-docs.aoneahsan.com/ja/ecosystem/smsapp): 自分の Android から、パキスタンの携帯番号の長いリストにひとつのメッセージを届けたいときに使うのが、これです。
-- [アプリを支えるStrata Storage](https://lifewell-docs.aoneahsan.com/ja/ecosystem/strata-storage): ローカルデータをどのプラットフォームでもひとつのインターフェースの裏に置きたい Web や Capacitor の開発者が入れるのが、これです。
+- [Zaionsの製品](https://docs.lifewellapp.com/ja/ecosystem): Ahsan Mahmood が Zaions で作っているほかの製品。ゲームやメッセージから掃除ツール、開発者向けパッケージまで、それぞれにわかりやすいリンク付き。
+- [Ahsan Mahmoodが開発](https://docs.lifewellapp.com/ja/about-developer): Ahsan Mahmood が LifeWell を作った理由、ここまでの日付つきの歩み、どう作られているか、Zaions と aoneahsan.com でのほかの仕事を見られる場所。
+- [続きから遊べるRent Party](https://docs.lifewellapp.com/ja/ecosystem/rentparty): 途中で止めて後から続けられる不動産ゲームを友だちと遊びたいときに始めるのが、これです。
+- [アプリ更新のためのNative Update](https://docs.lifewellapp.com/ja/ecosystem/native-update): ストアの審査を待てない修正があるとき、Capacitor のチームが手に取るのが、これです。
+- [作ってほしいものがあるときのAhsan Mahmood](https://docs.lifewellapp.com/ja/ecosystem/aoneahsan-portfolio): 頼める開発者を探しているときに開くのが、これです。Ahsan Mahmoodの仕事には、30日間の無償バグ修正が必ず付きます。
+- [検査室の流れを支えるLabFlow](https://docs.lifewellapp.com/ja/ecosystem/labflow): すべての検体を依頼から結果の報告まで 1 つのシステムで運ぶ必要がある検査室が使うのが、これです。
+- [ウェブ動画のためのVideo Controls Plus](https://docs.lifewellapp.com/ja/ecosystem/video-controls-plus): 動画をゆっくりにしたり、繰り返したり、正確な時刻にメモを付けたりしたいときに入れるのが、これです。
+- [今必要な小さなツールのためのZTools](https://docs.lifewellapp.com/ja/ecosystem/ztools): 手早く変換したいとき、入力がブラウザの外に出るかどうかも知りたいならブックマークしておくのが、これです。
+- [ディスク整理の前に使うwindowsweep](https://docs.lifewellapp.com/ja/ecosystem/windowsweep): Windows のディスクがいつの間にか減っていて、まずすべてのパスを確かめたいときに実行するのが、これです。
+- [選んだ相手と話すためのAchatAI](https://docs.lifewellapp.com/ja/ecosystem/achat): 電話番号を教えずに誰かと話したいときに開くのが、これです。
+- [次の履歴書を作るClearHire](https://docs.lifewellapp.com/ja/ecosystem/clearhire): 以前の勤務先に役職と期間を保証してほしいとき、採用担当者に見せるのが、これです。
+- [通信を止めたいアプリのためのNetCage](https://docs.lifewellapp.com/ja/ecosystem/netcage): ひとつの Android アプリだけインターネットから切り離し、ほかはそのままにしたいときに使うのが、これです。
+- [続けた形が見えるHabitForge](https://docs.lifewellapp.com/ja/ecosystem/habitforge): どこで続けられて、どこで止まったかを一目で見たいときに開いておくのが、これです。
+- [WooCommerceストアのためのEmpora](https://docs.lifewellapp.com/ja/ecosystem/empora): WooCommerce のストアオーナーが、ひとつのプラグインからストアのモジュールを有効にするために入れるのが、これです。
+- [共有するリンクのためのTrizlink](https://docs.lifewellapp.com/ja/ecosystem/trizlink): 印刷した QR コードを、リンク先のページが変わったあとも使い続けたいときに使うのが、これです。
+- [探したい通話を残すCallVault](https://docs.lifewellapp.com/ja/ecosystem/callvault): Android で録音した通話を、メモごとまた見つけ出したいときに必要なのが、これです。
+- [週ごとに使うPregnancyPal](https://docs.lifewellapp.com/ja/ecosystem/pregnancypal): 妊娠の週が進むたびに開き、その時期の運動と食事を記録の横で見られるのが、これです。
+- [クルアーンを学ぶTilawah](https://docs.lifewellapp.com/ja/ecosystem/tilawah): 自分のペースでタジュウィードを学び、ライブの読誦を先生と予約したいときに開くのが、これです。
+- [削除前に確認できるmacleanup](https://docs.lifewellapp.com/ja/ecosystem/macleanup): Mac の空きが足りず、ファイルにひとつも触れる前にドライランしたいときに実行するのが、これです。
+- [対象を確認できるlinux-cleanup](https://docs.lifewellapp.com/ja/ecosystem/linux-cleanup): Linux のディスクがキャッシュでいっぱいになり、何かを消す前に一覧を見たいときに実行するのが、これです。
+- [大切な立ち寄り先を守るWaylock](https://docs.lifewellapp.com/ja/ecosystem/waylock): 立ち寄り先の多い 1 日を正しい順で回るために試されているのが、これです。いまは内部テスト中で、一般向けのインストールはまだありません。
+- [ログインを実装するCapacitor Auth Manager](https://docs.lifewellapp.com/ja/ecosystem/capacitor-auth-manager): ブラウザ版と 2 つのスマホ版でひとつの Google サインインを動かしたい Capacitor 開発者が加えるのが、これです。
+- [食べ物について考えるEat This](https://docs.lifewellapp.com/ja/ecosystem/eatthis): 足りない栄養素が分かっていて、それを含む食べ物を知りたいときに聞くのが、これです。
+- [チームの古いスレッドを残すSlackVault](https://docs.lifewellapp.com/ja/ecosystem/slackvault): Slack公式のエクスポートを取り込み、チャンネル1つまたは全体をファイルに残したいチームが使うのが、これです。プランは0ドルの1つだけです。
+- [自分の端末から送るSMS App](https://docs.lifewellapp.com/ja/ecosystem/smsapp): 自分の Android から、パキスタンの携帯番号の長いリストにひとつのメッセージを届けたいときに使うのが、これです。
+- [アプリを支えるStrata Storage](https://docs.lifewellapp.com/ja/ecosystem/strata-storage): ローカルデータをどのプラットフォームでもひとつのインターフェースの裏に置きたい Web や Capacitor の開発者が入れるのが、これです。
 
 ## ブログ
 
-- [カレンダーフィード、API、MCP、Webhook](https://lifewell-docs.aoneahsan.com/ja/blog/connect-lifewell-to-other-apps): 2026年11月19日から、LifeWell の記録をほかのアプリとつなげられます。カレンダーフィード、API 用のアクセストークン、AI アシスタント向けの MCP サーバー、Webhook。
-- [LifeWell 3.25：人から始まる構成、ツアー、ジョブ](https://lifewell-docs.aoneahsan.com/ja/blog/lifewell-3-25-people-first): 2026年10月の LifeWell 3.23 から 3.25 までの変更点。メニューは人から始まり、ページには短いツアーが付き、時間のかかるエクスポートはジョブで待ちます。
-- [ドキュメントの誤りを直すため、書き直しました](https://lifewell-docs.aoneahsan.com/ja/blog/documentation-rewritten-for-3-0-0): LifeWell 3.0.0 は新しいバックエンドで作り直され、古いドキュメントはもう存在しない製品を説明していたため、すべてのページをコードをもとに書き直しました。
+- [カレンダーフィード、API、MCP、Webhook](https://docs.lifewellapp.com/ja/blog/connect-lifewell-to-other-apps): 2026年11月19日から、LifeWell の記録をほかのアプリとつなげられます。カレンダーフィード、API 用のアクセストークン、AI アシスタント向けの MCP サーバー、Webhook。
+- [LifeWell 3.25：人から始まる構成、ツアー、ジョブ](https://docs.lifewellapp.com/ja/blog/lifewell-3-25-people-first): 2026年10月の LifeWell 3.23 から 3.25 までの変更点。メニューは人から始まり、ページには短いツアーが付き、時間のかかるエクスポートはジョブで待ちます。
+- [ドキュメントの誤りを直すため、書き直しました](https://docs.lifewellapp.com/ja/blog/documentation-rewritten-for-3-0-0): LifeWell 3.0.0 は新しいバックエンドで作り直され、古いドキュメントはもう存在しない製品を説明していたため、すべてのページをコードをもとに書き直しました。

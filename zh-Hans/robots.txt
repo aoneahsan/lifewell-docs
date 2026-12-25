@@ -87,4 +87,4 @@ Allow: /
 
 # --- Sitemap --------------------------------------------------------
 
-Sitemap: https://lifewell-docs.aoneahsan.com/sitemap.xml
+Sitemap: https://docs.lifewellapp.com/sitemap.xml

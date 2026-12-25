@@ -1,6 +1,6 @@
 # Planos
 
-Três opções. A página [`/plans`](https://lifewell.aoneahsan.com/pt-BR/plans) no aplicativo mostra os valores atuais a partir da mesma tabela usada pelo servidor para aplicar os limites.
+Três opções. A página [`/plans`](https://lifewellapp.com/pt-BR/plans) no aplicativo mostra os valores atuais a partir da mesma tabela usada pelo servidor para aplicar os limites.
 
 Os preços estão em dólares americanos.
 
@@ -24,7 +24,7 @@ Família começa com três vagas: US$ 26,97 por mês pelas três. Você escolhe 
 
 Uma vaga muda o plano de uma pessoa, e nada mais.
 
-- **Quem pode receber uma vaga.** Alguém já conectado a você no LifeWell como familiar e presente no seu [Grupo da família](https://lifewell-docs.aoneahsan.com/pt-BR/domains/people#conexões-e-grupos). Uma pessoa desconhecida não pode recebê-la.
+- **Quem pode receber uma vaga.** Alguém já conectado a você no LifeWell como familiar e presente no seu [Grupo da família](https://docs.lifewellapp.com/pt-BR/domains/people#conexões-e-grupos). Uma pessoa desconhecida não pode recebê-la.
 - **Nada é compartilhado.** Você não vê registros, entradas, pessoas ou arquivos de quem ocupa uma vaga sua, e essa pessoa não vê os seus. Você vê apenas que a vaga está ocupada e desde quando.
 - **Qualquer um dos lados pode encerrá-la**, a qualquer momento.
 - **Se o plano termina, todas as vagas terminam.** Os registros continuam intactos. O que ultrapassar os limites do Gratuito fica somente para leitura até que a pessoa escolha um plano próprio.
@@ -62,11 +62,11 @@ Os limites ficam na linha do plano e podem mudar sem uma nova versão. Os númer
 
 Um plano concedido por administrador tem data de término e motivo. Não é possível conceder um plano já vencido, pois ele não apareceria em nenhuma tela e não produziria erro visível.
 
-Uma [recompensa por indicação](https://lifewell-docs.aoneahsan.com/pt-BR/features/referrals) estende o plano pago, em vez de substituí-lo.
+Uma [recompensa por indicação](https://docs.lifewellapp.com/pt-BR/features/referrals) estende o plano pago, em vez de substituí-lo.
 
 ## Alterar ou encerrar
 
 - **Web** — Uma assinatura por cartão renova a cada mês ou ano até você cancelar. O cancelamento mantém o plano até o fim do período pago. Uma transferência bancária compra um período e não renova sozinha: na data mostrada, o plano volta ao nível anterior, a menos que você pague por outro período.
 - **Android** — gerencie ou cancele a assinatura no Google Play, onde está a transação. O LifeWell não mostra um botão próprio de cancelamento, pois o Google controla a compra; um botão sem efeito seria pior que a ausência dele.
 
-Se o plano terminar, seus registros não mudam. Os limites do Gratuito se aplicam às novas gravações; o que você já registrou continua disponível, e a [exportação](https://lifewell-docs.aoneahsan.com/pt-BR/your-data/export) existe em todos os planos.
+Se o plano terminar, seus registros não mudam. Os limites do Gratuito se aplicam às novas gravações; o que você já registrou continua disponível, e a [exportação](https://docs.lifewellapp.com/pt-BR/your-data/export) existe em todos os planos.

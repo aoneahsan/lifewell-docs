@@ -1,6 +1,6 @@
 # Planes \{#plans}
 
-Hay tres niveles. La página [`/plans`](https://lifewell.aoneahsan.com/es/plans) de la aplicación muestra los valores actuales desde la misma tabla que utiliza el servidor para aplicar los límites.
+Hay tres niveles. La página [`/plans`](https://lifewellapp.com/es/plans) de la aplicación muestra los valores actuales desde la misma tabla que utiliza el servidor para aplicar los límites.
 
 Los precios están en dólares estadounidenses.
 
@@ -24,7 +24,7 @@ Family comienza con tres plazas: $26.97 al mes por tres. Eliges la cantidad al c
 
 Una plaza cambia el plan de otra persona. No cambia nada más.
 
-- **A quién puedes asignarla.** A una persona que ya esté conectada contigo en LifeWell como familiar y figure en tu [grupo Familia](https://lifewell-docs.aoneahsan.com/es/domains/people#connections-and-groups). No se puede asignar a desconocidos.
+- **A quién puedes asignarla.** A una persona que ya esté conectada contigo en LifeWell como familiar y figure en tu [grupo Familia](https://docs.lifewellapp.com/es/domains/people#connections-and-groups). No se puede asignar a desconocidos.
 - **No comparte datos.** No puedes ver los registros, las personas ni los archivos de quien usa una de tus plazas; esa persona tampoco puede ver los tuyos. Solo ves que ocupa una plaza y la fecha en que la recibió.
 - **Cualquiera de las dos partes puede terminarla** en cualquier momento.
 - **Si el plan termina, terminan todas sus plazas.** Cada registro permanece como estaba. Lo que exceda los límites de Free pasa a ser de solo lectura hasta que su titular elija otro plan.
@@ -62,11 +62,11 @@ Los límites se guardan en la fila del plan y pueden cambiar sin publicar una ve
 
 Un plan aplicado por un administrador tiene fecha de vencimiento y un motivo registrado. No se puede conceder un plan ya vencido: sería invisible en todas las pantallas y no mostraría ningún error.
 
-Una [recompensa por invitación](https://lifewell-docs.aoneahsan.com/es/features/referrals) amplía un plan de pago en vez de sustituirlo.
+Una [recompensa por invitación](https://docs.lifewellapp.com/es/features/referrals) amplía un plan de pago en vez de sustituirlo.
 
 ## Cambiar o terminar un plan \{#changing-or-stopping}
 
 - **Web:** Una suscripción con tarjeta se renueva cada mes o año hasta que la canceles. Al cancelar, conservas el plan hasta que termine el período pagado. Una transferencia bancaria compra un solo período y no se renueva sola: el plan vuelve al nivel indicado en la fecha mostrada salvo que pagues otro período.
 - **Android:** administra o cancela la suscripción desde Google Play, donde se gestiona la compra. LifeWell no muestra un botón de cancelación propio que no pueda controlar la transacción.
 
-Tus datos permanecen igual cuando termina un plan. Los límites de Free se aplican a los registros nuevos; conservas lo que ya registraste y puedes [exportarlo](https://lifewell-docs.aoneahsan.com/es/your-data/export) con cualquier nivel.
+Tus datos permanecen igual cuando termina un plan. Los límites de Free se aplican a los registros nuevos; conservas lo que ya registraste y puedes [exportarlo](https://docs.lifewellapp.com/es/your-data/export) con cualquier nivel.

@@ -2,40 +2,40 @@
 
 LifeWell keeps the people and moments of your life in one place. Ahsan Mahmood built it after listening to his parents tell the stories of their lives.
 
-- [About the developer](https://lifewell-docs.aoneahsan.com/about-developer): the vision and dated LifeWell milestones.
-- [Products from Zaions](https://lifewell-docs.aoneahsan.com/ecosystem): the other products from the same maker.
+- [About the developer](https://docs.lifewellapp.com/about-developer): the vision and dated LifeWell milestones.
+- [Products from Zaions](https://docs.lifewellapp.com/ecosystem): the other products from the same maker.
 
 ## Other products
-- [Rent Party](https://lifewell-docs.aoneahsan.com/ecosystem/rentparty): Pause a property game and keep the deeds in place. Official site: https://rentparty.aoneahsan.com
-- [Native Update](https://lifewell-docs.aoneahsan.com/ecosystem/native-update): Deliver a Capacitor bundle without waiting for a store release. Official site: https://nativeupdate.aoneahsan.com
-- [Ahsan Mahmood](https://lifewell-docs.aoneahsan.com/ecosystem/aoneahsan-portfolio): Look through his products, then ask him about a job of your own. Official site: https://aoneahsan.com
-- [LabFlow](https://lifewell-docs.aoneahsan.com/ecosystem/labflow): Keep a lab order with its sample and result. Official site: https://labflow.aoneahsan.com
-- [Video Controls Plus](https://lifewell-docs.aoneahsan.com/ecosystem/video-controls-plus): Change the pace of an HTML5 video. Official site: https://vcpeai.aoneahsan.com
-- [ZTools](https://lifewell-docs.aoneahsan.com/ecosystem/ztools): Find a utility and run it in your browser. Official site: https://ztools.zaions.com
-- [windowsweep](https://lifewell-docs.aoneahsan.com/ecosystem/windowsweep): Read the Windows cleanup list before removing anything. Official site: https://windowsweep.aoneahsan.com
-- [AchatAI](https://lifewell-docs.aoneahsan.com/ecosystem/achat): Find someone without asking for their number. Official site: https://achat.aoneahsan.com
-- [ClearHire](https://lifewell-docs.aoneahsan.com/ecosystem/clearhire): Put your work history into a structured resume. Official site: https://clearhire.aoneahsan.com
-- [NetCage](https://lifewell-docs.aoneahsan.com/ecosystem/netcage): Choose which Android apps can use the network. Official site: https://netcage.aoneahsan.com
-- [HabitForge](https://lifewell-docs.aoneahsan.com/ecosystem/habitforge): A check-in becomes a rope you can see. Official site: https://habitforge.aoneahsan.com
-- [Empora](https://lifewell-docs.aoneahsan.com/ecosystem/empora): Choose the WooCommerce modules your store needs. Official site: https://empora.aoneahsan.com
-- [Trizlink](https://lifewell-docs.aoneahsan.com/ecosystem/trizlink): Keep short links and a bio page together. Official site: https://trizlink.com
-- [CallVault](https://lifewell-docs.aoneahsan.com/ecosystem/callvault): A call you can find and listen to later. Official site: https://callvault.aoneahsan.com
-- [PregnancyPal](https://lifewell-docs.aoneahsan.com/ecosystem/pregnancypal): Keep the changing weeks of pregnancy together. Official site: https://pregnancypal.aoneahsan.com
-- [Tilawah](https://lifewell-docs.aoneahsan.com/ecosystem/tilawah): Return to a Tajweed or Tafseer lesson at your pace. Official site: https://tilawah.aoneahsan.com
-- [macleanup](https://lifewell-docs.aoneahsan.com/ecosystem/macleanup): Preview macOS cleanup before choosing it. Official site: https://github.com/aoneahsan/macleanup
-- [linux-cleanup](https://lifewell-docs.aoneahsan.com/ecosystem/linux-cleanup): See each path before Linux cleanup touches it. Official site: https://linux-cleanup.aoneahsan.com/
-- [Waylock](https://lifewell-docs.aoneahsan.com/ecosystem/waylock): Keep chosen stops in place on a driver route. Official site: https://waylock.aoneahsan.com
-- [Capacitor Auth Manager](https://lifewell-docs.aoneahsan.com/ecosystem/capacitor-auth-manager): One Google sign-in call across web and native apps. Official site: https://www.npmjs.com/package/capacitor-auth-manager
-- [Eat This](https://lifewell-docs.aoneahsan.com/ecosystem/eatthis): Look for food by nutrient, feeling or time of day. Official site: https://eatthis.aoneahsan.com/
-- [SlackVault](https://lifewell-docs.aoneahsan.com/ecosystem/slackvault): Save a Slack channel as a file. Official site: https://slackvault.aoneahsan.com
-- [SMS App](https://lifewell-docs.aoneahsan.com/ecosystem/smsapp): Send a batch of messages from your Android device. Official site: https://smsapp.aoneahsan.com
-- [Strata Storage](https://lifewell-docs.aoneahsan.com/ecosystem/strata-storage): One interface for several places an app keeps data. Official site: https://www.npmjs.com/package/strata-storage
+- [Rent Party](https://docs.lifewellapp.com/ecosystem/rentparty): Pause a property game and keep the deeds in place. Official site: https://rentparty.aoneahsan.com
+- [Native Update](https://docs.lifewellapp.com/ecosystem/native-update): Deliver a Capacitor bundle without waiting for a store release. Official site: https://nativeupdate.aoneahsan.com
+- [Ahsan Mahmood](https://docs.lifewellapp.com/ecosystem/aoneahsan-portfolio): Look through his products, then ask him about a job of your own. Official site: https://aoneahsan.com
+- [LabFlow](https://docs.lifewellapp.com/ecosystem/labflow): Keep a lab order with its sample and result. Official site: https://labflow.aoneahsan.com
+- [Video Controls Plus](https://docs.lifewellapp.com/ecosystem/video-controls-plus): Change the pace of an HTML5 video. Official site: https://vcpeai.aoneahsan.com
+- [ZTools](https://docs.lifewellapp.com/ecosystem/ztools): Find a utility and run it in your browser. Official site: https://ztools.zaions.com
+- [windowsweep](https://docs.lifewellapp.com/ecosystem/windowsweep): Read the Windows cleanup list before removing anything. Official site: https://windowsweep.aoneahsan.com
+- [AchatAI](https://docs.lifewellapp.com/ecosystem/achat): Find someone without asking for their number. Official site: https://achat.aoneahsan.com
+- [ClearHire](https://docs.lifewellapp.com/ecosystem/clearhire): Put your work history into a structured resume. Official site: https://clearhire.aoneahsan.com
+- [NetCage](https://docs.lifewellapp.com/ecosystem/netcage): Choose which Android apps can use the network. Official site: https://netcage.aoneahsan.com
+- [HabitForge](https://docs.lifewellapp.com/ecosystem/habitforge): A check-in becomes a rope you can see. Official site: https://habitforge.aoneahsan.com
+- [Empora](https://docs.lifewellapp.com/ecosystem/empora): Choose the WooCommerce modules your store needs. Official site: https://empora.aoneahsan.com
+- [Trizlink](https://docs.lifewellapp.com/ecosystem/trizlink): Keep short links and a bio page together. Official site: https://trizlink.com
+- [CallVault](https://docs.lifewellapp.com/ecosystem/callvault): A call you can find and listen to later. Official site: https://callvault.aoneahsan.com
+- [PregnancyPal](https://docs.lifewellapp.com/ecosystem/pregnancypal): Keep the changing weeks of pregnancy together. Official site: https://pregnancypal.aoneahsan.com
+- [Tilawah](https://docs.lifewellapp.com/ecosystem/tilawah): Return to a Tajweed or Tafseer lesson at your pace. Official site: https://tilawah.aoneahsan.com
+- [macleanup](https://docs.lifewellapp.com/ecosystem/macleanup): Preview macOS cleanup before choosing it. Official site: https://github.com/aoneahsan/macleanup
+- [linux-cleanup](https://docs.lifewellapp.com/ecosystem/linux-cleanup): See each path before Linux cleanup touches it. Official site: https://linux-cleanup.aoneahsan.com/
+- [Waylock](https://docs.lifewellapp.com/ecosystem/waylock): Keep chosen stops in place on a driver route. Official site: https://waylock.aoneahsan.com
+- [Capacitor Auth Manager](https://docs.lifewellapp.com/ecosystem/capacitor-auth-manager): One Google sign-in call across web and native apps. Official site: https://www.npmjs.com/package/capacitor-auth-manager
+- [Eat This](https://docs.lifewellapp.com/ecosystem/eatthis): Look for food by nutrient, feeling or time of day. Official site: https://eatthis.aoneahsan.com/
+- [SlackVault](https://docs.lifewellapp.com/ecosystem/slackvault): Save a Slack channel as a file. Official site: https://slackvault.aoneahsan.com
+- [SMS App](https://docs.lifewellapp.com/ecosystem/smsapp): Send a batch of messages from your Android device. Official site: https://smsapp.aoneahsan.com
+- [Strata Storage](https://docs.lifewellapp.com/ecosystem/strata-storage): One interface for several places an app keeps data. Official site: https://www.npmjs.com/package/strata-storage
 
 ---
 
 # LifeWell Documentation
 
-Source: https://lifewell-docs.aoneahsan.com/
+Source: https://docs.lifewellapp.com/
 
 ## What these guides are for
 
@@ -207,7 +207,7 @@ Last updated 22 December 2026 .
 
 # Built by Ahsan Mahmood
 
-Source: https://lifewell-docs.aoneahsan.com/about-developer/
+Source: https://docs.lifewellapp.com/about-developer/
 
 About the developer Ahsan built LifeWell after listening to his parents tell the stories of their lives. He wanted those moments kept in a place a family could return to. Visit Ahsan's portfolio Visit Zaions
 
@@ -243,7 +243,7 @@ About LifeWell
 
 # Changelog
 
-Source: https://lifewell-docs.aoneahsan.com/about/changelog/
+Source: https://docs.lifewellapp.com/about/changelog/
 
 A full rebuild of the 2.x app. Same product, rewritten, on a different backend.
 
@@ -449,7 +449,7 @@ Last updated on Dec 24, 2026
 
 # Contributing to these docs
 
-Source: https://lifewell-docs.aoneahsan.com/about/contributing/
+Source: https://docs.lifewellapp.com/about/contributing/
 
 This documentation is a public repository . The application is
 not.
@@ -521,7 +521,7 @@ Last updated on Nov 27, 2026
 
 # Who builds LifeWell
 
-Source: https://lifewell-docs.aoneahsan.com/about/the-developer/
+Source: https://docs.lifewellapp.com/about/the-developer/
 
 The LifeWell team builds and maintains LifeWell and this documentation.
 
@@ -552,13 +552,13 @@ see Contributing .
 
 The app itself is closed source.
 Edit this page
-Last updated on Dec 22, 2026
+Last updated on Dec 24, 2026
 
 ---
 
 # The admin panel
 
-Source: https://lifewell-docs.aoneahsan.com/admin/
+Source: https://docs.lifewellapp.com/admin/
 
 /admin . Not part of the product a member uses, and documented here because it decides things members feel —
 plan limits, moderation outcomes, and what an administrator can and cannot see about an account.
@@ -642,7 +642,7 @@ Last updated on Dec 22, 2026
 
 # Get LifeWell
 
-Source: https://lifewell-docs.aoneahsan.com/apps/
+Source: https://docs.lifewellapp.com/apps/
 
 One account, wherever you are. Start on the web, carry it on your phone, and keep these guides a tab away. LifeWell web app
 
@@ -665,7 +665,7 @@ You are reading it
 
 # The LifeWell documentation blog
 
-Source: https://lifewell-docs.aoneahsan.com/blog/
+Source: https://docs.lifewellapp.com/blog/
 
 ## Calendar feeds, the API, MCP and webhooks
 
@@ -706,7 +706,7 @@ Read more
 
 # Every LifeWell documentation post
 
-Source: https://lifewell-docs.aoneahsan.com/blog/archive/
+Source: https://docs.lifewellapp.com/blog/archive/
 
 ## 2026
 
@@ -718,7 +718,7 @@ Source: https://lifewell-docs.aoneahsan.com/blog/archive/
 
 # Calendar feeds, the API, MCP and webhooks
 
-Source: https://lifewell-docs.aoneahsan.com/blog/connect-lifewell-to-other-apps/
+Source: https://docs.lifewellapp.com/blog/connect-lifewell-to-other-apps/
 
 December 22, 2026 · 2 min read
 The LifeWell team
@@ -755,13 +755,13 @@ walks through it.
 
 Every change to these four is listed, newest first, in the developer changelog .
 Edit this page
-Last updated on Dec 22, 2026
+Last updated on Dec 24, 2026
 
 ---
 
 # The documentation was wrong, so it was rewritten
 
-Source: https://lifewell-docs.aoneahsan.com/blog/documentation-rewritten-for-3-0-0/
+Source: https://docs.lifewellapp.com/blog/documentation-rewritten-for-3-0-0/
 
 September 8, 2026 · 4 min read
 The LifeWell team
@@ -830,13 +830,13 @@ Firefox companion and its publication status.
 The iOS pages land on iOS , which gives the date it was removed and the condition for it
 coming back.
 Edit this page
-Last updated on Dec 22, 2026
+Last updated on Dec 24, 2026
 
 ---
 
 # LifeWell 3.25: people first, tours and jobs
 
-Source: https://lifewell-docs.aoneahsan.com/blog/lifewell-3-25-people-first/
+Source: https://docs.lifewellapp.com/blog/lifewell-3-25-people-first/
 
 December 22, 2026 · 2 min read
 The LifeWell team
@@ -880,13 +880,13 @@ extra is granted or charged.
 
 The full list, with the fixes from 27 to 29 October, is in the changelog .
 Edit this page
-Last updated on Dec 22, 2026
+Last updated on Dec 24, 2026
 
 ---
 
 # Features that cross every area
 
-Source: https://lifewell-docs.aoneahsan.com/category/features/
+Source: https://docs.lifewellapp.com/category/features/
 
 The LifeWell features that cut across more than one area: calendar, reminders, search, chats, the directories, referrals, the shopping list, maps and tools.
 
@@ -934,7 +934,7 @@ LifeWell keeps your health and family records and links one-off calculators on Z
 
 # Get started with LifeWell
 
-Source: https://lifewell-docs.aoneahsan.com/category/get-started/
+Source: https://docs.lifewellapp.com/category/get-started/
 
 Open LifeWell, sign in with Google, and know what the first five screens are asking, on the web or Android, plus a short tour and the page walkthrough.
 
@@ -962,7 +962,7 @@ Two ways to learn LifeWell: a short page tour from the signpost button in the to
 
 # How LifeWell works underneath
 
-Source: https://lifewell-docs.aoneahsan.com/category/how-it-works/
+Source: https://docs.lifewellapp.com/category/how-it-works/
 
 How LifeWell works underneath: the architecture, the data model, privacy and security, offline behaviour, the appearance panel, and language and units.
 
@@ -994,7 +994,7 @@ LifeWell offers ten languages across its app, docs and browser extension, with r
 
 # Platforms: web, Android and more
 
-Source: https://lifewell-docs.aoneahsan.com/category/platforms/
+Source: https://docs.lifewellapp.com/category/platforms/
 
 Where LifeWell runs: the web app in current browsers, Android from Google Play, the built but unpublished browser extension, and why the iOS app was removed.
 
@@ -1018,7 +1018,7 @@ The LifeWell companion for Chrome and Firefox is built but not yet in either sto
 
 # Reference: exports, addresses, services
 
-Source: https://lifewell-docs.aoneahsan.com/category/reference/
+Source: https://docs.lifewellapp.com/category/reference/
 
 Reference for LifeWell: the export file format, the ninety-nine frozen public addresses and their redirects, and every outside service the app talks to.
 
@@ -1038,7 +1038,7 @@ Every outside service LifeWell talks to, from Supabase to Google sign-in: what e
 
 # Your data: export, delete and locate
 
-Source: https://lifewell-docs.aoneahsan.com/category/your-data/
+Source: https://docs.lifewellapp.com/category/your-data/
 
 Your LifeWell data: how to export a copy as JSON, CSV or PDF, how to delete your account or one area, and where each part of your record is kept.
 
@@ -1058,7 +1058,7 @@ Your record lives in a Postgres database, photos in your Google Drive, and limit
 
 # Moving to LifeWell from another app
 
-Source: https://lifewell-docs.aoneahsan.com/compare/
+Source: https://docs.lifewellapp.com/compare/
 
 Pick what you use now and follow its steps. Facts on each guide come from that product's own pages and carry the date we checked them. The side-by-side version is on the comparison hub .
 
@@ -1139,7 +1139,7 @@ Last updated on Nov 26, 2026
 
 # Moving from Ancestry to LifeWell
 
-Source: https://lifewell-docs.aoneahsan.com/compare/ancestry/
+Source: https://docs.lifewellapp.com/compare/ancestry/
 
 Ancestry is a paid research service. Its strength is the archive — record hints, DNA matches, and records from over 80 countries — on a monthly subscription. If you are tracing who your family were, it is the tool for that.
 
@@ -1181,7 +1181,7 @@ Last updated on Dec 20, 2026
 
 # Moving from Any.do to LifeWell
 
-Source: https://lifewell-docs.aoneahsan.com/compare/any-do/
+Source: https://docs.lifewellapp.com/compare/any-do/
 
 Any.do gives a household one shared space for chores, groceries and reminders, free, with a Family plan for four. LifeWell has no task list.
 
@@ -1219,7 +1219,7 @@ Last updated on Dec 20, 2026
 
 # Moving from Apple Health to LifeWell
 
-Source: https://lifewell-docs.aoneahsan.com/compare/apple-health/
+Source: https://docs.lifewellapp.com/compare/apple-health/
 
 Apple Health lives on iPhone and iPad. With an Apple Watch it gathers heart, sleep, cycle and hearing readings by itself.
 
@@ -1229,7 +1229,7 @@ Last checked 2026-12-20. The comparison with sources: LifeWell and Apple Health 
 
 ## From an iPhone record to LifeWell
 
-- Install the Android app , or on an iPhone open lifewell.aoneahsan.com in Safari. There is no iPhone app.
+- Install the Android app , or on an iPhone open lifewellapp.com in Safari. There is no iPhone app.
 
 - Sign in .
 
@@ -1257,7 +1257,7 @@ Last updated on Dec 20, 2026
 
 # Moving from Bearable to LifeWell
 
-Source: https://lifewell-docs.aoneahsan.com/compare/bearable/
+Source: https://docs.lifewellapp.com/compare/bearable/
 
 Bearable shows how symptoms, mood, sleep and medication move together over months, for people with long-term conditions. Most of it is free, and you can export and delete everything from inside the app.
 
@@ -1299,7 +1299,7 @@ Last updated on Dec 20, 2026
 
 # Moving from CareClinic to LifeWell
 
-Source: https://lifewell-docs.aoneahsan.com/compare/careclinic/
+Source: https://docs.lifewellapp.com/compare/careclinic/
 
 CareClinic is for managing a chronic condition: symptoms, medications, labs, vaccines and imaging in one searchable place, with validated assessments, care plans and a 30-day report for your provider.
 
@@ -1339,7 +1339,7 @@ Last updated on Dec 20, 2026
 
 # Moving from Cloze to LifeWell
 
-Source: https://lifewell-docs.aoneahsan.com/compare/cloze/
+Source: https://docs.lifewellapp.com/compare/cloze/
 
 Cloze reads your email and calendar and fills in the contact history for you, with reply reminders and mail merge. For a busy inbox, that is the job.
 
@@ -1379,7 +1379,7 @@ Last updated on Dec 20, 2026
 
 # Moving from Covve to LifeWell
 
-Source: https://lifewell-docs.aoneahsan.com/compare/covve/
+Source: https://docs.lifewellapp.com/compare/covve/
 
 Covve is for people who come home from events with a stack of business cards. It scans them, tags them and exports them, with monthly and annual per-seat prices.
 
@@ -1421,7 +1421,7 @@ Last updated on Dec 20, 2026
 
 # Moving from Day One to LifeWell
 
-Source: https://lifewell-docs.aoneahsan.com/compare/day-one/
+Source: https://docs.lifewellapp.com/compare/day-one/
 
 Day One is a daily journal — encrypted end to end, with prompts, audio, location and printed books of your entries. If you write every day, it is built for you.
 
@@ -1465,7 +1465,7 @@ Last updated on Dec 20, 2026
 
 # Moving from Dex to LifeWell
 
-Source: https://lifewell-docs.aoneahsan.com/compare/dex/
+Source: https://docs.lifewellapp.com/compare/dex/
 
 Dex is a digital rolodex. It syncs LinkedIn, email and calendar into one contacts list, writes briefings, and reminds you to keep in touch.
 
@@ -1509,7 +1509,7 @@ Last updated on Dec 20, 2026
 
 # Moving from Elfie to LifeWell
 
-Source: https://lifewell-docs.aoneahsan.com/compare/elfie/
+Source: https://docs.lifewellapp.com/compare/elfie/
 
 Elfie is a free app for vitals and medication that pays coins for each healthy action. If rewards keep you taking readings, that is a fair reason to use it.
 
@@ -1549,7 +1549,7 @@ Last updated on Dec 20, 2026
 
 # Moving from Evergreen Life to LifeWell
 
-Source: https://lifewell-docs.aoneahsan.com/compare/evergreen-life/
+Source: https://docs.lifewellapp.com/compare/evergreen-life/
 
 Evergreen Life is a free UK app for people registered with a GP in England. It pulls in your GP record, books GP appointments and orders NHS repeat prescriptions.
 
@@ -1589,7 +1589,7 @@ Last updated on Dec 20, 2026
 
 # Moving from Evernote to LifeWell
 
-Source: https://lifewell-docs.aoneahsan.com/compare/evernote/
+Source: https://docs.lifewellapp.com/compare/evernote/
 
 Evernote is for when notes are the whole job: notebooks, clipping, scanning and searching documents, on every device you own.
 
@@ -1631,7 +1631,7 @@ Last updated on Dec 20, 2026
 
 # Moving from FamilyAlbum to LifeWell
 
-Source: https://lifewell-docs.aoneahsan.com/compare/familyalbum/
+Source: https://docs.lifewellapp.com/compare/familyalbum/
 
 FamilyAlbum is a free, unlimited photo and video album for a child, sorted by month and shared with relatives, with prints and photobooks to buy.
 
@@ -1671,7 +1671,7 @@ Last updated on Dec 20, 2026
 
 # Moving from FamilySearch to LifeWell
 
-Source: https://lifewell-docs.aoneahsan.com/compare/familysearch/
+Source: https://docs.lifewellapp.com/compare/familysearch/
 
 FamilySearch is a free family history site, run as a nonprofit, with one shared tree of the world and billions of historical records. It is where you look for a great-grandmother in a parish register, and there is help in person at local centres.
 
@@ -1713,7 +1713,7 @@ Last updated on Dec 20, 2026
 
 # Moving from Findmypast to LifeWell
 
-Source: https://lifewell-docs.aoneahsan.com/compare/findmypast/
+Source: https://docs.lifewellapp.com/compare/findmypast/
 
 Findmypast is a genealogy subscription centred on Britain and Ireland: censuses, parish registers and newspapers. If your family history runs through those records, that is where to search them.
 
@@ -1755,7 +1755,7 @@ Last updated on Dec 22, 2026
 
 # Moving from Gramps Web to LifeWell
 
-Source: https://lifewell-docs.aoneahsan.com/compare/gramps-web/
+Source: https://docs.lifewellapp.com/compare/gramps-web/
 
 Gramps Web is free, open-source genealogy that you run on your own server. It reads and writes GEDCOM, draws interactive charts, and makes PDF book reports of the tree.
 
@@ -1799,7 +1799,7 @@ Last updated on Dec 20, 2026
 
 # Moving from Journey to LifeWell
 
-Source: https://lifewell-docs.aoneahsan.com/compare/journey/
+Source: https://docs.lifewellapp.com/compare/journey/
 
 Journey is a diary: a free version you can use indefinitely, and a membership that adds end-to-end encryption, shared journals and export to ePub and DOCX.
 
@@ -1841,7 +1841,7 @@ Last updated on Dec 20, 2026
 
 # Moving from Medisafe to LifeWell
 
-Source: https://lifewell-docs.aoneahsan.com/compare/medisafe/
+Source: https://docs.lifewellapp.com/compare/medisafe/
 
 Medisafe was built around taking medication on time, with notifications for a caregiver. Its app download page describes a free app; it does not state a paid consumer plan price.
 
@@ -1881,7 +1881,7 @@ Last updated on Dec 20, 2026
 
 # Moving from Mesh to LifeWell
 
-Source: https://lifewell-docs.aoneahsan.com/compare/mesh/
+Source: https://docs.lifewellapp.com/compare/mesh/
 
 Mesh keeps a large professional network warm. It imports contacts from email, LinkedIn and calendar, watches for life updates and tells you when to reconnect, with apps for macOS, Windows and iOS.
 
@@ -1921,7 +1921,7 @@ Last updated on Dec 20, 2026
 
 # Moving from Monica to LifeWell
 
-Source: https://lifewell-docs.aoneahsan.com/compare/monica/
+Source: https://docs.lifewellapp.com/compare/monica/
 
 Monica is an open-source personal CRM, free to run on your own server, with a hosted version as well. It is a plain record of people, relationships, conversations and reminders like "call your mother".
 
@@ -1965,7 +1965,7 @@ Last updated on Dec 20, 2026
 
 # Moving from MyChart to LifeWell
 
-Source: https://lifewell-docs.aoneahsan.com/compare/mychart/
+Source: https://docs.lifewellapp.com/compare/mychart/
 
 MyChart is the patient portal your hospital or clinic offers if it runs Epic. Results, medications, bills and messages from that clinic arrive there.
 
@@ -1999,7 +1999,7 @@ Last updated on Dec 22, 2026
 
 # Moving from MyHeritage to LifeWell
 
-Source: https://lifewell-docs.aoneahsan.com/compare/myheritage/
+Source: https://docs.lifewellapp.com/compare/myheritage/
 
 MyHeritage builds a large ancestral tree — free up to 250 people — and sells record matches, photo repair and colourising, and DNA matching on yearly plans. It is made for going back generations.
 
@@ -2041,7 +2041,7 @@ Last updated on Dec 20, 2026
 
 # Moving from MyTherapy to LifeWell
 
-Source: https://lifewell-docs.aoneahsan.com/compare/mytherapy/
+Source: https://docs.lifewellapp.com/compare/mytherapy/
 
 MyTherapy is free medication reminders and an intake diary, paid for through partners such as pharmaceutical companies, with a health report and medication plan for your doctor.
 
@@ -2081,7 +2081,7 @@ Last updated on Dec 20, 2026
 
 # Moving from Notion to LifeWell
 
-Source: https://lifewell-docs.aoneahsan.com/compare/notion/
+Source: https://docs.lifewellapp.com/compare/notion/
 
 Notion is a workspace you build yourself — pages, databases, a calendar — and the same tool you use for work. Some people enjoy building a life organiser in it.
 
@@ -2121,7 +2121,7 @@ Last updated on Dec 20, 2026
 
 # Moving from Obsidian to LifeWell
 
-Source: https://lifewell-docs.aoneahsan.com/compare/obsidian/
+Source: https://docs.lifewellapp.com/compare/obsidian/
 
 Obsidian keeps notes as plain files on your own device, free without limits, with paid sync and publishing.
 
@@ -2163,7 +2163,7 @@ Last updated on Dec 20, 2026
 
 # Moving from One Medical to LifeWell
 
-Source: https://lifewell-docs.aoneahsan.com/compare/one-medical/
+Source: https://docs.lifewellapp.com/compare/one-medical/
 
 One Medical is the doctor's office itself: a US primary-care membership with in-office and video appointments, and your clinic record in its app.
 
@@ -2203,7 +2203,7 @@ Last updated on Dec 20, 2026
 
 # Moving from Remento to LifeWell
 
-Source: https://lifewell-docs.aoneahsan.com/compare/remento/
+Source: https://docs.lifewellapp.com/compare/remento/
 
 Remento is about a parent's voice. It sends spoken prompts with no app and no login, turns each recording into a written chapter, and prints a hardcover with a QR code that plays the voice back.
 
@@ -2245,7 +2245,7 @@ Last updated on Dec 20, 2026
 
 # Moving from Storyworth to LifeWell
 
-Source: https://lifewell-docs.aoneahsan.com/compare/storyworth/
+Source: https://docs.lifewellapp.com/compare/storyworth/
 
 Storyworth sends a parent or grandparent one question a week, by email or phone, and binds the year's answers into a hardcover. It is a gift with an end date and a book at the end.
 
@@ -2287,7 +2287,7 @@ Last updated on Dec 20, 2026
 
 # Moving from TickTick to LifeWell
 
-Source: https://lifewell-docs.aoneahsan.com/compare/ticktick/
+Source: https://docs.lifewellapp.com/compare/ticktick/
 
 TickTick puts tasks, habits and a calendar in one app on every platform, free, with a yearly Premium. LifeWell has no task list.
 
@@ -2329,7 +2329,7 @@ Last updated on Dec 20, 2026
 
 # Moving from Tinybeans to LifeWell
 
-Source: https://lifewell-docs.aoneahsan.com/compare/tinybeans/
+Source: https://docs.lifewellapp.com/compare/tinybeans/
 
 Tinybeans is a private photo journal of a child's days. Grandparents follow along by email, and that simple feed is the whole idea.
 
@@ -2363,7 +2363,7 @@ Last updated on Dec 20, 2026
 
 # Moving from Todoist to LifeWell
 
-Source: https://lifewell-docs.aoneahsan.com/compare/todoist/
+Source: https://docs.lifewellapp.com/compare/todoist/
 
 Todoist is a to-do list: today's tasks, projects and reminders, with a free plan. LifeWell has no task list, so if a list for today is what you need, stay with Todoist.
 
@@ -2401,7 +2401,7 @@ Last updated on Dec 20, 2026
 
 # Moving from Withings+ to LifeWell
 
-Source: https://lifewell-docs.aoneahsan.com/compare/withings-plus/
+Source: https://docs.lifewellapp.com/compare/withings-plus/
 
 Withings+ sits on top of Withings scales and watches. It turns their readings into daily scores, adds a health assistant, and makes a PDF for a televisit.
 
@@ -2441,7 +2441,7 @@ Last updated on Dec 20, 2026
 
 # Appearance
 
-Source: https://lifewell-docs.aoneahsan.com/concepts/appearance/
+Source: https://docs.lifewellapp.com/concepts/appearance/
 
 One icon in the top bar. One panel. Every appearance setting in it, on every screen, signed in or not.
 
@@ -2483,7 +2483,7 @@ Last updated on Dec 22, 2026
 
 # Architecture
 
-Source: https://lifewell-docs.aoneahsan.com/concepts/architecture/
+Source: https://docs.lifewellapp.com/concepts/architecture/
 
 A static single-page application . The build emits a folder of files, and that folder is the whole deploy.
 There is no Node server anywhere in the picture.
@@ -2566,7 +2566,7 @@ Last updated on Dec 22, 2026
 
 # The data model
 
-Source: https://lifewell-docs.aoneahsan.com/concepts/data-model/
+Source: https://docs.lifewellapp.com/concepts/data-model/
 
 Postgres. One table per idea, not one per screen.
 
@@ -2645,7 +2645,7 @@ Last updated on Dec 22, 2026
 
 # Language and units
 
-Source: https://lifewell-docs.aoneahsan.com/concepts/language-and-units/
+Source: https://docs.lifewellapp.com/concepts/language-and-units/
 
 ## Choose a language
 
@@ -2703,7 +2703,7 @@ Last updated on Dec 22, 2026
 
 # Offline and sync
 
-Source: https://lifewell-docs.aoneahsan.com/concepts/offline-and-sync/
+Source: https://docs.lifewellapp.com/concepts/offline-and-sync/
 
 LifeWell checks whether a real request can reach the app. When the connection drops, a full-screen message
 holds the current page in place. It lifts after the connection returns and a fresh request succeeds; the page
@@ -2758,7 +2758,7 @@ Last updated on Dec 22, 2026
 
 # Privacy and security
 
-Source: https://lifewell-docs.aoneahsan.com/concepts/privacy-and-security/
+Source: https://docs.lifewellapp.com/concepts/privacy-and-security/
 
 The honest version, including the parts that are less flattering than a marketing page would carry.
 
@@ -2868,7 +2868,7 @@ Last updated on Dec 25, 2026
 
 # Connect LifeWell to other apps
 
-Source: https://lifewell-docs.aoneahsan.com/developers/
+Source: https://docs.lifewellapp.com/developers/
 
 Four things outside LifeWell can reach your record, and each one goes in through its own door: a calendar
 app through a feed, a script through an access token, an AI assistant through MCP, and another
@@ -2911,7 +2911,7 @@ Last updated on Nov 19, 2026
 
 # The LifeWell API
 
-Source: https://lifewell-docs.aoneahsan.com/developers/api/
+Source: https://docs.lifewellapp.com/developers/api/
 
 The LifeWell API is a REST API at one base address. Every route, field and error it has is described in a
 machine-readable OpenAPI file, and that file — not this page — is the reference. This page tells you where
@@ -2981,7 +2981,7 @@ Last updated on Nov 19, 2026
 
 # Access tokens and authentication
 
-Source: https://lifewell-docs.aoneahsan.com/developers/authentication/
+Source: https://docs.lifewellapp.com/developers/authentication/
 
 A LifeWell access token is a long secret you create in Settings → Other apps and send with every API
 request as Authorization: Bearer <token> . It carries the scopes you chose, it expires on the date you
@@ -3048,7 +3048,7 @@ Deleting your LifeWell account revokes every token, connected app, webhook and f
 ## How does an app connect without a token?
 
 Through OAuth 2.1, the same sign-in an AI assistant uses. The app sends you to LifeWell's consent page at
-https://lifewell.aoneahsan.com/oauth/consent , which shows:
+https://lifewellapp.com/oauth/consent , which shows:
 
 - the app's name and the address it will send you back to;
 
@@ -3112,7 +3112,7 @@ Last updated on Nov 19, 2026
 
 # Calendar feeds
 
-Source: https://lifewell-docs.aoneahsan.com/developers/calendar-feeds/
+Source: https://docs.lifewellapp.com/developers/calendar-feeds/
 
 A calendar feed puts your LifeWell calendar inside the calendar app you already use. You make a feed in
 Settings → Other apps → Calendar feeds , copy its address, and subscribe to it from Google Calendar, Apple
@@ -3168,7 +3168,7 @@ Last updated on Nov 27, 2026
 
 # Developer changelog
 
-Source: https://lifewell-docs.aoneahsan.com/developers/changelog/
+Source: https://docs.lifewellapp.com/developers/changelog/
 
 Every change to the LifeWell API, the MCP server, webhooks and calendar feeds is listed here, newest first.
 The API's version is part of its address — /v1 — and the OpenAPI file
@@ -3188,7 +3188,7 @@ Last updated on Nov 19, 2026
 
 # Connect an AI assistant (MCP)
 
-Source: https://lifewell-docs.aoneahsan.com/developers/mcp/
+Source: https://docs.lifewellapp.com/developers/mcp/
 
 The LifeWell MCP server lets an AI assistant read and change your record when you ask it to — "who in my
 family has a birthday this month?" , "add the dentist on Thursday at half nine" . You give the assistant one
@@ -3257,7 +3257,7 @@ Cursor asks you to sign in the first time it uses it.
 
 ## What does the consent page ask?
 
-Before any assistant reaches your record, LifeWell shows you, at https://lifewell.aoneahsan.com/oauth/consent :
+Before any assistant reaches your record, LifeWell shows you, at https://lifewellapp.com/oauth/consent :
 
 - which app is asking , and the address it will return you to;
 
@@ -3300,7 +3300,7 @@ Last updated on Nov 19, 2026
 
 # Two-step sign-in
 
-Source: https://lifewell-docs.aoneahsan.com/developers/two-step-sign-in/
+Source: https://docs.lifewellapp.com/developers/two-step-sign-in/
 
 Two-step sign-in asks for a six-digit code from an authenticator app each time you sign in to LifeWell, after
 you have signed in with Google. Someone who gets into your Google account still cannot get into your
@@ -3363,7 +3363,7 @@ Last updated on Dec 24, 2026
 
 # Webhooks
 
-Source: https://lifewell-docs.aoneahsan.com/developers/webhooks/
+Source: https://docs.lifewellapp.com/developers/webhooks/
 
 A LifeWell webhook is a signed POST to an address you own, sent when something in your record changes.
 You add the address in Settings → Other apps → Webhooks , choose which events it receives, and check the
@@ -3502,7 +3502,7 @@ Last updated on Nov 19, 2026
 
 # Everyday
 
-Source: https://lifewell-docs.aoneahsan.com/domains/everyday/
+Source: https://docs.lifewellapp.com/domains/everyday/
 
 The ordinary week. Not the interesting area, and the one most people open most often.
 
@@ -3558,7 +3558,7 @@ Last updated on Dec 22, 2026
 
 # Health
 
-Source: https://lifewell-docs.aoneahsan.com/domains/health/
+Source: https://docs.lifewellapp.com/domains/health/
 
 One area around the people in your life, and there if you want it. LifeWell keeps the people and moments of
 your life in one place; health is one of the things around them that help your life go well, not the point of
@@ -3639,7 +3639,7 @@ Last updated on Dec 22, 2026
 
 # Memories
 
-Source: https://lifewell-docs.aoneahsan.com/domains/memories/
+Source: https://docs.lifewellapp.com/domains/memories/
 
 A photo with no caption and no date is a file. This area is about the part that makes it readable later.
 
@@ -3696,7 +3696,7 @@ Last updated on Dec 22, 2026
 
 # Mind
 
-Source: https://lifewell-docs.aoneahsan.com/domains/mind/
+Source: https://docs.lifewellapp.com/domains/mind/
 
 The smallest area by screen count and the one with the strictest rules about what leaves it.
 
@@ -3744,7 +3744,7 @@ Last updated on Dec 22, 2026
 
 # The seven areas
 
-Source: https://lifewell-docs.aoneahsan.com/domains/overview/
+Source: https://docs.lifewellapp.com/domains/overview/
 
 Six apps each knew a piece of you. None of them knew you.
 
@@ -3813,7 +3813,7 @@ Last updated on Dec 22, 2026
 
 # People
 
-Source: https://lifewell-docs.aoneahsan.com/domains/people/
+Source: https://docs.lifewellapp.com/domains/people/
 
 Where LifeWell starts. You begin with yourself, add the people who matter — family on one side, work on the
 other — and keep what you know about them and the moments you share. It is also the largest single folder of
@@ -3939,7 +3939,7 @@ Last updated on Dec 22, 2026
 
 # Sharing
 
-Source: https://lifewell-docs.aoneahsan.com/domains/sharing/
+Source: https://docs.lifewellapp.com/domains/sharing/
 
 Nothing is shared by default.
 
@@ -4101,7 +4101,7 @@ Last updated on Dec 22, 2026
 
 # Life stages
 
-Source: https://lifewell-docs.aoneahsan.com/domains/stages/
+Source: https://docs.lifewellapp.com/domains/stages/
 
 The area that covers the parts of a life that are not the same every year.
 
@@ -4149,13 +4149,13 @@ nothing about you.
 A partner or a family member can be given read access to part of this area rather than all of it. That is a
 sharing decision rather than a life-stage one — see Sharing .
 Edit this page
-Last updated on Dec 22, 2026
+Last updated on Dec 24, 2026
 
 ---
 
 # Products from Zaions
 
-Source: https://lifewell-docs.aoneahsan.com/ecosystem/
+Source: https://docs.lifewellapp.com/ecosystem/
 
 The other places Ahsan Mahmood builds more than LifeWell. Each of these Zaions products has its own job. Find the one you came for, or look around.
 Web app
@@ -4285,7 +4285,7 @@ Who built LifeWell
 
 # AchatAI for chosen people
 
-Source: https://lifewell-docs.aoneahsan.com/ecosystem/achat/
+Source: https://docs.lifewellapp.com/ecosystem/achat/
 
 More from Zaions AChat keeps a conversation close to the people you choose. A username, invite link or QR code can be enough to find them, with no phone number needed.
 
@@ -4315,7 +4315,7 @@ Read AchatAI docs
 
 # Ahsan Mahmood, for work you want built
 
-Source: https://lifewell-docs.aoneahsan.com/ecosystem/aoneahsan-portfolio/
+Source: https://docs.lifewellapp.com/ecosystem/aoneahsan-portfolio/
 
 More from Zaions Ahsan Mahmood is a full-stack developer in Lahore, Pakistan, and LifeWell is one of his products. His site, aoneahsan.com, shows the others and his services.
 
@@ -4345,7 +4345,7 @@ Read aoneahsan.com docs
 
 # CallVault for the calls worth finding
 
-Source: https://lifewell-docs.aoneahsan.com/ecosystem/callvault/
+Source: https://docs.lifewellapp.com/ecosystem/callvault/
 
 More from Zaions CallVault gives an Android call a place in your phone library, where you can play it back, add a note and find it again. Recordings stay on your phone.
 
@@ -4375,7 +4375,7 @@ Read CallVault docs
 
 # Capacitor Auth Manager for sign-in
 
-Source: https://lifewell-docs.aoneahsan.com/ecosystem/capacitor-auth-manager/
+Source: https://docs.lifewellapp.com/ecosystem/capacitor-auth-manager/
 
 More from Zaions Capacitor Auth Manager gives app makers one Google sign-in call across web, Android and iOS. The current provider scope is narrow and stated plainly.
 
@@ -4405,7 +4405,7 @@ Read Capacitor Auth Manager docs
 
 # ClearHire for your next resume
 
-Source: https://lifewell-docs.aoneahsan.com/ecosystem/clearhire/
+Source: https://docs.lifewellapp.com/ecosystem/clearhire/
 
 More from Zaions ClearHire turns your work history into a structured profile and an ATS-friendly resume, with tools for the job-search steps that take more than one draft.
 
@@ -4435,7 +4435,7 @@ Read ClearHire docs
 
 # Eat This when food is the question
 
-Source: https://lifewell-docs.aoneahsan.com/ecosystem/eatthis/
+Source: https://docs.lifewellapp.com/ecosystem/eatthis/
 
 More from Zaions Eat This starts with the question you have about food (a nutrient, a feeling or the time of day), then shows what one serving gives and a cheaper pick.
 
@@ -4465,7 +4465,7 @@ Read Eat This docs
 
 # Empora for a WooCommerce store
 
-Source: https://lifewell-docs.aoneahsan.com/ecosystem/empora/
+Source: https://docs.lifewellapp.com/ecosystem/empora/
 
 More from Zaions Empora puts store tools in one WooCommerce plugin for WordPress. A merchant chooses the modules to turn on, instead of carrying every option into the shop.
 
@@ -4495,7 +4495,7 @@ Read Empora docs
 
 # HabitForge and the visible rope
 
-Source: https://lifewell-docs.aoneahsan.com/ecosystem/habitforge/
+Source: https://docs.lifewellapp.com/ecosystem/habitforge/
 
 More from Zaions HabitForge makes consistency visible as a rope. Each check-in thickens it and a gap leaves a visible fray, with friends, challenges and a way to leave them.
 
@@ -4525,7 +4525,7 @@ Read HabitForge docs
 
 # LabFlow for the path through a lab
 
-Source: https://lifewell-docs.aoneahsan.com/ecosystem/labflow/
+Source: https://docs.lifewellapp.com/ecosystem/labflow/
 
 More from Zaions LabFlow follows diagnostic lab work from a patient and order through sample, result and release. Each hand-off has a place, and every result is validated.
 
@@ -4555,7 +4555,7 @@ Read LabFlow docs
 
 # linux-cleanup and named paths
 
-Source: https://lifewell-docs.aoneahsan.com/ecosystem/linux-cleanup/
+Source: https://docs.lifewellapp.com/ecosystem/linux-cleanup/
 
 More from Zaions linux-cleanup clears Linux disk and cache space by first naming the paths it could touch. The dry-run lets you read the list before anything is removed.
 
@@ -4585,7 +4585,7 @@ Read linux-cleanup docs
 
 # macleanup before deletion
 
-Source: https://lifewell-docs.aoneahsan.com/ecosystem/macleanup/
+Source: https://docs.lifewellapp.com/ecosystem/macleanup/
 
 More from Zaions macleanup takes a cautious approach to a Mac: inspect the proposed cleanup before choosing anything to remove. Personal folders are refused outright.
 
@@ -4615,7 +4615,7 @@ Read macleanup docs
 
 # Native Update for app releases
 
-Source: https://lifewell-docs.aoneahsan.com/ecosystem/native-update/
+Source: https://docs.lifewellapp.com/ecosystem/native-update/
 
 More from Zaions Native Update helps a Capacitor app carry a supported bundle update to the people using it. Store updates have their own path beside that flow.
 
@@ -4645,7 +4645,7 @@ Read Native Update docs
 
 # NetCage for an app that should stay offline
 
-Source: https://lifewell-docs.aoneahsan.com/ecosystem/netcage/
+Source: https://docs.lifewellapp.com/ecosystem/netcage/
 
 More from Zaions NetCage lets you refuse a selected Android app access to Wi-Fi, mobile data or both while the rest of the phone stays online, with rules for days and times.
 
@@ -4675,7 +4675,7 @@ Read NetCage docs
 
 # PregnancyPal week by week
 
-Source: https://lifewell-docs.aoneahsan.com/ecosystem/pregnancypal/
+Source: https://docs.lifewellapp.com/ecosystem/pregnancypal/
 
 More from Zaions PregnancyPal keeps week-by-week information and personal entries together during pregnancy. It gives a place for the details you want to remember.
 
@@ -4705,7 +4705,7 @@ Read PregnancyPal docs
 
 # Rent Party when the game has to pause
 
-Source: https://lifewell-docs.aoneahsan.com/ecosystem/rentparty/
+Source: https://docs.lifewellapp.com/ecosystem/rentparty/
 
 More from Zaions Rent Party keeps a property game ready to resume. One phone, CPU players or an online room are different ways into the same board, and the deeds stay put.
 
@@ -4735,7 +4735,7 @@ Read Rent Party docs
 
 # SlackVault for a team's old threads
 
-Source: https://lifewell-docs.aoneahsan.com/ecosystem/slackvault/
+Source: https://docs.lifewellapp.com/ecosystem/slackvault/
 
 More from Zaions SlackVault gives a team a read-only copy of the Slack messages it can still reach. The copy sits in a Firebase project that belongs to the team itself.
 
@@ -4765,7 +4765,7 @@ Read SlackVault docs
 
 # SMS App from your own phone
 
-Source: https://lifewell-docs.aoneahsan.com/ecosystem/smsapp/
+Source: https://docs.lifewellapp.com/ecosystem/smsapp/
 
 More from Zaions SMS App sends single, batch and scheduled messages through an Android device you register. It keeps the sending phone in the workflow, managed from one place.
 
@@ -4795,7 +4795,7 @@ Read SMS App docs
 
 # Strata Storage beneath the app
 
-Source: https://lifewell-docs.aoneahsan.com/ecosystem/strata-storage/
+Source: https://docs.lifewellapp.com/ecosystem/strata-storage/
 
 More from Zaions Strata Storage gives app makers one API over several storage layers, from localStorage and IndexedDB to native storage on iOS and Android, with no dependencies.
 
@@ -4825,7 +4825,7 @@ Read Strata Storage docs
 
 # Tilawah for Quran learning
 
-Source: https://lifewell-docs.aoneahsan.com/ecosystem/tilawah/
+Source: https://docs.lifewellapp.com/ecosystem/tilawah/
 
 More from Zaions Tilawah brings recorded Tajweed and Tafseer lessons into a self-paced course. A learner can return to where they left off and book live recitation too.
 
@@ -4854,7 +4854,7 @@ Tilawah Web app Source checked 2026-11-25
 
 # Trizlink for the links you share
 
-Source: https://lifewell-docs.aoneahsan.com/ecosystem/trizlink/
+Source: https://docs.lifewellapp.com/ecosystem/trizlink/
 
 More from Zaions Trizlink gives a shared link a shorter address and a place to see its clicks. A bio page can hold several destinations, on a custom slug or your own domain.
 
@@ -4884,7 +4884,7 @@ Read Trizlink docs
 
 # Video Controls Plus for a video on the web
 
-Source: https://lifewell-docs.aoneahsan.com/ecosystem/video-controls-plus/
+Source: https://docs.lifewellapp.com/ecosystem/video-controls-plus/
 
 More from Zaions Video Controls Plus puts playback controls beside HTML5 video across sites. Speed from 0.1× to 16×, A–B loops and frame steps give you a closer look.
 
@@ -4914,7 +4914,7 @@ Read Video Controls Plus docs
 
 # Waylock for the stops that must stay
 
-Source: https://lifewell-docs.aoneahsan.com/ecosystem/waylock/
+Source: https://docs.lifewellapp.com/ecosystem/waylock/
 
 More from Zaions Waylock lets a driver hold chosen stops in place and reorder the rest, beside Google Maps on Android. A wrong turn does not erase the intended route.
 
@@ -4944,7 +4944,7 @@ Read Waylock docs
 
 # windowsweep before a disk cleanup
 
-Source: https://lifewell-docs.aoneahsan.com/ecosystem/windowsweep/
+Source: https://docs.lifewellapp.com/ecosystem/windowsweep/
 
 More from Zaions windowsweep names the Windows paths it might clear and starts with a dry-run, run through npx with no install. Personal files are chosen one row at a time.
 
@@ -4973,7 +4973,7 @@ windowsweep Desktop app and CLI Source checked 2026-11-10
 
 # ZTools for the small tool you need now
 
-Source: https://lifewell-docs.aoneahsan.com/ecosystem/ztools/
+Source: https://docs.lifewellapp.com/ecosystem/ztools/
 
 More from Zaions ZTools keeps formatters, converters, encoders and generators in one browser toolbox. Pick the task and use its own page; your input stays in the browser.
 
@@ -5003,7 +5003,7 @@ Read ZTools docs
 
 # Questions people ask
 
-Source: https://lifewell-docs.aoneahsan.com/faq/
+Source: https://docs.lifewellapp.com/faq/
 
 ## Is it a health app?
 
@@ -5132,7 +5132,7 @@ Last updated on Dec 24, 2026
 
 # Blood donation
 
-Source: https://lifewell-docs.aoneahsan.com/features/blood-donation/
+Source: https://docs.lifewellapp.com/features/blood-donation/
 
 ## The directory
 
@@ -5170,13 +5170,13 @@ else's number is not.
 LifeWell does not arrange donations, verify eligibility, or contact a blood service. It is a directory and a
 way to ask. Everything after that happens between two people and a hospital.
 Edit this page
-Last updated on Dec 22, 2026
+Last updated on Dec 24, 2026
 
 ---
 
 # Calendar and appointments
 
-Source: https://lifewell-docs.aoneahsan.com/features/calendar-and-appointments/
+Source: https://docs.lifewellapp.com/features/calendar-and-appointments/
 
 ## The calendar
 
@@ -5226,7 +5226,7 @@ Last updated on Dec 22, 2026
 
 # Community and chats
 
-Source: https://lifewell-docs.aoneahsan.com/features/community-and-chats/
+Source: https://docs.lifewellapp.com/features/community-and-chats/
 
 ## Community
 
@@ -5300,7 +5300,7 @@ Last updated on Nov 27, 2026
 
 # Maps and places
 
-Source: https://lifewell-docs.aoneahsan.com/features/maps/
+Source: https://docs.lifewellapp.com/features/maps/
 
 /maps is called Connections in the app. It shows how things you already recorded relate, with a Places
 layer for names you attached to memories or events. It reads the original records rather than making a
@@ -5342,7 +5342,7 @@ Last updated on Dec 22, 2026
 
 # Professionals
 
-Source: https://lifewell-docs.aoneahsan.com/features/professionals/
+Source: https://docs.lifewellapp.com/features/professionals/
 
 /professionals is a directory of practitioners who have listed themselves. /profile is where you create
 your own listing if you are one.
@@ -5406,7 +5406,7 @@ Last updated on Dec 22, 2026
 
 # The referral programme
 
-Source: https://lifewell-docs.aoneahsan.com/features/referrals/
+Source: https://docs.lifewellapp.com/features/referrals/
 
 You get a code. Someone signs up with it. When their sign-up is confirmed , you earn points and a badge,
 and past a threshold you earn a month of a paid plan.
@@ -5466,7 +5466,7 @@ Last updated on Dec 22, 2026
 
 # Reminders
 
-Source: https://lifewell-docs.aoneahsan.com/features/reminders/
+Source: https://docs.lifewellapp.com/features/reminders/
 
 /profile/reminders , and the same panel under /settings .
 
@@ -5529,7 +5529,7 @@ Last updated on Dec 22, 2026
 
 # Search
 
-Source: https://lifewell-docs.aoneahsan.com/features/search/
+Source: https://docs.lifewellapp.com/features/search/
 
 /search searches your own record — notes, memories, people, events, medications and the rest — from one
 box in the top bar.
@@ -5557,7 +5557,7 @@ Last updated on Dec 22, 2026
 
 # The shopping list
 
-Source: https://lifewell-docs.aoneahsan.com/features/shopping-list/
+Source: https://docs.lifewellapp.com/features/shopping-list/
 
 Reachable from the food and meals area, /diet-plan .
 
@@ -5595,7 +5595,7 @@ Last updated on Dec 22, 2026
 
 # Tools and calculators
 
-Source: https://lifewell-docs.aoneahsan.com/features/tools/
+Source: https://docs.lifewellapp.com/features/tools/
 
 /tools is a directory. Most of what it lists is on
 ZTools , a separate site of stateless calculators, and the card takes you there.
@@ -5631,13 +5631,13 @@ something real instead.
 /health/workout-timer and the guided sessions under Mind are part of
 the app rather than the tools directory, because they write to your record and the tools do not.
 Edit this page
-Last updated on Dec 22, 2026
+Last updated on Dec 24, 2026
 
 ---
 
 # The first run
 
-Source: https://lifewell-docs.aoneahsan.com/getting-started/first-run/
+Source: https://docs.lifewellapp.com/getting-started/first-run/
 
 The first sign-in opens a setup of five steps. Two of them are a sentence each, and none of the answers is
 permanent — every one has a home in settings afterwards.
@@ -5685,7 +5685,7 @@ Last updated on Dec 22, 2026
 
 # Install on Android
 
-Source: https://lifewell-docs.aoneahsan.com/getting-started/install-android/
+Source: https://docs.lifewellapp.com/getting-started/install-android/
 
 The Android app is the same application as the web build, wrapped by Capacitor. It reads the same record and
 signs in against the same account, so what you write on the phone is on the laptop and the other way round.
@@ -5730,16 +5730,16 @@ Last updated on Dec 22, 2026
 
 # Use LifeWell on the web
 
-Source: https://lifewell-docs.aoneahsan.com/getting-started/install-web/
+Source: https://docs.lifewellapp.com/getting-started/install-web/
 
-There is nothing to install. Open lifewell.aoneahsan.com and sign in.
+There is nothing to install. Open lifewellapp.com and sign in.
 
 ## Signing in
 
 Google is the only way in. There is no email-and-password form, and that is deliberate rather than
 unfinished: we never see or store a password, because there is no password to store.
 
-- Open lifewell.aoneahsan.com .
+- Open lifewellapp.com .
 
 - Choose Continue with Google .
 
@@ -5768,13 +5768,13 @@ extra is downloaded and nothing changes about how the app works.
 If you want the Android build instead, with local reminders and the platform's own notification handling, see
 Install on Android .
 Edit this page
-Last updated on Dec 22, 2026
+Last updated on Dec 24, 2026
 
 ---
 
 # A short tour
 
-Source: https://lifewell-docs.aoneahsan.com/getting-started/tour/
+Source: https://docs.lifewellapp.com/getting-started/tour/
 
 ## The dashboard
 
@@ -5825,13 +5825,13 @@ Four public pages carry the things people ask before they trust an app with a li
 They are written to be read, not to be survived — no defined terms in capital letters, no clause numbering,
 no sentence that needs a second reading.
 Edit this page
-Last updated on Dec 22, 2026
+Last updated on Dec 24, 2026
 
 ---
 
 # The page tour and the walkthrough
 
-Source: https://lifewell-docs.aoneahsan.com/getting-started/tours-and-walkthrough/
+Source: https://docs.lifewellapp.com/getting-started/tours-and-walkthrough/
 
 There are two ways to learn LifeWell. The page tour shows you the page you are on. The walkthrough shows you
 the whole app in six screens.
@@ -5865,7 +5865,7 @@ How LifeWell works is six screens with real screenshots of the app, in this orde
 - Yours to keep, or to delete
 
 You reach it from the footer of the menu — the sidebar on a desktop, the More menu on a phone — or at
-lifewell.aoneahsan.com/how-lifewell-works .
+lifewellapp.com/how-lifewell-works .
 
 ## Jobs
 
@@ -5873,13 +5873,13 @@ Some tasks take longer than a tap: an export, or a recording Speak is reading. L
 Jobs in the footer of the menu, each with its state — Waiting , Working , Ready or Did not finish .
 You can get on with your day while they run, and you are told when each one is ready.
 Edit this page
-Last updated on Dec 22, 2026
+Last updated on Dec 24, 2026
 
 ---
 
 # LifeWell
 
-Source: https://lifewell-docs.aoneahsan.com/intro/
+Source: https://docs.lifewellapp.com/intro/
 
 Keep the people and moments of your life in one place — and everything around them.
 
@@ -5902,7 +5902,7 @@ Sharing has no switch, because what you have let other people read has to stay v
 
 ## What it runs on
 
-Web Any current browser, at lifewell.aoneahsan.com Android A Capacitor build of the same app — see Android iOS Removed on 2026-07-16 . There is no Apple Developer account behind it Browser extension Built for Chrome and Firefox , not yet in either store
+Web Any current browser, at lifewellapp.com Android A Capacitor build of the same app — see Android iOS Removed on 2026-07-16 . There is no Apple Developer account behind it Browser extension Built for Chrome and Firefox , not yet in either store
 
 ## What is true of your record
 
@@ -5941,13 +5941,13 @@ delete · the export file format
 - To connect LifeWell to a calendar app, a script or an AI assistant: Developers
 
 Edit this page
-Last updated on Dec 22, 2026
+Last updated on Dec 24, 2026
 
 ---
 
 # Plans
 
-Source: https://lifewell-docs.aoneahsan.com/plans/
+Source: https://docs.lifewellapp.com/plans/
 
 Three tiers. /plans in the app is the live version of this page, and
 it renders from the same table the server gates on.
@@ -6047,7 +6047,7 @@ Last updated on Dec 24, 2026
 
 # Android
 
-Source: https://lifewell-docs.aoneahsan.com/platforms/android/
+Source: https://docs.lifewellapp.com/platforms/android/
 
 The same application as the web build, wrapped by Capacitor. Same account, same record.
 
@@ -6122,13 +6122,13 @@ version requires an update.
 
 Removed on 2026-07-16.
 Edit this page
-Last updated on Dec 22, 2026
+Last updated on Dec 24, 2026
 
 ---
 
 # Browser extension
 
-Source: https://lifewell-docs.aoneahsan.com/platforms/browser-extension/
+Source: https://docs.lifewellapp.com/platforms/browser-extension/
 
 Built for Chrome and Firefox. Not yet published in either store.
 
@@ -6165,7 +6165,7 @@ Last updated on Dec 22, 2026
 
 # iOS
 
-Source: https://lifewell-docs.aoneahsan.com/platforms/ios/
+Source: https://docs.lifewellapp.com/platforms/ios/
 
 iOS: removed 2026-07-16 — re-added when an Apple Developer account exists.
 
@@ -6181,7 +6181,7 @@ the end of it.
 
 ## What to use instead
 
-The web app. lifewell.aoneahsan.com runs in Safari on an iPhone and an
+The web app. lifewellapp.com runs in Safari on an iPhone and an
 iPad, and it is the same application with the same record.
 
 Add it to your home screen and it gets an icon and a full-screen window. What you lose against a native build
@@ -6196,15 +6196,15 @@ account is ever set up, this page will say so and will name the version it lande
 Until then, treat any other mention of iOS support — in an old article, an old screenshot, or an earlier
 version of this documentation — as out of date.
 Edit this page
-Last updated on Dec 22, 2026
+Last updated on Dec 24, 2026
 
 ---
 
 # Web
 
-Source: https://lifewell-docs.aoneahsan.com/platforms/web/
+Source: https://docs.lifewellapp.com/platforms/web/
 
-lifewell.aoneahsan.com opens LifeWell in a browser. The Android app shares
+lifewellapp.com opens LifeWell in a browser. The Android app shares
 the account and record, while device notification and sharing behavior depends on the platform.
 
 ## Browsers
@@ -6244,15 +6244,15 @@ blood donor directory, the blog, the feature pages, and the four legal pages. Th
 rendered as real HTML rather than assembled by JavaScript after loading, so a search engine or an AI crawler
 reads the same words you do.
 Edit this page
-Last updated on Dec 22, 2026
+Last updated on Dec 24, 2026
 
 ---
 
 # Addresses that do not move
 
-Source: https://lifewell-docs.aoneahsan.com/reference/addresses/
+Source: https://docs.lifewellapp.com/reference/addresses/
 
-Ninety-six public addresses on lifewell.aoneahsan.com were frozen at the
+Ninety-six public addresses on lifewellapp.com were frozen at the
 rebuild. Every one of them resolves in 3.0.0, and none of them changed. Three have been added since and are frozen
 the same way: /features/professionals , /changelog and /how-lifewell-works — ninety-nine in all.
 
@@ -6318,13 +6318,13 @@ about the area, and it stays wrong on purpose — see The seven areas .
 person's own records: there is nothing there for a crawler, and a search page in a search index is an
 invitation to probe it.
 Edit this page
-Last updated on Dec 22, 2026
+Last updated on Dec 24, 2026
 
 ---
 
 # The export file format
 
-Source: https://lifewell-docs.aoneahsan.com/reference/export-format/
+Source: https://docs.lifewellapp.com/reference/export-format/
 
 This describes the file Export a copy produces, so another application can read
 it without guessing.
@@ -6499,7 +6499,7 @@ Last updated on Nov 27, 2026
 
 # Third-party services
 
-Source: https://lifewell-docs.aoneahsan.com/reference/integrations/
+Source: https://docs.lifewellapp.com/reference/integrations/
 
 Everything LifeWell talks to that is not LifeWell. Every one of them is switched off when its key is
 absent — an unconfigured service is skipped entirely rather than failing at runtime.
@@ -6572,7 +6572,7 @@ Last updated on Dec 22, 2026
 
 # White-label questions
 
-Source: https://lifewell-docs.aoneahsan.com/white-label/faq/
+Source: https://docs.lifewellapp.com/white-label/faq/
 
 ## Do we get the source code with a licence?
 
@@ -6619,7 +6619,7 @@ Last updated on Nov 14, 2026
 
 # White-label and licensing
 
-Source: https://lifewell-docs.aoneahsan.com/white-label/overview/
+Source: https://docs.lifewellapp.com/white-label/overview/
 
 A white-label licence lets an organisation offer LifeWell to its own people, with its name, its logo and its colours on
 every screen. We host it, put it on your domain and keep it updated. The source code stays with us unless you buy it
@@ -6654,7 +6654,7 @@ Last updated on Nov 14, 2026
 
 # Setting up a licensed copy
 
-Source: https://lifewell-docs.aoneahsan.com/white-label/setup/
+Source: https://docs.lifewellapp.com/white-label/setup/
 
 - You pay on the pricing page , or we send a quote when payment is not open.
 You pay by bank transfer to our Wise account and send the transfer reference; the licence is issued once we
@@ -6677,7 +6677,7 @@ Last updated on Nov 14, 2026
 
 # Updates and renewals
 
-Source: https://lifewell-docs.aoneahsan.com/white-label/updates-and-renewals/
+Source: https://docs.lifewellapp.com/white-label/updates-and-renewals/
 
 Every licence and every buyout comes with six months of product updates from the day you buy.
 
@@ -6700,7 +6700,7 @@ Last updated on Nov 13, 2026
 
 # Verify a licence
 
-Source: https://lifewell-docs.aoneahsan.com/white-label/verify-a-licence/
+Source: https://docs.lifewellapp.com/white-label/verify-a-licence/
 
 Every licensed copy of LifeWell carries a licence key and serves a file at
 /.well-known/lifewell-white-label-license.json on its own website. Either one can be checked on
@@ -6729,7 +6729,7 @@ Last updated on Nov 13, 2026
 
 # What is delivered on each platform
 
-Source: https://lifewell-docs.aoneahsan.com/white-label/what-you-get/
+Source: https://docs.lifewellapp.com/white-label/what-you-get/
 
 A licence covers the platforms you pay for. LifeWell ships two today, and only those two are offered.
 
@@ -6768,7 +6768,7 @@ Last updated on Nov 13, 2026
 
 # Delete your record
 
-Source: https://lifewell-docs.aoneahsan.com/your-data/delete/
+Source: https://docs.lifewellapp.com/your-data/delete/
 
 /settings → Your data . Export sits above delete on that screen, in that order, deliberately.
 
@@ -6834,13 +6834,13 @@ lives .
 outlive the account they describe, and they name an action rather than your record.
 
 Edit this page
-Last updated on Dec 22, 2026
+Last updated on Dec 24, 2026
 
 ---
 
 # Export a copy
 
-Source: https://lifewell-docs.aoneahsan.com/your-data/export/
+Source: https://docs.lifewellapp.com/your-data/export/
 
 Open /health/export , or choose Export a copy in the main menu.
 
@@ -6907,7 +6907,7 @@ Last updated on Dec 22, 2026
 
 # Where your record lives
 
-Source: https://lifewell-docs.aoneahsan.com/your-data/where-it-lives/
+Source: https://docs.lifewellapp.com/your-data/where-it-lives/
 
 Three places, and they hold different things on purpose.
 

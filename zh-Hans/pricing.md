@@ -1,6 +1,6 @@
 # 方案
 
-共有三个等级。应用内的 [`/plans`](https://lifewell.aoneahsan.com/zh-Hans/plans) 是此页的实时版本，读取的也是服务器执行限制时使用的同一张表。
+共有三个等级。应用内的 [`/plans`](https://lifewellapp.com/zh-Hans/plans) 是此页的实时版本，读取的也是服务器执行限制时使用的同一张表。
 
 价格以美元计。
 
@@ -24,7 +24,7 @@ Family 至少购买三个席位，三个席位每月共 $26.97。购买时由您
 
 席位只会改变某人使用的方案，不会改变其他内容。
 
-- **可以分配给谁。** 只能分配给已经在 LifeWell 中与您建立家庭联系，并保存在[家庭群组](https://lifewell-docs.aoneahsan.com/zh-Hans/domains/people#connections-and-groups)的人；不能分配给陌生人。
+- **可以分配给谁。** 只能分配给已经在 LifeWell 中与您建立家庭联系，并保存在[家庭群组](https://docs.lifewellapp.com/zh-Hans/domains/people#connections-and-groups)的人；不能分配给陌生人。
 - **不会分享任何记录。** 您看不到席位使用者的记录、条目、人物或文件；对方也看不到您的。您只能看到对方占有一个席位，以及取得席位的日期。
 - **双方都能随时结束席位。**
 - **方案结束时，所有席位随之结束。** 每个人已保存的记录仍原样保留；超过 Free 限额的部分会变成只读，直到本人选择自己的方案。
@@ -62,11 +62,11 @@ Family 至少购买三个席位，三个席位每月共 $26.97。购买时由您
 
 管理员授予的方案都有结束日期，并记录授予原因。不能授予已经过期的方案，否则它在所有页面上都不可见，也不会报告错误。
 
-[推荐奖励](https://lifewell-docs.aoneahsan.com/zh-Hans/features/referrals)会延长现有付费方案，而不是覆盖它。
+[推荐奖励](https://docs.lifewellapp.com/zh-Hans/features/referrals)会延长现有付费方案，而不是覆盖它。
 
 ## 更改或停止方案
 
 - **网页**——银行卡订阅按月或按年续订，直到您取消。取消后，方案仍可使用至已付费期限结束。银行转账只购买一个期限，不会自动续期；除非您再次付款，否则方案会在显示的日期恢复原级别。
 - **Android**——在 Google Play 中管理或取消订阅，因为交易发生在那里。LifeWell 没有自己的取消按钮；一个按下去却不起作用的按钮，比没有按钮更糟。
 
-方案结束时，您的既有记录不会改变。新写入会受 Free 限额约束，已记录的内容仍会保留；[导出](https://lifewell-docs.aoneahsan.com/zh-Hans/your-data/export)在所有等级均可使用。
+方案结束时，您的既有记录不会改变。新写入会受 Free 限额约束，已记录的内容仍会保留；[导出](https://docs.lifewellapp.com/zh-Hans/your-data/export)在所有等级均可使用。
