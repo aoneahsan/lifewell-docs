@@ -14,7 +14,7 @@ Uma explicação direta, inclusive dos pontos que não caberiam numa página de 
 
 Somente com Google. Não há campo de senha; **nunca vemos nem guardamos uma senha**, pois não existe uma senha LifeWell para guardar.
 
-Na web, a sessão fica no armazenamento do navegador. No Android, fica no armazenamento protegido da plataforma. Sair de todos os dispositivos encerra todas as sessões, não só a que você está usando.
+Na web, a sessão fica no armazenamento do navegador. No Android, fica no armazenamento protegido da plataforma. Sair da conta só afeta aquele dispositivo. Em **Configurações → Segurança** há **Sair de todos os outros dispositivos**.
 
 ## O que impede outra conta de ler seus dados
 

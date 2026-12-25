@@ -15,7 +15,7 @@ The honest version, including the parts that are less flattering than a marketin
 Google only. There is no password field, so **we never see or store a password** — there is not one to store.
 
 The session lives in browser storage on the web and in the platform keystore on Android. Signing out
-everywhere ends every session, not only the one in front of you.
+changes nothing except that device. **Settings → Security** has **Sign out of every other device**.
 
 ## What stops another account reading your record
 
