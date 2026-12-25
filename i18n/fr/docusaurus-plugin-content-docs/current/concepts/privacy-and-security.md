@@ -14,7 +14,7 @@ Voici la version complète, y compris ce qu’une page promotionnelle préférer
 
 Google uniquement. Il n’y a aucun champ de mot de passe : **nous n’en voyons ni n’en conservons aucun**, puisqu’il n’y en a pas à conserver.
 
-Sur le Web, la session se trouve dans le stockage du navigateur ; sur Android, dans l’espace sécurisé de la plateforme. Se déconnecter partout termine toutes les sessions, pas seulement celle de l’appareil présent.
+Sur le Web, la session se trouve dans le stockage du navigateur ; sur Android, dans l’espace sécurisé de la plateforme. Se déconnecter ne change rien en dehors de cet appareil. **Paramètres → Sécurité** propose **Déconnecter tous les autres appareils**.
 
 ## Ce qui empêche un autre compte de lire votre dossier \{#what-stops-another-account-reading-your-record}
 

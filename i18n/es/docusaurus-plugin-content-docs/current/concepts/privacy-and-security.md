@@ -14,7 +14,7 @@ La explicación completa, incluidas las partes que una página promocional podr�
 
 Solo con Google. No hay campo de contraseña, así que **nunca vemos ni guardamos tu contraseña**.
 
-En la web, la sesión se conserva en el almacenamiento del navegador; en Android, en el almacén de claves del sistema. Cerrar sesión en todas partes termina todas las sesiones, no solo la del dispositivo que tienes delante.
+En la web, la sesión se conserva en el almacenamiento del navegador; en Android, en el almacén de claves del sistema. Cerrar sesión no cambia nada salvo el acceso en ese dispositivo. En **Ajustes → Seguridad** está **Cerrar sesión en los demás dispositivos**.
 
 ## Cómo se impide que otra cuenta lea tus datos \{#what-stops-another-account-reading-your-record}
 
