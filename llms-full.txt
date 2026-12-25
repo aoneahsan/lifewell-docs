@@ -6,8 +6,8 @@ LifeWell keeps the people and moments of your life in one place. Ahsan Mahmood b
 - [Products from Zaions](https://docs.lifewellapp.com/ecosystem): the other products from the same maker.
 
 ## Other products
-- [Rent Party](https://docs.lifewellapp.com/ecosystem/rentparty): Pause a property game and keep the deeds in place. Official site: https://rentparty.aoneahsan.com
-- [Native Update](https://docs.lifewellapp.com/ecosystem/native-update): Deliver a Capacitor bundle without waiting for a store release. Official site: https://nativeupdate.aoneahsan.com
+- [Rent Party](https://docs.lifewellapp.com/ecosystem/rentparty): Pause a property game and keep the deeds in place. Official site: https://playrentparty.com
+- [Native Update](https://docs.lifewellapp.com/ecosystem/native-update): Deliver a Capacitor bundle without waiting for a store release. Official site: https://nativeupdate.com
 - [Ahsan Mahmood](https://docs.lifewellapp.com/ecosystem/aoneahsan-portfolio): Look through his products, then ask him about a job of your own. Official site: https://aoneahsan.com
 - [LabFlow](https://docs.lifewellapp.com/ecosystem/labflow): Keep a lab order with its sample and result. Official site: https://labflow.aoneahsan.com
 - [Video Controls Plus](https://docs.lifewellapp.com/ecosystem/video-controls-plus): Change the pace of an HTML5 video. Official site: https://vcpeai.aoneahsan.com
@@ -17,7 +17,7 @@ LifeWell keeps the people and moments of your life in one place. Ahsan Mahmood b
 - [ClearHire](https://docs.lifewellapp.com/ecosystem/clearhire): Put your work history into a structured resume. Official site: https://clearhire.aoneahsan.com
 - [NetCage](https://docs.lifewellapp.com/ecosystem/netcage): Choose which Android apps can use the network. Official site: https://netcage.aoneahsan.com
 - [HabitForge](https://docs.lifewellapp.com/ecosystem/habitforge): A check-in becomes a rope you can see. Official site: https://habitforge.aoneahsan.com
-- [Empora](https://docs.lifewellapp.com/ecosystem/empora): Choose the WooCommerce modules your store needs. Official site: https://empora.aoneahsan.com
+- [Empora](https://docs.lifewellapp.com/ecosystem/empora): Choose the WooCommerce modules your store needs. Official site: https://emporacommerce.com
 - [Trizlink](https://docs.lifewellapp.com/ecosystem/trizlink): Keep short links and a bio page together. Official site: https://trizlink.com
 - [CallVault](https://docs.lifewellapp.com/ecosystem/callvault): A call you can find and listen to later. Official site: https://callvault.aoneahsan.com
 - [PregnancyPal](https://docs.lifewellapp.com/ecosystem/pregnancypal): Keep the changing weeks of pregnancy together. Official site: https://pregnancypal.aoneahsan.com
