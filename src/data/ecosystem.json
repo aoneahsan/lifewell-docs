@@ -265,8 +265,8 @@
       "name": "Empora",
       "category": "wordpress-plugin-saas",
       "mainOrder": 13,
-      "liveUrl": "https://empora.aoneahsan.com",
-      "docsUrl": "https://empora-docs.aoneahsan.com",
+      "liveUrl": "https://emporacommerce.com",
+      "docsUrl": "https://docs.emporacommerce.com",
       "platforms": {},
       "palette": {
         "accent": null
@@ -472,8 +472,8 @@
       "name": "Native Update",
       "category": "saas-package",
       "mainOrder": 3,
-      "liveUrl": "https://nativeupdate.aoneahsan.com",
-      "docsUrl": "https://nativeupdate-docs.aoneahsan.com",
+      "liveUrl": "https://nativeupdate.com",
+      "docsUrl": "https://docs.nativeupdate.com",
       "platforms": {
         "npm": "https://www.npmjs.com/package/native-update",
         "pubDev": "https://pub.dev/packages/native_update",
@@ -598,8 +598,8 @@
       "name": "Rent Party",
       "category": "web-app",
       "mainOrder": 1,
-      "liveUrl": "https://rentparty.aoneahsan.com",
-      "docsUrl": "https://rentparty-docs.aoneahsan.com",
+      "liveUrl": "https://playrentparty.com",
+      "docsUrl": "https://docs.playrentparty.com",
       "platforms": {
         "playStore": "https://play.google.com/store/apps/details?id=com.aoneahsan.rentparty"
       },
