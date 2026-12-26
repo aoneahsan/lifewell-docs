@@ -14,7 +14,7 @@ last_update:
 
 يحفظ LifeWell الأدوية في صفحة واحدة ضمن سجل أوسع للأشخاص والذكريات والمواعيد في حياتك، وأسعاره منشورة.
 
-آخر تحقق: 2026-12-20. المقارنة في صفحة واحدة: [LifeWell وMedisafe](https://lifewell.aoneahsan.com/compare/medisafe).
+آخر تحقق: 2026-12-20. المقارنة في صفحة واحدة: [LifeWell وMedisafe](https://lifewellapp.com/compare/medisafe).
 
 ## نقل قائمة الأدوية \{#moving-a-medicine-list}
 

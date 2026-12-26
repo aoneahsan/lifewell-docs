@@ -14,7 +14,7 @@ Mesh aide à entretenir un vaste réseau professionnel. Il importe les contacts 
 
 LifeWell s’adresse à la famille et aux amis plutôt qu’à un réseau. Souvenirs et informations de santé accompagnent chaque personne, et l’offre gratuite ne demande pas de carte bancaire.
 
-Dernière vérification le 20 décembre 2026. Retrouvez les deux produits côte à côte sur [LifeWell et Mesh](https://lifewell.aoneahsan.com/compare/mesh).
+Dernière vérification le 20 décembre 2026. Retrouvez les deux produits côte à côte sur [LifeWell et Mesh](https://lifewellapp.com/compare/mesh).
 
 ## Choisir famille et amis dans Mesh \{#picking-family-and-friends-out-of-mesh}
 
@@ -44,6 +44,6 @@ Mesh a une application iOS. LifeWell n’en a pas ; sur iPhone, il fonctionne 
 | Team | 40 $ par mois (par poste ; affiché avec une réduction de 18 %) | <a href="https://me.sh/pricing" target="_blank" rel="noopener noreferrer nofollow">leur page</a> |
 | Enterprise | Tarif non indiqué (sur devis) | <a href="https://me.sh/pricing" target="_blank" rel="noopener noreferrer nofollow">leur page</a> |
 
-LifeWell ne demande pas de carte pour Free. Les offres payantes figurent sur la [page des offres](https://lifewell.aoneahsan.com/plans).
+LifeWell ne demande pas de carte pour Free. Les offres payantes figurent sur la [page des offres](https://lifewellapp.com/plans).
 
 Les tarifs de Mesh à la source : <a href="https://me.sh/" target="_blank" rel="noopener noreferrer nofollow">site de Mesh</a>.

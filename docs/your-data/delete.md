@@ -21,7 +21,7 @@ out immediately, record gone.
 There is no soft archive in the live account. Encrypted manual backups may retain earlier data until rotation,
 as the privacy page explains. The app sends the request to the account-deletion service using your signed-in
 session; it does not ask you to enter an account ID. If you cannot sign in, the public
-[`/delete-account`](https://lifewell.aoneahsan.com/delete-account) page explains how to request help.
+[`/delete-account`](https://lifewellapp.com/delete-account) page explains how to request help.
 
 ## Delete one area
 

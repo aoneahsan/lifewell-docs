@@ -14,7 +14,7 @@ Uma explicação direta, inclusive dos pontos que não caberiam numa página de 
 
 Somente com Google. Não há campo de senha; **nunca vemos nem guardamos uma senha**, pois não existe uma senha LifeWell para guardar.
 
-Na web, a sessão fica no armazenamento do navegador. No Android, fica no armazenamento protegido da plataforma. Sair de todos os dispositivos encerra todas as sessões, não só a que você está usando.
+Na web, a sessão fica no armazenamento do navegador. No Android, fica no armazenamento protegido da plataforma. Sair da conta só afeta aquele dispositivo. Em **Configurações → Segurança** há **Sair de todos os outros dispositivos**.
 
 ## O que impede outra conta de ler seus dados
 
@@ -41,7 +41,7 @@ Quatro serviços; cada um fica desligado quando sua chave não está configurada
 
 Os filtros são testados com identificadores reais. Se algum sobreviver, o teste falha. Apenas ler o código do filtro não mostraria uma regressão.
 
-A reprodução de sessão merece atenção especial, pois grava a interface em vez de apenas um evento. O aplicativo marca elementos sensíveis para que sejam ocultados na gravação.
+O Microsoft Clarity grava apenas algumas páginas públicas enquanto você está fora da conta; não é carregado nas páginas do seu registro nem recebe um identificador da sua conta LifeWell.
 
 :::note[Firebase Analytics não foi proibido, embora esta página já tenha dito o contrário]
 Uma versão anterior desta documentação dizia que Firebase Analytics era proibido e tinha sido substituído. Estava errado. Google Analytics 4 **é** a propriedade de análise do Firebase — uma propriedade, duas maneiras de acessá-la — e funciona junto de Amplitude, Clarity e Sentry. Os quatro formam o conjunto de análise; a afirmação anterior informava incorretamente o que o produto faz.
@@ -49,7 +49,7 @@ Uma versão anterior desta documentação dizia que Firebase Analytics era proib
 
 ## Permissões
 
-[`/permissions`](https://lifewell.aoneahsan.com/permissions) lista todas as permissões declaradas pelo aplicativo e sua finalidade. A lista é curta e conferida contra o manifesto Android final, não apenas contra a intenção da equipe: componentes externos podem adicionar permissões, e um manifesto não verificado acaba pedindo algo que ninguém escolheu.
+[`/permissions`](https://lifewellapp.com/permissions) lista todas as permissões declaradas pelo aplicativo e sua finalidade. A lista é curta e conferida contra o manifesto Android final, não apenas contra a intenção da equipe: componentes externos podem adicionar permissões, e um manifesto não verificado acaba pedindo algo que ninguém escolheu.
 
 Nada pede acesso a SMS ou registros de chamadas.
 
@@ -76,4 +76,4 @@ Uma vaga no plano Família de outra pessoa muda seu plano, e só isso. Quem paga
 
 [Exportar uma cópia](../your-data/export.md) · [Excluir seus dados](../your-data/delete.md) · [Onde seus dados ficam](../your-data/where-it-lives.md).
 
-As páginas legais são [`/privacy`](https://lifewell.aoneahsan.com/privacy) e [`/terms`](https://lifewell.aoneahsan.com/terms). Foram escritas para serem lidas com clareza.
+As páginas legais são [`/privacy`](https://lifewellapp.com/privacy) e [`/terms`](https://lifewellapp.com/terms). Foram escritas para serem lidas com clareza.

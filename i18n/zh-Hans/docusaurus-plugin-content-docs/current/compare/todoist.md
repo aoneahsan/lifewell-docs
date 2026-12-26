@@ -14,7 +14,7 @@ Todoist 是待办事项清单，管理今天的任务、项目和提醒，也有
 
 LifeWell 适合记录与人物有关的预约，而这些人物名下还能保存回忆、家族树和健康记录。
 
-最后核查：2026-12-20。附来源的对比见 [LifeWell 与 Todoist](https://lifewell.aoneahsan.com/compare/todoist)。
+最后核查：2026-12-20。附来源的对比见 [LifeWell 与 Todoist](https://lifewellapp.com/compare/todoist)。
 
 ## 两款应用一起使用
 
@@ -40,6 +40,6 @@ Todoist 定价页没有说明是否支持每人一份记录、家族树、回忆
 | Pro | 每月 $5（按年支付 $60） | <a href="https://www.todoist.com/pricing" target="_blank" rel="noopener noreferrer nofollow">来源</a> |
 | Business | 每月每位用户 $8（按年支付 $96，另加当地税费） | <a href="https://www.todoist.com/pricing" target="_blank" rel="noopener noreferrer nofollow">来源</a> |
 
-LifeWell 自己的价格见[方案页面](https://lifewell.aoneahsan.com/plans)。
+LifeWell 自己的价格见[方案页面](https://lifewellapp.com/plans)。
 
 Todoist 定价页：<a href="https://www.todoist.com/" target="_blank" rel="noopener noreferrer nofollow">Todoist 网站</a>。

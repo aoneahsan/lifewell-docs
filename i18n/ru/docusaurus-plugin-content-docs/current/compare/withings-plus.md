@@ -14,7 +14,7 @@ Withings+ дополняет весы и часы Withings. Сервис пре�
 
 LifeWell рассчитан на тех, кто записывает данные вручную и не пользуется такими устройствами. Сведения о здоровье хранятся рядом с записями о людях и воспоминаниями.
 
-Последняя проверка — 20 декабря 2026 г. Сравнение: [LifeWell и Withings+](https://lifewell.aoneahsan.com/compare/withings-plus).
+Последняя проверка — 20 декабря 2026 г. Сравнение: [LifeWell и Withings+](https://lifewellapp.com/compare/withings-plus).
 
 ## Если вы перестаёте пользоваться устройствами
 
@@ -42,6 +42,6 @@ LifeWell рассчитан на тех, кто записывает данны�
 | Приложение Withings | Бесплатно (бесплатный уровень указан в таблице сравнения) | <a href="https://www.withings.com/us/en/withings-plus" target="_blank" rel="noopener noreferrer nofollow">страница сервиса</a> |
 | Withings+ | $9,95 в месяц (или $99,50 в год; первый месяц бесплатно для новых подписчиков) | <a href="https://www.withings.com/us/en/withings-plus" target="_blank" rel="noopener noreferrer nofollow">страница сервиса</a> |
 
-Для LifeWell не нужно покупать устройство. Планы описаны на [странице планов](https://lifewell.aoneahsan.com/plans).
+Для LifeWell не нужно покупать устройство. Планы описаны на [странице планов](https://lifewellapp.com/plans).
 
 Страница Withings+: <a href="https://www.withings.com/us/en/withings-plus" target="_blank" rel="noopener noreferrer nofollow">сайт Withings+</a>.

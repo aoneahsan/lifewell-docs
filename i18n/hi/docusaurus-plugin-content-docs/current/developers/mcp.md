@@ -65,7 +65,7 @@ claude mcp add --transport http lifewell https://mednqghfhaazsikbmtiz.supabase.c
 
 ## अनुमति पेज क्या पूछता है?
 
-कोई सहायक रिकॉर्ड तक पहुँचने से पहले LifeWell `https://lifewell.aoneahsan.com/oauth/consent` पर यह दिखाता है:
+कोई सहायक रिकॉर्ड तक पहुँचने से पहले LifeWell `https://lifewellapp.com/oauth/consent` पर यह दिखाता है:
 
 - **कौन सा ऐप माँग रहा है** और आपको किस पते पर लौटाएगा;
 - **कौन सा LifeWell खाता** खुलेगा—एक से अधिक खाते हों तो यह देख लें;

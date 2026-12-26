@@ -14,7 +14,7 @@ Findmypastは英国とアイルランドを中心とした有料の家系調査�
 
 LifeWellは資料を検索しません。今いる家族を無料プランで記録し、自分で入力した人だけを家系図に表示します。
 
-最終確認日：2026-12-22。[LifeWellとFindmypast](https://lifewell.aoneahsan.com/compare/findmypast)で両者を比べられます。
+最終確認日：2026-12-22。[LifeWellとFindmypast](https://lifewellapp.com/compare/findmypast)で両者を比べられます。
 
 ## Findmypastの家系図から始める
 
@@ -44,6 +44,6 @@ LifeWellで描いた家系図は印刷できません。
 | Explore | 月額換算£10.83から（半年払い） | <a href="https://www.findmypast.co.uk/subscribe" target="_blank" rel="noopener noreferrer nofollow">出典</a> |
 | Everything | 月額換算£14.16から（年払い） | <a href="https://www.findmypast.co.uk/subscribe" target="_blank" rel="noopener noreferrer nofollow">出典</a> |
 
-無料プランを含むLifeWellの料金は[プランページ](https://lifewell.aoneahsan.com/plans)をご覧ください。
+無料プランを含むLifeWellの料金は[プランページ](https://lifewellapp.com/plans)をご覧ください。
 
 Findmypastのページ：<a href="https://www.findmypast.co.uk/" target="_blank" rel="noopener noreferrer nofollow">FindmypastのWebサイト</a>。

@@ -4,7 +4,7 @@ title: 文档写错了，所以我们重写了它
 authors:
   - name: "LifeWell 团队"
     title: "开发和维护 LifeWell 的团队"
-    url: https://lifewell.aoneahsan.com
+    url: https://lifewellapp.com
     image_url: /img/logo.svg
 topics: [announcement, lifewell, docs, release]
 description: "LifeWell 3.0.0 在新后端上重建，旧文档描述的是一个已不存在的产品，因此每一页都依据代码重新写过。"

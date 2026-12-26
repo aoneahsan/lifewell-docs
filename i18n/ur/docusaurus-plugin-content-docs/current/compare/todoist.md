@@ -14,7 +14,7 @@ Todoist کرنے والے کاموں کی فہرست ہے: آج کے کام، م
 
 LifeWell ان ملاقاتوں کے لیے ہے جن کا تعلق لوگوں سے ہے، اور ان لوگوں کے لیے جو یادیں، شجرہ اور صحت کا ریکارڈ رکھتے ہیں۔
 
-آخری جانچ 2026-12-20 کو ہوئی۔ ماخذ کے ساتھ موازنہ: [LifeWell اور Todoist](https://lifewell.aoneahsan.com/compare/todoist)۔
+آخری جانچ 2026-12-20 کو ہوئی۔ ماخذ کے ساتھ موازنہ: [LifeWell اور Todoist](https://lifewellapp.com/compare/todoist)۔
 
 ## دونوں ساتھ استعمال کرنا {/* #running-both */}
 
@@ -40,6 +40,6 @@ Todoist کے قیمت والے صفحے پر ہر شخص کا الگ ریکار�
 | Pro | ‎$5 ماہانہ (‎$60 سالانہ بل) | <a href="https://www.todoist.com/pricing" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
 | Business | ‎$8 ماہانہ (فی صارف، ‎$96 سالانہ بل، مقامی ٹیکس الگ) | <a href="https://www.todoist.com/pricing" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
 
-LifeWell کی قیمتوں کے لیے [پلانز کا صفحہ](https://lifewell.aoneahsan.com/plans) کھولیں۔
+LifeWell کی قیمتوں کے لیے [پلانز کا صفحہ](https://lifewellapp.com/plans) کھولیں۔
 
 Todoist کی ویب سائٹ: <a href="https://www.todoist.com/" target="_blank" rel="noopener noreferrer nofollow">Todoist</a>۔

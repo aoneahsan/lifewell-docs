@@ -14,7 +14,7 @@ Remento والدین کی آواز محفوظ کرنے کے بارے میں ہے
 
 LifeWell کتاب بنانے کا منصوبہ نہیں۔ یہ لوگوں، ان کی یادوں، شجرے اور ملاقاتوں کو ایک مفت جگہ میں رکھنے کے لیے ہے۔
 
-آخری جانچ 2026-12-20 کو ہوئی۔ ہر حقیقت ایپ کے [LifeWell اور Remento](https://lifewell.aoneahsan.com/compare/remento) صفحے پر بھی ہے۔
+آخری جانچ 2026-12-20 کو ہوئی۔ ہر حقیقت ایپ کے [LifeWell اور Remento](https://lifewellapp.com/compare/remento) صفحے پر بھی ہے۔
 
 ## ابواب لکھنے کے بعد {/* #after-the-chapters-are-written */}
 
@@ -44,6 +44,6 @@ LifeWell کتاب یا شجرہ نہیں چھاپتا۔
 |---|---|---|
 | Life Story Book | ‎$84 سالانہ (موجودہ تعطیلات کی پیشکش؛ عام قیمت ‎$99؛ پہلے سال ایک سخت جلد والی کتاب؛ تجدید ‎$99 سالانہ یا ‎$12 ماہانہ؛ اضافی کتابیں ‎$69) | <a href="https://www.remento.co/" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
 
-LifeWell کا مفت پلان ہے؛ ادا شدہ پلان [پلانز کے صفحے](https://lifewell.aoneahsan.com/plans) پر ہیں۔
+LifeWell کا مفت پلان ہے؛ ادا شدہ پلان [پلانز کے صفحے](https://lifewellapp.com/plans) پر ہیں۔
 
 Remento کا صفحہ: <a href="https://www.remento.co/" target="_blank" rel="noopener noreferrer nofollow">Remento</a>۔

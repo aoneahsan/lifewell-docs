@@ -14,7 +14,7 @@ O Todoist é uma lista de tarefas: afazeres de hoje, projetos e lembretes, com u
 
 O LifeWell guarda compromissos ligados às pessoas do seu registro. Essas pessoas também têm memórias, uma árvore genealógica e registros de saúde.
 
-Última verificação: 2026-12-20. Veja a comparação com as fontes em [LifeWell e Todoist](https://lifewell.aoneahsan.com/compare/todoist).
+Última verificação: 2026-12-20. Veja a comparação com as fontes em [LifeWell e Todoist](https://lifewellapp.com/compare/todoist).
 
 ## Usar os dois
 
@@ -40,6 +40,6 @@ A página de preços do Todoist não mencionava registro por pessoa, árvore gen
 | Pro | US$ 5 por mês (US$ 60 cobrados anualmente) | <a href="https://www.todoist.com/pricing" target="_blank" rel="noopener noreferrer nofollow">página deles</a> |
 | Business | US$ 8 por mês (por usuário, US$ 96 cobrados anualmente, mais impostos locais) | <a href="https://www.todoist.com/pricing" target="_blank" rel="noopener noreferrer nofollow">página deles</a> |
 
-Para consultar os preços do LifeWell, acesse a [página de planos](https://lifewell.aoneahsan.com/plans).
+Para consultar os preços do LifeWell, acesse a [página de planos](https://lifewellapp.com/plans).
 
 Página de preços do Todoist: <a href="https://www.todoist.com/" target="_blank" rel="noopener noreferrer nofollow">site do Todoist</a>.

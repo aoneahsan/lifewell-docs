@@ -14,7 +14,7 @@ last_update:
 
 يحفظ LifeWell القصص عند سماعها، مجاناً وتحت اسم من رواها، طوال احتفاظك بالسجل.
 
-آخر مراجعة في 2026-12-20. [مقارنة LifeWell وStoryworth](https://lifewell.aoneahsan.com/compare/storyworth).
+آخر مراجعة في 2026-12-20. [مقارنة LifeWell وStoryworth](https://lifewellapp.com/compare/storyworth).
 
 ## حفظ القصص بعد الكتاب \{#keeping-the-stories-after-the-book}
 
@@ -46,6 +46,6 @@ last_update:
 | Unlimited | عرض العطلات الحالي ‎$179 بدلاً من ‎$199، مع كتابين ملونين لراويين أو أكثر | <a href="https://welcome.storyworth.com/" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
 | Extra colour book, up to 300 pages | ‎$79 مرة واحدة | <a href="https://welcome.storyworth.com/faq" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
 
-أسعار LifeWell في [صفحة الخطط](https://lifewell.aoneahsan.com/plans).
+أسعار LifeWell في [صفحة الخطط](https://lifewellapp.com/plans).
 
 خطط Storyworth: <a href="https://welcome.storyworth.com/" target="_blank" rel="noopener noreferrer nofollow">موقع Storyworth</a>.

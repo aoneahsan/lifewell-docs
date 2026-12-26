@@ -19,7 +19,7 @@ sidebar_label: "iOS"
 
 ## ماذا تستخدم بدلاً منه؟ \{#what-to-use-instead}
 
-**تطبيق الويب.** يعمل [lifewell.aoneahsan.com](https://lifewell.aoneahsan.com) في Safari على iPhone وiPad، وهو التطبيق نفسه بسجلك نفسه.
+**تطبيق الويب.** يعمل [lifewellapp.com](https://lifewellapp.com) في Safari على iPhone وiPad، وهو التطبيق نفسه بسجلك نفسه.
 
 أضفه إلى شاشتك الرئيسية فتحصل على أيقونة ونافذة بملء الشاشة. ما ستفتقده مقارنة بالنسخة الأصلية هو التذكير المحلي: يجدوله نظام التشغيل في نسخة Android، ولا يقدم Safari بديلاً مماثلاً.
 

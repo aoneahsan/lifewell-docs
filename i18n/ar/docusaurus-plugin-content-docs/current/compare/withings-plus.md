@@ -14,7 +14,7 @@ last_update:
 
 LifeWell لمن يسجلون يدوياً ولا يملكون تلك الأجهزة، مع حفظ الصحة إلى جانب الأشخاص والذكريات في حياتهم.
 
-آخر مراجعة في 2026-12-20. [مقارنة LifeWell وWithings+](https://lifewell.aoneahsan.com/compare/withings-plus).
+آخر مراجعة في 2026-12-20. [مقارنة LifeWell وWithings+](https://lifewellapp.com/compare/withings-plus).
 
 ## إن كنت تترك الأجهزة \{#if-you-are-moving-off-the-devices}
 
@@ -42,6 +42,6 @@ LifeWell لمن يسجلون يدوياً ولا يملكون تلك الأجه�
 | Withings app | مجاني؛ تظهر الفئة المجانية في جدول المقارنة | <a href="https://www.withings.com/us/en/withings-plus" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
 | Withings+ | ‎$9.95 شهرياً أو ‎$99.50 سنوياً؛ الشهر الأول مجاني للمشتركين الجدد | <a href="https://www.withings.com/us/en/withings-plus" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
 
-لا تحتاج إلى شراء جهاز لاستخدام LifeWell. تجد خططه في [صفحة الخطط](https://lifewell.aoneahsan.com/plans).
+لا تحتاج إلى شراء جهاز لاستخدام LifeWell. تجد خططه في [صفحة الخطط](https://lifewellapp.com/plans).
 
 صفحة Withings+: <a href="https://www.withings.com/us/en/withings-plus" target="_blank" rel="noopener noreferrer nofollow">موقع Withings+</a>.

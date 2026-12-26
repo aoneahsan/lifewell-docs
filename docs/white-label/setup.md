@@ -11,7 +11,7 @@ last_update:
 
 # Setting up a licensed copy
 
-1. **You pay** on the [pricing page](https://lifewell.aoneahsan.com/white-label/pricing), or we send a quote when payment is not open.
+1. **You pay** on the [pricing page](https://lifewellapp.com/white-label/pricing), or we send a quote when payment is not open.
    You pay by bank transfer to our Wise account and send the transfer reference; the licence is issued once we
    confirm it. You return to a page that reads your order once.
 2. **An email arrives** with your licence key and its certificate. Keep it: renewals ask for the key.

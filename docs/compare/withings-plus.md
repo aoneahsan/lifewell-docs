@@ -14,7 +14,7 @@ Withings+ sits on top of Withings scales and watches. It turns their readings in
 
 LifeWell is for people who record by hand and own none of the hardware, with health kept alongside the people and memories of their life.
 
-Last checked 2026-12-20. Compare them on [LifeWell and Withings+](https://lifewell.aoneahsan.com/compare/withings-plus).
+Last checked 2026-12-20. Compare them on [LifeWell and Withings+](https://lifewellapp.com/compare/withings-plus).
 
 ## If you are moving off the devices
 
@@ -42,6 +42,6 @@ The Withings+ page did not mention a record per person, a family tree, memories,
 | Withings app | Free (free tier shown in the comparison table) | <a href="https://www.withings.com/us/en/withings-plus" target="_blank" rel="noopener noreferrer nofollow">their page</a> |
 | Withings+ | $9.95 a month (or $99.50/year; first month free for new subscribers) | <a href="https://www.withings.com/us/en/withings-plus" target="_blank" rel="noopener noreferrer nofollow">their page</a> |
 
-No device to buy for LifeWell. Its plans: the [plans page](https://lifewell.aoneahsan.com/plans).
+No device to buy for LifeWell. Its plans: the [plans page](https://lifewellapp.com/plans).
 
 The Withings+ page: <a href="https://www.withings.com/us/en/withings-plus" target="_blank" rel="noopener noreferrer nofollow">Withings+ website</a>.

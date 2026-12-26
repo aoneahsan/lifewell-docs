@@ -63,7 +63,7 @@ Cursor vous demande de vous connecter à sa première utilisation.
 
 ## Que demande la page d’autorisation ? \{#what-does-the-consent-page-ask}
 
-Avant tout accès à votre dossier, LifeWell affiche à `https://lifewell.aoneahsan.com/oauth/consent` :
+Avant tout accès à votre dossier, LifeWell affiche à `https://lifewellapp.com/oauth/consent` :
 
 - **l’application qui demande l’accès** et l’adresse vers laquelle elle vous renverra ;
 - **le compte LifeWell concerné** — à vérifier si vous en avez plusieurs ;

@@ -63,7 +63,7 @@ claude mcp add --transport http lifewell https://mednqghfhaazsikbmtiz.supabase.c
 
 ## Что спрашивает страница разрешения?
 
-Прежде чем помощник получит доступ к журналу, LifeWell по адресу `https://lifewell.aoneahsan.com/oauth/consent` показывает:
+Прежде чем помощник получит доступ к журналу, LifeWell по адресу `https://lifewellapp.com/oauth/consent` показывает:
 
 - **какое приложение запрашивает доступ** и адрес возврата;
 - **к какой учётной записи LifeWell** оно подключится — проверьте, если у вас их несколько;

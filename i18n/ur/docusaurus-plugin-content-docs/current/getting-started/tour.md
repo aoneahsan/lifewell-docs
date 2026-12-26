@@ -24,7 +24,7 @@ sidebar_label: "مختصر تعارف"
 | کنٹرول | کیا کرتا ہے |
 |---|---|
 | صفحے کی رہنمائی | ستارے کے پاس نشان۔ موجودہ صفحے کا مختصر تعارف؛ [صفحے کی رہنمائی اور عملی تعارف](./tours-and-walkthrough.md) دیکھیں۔ |
-| تلاش | ریکارڈ میں تلاش کھولتا ہے۔ [ابھی بن رہی ہے](../features/search.md)۔ |
+| تلاش | اپنے ریکارڈ، اپنی گفتگوؤں، اور ان گروپوں کی پوسٹس میں تلاش جن میں آپ شامل ہوئے ہیں۔ [تلاش](../features/search.md) دیکھیں۔ |
 | اطلاعات | ایپ کی بھیجی ہوئی باتیں: یاد دہانیاں، اشتراک کی سرگرمی، منتظم کے پیغامات۔ |
 | ظاہری شکل | ایک نشان، ایک پینل، تمام ظاہری ترتیبات۔ [ظاہری شکل](../concepts/appearance.md) دیکھیں۔ |
 | آپ کا اکاؤنٹ | پروفائل، منصوبہ، ترتیبات، لاگ آؤٹ۔ |
@@ -46,9 +46,9 @@ sidebar_label: "مختصر تعارف"
 ## صاف جواب کہاں ہیں؟
 
 چار عوامی صفحات وہ باتیں بتاتے ہیں جو کوئی اپنی زندگی کا ریکارڈ ایپ میں رکھنے سے پہلے پوچھتا ہے:
-[`/privacy`](https://lifewell.aoneahsan.com/privacy) ·
-[`/terms`](https://lifewell.aoneahsan.com/terms) ·
-[`/permissions`](https://lifewell.aoneahsan.com/permissions) ·
-[`/delete-account`](https://lifewell.aoneahsan.com/delete-account)۔
+[`/privacy`](https://lifewellapp.com/privacy) ·
+[`/terms`](https://lifewellapp.com/terms) ·
+[`/permissions`](https://lifewellapp.com/permissions) ·
+[`/delete-account`](https://lifewellapp.com/delete-account)۔
 
 یہ صفحات پڑھنے کے لیے لکھے گئے ہیں، صرف قانونی خانہ پُری کے لیے نہیں: مشکل اصطلاحات یا شقوں کی گنتی نہیں، اور ایسا جملہ نہیں جسے دو بار پڑھنا پڑے۔

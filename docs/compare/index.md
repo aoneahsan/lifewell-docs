@@ -10,7 +10,7 @@ last_update:
 
 # Moving to LifeWell from another app
 
-**Pick what you use now and follow its steps.** Facts on each guide come from that product's own pages and carry the date we checked them. The side-by-side version is on the [comparison hub](https://lifewell.aoneahsan.com/compare).
+**Pick what you use now and follow its steps.** Facts on each guide come from that product's own pages and carry the date we checked them. The side-by-side version is on the [comparison hub](https://lifewellapp.com/compare).
 
 ## Family memories and family tree
 

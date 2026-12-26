@@ -14,11 +14,11 @@ last_update:
 
 LifeWell لمن يستخدم Android أو الويب ويريد حفظ سجله الصحي إلى جانب الأشخاص والذكريات والمواعيد في حياته.
 
-آخر مراجعة في 2026-12-20. [مقارنة LifeWell وApple Health مع المصادر](https://lifewell.aoneahsan.com/compare/apple-health).
+آخر مراجعة في 2026-12-20. [مقارنة LifeWell وApple Health مع المصادر](https://lifewellapp.com/compare/apple-health).
 
 ## من سجل iPhone إلى LifeWell \{#from-an-iphone-record-to-lifewell}
 
-1. ثبّت [تطبيق Android](/getting-started/install-android)، أو افتح [lifewell.aoneahsan.com](https://lifewell.aoneahsan.com) في Safari على iPhone. لا يوجد تطبيق iPhone مستقل.
+1. ثبّت [تطبيق Android](/getting-started/install-android)، أو افتح [lifewellapp.com](https://lifewellapp.com) في Safari على iPhone. لا يوجد تطبيق iPhone مستقل.
 2. [سجّل الدخول](/getting-started/first-run).
 3. انقل أدويتك من Apple Health إلى [الصحة](/domains/health) مع الجرعات والمواعيد.
 4. أدخل القراءات التي تريد حفظها يدوياً في متابعات الوزن وضغط الدم ومعدل النبض. لا يقرأ LifeWell بيانات Apple Health أو الساعة.

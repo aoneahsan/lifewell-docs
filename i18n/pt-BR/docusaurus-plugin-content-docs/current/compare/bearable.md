@@ -14,7 +14,7 @@ O Bearable ajuda quem vive com condições de longa duração a acompanhar, ao l
 
 O LifeWell mantém o registro de saúde ao lado do restante da vida: pessoas, memórias e compromissos.
 
-Última conferência: 20/12/2026. Veja [Bearable e LifeWell lado a lado](https://lifewell.aoneahsan.com/compare/bearable).
+Última conferência: 20/12/2026. Veja [Bearable e LifeWell lado a lado](https://lifewellapp.com/compare/bearable).
 
 ## Sair do Bearable com seu histórico
 
@@ -42,6 +42,6 @@ As páginas consultadas do Bearable não declaravam registro por pessoa, árvore
 | Gratuito | Grátis, com a maioria dos recursos | <a href="https://bearable.app/pricing" target="_blank" rel="noopener noreferrer nofollow">página oficial</a> |
 | Assinatura | US$ 34,99 por ano ou US$ 6,99 por mês; o valor anual frequentemente cai para US$ 18,99 em promoção | <a href="https://bearable.app/pricing" target="_blank" rel="noopener noreferrer nofollow">página oficial</a> |
 
-Para os preços do LifeWell, veja a [página de planos](https://lifewell.aoneahsan.com/plans).
+Para os preços do LifeWell, veja a [página de planos](https://lifewellapp.com/plans).
 
 Confira os valores atuais na fonte: <a href="https://bearable.app/" target="_blank" rel="noopener noreferrer nofollow">site do Bearable</a>.

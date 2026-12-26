@@ -14,7 +14,7 @@ FamilyAlbum — бесплатный альбом фотографий и вид
 
 LifeWell помещает альбом в журнал всей семьи. Рядом со снимками находятся дерево, заметки о здоровье и встречи.
 
-Последняя проверка: 20 декабря 2026 г. Полное сравнение: [LifeWell и FamilyAlbum](https://lifewell.aoneahsan.com/compare/familyalbum).
+Последняя проверка: 20 декабря 2026 г. Полное сравнение: [LifeWell и FamilyAlbum](https://lifewellapp.com/compare/familyalbum).
 
 ## Перенос детского альбома
 
@@ -44,6 +44,6 @@ LifeWell помещает альбом в журнал всей семьи. Ря
 | Premium Family | $5.99 в месяц или $59 в год | <a href="https://family-album.com/premium" target="_blank" rel="noopener noreferrer nofollow">страница планов</a> |
 | Premium Family Pro | $10.99 в месяц или $109 в год | <a href="https://family-album.com/premium" target="_blank" rel="noopener noreferrer nofollow">страница планов</a> |
 
-Планы LifeWell Free, Pro и Family с их возможностями — на [странице планов](https://lifewell.aoneahsan.com/plans).
+Планы LifeWell Free, Pro и Family с их возможностями — на [странице планов](https://lifewellapp.com/plans).
 
 Сайт FamilyAlbum: <a href="https://family-album.com/" target="_blank" rel="noopener noreferrer nofollow">family-album.com</a>.

@@ -38,10 +38,10 @@ Los puntos por registro confirmado, la insignia, el umbral, el número de meses,
 
 Los umbrales y límites exactos solo se muestran a quienes han iniciado sesión. Son datos que facilitarían el abuso del programa si fueran públicos.
 
-## Situación actual \{#where-it-stands-today}
+## Dónde está tu enlace \{#where-it-stands-today}
 
-:::warning[La pantalla para miembros todavía está en desarrollo]
-La parte del servidor ya funciona: el registro de invitaciones, la confirmación, la concesión de puntos y recompensas, la ampliación del plan de pago y los controles de administración de las siete cifras. **Aún no existe la pantalla donde podrías consultar tu código y el número de invitaciones.** Por ahora, no hay ninguna pantalla de la aplicación que puedas abrir para hacerlo.
-:::
+Está en **Logros**, en **Invitar a alguien**. Cualquier persona que abra este enlace y cree una cuenta contará cuando confirme su correo. Nunca se muestra quién se unió; solo el total.
 
-Cuando esté disponible, las invitaciones y sus recompensas aparecerán en [la exportación](../reference/export-format.md) como **Personas que invitaste** y **Recompensas de tus invitaciones**.
+Si la página dice *Las invitaciones están desactivadas por ahora*, las invitaciones anteriores no cambian y conservas las insignias que obtuviste.
+
+Las invitaciones y sus recompensas aparecen en [la exportación](../reference/export-format.md) como **Personas que invitaste** y **Recompensas de tus invitaciones**.

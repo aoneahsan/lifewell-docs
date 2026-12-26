@@ -8,7 +8,7 @@ sidebar_position: 11
 
 # Ferramentas e calculadoras
 
-[`/tools`](https://lifewell.aoneahsan.com/tools) é um diretório. A maioria dos itens leva ao [ZTools](https://ztools.zaions.com), um site separado de calculadoras que não guardam registros; o cartão abre a página exata da ferramenta.
+[`/tools`](https://lifewellapp.com/tools) é um diretório. A maioria dos itens leva ao [ZTools](https://ztools.zaions.com), um site separado de calculadoras que não guardam registros; o cartão abre a página exata da ferramenta.
 
 Essa separação é deliberada. Uma calculadora que já existe e recebe manutenção em outro lugar não precisa ser criada de novo aqui.
 
@@ -33,7 +33,7 @@ O contrato completo está em [Endereços que não mudam](../reference/addresses.
 
 ## `/health-tools`
 
-[`/health-tools`](https://lifewell.aoneahsan.com/health-tools) lista os registros de saúde que você pode guardar no LifeWell.
+[`/health-tools`](https://lifewellapp.com/health-tools) lista os registros de saúde que você pode guardar no LifeWell.
 
 :::note[Os números de popularidade foram retirados]
 A versão 2.x desta página mostrava um volume de buscas ao lado de cada ferramenta — números como *3,2 milhões* sem fonte, usados para ordenar a lista. Eram números inventados. Eles não estão na versão 3.0.0, e a ordem agora segue um critério verificável.

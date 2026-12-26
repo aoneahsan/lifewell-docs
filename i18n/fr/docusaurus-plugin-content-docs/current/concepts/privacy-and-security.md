@@ -14,7 +14,7 @@ Voici la version complète, y compris ce qu’une page promotionnelle préférer
 
 Google uniquement. Il n’y a aucun champ de mot de passe : **nous n’en voyons ni n’en conservons aucun**, puisqu’il n’y en a pas à conserver.
 
-Sur le Web, la session se trouve dans le stockage du navigateur ; sur Android, dans l’espace sécurisé de la plateforme. Se déconnecter partout termine toutes les sessions, pas seulement celle de l’appareil présent.
+Sur le Web, la session se trouve dans le stockage du navigateur ; sur Android, dans l’espace sécurisé de la plateforme. Se déconnecter ne change rien en dehors de cet appareil. **Paramètres → Sécurité** propose **Déconnecter tous les autres appareils**.
 
 ## Ce qui empêche un autre compte de lire votre dossier \{#what-stops-another-account-reading-your-record}
 
@@ -41,7 +41,7 @@ Quatre services, chacun désactivé si sa clé manque :
 
 Les filtres sont testés en y soumettant de vrais identifiants : le test échoue si l’un survit. Lire seulement le code d’un filtre ne suffirait pas à repérer sa régression.
 
-La relecture de session mérite une attention particulière : elle enregistre une interface, pas seulement un événement. Les éléments sensibles sont marqués pour être masqués dans l’enregistrement.
+Microsoft Clarity enregistre certaines pages publiques quand votre compte n’est pas ouvert ; il n’est pas chargé dans votre dossier et ne reçoit aucun identifiant de compte LifeWell.
 
 :::note[Firebase Analytics n’est pas interdit, contrairement à ce qu’indiquait cette page]
 Une ancienne version de cette documentation prétendait que Firebase Analytics était interdit et remplacé. C’était faux. Google Analytics 4 **est** la propriété Firebase Analytics — une propriété, deux façons de la consulter — et fonctionne aux côtés d’Amplitude, de Clarity et de Sentry. Ces quatre services forment l’ensemble des outils de mesure. La phrase précédente donnait une fausse idée de ce que le produit fait.
@@ -49,7 +49,7 @@ Une ancienne version de cette documentation prétendait que Firebase Analytics �
 
 ## Autorisations \{#permissions}
 
-[`/permissions`](https://lifewell.aoneahsan.com/permissions) liste toutes les autorisations déclarées et leur raison. La liste est courte et vérifiée dans le manifeste Android fusionné, pas seulement dans les intentions du projet : les extensions ajoutent parfois des autorisations sans qu’une personne les ait choisies.
+[`/permissions`](https://lifewellapp.com/permissions) liste toutes les autorisations déclarées et leur raison. La liste est courte et vérifiée dans le manifeste Android fusionné, pas seulement dans les intentions du projet : les extensions ajoutent parfois des autorisations sans qu’une personne les ait choisies.
 
 Aucune autorisation n’est demandée pour les SMS ou l’historique des appels.
 
@@ -76,4 +76,4 @@ Une place payée par quelqu’un d’autre change votre offre, rien de plus. La 
 
 [Exporter une copie](../your-data/export.md) · [Supprimer votre dossier](../your-data/delete.md) · [Où se trouve votre dossier](../your-data/where-it-lives.md).
 
-Les pages juridiques sont [`/privacy`](https://lifewell.aoneahsan.com/privacy) et [`/terms`](https://lifewell.aoneahsan.com/terms). Elles sont écrites pour être lues, pas pour être endurées.
+Les pages juridiques sont [`/privacy`](https://lifewellapp.com/privacy) et [`/terms`](https://lifewellapp.com/terms). Elles sont écrites pour être lues, pas pour être endurées.

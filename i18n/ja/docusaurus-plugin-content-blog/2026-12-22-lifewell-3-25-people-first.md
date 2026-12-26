@@ -4,7 +4,7 @@ title: "LifeWell 3.25：人から始まる構成、ツアー、ジョブ"
 authors:
   - name: "LifeWellチーム"
     title: "LifeWellを開発・保守するチーム"
-    url: https://lifewell.aoneahsan.com
+    url: https://lifewellapp.com
     image_url: /img/logo.svg
 topics: [lifewell, release]
 description: "2026年10月の LifeWell 3.23 から 3.25 までの変更点。メニューは人から始まり、ページには短いツアーが付き、時間のかかるエクスポートはジョブで待ちます。"
@@ -22,7 +22,7 @@ description: "2026年10月の LifeWell 3.23 から 3.25 までの変更点。メ
 
 ## 大切なページにツアー
 
-ヘッダーにツアーボタンがあり、大切なページは初めて開いたときに一度だけヒントを表示します。ツアーはスマートフォンでもパソコンでも、スキップ、終了、どの手順からでも再開できます。アプリ全体を一度に見たいときは、[LifeWell のしくみ](https://lifewell.aoneahsan.com/how-lifewell-works)が実際の画面で六つの画面をたどります。詳しくは[ページツアーと操作ガイド](/getting-started/tours-and-walkthrough)をご覧ください。
+ヘッダーにツアーボタンがあり、大切なページは初めて開いたときに一度だけヒントを表示します。ツアーはスマートフォンでもパソコンでも、スキップ、終了、どの手順からでも再開できます。アプリ全体を一度に見たいときは、[LifeWell のしくみ](https://lifewellapp.com/how-lifewell-works)が実際の画面で六つの画面をたどります。詳しくは[ページツアーと操作ガイド](/getting-started/tours-and-walkthrough)をご覧ください。
 
 ## ジョブ
 

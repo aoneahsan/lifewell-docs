@@ -24,7 +24,7 @@ sidebar_label: "短いツアー"
 | 操作 | できること |
 |---|---|
 | ページツアー | 星の横にある道しるべのボタンです。開いているページを短く案内します。[ページツアーと操作ガイド](./tours-and-walkthrough.md)をご覧ください |
-| 検索 | 記録の検索を開きます。[現在開発中](../features/search.md)です |
+| 検索 | 自分の記録、参加している会話、参加したグループの投稿を検索できます。[検索](../features/search.md)をご覧ください |
 | 通知 | リマインダー、共有の動き、管理者からのお知らせを表示します |
 | 表示設定 | 1つのアイコンから、すべての表示設定を開きます。[表示設定](../concepts/appearance.md)をご覧ください |
 | アカウント | プロフィール、プラン、設定、ログアウトを開きます |
@@ -45,6 +45,6 @@ sidebar_label: "短いツアー"
 
 ## 信頼する前に読める説明
 
-人生の記録を預ける前に知りたいことは、公開された次の4ページで確認できます。[プライバシー](https://lifewell.aoneahsan.com/privacy) · [利用規約](https://lifewell.aoneahsan.com/terms) · [権限](https://lifewell.aoneahsan.com/permissions) · [アカウント削除](https://lifewell.aoneahsan.com/delete-account)。
+人生の記録を預ける前に知りたいことは、公開された次の4ページで確認できます。[プライバシー](https://lifewellapp.com/privacy) · [利用規約](https://lifewellapp.com/terms) · [権限](https://lifewellapp.com/permissions) · [アカウント削除](https://lifewellapp.com/delete-account)。
 
 定義語を大文字で並べたり、条項番号を付けたり、読み直さないと分からない文にしたりせず、読める説明を目指しています。

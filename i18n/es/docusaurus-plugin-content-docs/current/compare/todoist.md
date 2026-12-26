@@ -14,7 +14,7 @@ Todoist es una lista de pendientes con tareas del día, proyectos y recordatorio
 
 LifeWell organiza citas ligadas a personas, y los recuerdos, árboles y datos de salud de esas personas.
 
-Comprobado el 20 de diciembre de 2026. Comparación con fuentes: [LifeWell y Todoist](https://lifewell.aoneahsan.com/compare/todoist).
+Comprobado el 20 de diciembre de 2026. Comparación con fuentes: [LifeWell y Todoist](https://lifewellapp.com/compare/todoist).
 
 ## Utilizar ambas aplicaciones \{#running-both}
 
@@ -40,6 +40,6 @@ La página de precios de Todoist no mencionaba registros por persona, árbol fam
 | Pro | $5 al mes, $60 facturados anualmente | <a href="https://www.todoist.com/pricing" target="_blank" rel="noopener noreferrer nofollow">su página</a> |
 | Business | $8 al mes por usuario, $96 facturados anualmente más impuestos locales | <a href="https://www.todoist.com/pricing" target="_blank" rel="noopener noreferrer nofollow">su página</a> |
 
-Precios de LifeWell: [página de planes](https://lifewell.aoneahsan.com/plans).
+Precios de LifeWell: [página de planes](https://lifewellapp.com/plans).
 
 Precios de Todoist: <a href="https://www.todoist.com/" target="_blank" rel="noopener noreferrer nofollow">sitio de Todoist</a>.

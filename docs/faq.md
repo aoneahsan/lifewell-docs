@@ -47,7 +47,7 @@ additional stored file on the server.
 
 You can delete the live account from **Settings → Your data** after confirming the action. Encrypted manual
 backups may retain earlier data until rotation. If you cannot sign in, the public
-[`/delete-account`](https://lifewell.aoneahsan.com/delete-account) page explains the help route. See
+[`/delete-account`](https://lifewellapp.com/delete-account) page explains the help route. See
 [Delete your record](./your-data/delete.md).
 
 You can also delete one area and keep the rest from **Settings → Your data → Delete a single domain**. The app shows what was removed, table by table. See [Delete one area](./your-data/delete.md#delete-one-area).
@@ -126,5 +126,5 @@ see [Who builds LifeWell](./about/the-developer.md).
 
 ## Something is wrong
 
-[`/contact`](https://lifewell.aoneahsan.com/contact) in the app, or
-[`/support`](https://lifewell.aoneahsan.com/support).
+[`/contact`](https://lifewellapp.com/contact) in the app, or
+[`/support`](https://lifewellapp.com/support).

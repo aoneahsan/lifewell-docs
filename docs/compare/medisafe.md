@@ -14,7 +14,7 @@ Medisafe was built around taking medication on time, with notifications for a ca
 
 LifeWell keeps medications as one page in a wider record of the people, memories and appointments of your life, and its prices are published.
 
-Last checked 2026-12-20. Medisafe and LifeWell on one page: [LifeWell and Medisafe](https://lifewell.aoneahsan.com/compare/medisafe).
+Last checked 2026-12-20. Medisafe and LifeWell on one page: [LifeWell and Medisafe](https://lifewellapp.com/compare/medisafe).
 
 ## Moving a medicine list
 

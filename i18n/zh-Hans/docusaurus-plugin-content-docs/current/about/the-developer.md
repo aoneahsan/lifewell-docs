@@ -18,11 +18,11 @@ sidebar_position: 1
 
 ## 联系我们
 
-使用应用中的 [`/contact`](https://lifewell.aoneahsan.com/contact) 或 [`/support`](https://lifewell.aoneahsan.com/support)。
+使用应用中的 [`/contact`](https://lifewellapp.com/contact) 或 [`/support`](https://lifewellapp.com/support)。
 
 ## 参与建设
 
-如果您想参与测试、撰写文案、审视设计，或提出尚无人想到的建议，可以从 [`/get-involved`](https://lifewell.aoneahsan.com/get-involved) 进入。
+如果您想参与测试、撰写文案、审视设计，或提出尚无人想到的建议，可以从 [`/get-involved`](https://lifewellapp.com/get-involved) 进入。
 
 ## 关于这份文档
 

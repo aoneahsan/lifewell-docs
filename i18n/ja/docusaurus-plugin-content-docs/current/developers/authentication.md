@@ -59,7 +59,7 @@ LifeWellアカウントを削除すると、すべてのトークン、接続済
 
 ## アプリはトークンなしでどう接続しますか？
 
-AIアシスタントと同じくOAuth 2.1を使います。アプリはLifeWellの同意ページ`https://lifewell.aoneahsan.com/oauth/consent`を開き、次の内容を表示します。
+AIアシスタントと同じくOAuth 2.1を使います。アプリはLifeWellの同意ページ`https://lifewellapp.com/oauth/consent`を開き、次の内容を表示します。
 
 - アプリ名と、承認後に戻るURL。
 - 接続するLifeWellアカウント。

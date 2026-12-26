@@ -8,7 +8,7 @@ sidebar_position: 11
 
 # Tools and calculators
 
-[`/tools`](https://lifewell.aoneahsan.com/tools) is a directory. Most of what it lists is on
+[`/tools`](https://lifewellapp.com/tools) is a directory. Most of what it lists is on
 [ZTools](https://ztools.zaions.com), a separate site of stateless calculators, and the card takes you there.
 
 That is deliberate. A calculator that already exists somewhere maintained does not get written a second time
@@ -35,7 +35,7 @@ The complete contract is in [Addresses that do not move](../reference/addresses.
 
 ## `/health-tools`
 
-[`/health-tools`](https://lifewell.aoneahsan.com/health-tools) indexes health records you can keep in LifeWell.
+[`/health-tools`](https://lifewellapp.com/health-tools) indexes health records you can keep in LifeWell.
 
 :::note[The popularity figures are gone]
 The 2.x version of this page listed a search-volume figure beside each tool — numbers like *3.2M* that had no

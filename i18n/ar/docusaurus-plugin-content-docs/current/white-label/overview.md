@@ -13,7 +13,7 @@ last_update:
 
 يتيح الترخيص بعلامتك لمؤسسة أن تقدم LifeWell لأفرادها باسمها وشعارها وألوانها على كل شاشة. نستضيفه على نطاقك ونبقيه محدثاً. تبقى الشيفرة المصدرية لدينا ما لم تشترها بالكامل.
 
-الأسعار ونموذج الشراء على [صفحات الترخيص](https://lifewell.aoneahsan.com/white-label). يشرح هذا القسم ما تحصل عليه دون تكرار الأرقام، لأن صفحة الأسعار تقرؤها مباشرة.
+الأسعار ونموذج الشراء على [صفحات الترخيص](https://lifewellapp.com/white-label). يشرح هذا القسم ما تحصل عليه دون تكرار الأرقام، لأن صفحة الأسعار تقرؤها مباشرة.
 
 ## لمن يناسب؟ \{#who-it-suits}
 
@@ -27,12 +27,12 @@ last_update:
 | من يشغله | نحن | أنت |
 | الحصرية | لا؛ يمكننا ترخيصه لآخرين | نعم؛ نتوقف عن بيع LifeWell لغيرك |
 | التحديثات | ستة أشهر، ثم تجديد | ستة أشهر، ثم تجديد |
-| السعر | [بحسب المنصة](https://lifewell.aoneahsan.com/white-label/pricing) | [دفعة شراء](https://lifewell.aoneahsan.com/white-label/buyout)، مع إتاوة 7% من إجمالي الإيراد ما دام يحقق إيراداً |
+| السعر | [بحسب المنصة](https://lifewellapp.com/white-label/pricing) | [دفعة شراء](https://lifewellapp.com/white-label/buyout)، مع إتاوة 7% من إجمالي الإيراد ما دام يحقق إيراداً |
 
-التغييرات الخاصة بنسختك وحدها [عمل مخصص](https://lifewell.aoneahsan.com/white-label/custom-work) نسعره على حدة.
+التغييرات الخاصة بنسختك وحدها [عمل مخصص](https://lifewellapp.com/white-label/custom-work) نسعره على حدة.
 
 ## ما الذي لا يتغير؟ \{#what-does-not-change}
 
 يحتفظ مستخدمو نسختك بحقوق أي مستخدم لـLifeWell: ما يدخلونه ملك لهم، ويمكنهم تصديره كاملاً وحذف حساباتهم بأنفسهم. ولا يتحول التطبيق إلى متتبع صحي أو جهاز طبي أو سجل سريري؛ ولا يجوز تقديم النسخة المرخصة بهذه الصفة.
 
-الترخيص بلغة بسيطة: [شروط الترخيص](https://lifewell.aoneahsan.com/white-label/license-terms). والاتفاق الكامل: [شروط الخدمة](https://lifewell.aoneahsan.com/terms#t-whitelabel).
+الترخيص بلغة بسيطة: [شروط الترخيص](https://lifewellapp.com/white-label/license-terms). والاتفاق الكامل: [شروط الخدمة](https://lifewellapp.com/terms#t-whitelabel).

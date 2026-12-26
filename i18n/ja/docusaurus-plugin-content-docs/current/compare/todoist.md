@@ -14,7 +14,7 @@ Todoistは今日のタスク、プロジェクト、リマインダーを扱うT
 
 LifeWellは人に関わる予定と、その人の思い出、家系図、健康記録のためのものです。
 
-最終確認日：2026-12-20。出典付きの比較は[LifeWellとTodoist](https://lifewell.aoneahsan.com/compare/todoist)をご覧ください。
+最終確認日：2026-12-20。出典付きの比較は[LifeWellとTodoist](https://lifewellapp.com/compare/todoist)をご覧ください。
 
 ## 両方を使う
 
@@ -40,6 +40,6 @@ Todoistの価格ページには、人物ごとの記録、家系図、思い出�
 | Pro | 月額$5（年払いは$60） | <a href="https://www.todoist.com/pricing" target="_blank" rel="noopener noreferrer nofollow">出典</a> |
 | Business | 1人あたり月額$8（年払いは$96。地域の税が別途加算） | <a href="https://www.todoist.com/pricing" target="_blank" rel="noopener noreferrer nofollow">出典</a> |
 
-LifeWellの料金は[プランページ](https://lifewell.aoneahsan.com/plans)をご覧ください。
+LifeWellの料金は[プランページ](https://lifewellapp.com/plans)をご覧ください。
 
 Todoistの価格ページ：<a href="https://www.todoist.com/" target="_blank" rel="noopener noreferrer nofollow">TodoistのWebサイト</a>。

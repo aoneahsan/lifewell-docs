@@ -14,7 +14,7 @@ FamilyAlbum is a free, unlimited photo and video album for a child, sorted by mo
 
 LifeWell puts the album inside a record of the whole family. The tree, the health notes and the appointments sit beside the photos.
 
-Last checked 2026-12-20. The full comparison: [LifeWell and FamilyAlbum](https://lifewell.aoneahsan.com/compare/familyalbum).
+Last checked 2026-12-20. The full comparison: [LifeWell and FamilyAlbum](https://lifewellapp.com/compare/familyalbum).
 
 ## Bringing a child's album across
 
@@ -44,6 +44,6 @@ FamilyAlbum's pages did not mention a record per person, a family tree, speaking
 | Premium Family | $5.99 a month (or $59/year) | <a href="https://family-album.com/premium" target="_blank" rel="noopener noreferrer nofollow">their page</a> |
 | Premium Family Pro | $10.99 a month (or $109/year) | <a href="https://family-album.com/premium" target="_blank" rel="noopener noreferrer nofollow">their page</a> |
 
-Free, Pro and Family, with what each one holds: the LifeWell [plans page](https://lifewell.aoneahsan.com/plans).
+Free, Pro and Family, with what each one holds: the LifeWell [plans page](https://lifewellapp.com/plans).
 
 FamilyAlbum's site: <a href="https://family-album.com/" target="_blank" rel="noopener noreferrer nofollow">FamilyAlbum website</a>.

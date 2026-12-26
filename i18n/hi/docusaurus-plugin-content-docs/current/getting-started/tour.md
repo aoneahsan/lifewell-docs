@@ -24,7 +24,7 @@ sidebar_label: "छोटा परिचय"
 | नियंत्रण | क्या करता है |
 |---|---|
 | पेज टूर | तारे के पास संकेत बटन; खुले पेज का छोटा परिचय। [पेज टूर और मार्गदर्शिका](./tours-and-walkthrough.md) देखें |
-| खोज | रिकॉर्ड की खोज खोलती है। [अभी बन रही है](../features/search.md) |
+| खोज | अपने रिकॉर्ड में, अपनी बातचीत में और उन समूहों की पोस्ट में खोजें जिनमें आप हैं। [खोज](../features/search.md) देखें |
 | सूचनाएँ | ऐप ने जो भेजा—रिमाइंडर, साझा करने की गतिविधि, एडमिन सूचना |
 | रूप-रंग | एक आइकन, एक पैनल, रूप की हर सेटिंग। [रूप-रंग](../concepts/appearance.md) देखें |
 | आपका खाता | प्रोफ़ाइल, प्लान, सेटिंग्स, साइन आउट |
@@ -45,6 +45,6 @@ sidebar_label: "छोटा परिचय"
 
 ## भरोसा करने से पहले सीधे जवाब कहाँ मिलेंगे
 
-चार सार्वजनिक पेज उन बातों का जवाब देते हैं जिन्हें लोग अपने जीवन का रिकॉर्ड ऐप को देने से पहले पूछते हैं: [`/privacy`](https://lifewell.aoneahsan.com/privacy) · [`/terms`](https://lifewell.aoneahsan.com/terms) · [`/permissions`](https://lifewell.aoneahsan.com/permissions) · [`/delete-account`](https://lifewell.aoneahsan.com/delete-account)।
+चार सार्वजनिक पेज उन बातों का जवाब देते हैं जिन्हें लोग अपने जीवन का रिकॉर्ड ऐप को देने से पहले पूछते हैं: [`/privacy`](https://lifewellapp.com/privacy) · [`/terms`](https://lifewellapp.com/terms) · [`/permissions`](https://lifewellapp.com/permissions) · [`/delete-account`](https://lifewellapp.com/delete-account)।
 
 ये पढ़ने के लिए लिखे गए हैं—भारी कानूनी शब्द, धारा की गिनती या दोबारा पढ़ना पड़े ऐसा वाक्य नहीं।

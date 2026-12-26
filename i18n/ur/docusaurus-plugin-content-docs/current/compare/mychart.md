@@ -14,7 +14,7 @@ last_update:
 
 LifeWell وہ ریکارڈ ہے جو آپ خود رکھتے ہیں، مختلف کلینکس کے لیے، اور اس کے ساتھ اپنی زندگی کے لوگ اور یادیں بھی رکھتے ہیں۔
 
-آخری جانچ 2026-12-22 کو ہوئی۔ دونوں کا موازنہ: [LifeWell اور MyChart](https://lifewell.aoneahsan.com/compare/mychart)۔
+آخری جانچ 2026-12-22 کو ہوئی۔ دونوں کا موازنہ: [LifeWell اور MyChart](https://lifewellapp.com/compare/mychart)۔
 
 ## MyChart کے ساتھ اپنی نقل رکھنا {/* #keeping-your-own-copy-beside-mychart */}
 

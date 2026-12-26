@@ -14,7 +14,7 @@ Day One 是每日写作的日记应用，提供端到端加密、写作提示、
 
 LifeWell 会把一段回忆放在与之有关的人物名下；免费方案也不限于每条记录只放一张照片。
 
-最后核查：2026-12-20。并列对比见 [LifeWell 与 Day One](https://lifewell.aoneahsan.com/compare/day-one)。
+最后核查：2026-12-20。并列对比见 [LifeWell 与 Day One](https://lifewellapp.com/compare/day-one)。
 
 ## 把日记条目整理成回忆
 
@@ -48,6 +48,6 @@ Day One 定价页没有说明是否支持每人一份记录、家族树、预约
 | Silver | 每年 $49.99 | <a href="https://dayoneapp.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">来源</a> |
 | Gold | 每年 $74.99 | <a href="https://dayoneapp.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">来源</a> |
 
-LifeWell 各方案及其额度见[方案页面](https://lifewell.aoneahsan.com/plans)。
+LifeWell 各方案及其额度见[方案页面](https://lifewellapp.com/plans)。
 
 Day One 定价来源：<a href="https://dayoneapp.com/" target="_blank" rel="noopener noreferrer nofollow">Day One 网站</a>。

@@ -14,7 +14,7 @@ O Covve serve a quem volta de eventos com uma pilha de cartões de visita. Ele d
 
 O LifeWell é para as pessoas que não são oportunidades de negócio: família e amigos, com memórias, árvore e saúde num registro gratuito.
 
-Última conferência: 20/12/2026. A comparação completa está em [LifeWell e Covve](https://lifewell.aoneahsan.com/compare/covve).
+Última conferência: 20/12/2026. A comparação completa está em [LifeWell e Covve](https://lifewellapp.com/compare/covve).
 
 ## Levar os contatos pessoais do Covve
 
@@ -43,6 +43,6 @@ A página de preços do Covve não declarava árvore genealógica, memórias, en
 | Pro | US$ 16,59 por vaga por mês com cobrança anual, ou US$ 20 por vaga por mês com cobrança mensal | <a href="https://www.covve.com/pricing" target="_blank" rel="noopener noreferrer nofollow">página oficial</a> |
 | Enterprise | Valor não informado; somente mediante orçamento | <a href="https://www.covve.com/pricing" target="_blank" rel="noopener noreferrer nofollow">página oficial</a> |
 
-Os planos do LifeWell, inclusive o Gratuito, estão na [página de planos](https://lifewell.aoneahsan.com/plans).
+Os planos do LifeWell, inclusive o Gratuito, estão na [página de planos](https://lifewellapp.com/plans).
 
 Confira os valores atuais: <a href="https://www.covve.com/" target="_blank" rel="noopener noreferrer nofollow">site do Covve</a>.

@@ -10,7 +10,7 @@ last_update:
 
 # Migrar para o LifeWell de outro aplicativo
 
-**Escolha o aplicativo que usa hoje e siga as etapas.** Os fatos de cada guia vêm das páginas do próprio produto, com a data em que foram conferidos. A comparação lado a lado está na [central de comparações](https://lifewell.aoneahsan.com/compare).
+**Escolha o aplicativo que usa hoje e siga as etapas.** Os fatos de cada guia vêm das páginas do próprio produto, com a data em que foram conferidos. A comparação lado a lado está na [central de comparações](https://lifewellapp.com/compare).
 
 ## Memórias e árvores de família
 

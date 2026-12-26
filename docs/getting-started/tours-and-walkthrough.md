@@ -33,7 +33,7 @@ walks you through that page, one step at a time.
 6. Yours to keep, or to delete
 
 You reach it from the footer of the menu — the sidebar on a desktop, the **More** menu on a phone — or at
-[lifewell.aoneahsan.com/how-lifewell-works](https://lifewell.aoneahsan.com/how-lifewell-works).
+[lifewellapp.com/how-lifewell-works](https://lifewellapp.com/how-lifewell-works).
 
 ## Jobs
 

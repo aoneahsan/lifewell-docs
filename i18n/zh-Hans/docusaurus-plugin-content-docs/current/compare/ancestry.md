@@ -14,7 +14,7 @@ Ancestry 是付费的家族史研究服务。它的长处是档案：记录线�
 
 LifeWell 完全不做历史研究。它免费保存您真正认识的人，以及与他们有关的回忆和预约。
 
-最后核查：2026-12-20。下表每行都链接到来源；完整对比见 [LifeWell 与 Ancestry](https://lifewell.aoneahsan.com/compare/ancestry)。
+最后核查：2026-12-20。下表每行都链接到来源；完整对比见 [LifeWell 与 Ancestry](https://lifewellapp.com/compare/ancestry)。
 
 ## 从 Ancestry 家族树转到 LifeWell 记录
 
@@ -48,6 +48,6 @@ Ancestry 的订阅页面未提到每人一份记录、带日期和地点的回�
 | World Explorer | 每月 $39.99；六个月优惠价每月 $24.83（通常为 $32.99），按月付款，须连续订阅六个月 | <a href="https://www.ancestry.com/offers/subscribe" target="_blank" rel="noopener noreferrer nofollow">来源</a> |
 | All Access | 当前月度优惠价 $54.99（通常为 $59.99）；六个月优惠价每月 $39.83（通常为 $49.99），按月付款，须连续订阅六个月 | <a href="https://www.ancestry.com/offers/subscribe" target="_blank" rel="noopener noreferrer nofollow">来源</a> |
 
-LifeWell 包括免费方案在内的价格见[方案页面](https://lifewell.aoneahsan.com/plans)。
+LifeWell 包括免费方案在内的价格见[方案页面](https://lifewellapp.com/plans)。
 
 Ancestry 经常更改优惠，最新信息请以来源为准：<a href="https://www.ancestry.com/" target="_blank" rel="noopener noreferrer nofollow">Ancestry 网站</a>。

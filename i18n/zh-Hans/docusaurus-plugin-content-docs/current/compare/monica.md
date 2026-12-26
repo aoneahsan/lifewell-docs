@@ -14,7 +14,7 @@ Monica 是开源的个人联系人管理工具，可以免费放在自己的服�
 
 LifeWell 是现在就能在 Android 或网页上使用的托管应用，可在这些人物名下加入回忆、家族树和健康记录。
 
-最后核查：2026-12-20。附来源的对比见 [LifeWell 与 Monica](https://lifewell.aoneahsan.com/compare/monica)。
+最后核查：2026-12-20。附来源的对比见 [LifeWell 与 Monica](https://lifewellapp.com/compare/monica)。
 
 ## 从 Monica 移出人物
 
@@ -48,6 +48,6 @@ LifeWell 没有 iPhone 应用。
 | 托管版 | 每月 $9 或每年 $90，联系人和提醒数量不限 | <a href="https://www.monicahq.com/en/pricing/" target="_blank" rel="noopener noreferrer nofollow">来源</a> |
 | 终身方案 | 一次性支付 $250，使用托管版 | <a href="https://www.monicahq.com/en/pricing/" target="_blank" rel="noopener noreferrer nofollow">来源</a> |
 
-LifeWell 各方案见[方案页面](https://lifewell.aoneahsan.com/plans)。
+LifeWell 各方案见[方案页面](https://lifewellapp.com/plans)。
 
 Monica 网站：<a href="https://www.monicahq.com/" target="_blank" rel="noopener noreferrer nofollow">Monica</a>。

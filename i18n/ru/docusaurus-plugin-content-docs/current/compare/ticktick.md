@@ -14,7 +14,7 @@ TickTick объединяет задачи, привычки и календар
 
 Календарь LifeWell связан с людьми, а рядом с ними хранятся воспоминания, дерево и сведения о здоровье.
 
-Последняя проверка: 20 декабря 2026 г. Сравнение по пунктам: [LifeWell и TickTick](https://lifewell.aoneahsan.com/compare/ticktick).
+Последняя проверка: 20 декабря 2026 г. Сравнение по пунктам: [LifeWell и TickTick](https://lifewellapp.com/compare/ticktick).
 
 ## Как пользоваться TickTick вместе с LifeWell
 
@@ -45,6 +45,6 @@ TickTick объединяет задачи, привычки и календар
 | Free | Бесплатно, 9 списков и 99 задач в каждом | <a href="https://ticktick.com/about/upgrade" target="_blank" rel="noopener noreferrer nofollow">страница планов</a> |
 | Premium | $49.99 в год | <a href="https://ticktick.com/about/upgrade" target="_blank" rel="noopener noreferrer nofollow">страница планов</a> |
 
-Цены LifeWell — на [странице планов](https://lifewell.aoneahsan.com/plans).
+Цены LifeWell — на [странице планов](https://lifewellapp.com/plans).
 
 Страница TickTick: <a href="https://ticktick.com/" target="_blank" rel="noopener noreferrer nofollow">ticktick.com</a>.

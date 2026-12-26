@@ -4,7 +4,7 @@ title: "كان التوثيق خاطئاً، فأعدنا كتابته"
 authors:
   - name: "فريق LifeWell"
     title: "الأشخاص الذين يبنون LifeWell ويصونونه"
-    url: https://lifewell.aoneahsan.com
+    url: https://lifewellapp.com
     image_url: /img/logo.svg
 topics: [announcement, lifewell, docs, release]
 description: "أُعيد بناء LifeWell 3.0.0 على خادم خلفي جديد، وكانت الوثائق القديمة تصف منتجاً لم يعد موجوداً، لذلك أُعيدت كتابة كل صفحة بالرجوع إلى الشيفرة."

@@ -18,11 +18,11 @@ sidebar_position: 1
 
 ## 連絡先
 
-アプリの[お問い合わせ](https://lifewell.aoneahsan.com/contact)または[サポート](https://lifewell.aoneahsan.com/support)から連絡できます。
+アプリの[お問い合わせ](https://lifewellapp.com/contact)または[サポート](https://lifewellapp.com/support)から連絡できます。
 
 ## 協力する
 
-テスト、文章、デザインの確認、まだ誰も気付いていないことなどに協力したい場合は、[参加する](https://lifewell.aoneahsan.com/get-involved)をご覧ください。
+テスト、文章、デザインの確認、まだ誰も気付いていないことなどに協力したい場合は、[参加する](https://lifewellapp.com/get-involved)をご覧ください。
 
 ## このドキュメント
 

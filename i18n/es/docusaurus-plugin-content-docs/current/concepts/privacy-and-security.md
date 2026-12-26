@@ -14,7 +14,7 @@ La explicación completa, incluidas las partes que una página promocional podr�
 
 Solo con Google. No hay campo de contraseña, así que **nunca vemos ni guardamos tu contraseña**.
 
-En la web, la sesión se conserva en el almacenamiento del navegador; en Android, en el almacén de claves del sistema. Cerrar sesión en todas partes termina todas las sesiones, no solo la del dispositivo que tienes delante.
+En la web, la sesión se conserva en el almacenamiento del navegador; en Android, en el almacén de claves del sistema. Cerrar sesión no cambia nada salvo el acceso en ese dispositivo. En **Ajustes → Seguridad** está **Cerrar sesión en los demás dispositivos**.
 
 ## Cómo se impide que otra cuenta lea tus datos \{#what-stops-another-account-reading-your-record}
 
@@ -41,7 +41,7 @@ Se utilizan cuatro servicios; cada uno permanece desactivado si falta su clave:
 
 Los filtros se comprueban enviándoles identificadores reales y verificando que no sobrevive ninguno. Leer solamente el código de un filtro no detectaría una regresión.
 
-La reproducción de sesiones merece especial atención porque registra la interfaz, no un evento aislado. Los elementos sensibles de la aplicación están marcados para ocultarse en la grabación.
+Microsoft Clarity graba algunas páginas públicas mientras no has iniciado sesión; no se carga en tu registro con sesión iniciada ni recibe tu identificador de cuenta de LifeWell.
 
 :::note[Firebase Analytics no está prohibido; antes esta página afirmaba lo contrario]
 Una versión anterior de esta documentación decía que Firebase Analytics estaba prohibido y había sido reemplazado. Era incorrecto. Google Analytics 4 **es** la propiedad de análisis de Firebase: una misma propiedad con dos formas de referirse a ella. Funciona junto con Amplitude, Clarity y Sentry. Los cuatro conforman las herramientas de análisis, y la afirmación anterior informaba mal sobre el funcionamiento del producto.
@@ -49,7 +49,7 @@ Una versión anterior de esta documentación decía que Firebase Analytics estab
 
 ## Permisos \{#permissions}
 
-[`/permissions`](https://lifewell.aoneahsan.com/permissions) enumera los permisos declarados por la aplicación y explica su función. La lista se comprueba contra el manifiesto combinado de Android, no solo contra lo que planeamos solicitar: los complementos pueden añadir permisos sin que resulte evidente.
+[`/permissions`](https://lifewellapp.com/permissions) enumera los permisos declarados por la aplicación y explica su función. La lista se comprueba contra el manifiesto combinado de Android, no solo contra lo que planeamos solicitar: los complementos pueden añadir permisos sin que resulte evidente.
 
 No se solicita acceso a SMS ni al registro de llamadas.
 
@@ -76,4 +76,4 @@ Una plaza de un plan Family cambia el plan que utilizas y nada más. Quien paga 
 
 [Exportar todo](../your-data/export.md) · [Eliminar tus datos](../your-data/delete.md) · [Dónde viven tus datos](../your-data/where-it-lives.md).
 
-Las páginas legales son [`/privacy`](https://lifewell.aoneahsan.com/privacy) y [`/terms`](https://lifewell.aoneahsan.com/terms). Están escritas para entenderse.
+Las páginas legales son [`/privacy`](https://lifewellapp.com/privacy) y [`/terms`](https://lifewellapp.com/terms). Están escritas para entenderse.

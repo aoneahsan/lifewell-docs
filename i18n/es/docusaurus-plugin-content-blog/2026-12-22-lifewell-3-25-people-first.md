@@ -4,7 +4,7 @@ title: "LifeWell 3.25: primero las personas, recorridos y trabajos"
 authors:
   - name: "El equipo LifeWell"
     title: "Las personas que crean y mantienen LifeWell"
-    url: https://lifewell.aoneahsan.com
+    url: https://lifewellapp.com
     image_url: /img/logo.svg
 topics: [lifewell, release]
 description: "Qué cambió de LifeWell 3.23 a 3.25 en octubre de 2026: los menús empiezan por las personas, las páginas tienen un recorrido breve y las exportaciones largas esperan en Trabajos."
@@ -22,7 +22,7 @@ La portada dice ahora *«Las personas y los momentos de tu vida, en un solo luga
 
 ## Un recorrido en las páginas que importan
 
-Hay un botón de recorrido en la cabecera, y cada página importante muestra una pista única la primera vez que la abres. Un recorrido se puede saltar, cerrar o retomar en cualquier paso, en el teléfono y en el ordenador. Para ver toda la app de una vez, [Cómo funciona LifeWell](https://lifewell.aoneahsan.com/how-lifewell-works) la recorre en seis pantallas con capturas reales. [El recorrido por la página y la guía](/getting-started/tours-and-walkthrough) tiene los detalles.
+Hay un botón de recorrido en la cabecera, y cada página importante muestra una pista única la primera vez que la abres. Un recorrido se puede saltar, cerrar o retomar en cualquier paso, en el teléfono y en el ordenador. Para ver toda la app de una vez, [Cómo funciona LifeWell](https://lifewellapp.com/how-lifewell-works) la recorre en seis pantallas con capturas reales. [El recorrido por la página y la guía](/getting-started/tours-and-walkthrough) tiene los detalles.
 
 ## Trabajos
 

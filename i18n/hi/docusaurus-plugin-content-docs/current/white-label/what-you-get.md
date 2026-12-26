@@ -33,4 +33,4 @@ last_update:
 - लाइसेंस कुंजी और `/.well-known/lifewell-white-label-license.json` पर लाइसेंस फ़ाइल, ताकि कोई भी [उसे जाँच सके](./verify-a-licence.md)।
 - खरीद के दिन से छह महीने के अपडेट; [अपडेट और नवीनीकरण](./updates-and-renewals.md) देखें।
 
-हर प्लैटफ़ॉर्म की कीमत [कीमतों के पेज](https://lifewell.aoneahsan.com/white-label/pricing) पर है।
+हर प्लैटफ़ॉर्म की कीमत [कीमतों के पेज](https://lifewellapp.com/white-label/pricing) पर है।

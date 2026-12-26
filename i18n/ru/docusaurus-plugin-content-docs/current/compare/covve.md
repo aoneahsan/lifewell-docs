@@ -14,7 +14,7 @@ Covve пригодится тем, кто возвращается с мероп
 
 LifeWell — для людей, которые не являются потенциальными клиентами. Семья и друзья, их воспоминания, дерево и сведения о здоровье хранятся в одном бесплатном журнале.
 
-Последняя проверка: 20 декабря 2026 г. Полное сравнение: [LifeWell и Covve](https://lifewell.aoneahsan.com/compare/covve).
+Последняя проверка: 20 декабря 2026 г. Полное сравнение: [LifeWell и Covve](https://lifewellapp.com/compare/covve).
 
 ## Как перенести личные контакты из Covve
 
@@ -43,6 +43,6 @@ LifeWell — для людей, которые не являются потен�
 | Pro | $16.59 за место в месяц при оплате за год или $20 при помесячной оплате | <a href="https://www.covve.com/pricing" target="_blank" rel="noopener noreferrer nofollow">страница цен</a> |
 | Enterprise | Цена не указана, по запросу | <a href="https://www.covve.com/pricing" target="_blank" rel="noopener noreferrer nofollow">страница цен</a> |
 
-Планы LifeWell, включая бесплатный, описаны на [странице планов](https://lifewell.aoneahsan.com/plans).
+Планы LifeWell, включая бесплатный, описаны на [странице планов](https://lifewellapp.com/plans).
 
 Страница Covve: <a href="https://www.covve.com/" target="_blank" rel="noopener noreferrer nofollow">covve.com</a>.

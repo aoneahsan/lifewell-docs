@@ -14,7 +14,7 @@ Notion ऐसा कार्यक्षेत्र है जिसे आप
 
 LifeWell पहले से तैयार है। लोग, यादें, वंशवृक्ष, स्वास्थ्य और मुलाक़ातें तय रूप में आपस में जुड़ी हैं; आपको उनका ढाँचा बनाने की ज़रूरत नहीं।
 
-पिछली जाँच 2026-12-20 को हुई थी। ऐप पर दोनों की तुलना देखें: [LifeWell और Notion](https://lifewell.aoneahsan.com/compare/notion)।
+पिछली जाँच 2026-12-20 को हुई थी। ऐप पर दोनों की तुलना देखें: [LifeWell और Notion](https://lifewellapp.com/compare/notion)।
 
 ## Notion डेटाबेस से जानकारी लाना
 
@@ -44,6 +44,6 @@ Notion के कीमत वाले पृष्ठ पर हर व्य�
 | Business | प्रति सदस्य $20 प्रति माह | <a href="https://www.notion.com/pricing" target="_blank" rel="noopener noreferrer nofollow">उनका पृष्ठ</a> |
 | Enterprise | दाम नहीं बताया गया; कोटेशन लेना पड़ता है | <a href="https://www.notion.com/pricing" target="_blank" rel="noopener noreferrer nofollow">उनका पृष्ठ</a> |
 
-LifeWell का दाम आपके चुने प्लान पर निर्भर करता है; [प्लान पृष्ठ](https://lifewell.aoneahsan.com/plans) देखें।
+LifeWell का दाम आपके चुने प्लान पर निर्भर करता है; [प्लान पृष्ठ](https://lifewellapp.com/plans) देखें।
 
 Notion की कीमतों का स्रोत: <a href="https://www.notion.com/" target="_blank" rel="noopener noreferrer nofollow">Notion वेबसाइट</a>।

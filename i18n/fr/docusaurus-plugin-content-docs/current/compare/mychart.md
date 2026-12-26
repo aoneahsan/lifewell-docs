@@ -14,7 +14,7 @@ MyChart est le portail patient proposé par un hôpital ou un cabinet qui utilis
 
 LifeWell est un dossier que vous tenez vous-même, d’un établissement à l’autre, avec les personnes et les souvenirs de votre vie à ses côtés.
 
-Dernière vérification le 26 novembre 2026. Les deux produits sont présentés dans [LifeWell et MyChart](https://lifewell.aoneahsan.com/compare/mychart).
+Dernière vérification le 26 novembre 2026. Les deux produits sont présentés dans [LifeWell et MyChart](https://lifewellapp.com/compare/mychart).
 
 ## Garder votre propre copie à côté de MyChart \{#keeping-your-own-copy-beside-mychart}
 

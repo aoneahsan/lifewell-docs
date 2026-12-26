@@ -24,7 +24,7 @@ Le menu de gauche suit les [sept espaces](../domains/overview.md). Il ne montre 
 | Commande | Ce qu’elle fait |
 |---|---|
 | Visite de page | Le panneau indicateur près de l’étoile. Une courte visite de la page actuelle — voir [la visite de page et le parcours de découverte](./tours-and-walkthrough.md) |
-| Recherche | Ouvre la recherche dans votre dossier. [État actuel](../features/search.md) |
+| Recherche | Cherche dans votre dossier, dans vos conversations et dans les publications des groupes que vous avez rejoints. Voir [Recherche](../features/search.md) |
 | Notifications | Les messages envoyés par l’application : rappels, activité de partage, avis d’administration |
 | Apparence | Une icône, un panneau, tous les réglages d’apparence. Voir [Apparence](../concepts/appearance.md) |
 | Votre compte | Profil, offre, paramètres et déconnexion |
@@ -45,6 +45,6 @@ Le menu de gauche suit les [sept espaces](../domains/overview.md). Il ne montre 
 
 ## Les réponses sans détour \{#where-the-honest-answers-are}
 
-Quatre pages publiques répondent aux questions à se poser avant de confier une partie de sa vie à une application : [`/privacy`](https://lifewell.aoneahsan.com/privacy) · [`/terms`](https://lifewell.aoneahsan.com/terms) · [`/permissions`](https://lifewell.aoneahsan.com/permissions) · [`/delete-account`](https://lifewell.aoneahsan.com/delete-account).
+Quatre pages publiques répondent aux questions à se poser avant de confier une partie de sa vie à une application : [`/privacy`](https://lifewellapp.com/privacy) · [`/terms`](https://lifewellapp.com/terms) · [`/permissions`](https://lifewellapp.com/permissions) · [`/delete-account`](https://lifewellapp.com/delete-account).
 
 Elles sont écrites pour être lues : aucun terme défini en majuscules, aucune suite de clauses numérotées, aucune phrase qui oblige à revenir en arrière.

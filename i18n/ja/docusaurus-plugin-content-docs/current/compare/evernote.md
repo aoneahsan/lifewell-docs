@@ -14,7 +14,7 @@ Evernoteは、ノートが主な目的の人向けです。ノートブック、
 
 LifeWellではメモは人物に関する記録の一部です。思い出、健康、予定をその横に保管します。
 
-最終確認日：2026-12-20。並べた比較は[LifeWellとEvernote](https://lifewell.aoneahsan.com/compare/evernote)をご覧ください。
+最終確認日：2026-12-20。並べた比較は[LifeWellとEvernote](https://lifewellapp.com/compare/evernote)をご覧ください。
 
 ## ノートブックから人物へ
 
@@ -46,6 +46,6 @@ Evernoteのプランページには、人物ごとの記録、家系図、思い
 
 確認したプランページにはTeamsの価格がないため、ここでは記載しません。
 
-LifeWellの料金は[プランページ](https://lifewell.aoneahsan.com/plans)をご覧ください。
+LifeWellの料金は[プランページ](https://lifewellapp.com/plans)をご覧ください。
 
 Evernoteのプラン情報：<a href="https://evernote.com/" target="_blank" rel="noopener noreferrer nofollow">EvernoteのWebサイト</a>。

@@ -4,7 +4,7 @@ title: "カレンダーフィード、API、MCP、Webhook"
 authors:
   - name: "LifeWellチーム"
     title: "LifeWellを開発・保守するチーム"
-    url: https://lifewell.aoneahsan.com
+    url: https://lifewellapp.com
     image_url: /img/logo.svg
 topics: [lifewell, release]
 description: "2026年11月19日から、LifeWell の記録をほかのアプリとつなげられます。カレンダーフィード、API 用のアクセストークン、AI アシスタント向けの MCP サーバー、Webhook。"

@@ -14,7 +14,7 @@ Monicaはオープンソースの個人向けCRMです。自分のサーバー�
 
 LifeWellはAndroidとWebですぐ使えるホスト型アプリです。同じ人物に、思い出、家系図、健康記録を結び付けます。
 
-最終確認日：2026-12-20。出典付きの比較は[LifeWellとMonica](https://lifewell.aoneahsan.com/compare/monica)をご覧ください。
+最終確認日：2026-12-20。出典付きの比較は[LifeWellとMonica](https://lifewellapp.com/compare/monica)をご覧ください。
 
 ## Monicaから人物を移す
 
@@ -48,6 +48,6 @@ LifeWellにiPhoneアプリはありません。
 | ホスト型 | 月額$9または年額$90。連絡先とリマインダーは無制限 | <a href="https://www.monicahq.com/en/pricing/" target="_blank" rel="noopener noreferrer nofollow">出典</a> |
 | Lifetime | ホスト型へのアクセスに一括$250 | <a href="https://www.monicahq.com/en/pricing/" target="_blank" rel="noopener noreferrer nofollow">出典</a> |
 
-LifeWellのプランは[プランページ](https://lifewell.aoneahsan.com/plans)をご覧ください。
+LifeWellのプランは[プランページ](https://lifewellapp.com/plans)をご覧ください。
 
 Monicaのページ：<a href="https://www.monicahq.com/" target="_blank" rel="noopener noreferrer nofollow">MonicaのWebサイト</a>。

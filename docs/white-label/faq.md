@@ -14,7 +14,7 @@ last_update:
 ## Do we get the source code with a licence?
 
 No. A licence is LifeWell run for you, under your name. The source code changes hands only with a
-[buyout](https://lifewell.aoneahsan.com/white-label/buyout).
+[buyout](https://lifewellapp.com/white-label/buyout).
 
 ## Can you sell LifeWell to someone else as well?
 
@@ -25,7 +25,7 @@ before then keep their terms.
 
 Yes, a royalty. The buyer pays us 7% of the gross revenue LifeWell earns, not counting sales tax or VAT collected,
 every quarter with a revenue statement. It runs for as long as LifeWell earns revenue, and it is still owed after a
-resale. The [licence terms](https://lifewell.aoneahsan.com/white-label/license-terms#wlt-buyout) set it out.
+resale. The [licence terms](https://lifewellapp.com/white-label/license-terms#wlt-buyout) set it out.
 
 ## How do we pay?
 
@@ -48,4 +48,4 @@ Google Play developer account.
 
 ## Can we ask before buying?
 
-Yes — [ask for a quote, custom work or a call](https://lifewell.aoneahsan.com/white-label/custom-work).
+Yes — [ask for a quote, custom work or a call](https://lifewellapp.com/white-label/custom-work).

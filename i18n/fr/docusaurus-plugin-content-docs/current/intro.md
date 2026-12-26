@@ -37,7 +37,7 @@ Vous pouvez [désactiver](./domains/overview.md#switching-an-area-off) six des s
 
 | | |
 |---|---|
-| Web | Dans un navigateur récent, sur [lifewell.aoneahsan.com](https://lifewell.aoneahsan.com) |
+| Web | Dans un navigateur récent, sur [lifewellapp.com](https://lifewellapp.com) |
 | Android | La même application intégrée avec Capacitor — voir [Android](./platforms/android.md) |
 | iOS | [Retirée le 16 juillet 2026](./platforms/ios.md). Aucun compte Apple Developer ne lui est associé |
 | Extension de navigateur | [Construite pour Chrome et Firefox](./platforms/browser-extension.md), pas encore publiée dans leurs boutiques |

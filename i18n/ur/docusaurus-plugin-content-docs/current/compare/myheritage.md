@@ -14,7 +14,7 @@ MyHeritage پرانا خاندانی شجرہ بناتا ہے، جو 250 لوگ�
 
 LifeWell ان نسلوں کے لیے ہے جو آج زندہ ہیں۔ ان کی یادیں، صحت اور ملاقاتیں شجرے کے ساتھ ایک ہی ریکارڈ میں رہتی ہیں۔
 
-آخری جانچ 2026-12-20 کو ہوئی۔ یہی حقائق ایپ پر: [LifeWell اور MyHeritage](https://lifewell.aoneahsan.com/compare/myheritage)۔
+آخری جانچ 2026-12-20 کو ہوئی۔ یہی حقائق ایپ پر: [LifeWell اور MyHeritage](https://lifewellapp.com/compare/myheritage)۔
 
 ## جن لوگوں سے اب بھی بات ہوتی ہے انہیں لانا {/* #moving-the-people-you-still-talk-to */}
 
@@ -48,6 +48,6 @@ LifeWell اپنا شجرہ اسکرین پر دکھاتا ہے، چھاپ نہی
 | Complete | ‎$299 سالانہ (پہلا سال ‎$199) | <a href="https://www.myheritage.com/pricing" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
 | Omni | ‎$399 سالانہ (پہلا سال ‎$239) | <a href="https://www.myheritage.com/pricing" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
 
-LifeWell کے لیے [پلانز کا صفحہ](https://lifewell.aoneahsan.com/plans) دیکھیں۔
+LifeWell کے لیے [پلانز کا صفحہ](https://lifewellapp.com/plans) دیکھیں۔
 
 پہلے سال کی قیمتیں MyHeritage کی اپنی پیشکش ہیں؛ انہیں یہاں دوبارہ جانچیں: <a href="https://www.myheritage.com/" target="_blank" rel="noopener noreferrer nofollow">MyHeritage</a>۔

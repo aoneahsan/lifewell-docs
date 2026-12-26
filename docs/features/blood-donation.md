@@ -11,7 +11,7 @@ sidebar_label: "Blood donation"
 
 ## The directory
 
-[`/blood-donors`](https://lifewell.aoneahsan.com/blood-donors) is public. It needs no account to read.
+[`/blood-donors`](https://lifewellapp.com/blood-donors) is public. It needs no account to read.
 
 A listing shows a blood group and a general area. **It does not show a phone number**, and that is the whole
 design rather than a feature waiting to be added.

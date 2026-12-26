@@ -14,7 +14,7 @@ Monica खुले स्रोत वाली निजी संपर्क
 
 LifeWell होस्ट किया गया ऐप है जिसे आप आज Android या वेब पर इस्तेमाल कर सकते हैं। यह उन्हीं लोगों के साथ यादें, वंशवृक्ष और स्वास्थ्य रिकॉर्ड रखता है।
 
-पिछली जाँच 2026-12-20 को हुई थी। स्रोतों सहित दोनों की तुलना [LifeWell और Monica](https://lifewell.aoneahsan.com/compare/monica) पर है।
+पिछली जाँच 2026-12-20 को हुई थी। स्रोतों सहित दोनों की तुलना [LifeWell और Monica](https://lifewellapp.com/compare/monica) पर है।
 
 ## Monica से लोगों की जानकारी लाना
 
@@ -48,6 +48,6 @@ LifeWell का iPhone ऐप नहीं है।
 | होस्ट किया गया रूप | $9 प्रति माह या $90 सालाना; असीमित संपर्क और रिमाइंडर | <a href="https://www.monicahq.com/en/pricing/" target="_blank" rel="noopener noreferrer nofollow">उनका पृष्ठ</a> |
 | आजीवन पहुँच | होस्ट की गई सेवा के लिए एक बार $250 | <a href="https://www.monicahq.com/en/pricing/" target="_blank" rel="noopener noreferrer nofollow">उनका पृष्ठ</a> |
 
-LifeWell के प्लान [प्लान पृष्ठ](https://lifewell.aoneahsan.com/plans) पर हैं।
+LifeWell के प्लान [प्लान पृष्ठ](https://lifewellapp.com/plans) पर हैं।
 
 Monica की अपनी साइट: <a href="https://www.monicahq.com/" target="_blank" rel="noopener noreferrer nofollow">Monica वेबसाइट</a>।

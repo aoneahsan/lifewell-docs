@@ -14,7 +14,7 @@ last_update:
 
 LifeWell में नोट्स लोगों के रिकॉर्ड का एक हिस्सा हैं। उनके साथ यादें, स्वास्थ्य जानकारी और मुलाक़ातें भी रखी जाती हैं।
 
-पिछली जाँच 2026-12-20 को हुई थी। दोनों की तुलना देखें: [LifeWell और Evernote](https://lifewell.aoneahsan.com/compare/evernote)।
+पिछली जाँच 2026-12-20 को हुई थी। दोनों की तुलना देखें: [LifeWell और Evernote](https://lifewellapp.com/compare/evernote)।
 
 ## नोटबुक से लोगों के रिकॉर्ड तक
 
@@ -46,6 +46,6 @@ Evernote के प्लान पृष्ठ पर हर व्यक्त
 
 जाँचे गए प्लान पृष्ठ पर Teams की कीमत नहीं बताई गई थी, इसलिए यहाँ उसका दाम नहीं दिया गया है।
 
-LifeWell की कीमतें [प्लान पृष्ठ](https://lifewell.aoneahsan.com/plans) पर हैं।
+LifeWell की कीमतें [प्लान पृष्ठ](https://lifewellapp.com/plans) पर हैं।
 
 Evernote के प्लान का स्रोत: <a href="https://evernote.com/" target="_blank" rel="noopener noreferrer nofollow">Evernote वेबसाइट</a>।

@@ -14,7 +14,7 @@ O Evergreen Life é um aplicativo gratuito no Reino Unido para pessoas cadastrad
 
 O LifeWell serve a quem está fora da Inglaterra ou quer escrever os próprios registros para cada pessoa de quem cuida, junto das memórias e da árvore familiar.
 
-Última conferência: 20/12/2026. Veja [LifeWell e Evergreen Life lado a lado](https://lifewell.aoneahsan.com/compare/evergreen-life).
+Última conferência: 20/12/2026. Veja [LifeWell e Evergreen Life lado a lado](https://lifewellapp.com/compare/evergreen-life).
 
 ## Usar ao lado do prontuário do consultório
 
@@ -42,6 +42,6 @@ A página inicial do Evergreen Life não declarava registro por pessoa, árvore 
 |---|---|---|
 | Aplicativo Evergreen Life | Gratuito; descrito como aplicativo gratuito pelo serviço | <a href="https://www.evergreen-life.co.uk/" target="_blank" rel="noopener noreferrer nofollow">página oficial</a> |
 
-Você pode começar no LifeWell gratuitamente. Pro e Família estão na [página de planos](https://lifewell.aoneahsan.com/plans).
+Você pode começar no LifeWell gratuitamente. Pro e Família estão na [página de planos](https://lifewellapp.com/plans).
 
 Fonte: <a href="https://www.evergreen-life.co.uk/" target="_blank" rel="noopener noreferrer nofollow">site do Evergreen Life</a>.

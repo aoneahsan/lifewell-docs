@@ -14,7 +14,7 @@ Covve उन लोगों के लिए है जो कार्यक�
 
 LifeWell उन लोगों के लिए है जो बिक्री के संभावित ग्राहक नहीं, बल्कि परिवार और दोस्त हैं। उनकी यादें, वंशवृक्ष और स्वास्थ्य की बातें एक मुफ़्त रिकॉर्ड में रहती हैं।
 
-पिछली जाँच 2026-12-20 को हुई थी। पूरा मिलान [LifeWell और Covve](https://lifewell.aoneahsan.com/compare/covve) पर है।
+पिछली जाँच 2026-12-20 को हुई थी। पूरा मिलान [LifeWell और Covve](https://lifewellapp.com/compare/covve) पर है।
 
 ## Covve से निजी संपर्क निकालना
 
@@ -43,6 +43,6 @@ Covve के कीमत वाले पृष्ठ पर वंशवृक
 | Pro | प्रति उपयोगकर्ता $16.59 प्रति माह, सालाना बिल; या $20 प्रति माह, मासिक बिल | <a href="https://www.covve.com/pricing" target="_blank" rel="noopener noreferrer nofollow">उनका पृष्ठ</a> |
 | Enterprise | दाम नहीं बताया गया; कोटेशन लेना पड़ता है | <a href="https://www.covve.com/pricing" target="_blank" rel="noopener noreferrer nofollow">उनका पृष्ठ</a> |
 
-LifeWell के दाम, मुफ़्त प्लान सहित, [प्लान पृष्ठ](https://lifewell.aoneahsan.com/plans) पर हैं।
+LifeWell के दाम, मुफ़्त प्लान सहित, [प्लान पृष्ठ](https://lifewellapp.com/plans) पर हैं।
 
 Covve की कीमतों का स्रोत: <a href="https://www.covve.com/" target="_blank" rel="noopener noreferrer nofollow">Covve वेबसाइट</a>।

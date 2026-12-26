@@ -11,7 +11,7 @@ sidebar_label: "Doação de sangue"
 
 ## O diretório
 
-[`/blood-donors`](https://lifewell.aoneahsan.com/blood-donors) é público. Não é preciso ter uma conta para consultá-lo.
+[`/blood-donors`](https://lifewellapp.com/blood-donors) é público. Não é preciso ter uma conta para consultá-lo.
 
 Uma ficha mostra o grupo sanguíneo e uma região aproximada. **Ela não mostra o número de telefone.** Essa proteção faz parte do projeto, não é um recurso que falta acrescentar.
 

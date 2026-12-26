@@ -14,7 +14,7 @@ sidebar_label: "Verify a licence"
 
 Every licensed copy of LifeWell carries a licence key and serves a file at
 `/.well-known/lifewell-white-label-license.json` on its own website. Either one can be checked on
-[the verification page](https://lifewell.aoneahsan.com/verify-license). The answer comes from our licensing service, never from the copy being
+[the verification page](https://lifewellapp.com/verify-license). The answer comes from our licensing service, never from the copy being
 checked.
 
 ## By key

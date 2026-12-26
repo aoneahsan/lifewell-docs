@@ -14,7 +14,7 @@ Day One es un diario cotidiano con cifrado de extremo a extremo, sugerencias par
 
 LifeWell organiza cada recuerdo bajo las personas con quienes se relaciona. Su plan gratuito permite más de una foto.
 
-Comprobado el 20 de diciembre de 2026. Comparación directa: [LifeWell y Day One](https://lifewell.aoneahsan.com/compare/day-one).
+Comprobado el 20 de diciembre de 2026. Comparación directa: [LifeWell y Day One](https://lifewellapp.com/compare/day-one).
 
 ## Convertir entradas del diario en recuerdos \{#turning-journal-entries-into-memories}
 
@@ -48,6 +48,6 @@ El audio que proporcionas al dictado permanece privado hasta que lo eliminas. No
 | Silver | $49.99 al año | <a href="https://dayoneapp.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">su página</a> |
 | Gold | $74.99 al año | <a href="https://dayoneapp.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">su página</a> |
 
-Los planes de LifeWell y sus límites aparecen en la [página de planes](https://lifewell.aoneahsan.com/plans).
+Los planes de LifeWell y sus límites aparecen en la [página de planes](https://lifewellapp.com/plans).
 
 Precios originales de Day One: <a href="https://dayoneapp.com/" target="_blank" rel="noopener noreferrer nofollow">sitio de Day One</a>.

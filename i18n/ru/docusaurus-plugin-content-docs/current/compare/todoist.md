@@ -14,7 +14,7 @@ Todoist — список дел на сегодня, проектов и нап�
 
 LifeWell хранит встречи, связанные с людьми, а рядом с этими людьми — воспоминания, деревья и сведения о здоровье.
 
-Последняя проверка: 20 декабря 2026 г. Сравнение с источниками: [LifeWell и Todoist](https://lifewell.aoneahsan.com/compare/todoist).
+Последняя проверка: 20 декабря 2026 г. Сравнение с источниками: [LifeWell и Todoist](https://lifewellapp.com/compare/todoist).
 
 ## Как пользоваться обоими
 
@@ -40,6 +40,6 @@ LifeWell хранит встречи, связанные с людьми, а р�
 | Pro | $5 в месяц, $60 при оплате за год | <a href="https://www.todoist.com/pricing" target="_blank" rel="noopener noreferrer nofollow">страница цен</a> |
 | Business | $8 в месяц на человека, $96 при оплате за год, плюс местный налог | <a href="https://www.todoist.com/pricing" target="_blank" rel="noopener noreferrer nofollow">страница цен</a> |
 
-Цены LifeWell — на [странице планов](https://lifewell.aoneahsan.com/plans).
+Цены LifeWell — на [странице планов](https://lifewellapp.com/plans).
 
 Страница Todoist: <a href="https://www.todoist.com/" target="_blank" rel="noopener noreferrer nofollow">todoist.com</a>.

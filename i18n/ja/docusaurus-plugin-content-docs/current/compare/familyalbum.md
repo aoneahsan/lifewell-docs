@@ -14,7 +14,7 @@ FamilyAlbumは子どもの写真と動画を無制限に入れられる無料ア
 
 LifeWellではアルバムを家族全体の記録の中に置きます。写真の横に家系図、健康に関するメモ、予定があります。
 
-最終確認日：2026-12-20。詳しい比較は[LifeWellとFamilyAlbum](https://lifewell.aoneahsan.com/compare/familyalbum)をご覧ください。
+最終確認日：2026-12-20。詳しい比較は[LifeWellとFamilyAlbum](https://lifewellapp.com/compare/familyalbum)をご覧ください。
 
 ## 子どものアルバムを移す
 
@@ -44,6 +44,6 @@ FamilyAlbumのページには、人物ごとの記録、家系図、声での入
 | Premium Family | 月額$5.99（または年額$59） | <a href="https://family-album.com/premium" target="_blank" rel="noopener noreferrer nofollow">出典</a> |
 | Premium Family Pro | 月額$10.99（または年額$109） | <a href="https://family-album.com/premium" target="_blank" rel="noopener noreferrer nofollow">出典</a> |
 
-LifeWellのFree、Pro、Familyと各上限は[プランページ](https://lifewell.aoneahsan.com/plans)にあります。
+LifeWellのFree、Pro、Familyと各上限は[プランページ](https://lifewellapp.com/plans)にあります。
 
 FamilyAlbumのページ：<a href="https://family-album.com/" target="_blank" rel="noopener noreferrer nofollow">FamilyAlbumのWebサイト</a>。

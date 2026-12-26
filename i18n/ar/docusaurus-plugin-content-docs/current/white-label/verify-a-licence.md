@@ -12,7 +12,7 @@ sidebar_label: "التحقق من ترخيص"
 
 # التحقق من ترخيص \{#verify-a-licence}
 
-تحمل كل نسخة مرخصة من LifeWell مفتاح ترخيص، وتقدم ملفاً على موقعها في `/.well-known/lifewell-white-label-license.json`. يمكنك التحقق من أي منهما على [صفحة التحقق](https://lifewell.aoneahsan.com/verify-license). تأتي الإجابة من خدمة الترخيص لدينا، لا من النسخة التي تفحصها.
+تحمل كل نسخة مرخصة من LifeWell مفتاح ترخيص، وتقدم ملفاً على موقعها في `/.well-known/lifewell-white-label-license.json`. يمكنك التحقق من أي منهما على [صفحة التحقق](https://lifewellapp.com/verify-license). تأتي الإجابة من خدمة الترخيص لدينا، لا من النسخة التي تفحصها.
 
 ## بالمفتاح \{#by-key}
 

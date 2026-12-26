@@ -38,10 +38,10 @@ Pontos por cadastro confirmado, distintivo, limite, número de meses, plano conc
 
 Os limites exatos só aparecem para contas conectadas. São justamente os números que alguém tentando abusar do programa gostaria de conhecer.
 
-## Situação atual
+## Onde está seu link \{#where-it-stands-today}
 
-:::warning[A tela para participantes ainda não está pronta]
-A parte do servidor está ativa: registro das indicações, confirmação, concessão, extensão de um plano pago e controles administrativos dos sete números. **Ainda não existe a tela que mostra seu código e sua contagem.** Por enquanto, não há uma página para abrir no aplicativo.
-:::
+Ele está em **Conquistas**, em **Convidar alguém**. Quem abrir este link e criar uma conta entra na contagem depois de confirmar o e-mail. A identidade de quem entrou nunca é mostrada; apenas a quantidade.
 
-Quando a tela existir, as indicações feitas e as recompensas recebidas entrarão na [exportação](../reference/export-format.md) como **Pessoas que você convidou** e **O que suas indicações renderam**.
+Se a página disser *Os convites estão desativados no momento*, as indicações que você já recebeu não são afetadas, e a conquista que ganhou continua sua.
+
+As indicações feitas e as recompensas recebidas estão na [exportação](../reference/export-format.md) como **Pessoas que você convidou** e **O que suas indicações renderam**.

@@ -14,7 +14,7 @@ last_update:
 
 يختلف LifeWell فيما يحفظه سجل الأسرة: شجرة العائلة والذكريات والملاحظات الصحية والمواعيد الخاصة بكل شخص.
 
-آخر تحقق: 2026-12-20. شاهدهما معاً في [LifeWell وAny.do](https://lifewell.aoneahsan.com/compare/any-do).
+آخر تحقق: 2026-12-20. شاهدهما معاً في [LifeWell وAny.do](https://lifewellapp.com/compare/any-do).
 
 ## توزيع ما في مساحة الأسرة \{#splitting-the-family-space}
 
@@ -42,6 +42,6 @@ last_update:
 | Family | ‎$8.33 شهرياً لأربعة أعضاء عند الدفع السنوي | <a href="https://www.any.do/pricing" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
 | Teams | ‎$4.99 شهرياً لكل عضو عند الدفع السنوي | <a href="https://www.any.do/pricing" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
 
-تجد خطة Family وغيرها في LifeWell على [صفحة الخطط](https://lifewell.aoneahsan.com/plans).
+تجد خطة Family وغيرها في LifeWell على [صفحة الخطط](https://lifewellapp.com/plans).
 
 صفحة أسعار Any.do: <a href="https://www.any.do/" target="_blank" rel="noopener noreferrer nofollow">زيارة Any.do</a>.

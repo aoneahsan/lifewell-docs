@@ -8,7 +8,7 @@ sidebar_position: 2
 
 # 不会改变的地址
 
-重建时，[lifewell.aoneahsan.com](https://lifewell.aoneahsan.com) 上有 96 个公开地址被固定下来。它们在 3.0.0 中全部可用，一个也没有更改。之后又加入三个，并以同样方式固定：`/features/professionals`、`/changelog` 和 `/how-lifewell-works`，合计 99 个。
+重建时，[lifewellapp.com](https://lifewellapp.com) 上有 96 个公开地址被固定下来。它们在 3.0.0 中全部可用，一个也没有更改。之后又加入三个，并以同样方式固定：`/features/professionals`、`/changelog` 和 `/how-lifewell-works`，合计 99 个。
 
 地址之所以固定，是因为它们已经公开：被搜索引擎收录、交给已安装的应用使用，或被我们无法控制的地方引用。**重建可以更换代码，不能破坏这些约定。**
 

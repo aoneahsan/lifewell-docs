@@ -19,7 +19,7 @@ O motivo é simples e não é técnico. Publicar na App Store exige uma conta Ap
 
 ## O que usar no lugar
 
-**O aplicativo web.** [lifewell.aoneahsan.com](https://lifewell.aoneahsan.com) funciona no Safari do iPhone e do iPad, com a mesma conta e o mesmo registro.
+**O aplicativo web.** [lifewellapp.com](https://lifewellapp.com) funciona no Safari do iPhone e do iPad, com a mesma conta e o mesmo registro.
 
 Adicione o site à tela inicial para ter um ícone e uma janela em tela cheia. O que falta em comparação com a versão nativa são os lembretes locais: no Android, eles são agendados pelo sistema operacional; o Safari não oferece o mesmo recurso.
 

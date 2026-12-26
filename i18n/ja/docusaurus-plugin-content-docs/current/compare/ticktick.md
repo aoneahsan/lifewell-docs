@@ -14,7 +14,7 @@ TickTickはタスク、習慣、カレンダーを各プラットフォームの
 
 LifeWellのカレンダーは人物に関わる予定のためにあり、その人たちに思い出、家系図、健康記録を結び付けます。
 
-最終確認日：2026-12-20。項目ごとの比較は[LifeWellとTickTick](https://lifewell.aoneahsan.com/compare/ticktick)をご覧ください。
+最終確認日：2026-12-20。項目ごとの比較は[LifeWellとTickTick](https://lifewellapp.com/compare/ticktick)をご覧ください。
 
 ## TickTickとLifeWellを併用する
 
@@ -45,6 +45,6 @@ TickTickのアップグレードページには、人物ごとの記録、家系
 | Free | 無料（一覧9件、1一覧あたりタスク99件） | <a href="https://ticktick.com/about/upgrade" target="_blank" rel="noopener noreferrer nofollow">出典</a> |
 | Premium | 年額$49.99 | <a href="https://ticktick.com/about/upgrade" target="_blank" rel="noopener noreferrer nofollow">出典</a> |
 
-LifeWellの料金は[プランページ](https://lifewell.aoneahsan.com/plans)をご覧ください。
+LifeWellの料金は[プランページ](https://lifewellapp.com/plans)をご覧ください。
 
 TickTickのアップグレードページ：<a href="https://ticktick.com/" target="_blank" rel="noopener noreferrer nofollow">TickTickのWebサイト</a>。

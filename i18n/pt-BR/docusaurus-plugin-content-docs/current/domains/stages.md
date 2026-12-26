@@ -46,7 +46,7 @@ O gráfico de crescimento salvo usa a tabela de referência da OMS no LifeWell. 
 
 ## Nomes de bebê
 
-[`/baby-names`](https://lifewell.aoneahsan.com/baby-names) é uma página pública. Ela não exige conta nem guarda informações sobre você.
+[`/baby-names`](https://lifewellapp.com/baby-names) é uma página pública. Ela não exige conta nem guarda informações sobre você.
 
 ## Compartilhar uma fase com alguém
 

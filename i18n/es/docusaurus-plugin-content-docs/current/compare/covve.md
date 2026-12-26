@@ -14,7 +14,7 @@ Covve está pensado para quien vuelve de un evento con tarjetas de presentación
 
 LifeWell se ocupa de las personas que no son posibles clientes: familiares y amigos, con recuerdos, árbol y datos de salud reunidos en un registro gratuito.
 
-Comprobado el 20 de diciembre de 2026. Comparación completa: [LifeWell y Covve](https://lifewell.aoneahsan.com/compare/covve).
+Comprobado el 20 de diciembre de 2026. Comparación completa: [LifeWell y Covve](https://lifewellapp.com/compare/covve).
 
 ## Sacar los contactos personales de Covve \{#taking-the-personal-contacts-out-of-covve}
 
@@ -43,6 +43,6 @@ La página de precios de Covve no mencionaba árbol familiar, recuerdos, dictado
 | Pro | $16.59 por plaza al mes con facturación anual, o $20 por plaza al mes con facturación mensual | <a href="https://www.covve.com/pricing" target="_blank" rel="noopener noreferrer nofollow">su página</a> |
 | Enterprise | Precio no publicado; se solicita cotización | <a href="https://www.covve.com/pricing" target="_blank" rel="noopener noreferrer nofollow">su página</a> |
 
-Precios de LifeWell, incluido Free: [página de planes](https://lifewell.aoneahsan.com/plans).
+Precios de LifeWell, incluido Free: [página de planes](https://lifewellapp.com/plans).
 
 Precios originales de Covve: <a href="https://www.covve.com/" target="_blank" rel="noopener noreferrer nofollow">sitio de Covve</a>.

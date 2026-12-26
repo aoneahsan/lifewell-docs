@@ -4,7 +4,7 @@ title: A documentação estava errada. Por isso, foi reescrita
 authors:
   - name: "Equipe LifeWell"
     title: "As pessoas que desenvolvem e mantêm o LifeWell"
-    url: https://lifewell.aoneahsan.com
+    url: https://lifewellapp.com
     image_url: /img/logo.svg
 topics: [announcement, lifewell, docs, release]
 description: "O LifeWell 3.0.0 é uma reconstrução sobre um novo backend, e a documentação antiga descrevia um produto que não existe mais, então cada página foi reescrita a partir do código."

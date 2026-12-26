@@ -14,7 +14,7 @@ Medisafe समय पर दवा लेने में मदद के ल�
 
 LifeWell में दवाएँ आपके जीवन के लोगों, यादों और मुलाक़ातों के बड़े रिकॉर्ड का एक पृष्ठ हैं। इसकी कीमतें प्रकाशित हैं।
 
-पिछली जाँच 2026-12-20 को हुई थी। दोनों का मिलान एक पृष्ठ पर है: [LifeWell और Medisafe](https://lifewell.aoneahsan.com/compare/medisafe)।
+पिछली जाँच 2026-12-20 को हुई थी। दोनों का मिलान एक पृष्ठ पर है: [LifeWell और Medisafe](https://lifewellapp.com/compare/medisafe)।
 
 ## दवाओं की सूची लाना
 

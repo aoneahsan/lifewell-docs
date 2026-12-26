@@ -14,11 +14,11 @@ Apple Health، iPhone اور iPad پر چلتا ہے۔ Apple Watch کے ساتھ
 
 LifeWell اینڈرائیڈ یا ویب استعمال کرنے والے اس شخص کے لیے ہے جو صحت کا ریکارڈ اپنی زندگی کے لوگوں، یادداشتوں اور ملاقاتوں کے ساتھ رکھنا چاہتا ہو۔
 
-آخری جانچ 2026-12-20 کو ہوئی۔ ماخذوں سمیت موازنہ: [LifeWell اور Apple Health](https://lifewell.aoneahsan.com/compare/apple-health)۔
+آخری جانچ 2026-12-20 کو ہوئی۔ ماخذوں سمیت موازنہ: [LifeWell اور Apple Health](https://lifewellapp.com/compare/apple-health)۔
 
 ## iPhone کے ریکارڈ سے LifeWell تک
 
-1. [اینڈرائیڈ ایپ](/getting-started/install-android) انسٹال کریں، یا iPhone پر Safari میں [lifewell.aoneahsan.com](https://lifewell.aoneahsan.com) کھولیں۔ iPhone ایپ موجود نہیں۔
+1. [اینڈرائیڈ ایپ](/getting-started/install-android) انسٹال کریں، یا iPhone پر Safari میں [lifewellapp.com](https://lifewellapp.com) کھولیں۔ iPhone ایپ موجود نہیں۔
 2. [سائن اِن کریں](/getting-started/first-run)۔
 3. Apple Health سے اپنی دوائیں [صحت](/domains/health) میں نقل کریں، خوراک اور شیڈول سمیت۔
 4. وزن، بلڈ پریشر یا دل کی دھڑکن جیسی پیمائشیں جو آپ رکھنا چاہتے ہیں، متعلقہ ٹریکر میں خود درج کریں۔ LifeWell، Apple Health یا گھڑی سے کچھ نہیں پڑھتا۔

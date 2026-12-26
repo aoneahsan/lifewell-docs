@@ -14,7 +14,7 @@ Any.do gives a household one shared space for chores, groceries and reminders, f
 
 Where LifeWell differs is what a family record holds: the tree, the memories, the health notes and the appointments of each person.
 
-Last checked 2026-12-20. The two on one page: [LifeWell and Any.do](https://lifewell.aoneahsan.com/compare/any-do).
+Last checked 2026-12-20. The two on one page: [LifeWell and Any.do](https://lifewellapp.com/compare/any-do).
 
 ## Splitting the family space
 
@@ -42,6 +42,6 @@ Any.do's pricing page did not state a record per person, a family tree, memories
 | Family | $8.33 a month (for 4 members, billed annually) | <a href="https://www.any.do/pricing" target="_blank" rel="noopener noreferrer nofollow">their page</a> |
 | Teams | $4.99 a month (per member, billed annually) | <a href="https://www.any.do/pricing" target="_blank" rel="noopener noreferrer nofollow">their page</a> |
 
-LifeWell's Family plan and the others are on the [plans page](https://lifewell.aoneahsan.com/plans).
+LifeWell's Family plan and the others are on the [plans page](https://lifewellapp.com/plans).
 
 Any.do's pricing page: <a href="https://www.any.do/" target="_blank" rel="noopener noreferrer nofollow">Any.do website</a>.

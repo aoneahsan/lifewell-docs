@@ -29,7 +29,7 @@ LifeWellを知る方法は2つあります。ページツアーは今開いて�
 5. 暮らしを支えるもの
 6. 残すのも削除するのも、あなたが決める
 
-パソコンではサイドバー、スマートフォンでは**その他**メニューの下部から開けます。[lifewell.aoneahsan.com/how-lifewell-works](https://lifewell.aoneahsan.com/how-lifewell-works)から直接開くこともできます。
+パソコンではサイドバー、スマートフォンでは**その他**メニューの下部から開けます。[lifewellapp.com/how-lifewell-works](https://lifewellapp.com/how-lifewell-works)から直接開くこともできます。
 
 ## 処理の一覧
 

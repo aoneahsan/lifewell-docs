@@ -14,7 +14,7 @@ Ancestry es un servicio de investigación de pago. Su fortaleza es el archivo: p
 
 LifeWell no investiga la historia familiar. Guarda gratuitamente a las personas que conoces, con sus recuerdos y citas.
 
-Comprobado el 20 de diciembre de 2026. Cada fila enlaza su fuente y la comparación completa está en [LifeWell y Ancestry](https://lifewell.aoneahsan.com/compare/ancestry).
+Comprobado el 20 de diciembre de 2026. Cada fila enlaza su fuente y la comparación completa está en [LifeWell y Ancestry](https://lifewellapp.com/compare/ancestry).
 
 ## Del árbol de Ancestry a un registro en LifeWell \{#from-an-ancestry-tree-to-a-lifewell-record}
 
@@ -48,6 +48,6 @@ Cada grabación dictada queda privada hasta que la eliminas. LifeWell no imprime
 | World Explorer | $39.99 al mes; oferta de seis meses a $24.83 mensuales, facturada cada mes con un compromiso de seis meses (precio habitual: $32.99) | <a href="https://www.ancestry.com/offers/subscribe" target="_blank" rel="noopener noreferrer nofollow">su página</a> |
 | All Access | Oferta mensual actual de $54.99 (precio habitual: $59.99); oferta de seis meses a $39.83 mensuales (precio habitual: $49.99), facturada cada mes con un compromiso de seis meses | <a href="https://www.ancestry.com/offers/subscribe" target="_blank" rel="noopener noreferrer nofollow">su página</a> |
 
-Precios de LifeWell, incluido el plan gratuito: [página de planes](https://lifewell.aoneahsan.com/plans).
+Precios de LifeWell, incluido el plan gratuito: [página de planes](https://lifewellapp.com/plans).
 
 Ancestry cambia sus ofertas con frecuencia. Consulta la fuente: <a href="https://www.ancestry.com/" target="_blank" rel="noopener noreferrer nofollow">sitio de Ancestry</a>.

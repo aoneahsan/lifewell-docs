@@ -14,7 +14,7 @@ Elfie جسمانی پیمائشوں اور دواؤں کی مفت ایپ ہے ج
 
 LifeWell صحت سے متعلق کام درج کرنے پر سکے یا مسلسل دنوں کے انعام نہیں دیتا۔ یہ صحت کا خاموش ریکارڈ ہے جو آپ کی زندگی کے لوگوں، یادوں اور ملاقاتوں کے ساتھ رہتا ہے۔ اس کے اختیاری ریفرل پوائنٹس صحت کی نگرانی سے الگ ہیں۔
 
-آخری جانچ 2026-12-20 کو ہوئی۔ ایپ میں موازنہ: [LifeWell اور Elfie](https://lifewell.aoneahsan.com/compare/elfie)۔
+آخری جانچ 2026-12-20 کو ہوئی۔ ایپ میں موازنہ: [LifeWell اور Elfie](https://lifewellapp.com/compare/elfie)۔
 
 ## اپنی ریڈنگز لانا {/* #moving-your-readings */}
 
@@ -40,6 +40,6 @@ Elfie کے ہوم پیج پر ہر شخص کا الگ ریکارڈ، خاندا�
 |---|---|---|
 | Elfie | مفت (تمام صارفین اور اہلِ خانہ کے لیے مفت) | <a href="https://www.elfie.co/" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
 
-LifeWell کے پلان: [پلانز کا صفحہ](https://lifewell.aoneahsan.com/plans)۔
+LifeWell کے پلان: [پلانز کا صفحہ](https://lifewellapp.com/plans)۔
 
 Elfie کی ویب سائٹ: <a href="https://www.elfie.co/" target="_blank" rel="noopener noreferrer nofollow">Elfie</a>۔

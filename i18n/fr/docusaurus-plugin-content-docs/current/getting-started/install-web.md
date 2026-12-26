@@ -8,13 +8,13 @@ sidebar_position: 1
 
 # Utiliser LifeWell sur le Web
 
-Rien à installer. Ouvrez [lifewell.aoneahsan.com](https://lifewell.aoneahsan.com) et connectez-vous.
+Rien à installer. Ouvrez [lifewellapp.com](https://lifewellapp.com) et connectez-vous.
 
 ## Se connecter \{#signing-in}
 
 **Google est le seul moyen de connexion.** Il n’y a pas de formulaire avec adresse e-mail et mot de passe. Ce choix est délibéré : nous ne voyons ni ne conservons aucun mot de passe, puisqu’il n’y en a pas à conserver.
 
-1. Ouvrez [lifewell.aoneahsan.com](https://lifewell.aoneahsan.com).
+1. Ouvrez [lifewellapp.com](https://lifewellapp.com).
 2. Choisissez **Continuer avec Google**.
 3. Sélectionnez le compte Google auquel vous souhaitez associer votre dossier.
 
@@ -30,6 +30,8 @@ LifeWell vise les versions récentes de Chrome, Edge, Firefox et Safari. Il n’
 
 ## Ajouter LifeWell à l’écran d’accueil \{#adding-it-to-your-home-screen}
 
-La version Web est un site ordinaire. La plupart des navigateurs proposent de l’ajouter à l’écran d’accueil ou au Dock : vous obtenez alors une icône et une fenêtre sans barre d’adresse. C’est une fonction du navigateur, pas une fonction propre à LifeWell. Aucun téléchargement supplémentaire et aucun changement de fonctionnement.
+Ajoutez LifeWell à votre écran d’accueil. L’application s’ouvre dans sa propre fenêtre et se met à jour automatiquement. Quand votre navigateur le permet, **Paramètres → Préférences** propose **Installer LifeWell**.
+
+Sur un iPhone ou un iPad, ajoutez LifeWell à votre écran d’accueil depuis Safari : touchez **Partager** en bas de l’écran, choisissez **Sur l’écran d’accueil**, puis touchez **Ajouter**.
 
 Si vous préférez la version Android, avec ses rappels locaux et la gestion native des notifications, voir [Installer sur Android](./install-android.md).

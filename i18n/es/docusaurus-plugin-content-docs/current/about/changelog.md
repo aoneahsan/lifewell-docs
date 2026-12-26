@@ -40,7 +40,7 @@ A continuación se explican los cambios con más detalle.
 - **Las fotos de identificaciones se guardan y eliminan correctamente.** Al añadir el frente y reverso de la identificación de una persona se guardan ambas imágenes. Al quitarla se borran. Consulta [Fotos de identificaciones](../domains/people.md#identity-card-pictures).
 - **Las plazas Family envían avisos.** Al dar o quitar una plaza a un familiar conectado, se notifica en su bandeja.
 - **Los nombres demasiado largos muestran un mensaje.** El límite es de 60 caracteres. Un nombre mayor indica: *«Eso supera los 60 caracteres. Un nombre de pila o Ammi es suficiente»*.
-- **La página de permisos identifica tres grupos más** que Android concede al instalar: contador en el icono, recepción de notificaciones y compras de Google Play. Consulta [`/permissions`](https://lifewell.aoneahsan.com/permissions).
+- **La página de permisos identifica tres grupos más** que Android concede al instalar: contador en el icono, recepción de notificaciones y compras de Google Play. Consulta [`/permissions`](https://lifewellapp.com/permissions).
 - **Nuevo icono.** El icono, la pestaña del navegador y la pantalla de inicio de Android muestran la marca de la cabecera. La aplicación Android lo recibirá en su próxima actualización de Google Play.
 
 ## Octubre de 2026: versiones 3.23 a 3.25 \{#october-2026-323-to-325}
@@ -48,12 +48,12 @@ A continuación se explican los cambios con más detalle.
 La versión 3.25.0 está en Google Play y en la web. La web se actualiza sola; Android recibe los mismos cambios mediante actualización inalámbrica.
 
 - **Primero las personas.** La portada dice *«Las personas y los momentos de tu vida, en un solo lugar»*. Los menús empiezan por ti, familia, trabajo y recuerdos. En el teléfono, la barra inferior muestra Hoy, Personas, Dictar, Recuerdos y Más. Consulta [Personas](../domains/people.md).
-- **Recorridos en las páginas importantes.** Un botón en la cabecera abre el recorrido y cada página muestra una indicación inicial una sola vez. Puedes saltarlo, cerrarlo o ir a cualquier etapa en teléfono o computadora. [`/how-lifewell-works`](https://lifewell.aoneahsan.com/how-lifewell-works) guía por toda la aplicación con pantallas reales. Consulta [Recorridos y guía](../getting-started/tours-and-walkthrough.md).
+- **Recorridos en las páginas importantes.** Un botón en la cabecera abre el recorrido y cada página muestra una indicación inicial una sola vez. Puedes saltarlo, cerrarlo o ir a cualquier etapa en teléfono o computadora. [`/how-lifewell-works`](https://lifewellapp.com/how-lifewell-works) guía por toda la aplicación con pantallas reales. Consulta [Recorridos y guía](../getting-started/tours-and-walkthrough.md).
 - **Trabajos.** Las exportaciones y grabaciones que procesa el dictado aparecen en `/jobs`. Recibes un aviso cuando una exportación está lista. Consulta [Trabajos](../your-data/export.md#jobs).
 - **Primera pantalla más rápida.** Las páginas públicas llegan ya dibujadas antes de ejecutar scripts.
 - **Compartir una cita en un chat.** *Compartir algo de mi registro* envía un enlace a una cita próxima, nunca una copia de todos tus datos. Consulta [Compartir una cita](../features/community-and-chats.md#sharing-an-appointment-in-a-chat).
-- **La página de permisos menciona el micrófono.** En la web, el navegador lo solicita solo mientras grabas con el dictado. Consulta [`/permissions`](https://lifewell.aoneahsan.com/permissions).
-- **La IA sigue disponible cuando se agota temporalmente el crédito gratuito.** El crédito se distribuye por horas. Si no está disponible, responde un modelo de pago de bajo costo dentro del límite normal de tu plan, sin conceder ni cobrar uso adicional. La [política de privacidad](https://lifewell.aoneahsan.com/privacy) enumera los servicios de IA.
+- **La página de permisos menciona el micrófono.** En la web, el navegador lo solicita solo mientras grabas con el dictado. Consulta [`/permissions`](https://lifewellapp.com/permissions).
+- **La IA sigue disponible cuando se agota temporalmente el crédito gratuito.** El crédito se distribuye por horas. Si no está disponible, responde un modelo de pago de bajo costo dentro del límite normal de tu plan, sin conceder ni cobrar uso adicional. La [política de privacidad](https://lifewellapp.com/privacy) enumera los servicios de IA.
 
 ## 25 de septiembre de 2026 \{#25-september-2026}
 

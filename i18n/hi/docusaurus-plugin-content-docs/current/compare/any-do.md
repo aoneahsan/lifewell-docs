@@ -14,7 +14,7 @@ Any.do घर के काम, किराने का सामान और
 
 LifeWell की अलग बात परिवार के रिकॉर्ड में है: हर व्यक्ति से जुड़ा वंशवृक्ष, यादें, स्वास्थ्य नोट्स और मुलाक़ातें एक जगह रहती हैं।
 
-पिछली जाँच 2026-12-20 को हुई थी। दोनों का एक पृष्ठ पर मिलान देखें: [LifeWell और Any.do](https://lifewell.aoneahsan.com/compare/any-do)।
+पिछली जाँच 2026-12-20 को हुई थी। दोनों का एक पृष्ठ पर मिलान देखें: [LifeWell और Any.do](https://lifewellapp.com/compare/any-do)।
 
 ## परिवार की जानकारी कहाँ रखें
 
@@ -42,6 +42,6 @@ Any.do के कीमत वाले पृष्ठ पर हर व्य�
 | Family | चार सदस्यों के लिए $8.33 प्रति माह, सालाना बिल | <a href="https://www.any.do/pricing" target="_blank" rel="noopener noreferrer nofollow">उनका पृष्ठ</a> |
 | Teams | प्रति सदस्य $4.99 प्रति माह, सालाना बिल | <a href="https://www.any.do/pricing" target="_blank" rel="noopener noreferrer nofollow">उनका पृष्ठ</a> |
 
-LifeWell के Family और दूसरे प्लान [प्लान पृष्ठ](https://lifewell.aoneahsan.com/plans) पर हैं।
+LifeWell के Family और दूसरे प्लान [प्लान पृष्ठ](https://lifewellapp.com/plans) पर हैं।
 
 Any.do की कीमतों का स्रोत: <a href="https://www.any.do/" target="_blank" rel="noopener noreferrer nofollow">Any.do वेबसाइट</a>।

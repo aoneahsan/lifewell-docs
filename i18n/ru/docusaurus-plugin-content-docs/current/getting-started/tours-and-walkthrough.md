@@ -29,7 +29,7 @@ sidebar_position: 5
 5. То, что помогает жить лучше
 6. Ваши записи: храните или удаляйте
 
-Открыть обзор можно внизу меню — в боковой панели на компьютере или в разделе **Ещё** на телефоне — либо по адресу [lifewell.aoneahsan.com/how-lifewell-works](https://lifewell.aoneahsan.com/how-lifewell-works).
+Открыть обзор можно внизу меню — в боковой панели на компьютере или в разделе **Ещё** на телефоне — либо по адресу [lifewellapp.com/how-lifewell-works](https://lifewellapp.com/how-lifewell-works).
 
 ## Задания
 

@@ -9,7 +9,7 @@ sidebar_label: "Offres"
 
 # Offres
 
-Trois offres. La page [`/plans`](https://lifewell.aoneahsan.com/plans) de l’application en donne les valeurs actuelles, lues dans la même table que celle utilisée par le serveur pour appliquer les limites.
+Trois offres. La page [`/plans`](https://lifewellapp.com/plans) de l’application en donne les valeurs actuelles, lues dans la même table que celle utilisée par le serveur pour appliquer les limites.
 
 Les prix sont en dollars américains.
 

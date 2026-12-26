@@ -14,7 +14,7 @@ O Dex é uma agenda de contatos digital. Reúne LinkedIn, e-mail e calendário n
 
 O LifeWell guarda gratuitamente as pessoas importantes para você, com árvore de família e informações de saúde e compromissos ao lado de cada nome.
 
-Última conferência: 20/12/2026. Veja [Dex e LifeWell lado a lado](https://lifewell.aoneahsan.com/compare/dex).
+Última conferência: 20/12/2026. Veja [Dex e LifeWell lado a lado](https://lifewellapp.com/compare/dex).
 
 ## Da agenda de contatos aos registros
 
@@ -47,6 +47,6 @@ As gravações do Speak ficam privadas até você excluí-las. O LifeWell não t
 | Professional | US$ 20 por mês na cobrança anual; US$ 27 na trimestral e US$ 34 na mensal | <a href="https://getdex.com/pricing" target="_blank" rel="noopener noreferrer nofollow">página oficial</a> |
 | Team | US$ 39 por mês por vaga, na cobrança anual (US$ 468 por ano); US$ 49 na mensal | <a href="https://getdex.com/pricing" target="_blank" rel="noopener noreferrer nofollow">página oficial</a> |
 
-Os preços do LifeWell estão na [página de planos](https://lifewell.aoneahsan.com/plans).
+Os preços do LifeWell estão na [página de planos](https://lifewellapp.com/plans).
 
 Confira os valores atuais: <a href="https://getdex.com/" target="_blank" rel="noopener noreferrer nofollow">site do Dex</a>.

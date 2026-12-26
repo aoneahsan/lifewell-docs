@@ -8,13 +8,13 @@ sidebar_position: 1
 
 # ウェブでLifeWellを使う
 
-インストールは不要です。[lifewell.aoneahsan.com](https://lifewell.aoneahsan.com)を開き、ログインしてください。
+インストールは不要です。[lifewellapp.com](https://lifewellapp.com)を開き、ログインしてください。
 
 ## ログイン
 
 **ログイン方法はGoogleのみです。** メールアドレスとパスワードのフォームがないのは未完成だからではありません。保存するパスワード自体がないため、私たちがパスワードを見たり保存したりすることもありません。
 
-1. [lifewell.aoneahsan.com](https://lifewell.aoneahsan.com)を開きます。
+1. [lifewellapp.com](https://lifewellapp.com)を開きます。
 2. **Googleで続ける**を選びます。
 3. 記録を保存するGoogleアカウントを選びます。
 
@@ -30,6 +30,8 @@ LifeWellは現在のChrome、Edge、Firefox、Safariを対象とします。そ�
 
 ## ホーム画面への追加
 
-ウェブ版は通常のサイトです。多くのブラウザーではホーム画面やDockに追加できます。アイコンとアドレスバーのないウィンドウで開けますが、これはブラウザーの機能です。追加のファイルがダウンロードされたり、アプリの動作が変わったりするわけではありません。
+LifeWellをホーム画面に置けます。ほかのアプリと同じように自分の画面で開き、自然に最新になります。ブラウザーが対応していれば、**設定 → 環境設定**に**LifeWellをインストール**があります。
+
+iPhoneやiPadでは、SafariからLifeWellをホーム画面に追加します。画面の下部にある「共有」をタップし、「ホーム画面に追加」を選び、「追加」をタップします。
 
 端末の通知機能やローカルのリマインダーが必要なら、[Androidへのインストール](./install-android.md)をご覧ください。

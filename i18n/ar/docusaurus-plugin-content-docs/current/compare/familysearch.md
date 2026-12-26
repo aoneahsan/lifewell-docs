@@ -14,7 +14,7 @@ FamilySearch موقع مجاني غير ربحي لتاريخ العائلات،
 
 LifeWell للعائلة التي ما زلت تستطيع الاتصال بها. تحفظ شجرتها بخصوصية، ومع الأشخاص أنفسهم ذكرياتهم ومواعيدهم وسجلاتهم الصحية.
 
-آخر مراجعة في 2026-12-20. [مقارنة LifeWell وFamilySearch مع المصادر](https://lifewell.aoneahsan.com/compare/familysearch).
+آخر مراجعة في 2026-12-20. [مقارنة LifeWell وFamilySearch مع المصادر](https://lifewellapp.com/compare/familysearch).
 
 ## نقل فرعك القريب \{#bringing-your-branch-across}
 
@@ -43,6 +43,6 @@ LifeWell للعائلة التي ما زلت تستطيع الاتصال بها.
 |---|---|---|
 | FamilySearch | مجاني للجميع، بتمويل من كنيسة | <a href="https://www.familysearch.org/en/home/about" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
 
-FamilySearch مجاني، ولدى LifeWell خطة مجانية أيضاً. تظهر Pro وFamily في [صفحة الخطط](https://lifewell.aoneahsan.com/plans).
+FamilySearch مجاني، ولدى LifeWell خطة مجانية أيضاً. تظهر Pro وFamily في [صفحة الخطط](https://lifewellapp.com/plans).
 
 صفحات FamilySearch: <a href="https://www.familysearch.org/" target="_blank" rel="noopener noreferrer nofollow">موقع FamilySearch</a>.

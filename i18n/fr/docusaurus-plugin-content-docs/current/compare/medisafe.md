@@ -14,7 +14,7 @@ Medisafe est conçu autour de la prise des médicaments à l’heure prévue, av
 
 LifeWell conserve les médicaments sur une page d’un dossier plus vaste — les personnes, les souvenirs et les rendez-vous de votre vie. Ses tarifs sont publiés.
 
-Dernière vérification le 20 décembre 2026. Les deux produits sur une même page : [LifeWell et Medisafe](https://lifewell.aoneahsan.com/compare/medisafe).
+Dernière vérification le 20 décembre 2026. Les deux produits sur une même page : [LifeWell et Medisafe](https://lifewellapp.com/compare/medisafe).
 
 ## Reprendre une liste de médicaments \{#moving-a-medicine-list}
 

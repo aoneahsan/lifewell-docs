@@ -32,7 +32,7 @@ Family 方案的使用额度，仅此而已。席位不会让双方看到彼此�
 
 ## 我能删除所有内容吗？
 
-您可以在**设置 → 您的数据**中确认操作并删除在线账号。加密的手动备份可能保留较早数据，直到备份轮换结束。如果无法登录，公开的 [`/delete-account`](https://lifewell.aoneahsan.com/delete-account) 页面会说明求助途径。参阅[删除记录](./your-data/delete.md)。
+您可以在**设置 → 您的数据**中确认操作并删除在线账号。加密的手动备份可能保留较早数据，直到备份轮换结束。如果无法登录，公开的 [`/delete-account`](https://lifewellapp.com/delete-account) 页面会说明求助途径。参阅[删除记录](./your-data/delete.md)。
 
 您也可以在**设置 → 您的数据 → 删除单个领域**中，只删除一个领域并保留其余内容。应用会按数据表列出删除结果。参阅[只删除一个领域](./your-data/delete.md#delete-one-area)。
 
@@ -90,4 +90,4 @@ LifeWell 团队。我们会直说产品还做不到什么，本页的大部分�
 
 ## 有问题怎么办？
 
-使用应用内的 [`/contact`](https://lifewell.aoneahsan.com/contact) 或 [`/support`](https://lifewell.aoneahsan.com/support)。
+使用应用内的 [`/contact`](https://lifewellapp.com/contact) 或 [`/support`](https://lifewellapp.com/support)。

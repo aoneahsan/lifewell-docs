@@ -14,7 +14,7 @@ Ancestryは有料の家族史調査サービスです。月額契約で、記録
 
 LifeWellは過去の資料調査をしません。実際に知っている人を、思い出や予定とともに無料で記録します。
 
-最終確認日：2026-12-20。以下の各行には出典へのリンクがあります。詳しい比較は[LifeWellとAncestry](https://lifewell.aoneahsan.com/compare/ancestry)をご覧ください。
+最終確認日：2026-12-20。以下の各行には出典へのリンクがあります。詳しい比較は[LifeWellとAncestry](https://lifewellapp.com/compare/ancestry)をご覧ください。
 
 ## Ancestryの家系図からLifeWellの記録へ
 
@@ -48,6 +48,6 @@ Ancestryの契約ページには、人物ごとの記録、日付と場所を添
 | World Explorer | 月額$39.99。6か月の契約期間で毎月請求される特別価格は月額$24.83（通常$32.99） | <a href="https://www.ancestry.com/offers/subscribe" target="_blank" rel="noopener noreferrer nofollow">出典</a> |
 | All Access | 現在の月額特別価格は$54.99（通常$59.99）。6か月の契約期間で毎月請求される特別価格は月額$39.83（通常$49.99） | <a href="https://www.ancestry.com/offers/subscribe" target="_blank" rel="noopener noreferrer nofollow">出典</a> |
 
-無料プランを含むLifeWellの料金は[プランページ](https://lifewell.aoneahsan.com/plans)にあります。
+無料プランを含むLifeWellの料金は[プランページ](https://lifewellapp.com/plans)にあります。
 
 Ancestryの特別価格は頻繁に変わります。最新情報は<a href="https://www.ancestry.com/" target="_blank" rel="noopener noreferrer nofollow">AncestryのWebサイト</a>で確認してください。

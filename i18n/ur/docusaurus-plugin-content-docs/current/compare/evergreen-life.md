@@ -14,7 +14,7 @@ Evergreen Life برطانیہ میں ان لوگوں کے لیے مفت ایپ �
 
 LifeWell انگلینڈ سے باہر کے شخص، یا اس فرد کے لیے موزوں ہے جو اپنے زیرِ نگہداشت ہر شخص کا ریکارڈ خود لکھنا چاہتا ہے، یادداشتوں اور شجرے کے ساتھ۔
 
-آخری جانچ 2026-12-20 کو ہوئی۔ قطار بہ قطار موازنہ: [LifeWell اور Evergreen Life](https://lifewell.aoneahsan.com/compare/evergreen-life)۔
+آخری جانچ 2026-12-20 کو ہوئی۔ قطار بہ قطار موازنہ: [LifeWell اور Evergreen Life](https://lifewellapp.com/compare/evergreen-life)۔
 
 ## GP کے ریکارڈ کے ساتھ استعمال
 
@@ -42,6 +42,6 @@ Evergreen Life کے ہوم صفحے پر ہر شخص کا الگ ریکارڈ، 
 |---|---|---|
 | Evergreen Life ایپ | مفت (اسے واضح طور پر مفت ایپ کہا گیا ہے) | <a href="https://www.evergreen-life.co.uk/" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
 
-LifeWell میں ابتدا مفت ہے۔ Pro اور Family کی تفصیل [منصوبوں کے صفحے](https://lifewell.aoneahsan.com/plans) پر ہے۔
+LifeWell میں ابتدا مفت ہے۔ Pro اور Family کی تفصیل [منصوبوں کے صفحے](https://lifewellapp.com/plans) پر ہے۔
 
 Evergreen Life کی اپنی ویب سائٹ: <a href="https://www.evergreen-life.co.uk/" target="_blank" rel="noopener noreferrer nofollow">Evergreen Life</a>۔

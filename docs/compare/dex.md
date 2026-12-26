@@ -14,7 +14,7 @@ Dex is a digital rolodex. It syncs LinkedIn, email and calendar into one contact
 
 LifeWell is a free record of the people who matter, with a family tree and their health and appointments beside each name.
 
-Last checked 2026-12-20. Dex and LifeWell on one page: [LifeWell and Dex](https://lifewell.aoneahsan.com/compare/dex).
+Last checked 2026-12-20. Dex and LifeWell on one page: [LifeWell and Dex](https://lifewellapp.com/compare/dex).
 
 ## From a rolodex to a record
 
@@ -47,6 +47,6 @@ Each Speak it recording is yours alone, kept until you delete it. It has no iPho
 | Professional | $20 a month (billed annually; $27 a month billed quarterly, $34 billed monthly) | <a href="https://getdex.com/pricing" target="_blank" rel="noopener noreferrer nofollow">their page</a> |
 | Team | $39 a month (per seat, billed annually at $468 a year; $49 per seat billed monthly) | <a href="https://getdex.com/pricing" target="_blank" rel="noopener noreferrer nofollow">their page</a> |
 
-LifeWell's prices are on the [plans page](https://lifewell.aoneahsan.com/plans).
+LifeWell's prices are on the [plans page](https://lifewellapp.com/plans).
 
 Dex's pricing page: <a href="https://getdex.com/" target="_blank" rel="noopener noreferrer nofollow">Dex website</a>.

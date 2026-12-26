@@ -46,7 +46,7 @@ sidebar_label: "人生阶段"
 
 ## 婴儿名字
 
-[`/baby-names`](https://lifewell.aoneahsan.com/baby-names) 是公开页面，无需账号，也不会保存您的任何信息。
+[`/baby-names`](https://lifewellapp.com/baby-names) 是公开页面，无需账号，也不会保存您的任何信息。
 
 ## 与他人分享人生阶段
 

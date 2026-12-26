@@ -59,7 +59,7 @@ LifeWell 访问令牌是您在**设置 → 其他应用**中创建的一段长�
 
 ## 应用如何不使用令牌也能连接？
 
-通过 OAuth 2.1，也就是 AI 助手使用的同一种登录方式。应用会将您带到 LifeWell 的授权页面 `https://lifewell.aoneahsan.com/oauth/consent`，页面会显示：
+通过 OAuth 2.1，也就是 AI 助手使用的同一种登录方式。应用会将您带到 LifeWell 的授权页面 `https://lifewellapp.com/oauth/consent`，页面会显示：
 
 - 应用名称，以及完成后要返回的地址；
 - 即将连接的 LifeWell 账号；

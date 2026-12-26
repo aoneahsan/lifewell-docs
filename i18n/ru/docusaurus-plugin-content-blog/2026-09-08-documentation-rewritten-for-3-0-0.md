@@ -4,7 +4,7 @@ title: Документация описывала прежний продукт
 authors:
   - name: "Команда LifeWell"
     title: "Люди, которые создают и поддерживают LifeWell"
-    url: https://lifewell.aoneahsan.com
+    url: https://lifewellapp.com
     image_url: /img/logo.svg
 topics: [announcement, lifewell, docs, release]
 description: "LifeWell 3.0.0 пересобран на новом бэкенде, а старая документация описывала продукт, которого больше нет, поэтому каждую страницу переписали по коду."

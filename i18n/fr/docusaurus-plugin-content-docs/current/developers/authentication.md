@@ -59,7 +59,7 @@ Supprimer votre compte LifeWell révoque aussi tous les jetons, applications con
 
 ## Comment connecter une application sans lui donner de jeton ? \{#how-does-an-app-connect-without-a-token}
 
-Avec OAuth 2.1, la même connexion qu’utilise un assistant IA. L’application vous dirige vers `https://lifewell.aoneahsan.com/oauth/consent`, qui affiche :
+Avec OAuth 2.1, la même connexion qu’utilise un assistant IA. L’application vous dirige vers `https://lifewellapp.com/oauth/consent`, qui affiche :
 
 - le nom de l’application et l’adresse de retour ;
 - le compte LifeWell concerné ;

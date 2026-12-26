@@ -24,7 +24,7 @@ O menu à esquerda é organizado pelas [sete áreas](../domains/overview.md). El
 | Controle | O que faz |
 |---|---|
 | Passeio pela página | A placa ao lado da estrela abre um passeio rápido pela página atual. Veja [o passeio e o guia](./tours-and-walkthrough.md) |
-| Busca | Abre a busca nos registros. [Em desenvolvimento](../features/search.md) |
+| Busca | Busca no seu registro, nas suas conversas e nas publicações dos grupos de que você participa. Veja [Pesquisa](../features/search.md) |
 | Notificações | Mostra lembretes, atividades de compartilhamento e avisos administrativos |
 | Aparência | Um ícone abre todas as opções de aparência em um painel. Veja [Aparência](../concepts/appearance.md) |
 | Sua conta | Perfil, plano, configurações e sair |
@@ -46,9 +46,9 @@ O menu à esquerda é organizado pelas [sete áreas](../domains/overview.md). El
 ## Respostas para antes de confiar seus dados
 
 Quatro páginas públicas respondem às perguntas que você pode ter antes de guardar sua vida em um aplicativo:
-[`/privacy`](https://lifewell.aoneahsan.com/privacy) ·
-[`/terms`](https://lifewell.aoneahsan.com/terms) ·
-[`/permissions`](https://lifewell.aoneahsan.com/permissions) ·
-[`/delete-account`](https://lifewell.aoneahsan.com/delete-account).
+[`/privacy`](https://lifewellapp.com/privacy) ·
+[`/terms`](https://lifewellapp.com/terms) ·
+[`/permissions`](https://lifewellapp.com/permissions) ·
+[`/delete-account`](https://lifewellapp.com/delete-account).
 
 Elas foram escritas para serem lidas: sem termos definidos em maiúsculas, cláusulas numeradas ou frases que exijam uma segunda leitura.

@@ -14,7 +14,7 @@ Clozeはメールとカレンダーを読み取り、連絡先とのやり取り
 
 LifeWellでは自分で記録を書きます。無料で使え、家族の思い出や健康記録を同じ人物に結び付けられます。
 
-最終確認日：2026-12-20。出典付きの比較は[LifeWellとCloze](https://lifewell.aoneahsan.com/compare/cloze)をご覧ください。
+最終確認日：2026-12-20。出典付きの比較は[LifeWellとCloze](https://lifewellapp.com/compare/cloze)をご覧ください。
 
 ## Clozeの後、自分で記録を書く
 
@@ -43,6 +43,6 @@ Clozeの価格ページには、家系図、思い出、声での入力、共有
 | Business、成長中の事業者 | 1人あたり月額$29（年払い。月払いなら$34.99） | <a href="https://www.cloze.com/app/pricing" target="_blank" rel="noopener noreferrer nofollow">出典</a> |
 | Business Platinum | 1人あたり月額$42（年払い。月払いなら$49.99） | <a href="https://www.cloze.com/app/pricing" target="_blank" rel="noopener noreferrer nofollow">出典</a> |
 
-LifeWellの料金は[プランページ](https://lifewell.aoneahsan.com/plans)をご覧ください。
+LifeWellの料金は[プランページ](https://lifewellapp.com/plans)をご覧ください。
 
 Clozeの価格情報：<a href="https://www.cloze.com/" target="_blank" rel="noopener noreferrer nofollow">ClozeのWebサイト</a>。

@@ -14,7 +14,7 @@ Journey ایک ڈائری ہے: اس کا مفت نسخہ غیر معینہ مد
 
 LifeWell دنوں کے ساتھ لوگوں کے بارے میں بھی ہے۔ ایک یاد اس میں موجود افراد کے تحت رکھی جاتی ہے، ان کے خاندانی شجرے، صحت اور ملاقاتوں کے پاس۔
 
-آخری جانچ 2026-12-20 کو ہوئی۔ ایپ میں دونوں کا موازنہ: [LifeWell اور Journey](https://lifewell.aoneahsan.com/compare/journey)۔
+آخری جانچ 2026-12-20 کو ہوئی۔ ایپ میں دونوں کا موازنہ: [LifeWell اور Journey](https://lifewellapp.com/compare/journey)۔
 
 ## ڈائری کے اندراجات سے لوگوں تک {/* #from-diary-entries-to-people */}
 
@@ -44,6 +44,6 @@ Journey کا ویب لنک ڈائری کا اندراج دکھاتا ہے۔ Life
 | مفت نسخہ | مفت (غیر معینہ مدت تک استعمال ہو سکتا ہے) | <a href="https://journey.cloud/membership" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
 | Journey Membership | ‎$4.17 ماہانہ (سالانہ بل) | <a href="https://journey.cloud/membership" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
 
-LifeWell کے پلان [پلانز کے صفحے](https://lifewell.aoneahsan.com/plans) پر ہیں۔
+LifeWell کے پلان [پلانز کے صفحے](https://lifewellapp.com/plans) پر ہیں۔
 
 Journey کی ویب سائٹ: <a href="https://journey.cloud/" target="_blank" rel="noopener noreferrer nofollow">Journey</a>۔

@@ -14,7 +14,7 @@ last_update:
 
 LifeWell 是您自己维护的记录，可以跨诊所保存内容，旁边还有您生活中的人和回忆。
 
-最后核查：2026-12-22。对比见 [LifeWell 与 MyChart](https://lifewell.aoneahsan.com/compare/mychart)。
+最后核查：2026-12-22。对比见 [LifeWell 与 MyChart](https://lifewellapp.com/compare/mychart)。
 
 ## 在 MyChart 旁保留自己的副本
 

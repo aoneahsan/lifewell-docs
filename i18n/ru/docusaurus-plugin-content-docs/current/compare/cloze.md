@@ -14,7 +14,7 @@ Cloze читает почту и календарь, сам заполняет �
 
 LifeWell устроен иначе. Журнал ведёте вы сами; он доступен бесплатно, а семейные воспоминания и сведения о здоровье связаны с теми же людьми.
 
-Последняя проверка: 20 декабря 2026 г. Сравнение с источниками: [LifeWell и Cloze](https://lifewell.aoneahsan.com/compare/cloze).
+Последняя проверка: 20 декабря 2026 г. Сравнение с источниками: [LifeWell и Cloze](https://lifewellapp.com/compare/cloze).
 
 ## Свои записи после Cloze
 
@@ -43,6 +43,6 @@ LifeWell устроен иначе. Журнал ведёте вы сами; о�
 | Business для растущего бизнеса | $29 в месяц на человека при оплате за год или $34.99 помесячно | <a href="https://www.cloze.com/app/pricing" target="_blank" rel="noopener noreferrer nofollow">страница цен</a> |
 | Business Platinum | $42 в месяц на человека при оплате за год или $49.99 помесячно | <a href="https://www.cloze.com/app/pricing" target="_blank" rel="noopener noreferrer nofollow">страница цен</a> |
 
-Стоимость LifeWell указана на [странице планов](https://lifewell.aoneahsan.com/plans).
+Стоимость LifeWell указана на [странице планов](https://lifewellapp.com/plans).
 
 Страница Cloze: <a href="https://www.cloze.com/" target="_blank" rel="noopener noreferrer nofollow">cloze.com</a>.

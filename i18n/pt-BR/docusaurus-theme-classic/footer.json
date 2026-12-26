@@ -21,7 +21,7 @@
   },
   "link.item.label.LifeWell web app": {
     "message": "LifeWell na web",
-    "description": "The label of footer link with label=LifeWell web app linking to https://lifewell.aoneahsan.com"
+    "description": "The label of footer link with label=LifeWell web app linking to https://lifewellapp.com"
   },
   "link.item.label.Google Play": {
     "message": "Google Play",
@@ -81,7 +81,7 @@
   },
   "link.item.label.Contact the team": {
     "message": "Fale com a equipe",
-    "description": "The label of footer link with label=Contact the team linking to https://lifewell.aoneahsan.com/contact"
+    "description": "The label of footer link with label=Contact the team linking to https://lifewellapp.com/contact"
   },
   "link.item.label.Tours and the walkthrough": {
     "message": "Guias e apresentação",

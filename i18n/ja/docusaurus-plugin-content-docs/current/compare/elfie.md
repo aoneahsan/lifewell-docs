@@ -14,7 +14,7 @@ Elfieはバイタルや服薬を記録する無料アプリで、健康に関す
 
 LifeWellは健康行動にコインや連続記録の特典を付けません。健康記録を人、思い出、予定とともに静かに保管します。任意の紹介ポイントは健康記録とは別の仕組みです。
 
-最終確認日：2026-12-20。比較は[LifeWellとElfie](https://lifewell.aoneahsan.com/compare/elfie)をご覧ください。
+最終確認日：2026-12-20。比較は[LifeWellとElfie](https://lifewellapp.com/compare/elfie)をご覧ください。
 
 ## 測定値を移す
 
@@ -40,6 +40,6 @@ Elfieのホームページには、人物ごとの記録、家系図、思い出
 |---|---|---|
 | Elfie | 無料（すべての利用者と家族が無料） | <a href="https://www.elfie.co/" target="_blank" rel="noopener noreferrer nofollow">出典</a> |
 
-LifeWellのプランは[プランページ](https://lifewell.aoneahsan.com/plans)をご覧ください。
+LifeWellのプランは[プランページ](https://lifewellapp.com/plans)をご覧ください。
 
 Elfieのページ：<a href="https://www.elfie.co/" target="_blank" rel="noopener noreferrer nofollow">ElfieのWebサイト</a>。

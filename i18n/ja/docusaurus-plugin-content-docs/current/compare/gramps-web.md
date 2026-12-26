@@ -14,7 +14,7 @@ Gramps Webは自分のサーバーで運用する、無料のオープンソー�
 
 LifeWellはサーバーの管理をしたくない人向けです。ホストされたサービスとAndroidアプリがあり、同じ人物に思い出、予定、健康記録を結び付けます。
 
-最終確認日：2026-12-20。出典付きの比較は[LifeWellとGramps Web](https://lifewell.aoneahsan.com/compare/gramps-web)をご覧ください。
+最終確認日：2026-12-20。出典付きの比較は[LifeWellとGramps Web](https://lifewellapp.com/compare/gramps-web)をご覧ください。
 
 ## 管理していたサーバーから移る
 
@@ -46,6 +46,6 @@ LifeWellは家系図を印刷できず、書籍レポートも作りません。
 |---|---|---|
 | 自分でホスト | 無料（無料のオープンソース。サーバーは自分で用意） | <a href="https://www.grampsweb.org/" target="_blank" rel="noopener noreferrer nofollow">出典</a> |
 
-LifeWellはホスト型で、無料プランと[有料プラン](https://lifewell.aoneahsan.com/plans)があります。
+LifeWellはホスト型で、無料プランと[有料プラン](https://lifewellapp.com/plans)があります。
 
 Gramps Webのプロジェクト：<a href="https://www.grampsweb.org/" target="_blank" rel="noopener noreferrer nofollow">Gramps WebのWebサイト</a>。

@@ -14,7 +14,7 @@ Day One est un journal quotidien, chiffré de bout en bout, avec des suggestions
 
 LifeWell classe un souvenir avec les personnes concernées, et son offre gratuite ne limite pas chaque entrée à une seule photo.
 
-Dernière vérification le 20 décembre 2026. Retrouvez les deux produits sur une page : [LifeWell et Day One](https://lifewell.aoneahsan.com/compare/day-one).
+Dernière vérification le 20 décembre 2026. Retrouvez les deux produits sur une page : [LifeWell et Day One](https://lifewellapp.com/compare/day-one).
 
 ## Transformer des pages de journal en souvenirs \{#turning-journal-entries-into-memories}
 
@@ -48,6 +48,6 @@ L’audio confié à Parlez, c’est écrit reste privé jusqu’à ce que vous 
 | Silver | 49,99 $ par an | <a href="https://dayoneapp.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">leur page</a> |
 | Gold | 74,99 $ par an | <a href="https://dayoneapp.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">leur page</a> |
 
-Les offres et leurs limites figurent sur la [page des offres](https://lifewell.aoneahsan.com/plans) de LifeWell.
+Les offres et leurs limites figurent sur la [page des offres](https://lifewellapp.com/plans) de LifeWell.
 
 Les tarifs de Day One à la source : <a href="https://dayoneapp.com/" target="_blank" rel="noopener noreferrer nofollow">site de Day One</a>.

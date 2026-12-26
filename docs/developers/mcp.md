@@ -68,7 +68,7 @@ Cursor asks you to sign in the first time it uses it.
 
 ## What does the consent page ask?
 
-Before any assistant reaches your record, LifeWell shows you, at `https://lifewell.aoneahsan.com/oauth/consent`:
+Before any assistant reaches your record, LifeWell shows you, at `https://lifewellapp.com/oauth/consent`:
 
 - **which app is asking**, and the address it will return you to;
 - **which LifeWell account** it is about to reach — worth a glance if you have more than one;

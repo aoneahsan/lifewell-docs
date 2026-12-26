@@ -14,7 +14,7 @@ CareClinic помогает вести записи о хроническом с
 
 LifeWell хранит более простой журнал лекарств, результатов и встреч на бесплатном плане рядом со сведениями о людях вашей жизни.
 
-Последняя проверка: 20 декабря 2026 г. Сравнение: [LifeWell и CareClinic](https://lifewell.aoneahsan.com/compare/careclinic).
+Последняя проверка: 20 декабря 2026 г. Сравнение: [LifeWell и CareClinic](https://lifewellapp.com/compare/careclinic).
 
 ## Перенос записей из CareClinic
 

@@ -4,7 +4,7 @@ title: "LifeWell 3.25：以人为先、导览与任务"
 authors:
   - name: "LifeWell 团队"
     title: "开发和维护 LifeWell 的团队"
-    url: https://lifewell.aoneahsan.com
+    url: https://lifewellapp.com
     image_url: /img/logo.svg
 topics: [lifewell, release]
 description: "2026 年 10 月 LifeWell 从 3.23 到 3.25 的变化：菜单从人物开始，页面有了简短导览，耗时较长的导出在任务列表里等待完成。"
@@ -22,7 +22,7 @@ description: "2026 年 10 月 LifeWell 从 3.23 到 3.25 的变化：菜单从�
 
 ## 重要页面有导览
 
-顶部有导览按钮，每个重要页面第一次打开时会显示一次提示。导览可以跳过、关闭，或从任意一步继续，手机和电脑上都可以。想一次看完整个应用，[LifeWell 如何运作](https://lifewell.aoneahsan.com/how-lifewell-works)用真实截图带您走完六个界面。详情见[页面导览与操作演示](/getting-started/tours-and-walkthrough)。
+顶部有导览按钮，每个重要页面第一次打开时会显示一次提示。导览可以跳过、关闭，或从任意一步继续，手机和电脑上都可以。想一次看完整个应用，[LifeWell 如何运作](https://lifewellapp.com/how-lifewell-works)用真实截图带您走完六个界面。详情见[页面导览与操作演示](/getting-started/tours-and-walkthrough)。
 
 ## 任务
 

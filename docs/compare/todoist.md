@@ -14,7 +14,7 @@ Todoist is a to-do list: today's tasks, projects and reminders, with a free plan
 
 LifeWell is for appointments that belong to people, and people who carry memories, a tree and health records.
 
-Last checked 2026-12-20. The comparison with sources: [LifeWell and Todoist](https://lifewell.aoneahsan.com/compare/todoist).
+Last checked 2026-12-20. The comparison with sources: [LifeWell and Todoist](https://lifewellapp.com/compare/todoist).
 
 ## Running both
 
@@ -40,6 +40,6 @@ Todoist's pricing page said nothing about a record per person, a family tree, me
 | Pro | $5 a month ($60 billed yearly) | <a href="https://www.todoist.com/pricing" target="_blank" rel="noopener noreferrer nofollow">their page</a> |
 | Business | $8 a month (per user, $96 billed yearly, plus local tax) | <a href="https://www.todoist.com/pricing" target="_blank" rel="noopener noreferrer nofollow">their page</a> |
 
-For LifeWell's own prices, open the [plans page](https://lifewell.aoneahsan.com/plans).
+For LifeWell's own prices, open the [plans page](https://lifewellapp.com/plans).
 
 Todoist's pricing page: <a href="https://www.todoist.com/" target="_blank" rel="noopener noreferrer nofollow">Todoist website</a>.

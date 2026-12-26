@@ -14,7 +14,7 @@ FamilyAlbum es un álbum gratuito e ilimitado de fotos y videos de un niño, ord
 
 LifeWell sitúa el álbum dentro del registro de toda la familia. El árbol, las notas de salud y las citas quedan junto a las fotos.
 
-Comprobado el 20 de diciembre de 2026. Comparación completa: [LifeWell y FamilyAlbum](https://lifewell.aoneahsan.com/compare/familyalbum).
+Comprobado el 20 de diciembre de 2026. Comparación completa: [LifeWell y FamilyAlbum](https://lifewellapp.com/compare/familyalbum).
 
 ## Trasladar el álbum de un niño \{#bringing-a-childs-album-across}
 
@@ -44,6 +44,6 @@ Las páginas de FamilyAlbum no mencionaban un registro por persona, árbol famil
 | Premium Family | $5.99 al mes (o $59 al año) | <a href="https://family-album.com/premium" target="_blank" rel="noopener noreferrer nofollow">su página</a> |
 | Premium Family Pro | $10.99 al mes (o $109 al año) | <a href="https://family-album.com/premium" target="_blank" rel="noopener noreferrer nofollow">su página</a> |
 
-Los niveles Free, Pro y Family de LifeWell se detallan en su [página de planes](https://lifewell.aoneahsan.com/plans).
+Los niveles Free, Pro y Family de LifeWell se detallan en su [página de planes](https://lifewellapp.com/plans).
 
 Sitio de FamilyAlbum: <a href="https://family-album.com/" target="_blank" rel="noopener noreferrer nofollow">FamilyAlbum</a>.

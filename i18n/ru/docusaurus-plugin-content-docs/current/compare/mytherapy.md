@@ -14,7 +14,7 @@ MyTherapy бесплатно напоминает о лекарствах и в�
 
 LifeWell хранит сведения о лекарствах рядом с записями о самом человеке: воспоминаниями, семейным деревом и остальной жизнью.
 
-Последняя проверка: 20 декабря 2026 г. Сравнение с источниками: [LifeWell и MyTherapy](https://lifewell.aoneahsan.com/compare/mytherapy).
+Последняя проверка: 20 декабря 2026 г. Сравнение с источниками: [LifeWell и MyTherapy](https://lifewellapp.com/compare/mytherapy).
 
 ## От плана MyTherapy к LifeWell
 
@@ -42,6 +42,6 @@ LifeWell хранит сведения о лекарствах рядом с з�
 |---|---|---|
 | MyTherapy | Бесплатно всегда; расходы покрывают партнёры, включая фармацевтические компании | <a href="https://www.mytherapyapp.com/" target="_blank" rel="noopener noreferrer nofollow">страница сервиса</a> |
 
-У LifeWell тоже есть бесплатный план; остальные указаны на [странице планов](https://lifewell.aoneahsan.com/plans).
+У LifeWell тоже есть бесплатный план; остальные указаны на [странице планов](https://lifewellapp.com/plans).
 
 Сайт MyTherapy: <a href="https://www.mytherapyapp.com/" target="_blank" rel="noopener noreferrer nofollow">mytherapyapp.com</a>.

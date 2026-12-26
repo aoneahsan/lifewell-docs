@@ -14,7 +14,7 @@ Gramps Web 是免费、开源的家谱软件，由您在自己的服务器上运
 
 LifeWell 适合不想自己维护服务器的人。它由服务方托管，有 Android 应用，同一批人物名下也能保存回忆、预约和健康记录。
 
-最后核查：2026-12-20。附来源的对比见 [LifeWell 与 Gramps Web](https://lifewell.aoneahsan.com/compare/gramps-web)。
+最后核查：2026-12-20。附来源的对比见 [LifeWell 与 Gramps Web](https://lifewellapp.com/compare/gramps-web)。
 
 ## 离开自己维护的服务器
 
@@ -46,6 +46,6 @@ LifeWell 无法打印家族树，也不会生成书籍报告。
 |---|---|---|
 | 自行托管 | 免费（免费开源；服务器由您提供） | <a href="https://www.grampsweb.org/" target="_blank" rel="noopener noreferrer nofollow">来源</a> |
 
-LifeWell 由服务方托管，免费及付费方案见[方案页面](https://lifewell.aoneahsan.com/plans)。
+LifeWell 由服务方托管，免费及付费方案见[方案页面](https://lifewellapp.com/plans)。
 
 Gramps Web 项目：<a href="https://www.grampsweb.org/" target="_blank" rel="noopener noreferrer nofollow">Gramps Web 网站</a>。

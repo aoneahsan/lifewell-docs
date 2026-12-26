@@ -33,4 +33,4 @@ A licença cobre as plataformas que você contrata. Hoje o LifeWell é distribu�
 - Chave de licença e arquivo em `/.well-known/lifewell-white-label-license.json`, para que qualquer pessoa possa [conferir](./verify-a-licence.md).
 - Seis meses de atualizações a partir da compra ([atualizações e renovações](./updates-and-renewals.md)).
 
-Preços por plataforma: [página de preços](https://lifewell.aoneahsan.com/white-label/pricing).
+Preços por plataforma: [página de preços](https://lifewellapp.com/white-label/pricing).

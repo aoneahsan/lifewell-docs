@@ -14,7 +14,7 @@ Todoist कामों की सूची है: आज के काम, प
 
 LifeWell लोगों से जुड़ी मुलाक़ातों के लिए है। उन्हीं लोगों के साथ यादें, वंशवृक्ष और स्वास्थ्य रिकॉर्ड रहते हैं।
 
-पिछली जाँच 2026-12-20 को हुई थी। स्रोतों के साथ तुलना देखें: [LifeWell और Todoist](https://lifewell.aoneahsan.com/compare/todoist)।
+पिछली जाँच 2026-12-20 को हुई थी। स्रोतों के साथ तुलना देखें: [LifeWell और Todoist](https://lifewellapp.com/compare/todoist)।
 
 ## दोनों साथ चलाना
 
@@ -40,6 +40,6 @@ Todoist के कीमत वाले पृष्ठ पर हर व्य
 | Pro | $5 प्रति माह; सालाना बिल $60 | <a href="https://www.todoist.com/pricing" target="_blank" rel="noopener noreferrer nofollow">उनका पृष्ठ</a> |
 | Business | प्रति उपयोगकर्ता $8 प्रति माह; सालाना बिल $96 और स्थानीय कर अलग | <a href="https://www.todoist.com/pricing" target="_blank" rel="noopener noreferrer nofollow">उनका पृष्ठ</a> |
 
-LifeWell की अपनी कीमतें [प्लान पृष्ठ](https://lifewell.aoneahsan.com/plans) पर देखें।
+LifeWell की अपनी कीमतें [प्लान पृष्ठ](https://lifewellapp.com/plans) पर देखें।
 
 Todoist की कीमतों का स्रोत: <a href="https://www.todoist.com/" target="_blank" rel="noopener noreferrer nofollow">Todoist वेबसाइट</a>।

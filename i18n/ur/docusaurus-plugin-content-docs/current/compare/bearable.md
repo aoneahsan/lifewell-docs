@@ -14,7 +14,7 @@ Bearable دیرپا طبی حالتوں کے ساتھ رہنے والوں کو �
 
 LifeWell صحت کا ریکارڈ باقی زندگی کے ساتھ رکھتا ہے: لوگ، یادیں اور ملاقاتیں بھی ایک جگہ۔
 
-آخری جانچ 2026-12-20 کو ہوئی۔ ایک صفحے پر دونوں: [LifeWell اور Bearable](https://lifewell.aoneahsan.com/compare/bearable)۔
+آخری جانچ 2026-12-20 کو ہوئی۔ ایک صفحے پر دونوں: [LifeWell اور Bearable](https://lifewellapp.com/compare/bearable)۔
 
 ## Bearable چھوڑتے وقت اپنی تاریخ ساتھ رکھیں {/* #leaving-bearable-with-your-history */}
 
@@ -42,6 +42,6 @@ Bearable کے صفحات پر ہر شخص کا الگ ریکارڈ، خاندا�
 | Free | مفت (زیادہ تر خصوصیات) | <a href="https://bearable.app/pricing" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
 | Subscription | ‎$34.99 سالانہ (یا ‎$6.99 ماہانہ؛ سالانہ قیمت اکثر رعایت سے ‎$18.99 ہو جاتی ہے) | <a href="https://bearable.app/pricing" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
 
-LifeWell کی قیمتیں [پلانز کے صفحے](https://lifewell.aoneahsan.com/plans) پر ہیں۔
+LifeWell کی قیمتیں [پلانز کے صفحے](https://lifewellapp.com/plans) پر ہیں۔
 
 Bearable کی ویب سائٹ: <a href="https://bearable.app/" target="_blank" rel="noopener noreferrer nofollow">Bearable</a>۔

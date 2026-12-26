@@ -32,7 +32,7 @@ Le navigateur crée le fichier à partir d’une lecture authentifiée de votre 
 
 ## Puis-je tout supprimer ? \{#can-i-delete-everything}
 
-Vous pouvez supprimer le compte actif depuis **Réglages → Vos données**, après avoir confirmé l’action. Des sauvegardes manuelles chiffrées peuvent conserver des données antérieures jusqu’à leur rotation. Si vous ne pouvez pas vous connecter, la page publique [`/delete-account`](https://lifewell.aoneahsan.com/delete-account) explique comment demander de l’aide. Voir [Supprimer votre dossier](./your-data/delete.md).
+Vous pouvez supprimer le compte actif depuis **Réglages → Vos données**, après avoir confirmé l’action. Des sauvegardes manuelles chiffrées peuvent conserver des données antérieures jusqu’à leur rotation. Si vous ne pouvez pas vous connecter, la page publique [`/delete-account`](https://lifewellapp.com/delete-account) explique comment demander de l’aide. Voir [Supprimer votre dossier](./your-data/delete.md).
 
 ## Fonctionne-t-il hors ligne ? \{#does-it-work-offline}
 
@@ -88,4 +88,4 @@ L’équipe LifeWell. Elle dit clairement ce que l’application ne peut pas fai
 
 ## Quelque chose ne fonctionne pas \{#something-is-wrong}
 
-Utilisez [`/contact`](https://lifewell.aoneahsan.com/contact) dans l’application ou [`/support`](https://lifewell.aoneahsan.com/support).
+Utilisez [`/contact`](https://lifewellapp.com/contact) dans l’application ou [`/support`](https://lifewellapp.com/support).

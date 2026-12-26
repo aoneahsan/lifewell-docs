@@ -8,14 +8,14 @@ sidebar_position: 1
 
 # Use LifeWell on the web
 
-There is nothing to install. Open [lifewell.aoneahsan.com](https://lifewell.aoneahsan.com) and sign in.
+There is nothing to install. Open [lifewellapp.com](https://lifewellapp.com) and sign in.
 
 ## Signing in
 
 **Google is the only way in.** There is no email-and-password form, and that is deliberate rather than
 unfinished: we never see or store a password, because there is no password to store.
 
-1. Open [lifewell.aoneahsan.com](https://lifewell.aoneahsan.com).
+1. Open [lifewellapp.com](https://lifewellapp.com).
 2. Choose **Continue with Google**.
 3. Pick the Google account you want the record kept under.
 
@@ -35,9 +35,11 @@ rather than rendering something broken.
 
 ## Adding it to your home screen
 
-The web build is a normal site. Most browsers will offer to add it to a home screen or dock, which gives you
-an icon and a window without the address bar. That is a browser feature rather than a LifeWell one — nothing
-extra is downloaded and nothing changes about how the app works.
+Keep LifeWell on your home screen. It opens in its own window, like any app, and stays up to date by itself.
+Where your browser offers it, **Settings → Preferences** has **Install LifeWell**.
+
+On an iPhone or iPad, add LifeWell to your home screen from Safari: tap Share at the bottom of the screen,
+choose **Add to Home Screen**, tap **Add**.
 
 If you want the Android build instead, with local reminders and the platform's own notification handling, see
 [Install on Android](./install-android.md).

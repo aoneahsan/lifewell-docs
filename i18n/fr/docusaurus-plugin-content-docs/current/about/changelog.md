@@ -40,7 +40,7 @@ La suite de cette page donne le détail.
 - **Les images de pièces d’identité sont conservées et supprimées correctement.** L’ajout du recto et du verso d’une pièce enregistre maintenant les deux images ; retirer la pièce les supprime. Voir [Images de pièces d’identité](../domains/people.md#identity-card-pictures).
 - **Une place Family envoie sa notification.** Attribuer une place à un proche en relation avec vous, ou la reprendre, déclenche désormais un message dans sa boîte de réception.
 - **Un nom trop long est signalé.** Un nom peut compter jusqu’à 60 caractères. Au-delà, l’application indique maintenant : *« Ce nom dépasse 60 caractères. Un prénom ou Ammi suffit. »*
-- **La page des autorisations nomme trois autres groupes** accordés par Android à l’installation : un compteur sur l’icône de l’application, la réception de notifications et les achats Google Play. Voir [`/permissions`](https://lifewell.aoneahsan.com/permissions).
+- **La page des autorisations nomme trois autres groupes** accordés par Android à l’installation : un compteur sur l’icône de l’application, la réception de notifications et les achats Google Play. Voir [`/permissions`](https://lifewellapp.com/permissions).
 - **Une nouvelle icône d’application.** L’icône, l’onglet du navigateur et l’écran de lancement Android reprennent maintenant le symbole de l’en-tête de l’application. L’application Android l’affiche après sa prochaine mise à jour sur Google Play.
 
 ## Octobre 2026 : versions 3.23 à 3.25 \{#october-2026-323-to-325}
@@ -48,12 +48,12 @@ La suite de cette page donne le détail.
 La version 3.25.0 est disponible sur Google Play et sur le web. L’application web se met à jour seule ; sur Android, les mêmes changements arrivent par mise à jour à distance.
 
 - **Les personnes d’abord.** La page d’accueil dit maintenant *« Les personnes et les moments de votre vie, au même endroit. »* Les menus commencent par vous, la famille, le travail et les souvenirs. Sur téléphone, la barre inférieure affiche Aujourd’hui, Personnes, Speak, Souvenirs et Plus. Voir [Personnes](../domains/people.md).
-- **Une visite guidée sur les pages essentielles.** Un bouton de visite se trouve dans l’en-tête et chaque page affiche une indication une seule fois. Vous pouvez ignorer la visite, la fermer ou passer directement à une étape, sur téléphone comme sur ordinateur. [`/how-lifewell-works`](https://lifewell.aoneahsan.com/how-lifewell-works) présente toute l’application avec de vrais écrans. Voir [Visites guidées et parcours](../getting-started/tours-and-walkthrough.md).
+- **Une visite guidée sur les pages essentielles.** Un bouton de visite se trouve dans l’en-tête et chaque page affiche une indication une seule fois. Vous pouvez ignorer la visite, la fermer ou passer directement à une étape, sur téléphone comme sur ordinateur. [`/how-lifewell-works`](https://lifewellapp.com/how-lifewell-works) présente toute l’application avec de vrais écrans. Voir [Visites guidées et parcours](../getting-started/tours-and-walkthrough.md).
 - **Tâches en cours.** Les exports et les enregistrements que Speak est en train de traiter figurent sur `/jobs`. Une notification vous prévient lorsqu’un export est prêt. Voir [Tâches en cours](../your-data/export.md#jobs).
 - **Premier affichage plus rapide.** Les pages publiques arrivent déjà dessinées, avant l’exécution des scripts.
 - **Partager un rendez-vous dans une discussion.** *Partager un élément de mon dossier* envoie un lien vers un rendez-vous à venir, jamais une copie de votre dossier. Voir [Partager un rendez-vous dans une discussion](../features/community-and-chats.md#sharing-an-appointment-in-a-chat).
-- **La page des autorisations nomme le microphone.** Sur le web, le navigateur ne demande son accès que pendant un enregistrement dans Speak. Voir [`/permissions`](https://lifewell.aoneahsan.com/permissions).
-- **L’IA continue quand le crédit gratuit est en pause.** Le crédit gratuit d’IA est attribué par tranches horaires. Lorsqu’il n’est pas disponible, un modèle payant à faible coût répond dans la limite normale de votre formule : aucun supplément n’est accordé ni facturé. La [politique de confidentialité](https://lifewell.aoneahsan.com/privacy) nomme tous les services d’IA concernés.
+- **La page des autorisations nomme le microphone.** Sur le web, le navigateur ne demande son accès que pendant un enregistrement dans Speak. Voir [`/permissions`](https://lifewellapp.com/permissions).
+- **L’IA continue quand le crédit gratuit est en pause.** Le crédit gratuit d’IA est attribué par tranches horaires. Lorsqu’il n’est pas disponible, un modèle payant à faible coût répond dans la limite normale de votre formule : aucun supplément n’est accordé ni facturé. La [politique de confidentialité](https://lifewellapp.com/privacy) nomme tous les services d’IA concernés.
 
 ## 25 septembre 2026 \{#25-september-2026}
 

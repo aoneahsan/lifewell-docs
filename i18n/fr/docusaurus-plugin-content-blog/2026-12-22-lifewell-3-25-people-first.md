@@ -4,7 +4,7 @@ title: "LifeWell 3.25 : les personnes d’abord, visites et tâches"
 authors:
   - name: "L’équipe LifeWell"
     title: "Les personnes qui créent et entretiennent LifeWell"
-    url: https://lifewell.aoneahsan.com
+    url: https://lifewellapp.com
     image_url: /img/logo.svg
 topics: [lifewell, release]
 description: "Ce qui a changé de LifeWell 3.23 à 3.25 en octobre 2026 : les menus commencent par les personnes, les pages proposent une courte visite, et les longs exports attendent dans la liste des tâches."
@@ -22,7 +22,7 @@ La page d’accueil dit maintenant *« Les personnes et les moments de votre vie
 
 ## Une visite sur les pages qui comptent
 
-Un bouton de visite se trouve dans l’en-tête, et chaque page importante affiche une indication unique la première fois que vous l’ouvrez. Une visite peut être passée, fermée ou reprise à n’importe quelle étape, sur téléphone comme sur ordinateur. Pour voir toute l’application d’un coup, [Comment fonctionne LifeWell](https://lifewell.aoneahsan.com/how-lifewell-works) la parcourt en six écrans avec de vraies captures. [La visite de page et la présentation](/getting-started/tours-and-walkthrough) donne les détails.
+Un bouton de visite se trouve dans l’en-tête, et chaque page importante affiche une indication unique la première fois que vous l’ouvrez. Une visite peut être passée, fermée ou reprise à n’importe quelle étape, sur téléphone comme sur ordinateur. Pour voir toute l’application d’un coup, [Comment fonctionne LifeWell](https://lifewellapp.com/how-lifewell-works) la parcourt en six écrans avec de vraies captures. [La visite de page et la présentation](/getting-started/tours-and-walkthrough) donne les détails.
 
 ## Tâches en cours
 

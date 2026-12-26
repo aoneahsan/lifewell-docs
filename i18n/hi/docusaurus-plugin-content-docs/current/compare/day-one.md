@@ -14,7 +14,7 @@ Day One रोज़ लिखी जाने वाली डायरी ह�
 
 LifeWell याद को उससे जुड़े लोगों के साथ रखता है। इसका मुफ़्त प्लान हर प्रविष्टि पर सिर्फ़ एक तस्वीर तक सीमित नहीं है।
 
-पिछली जाँच 2026-12-20 को हुई थी। दोनों का मिलान एक पृष्ठ पर देखें: [LifeWell और Day One](https://lifewell.aoneahsan.com/compare/day-one)।
+पिछली जाँच 2026-12-20 को हुई थी। दोनों का मिलान एक पृष्ठ पर देखें: [LifeWell और Day One](https://lifewellapp.com/compare/day-one)।
 
 ## डायरी की प्रविष्टियों को यादों में बदलना
 
@@ -48,6 +48,6 @@ Speak it को दिया गया ऑडियो आपके मिटा
 | Silver | $49.99 सालाना | <a href="https://dayoneapp.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">उनका पृष्ठ</a> |
 | Gold | $74.99 सालाना | <a href="https://dayoneapp.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">उनका पृष्ठ</a> |
 
-LifeWell के प्लान और उनकी सीमाएँ [प्लान पृष्ठ](https://lifewell.aoneahsan.com/plans) पर हैं।
+LifeWell के प्लान और उनकी सीमाएँ [प्लान पृष्ठ](https://lifewellapp.com/plans) पर हैं।
 
 Day One की कीमतों का स्रोत: <a href="https://dayoneapp.com/" target="_blank" rel="noopener noreferrer nofollow">Day One वेबसाइट</a>।

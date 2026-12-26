@@ -14,7 +14,7 @@ Withings+ अपने तराज़ू और घड़ियों से �
 
 LifeWell उन लोगों के लिए है जो जानकारी खुद दर्ज करते हैं और जिनके पास ऐसे डिवाइस नहीं हैं। स्वास्थ्य रिकॉर्ड जीवन के लोगों और यादों के साथ रहता है।
 
-पिछली जाँच 2026-12-20 को हुई थी। दोनों की तुलना [LifeWell और Withings+](https://lifewell.aoneahsan.com/compare/withings-plus) पर देखें।
+पिछली जाँच 2026-12-20 को हुई थी। दोनों की तुलना [LifeWell और Withings+](https://lifewellapp.com/compare/withings-plus) पर देखें।
 
 ## डिवाइस से अलग अपना रिकॉर्ड रखना
 
@@ -42,6 +42,6 @@ Withings+ के पृष्ठ पर हर व्यक्ति का अ�
 | Withings app | मुफ़्त; तुलना तालिका में मुफ़्त रूप दिखाया गया था | <a href="https://www.withings.com/us/en/withings-plus" target="_blank" rel="noopener noreferrer nofollow">उनका पृष्ठ</a> |
 | Withings+ | $9.95 प्रति माह या $99.50 सालाना; नए सदस्यों के लिए पहला महीना मुफ़्त | <a href="https://www.withings.com/us/en/withings-plus" target="_blank" rel="noopener noreferrer nofollow">उनका पृष्ठ</a> |
 
-LifeWell के लिए कोई डिवाइस खरीदना ज़रूरी नहीं है। इसके प्लान [प्लान पृष्ठ](https://lifewell.aoneahsan.com/plans) पर हैं।
+LifeWell के लिए कोई डिवाइस खरीदना ज़रूरी नहीं है। इसके प्लान [प्लान पृष्ठ](https://lifewellapp.com/plans) पर हैं।
 
 Withings+ का पृष्ठ: <a href="https://www.withings.com/us/en/withings-plus" target="_blank" rel="noopener noreferrer nofollow">Withings+ वेबसाइट</a>।

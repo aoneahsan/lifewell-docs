@@ -18,11 +18,11 @@ sidebar_position: 1
 
 ## संपर्क
 
-ऐप में [`/contact`](https://lifewell.aoneahsan.com/contact) या [`/support`](https://lifewell.aoneahsan.com/support) खोलें।
+ऐप में [`/contact`](https://lifewellapp.com/contact) या [`/support`](https://lifewellapp.com/support) खोलें।
 
 ## साथ दें
 
-जाँच, लेखन, डिज़ाइन पर राय या किसी नए विचार के ज़रिए मदद करना चाहें तो [`/get-involved`](https://lifewell.aoneahsan.com/get-involved) से शुरू करें।
+जाँच, लेखन, डिज़ाइन पर राय या किसी नए विचार के ज़रिए मदद करना चाहें तो [`/get-involved`](https://lifewellapp.com/get-involved) से शुरू करें।
 
 ## ये दस्तावेज़
 

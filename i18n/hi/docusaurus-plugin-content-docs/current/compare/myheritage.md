@@ -14,7 +14,7 @@ MyHeritage पूर्वजों का बड़ा वंशवृक्ष
 
 LifeWell आज जीवित पीढ़ियों के लिए बना है। उनकी यादें, स्वास्थ्य और मुलाक़ातें वंशवृक्ष के साथ उसी रिकॉर्ड में रहती हैं।
 
-पिछली जाँच 2026-12-20 को हुई थी। उन्हीं तथ्यों के साथ तुलना ऐप पर देखें: [LifeWell और MyHeritage](https://lifewell.aoneahsan.com/compare/myheritage)।
+पिछली जाँच 2026-12-20 को हुई थी। उन्हीं तथ्यों के साथ तुलना ऐप पर देखें: [LifeWell और MyHeritage](https://lifewellapp.com/compare/myheritage)।
 
 ## जिन लोगों से आज भी बात होती है, उन्हें जोड़ना
 
@@ -48,6 +48,6 @@ LifeWell वंशवृक्ष स्क्रीन पर दिखात�
 | Complete | $299 सालाना; पहले साल $199 | <a href="https://www.myheritage.com/pricing" target="_blank" rel="noopener noreferrer nofollow">उनका पृष्ठ</a> |
 | Omni | $399 सालाना; पहले साल $239 | <a href="https://www.myheritage.com/pricing" target="_blank" rel="noopener noreferrer nofollow">उनका पृष्ठ</a> |
 
-LifeWell की कीमतें [प्लान पृष्ठ](https://lifewell.aoneahsan.com/plans) पर देखें।
+LifeWell की कीमतें [प्लान पृष्ठ](https://lifewellapp.com/plans) पर देखें।
 
 पहले साल के दाम MyHeritage का अपना ऑफ़र हैं। ताज़ा जानकारी यहाँ जाँचें: <a href="https://www.myheritage.com/" target="_blank" rel="noopener noreferrer nofollow">MyHeritage वेबसाइट</a>।

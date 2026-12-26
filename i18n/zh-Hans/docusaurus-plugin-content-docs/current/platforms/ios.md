@@ -19,7 +19,7 @@ sidebar_label: "iOS"
 
 ## 可以用什么替代
 
-**网页应用。** [lifewell.aoneahsan.com](https://lifewell.aoneahsan.com)可在 iPhone 和 iPad 的 Safari 中运行，使用的还是同一款应用、同一份记录。
+**网页应用。** [lifewellapp.com](https://lifewellapp.com)可在 iPhone 和 iPad 的 Safari 中运行，使用的还是同一款应用、同一份记录。
 
 将其添加到主屏幕，即可获得图标和全屏窗口。与原生版本相比，缺少的是本地提醒：Android 版本由操作系统安排提醒，Safari 没有对应能力。
 

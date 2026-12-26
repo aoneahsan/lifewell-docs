@@ -14,7 +14,7 @@ MyHeritage помогает строить большое родословное
 
 LifeWell сосредоточен на поколениях, которые живут сейчас. Воспоминания, здоровье и встречи этих людей находятся рядом с семейным деревом.
 
-Последняя проверка — 20 декабря 2026 г. Те же факты в приложении: [LifeWell и MyHeritage](https://lifewell.aoneahsan.com/compare/myheritage).
+Последняя проверка — 20 декабря 2026 г. Те же факты в приложении: [LifeWell и MyHeritage](https://lifewellapp.com/compare/myheritage).
 
 ## Перенесите людей, с которыми общаетесь сейчас
 
@@ -48,6 +48,6 @@ LifeWell показывает дерево на экране, но не умее
 | Complete | $299 в год (первый год — $199) | <a href="https://www.myheritage.com/pricing" target="_blank" rel="noopener noreferrer nofollow">страница сервиса</a> |
 | Omni | $399 в год (первый год — $239) | <a href="https://www.myheritage.com/pricing" target="_blank" rel="noopener noreferrer nofollow">страница сервиса</a> |
 
-Цены LifeWell — на [странице планов](https://lifewell.aoneahsan.com/plans).
+Цены LifeWell — на [странице планов](https://lifewellapp.com/plans).
 
 Цены за первый год указаны самим MyHeritage. Проверить предложение можно на <a href="https://www.myheritage.com/" target="_blank" rel="noopener noreferrer nofollow">сайте MyHeritage</a>.

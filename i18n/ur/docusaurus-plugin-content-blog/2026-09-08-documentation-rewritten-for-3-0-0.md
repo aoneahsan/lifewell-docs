@@ -4,7 +4,7 @@ title: دستاویزات غلط تھیں، اس لیے دوبارہ لکھی گ
 authors:
   - name: "LifeWell کی ٹیم"
     title: "LifeWell بنانے اور برقرار رکھنے والے لوگ"
-    url: https://lifewell.aoneahsan.com
+    url: https://lifewellapp.com
     image_url: /img/logo.svg
 topics: [announcement, lifewell, docs, release]
 description: "LifeWell 3.0.0 نئے بیک اینڈ پر دوبارہ بنا، اور پرانی دستاویز ایسی پروڈکٹ کے بارے میں تھی جو اب موجود نہیں، اس لیے ہر صفحہ کوڈ کی بنیاد پر دوبارہ لکھا گیا۔"

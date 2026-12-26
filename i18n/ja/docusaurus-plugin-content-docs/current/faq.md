@@ -32,7 +32,7 @@ Familyプランの上限を使えますが、支払う人の記録は共有さ�
 
 ## すべて削除できますか？
 
-**設定 → あなたの記録**で確認操作をした後、稼働中のアカウントを削除できます。暗号化された手動バックアップには、入れ替え時まで以前の情報が残る場合があります。ログインできない場合は公開の[アカウント削除ページ](https://lifewell.aoneahsan.com/delete-account)に支援の依頼方法があります。[記録を削除する](./your-data/delete.md)をご覧ください。
+**設定 → あなたの記録**で確認操作をした後、稼働中のアカウントを削除できます。暗号化された手動バックアップには、入れ替え時まで以前の情報が残る場合があります。ログインできない場合は公開の[アカウント削除ページ](https://lifewellapp.com/delete-account)に支援の依頼方法があります。[記録を削除する](./your-data/delete.md)をご覧ください。
 
 **設定 → あなたの記録 → 1つの領域を削除**から、ほかを残して1領域だけ削除することもできます。消えた内容はテーブルごとに示されます。[1つの領域の削除](./your-data/delete.md#delete-one-area)をご覧ください。
 
@@ -90,4 +90,4 @@ LifeWellチームです。できないことも率直に説明します。この
 
 ## 問題が起きたら
 
-アプリの[お問い合わせ](https://lifewell.aoneahsan.com/contact)または[サポート](https://lifewell.aoneahsan.com/support)から連絡できます。
+アプリの[お問い合わせ](https://lifewellapp.com/contact)または[サポート](https://lifewellapp.com/support)から連絡できます。

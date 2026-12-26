@@ -4,7 +4,7 @@ title: "Flux de calendrier, API, MCP et webhooks"
 authors:
   - name: "L’équipe LifeWell"
     title: "Les personnes qui créent et entretiennent LifeWell"
-    url: https://lifewell.aoneahsan.com
+    url: https://lifewellapp.com
     image_url: /img/logo.svg
 topics: [lifewell, release]
 description: "Depuis le 19 novembre 2026, votre dossier LifeWell peut rejoindre d’autres applications : flux de calendrier, jetons d’accès pour l’API, serveur MCP pour les assistants IA, et webhooks."

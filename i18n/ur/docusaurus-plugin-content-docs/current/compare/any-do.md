@@ -14,7 +14,7 @@ Any.do گھر والوں کو کاموں، سودا سلف اور یاد دہا�
 
 LifeWell میں خاندان کے ریکارڈ کی نوعیت الگ ہے: ہر فرد کا شجرے میں مقام، یادداشتیں، صحت سے متعلق نوٹس اور ملاقاتیں۔
 
-آخری جانچ 2026-12-20 کو ہوئی۔ دونوں کا موازنہ ایک صفحے پر: [LifeWell اور Any.do](https://lifewell.aoneahsan.com/compare/any-do)۔
+آخری جانچ 2026-12-20 کو ہوئی۔ دونوں کا موازنہ ایک صفحے پر: [LifeWell اور Any.do](https://lifewellapp.com/compare/any-do)۔
 
 ## خاندان کی مشترک جگہ کو تقسیم کرنا
 
@@ -42,6 +42,6 @@ Any.do کے قیمتوں والے صفحے میں ہر شخص کا ریکارڈ�
 | Family | ‎$8.33 ماہانہ (4 ارکان، سالانہ بل) | <a href="https://www.any.do/pricing" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
 | Teams | ‎$4.99 ماہانہ (فی رکن، سالانہ بل) | <a href="https://www.any.do/pricing" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
 
-LifeWell کا Family منصوبہ اور دوسرے منصوبے [قیمتوں کے صفحے](https://lifewell.aoneahsan.com/plans) پر ہیں۔
+LifeWell کا Family منصوبہ اور دوسرے منصوبے [قیمتوں کے صفحے](https://lifewellapp.com/plans) پر ہیں۔
 
 Any.do کی تازہ قیمتیں یہاں دیکھیں: <a href="https://www.any.do/" target="_blank" rel="noopener noreferrer nofollow">Any.do کی ویب سائٹ</a>۔

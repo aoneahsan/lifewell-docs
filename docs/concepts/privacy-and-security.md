@@ -15,7 +15,7 @@ The honest version, including the parts that are less flattering than a marketin
 Google only. There is no password field, so **we never see or store a password** — there is not one to store.
 
 The session lives in browser storage on the web and in the platform keystore on Android. Signing out
-everywhere ends every session, not only the one in front of you.
+changes nothing except that device. **Settings → Security** has **Sign out of every other device**.
 
 ## What stops another account reading your record
 
@@ -52,8 +52,8 @@ cannot pass. A number has to be a small non-negative integer, so a measurement c
 The scrubbers are tested by pushing real identifiers through them and failing if any survives. A scrubber
 verified by reading is a scrubber that regresses silently.
 
-Session replay is the one to be most aware of, because it records an interface rather than an event. The app
-marks sensitive elements so they are masked in a recording.
+Microsoft Clarity records selected public pages while you are signed out; it is not loaded on your signed-in
+record and receives no LifeWell account identifier.
 
 :::note[Firebase Analytics is not banned, and this page used to say it was]
 An earlier version of this documentation stated that Firebase Analytics was forbidden and had been replaced.
@@ -64,7 +64,7 @@ the analytics stack, and the sentence claiming otherwise misinformed readers abo
 
 ## Permissions
 
-[`/permissions`](https://lifewell.aoneahsan.com/permissions) lists every permission the app declares and what
+[`/permissions`](https://lifewellapp.com/permissions) lists every permission the app declares and what
 it is for. The list is short and it is checked against the merged Android manifest rather than against
 intentions — plugins inject permissions, and an unaudited manifest is how an app ends up asking for something
 nobody chose.
@@ -108,5 +108,5 @@ date you took it. See [Family seats](../plans.md#family-seats).
 [Export a copy](../your-data/export.md) · [Delete your record](../your-data/delete.md) ·
 [Where your record lives](../your-data/where-it-lives.md).
 
-The legal pages are [`/privacy`](https://lifewell.aoneahsan.com/privacy) and
-[`/terms`](https://lifewell.aoneahsan.com/terms). They are written to be read, not to be survived.
+The legal pages are [`/privacy`](https://lifewellapp.com/privacy) and
+[`/terms`](https://lifewellapp.com/terms). They are written to be read, not to be survived.

@@ -74,7 +74,7 @@ Deleting your LifeWell account revokes every token, connected app, webhook and f
 ## How does an app connect without a token?
 
 Through OAuth 2.1, the same sign-in an AI assistant uses. The app sends you to LifeWell's consent page at
-`https://lifewell.aoneahsan.com/oauth/consent`, which shows:
+`https://lifewellapp.com/oauth/consent`, which shows:
 
 - the app's name and the address it will send you back to;
 - the LifeWell account being connected;

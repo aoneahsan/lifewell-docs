@@ -14,7 +14,7 @@ Journey est un journal intime : une version gratuite utilisable sans limite de
 
 LifeWell parle autant des personnes que des journées. Un souvenir est classé avec les personnes qui y figurent, à côté de l’arbre familial, de leur santé et de leurs rendez-vous.
 
-Dernière vérification le 20 décembre 2026. Comparez les deux dans l’application : [LifeWell et Journey](https://lifewell.aoneahsan.com/compare/journey).
+Dernière vérification le 20 décembre 2026. Comparez les deux dans l’application : [LifeWell et Journey](https://lifewellapp.com/compare/journey).
 
 ## Des pages de journal aux personnes \{#from-diary-entries-to-people}
 
@@ -44,6 +44,6 @@ Un lien web Journey affiche une entrée de journal. Un lien LifeWell affiche plu
 | Version gratuite | Gratuit (utilisable sans limite de durée) | <a href="https://journey.cloud/membership" target="_blank" rel="noopener noreferrer nofollow">leur page</a> |
 | Journey Membership | 4,17 $ par mois (facturation annuelle) | <a href="https://journey.cloud/membership" target="_blank" rel="noopener noreferrer nofollow">leur page</a> |
 
-Les tarifs de LifeWell figurent sur la [page des offres](https://lifewell.aoneahsan.com/plans).
+Les tarifs de LifeWell figurent sur la [page des offres](https://lifewellapp.com/plans).
 
 La page de l’abonnement Journey : <a href="https://journey.cloud/" target="_blank" rel="noopener noreferrer nofollow">site de Journey</a>.

@@ -14,7 +14,7 @@ Obsidian conserve les notes dans de simples fichiers sur votre appareil, gratuit
 
 LifeWell propose une structure que vous n’avez pas à concevoir. Personnes, arbre familial, souvenirs, santé et rendez-vous sont déjà reliés.
 
-Dernière vérification le 20 décembre 2026. Consultez la comparaison sur [LifeWell et Obsidian](https://lifewell.aoneahsan.com/compare/obsidian).
+Dernière vérification le 20 décembre 2026. Consultez la comparaison sur [LifeWell et Obsidian](https://lifewellapp.com/compare/obsidian).
 
 ## Du coffre de notes à la fiche \{#from-a-vault-to-a-record}
 
@@ -47,6 +47,6 @@ Votre dossier LifeWell se trouve dans sa base de données, et non sous forme de 
 | Catalyst | 25 $ en une fois | <a href="https://obsidian.md/pricing" target="_blank" rel="noopener noreferrer nofollow">leur page</a> |
 | Commercial | 50 $ par an (par utilisateur) | <a href="https://obsidian.md/pricing" target="_blank" rel="noopener noreferrer nofollow">leur page</a> |
 
-Les offres Free, Pro et Family de LifeWell figurent sur la [page des offres](https://lifewell.aoneahsan.com/plans).
+Les offres Free, Pro et Family de LifeWell figurent sur la [page des offres](https://lifewellapp.com/plans).
 
 La page des tarifs d’Obsidian : <a href="https://obsidian.md/" target="_blank" rel="noopener noreferrer nofollow">site d’Obsidian</a>.

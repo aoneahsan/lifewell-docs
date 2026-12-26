@@ -29,7 +29,7 @@ Chaque page importante comporte un **bouton en forme de panneau indicateur** dan
 5. Ce qui aide votre vie à bien se passer.
 6. À conserver ou à supprimer, selon votre choix.
 
-Ce parcours se trouve au bas du menu — dans la barre latérale sur ordinateur, dans **Plus** sur téléphone — ou à l’adresse [lifewell.aoneahsan.com/how-lifewell-works](https://lifewell.aoneahsan.com/how-lifewell-works).
+Ce parcours se trouve au bas du menu — dans la barre latérale sur ordinateur, dans **Plus** sur téléphone — ou à l’adresse [lifewellapp.com/how-lifewell-works](https://lifewellapp.com/how-lifewell-works).
 
 ## Tâches longues \{#jobs}
 

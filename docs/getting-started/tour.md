@@ -28,7 +28,7 @@ inside an area it lists only the screens that apply to you — see
 | Control | What it does |
 |---|---|
 | Page tour | The signpost beside the star. A short tour of the page you are on — see [the page tour and the walkthrough](./tours-and-walkthrough.md) |
-| Search | Opens the record search. [Being built](../features/search.md) |
+| Search | Search your record, conversations you are in and posts from groups you joined. See [Search](../features/search.md) |
 | Notifications | What the app has sent you — reminders, share activity, admin notices |
 | Appearance | One icon, one panel, every appearance setting. See [Appearance](../concepts/appearance.md) |
 | Your account | Profile, plan, settings, sign out |
@@ -52,10 +52,10 @@ table, which is why a glass logged in one appears in the other two immediately.
 ## Where the honest answers are
 
 Four public pages carry the things people ask before they trust an app with a life:
-[`/privacy`](https://lifewell.aoneahsan.com/privacy) ·
-[`/terms`](https://lifewell.aoneahsan.com/terms) ·
-[`/permissions`](https://lifewell.aoneahsan.com/permissions) ·
-[`/delete-account`](https://lifewell.aoneahsan.com/delete-account).
+[`/privacy`](https://lifewellapp.com/privacy) ·
+[`/terms`](https://lifewellapp.com/terms) ·
+[`/permissions`](https://lifewellapp.com/permissions) ·
+[`/delete-account`](https://lifewellapp.com/delete-account).
 
 They are written to be read, not to be survived — no defined terms in capital letters, no clause numbering,
 no sentence that needs a second reading.

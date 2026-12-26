@@ -4,7 +4,7 @@ title: "Feeds de calendário, a API, MCP e webhooks"
 authors:
   - name: "Equipe LifeWell"
     title: "As pessoas que desenvolvem e mantêm o LifeWell"
-    url: https://lifewell.aoneahsan.com
+    url: https://lifewellapp.com
     image_url: /img/logo.svg
 topics: [lifewell, release]
 description: "Desde 19 de novembro de 2026 seu registro no LifeWell pode alcançar outros apps: feeds de calendário, tokens de acesso para a API, um servidor MCP para assistentes de IA e webhooks."

@@ -14,7 +14,7 @@ Findmypast — генеалогический сервис по подписке
 
 LifeWell не ищет в архивах. Здесь можно вести записи о семье, которая рядом с вами сейчас, в том числе на бесплатном плане. На дереве появляются только люди, которых вы добавили сами.
 
-Последняя проверка — 26 ноября 2026 г. Сравнение двух продуктов на одной странице: [LifeWell и Findmypast](https://lifewell.aoneahsan.com/compare/findmypast).
+Последняя проверка — 26 ноября 2026 г. Сравнение двух продуктов на одной странице: [LifeWell и Findmypast](https://lifewellapp.com/compare/findmypast).
 
 ## Если у вас есть дерево в Findmypast
 
@@ -44,6 +44,6 @@ LifeWell не умеет печатать семейное дерево.
 | Explore | от £10,83 в месяц (эквивалент месячной цены при оплате за полгода) | <a href="https://www.findmypast.co.uk/subscribe" target="_blank" rel="noopener noreferrer nofollow">страница сервиса</a> |
 | Everything | от £14,16 в месяц (эквивалент месячной цены при оплате за год) | <a href="https://www.findmypast.co.uk/subscribe" target="_blank" rel="noopener noreferrer nofollow">страница сервиса</a> |
 
-Цены LifeWell, начиная с бесплатного плана, приведены на [странице планов](https://lifewell.aoneahsan.com/plans).
+Цены LifeWell, начиная с бесплатного плана, приведены на [странице планов](https://lifewellapp.com/plans).
 
 Страница Findmypast: <a href="https://www.findmypast.co.uk/" target="_blank" rel="noopener noreferrer nofollow">сайт Findmypast</a>.

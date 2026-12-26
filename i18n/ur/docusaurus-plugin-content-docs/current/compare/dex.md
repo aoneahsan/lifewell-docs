@@ -14,7 +14,7 @@ Dex رابطوں کی ڈیجیٹل ڈائری ہے۔ یہ LinkedIn، ای میل
 
 LifeWell اہم لوگوں کا مفت ریکارڈ ہے، جس میں ہر نام کے ساتھ خاندانی شجرہ، صحت اور ملاقاتیں بھی رہتی ہیں۔
 
-آخری جانچ 2026-12-20 کو ہوئی۔ ایک صفحے پر موازنہ: [LifeWell اور Dex](https://lifewell.aoneahsan.com/compare/dex)۔
+آخری جانچ 2026-12-20 کو ہوئی۔ ایک صفحے پر موازنہ: [LifeWell اور Dex](https://lifewellapp.com/compare/dex)۔
 
 ## رابطوں کی فہرست سے ذاتی ریکارڈ تک
 
@@ -47,6 +47,6 @@ Speak it کی ہر ریکارڈنگ صرف آپ کی ہے اور آپ کے حذ�
 | Professional | ‎$20 ماہانہ (سالانہ بل؛ سہ ماہی بل پر ‎$27 ماہانہ، ماہانہ بل پر ‎$34) | <a href="https://getdex.com/pricing" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
 | Team | ‎$39 ماہانہ فی نشست، سالانہ بل (‎$468 سالانہ)؛ ماہانہ بل پر ‎$49 فی نشست | <a href="https://getdex.com/pricing" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
 
-LifeWell کی قیمتیں [منصوبوں کے صفحے](https://lifewell.aoneahsan.com/plans) پر ہیں۔
+LifeWell کی قیمتیں [منصوبوں کے صفحے](https://lifewellapp.com/plans) پر ہیں۔
 
 Dex کی اپنی ویب سائٹ: <a href="https://getdex.com/" target="_blank" rel="noopener noreferrer nofollow">Dex</a>۔

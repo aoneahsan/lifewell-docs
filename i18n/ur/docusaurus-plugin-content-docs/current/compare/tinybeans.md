@@ -14,7 +14,7 @@ Tinybeans بچے کے روزمرہ کی تصاویر کا نجی جریدہ ہے
 
 LifeWell بچپن کے بعد کی زندگی کے لیے بھی بنایا گیا ہے۔ وہی لوگ اپنے شجرے، یادوں اور صحت کا ریکارڈ آگے بھی رکھ سکتے ہیں، اور مفت پلان کی تفصیل واضح درج ہے۔
 
-آخری جانچ 2026-12-20 کو ہوئی۔ ایپ میں دونوں کا موازنہ: [LifeWell اور Tinybeans](https://lifewell.aoneahsan.com/compare/tinybeans)۔
+آخری جانچ 2026-12-20 کو ہوئی۔ ایپ میں دونوں کا موازنہ: [LifeWell اور Tinybeans](https://lifewellapp.com/compare/tinybeans)۔
 
 ## جب بچے کی تصویریں خاندانی ریکارڈ بن جائیں {/* #when-the-baby-photos-become-a-family-record */}
 

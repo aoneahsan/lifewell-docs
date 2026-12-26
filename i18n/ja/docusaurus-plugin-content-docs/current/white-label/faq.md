@@ -13,7 +13,7 @@ last_update:
 
 ## ライセンスにソースコードは含まれますか？
 
-いいえ。ライセンスでは、組織の名前で私たちがLifeWellを運用します。ソースコードを引き渡すのは[買い取り](https://lifewell.aoneahsan.com/white-label/buyout)の場合だけです。
+いいえ。ライセンスでは、組織の名前で私たちがLifeWellを運用します。ソースコードを引き渡すのは[買い取り](https://lifewellapp.com/white-label/buyout)の場合だけです。
 
 ## LifeWellをほかの組織にも販売しますか？
 
@@ -21,7 +21,7 @@ last_update:
 
 ## 買い取り後も支払いはありますか？
 
-はい、使用料があります。購入者はLifeWellが生む総収益の7％を、四半期ごとに収益報告とともに支払います。徴収した売上税やVATは総収益に含めません。この義務はLifeWellが収益を生む限り続き、再販売後も残ります。詳しくは[ライセンス条件](https://lifewell.aoneahsan.com/white-label/license-terms#wlt-buyout)をご覧ください。
+はい、使用料があります。購入者はLifeWellが生む総収益の7％を、四半期ごとに収益報告とともに支払います。徴収した売上税やVATは総収益に含めません。この義務はLifeWellが収益を生む限り続き、再販売後も残ります。詳しくは[ライセンス条件](https://lifewellapp.com/white-label/license-terms#wlt-buyout)をご覧ください。
 
 ## 支払い方法は？
 
@@ -41,4 +41,4 @@ last_update:
 
 ## 購入前に相談できますか？
 
-はい。[見積もり、個別の作業、相談を依頼](https://lifewell.aoneahsan.com/white-label/custom-work)できます。
+はい。[見積もり、個別の作業、相談を依頼](https://lifewellapp.com/white-label/custom-work)できます。

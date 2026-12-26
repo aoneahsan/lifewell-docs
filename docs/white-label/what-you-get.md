@@ -36,4 +36,4 @@ your colours.
   [check it](./verify-a-licence.md).
 - Six months of updates from the day you buy ([updates and renewals](./updates-and-renewals.md)).
 
-Prices per platform: [the pricing page](https://lifewell.aoneahsan.com/white-label/pricing).
+Prices per platform: [the pricing page](https://lifewellapp.com/white-label/pricing).

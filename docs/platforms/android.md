@@ -26,7 +26,7 @@ explaining why.
 
 ## Permissions
 
-The app explains its declared permissions at [`/permissions`](https://lifewell.aoneahsan.com/permissions).
+The app explains its declared permissions at [`/permissions`](https://lifewellapp.com/permissions).
 
 | Permission | Why |
 |---|---|

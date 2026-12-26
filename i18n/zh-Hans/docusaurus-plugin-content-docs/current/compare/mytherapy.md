@@ -14,7 +14,7 @@ MyTherapy 免费提供用药提醒和服药日记，由制药公司等合作方�
 
 LifeWell 将用药记录与这个人放在一起，旁边还有他的回忆、家族树，以及您保存的其他生活内容。
 
-最后核查：2026-12-20。附来源的对比见 [LifeWell 与 MyTherapy](https://lifewell.aoneahsan.com/compare/mytherapy)。
+最后核查：2026-12-20。附来源的对比见 [LifeWell 与 MyTherapy](https://lifewellapp.com/compare/mytherapy)。
 
 ## 从 MyTherapy 的用药计划转到 LifeWell
 
@@ -42,6 +42,6 @@ MyTherapy 首页没有说明是否支持每人一份记录、家族树、回忆�
 |---|---|---|
 | MyTherapy | 免费（长期免费，由制药公司等合作方资助） | <a href="https://www.mytherapyapp.com/" target="_blank" rel="noopener noreferrer nofollow">来源</a> |
 
-LifeWell 也有免费方案，其他方案见[方案页面](https://lifewell.aoneahsan.com/plans)。
+LifeWell 也有免费方案，其他方案见[方案页面](https://lifewellapp.com/plans)。
 
 MyTherapy 网站：<a href="https://www.mytherapyapp.com/" target="_blank" rel="noopener noreferrer nofollow">MyTherapy</a>。

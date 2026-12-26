@@ -14,7 +14,7 @@ Cloze lit votre messagerie et votre calendrier pour reconstituer l’historique 
 
 LifeWell fonctionne autrement. Vous rédigez vous-même les fiches, gratuitement, et les souvenirs familiaux et dossiers de santé restent associés aux mêmes personnes.
 
-Dernière vérification le 20 décembre 2026. Les deux produits, avec leurs sources : [LifeWell et Cloze](https://lifewell.aoneahsan.com/compare/cloze).
+Dernière vérification le 20 décembre 2026. Les deux produits, avec leurs sources : [LifeWell et Cloze](https://lifewellapp.com/compare/cloze).
 
 ## Rédiger vos fiches après Cloze \{#writing-it-yourself-after-cloze}
 
@@ -43,6 +43,6 @@ La page des tarifs de Cloze ne mentionnait pas d’arbre familial, de souvenirs,
 | Business, entreprises en croissance | 29 $ par mois (par utilisateur, facturation annuelle ; ou 34,99 $ au mois) | <a href="https://www.cloze.com/app/pricing" target="_blank" rel="noopener noreferrer nofollow">leur page</a> |
 | Business Platinum | 42 $ par mois (par utilisateur, facturation annuelle ; ou 49,99 $ au mois) | <a href="https://www.cloze.com/app/pricing" target="_blank" rel="noopener noreferrer nofollow">leur page</a> |
 
-Les tarifs de LifeWell figurent sur la [page des offres](https://lifewell.aoneahsan.com/plans).
+Les tarifs de LifeWell figurent sur la [page des offres](https://lifewellapp.com/plans).
 
 Les tarifs de Cloze à la source : <a href="https://www.cloze.com/" target="_blank" rel="noopener noreferrer nofollow">site de Cloze</a>.

@@ -24,7 +24,7 @@ sidebar_label: "Android"
 
 ## 権限
 
-アプリが宣言する権限は[権限ページ](https://lifewell.aoneahsan.com/permissions)で説明しています。
+アプリが宣言する権限は[権限ページ](https://lifewellapp.com/permissions)で説明しています。
 
 | 権限 | 理由 |
 |---|---|

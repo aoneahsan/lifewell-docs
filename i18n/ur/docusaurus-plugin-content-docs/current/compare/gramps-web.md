@@ -14,7 +14,7 @@ Gramps Web خاندانی تاریخ کا مفت، کھلے ماخذ کا نظا
 
 LifeWell اس شخص کے لیے ہے جو سرور کی دیکھ بھال نہیں کرنا چاہتا۔ یہ ہوسٹڈ ہے، Android ایپ رکھتا ہے، اور انہی لوگوں کے ساتھ یادیں، ملاقاتیں اور صحت کا ریکارڈ بھی رکھتا ہے۔
 
-آخری جانچ 2026-12-20 کو ہوئی۔ ماخذ کے ساتھ موازنہ: [LifeWell اور Gramps Web](https://lifewell.aoneahsan.com/compare/gramps-web)۔
+آخری جانچ 2026-12-20 کو ہوئی۔ ماخذ کے ساتھ موازنہ: [LifeWell اور Gramps Web](https://lifewellapp.com/compare/gramps-web)۔
 
 ## اپنے زیرِ انتظام سرور سے آنا {/* #leaving-a-server-you-look-after */}
 
@@ -46,6 +46,6 @@ LifeWell اپنا شجرہ چھاپ نہیں سکتا اور کتابی رپور
 |---|---|---|
 | اپنے سرور پر | مفت (مفت اور کھلا ماخذ؛ سرور آپ مہیا کرتے ہیں) | <a href="https://www.grampsweb.org/" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
 
-LifeWell ہوسٹڈ ہے اور اس کے مفت و ادا شدہ پلان [پلانز کے صفحے](https://lifewell.aoneahsan.com/plans) پر ہیں۔
+LifeWell ہوسٹڈ ہے اور اس کے مفت و ادا شدہ پلان [پلانز کے صفحے](https://lifewellapp.com/plans) پر ہیں۔
 
 Gramps Web کی ویب سائٹ: <a href="https://www.grampsweb.org/" target="_blank" rel="noopener noreferrer nofollow">Gramps Web</a>۔

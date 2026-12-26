@@ -36,7 +36,7 @@ El sistema push es **solo de recepción**: la aplicación suscribe el dispositiv
 |---|---|---|
 | **Google Analytics 4** | Conocer qué páginas se utilizan | Ruta y nombre de evento |
 | **Amplitude** | Conocer qué acciones se realizan | Nombre de evento y propiedades permitidas |
-| **Microsoft Clarity** | Reproducir sesiones para encontrar problemas de interfaz | Grabación de la interfaz con elementos sensibles marcados para ocultarse |
+| **Microsoft Clarity** | Reproducir sesiones para encontrar problemas de interfaz | Algunas páginas públicas, mientras no has iniciado sesión. No se carga en tu registro con sesión iniciada |
 | **Sentry** | Registrar errores | Fallo, pantalla y versión, con identificadores eliminados |
 
 :::note[Los cuatro funcionan; Firebase Analytics no está prohibido]

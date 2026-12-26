@@ -14,7 +14,7 @@ FamilyAlbum ألبوم مجاني غير محدود لصور الطفل وفيد
 
 يضع LifeWell الألبوم داخل سجل العائلة كله؛ تظهر الشجرة والملاحظات الصحية والمواعيد بجانب الصور.
 
-آخر مراجعة في 2026-12-20. [المقارنة الكاملة بين LifeWell وFamilyAlbum](https://lifewell.aoneahsan.com/compare/familyalbum).
+آخر مراجعة في 2026-12-20. [المقارنة الكاملة بين LifeWell وFamilyAlbum](https://lifewellapp.com/compare/familyalbum).
 
 ## نقل ألبوم طفل \{#bringing-a-childs-album-across}
 
@@ -44,6 +44,6 @@ FamilyAlbum ألبوم مجاني غير محدود لصور الطفل وفيد
 | Premium Family | ‎$5.99 شهرياً أو ‎$59 سنوياً | <a href="https://family-album.com/premium" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
 | Premium Family Pro | ‎$10.99 شهرياً (أو ‎$109 سنوياً) | <a href="https://family-album.com/premium" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
 
-تجد المجانية وPro وFamily وما تتضمنه كل منها في [خطط LifeWell](https://lifewell.aoneahsan.com/plans).
+تجد المجانية وPro وFamily وما تتضمنه كل منها في [خطط LifeWell](https://lifewellapp.com/plans).
 
 موقع FamilyAlbum: <a href="https://family-album.com/" target="_blank" rel="noopener noreferrer nofollow">FamilyAlbum</a>.

@@ -18,11 +18,11 @@ Elle dit clairement ce que le produit ne peut pas faire :
 
 ## Contact
 
-Utilisez [`/contact`](https://lifewell.aoneahsan.com/contact) dans l’application, ou [`/support`](https://lifewell.aoneahsan.com/support).
+Utilisez [`/contact`](https://lifewellapp.com/contact) dans l’application, ou [`/support`](https://lifewellapp.com/support).
 
 ## Participer \{#get-involved}
 
-[`/get-involved`](https://lifewell.aoneahsan.com/get-involved) vous permet de proposer votre aide : essais, rédaction, regard sur la conception ou idée à laquelle personne n’a encore pensé.
+[`/get-involved`](https://lifewellapp.com/get-involved) vous permet de proposer votre aide : essais, rédaction, regard sur la conception ou idée à laquelle personne n’a encore pensé.
 
 ## Cette documentation \{#this-documentation}
 

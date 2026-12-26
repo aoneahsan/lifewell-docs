@@ -14,7 +14,7 @@ Mesh 用来维系庞大的职业人脉。它从邮件、LinkedIn 和日历导入
 
 LifeWell 记录的是家人与朋友，而不是职业人脉。回忆和健康记录放在每个人名下，免费方案无需信用卡。
 
-最后核查：2026-12-20。并列对比见 [LifeWell 与 Mesh](https://lifewell.aoneahsan.com/compare/mesh)。
+最后核查：2026-12-20。并列对比见 [LifeWell 与 Mesh](https://lifewellapp.com/compare/mesh)。
 
 ## 从 Mesh 中挑出家人与朋友
 
@@ -44,6 +44,6 @@ Mesh 有 iOS 应用。LifeWell 没有 iOS 应用，但可在 iPhone 的 Safari �
 | Team | 每月每席 $40（页面显示减价 18%） | <a href="https://me.sh/pricing" target="_blank" rel="noopener noreferrer nofollow">来源</a> |
 | Enterprise | 未标价（需询价） | <a href="https://me.sh/pricing" target="_blank" rel="noopener noreferrer nofollow">来源</a> |
 
-LifeWell 的 Free 方案无需信用卡。付费方案见[方案页面](https://lifewell.aoneahsan.com/plans)。
+LifeWell 的 Free 方案无需信用卡。付费方案见[方案页面](https://lifewellapp.com/plans)。
 
 Mesh 定价来源：<a href="https://me.sh/" target="_blank" rel="noopener noreferrer nofollow">Mesh 网站</a>。

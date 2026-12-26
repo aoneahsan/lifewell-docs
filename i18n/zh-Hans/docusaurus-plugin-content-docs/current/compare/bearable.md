@@ -14,7 +14,7 @@ Bearable 面向长期患病的人，展示症状、情绪、睡眠与用药在�
 
 LifeWell 则把健康记录放在生活其他部分旁边：人物、回忆和预约。
 
-最后核查：2026-12-20。两款产品的对比见 [LifeWell 与 Bearable](https://lifewell.aoneahsan.com/compare/bearable)。
+最后核查：2026-12-20。两款产品的对比见 [LifeWell 与 Bearable](https://lifewellapp.com/compare/bearable)。
 
 ## 带着历史记录离开 Bearable
 
@@ -42,6 +42,6 @@ Bearable 的页面没有说明是否支持每人一份记录、家族树、回�
 | Free | 免费（包含大部分功能） | <a href="https://bearable.app/pricing" target="_blank" rel="noopener noreferrer nofollow">来源</a> |
 | Subscription | 每年 $34.99（或每月 $6.99；年费经常优惠至 $18.99） | <a href="https://bearable.app/pricing" target="_blank" rel="noopener noreferrer nofollow">来源</a> |
 
-LifeWell 的价格见[方案页面](https://lifewell.aoneahsan.com/plans)。
+LifeWell 的价格见[方案页面](https://lifewellapp.com/plans)。
 
 Bearable 定价页：<a href="https://bearable.app/" target="_blank" rel="noopener noreferrer nofollow">Bearable</a>。

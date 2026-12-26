@@ -14,7 +14,7 @@ Mesh بڑے پیشہ ورانہ رابطوں کو فعال رکھنے کے لی�
 
 LifeWell پیشہ ورانہ نیٹ ورک کے بجائے خاندان اور دوستوں کے لیے ہے۔ ہر شخص کے ساتھ یادداشتیں اور صحت کا ریکارڈ رہتا ہے، اور مفت منصوبے کے لیے کارڈ نہیں چاہیے۔
 
-آخری جانچ 2026-12-20 کو ہوئی۔ ساتھ رکھ کر دیکھیں: [LifeWell اور Mesh](https://lifewell.aoneahsan.com/compare/mesh)۔
+آخری جانچ 2026-12-20 کو ہوئی۔ ساتھ رکھ کر دیکھیں: [LifeWell اور Mesh](https://lifewellapp.com/compare/mesh)۔
 
 ## Mesh سے خاندان اور دوست الگ کرنا
 
@@ -44,6 +44,6 @@ Mesh کی iOS ایپ ہے۔ LifeWell کی نہیں؛ iPhone پر یہ Safari م�
 | Team | ‎$40 ماہانہ فی نشست (18% رعایت کے ساتھ دکھایا گیا) | <a href="https://me.sh/pricing" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
 | Enterprise | قیمت درج نہیں؛ رابطے پر بتائی جاتی ہے | <a href="https://me.sh/pricing" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
 
-LifeWell کے مفت منصوبے کے لیے کارڈ نہیں چاہیے۔ ادا شدہ منصوبے [یہاں](https://lifewell.aoneahsan.com/plans) ہیں۔
+LifeWell کے مفت منصوبے کے لیے کارڈ نہیں چاہیے۔ ادا شدہ منصوبے [یہاں](https://lifewellapp.com/plans) ہیں۔
 
 Mesh کی اپنی ویب سائٹ: <a href="https://me.sh/" target="_blank" rel="noopener noreferrer nofollow">Mesh</a>۔

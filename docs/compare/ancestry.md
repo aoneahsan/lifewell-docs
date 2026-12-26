@@ -14,7 +14,7 @@ Ancestry is a paid research service. Its strength is the archive — record hint
 
 LifeWell does no historical research at all. It keeps the people you actually know, free, with their memories and appointments attached.
 
-Last checked 2026-12-20. Every row below links to the page it came from, and the full comparison is on [LifeWell and Ancestry](https://lifewell.aoneahsan.com/compare/ancestry).
+Last checked 2026-12-20. Every row below links to the page it came from, and the full comparison is on [LifeWell and Ancestry](https://lifewellapp.com/compare/ancestry).
 
 ## From an Ancestry tree to a LifeWell record
 
@@ -48,6 +48,6 @@ A Speak it recording is kept privately for you, and it goes when you delete it. 
 | World Explorer | $39.99 a month; six-month offer $24.83 a month, billed monthly with a six-month commitment (usual $32.99) | <a href="https://www.ancestry.com/offers/subscribe" target="_blank" rel="noopener noreferrer nofollow">their page</a> |
 | All Access | Current monthly offer $54.99 (usual $59.99); six-month offer $39.83 a month (usual $49.99), billed monthly with a six-month commitment | <a href="https://www.ancestry.com/offers/subscribe" target="_blank" rel="noopener noreferrer nofollow">their page</a> |
 
-LifeWell's own prices, the free plan included, are on the [plans page](https://lifewell.aoneahsan.com/plans).
+LifeWell's own prices, the free plan included, are on the [plans page](https://lifewellapp.com/plans).
 
 Ancestry changes its offers often. Read them at the source: <a href="https://www.ancestry.com/" target="_blank" rel="noopener noreferrer nofollow">Ancestry website</a>.

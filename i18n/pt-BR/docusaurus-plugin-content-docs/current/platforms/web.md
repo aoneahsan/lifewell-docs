@@ -9,7 +9,7 @@ sidebar_label: "Web"
 
 # Web
 
-[lifewell.aoneahsan.com](https://lifewell.aoneahsan.com) abre o LifeWell no navegador. O aplicativo Android usa a mesma conta e os mesmos registros; notificações do aparelho e compartilhamento dependem da plataforma.
+[lifewellapp.com](https://lifewellapp.com) abre o LifeWell no navegador. O aplicativo Android usa a mesma conta e os mesmos registros; notificações do aparelho e compartilhamento dependem da plataforma.
 
 ## Navegadores
 

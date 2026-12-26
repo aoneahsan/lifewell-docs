@@ -11,7 +11,7 @@ sidebar_label: "التبرع بالدم"
 
 ## الدليل \{#the-directory}
 
-صفحة [`/blood-donors`](https://lifewell.aoneahsan.com/blood-donors) عامة، ولا تحتاج إلى حساب لقراءتها.
+صفحة [`/blood-donors`](https://lifewellapp.com/blood-donors) عامة، ولا تحتاج إلى حساب لقراءتها.
 
 يعرض الإدراج فصيلة الدم والمنطقة العامة. **لا يعرض رقم الهاتف**؛ هذا قرار تصميم مقصود، وليس ميزة تنتظر الإضافة.
 

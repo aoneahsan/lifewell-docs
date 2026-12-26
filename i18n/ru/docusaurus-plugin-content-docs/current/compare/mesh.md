@@ -14,7 +14,7 @@ Mesh помогает поддерживать большой круг проф�
 
 LifeWell рассчитан на семью и друзей. Рядом с каждым человеком можно хранить воспоминания и сведения о здоровье. Для бесплатного плана банковская карта не нужна.
 
-Последняя проверка — 20 декабря 2026 г. Сравнение двух продуктов: [LifeWell и Mesh](https://lifewell.aoneahsan.com/compare/mesh).
+Последняя проверка — 20 декабря 2026 г. Сравнение двух продуктов: [LifeWell и Mesh](https://lifewellapp.com/compare/mesh).
 
 ## Выберите близких из контактов Mesh
 
@@ -44,6 +44,6 @@ LifeWell рассчитан на семью и друзей. Рядом с ка�
 | Team | $40 в месяц за место (показана скидка 18 %) | <a href="https://me.sh/pricing" target="_blank" rel="noopener noreferrer nofollow">страница сервиса</a> |
 | Enterprise | Цена не указана (по запросу) | <a href="https://me.sh/pricing" target="_blank" rel="noopener noreferrer nofollow">страница сервиса</a> |
 
-Для бесплатного плана LifeWell карта не нужна. Платные варианты описаны на [странице планов](https://lifewell.aoneahsan.com/plans).
+Для бесплатного плана LifeWell карта не нужна. Платные варианты описаны на [странице планов](https://lifewellapp.com/plans).
 
 Цены Mesh в первоисточнике: <a href="https://me.sh/" target="_blank" rel="noopener noreferrer nofollow">сайт Mesh</a>.

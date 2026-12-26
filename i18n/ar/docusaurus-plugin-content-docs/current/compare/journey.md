@@ -14,7 +14,7 @@ Journey دفتر يوميات: نسخة مجانية يمكن استخدامها
 
 يهتم LifeWell بالأشخاص بقدر الأيام. ترتبط الذكرى بمن فيها، بجانب شجرة العائلة وصحتهم ومواعيدهم.
 
-آخر مراجعة في 2026-12-20. [مقارنة LifeWell وJourney](https://lifewell.aoneahsan.com/compare/journey).
+آخر مراجعة في 2026-12-20. [مقارنة LifeWell وJourney](https://lifewellapp.com/compare/journey).
 
 ## من إدخالات اليوميات إلى الأشخاص \{#from-diary-entries-to-people}
 
@@ -44,6 +44,6 @@ Journey دفتر يوميات: نسخة مجانية يمكن استخدامها
 | النسخة المجانية | مجاني بلا حد زمني | <a href="https://journey.cloud/membership" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
 | Journey Membership | ‎$4.17 شهرياً بفوترة سنوية | <a href="https://journey.cloud/membership" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
 
-أسعار LifeWell في [صفحة الخطط](https://lifewell.aoneahsan.com/plans).
+أسعار LifeWell في [صفحة الخطط](https://lifewellapp.com/plans).
 
 صفحة عضوية Journey: <a href="https://journey.cloud/" target="_blank" rel="noopener noreferrer nofollow">موقع Journey</a>.

@@ -14,7 +14,7 @@ CareClinic sert à suivre une maladie chronique : symptômes, médicaments, an
 
 LifeWell garde un dossier plus simple des médicaments, des résultats et des rendez-vous dans sa formule gratuite, à côté des personnes de votre vie.
 
-Dernière vérification le 20 décembre 2026. Le tableau côte à côte se trouve dans [LifeWell et CareClinic](https://lifewell.aoneahsan.com/compare/careclinic).
+Dernière vérification le 20 décembre 2026. Le tableau côte à côte se trouve dans [LifeWell et CareClinic](https://lifewellapp.com/compare/careclinic).
 
 ## Reprendre des informations conservées dans CareClinic \{#moving-records-out-of-careclinic}
 

@@ -4,7 +4,7 @@ title: "کیلنڈر فیڈز، API، MCP اور ویب ہکس"
 authors:
   - name: "LifeWell کی ٹیم"
     title: "LifeWell بنانے اور برقرار رکھنے والے لوگ"
-    url: https://lifewell.aoneahsan.com
+    url: https://lifewellapp.com
     image_url: /img/logo.svg
 topics: [lifewell, release]
 description: "19 نومبر 2026 سے آپ کا LifeWell ریکارڈ دوسری ایپس تک پہنچ سکتا ہے: کیلنڈر فیڈز، API کے لیے رسائی ٹوکن، AI معاونین کے لیے MCP سرور، اور ویب ہکس۔"

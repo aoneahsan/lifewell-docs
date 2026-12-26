@@ -14,7 +14,7 @@ CareClinic دیرپا طبی حالت کا انتظام کرنے کے لیے ہ�
 
 LifeWell مفت منصوبے میں دواؤں، نتائج اور ملاقاتوں کا نسبتاً سادہ ریکارڈ، زندگی کے اہم لوگوں کے ساتھ رکھتا ہے۔
 
-آخری جانچ 2026-12-20 کو ہوئی۔ ساتھ رکھ کر موازنہ [LifeWell اور CareClinic](https://lifewell.aoneahsan.com/compare/careclinic) پر ہے۔
+آخری جانچ 2026-12-20 کو ہوئی۔ ساتھ رکھ کر موازنہ [LifeWell اور CareClinic](https://lifewellapp.com/compare/careclinic) پر ہے۔
 
 ## CareClinic سے ریکارڈ منتقل کرنا
 

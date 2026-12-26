@@ -48,13 +48,13 @@ sentence you read is generated from whatever they currently are.
 The exact thresholds and caps are visible only to signed-in accounts. They are precisely what somebody
 building an abuse ring would want to know.
 
-## Where it stands today
+## Where your link is \{#where-it-stands-today}
 
-:::warning[The member screen is not built yet]
-The programme's server half is live — the ledger, the confirm path, the award, the reward that extends a
-paid plan, and the administrator's controls over all seven numbers. **What does not exist yet is the screen
-that shows you your code and your count.** Until it does, there is nothing in the app for you to open.
-:::
+**Achievements** carries it, under **Invite someone**. Anybody who opens this and makes an account counts once
+their email is confirmed. Who joined is never shown — only the count.
 
-When it arrives, what you invited and what it earned are in [the
-export](../reference/export-format.md) as **People you invited** and **What your invitations earned**.
+If the page reads *Invitations are switched off for now*, referrals you have already had are unaffected, and
+the badge you earned for them stays earned.
+
+What you invited and what it earned are in [the export](../reference/export-format.md) as **People you
+invited** and **What your invitations earned**.

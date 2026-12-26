@@ -14,7 +14,7 @@ Todoist قائمة للمهام اليومية والمشروعات والتذك
 
 LifeWell للمواعيد التي تخص أشخاصاً، وللأشخاص الذين تحمل سجلاتهم ذكريات وشجرة عائلة ومعلومات صحية.
 
-آخر مراجعة في 2026-12-20. [مقارنة LifeWell وTodoist بالمصادر](https://lifewell.aoneahsan.com/compare/todoist).
+آخر مراجعة في 2026-12-20. [مقارنة LifeWell وTodoist بالمصادر](https://lifewellapp.com/compare/todoist).
 
 ## تشغيلهما معاً \{#running-both}
 
@@ -40,6 +40,6 @@ LifeWell للمواعيد التي تخص أشخاصاً، وللأشخاص ال
 | Pro | ‎$5 شهرياً، بدفع ‎$60 سنوياً | <a href="https://www.todoist.com/pricing" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
 | Business | ‎$8 شهرياً للمستخدم، بدفع ‎$96 سنوياً إضافة إلى الضريبة المحلية | <a href="https://www.todoist.com/pricing" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
 
-أسعار LifeWell في [صفحة الخطط](https://lifewell.aoneahsan.com/plans).
+أسعار LifeWell في [صفحة الخطط](https://lifewellapp.com/plans).
 
 مصدر أسعار Todoist: <a href="https://www.todoist.com/" target="_blank" rel="noopener noreferrer nofollow">موقع Todoist</a>.

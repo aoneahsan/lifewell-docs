@@ -9,7 +9,7 @@ sidebar_label: "ویب"
 
 # ویب
 
-[lifewell.aoneahsan.com](https://lifewell.aoneahsan.com) براؤزر میں LifeWell کھولتا ہے۔ Android ایپ وہی اکاؤنٹ اور ریکارڈ استعمال کرتی ہے؛ آلے کی اطلاعات اور اشتراک کا طریقہ پلیٹ فارم کے مطابق بدلتا ہے۔
+[lifewellapp.com](https://lifewellapp.com) براؤزر میں LifeWell کھولتا ہے۔ Android ایپ وہی اکاؤنٹ اور ریکارڈ استعمال کرتی ہے؛ آلے کی اطلاعات اور اشتراک کا طریقہ پلیٹ فارم کے مطابق بدلتا ہے۔
 
 ## براؤزر
 

@@ -14,11 +14,11 @@ Apple Health funciona en iPhone y iPad. Con un Apple Watch reúne automáticamen
 
 LifeWell permite a quien usa Android o la web conservar los datos de salud junto a las personas, recuerdos y citas de su vida.
 
-Comprobado el 20 de diciembre de 2026. Comparación con fuentes: [LifeWell y Apple Health](https://lifewell.aoneahsan.com/compare/apple-health).
+Comprobado el 20 de diciembre de 2026. Comparación con fuentes: [LifeWell y Apple Health](https://lifewellapp.com/compare/apple-health).
 
 ## De los datos del iPhone a LifeWell \{#from-an-iphone-record-to-lifewell}
 
-1. Instala la [aplicación Android](/getting-started/install-android) o abre [lifewell.aoneahsan.com](https://lifewell.aoneahsan.com) en Safari desde un iPhone. No hay aplicación para iPhone.
+1. Instala la [aplicación Android](/getting-started/install-android) o abre [lifewellapp.com](https://lifewellapp.com) en Safari desde un iPhone. No hay aplicación para iPhone.
 2. [Inicia sesión](/getting-started/first-run).
 3. Copia los medicamentos de Apple Health a [Salud](/domains/health), con dosis y horarios.
 4. Añade manualmente las mediciones que quieras conservar, como peso, presión arterial y frecuencia cardíaca. LifeWell no lee Apple Health ni el reloj.

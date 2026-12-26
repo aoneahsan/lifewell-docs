@@ -14,7 +14,7 @@ Gramps Web est un outil de généalogie gratuit et libre que vous hébergez sur 
 
 LifeWell s’adresse à ceux qui préfèrent ne pas gérer de serveur. Il est hébergé, dispose d’une application Android et associe les souvenirs, rendez-vous et dossiers de santé aux mêmes personnes.
 
-Dernière vérification le 20 décembre 2026. La comparaison et ses sources figurent sur [LifeWell et Gramps Web](https://lifewell.aoneahsan.com/compare/gramps-web).
+Dernière vérification le 20 décembre 2026. La comparaison et ses sources figurent sur [LifeWell et Gramps Web](https://lifewellapp.com/compare/gramps-web).
 
 ## Quitter un serveur que vous gérez \{#leaving-a-server-you-look-after}
 
@@ -46,6 +46,6 @@ LifeWell ne peut pas imprimer son arbre ni produire un livre.
 |---|---|---|
 | Auto-hébergement | Gratuit (logiciel libre et gratuit ; vous fournissez le serveur) | <a href="https://www.grampsweb.org/" target="_blank" rel="noopener noreferrer nofollow">leur page</a> |
 
-LifeWell est hébergé et propose une offre gratuite et des offres payantes sur la [page des offres](https://lifewell.aoneahsan.com/plans).
+LifeWell est hébergé et propose une offre gratuite et des offres payantes sur la [page des offres](https://lifewellapp.com/plans).
 
 Le projet Gramps Web : <a href="https://www.grampsweb.org/" target="_blank" rel="noopener noreferrer nofollow">site de Gramps Web</a>.

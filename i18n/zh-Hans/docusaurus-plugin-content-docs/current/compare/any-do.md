@@ -14,7 +14,7 @@ Any.do 为家庭提供共用的家务、购物和提醒空间，可免费使用�
 
 LifeWell 的不同之处，在于家庭记录包含什么：关系树、回忆，以及每个人的健康笔记和预约。
 
-最后核查：2026-12-20。两款产品的完整对比见 [LifeWell 与 Any.do](https://lifewell.aoneahsan.com/compare/any-do)。
+最后核查：2026-12-20。两款产品的完整对比见 [LifeWell 与 Any.do](https://lifewellapp.com/compare/any-do)。
 
 ## 把家庭内容分开整理
 
@@ -42,6 +42,6 @@ Any.do 的定价页没有说明是否支持每人一份记录、家族树、回�
 | Family | 每月 $8.33（供四位成员使用，按年付款） | <a href="https://www.any.do/pricing" target="_blank" rel="noopener noreferrer nofollow">来源</a> |
 | Teams | 每月 $4.99（每位成员，按年付款） | <a href="https://www.any.do/pricing" target="_blank" rel="noopener noreferrer nofollow">来源</a> |
 
-LifeWell 的 Family 及其他方案见[方案页面](https://lifewell.aoneahsan.com/plans)。
+LifeWell 的 Family 及其他方案见[方案页面](https://lifewellapp.com/plans)。
 
 Any.do 的网站：<a href="https://www.any.do/" target="_blank" rel="noopener noreferrer nofollow">Any.do</a>。

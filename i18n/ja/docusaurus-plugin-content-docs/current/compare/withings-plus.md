@@ -14,7 +14,7 @@ Withings+はWithingsの体重計や時計と組み合わせて使います。測
 
 LifeWellは機器を持たず、手動で記録する人向けです。健康を、生活に関わる人や思い出と並べて保管します。
 
-最終確認日：2026-12-20。[LifeWellとWithings+](https://lifewell.aoneahsan.com/compare/withings-plus)で比べられます。
+最終確認日：2026-12-20。[LifeWellとWithings+](https://lifewellapp.com/compare/withings-plus)で比べられます。
 
 ## 機器を使わなくなる場合
 
@@ -42,6 +42,6 @@ Withings+のページには、人物ごとの記録、家系図、思い出、�
 | Withingsアプリ | 無料（比較表に無料枠あり） | <a href="https://www.withings.com/us/en/withings-plus" target="_blank" rel="noopener noreferrer nofollow">出典</a> |
 | Withings+ | 月額$9.95（または年額$99.50。新規契約者は初月無料） | <a href="https://www.withings.com/us/en/withings-plus" target="_blank" rel="noopener noreferrer nofollow">出典</a> |
 
-LifeWellには購入が必要な機器はありません。プランは[プランページ](https://lifewell.aoneahsan.com/plans)をご覧ください。
+LifeWellには購入が必要な機器はありません。プランは[プランページ](https://lifewellapp.com/plans)をご覧ください。
 
 Withings+のページ：<a href="https://www.withings.com/us/en/withings-plus" target="_blank" rel="noopener noreferrer nofollow">Withings+のWebサイト</a>。

@@ -14,7 +14,7 @@ FamilyAlbum بچے کی تصاویر اور ویڈیوز کا مفت، غیر م
 
 LifeWell میں البم پورے خاندان کے ریکارڈ کا حصہ ہے۔ تصاویر کے ساتھ شجرہ، صحت کے نوٹس اور ملاقاتیں بھی رہتی ہیں۔
 
-آخری جانچ 2026-12-20 کو ہوئی۔ مکمل موازنہ: [LifeWell اور FamilyAlbum](https://lifewell.aoneahsan.com/compare/familyalbum)۔
+آخری جانچ 2026-12-20 کو ہوئی۔ مکمل موازنہ: [LifeWell اور FamilyAlbum](https://lifewellapp.com/compare/familyalbum)۔
 
 ## بچے کا البم ساتھ لانا {/* #bringing-a-childs-album-across */}
 
@@ -44,6 +44,6 @@ FamilyAlbum کے صفحات پر ہر شخص کا الگ ریکارڈ، خاند
 | Premium Family | ‎$5.99 ماہانہ (یا ‎$59 سالانہ) | <a href="https://family-album.com/premium" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
 | Premium Family Pro | ‎$10.99 ماہانہ (یا ‎$109 سالانہ) | <a href="https://family-album.com/premium" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
 
-LifeWell کے Free، Pro اور Family پلانز کی تفصیل [پلانز کے صفحے](https://lifewell.aoneahsan.com/plans) پر ہے۔
+LifeWell کے Free، Pro اور Family پلانز کی تفصیل [پلانز کے صفحے](https://lifewellapp.com/plans) پر ہے۔
 
 FamilyAlbum کی ویب سائٹ: <a href="https://family-album.com/" target="_blank" rel="noopener noreferrer nofollow">FamilyAlbum</a>۔

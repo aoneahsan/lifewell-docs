@@ -63,7 +63,7 @@ claude mcp add --transport http lifewell https://mednqghfhaazsikbmtiz.supabase.c
 
 ## ماذا تطلب صفحة الموافقة؟ \{#what-does-the-consent-page-ask}
 
-قبل وصول أي مساعد إلى سجلك، يعرض LifeWell على `https://lifewell.aoneahsan.com/oauth/consent`:
+قبل وصول أي مساعد إلى سجلك، يعرض LifeWell على `https://lifewellapp.com/oauth/consent`:
 
 - **التطبيق الذي يطلب الوصول،** والعنوان الذي سيعيدك إليه؛
 - **حساب LifeWell** الذي سيتصل به، ويستحق التحقق إذا كنت تستخدم أكثر من حساب؛

@@ -24,7 +24,7 @@ El menú lateral se organiza en las [siete áreas](../domains/overview.md). Solo
 | Control | Para qué sirve |
 |---|---|
 | Recorrido por la página | El indicador junto a la estrella. Te guía brevemente por la página en la que estás. Consulta [los recorridos y la guía paso a paso](./tours-and-walkthrough.md) |
-| Buscar | Abre la búsqueda de registros. [Está en desarrollo](../features/search.md) |
+| Buscar | Busca en tu registro, en tus conversaciones y en las publicaciones de los grupos a los que te uniste. Consulta [Búsqueda](../features/search.md) |
 | Notificaciones | Muestra recordatorios, actividad de los datos compartidos y avisos de administración |
 | Apariencia | Un icono abre un panel con todas las opciones de apariencia. Consulta [Apariencia](../concepts/appearance.md) |
 | Tu cuenta | Perfil, plan, ajustes y cierre de sesión |
@@ -46,9 +46,9 @@ El menú lateral se organiza en las [siete áreas](../domains/overview.md). Solo
 ## Dónde encontrar respuestas claras \{#where-the-honest-answers-are}
 
 Cuatro páginas públicas responden a lo que conviene saber antes de confiarle tus datos a una aplicación:
-[`/privacy`](https://lifewell.aoneahsan.com/privacy) ·
-[`/terms`](https://lifewell.aoneahsan.com/terms) ·
-[`/permissions`](https://lifewell.aoneahsan.com/permissions) ·
-[`/delete-account`](https://lifewell.aoneahsan.com/delete-account).
+[`/privacy`](https://lifewellapp.com/privacy) ·
+[`/terms`](https://lifewellapp.com/terms) ·
+[`/permissions`](https://lifewellapp.com/permissions) ·
+[`/delete-account`](https://lifewellapp.com/delete-account).
 
 Están escritas para que puedas entenderlas: sin términos definidos en mayúsculas, cláusulas numeradas ni frases que tengas que leer dos veces.

@@ -14,7 +14,7 @@ Covveは、イベントから名刺を何枚も持ち帰る人のためのアプ
 
 LifeWellで記録するのは見込み客ではない人たちです。家族や友人の思い出、家系図、健康を無料の記録にまとめます。
 
-最終確認日：2026-12-20。詳しい比較は[LifeWellとCovve](https://lifewell.aoneahsan.com/compare/covve)をご覧ください。
+最終確認日：2026-12-20。詳しい比較は[LifeWellとCovve](https://lifewellapp.com/compare/covve)をご覧ください。
 
 ## Covveから私的な連絡先を移す
 
@@ -43,6 +43,6 @@ Covveの価格ページには、家系図、思い出、声での入力、共有
 | Pro | 1座席あたり月額$16.59（年払い）、または月額$20（月払い） | <a href="https://www.covve.com/pricing" target="_blank" rel="noopener noreferrer nofollow">出典</a> |
 | Enterprise | 金額の記載なし（見積もりのみ） | <a href="https://www.covve.com/pricing" target="_blank" rel="noopener noreferrer nofollow">出典</a> |
 
-無料プランを含むLifeWellの料金は[プランページ](https://lifewell.aoneahsan.com/plans)にあります。
+無料プランを含むLifeWellの料金は[プランページ](https://lifewellapp.com/plans)にあります。
 
 Covveの価格情報：<a href="https://www.covve.com/" target="_blank" rel="noopener noreferrer nofollow">CovveのWebサイト</a>。

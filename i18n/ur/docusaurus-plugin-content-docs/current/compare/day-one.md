@@ -14,7 +14,7 @@ Day One روزانہ لکھی جانے والی ڈائری ہے: ایک سرے �
 
 LifeWell یادداشت کو اس سے متعلق لوگوں کے ساتھ رکھتا ہے، اور اس کا مفت منصوبہ ایک تصویر پر محدود نہیں۔
 
-آخری جانچ 2026-12-20 کو ہوئی۔ دونوں ایک صفحے پر: [LifeWell اور Day One](https://lifewell.aoneahsan.com/compare/day-one)۔
+آخری جانچ 2026-12-20 کو ہوئی۔ دونوں ایک صفحے پر: [LifeWell اور Day One](https://lifewellapp.com/compare/day-one)۔
 
 ## ڈائری کے اندراجات سے یادداشتیں بنانا
 
@@ -48,6 +48,6 @@ Speak it کو دی گئی آواز آپ کے لیے نجی رہتی ہے، جب 
 | Silver | ‎$49.99 سالانہ | <a href="https://dayoneapp.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
 | Gold | ‎$74.99 سالانہ | <a href="https://dayoneapp.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
 
-LifeWell کے منصوبے اور ان کی حدیں [منصوبوں کے صفحے](https://lifewell.aoneahsan.com/plans) پر ہیں۔
+LifeWell کے منصوبے اور ان کی حدیں [منصوبوں کے صفحے](https://lifewellapp.com/plans) پر ہیں۔
 
 Day One کی اپنی ویب سائٹ: <a href="https://dayoneapp.com/" target="_blank" rel="noopener noreferrer nofollow">Day One</a>۔

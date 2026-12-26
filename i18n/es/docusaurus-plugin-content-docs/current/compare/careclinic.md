@@ -14,7 +14,7 @@ CareClinic está orientado a gestionar condiciones crónicas: síntomas, medicam
 
 LifeWell conserva un registro más sencillo de medicamentos, resultados y citas en su plan gratuito, junto a las personas de tu vida.
 
-Comprobado el 20 de diciembre de 2026. Comparación: [LifeWell y CareClinic](https://lifewell.aoneahsan.com/compare/careclinic).
+Comprobado el 20 de diciembre de 2026. Comparación: [LifeWell y CareClinic](https://lifewellapp.com/compare/careclinic).
 
 ## Trasladar datos desde CareClinic \{#moving-records-out-of-careclinic}
 

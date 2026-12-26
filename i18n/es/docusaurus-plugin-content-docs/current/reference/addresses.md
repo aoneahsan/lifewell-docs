@@ -8,7 +8,7 @@ sidebar_position: 2
 
 # Direcciones que se conservan \{#addresses-that-do-not-move}
 
-Al reconstruir LifeWell se conservaron noventa y seis direcciones públicas de [lifewell.aoneahsan.com](https://lifewell.aoneahsan.com). Todas funcionan en 3.0.0. Después se añadieron tres con la misma garantía: `/features/professionals`, `/changelog` y `/how-lifewell-works`. Son noventa y nueve en total.
+Al reconstruir LifeWell se conservaron noventa y seis direcciones públicas de [lifewellapp.com](https://lifewellapp.com). Todas funcionan en 3.0.0. Después se añadieron tres con la misma garantía: `/features/professionals`, `/changelog` y `/how-lifewell-works`. Son noventa y nueve en total.
 
 Se conservan porque ya son públicas: los buscadores las indexaron, aparecen en aplicaciones instaladas o tienen enlaces que no controlamos. **La reconstrucción cambia el código, no esos compromisos.**
 

@@ -10,7 +10,7 @@ last_update:
 
 # Passer à LifeWell depuis une autre application
 
-**Choisissez l’application que vous utilisez aujourd’hui et suivez les étapes.** Chaque guide s’appuie sur les pages du produit concerné et indique la date de vérification. Vous trouverez les tableaux côte à côte dans le [centre de comparaison](https://lifewell.aoneahsan.com/compare).
+**Choisissez l’application que vous utilisez aujourd’hui et suivez les étapes.** Chaque guide s’appuie sur les pages du produit concerné et indique la date de vérification. Vous trouverez les tableaux côte à côte dans le [centre de comparaison](https://lifewellapp.com/compare).
 
 ## Souvenirs et arbre généalogique \{#family-memories-and-family-tree}
 

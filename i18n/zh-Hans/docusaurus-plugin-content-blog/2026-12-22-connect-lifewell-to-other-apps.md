@@ -4,7 +4,7 @@ title: "日历订阅源、API、MCP 与 Webhook"
 authors:
   - name: "LifeWell 团队"
     title: "开发和维护 LifeWell 的团队"
-    url: https://lifewell.aoneahsan.com
+    url: https://lifewellapp.com
     image_url: /img/logo.svg
 topics: [lifewell, release]
 description: "自 2026 年 11 月 19 日起，您的 LifeWell 记录可以连接其他应用：日历订阅源、用于 API 的访问令牌、面向 AI 助手的 MCP 服务器，以及 Webhook。"

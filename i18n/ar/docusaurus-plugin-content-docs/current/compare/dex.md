@@ -14,7 +14,7 @@ Dex دفتر جهات اتصال رقمي. يجمع LinkedIn والبريد وا
 
 LifeWell سجل مجاني للأشخاص المهمين في حياتك، مع شجرة العائلة وصحتهم ومواعيدهم بجانب كل اسم.
 
-آخر مراجعة في 2026-12-20. [Dex وLifeWell في مقارنة واحدة](https://lifewell.aoneahsan.com/compare/dex).
+آخر مراجعة في 2026-12-20. [Dex وLifeWell في مقارنة واحدة](https://lifewellapp.com/compare/dex).
 
 ## من دفتر جهات الاتصال إلى سجل شخصي \{#from-a-rolodex-to-a-record}
 
@@ -47,6 +47,6 @@ LifeWell سجل مجاني للأشخاص المهمين في حياتك، مع 
 | Professional | ‎$20 شهرياً بفوترة سنوية؛ ‎$27 بفوترة كل ثلاثة أشهر و‎$34 بفوترة شهرية | <a href="https://getdex.com/pricing" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
 | Team | ‎$39 شهرياً للمستخدم بفوترة سنوية (‎$468 في السنة)؛ ‎$49 بفوترة شهرية | <a href="https://getdex.com/pricing" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
 
-أسعار LifeWell في [صفحة الخطط](https://lifewell.aoneahsan.com/plans).
+أسعار LifeWell في [صفحة الخطط](https://lifewellapp.com/plans).
 
 مصدر أسعار Dex: <a href="https://getdex.com/" target="_blank" rel="noopener noreferrer nofollow">موقع Dex</a>.

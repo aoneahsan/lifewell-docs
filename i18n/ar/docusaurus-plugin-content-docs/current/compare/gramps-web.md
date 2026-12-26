@@ -14,7 +14,7 @@ Gramps Web أداة مجانية مفتوحة المصدر لعلم الأنسا
 
 LifeWell لمن لا يريد إدارة خادم. إنه مستضاف وله تطبيق Android، ويحمل الأشخاص أنفسهم ذكرياتهم ومواعيدهم وسجلاتهم الصحية.
 
-آخر مراجعة في 2026-12-20. [مقارنة LifeWell وGramps Web بالمصادر](https://lifewell.aoneahsan.com/compare/gramps-web).
+آخر مراجعة في 2026-12-20. [مقارنة LifeWell وGramps Web بالمصادر](https://lifewellapp.com/compare/gramps-web).
 
 ## مغادرة الخادم الذي تديره \{#leaving-a-server-you-look-after}
 
@@ -46,6 +46,6 @@ LifeWell لمن لا يريد إدارة خادم. إنه مستضاف وله ت
 |---|---|---|
 | استضافة ذاتية | مجاني ومفتوح المصدر؛ توفر الخادم بنفسك | <a href="https://www.grampsweb.org/" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
 
-LifeWell مستضاف وله خطة مجانية وخطط مدفوعة في [صفحة الخطط](https://lifewell.aoneahsan.com/plans).
+LifeWell مستضاف وله خطة مجانية وخطط مدفوعة في [صفحة الخطط](https://lifewellapp.com/plans).
 
 مشروع Gramps Web: <a href="https://www.grampsweb.org/" target="_blank" rel="noopener noreferrer nofollow">موقع Gramps Web</a>.

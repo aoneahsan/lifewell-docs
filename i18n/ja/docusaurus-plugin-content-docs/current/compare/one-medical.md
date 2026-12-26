@@ -14,7 +14,7 @@ One Medicalは医療機関そのものです。米国のプライマリーケア
 
 LifeWellは医療サービスではありません。複数の医療機関にまたがる予定や健康を、生活に関わる人と一緒に自分で無料で記録する場所です。
 
-最終確認日：2026-12-20。出典付きの比較は[LifeWellとOne Medical](https://lifewell.aoneahsan.com/compare/one-medical)をご覧ください。
+最終確認日：2026-12-20。出典付きの比較は[LifeWellとOne Medical](https://lifewellapp.com/compare/one-medical)をご覧ください。
 
 ## One Medicalでの受診を自分の記録に残す
 
@@ -41,6 +41,6 @@ One Medicalの会員ページには、人物ごとの記録、家系図、思い
 |---|---|---|
 | Membership | 年額$99（Amazon Prime会員の場合。または3か月$27。院内とビデオの診療は本人または保険に別途請求） | <a href="https://www.onemedical.com/membership/" target="_blank" rel="noopener noreferrer nofollow">出典</a> |
 
-LifeWellはFreeなら無料です。ProとFamilyは[プランページ](https://lifewell.aoneahsan.com/plans)をご覧ください。
+LifeWellはFreeなら無料です。ProとFamilyは[プランページ](https://lifewellapp.com/plans)をご覧ください。
 
 One Medicalの会員ページ：<a href="https://www.onemedical.com/" target="_blank" rel="noopener noreferrer nofollow">One MedicalのWebサイト</a>。

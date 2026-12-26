@@ -24,7 +24,7 @@ sidebar_label: "简短导览"
 | 控件 | 作用 |
 |---|---|
 | 页面导览 | 星标旁的路标按钮。简短介绍当前页面——参阅[页面导览与操作演示](./tours-and-walkthrough.md) |
-| 搜索 | 打开记录搜索。[仍在建设](../features/search.md) |
+| 搜索 | 搜索您的记录、您参与的对话，以及您加入的群组中的帖子。参阅[搜索](../features/search.md) |
 | 通知 | 应用发给您的内容——提醒、分享动态和管理通知 |
 | 外观 | 一个图标打开一个面板，里面集中全部外观设置。参阅[外观](../concepts/appearance.md) |
 | 您的账号 | 个人资料、方案、设置、退出登录 |
@@ -45,6 +45,6 @@ sidebar_label: "简短导览"
 
 ## 哪里能找到坦白的说明
 
-有四个公开页面，回答一个人将生活记录交给应用之前会问的问题：[`/privacy`](https://lifewell.aoneahsan.com/privacy) · [`/terms`](https://lifewell.aoneahsan.com/terms) · [`/permissions`](https://lifewell.aoneahsan.com/permissions) · [`/delete-account`](https://lifewell.aoneahsan.com/delete-account)。
+有四个公开页面，回答一个人将生活记录交给应用之前会问的问题：[`/privacy`](https://lifewellapp.com/privacy) · [`/terms`](https://lifewellapp.com/terms) · [`/permissions`](https://lifewellapp.com/permissions) · [`/delete-account`](https://lifewellapp.com/delete-account)。
 
 这些页面是写给人读的，不是写给人硬着头皮读完的。没有全大写的定义术语，没有条款编号，也没有需要读第二遍才能懂的句子。

@@ -4,7 +4,7 @@ title: La documentation était inexacte. Nous l’avons réécrite.
 authors:
   - name: "L’équipe LifeWell"
     title: "Les personnes qui créent et entretiennent LifeWell"
-    url: https://lifewell.aoneahsan.com
+    url: https://lifewellapp.com
     image_url: /img/logo.svg
 topics: [announcement, lifewell, docs, release]
 description: "LifeWell 3.0.0 est une reconstruction sur une nouvelle infrastructure, et l’ancienne documentation décrivait un produit qui n’existe plus : chaque page a été réécrite à partir du code."

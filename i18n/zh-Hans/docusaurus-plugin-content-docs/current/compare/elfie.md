@@ -14,7 +14,7 @@ Elfie 是一款免费的生命体征与用药应用，每完成一项健康行�
 
 LifeWell 不会因健康行为奖励金币或连续打卡天数。它安静地保存健康记录，并把它们与生活中的人、回忆和预约放在一起。可选的推荐积分与健康记录无关。
 
-最后核查：2026-12-20。并列对比见 [LifeWell 与 Elfie](https://lifewell.aoneahsan.com/compare/elfie)。
+最后核查：2026-12-20。并列对比见 [LifeWell 与 Elfie](https://lifewellapp.com/compare/elfie)。
 
 ## 转移您的测量记录
 
@@ -40,6 +40,6 @@ Elfie 首页没有说明是否支持每人一份记录、家族树、回忆、�
 |---|---|---|
 | Elfie | 免费（所有用户及家庭成员均可免费使用） | <a href="https://www.elfie.co/" target="_blank" rel="noopener noreferrer nofollow">来源</a> |
 
-LifeWell 各方案见[方案页面](https://lifewell.aoneahsan.com/plans)。
+LifeWell 各方案见[方案页面](https://lifewellapp.com/plans)。
 
 Elfie 网站：<a href="https://www.elfie.co/" target="_blank" rel="noopener noreferrer nofollow">Elfie</a>。

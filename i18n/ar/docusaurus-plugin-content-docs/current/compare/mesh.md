@@ -14,7 +14,7 @@ last_update:
 
 LifeWell للعائلة والأصدقاء أكثر من الشبكات المهنية؛ تبقى ذكريات كل شخص وصحته معه، ولا تتطلب الخطة المجانية بطاقة دفع.
 
-آخر مراجعة في 2026-12-20. [LifeWell وMesh جنباً إلى جنب](https://lifewell.aoneahsan.com/compare/mesh).
+آخر مراجعة في 2026-12-20. [LifeWell وMesh جنباً إلى جنب](https://lifewellapp.com/compare/mesh).
 
 ## اختيار العائلة والأصدقاء من Mesh \{#picking-family-and-friends-out-of-mesh}
 
@@ -44,6 +44,6 @@ LifeWell للعائلة والأصدقاء أكثر من الشبكات المه
 | Team | ‎$40 شهرياً للمقعد؛ يظهر خصم 18% | <a href="https://me.sh/pricing" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
 | Enterprise | غير مذكور؛ السعر بعرض مخصص | <a href="https://me.sh/pricing" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
 
-لا تتطلب مجانية LifeWell بطاقة؛ تجد الخطط المدفوعة في [صفحة الخطط](https://lifewell.aoneahsan.com/plans).
+لا تتطلب مجانية LifeWell بطاقة؛ تجد الخطط المدفوعة في [صفحة الخطط](https://lifewellapp.com/plans).
 
 مصدر أسعار Mesh: <a href="https://me.sh/" target="_blank" rel="noopener noreferrer nofollow">موقع Mesh</a>.

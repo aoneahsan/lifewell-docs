@@ -24,7 +24,7 @@ Uma versão anterior desta documentação dizia Android 7.0. Estava errado: a ve
 
 ## Permissões
 
-O aplicativo explica as permissões declaradas em [`/permissions`](https://lifewell.aoneahsan.com/permissions).
+O aplicativo explica as permissões declaradas em [`/permissions`](https://lifewellapp.com/permissions).
 
 | Permissão | Por quê |
 |---|---|

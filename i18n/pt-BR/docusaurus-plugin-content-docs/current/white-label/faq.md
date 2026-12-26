@@ -13,7 +13,7 @@ last_update:
 
 ## A licença inclui o código-fonte?
 
-Não. A licença permite que o LifeWell funcione sob seu nome, administrado por nós. O código-fonte só é transferido na [compra integral](https://lifewell.aoneahsan.com/white-label/buyout).
+Não. A licença permite que o LifeWell funcione sob seu nome, administrado por nós. O código-fonte só é transferido na [compra integral](https://lifewellapp.com/white-label/buyout).
 
 ## Vocês também podem vender o LifeWell a outra organização?
 
@@ -21,7 +21,7 @@ Sim, até que alguém compre o produto integralmente. A licença não é exclusi
 
 ## Há algum pagamento após a compra integral?
 
-Sim, uma participação na receita. A pessoa compradora paga 7% da receita bruta gerada pelo LifeWell, sem incluir impostos sobre vendas ou IVA recolhido. O pagamento é trimestral, acompanhado de um demonstrativo de receitas. Ele continua enquanto o LifeWell gerar receita, mesmo após uma revenda. Veja os [termos da licença](https://lifewell.aoneahsan.com/white-label/license-terms#wlt-buyout).
+Sim, uma participação na receita. A pessoa compradora paga 7% da receita bruta gerada pelo LifeWell, sem incluir impostos sobre vendas ou IVA recolhido. O pagamento é trimestral, acompanhado de um demonstrativo de receitas. Ele continua enquanto o LifeWell gerar receita, mesmo após uma revenda. Veja os [termos da licença](https://lifewellapp.com/white-label/license-terms#wlt-buyout).
 
 ## Como fazemos o pagamento?
 
@@ -41,4 +41,4 @@ Seu domínio, o nome que deve aparecer, um logotipo — de preferência em SVG �
 
 ## Podemos perguntar antes de comprar?
 
-Sim. [Peça um orçamento, uma mudança personalizada ou uma conversa](https://lifewell.aoneahsan.com/white-label/custom-work).
+Sim. [Peça um orçamento, uma mudança personalizada ou uma conversa](https://lifewellapp.com/white-label/custom-work).

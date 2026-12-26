@@ -9,7 +9,7 @@ sidebar_label: "网页版"
 
 # 网页版
 
-[lifewell.aoneahsan.com](https://lifewell.aoneahsan.com) 可在浏览器中打开 LifeWell。Android 应用使用同一账号和记录；设备通知及分享方式则取决于使用的平台。
+[lifewellapp.com](https://lifewellapp.com) 可在浏览器中打开 LifeWell。Android 应用使用同一账号和记录；设备通知及分享方式则取决于使用的平台。
 
 ## 浏览器
 

@@ -40,7 +40,7 @@ inbox prompt while offline.
 |---|---|---|
 | **Google Analytics 4** | Which pages get used | A page path and an event name |
 | **Amplitude** | Which actions get taken | An event name and allowlisted properties |
-| **Microsoft Clarity** | Session replay, to find where the interface fails | A recording of the interface, with sensitive elements marked for masking |
+| **Microsoft Clarity** | Session replay, to find where the interface fails | Selected public pages while you are signed out. It is not loaded on your signed-in record |
 | **Sentry** | Errors | The failure, the screen and the release, with identifiers redacted |
 
 :::note[All four run, and Firebase Analytics is not banned]

@@ -24,7 +24,7 @@ sidebar_label: "Android"
 
 ## الأذونات \{#permissions}
 
-يشرح التطبيق أذوناته المعلنة في [`/permissions`](https://lifewell.aoneahsan.com/permissions).
+يشرح التطبيق أذوناته المعلنة في [`/permissions`](https://lifewellapp.com/permissions).
 
 | الإذن | السبب |
 |---|---|

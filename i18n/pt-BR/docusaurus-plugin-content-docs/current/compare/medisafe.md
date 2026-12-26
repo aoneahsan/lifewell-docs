@@ -14,7 +14,7 @@ O Medisafe foi criado para ajudar a tomar medicamentos no horário, com notifica
 
 No LifeWell, medicamentos são uma página dentro de registros mais amplos sobre pessoas, memórias e compromissos da sua vida. Os preços são públicos.
 
-Última conferência: 20/12/2026. Veja [Medisafe e LifeWell lado a lado](https://lifewell.aoneahsan.com/compare/medisafe).
+Última conferência: 20/12/2026. Veja [Medisafe e LifeWell lado a lado](https://lifewellapp.com/compare/medisafe).
 
 ## Transferir uma lista de medicamentos
 

@@ -14,7 +14,7 @@ Journey एक डायरी है। इसका मुफ़्त रू�
 
 LifeWell दिनों के साथ लोगों को भी जगह देता है। हर याद उससे जुड़े लोगों के रिकॉर्ड में रहती है, उनके वंशवृक्ष, स्वास्थ्य और मुलाक़ातों के पास।
 
-पिछली जाँच 2026-12-20 को हुई थी। दोनों की तुलना देखें: [LifeWell और Journey](https://lifewell.aoneahsan.com/compare/journey)।
+पिछली जाँच 2026-12-20 को हुई थी। दोनों की तुलना देखें: [LifeWell और Journey](https://lifewellapp.com/compare/journey)।
 
 ## डायरी से लोगों की यादों तक
 
@@ -44,6 +44,6 @@ Journey का वेब लिंक डायरी की एक प्रव
 | Free version | मुफ़्त; बिना समय-सीमा के इस्तेमाल कर सकते हैं | <a href="https://journey.cloud/membership" target="_blank" rel="noopener noreferrer nofollow">उनका पृष्ठ</a> |
 | Journey Membership | $4.17 प्रति माह, सालाना बिल | <a href="https://journey.cloud/membership" target="_blank" rel="noopener noreferrer nofollow">उनका पृष्ठ</a> |
 
-LifeWell के दाम [प्लान पृष्ठ](https://lifewell.aoneahsan.com/plans) पर हैं।
+LifeWell के दाम [प्लान पृष्ठ](https://lifewellapp.com/plans) पर हैं।
 
 Journey की सदस्यता का स्रोत: <a href="https://journey.cloud/" target="_blank" rel="noopener noreferrer nofollow">Journey वेबसाइट</a>।

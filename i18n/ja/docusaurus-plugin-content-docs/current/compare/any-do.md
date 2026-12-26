@@ -14,7 +14,7 @@ Any.doには、家事、買い物、リマインダーを家族で共有する�
 
 LifeWellで家族の記録に含まれるのは、家系図、思い出、健康に関するメモ、人物ごとの予定です。
 
-最終確認日：2026-12-20。[LifeWellとAny.do](https://lifewell.aoneahsan.com/compare/any-do)では、両者を1ページで比べられます。
+最終確認日：2026-12-20。[LifeWellとAny.do](https://lifewellapp.com/compare/any-do)では、両者を1ページで比べられます。
 
 ## 家族の情報を分けて移す
 
@@ -42,6 +42,6 @@ Any.doの価格ページには、人物ごとの記録、家系図、思い出�
 | Family | 月額$8.33（4人、年払い） | <a href="https://www.any.do/pricing" target="_blank" rel="noopener noreferrer nofollow">出典</a> |
 | Teams | 1人あたり月額$4.99（年払い） | <a href="https://www.any.do/pricing" target="_blank" rel="noopener noreferrer nofollow">出典</a> |
 
-LifeWellのFamilyプランなどは[プランページ](https://lifewell.aoneahsan.com/plans)にあります。
+LifeWellのFamilyプランなどは[プランページ](https://lifewellapp.com/plans)にあります。
 
 Any.doの価格ページ：<a href="https://www.any.do/" target="_blank" rel="noopener noreferrer nofollow">Any.doのWebサイト</a>。

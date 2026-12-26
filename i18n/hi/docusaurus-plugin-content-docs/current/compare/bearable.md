@@ -14,7 +14,7 @@ last_update:
 
 LifeWell स्वास्थ्य रिकॉर्ड को जीवन की बाकी बातों — लोगों, यादों और मुलाक़ातों — के साथ रखता है।
 
-पिछली जाँच 2026-12-20 को हुई थी। दोनों का एक पृष्ठ पर मिलान देखें: [LifeWell और Bearable](https://lifewell.aoneahsan.com/compare/bearable)।
+पिछली जाँच 2026-12-20 को हुई थी। दोनों का एक पृष्ठ पर मिलान देखें: [LifeWell और Bearable](https://lifewellapp.com/compare/bearable)।
 
 ## Bearable छोड़ने से पहले अपना इतिहास साथ लें
 
@@ -42,6 +42,6 @@ Bearable के पृष्ठों पर हर व्यक्ति का
 | Free | मुफ़्त, ज़्यादातर सुविधाओं के साथ | <a href="https://bearable.app/pricing" target="_blank" rel="noopener noreferrer nofollow">उनका पृष्ठ</a> |
 | Subscription | $34.99 सालाना या $6.99 प्रति माह; सालाना दाम अक्सर घटाकर $18.99 किया जाता है | <a href="https://bearable.app/pricing" target="_blank" rel="noopener noreferrer nofollow">उनका पृष्ठ</a> |
 
-LifeWell की कीमतें [प्लान पृष्ठ](https://lifewell.aoneahsan.com/plans) पर हैं।
+LifeWell की कीमतें [प्लान पृष्ठ](https://lifewellapp.com/plans) पर हैं।
 
 Bearable की कीमतों का स्रोत: <a href="https://bearable.app/" target="_blank" rel="noopener noreferrer nofollow">Bearable वेबसाइट</a>।

@@ -14,7 +14,7 @@ TickTick reúne tareas, hábitos y calendario en varias plataformas. Tiene una v
 
 El calendario de LifeWell está relacionado con personas, cuyos registros también contienen recuerdos, árbol familiar y datos de salud.
 
-Comprobado el 20 de diciembre de 2026. Comparación: [LifeWell y TickTick](https://lifewell.aoneahsan.com/compare/ticktick).
+Comprobado el 20 de diciembre de 2026. Comparación: [LifeWell y TickTick](https://lifewellapp.com/compare/ticktick).
 
 ## Utilizar TickTick y LifeWell juntos \{#using-ticktick-and-lifewell-together}
 
@@ -45,6 +45,6 @@ Las grabaciones de dictado permanecen privadas hasta que las eliminas.
 | Free | Gratis, con nueve listas y 99 tareas por lista | <a href="https://ticktick.com/about/upgrade" target="_blank" rel="noopener noreferrer nofollow">su página</a> |
 | Premium | $49.99 al año | <a href="https://ticktick.com/about/upgrade" target="_blank" rel="noopener noreferrer nofollow">su página</a> |
 
-Precios de LifeWell: [página de planes](https://lifewell.aoneahsan.com/plans).
+Precios de LifeWell: [página de planes](https://lifewellapp.com/plans).
 
 Página de TickTick: <a href="https://ticktick.com/" target="_blank" rel="noopener noreferrer nofollow">sitio de TickTick</a>.

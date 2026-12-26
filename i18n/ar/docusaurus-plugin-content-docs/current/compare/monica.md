@@ -14,7 +14,7 @@ Monica نظام شخصي مفتوح المصدر لإدارة العلاقات،
 
 LifeWell تطبيق مستضاف على Android والويب. يربط الأشخاص أنفسهم بذكرياتهم وشجرة العائلة وسجلاتهم الصحية.
 
-آخر مراجعة في 2026-12-20. [مقارنة LifeWell وMonica بالمصادر](https://lifewell.aoneahsan.com/compare/monica).
+آخر مراجعة في 2026-12-20. [مقارنة LifeWell وMonica بالمصادر](https://lifewellapp.com/compare/monica).
 
 ## نقل الأشخاص من Monica \{#moving-your-people-out-of-monica}
 
@@ -48,6 +48,6 @@ LifeWell تطبيق مستضاف على Android والويب. يربط الأش�
 | مستضاف | ‎$9 شهرياً أو ‎$90 سنوياً، مع جهات اتصال وتذكيرات غير محدودة | <a href="https://www.monicahq.com/en/pricing/" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
 | Lifetime | ‎$250 مرة واحدة للوصول إلى النسخة المستضافة | <a href="https://www.monicahq.com/en/pricing/" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
 
-خطط LifeWell في [صفحة الخطط](https://lifewell.aoneahsan.com/plans).
+خطط LifeWell في [صفحة الخطط](https://lifewellapp.com/plans).
 
 موقع Monica: <a href="https://www.monicahq.com/" target="_blank" rel="noopener noreferrer nofollow">Monica</a>.

@@ -14,7 +14,7 @@ last_update:
 
 يحفظ LifeWell سجل الأدوية مع الشخص نفسه: ذكرياته وشجرة عائلته وبقية ما تسجله عن حياتك.
 
-آخر مراجعة في 2026-12-20. [مقارنة LifeWell وMyTherapy بالمصادر](https://lifewell.aoneahsan.com/compare/mytherapy).
+آخر مراجعة في 2026-12-20. [مقارنة LifeWell وMyTherapy بالمصادر](https://lifewellapp.com/compare/mytherapy).
 
 ## من خطة MyTherapy إلى LifeWell \{#from-mytherapys-plan-to-lifewell}
 
@@ -42,6 +42,6 @@ last_update:
 |---|---|---|
 | MyTherapy | مجاني دائماً، بتمويل من شركاء مثل شركات الأدوية | <a href="https://www.mytherapyapp.com/" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
 
-لدى LifeWell خطة مجانية أيضاً؛ تجد البقية في [صفحة الخطط](https://lifewell.aoneahsan.com/plans).
+لدى LifeWell خطة مجانية أيضاً؛ تجد البقية في [صفحة الخطط](https://lifewellapp.com/plans).
 
 موقع MyTherapy: <a href="https://www.mytherapyapp.com/" target="_blank" rel="noopener noreferrer nofollow">MyTherapy</a>.

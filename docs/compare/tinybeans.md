@@ -14,7 +14,7 @@ Tinybeans is a private photo journal of a child's days. Grandparents follow alon
 
 LifeWell is meant to outgrow childhood. The same people go on to carry their tree, their memories and their health, and the free plan is written down in full.
 
-Last checked 2026-12-20. The comparison on the app: [LifeWell and Tinybeans](https://lifewell.aoneahsan.com/compare/tinybeans).
+Last checked 2026-12-20. The comparison on the app: [LifeWell and Tinybeans](https://lifewellapp.com/compare/tinybeans).
 
 ## When the baby photos become a family record
 

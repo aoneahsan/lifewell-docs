@@ -14,11 +14,11 @@ Apple Health работает на iPhone и iPad. Вместе с Apple Watch �
 
 LifeWell подойдёт человеку с Android или вебом, который хочет хранить сведения о здоровье рядом с людьми, воспоминаниями и встречами своей жизни.
 
-Последняя проверка: 20 декабря 2026 г. Сравнение с источниками: [LifeWell и Apple Health](https://lifewell.aoneahsan.com/compare/apple-health).
+Последняя проверка: 20 декабря 2026 г. Сравнение с источниками: [LifeWell и Apple Health](https://lifewellapp.com/compare/apple-health).
 
 ## От записей iPhone к LifeWell
 
-1. Установите [приложение Android](/getting-started/install-android) или откройте [lifewell.aoneahsan.com](https://lifewell.aoneahsan.com) в Safari на iPhone. Отдельного приложения iPhone нет.
+1. Установите [приложение Android](/getting-started/install-android) или откройте [lifewellapp.com](https://lifewellapp.com) в Safari на iPhone. Отдельного приложения iPhone нет.
 2. [Войдите](/getting-started/first-run).
 3. Перенесите список лекарств из Apple Health в раздел [«Здоровье»](/domains/health), указав дозы и расписание.
 4. Нужные вам показания — вес, давление, пульс — введите вручную на соответствующих экранах. LifeWell не читает данные из Apple Health или часов.

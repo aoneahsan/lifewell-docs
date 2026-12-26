@@ -14,7 +14,7 @@ Notion es un espacio de trabajo que configuras: páginas, bases de datos y calen
 
 LifeWell ya tiene una estructura. Personas, recuerdos, árbol, salud y citas están relacionados entre sí sin que tengas que diseñar las tablas.
 
-Comprobado el 20 de diciembre de 2026. Comparación: [LifeWell y Notion](https://lifewell.aoneahsan.com/compare/notion).
+Comprobado el 20 de diciembre de 2026. Comparación: [LifeWell y Notion](https://lifewellapp.com/compare/notion).
 
 ## Desde una base de datos de Notion \{#out-of-a-notion-database}
 
@@ -44,6 +44,6 @@ La página de precios de Notion no mencionaba registros por persona, árbol fami
 | Business | $20 al mes por persona | <a href="https://www.notion.com/pricing" target="_blank" rel="noopener noreferrer nofollow">su página</a> |
 | Enterprise | Precio no publicado; se solicita cotización | <a href="https://www.notion.com/pricing" target="_blank" rel="noopener noreferrer nofollow">su página</a> |
 
-Consulta las opciones de LifeWell en la [página de planes](https://lifewell.aoneahsan.com/plans).
+Consulta las opciones de LifeWell en la [página de planes](https://lifewellapp.com/plans).
 
 Precios de Notion: <a href="https://www.notion.com/" target="_blank" rel="noopener noreferrer nofollow">sitio de Notion</a>.

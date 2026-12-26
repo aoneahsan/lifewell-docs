@@ -14,7 +14,7 @@ Evergreen Life इंग्लैंड में GP के पास पंज�
 
 LifeWell इंग्लैंड के बाहर रहने वालों के लिए, या ऐसे किसी भी व्यक्ति के लिए उपयोगी है जो अपनी देखभाल में आने वाले हर व्यक्ति का रिकॉर्ड खुद लिखना चाहता है, साथ में यादें और वंशवृक्ष भी रखना चाहता है।
 
-पिछली जाँच 2026-12-20 को हुई थी। दोनों का पंक्ति-दर-पंक्ति मिलान देखें: [LifeWell और Evergreen Life](https://lifewell.aoneahsan.com/compare/evergreen-life)।
+पिछली जाँच 2026-12-20 को हुई थी। दोनों का पंक्ति-दर-पंक्ति मिलान देखें: [LifeWell और Evergreen Life](https://lifewellapp.com/compare/evergreen-life)।
 
 ## GP रिकॉर्ड के साथ LifeWell इस्तेमाल करना
 
@@ -42,6 +42,6 @@ Evergreen Life के मुखपृष्ठ पर हर व्यक्त�
 |---|---|---|
 | Evergreen Life app | मुफ़्त; पृष्ठ पर इसे मुफ़्त Evergreen Life ऐप कहा गया है | <a href="https://www.evergreen-life.co.uk/" target="_blank" rel="noopener noreferrer nofollow">उनका पृष्ठ</a> |
 
-LifeWell मुफ़्त में शुरू कर सकते हैं। Pro और Family की जानकारी [प्लान पृष्ठ](https://lifewell.aoneahsan.com/plans) पर है।
+LifeWell मुफ़्त में शुरू कर सकते हैं। Pro और Family की जानकारी [प्लान पृष्ठ](https://lifewellapp.com/plans) पर है।
 
 Evergreen Life की अपनी साइट: <a href="https://www.evergreen-life.co.uk/" target="_blank" rel="noopener noreferrer nofollow">Evergreen Life वेबसाइट</a>।

@@ -29,7 +29,7 @@ LifeWell سیکھنے کے دو طریقے ہیں۔ صفحے کی رہنمائی
 5. وہ چیزیں جو زندگی بہتر چلانے میں مدد دیں
 6. آپ کا ریکارڈ، رکھنے یا حذف کرنے کا اختیار آپ کا
 
-اسے مینو کے نچلے حصے سے کھولیں: کمپیوٹر پر سائیڈ بار، فون پر **More** مینو۔ یا [lifewell.aoneahsan.com/how-lifewell-works](https://lifewell.aoneahsan.com/how-lifewell-works) کھولیں۔
+اسے مینو کے نچلے حصے سے کھولیں: کمپیوٹر پر سائیڈ بار، فون پر **More** مینو۔ یا [lifewellapp.com/how-lifewell-works](https://lifewellapp.com/how-lifewell-works) کھولیں۔
 
 ## لمبے کام
 

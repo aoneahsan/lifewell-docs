@@ -14,7 +14,7 @@ last_update:
 ## ¿Recibimos el código fuente con una licencia? \{#do-we-get-the-source-code-with-a-licence}
 
 No. Una licencia es LifeWell funcionando para ti, bajo tu nombre. El código fuente solo se transfiere con
-una [compra del código](https://lifewell.aoneahsan.com/white-label/buyout).
+una [compra del código](https://lifewellapp.com/white-label/buyout).
 
 ## ¿Pueden vender LifeWell a otra persona también? \{#can-you-sell-lifewell-to-someone-else-as-well}
 
@@ -26,7 +26,7 @@ dejamos de venderlo; las licencias anteriores conservan sus condiciones.
 Sí, una regalía. La persona compradora nos paga cada trimestre el 7 % de los ingresos brutos que genere
 LifeWell, sin incluir el impuesto sobre las ventas ni el IVA cobrado, junto con un informe de ingresos.
 La obligación dura mientras LifeWell genere ingresos, incluso después de una reventa. Los
-[términos de la licencia](https://lifewell.aoneahsan.com/white-label/license-terms#wlt-buyout) lo detallan.
+[términos de la licencia](https://lifewellapp.com/white-label/license-terms#wlt-buyout) lo detallan.
 
 ## ¿Cómo pagamos? \{#how-do-we-pay}
 
@@ -50,4 +50,4 @@ necesitamos acceso a tu cuenta de desarrollador de Google Play.
 
 ## ¿Podemos preguntar antes de comprar? \{#can-we-ask-before-buying}
 
-Sí. Puedes [pedir un presupuesto, un trabajo a medida o una llamada](https://lifewell.aoneahsan.com/white-label/custom-work).
+Sí. Puedes [pedir un presupuesto, un trabajo a medida o una llamada](https://lifewellapp.com/white-label/custom-work).

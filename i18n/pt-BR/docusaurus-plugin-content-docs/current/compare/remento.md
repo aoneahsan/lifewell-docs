@@ -14,7 +14,7 @@ O Remento guarda a voz de um familiar. Envia perguntas para respostas faladas, s
 
 O LifeWell não cria livros. É um lugar gratuito para guardar pessoas, memórias, árvore e compromissos.
 
-Última conferência: 20/12/2026. Os fatos também estão em [LifeWell e Remento](https://lifewell.aoneahsan.com/compare/remento).
+Última conferência: 20/12/2026. Os fatos também estão em [LifeWell e Remento](https://lifewellapp.com/compare/remento).
 
 ## Depois de escrever os capítulos
 
@@ -44,6 +44,6 @@ O LifeWell não imprime livros nem árvores.
 |---|---|---|
 | Life Story Book | US$ 84 por ano na oferta de fim de ano atual (preço habitual: US$ 99); primeiro ano com um livro de capa dura, renovação a US$ 99 por ano ou US$ 12 por mês, livros extras a US$ 69 | <a href="https://www.remento.co/" target="_blank" rel="noopener noreferrer nofollow">página oficial</a> |
 
-O LifeWell tem plano Gratuito; os pagos estão na [página de planos](https://lifewell.aoneahsan.com/plans).
+O LifeWell tem plano Gratuito; os pagos estão na [página de planos](https://lifewellapp.com/plans).
 
 Fonte: <a href="https://www.remento.co/" target="_blank" rel="noopener noreferrer nofollow">site do Remento</a>.

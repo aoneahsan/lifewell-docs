@@ -18,11 +18,11 @@ sidebar_position: 1
 
 ## Связь с командой
 
-[`/contact`](https://lifewell.aoneahsan.com/contact) в приложении или [`/support`](https://lifewell.aoneahsan.com/support).
+[`/contact`](https://lifewellapp.com/contact) в приложении или [`/support`](https://lifewellapp.com/support).
 
 ## Участие
 
-Через [`/get-involved`](https://lifewell.aoneahsan.com/get-involved) можно предложить помощь: тестирование, тексты, взгляд на оформление или идею, которая ещё никому не пришла в голову.
+Через [`/get-involved`](https://lifewellapp.com/get-involved) можно предложить помощь: тестирование, тексты, взгляд на оформление или идею, которая ещё никому не пришла в голову.
 
 ## Эта документация
 

@@ -14,7 +14,7 @@ FamilySearch 是非营利机构运营的免费家族史网站，拥有一棵全�
 
 LifeWell 保存的是您现在还能打电话联系的家人。家族树由您私下保管，同一批人物名下还有回忆、预约和健康记录。
 
-最后核查：2026-12-20。逐项附来源的对比见 [LifeWell 与 FamilySearch](https://lifewell.aoneahsan.com/compare/familysearch)。
+最后核查：2026-12-20。逐项附来源的对比见 [LifeWell 与 FamilySearch](https://lifewellapp.com/compare/familysearch)。
 
 ## 把自己的家族分支带过来
 
@@ -43,6 +43,6 @@ LifeWell 只能在屏幕上绘制家族树，不能打印成挂在墙上的版�
 |---|---|---|
 | FamilySearch | 免费（面向所有人，由教会资助） | <a href="https://www.familysearch.org/en/home/about" target="_blank" rel="noopener noreferrer nofollow">来源</a> |
 
-FamilySearch 不收费，LifeWell 也有免费方案。Pro 和 Family 见[方案页面](https://lifewell.aoneahsan.com/plans)。
+FamilySearch 不收费，LifeWell 也有免费方案。Pro 和 Family 见[方案页面](https://lifewellapp.com/plans)。
 
 FamilySearch 官方页面：<a href="https://www.familysearch.org/" target="_blank" rel="noopener noreferrer nofollow">FamilySearch</a>。

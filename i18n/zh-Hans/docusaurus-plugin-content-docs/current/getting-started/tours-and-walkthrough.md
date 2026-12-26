@@ -29,7 +29,7 @@ sidebar_position: 5
 5. 帮助生活过得更好的内容
 6. 由您保存，也由您删除
 
-电脑上从侧边栏底部进入；手机上从**更多**菜单底部进入。也可以直接访问 [lifewell.aoneahsan.com/how-lifewell-works](https://lifewell.aoneahsan.com/how-lifewell-works)。
+电脑上从侧边栏底部进入；手机上从**更多**菜单底部进入。也可以直接访问 [lifewellapp.com/how-lifewell-works](https://lifewellapp.com/how-lifewell-works)。
 
 ## 任务
 

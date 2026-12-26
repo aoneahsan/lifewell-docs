@@ -12,7 +12,7 @@ last_update:
 
 **Elige la aplicación que usas ahora y sigue los pasos.** Los datos de cada guía proceden de las páginas
 del propio producto e incluyen la fecha de nuestra revisión. La comparación lado a lado está en el
-[centro de comparaciones](https://lifewell.aoneahsan.com/compare).
+[centro de comparaciones](https://lifewellapp.com/compare).
 
 ## Recuerdos familiares y árboles genealógicos \{#family-memories-and-family-tree}
 

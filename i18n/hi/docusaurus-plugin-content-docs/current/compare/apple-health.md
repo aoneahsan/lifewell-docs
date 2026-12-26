@@ -14,11 +14,11 @@ Apple Health iPhone और iPad पर चलता है। Apple Watch के
 
 LifeWell Android या वेब इस्तेमाल करने वाले उस व्यक्ति के लिए है जो स्वास्थ्य रिकॉर्ड को अपने जीवन के लोगों, यादों और मुलाक़ातों के साथ रखना चाहता है।
 
-पिछली जाँच 2026-12-20 को हुई थी। स्रोतों के साथ तुलना देखें: [LifeWell और Apple Health](https://lifewell.aoneahsan.com/compare/apple-health)।
+पिछली जाँच 2026-12-20 को हुई थी। स्रोतों के साथ तुलना देखें: [LifeWell और Apple Health](https://lifewellapp.com/compare/apple-health)।
 
 ## iPhone के रिकॉर्ड से LifeWell तक
 
-1. [Android ऐप](/getting-started/install-android) इंस्टॉल करें। iPhone पर Safari में [lifewell.aoneahsan.com](https://lifewell.aoneahsan.com) खोलें। iPhone ऐप उपलब्ध नहीं है।
+1. [Android ऐप](/getting-started/install-android) इंस्टॉल करें। iPhone पर Safari में [lifewellapp.com](https://lifewellapp.com) खोलें। iPhone ऐप उपलब्ध नहीं है।
 2. [साइन इन करें](/getting-started/first-run)।
 3. Apple Health में दर्ज दवाएँ उनकी खुराक और समय सहित [स्वास्थ्य](/domains/health) में लिखें।
 4. जो रीडिंग आप रखना चाहते हैं — वज़न, रक्तचाप, हृदय गति — उन्हें संबंधित ट्रैकर में हाथ से दर्ज करें। LifeWell Apple Health या घड़ी से कोई डेटा नहीं पढ़ता।

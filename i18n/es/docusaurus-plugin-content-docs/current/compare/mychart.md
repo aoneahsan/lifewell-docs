@@ -17,7 +17,7 @@ LifeWell es un registro que llevas tú, aunque acudas a distintos centros, junto
 recuerdos de tu vida.
 
 Última revisión: 26 de noviembre de 2026. Consulta ambos en
-[LifeWell y MyChart](https://lifewell.aoneahsan.com/compare/mychart).
+[LifeWell y MyChart](https://lifewellapp.com/compare/mychart).
 
 ## Guardar tu propia copia junto a MyChart \{#keeping-your-own-copy-beside-mychart}
 

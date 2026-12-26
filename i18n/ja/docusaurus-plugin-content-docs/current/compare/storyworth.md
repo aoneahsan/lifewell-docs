@@ -14,7 +14,7 @@ Storyworthは親や祖父母に毎週1つ、メールや電話で質問を送り
 
 LifeWellでは聞いた話を、話してくれた人の記録に無料で残します。記録を保つ限り、そこにあります。
 
-最終確認日：2026-12-20。比較は[LifeWellとStoryworth](https://lifewell.aoneahsan.com/compare/storyworth)をご覧ください。
+最終確認日：2026-12-20。比較は[LifeWellとStoryworth](https://lifewellapp.com/compare/storyworth)をご覧ください。
 
 ## 本ができた後も話を残す
 
@@ -46,6 +46,6 @@ LifeWellは「話す」の録音を削除するまで非公開で保管します
 | Unlimited | 現在の年末特別価格$179（通常$199）。2人以上の話し手向けにフルカラー本2冊 | <a href="https://welcome.storyworth.com/" target="_blank" rel="noopener noreferrer nofollow">出典</a> |
 | 追加のカラー本、最大300ページ | 1冊$79 | <a href="https://welcome.storyworth.com/faq" target="_blank" rel="noopener noreferrer nofollow">出典</a> |
 
-LifeWellの料金は[プランページ](https://lifewell.aoneahsan.com/plans)をご覧ください。
+LifeWellの料金は[プランページ](https://lifewellapp.com/plans)をご覧ください。
 
 Storyworthのプラン情報：<a href="https://welcome.storyworth.com/" target="_blank" rel="noopener noreferrer nofollow">StoryworthのWebサイト</a>。

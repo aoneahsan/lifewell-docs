@@ -14,7 +14,7 @@ Journey is a diary: a free version you can use indefinitely, and a membership th
 
 LifeWell is about people as much as days. A memory is filed under the people in it, next to the family tree and their health and appointments.
 
-Last checked 2026-12-20. Compare the two on the app: [LifeWell and Journey](https://lifewell.aoneahsan.com/compare/journey).
+Last checked 2026-12-20. Compare the two on the app: [LifeWell and Journey](https://lifewellapp.com/compare/journey).
 
 ## From diary entries to people
 
@@ -44,6 +44,6 @@ A Journey web link shows a journal entry. A LifeWell link shows a tree, a tracke
 | Free version | Free (can be used indefinitely) | <a href="https://journey.cloud/membership" target="_blank" rel="noopener noreferrer nofollow">their page</a> |
 | Journey Membership | $4.17 a month (billed annually) | <a href="https://journey.cloud/membership" target="_blank" rel="noopener noreferrer nofollow">their page</a> |
 
-LifeWell's are on the [plans page](https://lifewell.aoneahsan.com/plans).
+LifeWell's are on the [plans page](https://lifewellapp.com/plans).
 
 Journey's membership page: <a href="https://journey.cloud/" target="_blank" rel="noopener noreferrer nofollow">Journey website</a>.

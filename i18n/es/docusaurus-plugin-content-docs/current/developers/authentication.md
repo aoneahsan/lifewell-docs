@@ -59,7 +59,7 @@ Al eliminar tu cuenta de LifeWell también se revocan todos tus tokens, aplicaci
 
 ## ¿Cómo se conecta una aplicación sin recibir mi token? \{#how-does-an-app-connect-without-a-token}
 
-Utiliza OAuth 2.1, el mismo mecanismo de inicio que usan los asistentes de IA. La aplicación te lleva a la página de consentimiento `https://lifewell.aoneahsan.com/oauth/consent`, que muestra:
+Utiliza OAuth 2.1, el mismo mecanismo de inicio que usan los asistentes de IA. La aplicación te lleva a la página de consentimiento `https://lifewellapp.com/oauth/consent`, que muestra:
 
 - el nombre de la aplicación y la dirección a la que te devolverá;
 - la cuenta de LifeWell que conectarás;

@@ -14,7 +14,7 @@ Obsidian نوٹس کو آپ کے اپنے آلے پر سادہ فائلوں کی
 
 LifeWell پہلے سے بنی ہوئی ترتیب دیتا ہے، جسے آپ کو خود ڈیزائن نہیں کرنا پڑتا۔ لوگ، شجرہ، یادداشتیں، صحت اور ملاقاتیں پہلے ہی ایک دوسرے سے جڑی ہوتی ہیں۔
 
-آخری جانچ 2026-12-20 کو ہوئی۔ موازنہ [LifeWell اور Obsidian](https://lifewell.aoneahsan.com/compare/obsidian) پر ہے۔
+آخری جانچ 2026-12-20 کو ہوئی۔ موازنہ [LifeWell اور Obsidian](https://lifewellapp.com/compare/obsidian) پر ہے۔
 
 ## فائلوں کے مجموعے سے ریکارڈ تک
 
@@ -47,6 +47,6 @@ Obsidian کے قیمتوں والے صفحے میں ہر شخص کا ریکار�
 | Catalyst | ایک بار ‎$25 | <a href="https://obsidian.md/pricing" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
 | Commercial | ‎$50 سالانہ فی صارف | <a href="https://obsidian.md/pricing" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
 
-LifeWell کے Free، Pro اور Family منصوبے [یہاں](https://lifewell.aoneahsan.com/plans) ہیں۔
+LifeWell کے Free، Pro اور Family منصوبے [یہاں](https://lifewellapp.com/plans) ہیں۔
 
 Obsidian کی اپنی ویب سائٹ: <a href="https://obsidian.md/" target="_blank" rel="noopener noreferrer nofollow">Obsidian</a>۔

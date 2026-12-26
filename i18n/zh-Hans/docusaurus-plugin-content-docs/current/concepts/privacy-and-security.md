@@ -14,7 +14,7 @@ sidebar_position: 3
 
 只能使用 Google。没有密码字段，因此**我们不会看到或保存您的密码**——应用根本没有密码可存。
 
-在网页上，会话保存在浏览器存储中；在 Android 上，保存在平台密钥库中。选择在所有设备上退出登录，会结束每个会话，不只结束您眼前这个。
+在网页上，会话保存在浏览器存储中；在 Android 上，保存在平台密钥库中。退出登录只影响该设备。**设置 → 安全**中有**退出其他所有设备**。
 
 ## 如何阻止其他账号读取您的记录
 
@@ -41,7 +41,7 @@ sidebar_position: 3
 
 清理规则会用真实标识符进行测试；只要有任何标识符残留，测试就会失败。仅靠阅读代码核验清理规则，日后可能在不知不觉中失效。
 
-会话回放最值得留意，因为它记录的是界面，不只是一个事件。应用会标记敏感元素，让录制内容中的这些部分被遮盖。
+Microsoft Clarity 只在您未登录时录制选定的公开页面；它不会在您登录后的记录页面加载，也收不到 LifeWell 的账户标识符。
 
 :::note[Firebase Analytics 没有被禁用；本页以前却这样写过]
 旧版文档称 Firebase Analytics 被禁用并替换。这是错误的。Google Analytics 4 **就是** Firebase 的分析属性——同一属性的两种接入方式。它与 Amplitude、Clarity 和 Sentry 并行运行，并非被它们取代。这四项共同构成分析和错误监测配置。旧说法让读者误解了产品实际会做什么。
@@ -49,7 +49,7 @@ sidebar_position: 3
 
 ## 权限 \{#permissions}
 
-[`/permissions`](https://lifewell.aoneahsan.com/permissions) 列出应用声明的每项权限和用途。清单不长，而且会对照最终合并后的 Android 清单核查，而不是只看原本意图。插件可能注入权限；若不审查最终清单，应用就可能请求无人主动选择的权限。
+[`/permissions`](https://lifewellapp.com/permissions) 列出应用声明的每项权限和用途。清单不长，而且会对照最终合并后的 Android 清单核查，而不是只看原本意图。插件可能注入权限；若不审查最终清单，应用就可能请求无人主动选择的权限。
 
 应用不会请求短信或通话记录权限。
 
@@ -76,4 +76,4 @@ sidebar_position: 3
 
 [导出副本](../your-data/export.md) · [删除您的记录](../your-data/delete.md) · [记录保存在哪里](../your-data/where-it-lives.md)。
 
-法律页面位于 [`/privacy`](https://lifewell.aoneahsan.com/privacy) 和 [`/terms`](https://lifewell.aoneahsan.com/terms)。这些页面是写给人读的，不是写给人硬着头皮读完的。
+法律页面位于 [`/privacy`](https://lifewellapp.com/privacy) 和 [`/terms`](https://lifewellapp.com/terms)。这些页面是写给人读的，不是写给人硬着头皮读完的。

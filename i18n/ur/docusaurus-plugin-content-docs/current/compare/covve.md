@@ -14,7 +14,7 @@ Covve ان لوگوں کے لیے ہے جو تقریبات سے کاروباری
 
 LifeWell ان لوگوں کے لیے ہے جو کاروباری ممکنہ گاہک نہیں: خاندان اور دوست، ان کی یادداشتوں، شجرے اور صحت کا ایک مفت ریکارڈ۔
 
-آخری جانچ 2026-12-20 کو ہوئی۔ مکمل موازنہ [LifeWell اور Covve](https://lifewell.aoneahsan.com/compare/covve) پر ہے۔
+آخری جانچ 2026-12-20 کو ہوئی۔ مکمل موازنہ [LifeWell اور Covve](https://lifewellapp.com/compare/covve) پر ہے۔
 
 ## Covve سے ذاتی رابطے نکالنا
 
@@ -43,6 +43,6 @@ Covve کے قیمتوں والے صفحے میں خاندانی شجرہ، یا�
 | Pro | سالانہ بل پر ‎$16.59 فی نشست ماہانہ، یا ماہانہ بل پر ‎$20 فی نشست ماہانہ | <a href="https://www.covve.com/pricing" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
 | Enterprise | قیمت درج نہیں؛ رابطے پر بتائی جاتی ہے | <a href="https://www.covve.com/pricing" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
 
-LifeWell کی قیمتیں، مفت منصوبے سمیت، [منصوبوں کے صفحے](https://lifewell.aoneahsan.com/plans) پر ہیں۔
+LifeWell کی قیمتیں، مفت منصوبے سمیت، [منصوبوں کے صفحے](https://lifewellapp.com/plans) پر ہیں۔
 
 Covve کی اپنی ویب سائٹ: <a href="https://www.covve.com/" target="_blank" rel="noopener noreferrer nofollow">Covve</a>۔

@@ -59,7 +59,7 @@ last_update:
 
 ## كيف يتصل تطبيق دون أخذ رمزك؟ \{#how-does-an-app-connect-without-a-token}
 
-عبر OAuth 2.1، وهو الدخول نفسه الذي يستخدمه مساعد الذكاء الاصطناعي. ينقلك التطبيق إلى صفحة موافقة LifeWell في `https://lifewell.aoneahsan.com/oauth/consent`، وتعرض:
+عبر OAuth 2.1، وهو الدخول نفسه الذي يستخدمه مساعد الذكاء الاصطناعي. ينقلك التطبيق إلى صفحة موافقة LifeWell في `https://lifewellapp.com/oauth/consent`، وتعرض:
 
 - اسم التطبيق والعنوان الذي سيعيدك إليه؛
 - حساب LifeWell الذي سيتصل به؛

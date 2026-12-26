@@ -11,7 +11,7 @@ sidebar_label: "献血"
 
 ## 公開一覧
 
-[献血者一覧](https://lifewell.aoneahsan.com/blood-donors)は公開されており、読むためにアカウントは必要ありません。
+[献血者一覧](https://lifewellapp.com/blood-donors)は公開されており、読むためにアカウントは必要ありません。
 
 一覧には血液型とおおまかな地域が表示されます。**電話番号は表示されません。** 後で追加する予定の機能ではなく、意図した設計です。
 

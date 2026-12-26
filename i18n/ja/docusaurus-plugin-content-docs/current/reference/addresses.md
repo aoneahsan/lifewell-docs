@@ -8,7 +8,7 @@ sidebar_position: 2
 
 # 変わらないURL
 
-再構築時に、[lifewell.aoneahsan.com](https://lifewell.aoneahsan.com)の公開URL96件を固定しました。どれも3.0.0で利用でき、変更されていません。その後、`/features/professionals`、`/changelog`、`/how-lifewell-works`の3件を追加し、同じく固定しました。合計99件です。
+再構築時に、[lifewellapp.com](https://lifewellapp.com)の公開URL96件を固定しました。どれも3.0.0で利用でき、変更されていません。その後、`/features/professionals`、`/changelog`、`/how-lifewell-works`の3件を追加し、同じく固定しました。合計99件です。
 
 これらはすでに公開され、検索エンジンに登録されていたり、インストール済みアプリで使われていたり、管理できない場所からリンクされていたりします。**再構築で変えるのはコードであり、公開済みのURLではありません。**
 

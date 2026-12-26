@@ -14,7 +14,7 @@ MyChart بوابة المرضى التي قد يقدمها مستشفاك أو �
 
 أما LifeWell فهو سجل تحتفظ به أنت، عبر عياداتك المختلفة، إلى جانب الأشخاص والذكريات في حياتك.
 
-آخر تحقق: 2026-12-22. شاهد [LifeWell وMyChart](https://lifewell.aoneahsan.com/compare/mychart) جنباً إلى جنب.
+آخر تحقق: 2026-12-22. شاهد [LifeWell وMyChart](https://lifewellapp.com/compare/mychart) جنباً إلى جنب.
 
 ## الاحتفاظ بنسختك إلى جانب MyChart \{#keeping-your-own-copy-beside-mychart}
 

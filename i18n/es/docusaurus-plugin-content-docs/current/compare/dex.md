@@ -14,7 +14,7 @@ Dex es una agenda digital. Sincroniza LinkedIn, correo y calendario en una lista
 
 LifeWell ofrece un registro gratuito de las personas importantes, con árbol familiar, salud y citas junto a cada nombre.
 
-Comprobado el 20 de diciembre de 2026. Comparación: [LifeWell y Dex](https://lifewell.aoneahsan.com/compare/dex).
+Comprobado el 20 de diciembre de 2026. Comparación: [LifeWell y Dex](https://lifewellapp.com/compare/dex).
 
 ## De una agenda a un registro personal \{#from-a-rolodex-to-a-record}
 
@@ -47,6 +47,6 @@ Cada grabación dictada permanece privada hasta que la eliminas. LifeWell no tie
 | Professional | $20 al mes con facturación anual; $27 con facturación trimestral y $34 con facturación mensual | <a href="https://getdex.com/pricing" target="_blank" rel="noopener noreferrer nofollow">su página</a> |
 | Team | $39 al mes por plaza, con facturación anual ($468 al año); $49 con facturación mensual | <a href="https://getdex.com/pricing" target="_blank" rel="noopener noreferrer nofollow">su página</a> |
 
-Precios de LifeWell: [página de planes](https://lifewell.aoneahsan.com/plans).
+Precios de LifeWell: [página de planes](https://lifewellapp.com/plans).
 
 Precios de Dex: <a href="https://getdex.com/" target="_blank" rel="noopener noreferrer nofollow">sitio de Dex</a>.

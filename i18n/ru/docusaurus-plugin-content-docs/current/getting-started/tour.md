@@ -24,7 +24,7 @@ sidebar_label: "Короткий обзор"
 | Элемент | Что делает |
 |---|---|
 | Экскурсия по странице | Указатель рядом со звездой. Коротко знакомит с открытой страницей — см. [Экскурсии и пошаговый обзор](./tours-and-walkthrough.md) |
-| Поиск | Открывает поиск по записям. [Находится в разработке](../features/search.md) |
+| Поиск | Ищет в ваших записях, в чатах, где вы участвуете, и в публикациях групп, где вы состоите. См. [Поиск](../features/search.md) |
 | Уведомления | То, что прислало приложение: напоминания, события общего доступа, сообщения администратора |
 | Внешний вид | Один значок и одна панель для всех настроек оформления. См. [Внешний вид](../concepts/appearance.md) |
 | Учётная запись | Профиль, план, настройки, выход |
@@ -46,9 +46,9 @@ sidebar_label: "Короткий обзор"
 ## Где найти прямые ответы
 
 Четыре публичные страницы отвечают на вопросы, которые возникают перед тем, как доверить приложению личные записи:
-[`/privacy`](https://lifewell.aoneahsan.com/privacy) ·
-[`/terms`](https://lifewell.aoneahsan.com/terms) ·
-[`/permissions`](https://lifewell.aoneahsan.com/permissions) ·
-[`/delete-account`](https://lifewell.aoneahsan.com/delete-account).
+[`/privacy`](https://lifewellapp.com/privacy) ·
+[`/terms`](https://lifewellapp.com/terms) ·
+[`/permissions`](https://lifewellapp.com/permissions) ·
+[`/delete-account`](https://lifewellapp.com/delete-account).
 
 Они написаны для чтения: без заглавных букв для определяемых терминов, нумерации пунктов и предложений, которые приходится перечитывать дважды.

@@ -14,7 +14,7 @@ last_update:
 
 LifeWell ليس مشروع كتاب؛ إنه مكان مجاني للأشخاص وذكرياتهم والشجرة والمواعيد.
 
-آخر مراجعة في 2026-12-20. [LifeWell وRemento بالمصادر](https://lifewell.aoneahsan.com/compare/remento).
+آخر مراجعة في 2026-12-20. [LifeWell وRemento بالمصادر](https://lifewellapp.com/compare/remento).
 
 ## بعد كتابة الفصول \{#after-the-chapters-are-written}
 
@@ -44,6 +44,6 @@ LifeWell ليس مشروع كتاب؛ إنه مكان مجاني للأشخاص 
 |---|---|---|
 | Life Story Book | ‎$84 للسنة الأولى ضمن عرض العطلات الحالي (المعتاد ‎$99) مع كتاب واحد بغلاف صلب؛ التجديد ‎$99 سنوياً أو ‎$12 شهرياً، والكتاب الإضافي ‎$69 | <a href="https://www.remento.co/" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
 
-لدى LifeWell خطة مجانية؛ الخطط المدفوعة في [صفحة الخطط](https://lifewell.aoneahsan.com/plans).
+لدى LifeWell خطة مجانية؛ الخطط المدفوعة في [صفحة الخطط](https://lifewellapp.com/plans).
 
 صفحة Remento: <a href="https://www.remento.co/" target="_blank" rel="noopener noreferrer nofollow">موقع Remento</a>.

@@ -36,7 +36,7 @@ sidebar_position: 3
 |---|---|---|
 | **Google Analytics 4** | 了解哪些页面被使用 | 页面路径和事件名称 |
 | **Amplitude** | 了解用户执行的操作 | 事件名称和明确允许的属性 |
-| **Microsoft Clarity** | 回放会话，寻找界面故障 | 界面的录制画面；敏感元素标记为遮盖 |
+| **Microsoft Clarity** | 回放会话，寻找界面故障 | 您未登录时选定的公开页面。不会在您登录后的记录页面加载 |
 | **Sentry** | 错误追踪 | 故障、页面和版本；标识符会被删除 |
 
 :::note[四项服务都会运行，Firebase Analytics 并未被禁用]

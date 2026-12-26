@@ -14,7 +14,7 @@ Elfie is a free app for vitals and medication that pays coins for each healthy a
 
 LifeWell does not award coins or streaks for health actions. It keeps a quiet health record with the people, memories and appointments of your life. Its optional referral points are separate from health tracking.
 
-Last checked 2026-12-20. The app's own comparison: [LifeWell and Elfie](https://lifewell.aoneahsan.com/compare/elfie).
+Last checked 2026-12-20. The app's own comparison: [LifeWell and Elfie](https://lifewellapp.com/compare/elfie).
 
 ## Moving your readings
 
@@ -40,6 +40,6 @@ Elfie's home page did not mention a record per person, a family tree, memories, 
 |---|---|---|
 | Elfie | Free (free for all users; free for family members) | <a href="https://www.elfie.co/" target="_blank" rel="noopener noreferrer nofollow">their page</a> |
 
-LifeWell's plans: the [plans page](https://lifewell.aoneahsan.com/plans).
+LifeWell's plans: the [plans page](https://lifewellapp.com/plans).
 
 Elfie's own site: <a href="https://www.elfie.co/" target="_blank" rel="noopener noreferrer nofollow">Elfie website</a>.

@@ -14,7 +14,7 @@ FamilySearch خاندان کی تاریخ کی مفت غیر منافع بخش �
 
 LifeWell ان گھر والوں کے لیے ہے جنہیں آپ آج بھی فون کر سکتے ہیں۔ آپ شجرہ نجی طور پر رکھتے ہیں، اور انہی لوگوں کے ساتھ ان کی یادیں، ملاقاتیں اور صحت کا ریکارڈ بھی رکھتے ہیں۔
 
-آخری جانچ 2026-12-20 کو ہوئی۔ ہر ماخذ کے ساتھ دونوں کا موازنہ: [LifeWell اور FamilySearch](https://lifewell.aoneahsan.com/compare/familysearch)۔
+آخری جانچ 2026-12-20 کو ہوئی۔ ہر ماخذ کے ساتھ دونوں کا موازنہ: [LifeWell اور FamilySearch](https://lifewellapp.com/compare/familysearch)۔
 
 ## اپنے خاندان کی شاخ ساتھ لانا {/* #bringing-your-branch-across */}
 
@@ -43,6 +43,6 @@ LifeWell شجرہ صرف اسکرین پر دکھاتا ہے؛ دیوار کے �
 |---|---|---|
 | FamilySearch | مفت (سب کے لیے مفت؛ ایک چرچ کی مالی مدد سے چلتا ہے) | <a href="https://www.familysearch.org/en/home/about" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
 
-FamilySearch کی کوئی قیمت نہیں، اور LifeWell کا بھی مفت پلان ہے۔ Pro اور Family کی تفصیل [پلانز کے صفحے](https://lifewell.aoneahsan.com/plans) پر ہے۔
+FamilySearch کی کوئی قیمت نہیں، اور LifeWell کا بھی مفت پلان ہے۔ Pro اور Family کی تفصیل [پلانز کے صفحے](https://lifewellapp.com/plans) پر ہے۔
 
 FamilySearch کی ویب سائٹ: <a href="https://www.familysearch.org/" target="_blank" rel="noopener noreferrer nofollow">FamilySearch</a>۔

@@ -14,7 +14,7 @@ last_update:
 
 在 LifeWell 中，笔记是人物记录的一部分，旁边还有回忆、健康记录和预约。
 
-最后核查：2026-12-20。并列对比见 [LifeWell 与 Evernote](https://lifewell.aoneahsan.com/compare/evernote)。
+最后核查：2026-12-20。并列对比见 [LifeWell 与 Evernote](https://lifewellapp.com/compare/evernote)。
 
 ## 从笔记本转到人物
 
@@ -46,6 +46,6 @@ Evernote 方案页没有说明是否支持每人一份记录、家族树、回�
 
 核查的方案页面没有列出 Teams 价格，因此这里不为它标价。
 
-LifeWell 的价格见[方案页面](https://lifewell.aoneahsan.com/plans)。
+LifeWell 的价格见[方案页面](https://lifewellapp.com/plans)。
 
 Evernote 方案来源：<a href="https://evernote.com/" target="_blank" rel="noopener noreferrer nofollow">Evernote 网站</a>。

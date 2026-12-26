@@ -14,7 +14,7 @@ TickTick کام، عادتیں اور کیلنڈر ہر پلیٹ فارم پر �
 
 LifeWell کا کیلنڈر اس میں درج لوگوں کے لیے ہے، اور انہی لوگوں کے ساتھ یادداشتیں، شجرہ اور صحت کا ریکارڈ بھی رہتا ہے۔
 
-آخری جانچ 2026-12-20 کو ہوئی۔ قطار بہ قطار موازنہ: [LifeWell اور TickTick](https://lifewell.aoneahsan.com/compare/ticktick)۔
+آخری جانچ 2026-12-20 کو ہوئی۔ قطار بہ قطار موازنہ: [LifeWell اور TickTick](https://lifewellapp.com/compare/ticktick)۔
 
 ## TickTick اور LifeWell کو ساتھ استعمال کرنا
 
@@ -45,6 +45,6 @@ Speak it کی ریکارڈنگ آپ کے حذف کرنے تک نجی رہتی ہ
 | Free | مفت (9 فہرستیں، ہر فہرست میں 99 کام) | <a href="https://ticktick.com/about/upgrade" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
 | Premium | ‎$49.99 سالانہ | <a href="https://ticktick.com/about/upgrade" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
 
-LifeWell کی قیمتیں [منصوبوں کے صفحے](https://lifewell.aoneahsan.com/plans) پر ہیں۔
+LifeWell کی قیمتیں [منصوبوں کے صفحے](https://lifewellapp.com/plans) پر ہیں۔
 
 TickTick کی اپنی ویب سائٹ: <a href="https://ticktick.com/" target="_blank" rel="noopener noreferrer nofollow">TickTick</a>۔

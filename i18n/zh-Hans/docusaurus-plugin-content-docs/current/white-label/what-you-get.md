@@ -33,4 +33,4 @@ last_update:
 - 许可证密钥，以及位于 `/.well-known/lifewell-white-label-license.json` 的许可证文件，供任何人[核查](./verify-a-licence.md)。
 - 从购买当天起六个月的更新（参阅[更新与续期](./updates-and-renewals.md)）。
 
-各平台价格见[价格页面](https://lifewell.aoneahsan.com/white-label/pricing)。
+各平台价格见[价格页面](https://lifewellapp.com/white-label/pricing)。

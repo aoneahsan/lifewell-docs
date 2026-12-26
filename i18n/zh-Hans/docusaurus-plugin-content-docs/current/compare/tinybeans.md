@@ -14,7 +14,7 @@ Tinybeans 是记录孩子日常的私人照片日记。祖父母通过邮件追�
 
 LifeWell 希望陪伴孩子长大。同一批人以后还可以拥有家族树、回忆和健康记录；免费方案的内容也完整写明。
 
-最后核查：2026-12-20。应用内对比见 [LifeWell 与 Tinybeans](https://lifewell.aoneahsan.com/compare/tinybeans)。
+最后核查：2026-12-20。应用内对比见 [LifeWell 与 Tinybeans](https://lifewellapp.com/compare/tinybeans)。
 
 ## 当宝宝照片变成家庭记录
 

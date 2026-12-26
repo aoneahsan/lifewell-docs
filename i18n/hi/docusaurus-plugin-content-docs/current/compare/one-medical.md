@@ -14,7 +14,7 @@ One Medical स्वयं डॉक्टर की सेवा है: अ�
 
 LifeWell उपचार की सेवा नहीं है। यह अलग-अलग क्लिनिक की मुलाक़ातों और स्वास्थ्य जानकारी का आपका अपना मुफ़्त रिकॉर्ड है, जो जीवन के लोगों के साथ रहता है।
 
-पिछली जाँच 2026-12-20 को हुई थी। स्रोतों सहित तुलना देखें: [LifeWell और One Medical](https://lifewell.aoneahsan.com/compare/one-medical)।
+पिछली जाँच 2026-12-20 को हुई थी। स्रोतों सहित तुलना देखें: [LifeWell और One Medical](https://lifewellapp.com/compare/one-medical)।
 
 ## One Medical की मुलाक़ातों का अपना रिकॉर्ड रखना
 
@@ -41,6 +41,6 @@ One Medical के सदस्यता पृष्ठ पर हर व्य
 |---|---|---|
 | Membership | Amazon Prime के साथ $99 सालाना, या 3 महीने के $27; क्लिनिक और वीडियो विज़िट का बिल आपसे या आपके बीमा से अलग बनता है | <a href="https://www.onemedical.com/membership/" target="_blank" rel="noopener noreferrer nofollow">उनका पृष्ठ</a> |
 
-LifeWell का Free प्लान मुफ़्त है। Pro और Family [प्लान पृष्ठ](https://lifewell.aoneahsan.com/plans) पर हैं।
+LifeWell का Free प्लान मुफ़्त है। Pro और Family [प्लान पृष्ठ](https://lifewellapp.com/plans) पर हैं।
 
 One Medical की सदस्यता का स्रोत: <a href="https://www.onemedical.com/" target="_blank" rel="noopener noreferrer nofollow">One Medical वेबसाइट</a>।

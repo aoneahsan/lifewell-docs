@@ -14,7 +14,7 @@ Findmypast اشتراك في علم الأنساب يركز على بريطان�
 
 لا يفتش LifeWell في الأرشيف. يسجل عائلتك الحالية في خطة مجانية، وتعرض شجرته من تضيفهم فقط.
 
-آخر مراجعة في 2026-12-22. [مقارنة LifeWell وFindmypast](https://lifewell.aoneahsan.com/compare/findmypast).
+آخر مراجعة في 2026-12-22. [مقارنة LifeWell وFindmypast](https://lifewellapp.com/compare/findmypast).
 
 ## البدء من شجرة Findmypast \{#starting-from-a-findmypast-tree}
 
@@ -44,6 +44,6 @@ Findmypast اشتراك في علم الأنساب يركز على بريطان�
 | Explore | من £10.83 شهرياً، عند الفوترة كل ستة أشهر | <a href="https://www.findmypast.co.uk/subscribe" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
 | Everything | من £14.16 شهرياً، وهو ما يعادل السعر الشهري عند الفوترة السنوية | <a href="https://www.findmypast.co.uk/subscribe" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
 
-أسعار LifeWell بدءاً بالمجانية في [صفحة الخطط](https://lifewell.aoneahsan.com/plans).
+أسعار LifeWell بدءاً بالمجانية في [صفحة الخطط](https://lifewellapp.com/plans).
 
 صفحات Findmypast: <a href="https://www.findmypast.co.uk/" target="_blank" rel="noopener noreferrer nofollow">موقع Findmypast</a>.

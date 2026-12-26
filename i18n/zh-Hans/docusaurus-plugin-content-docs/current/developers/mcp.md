@@ -63,7 +63,7 @@ Cursor 首次使用时会请您登录。
 
 ## 授权页面会问什么？ \{#what-does-the-consent-page-ask}
 
-在任何助手访问您的记录之前，LifeWell 会在 `https://lifewell.aoneahsan.com/oauth/consent` 显示：
+在任何助手访问您的记录之前，LifeWell 会在 `https://lifewellapp.com/oauth/consent` 显示：
 
 - **哪个应用提出请求**，以及完成后会返回的地址；
 - **将访问哪个 LifeWell 账号**——如果您有多个账号，值得确认；

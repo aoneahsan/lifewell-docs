@@ -38,10 +38,10 @@ Points par inscription confirmée, badge, seuil, nombre de mois, offre concerné
 
 Les seuils et plafonds exacts ne sont visibles que depuis un compte connecté. Ce sont précisément les chiffres qu’une personne cherchant à détourner le programme voudrait connaître.
 
-## Situation actuelle \{#where-it-stands-today}
+## Où se trouve votre lien \{#where-it-stands-today}
 
-:::warning[L’écran des membres n’est pas encore construit]
-La partie serveur du programme fonctionne : registre, confirmation, attribution, prolongation d’une offre payante et commandes d’administration des sept valeurs. **L’écran qui afficherait votre code et votre nombre d’invitations n’existe pas encore.** Vous ne pouvez donc pas ouvrir le programme dans l’application aujourd’hui.
-:::
+Il se trouve dans **Distinctions**, sous **Inviter quelqu’un**. Toute personne qui ouvre ce lien et crée un compte est comptée une fois son adresse e-mail confirmée. On ne montre jamais qui s’est inscrit, seulement le nombre.
 
-Lorsqu’il sera disponible, vos invitations et les récompenses obtenues figureront dans [l’exportation](../reference/export-format.md) sous **People you invited** et **What your invitations earned**.
+Si la page indique *Les invitations sont désactivées pour le moment*, vos parrainages précédents ne sont pas touchés et la distinction obtenue reste acquise.
+
+Vos invitations et les récompenses obtenues figurent dans [l’exportation](../reference/export-format.md) sous **People you invited** et **What your invitations earned**.

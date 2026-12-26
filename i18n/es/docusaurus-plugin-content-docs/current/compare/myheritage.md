@@ -14,7 +14,7 @@ MyHeritage crea árboles de antepasados grandes, gratis hasta 250 personas. Vend
 
 LifeWell se centra en las generaciones que viven hoy. Sus recuerdos, datos de salud y citas aparecen junto al árbol.
 
-Comprobado el 20 de diciembre de 2026. Comparación: [LifeWell y MyHeritage](https://lifewell.aoneahsan.com/compare/myheritage).
+Comprobado el 20 de diciembre de 2026. Comparación: [LifeWell y MyHeritage](https://lifewellapp.com/compare/myheritage).
 
 ## Trasladar a las personas con quienes aún hablas \{#moving-the-people-you-still-talk-to}
 
@@ -48,6 +48,6 @@ LifeWell muestra el árbol en pantalla, pero no puede imprimirlo.
 | Complete | $299 al año; primer año a $199 | <a href="https://www.myheritage.com/pricing" target="_blank" rel="noopener noreferrer nofollow">su página</a> |
 | Omni | $399 al año; primer año a $239 | <a href="https://www.myheritage.com/pricing" target="_blank" rel="noopener noreferrer nofollow">su página</a> |
 
-Precios de LifeWell: [página de planes](https://lifewell.aoneahsan.com/plans).
+Precios de LifeWell: [página de planes](https://lifewellapp.com/plans).
 
 Los precios iniciales son ofertas de MyHeritage. Consúltalos en su <a href="https://www.myheritage.com/" target="_blank" rel="noopener noreferrer nofollow">sitio web</a>.

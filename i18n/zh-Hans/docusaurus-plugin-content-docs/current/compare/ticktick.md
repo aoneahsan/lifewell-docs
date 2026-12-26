@@ -14,7 +14,7 @@ TickTick 在各个平台上把任务、习惯和日历放进同一款应用，�
 
 LifeWell 的日历围绕其中的人展开，而这些人物名下还有回忆、家族树和健康记录。
 
-最后核查：2026-12-20。逐项对比见 [LifeWell 与 TickTick](https://lifewell.aoneahsan.com/compare/ticktick)。
+最后核查：2026-12-20。逐项对比见 [LifeWell 与 TickTick](https://lifewellapp.com/compare/ticktick)。
 
 ## 一起使用 TickTick 和 LifeWell
 
@@ -45,6 +45,6 @@ TickTick 升级页没有说明是否支持每人一份记录、家族树、回�
 | Free | 免费（九份清单，每份最多 99 项任务） | <a href="https://ticktick.com/about/upgrade" target="_blank" rel="noopener noreferrer nofollow">来源</a> |
 | Premium | 每年 $49.99 | <a href="https://ticktick.com/about/upgrade" target="_blank" rel="noopener noreferrer nofollow">来源</a> |
 
-LifeWell 的价格见[方案页面](https://lifewell.aoneahsan.com/plans)。
+LifeWell 的价格见[方案页面](https://lifewellapp.com/plans)。
 
 TickTick 升级页：<a href="https://ticktick.com/" target="_blank" rel="noopener noreferrer nofollow">TickTick 网站</a>。

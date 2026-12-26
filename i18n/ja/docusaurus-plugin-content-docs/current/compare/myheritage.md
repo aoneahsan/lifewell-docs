@@ -14,7 +14,7 @@ MyHeritageは先祖をたどる大きな家系図を作れます。250人まで�
 
 LifeWellは今を生きる世代のためのものです。その人たちの思い出、健康、予定を家系図と同じ記録に置けます。
 
-最終確認日：2026-12-20。同じ事実をアプリ上で並べた[LifeWellとMyHeritage](https://lifewell.aoneahsan.com/compare/myheritage)をご覧ください。
+最終確認日：2026-12-20。同じ事実をアプリ上で並べた[LifeWellとMyHeritage](https://lifewellapp.com/compare/myheritage)をご覧ください。
 
 ## 今も話す人たちを移す
 
@@ -48,6 +48,6 @@ LifeWellの家系図は画面で表示でき、印刷はできません。
 | Complete | 年額$299（初年度$199） | <a href="https://www.myheritage.com/pricing" target="_blank" rel="noopener noreferrer nofollow">出典</a> |
 | Omni | 年額$399（初年度$239） | <a href="https://www.myheritage.com/pricing" target="_blank" rel="noopener noreferrer nofollow">出典</a> |
 
-LifeWellの料金は[プランページ](https://lifewell.aoneahsan.com/plans)をご覧ください。
+LifeWellの料金は[プランページ](https://lifewellapp.com/plans)をご覧ください。
 
 初年度の価格はMyHeritage自身の特別価格です。<a href="https://www.myheritage.com/" target="_blank" rel="noopener noreferrer nofollow">MyHeritageのWebサイト</a>で確認してください。

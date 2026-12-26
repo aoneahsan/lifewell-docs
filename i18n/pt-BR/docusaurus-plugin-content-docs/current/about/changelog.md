@@ -40,7 +40,7 @@ O restante desta página explica os detalhes.
 - **Fotos de documentos de identidade são guardadas e removidas.** Adicionar frente e verso ao registro de uma pessoa agora guarda as duas imagens; removê-las exclui os arquivos. Veja [Fotos de documentos](../domains/people.md#fotos-de-documentos-de-identidade).
 - **Uma vaga Família envia aviso.** Dar uma vaga a uma conexão familiar ou retirá-la agora gera uma mensagem na caixa de entrada da pessoa.
 - **Nomes longos recebem uma explicação.** O limite é de 60 caracteres. Um nome maior agora mostra *“Isso tem mais de 60 caracteres. Um primeiro nome ou Ammi é suficiente.”*
-- **A página de permissões identifica mais três grupos** concedidos pelo Android na instalação: contagem no ícone, recebimento de notificações e compras pelo Google Play. Veja [`/permissions`](https://lifewell.aoneahsan.com/permissions).
+- **A página de permissões identifica mais três grupos** concedidos pelo Android na instalação: contagem no ícone, recebimento de notificações e compras pelo Google Play. Veja [`/permissions`](https://lifewellapp.com/permissions).
 - **Novo ícone.** O ícone, a aba do navegador e a abertura no Android usam a marca presente no cabeçalho do aplicativo. Ela aparece no Android após a próxima atualização pelo Google Play.
 
 ## Outubro de 2026: versões 3.23 a 3.25
@@ -48,12 +48,12 @@ O restante desta página explica os detalhes.
 A versão 3.25.0 está no Google Play e na web. A aplicação web se atualiza sozinha; o Android recebe as mesmas mudanças por uma atualização pelo ar.
 
 - **Pessoas primeiro.** A página inicial agora diz *“As pessoas e os momentos da sua vida, em um só lugar.”* Os menus começam por você, família e trabalho, e memórias. No celular, a barra inferior mostra Hoje, Pessoas, Falar, Memórias e Mais. Veja [Pessoas](../domains/people.md).
-- **Passeios pelas páginas importantes.** Um botão no cabeçalho abre o passeio, e cada página mostra uma dica uma única vez. Você pode pular, fechar ou ir direto a qualquer etapa, no celular ou computador. [`/how-lifewell-works`](https://lifewell.aoneahsan.com/how-lifewell-works) apresenta o aplicativo com telas reais. Veja [Passeios e guia](../getting-started/tours-and-walkthrough.md).
+- **Passeios pelas páginas importantes.** Um botão no cabeçalho abre o passeio, e cada página mostra uma dica uma única vez. Você pode pular, fechar ou ir direto a qualquer etapa, no celular ou computador. [`/how-lifewell-works`](https://lifewellapp.com/how-lifewell-works) apresenta o aplicativo com telas reais. Veja [Passeios e guia](../getting-started/tours-and-walkthrough.md).
 - **Tarefas.** Exportações e gravações processadas pelo Speak aparecem em `/jobs`, com aviso quando uma exportação fica pronta. Veja [Tarefas](../your-data/export.md#tarefas).
 - **Abertura inicial mais rápida.** Páginas públicas chegam com o conteúdo já desenhado, antes de qualquer programa executar.
 - **Compartilhar um compromisso numa conversa.** *Compartilhar algo do meu registro* envia um link para um compromisso futuro, nunca uma cópia dos seus dados. Veja [Compartilhar um compromisso](../features/community-and-chats.md#compartilhar-um-compromisso-numa-conversa).
-- **A página de permissões explica o microfone.** Na web, o navegador pede acesso apenas quando você grava algo no Speak. Veja [`/permissions`](https://lifewell.aoneahsan.com/permissions).
-- **A IA continua funcionando quando o crédito gratuito pausa.** O crédito gratuito é distribuído em cotas por hora. Quando não está disponível, um modelo pago de baixo custo responde dentro do limite normal do seu plano, sem conceder nem cobrar algo extra. A [política de privacidade](https://lifewell.aoneahsan.com/privacy) nomeia os serviços de IA envolvidos.
+- **A página de permissões explica o microfone.** Na web, o navegador pede acesso apenas quando você grava algo no Speak. Veja [`/permissions`](https://lifewellapp.com/permissions).
+- **A IA continua funcionando quando o crédito gratuito pausa.** O crédito gratuito é distribuído em cotas por hora. Quando não está disponível, um modelo pago de baixo custo responde dentro do limite normal do seu plano, sem conceder nem cobrar algo extra. A [política de privacidade](https://lifewellapp.com/privacy) nomeia os serviços de IA envolvidos.
 
 ## 25 de setembro de 2026
 

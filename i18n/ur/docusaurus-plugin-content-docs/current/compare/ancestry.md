@@ -14,7 +14,7 @@ Ancestry خاندانی تاریخ کی تحقیق کی ادا شدہ سروس �
 
 LifeWell تاریخی تحقیق نہیں کرتا۔ یہ ان لوگوں کا مفت ریکارڈ رکھتا ہے جنہیں آپ واقعی جانتے ہیں، ان کی یادداشتوں اور ملاقاتوں سمیت۔
 
-آخری جانچ 2026-12-20 کو ہوئی۔ نیچے ہر قطار کا لنک اس کے ماخذ تک جاتا ہے۔ مکمل موازنہ [LifeWell اور Ancestry](https://lifewell.aoneahsan.com/compare/ancestry) پر ہے۔
+آخری جانچ 2026-12-20 کو ہوئی۔ نیچے ہر قطار کا لنک اس کے ماخذ تک جاتا ہے۔ مکمل موازنہ [LifeWell اور Ancestry](https://lifewellapp.com/compare/ancestry) پر ہے۔
 
 ## Ancestry کے شجرے سے LifeWell کے ریکارڈ تک
 
@@ -48,6 +48,6 @@ Speak it کی ریکارڈنگ آپ کے لیے نجی رکھی جاتی ہے ا
 | World Explorer | ‎$39.99 ماہانہ؛ چھ ماہ کی پیشکش ‎$24.83 ماہانہ، ہر ماہ بل کے ساتھ چھ ماہ کی پابندی (عام قیمت ‎$32.99) | <a href="https://www.ancestry.com/offers/subscribe" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
 | All Access | موجودہ ماہانہ پیشکش ‎$54.99 (عام قیمت ‎$59.99)؛ چھ ماہ کی پیشکش ‎$39.83 ماہانہ (عام قیمت ‎$49.99)، ہر ماہ بل کے ساتھ چھ ماہ کی پابندی | <a href="https://www.ancestry.com/offers/subscribe" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
 
-LifeWell کی اپنی قیمتیں، مفت منصوبے سمیت، [منصوبوں کے صفحے](https://lifewell.aoneahsan.com/plans) پر ہیں۔
+LifeWell کی اپنی قیمتیں، مفت منصوبے سمیت، [منصوبوں کے صفحے](https://lifewellapp.com/plans) پر ہیں۔
 
 Ancestry اپنی پیشکشیں اکثر بدلتا ہے۔ تازہ تفصیل ماخذ پر دیکھیں: <a href="https://www.ancestry.com/" target="_blank" rel="noopener noreferrer nofollow">Ancestry کی ویب سائٹ</a>۔

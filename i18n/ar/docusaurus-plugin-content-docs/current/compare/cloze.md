@@ -14,7 +14,7 @@ last_update:
 
 في LifeWell تكتب السجل بنفسك. توجد خطة مجانية، وتبقى ذكريات العائلة والسجلات الصحية مع الأشخاص أنفسهم.
 
-آخر مراجعة في 2026-12-20. [مقارنة LifeWell وCloze بالمصادر](https://lifewell.aoneahsan.com/compare/cloze).
+آخر مراجعة في 2026-12-20. [مقارنة LifeWell وCloze بالمصادر](https://lifewellapp.com/compare/cloze).
 
 ## تدوين السجل بنفسك بعد Cloze \{#writing-it-yourself-after-cloze}
 
@@ -43,6 +43,6 @@ last_update:
 | Business, growing business | ‎$29 شهرياً للمستخدم بفوترة سنوية، أو ‎$34.99 شهراً بشهر | <a href="https://www.cloze.com/app/pricing" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
 | Business Platinum | ‎$42 شهرياً للمستخدم بفوترة سنوية، أو ‎$49.99 شهراً بشهر | <a href="https://www.cloze.com/app/pricing" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
 
-تجد أسعار LifeWell في [صفحة الخطط](https://lifewell.aoneahsan.com/plans).
+تجد أسعار LifeWell في [صفحة الخطط](https://lifewellapp.com/plans).
 
 مصدر أسعار Cloze: <a href="https://www.cloze.com/" target="_blank" rel="noopener noreferrer nofollow">موقع Cloze</a>.

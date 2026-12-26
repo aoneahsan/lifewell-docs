@@ -23,7 +23,7 @@ persona que pudiera usarla al final.
 
 ## Qué puedes usar en su lugar \{#what-to-use-instead}
 
-**La aplicación web.** [lifewell.aoneahsan.com](https://lifewell.aoneahsan.com) funciona en Safari desde un
+**La aplicación web.** [lifewellapp.com](https://lifewellapp.com) funciona en Safari desde un
 iPhone o un iPad. Es la misma aplicación y usa el mismo registro.
 
 Puedes añadirla a la pantalla de inicio para tener un icono y una ventana completa. Frente a una compilación

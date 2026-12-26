@@ -14,7 +14,7 @@ last_update:
 
 صُمم LifeWell للأجيال التي تعيش الآن؛ ذكرياتهم وصحتهم ومواعيدهم في السجل نفسه مع الشجرة.
 
-آخر مراجعة في 2026-12-20. [مقارنة LifeWell وMyHeritage](https://lifewell.aoneahsan.com/compare/myheritage).
+آخر مراجعة في 2026-12-20. [مقارنة LifeWell وMyHeritage](https://lifewellapp.com/compare/myheritage).
 
 ## نقل الأشخاص الذين ما زلت تحدثهم \{#moving-the-people-you-still-talk-to}
 
@@ -48,6 +48,6 @@ last_update:
 | Complete | ‎$299 سنوياً (السنة الأولى ‎$199) | <a href="https://www.myheritage.com/pricing" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
 | Omni | ‎$399 سنوياً (السنة الأولى ‎$239) | <a href="https://www.myheritage.com/pricing" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
 
-خطط LifeWell في [صفحة الخطط](https://lifewell.aoneahsan.com/plans).
+خطط LifeWell في [صفحة الخطط](https://lifewellapp.com/plans).
 
 أسعار السنة الأولى عرض من MyHeritage؛ راجعها في <a href="https://www.myheritage.com/" target="_blank" rel="noopener noreferrer nofollow">موقع MyHeritage</a>.

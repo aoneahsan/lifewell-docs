@@ -36,7 +36,7 @@ O aplicativo só **recebe** notificações push: inscreve o dispositivo e encami
 |---|---|---|
 | **Google Analytics 4** | Saber quais páginas são usadas | O caminho da página e o nome do evento |
 | **Amplitude** | Saber quais ações são realizadas | Nome do evento e propriedades permitidas |
-| **Microsoft Clarity** | Reproduzir sessões para encontrar falhas na interface | Uma gravação da interface, com elementos sensíveis marcados para ocultação |
+| **Microsoft Clarity** | Reproduzir sessões para encontrar falhas na interface | Algumas páginas públicas enquanto você está fora da conta. Não é carregado nas páginas do seu registro |
 | **Sentry** | Registrar erros | Falha, tela e versão, com identificadores removidos |
 
 :::note[Os quatro serviços funcionam; Firebase Analytics não foi proibido]

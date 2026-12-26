@@ -11,7 +11,7 @@ sidebar_label: "献血"
 
 ## 名录
 
-[`/blood-donors`](https://lifewell.aoneahsan.com/blood-donors) 是公开页面，无需账号即可查看。
+[`/blood-donors`](https://lifewellapp.com/blood-donors) 是公开页面，无需账号即可查看。
 
 名录显示血型和大致地区。**不会显示电话号码**。这是设计本身，不是等待补上的功能。
 

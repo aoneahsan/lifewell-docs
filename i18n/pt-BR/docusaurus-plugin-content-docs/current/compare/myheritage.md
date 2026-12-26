@@ -14,7 +14,7 @@ O MyHeritage monta uma grande árvore de antepassados, gratuita até 250 pessoas
 
 O LifeWell foi feito para as gerações vivas. Memórias, saúde e compromissos dessas pessoas ficam no mesmo registro da árvore.
 
-Última conferência: 20/12/2026. Veja os fatos organizados em [LifeWell e MyHeritage](https://lifewell.aoneahsan.com/compare/myheritage).
+Última conferência: 20/12/2026. Veja os fatos organizados em [LifeWell e MyHeritage](https://lifewellapp.com/compare/myheritage).
 
 ## Levar as pessoas com quem você ainda fala
 
@@ -48,6 +48,6 @@ O LifeWell mostra a árvore na tela e não a imprime.
 | Complete | US$ 299 por ano; primeiro ano US$ 199 | <a href="https://www.myheritage.com/pricing" target="_blank" rel="noopener noreferrer nofollow">página oficial</a> |
 | Omni | US$ 399 por ano; primeiro ano US$ 239 | <a href="https://www.myheritage.com/pricing" target="_blank" rel="noopener noreferrer nofollow">página oficial</a> |
 
-Veja os planos do LifeWell na [página de planos](https://lifewell.aoneahsan.com/plans).
+Veja os planos do LifeWell na [página de planos](https://lifewellapp.com/plans).
 
 Os preços do primeiro ano são ofertas do MyHeritage. Confira na fonte: <a href="https://www.myheritage.com/" target="_blank" rel="noopener noreferrer nofollow">site do MyHeritage</a>.

@@ -32,7 +32,7 @@ O navegador cria a exportação imediata após uma leitura autenticada da sua co
 
 ## Posso excluir tudo?
 
-Você pode excluir a conta ativa em **Configurações → Seus dados**, após confirmar a ação. Backups manuais criptografados podem guardar dados anteriores até serem substituídos. Se não conseguir entrar, a página pública [`/delete-account`](https://lifewell.aoneahsan.com/delete-account) explica como pedir ajuda. Veja [Excluir seus dados](./your-data/delete.md).
+Você pode excluir a conta ativa em **Configurações → Seus dados**, após confirmar a ação. Backups manuais criptografados podem guardar dados anteriores até serem substituídos. Se não conseguir entrar, a página pública [`/delete-account`](https://lifewellapp.com/delete-account) explica como pedir ajuda. Veja [Excluir seus dados](./your-data/delete.md).
 
 Você também pode excluir uma área e manter as demais em **Configurações → Seus dados → Excluir uma área**. O aplicativo mostra a contagem do que foi excluído em cada tabela. Veja [Excluir uma área](./your-data/delete.md#delete-one-area).
 
@@ -90,4 +90,4 @@ A equipe LifeWell. Ela fala diretamente sobre as limitações do produto, como n
 
 ## Algo está errado
 
-Use [`/contact`](https://lifewell.aoneahsan.com/contact) no aplicativo ou [`/support`](https://lifewell.aoneahsan.com/support).
+Use [`/contact`](https://lifewellapp.com/contact) no aplicativo ou [`/support`](https://lifewellapp.com/support).

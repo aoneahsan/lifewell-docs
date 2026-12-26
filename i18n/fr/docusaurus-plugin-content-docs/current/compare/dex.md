@@ -14,7 +14,7 @@ Dex est un carnet d’adresses numérique. Il synchronise LinkedIn, la messageri
 
 LifeWell est une fiche gratuite pour les personnes qui comptent, avec un arbre familial, leurs informations de santé et leurs rendez-vous à côté de chaque nom.
 
-Dernière vérification le 20 décembre 2026. Dex et LifeWell sur une page : [LifeWell et Dex](https://lifewell.aoneahsan.com/compare/dex).
+Dernière vérification le 20 décembre 2026. Dex et LifeWell sur une page : [LifeWell et Dex](https://lifewellapp.com/compare/dex).
 
 ## Du carnet d’adresses à la fiche personnelle \{#from-a-rolodex-to-a-record}
 
@@ -47,6 +47,6 @@ Chaque enregistrement de Parlez, c’est écrit n’appartient qu’à vous et r
 | Professional | 20 $ par mois (facturation annuelle ; 27 $ en facturation trimestrielle, 34 $ en facturation mensuelle) | <a href="https://getdex.com/pricing" target="_blank" rel="noopener noreferrer nofollow">leur page</a> |
 | Team | 39 $ par mois (par place, facturation annuelle, soit 468 $ par an ; 49 $ en facturation mensuelle) | <a href="https://getdex.com/pricing" target="_blank" rel="noopener noreferrer nofollow">leur page</a> |
 
-Les tarifs de LifeWell figurent sur la [page des offres](https://lifewell.aoneahsan.com/plans).
+Les tarifs de LifeWell figurent sur la [page des offres](https://lifewellapp.com/plans).
 
 La page des tarifs de Dex : <a href="https://getdex.com/" target="_blank" rel="noopener noreferrer nofollow">site de Dex</a>.

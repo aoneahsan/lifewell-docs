@@ -14,7 +14,7 @@ MyChartはEpicを使う病院やクリニックが提供する患者向けポー
 
 LifeWellは、医療機関をまたいで自分で保管する記録です。生活に関わる人や思い出も一緒に置けます。
 
-最終確認日：2026-12-22。[LifeWellとMyChart](https://lifewell.aoneahsan.com/compare/mychart)で比較できます。
+最終確認日：2026-12-22。[LifeWellとMyChart](https://lifewellapp.com/compare/mychart)で比較できます。
 
 ## MyChartの横に自分のコピーを残す
 

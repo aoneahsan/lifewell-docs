@@ -14,7 +14,7 @@ Bearable muestra cómo cambian juntos los síntomas, el estado de ánimo, el sue
 
 LifeWell guarda los datos de salud junto a otras partes de tu vida: personas, recuerdos y citas.
 
-Comprobado el 20 de diciembre de 2026. Comparación: [LifeWell y Bearable](https://lifewell.aoneahsan.com/compare/bearable).
+Comprobado el 20 de diciembre de 2026. Comparación: [LifeWell y Bearable](https://lifewellapp.com/compare/bearable).
 
 ## Salir de Bearable conservando tu historial \{#leaving-bearable-with-your-history}
 
@@ -42,6 +42,6 @@ Las páginas de Bearable no mencionaban registros por persona, árbol familiar, 
 | Free | Gratis, con la mayoría de las funciones | <a href="https://bearable.app/pricing" target="_blank" rel="noopener noreferrer nofollow">su página</a> |
 | Suscripción | $34.99 al año o $6.99 al mes; el precio anual suele rebajarse a $18.99 | <a href="https://bearable.app/pricing" target="_blank" rel="noopener noreferrer nofollow">su página</a> |
 
-Precios de LifeWell: [página de planes](https://lifewell.aoneahsan.com/plans).
+Precios de LifeWell: [página de planes](https://lifewellapp.com/plans).
 
 Precios de Bearable: <a href="https://bearable.app/" target="_blank" rel="noopener noreferrer nofollow">sitio de Bearable</a>.

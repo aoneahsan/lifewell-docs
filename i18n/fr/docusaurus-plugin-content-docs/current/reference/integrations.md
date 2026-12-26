@@ -36,7 +36,7 @@ La réception push est conçue pour être **uniquement entrante** : l’applic
 |---|---|---|
 | **Google Analytics 4** | Pages consultées | Chemin de la page et nom de l’événement |
 | **Amplitude** | Actions effectuées | Nom de l’événement et propriétés autorisées |
-| **Microsoft Clarity** | Relecture d’une session pour trouver les défauts de l’interface | Enregistrement de l’interface, avec masquage des éléments sensibles |
+| **Microsoft Clarity** | Relecture d’une session pour trouver les défauts de l’interface | Certaines pages publiques, quand votre compte n’est pas ouvert. Il n’est pas chargé dans votre dossier |
 | **Sentry** | Erreurs | Échec, écran et version, avec identifiants retirés |
 
 :::note[Les quatre fonctionnent. Firebase Analytics n’est pas interdit]
