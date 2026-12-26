@@ -7,7 +7,7 @@ import OriginalLayout from '@theme-original/Layout';
 import ownerProfile from '@site/src/data/owner-profile.json';
 import planOffers from '@site/src/data/plan-offers.json';
 
-const SITE_URL = 'https://lifewell-docs.aoneahsan.com';
+const SITE_URL = 'https://docs.lifewellapp.com';
 
 /** The site entity is emitted in each locale's prerendered HTML. */
 export default function Layout(props: ComponentProps<typeof OriginalLayout>) {
@@ -41,10 +41,10 @@ export default function Layout(props: ComponentProps<typeof OriginalLayout>) {
       {
         /* The same node the app emits (`@id` and offers), so both hosts describe one product. Offers are vendored
            from the app's plan registry (`src/data/plan-offers.json`); never typed here. */
-        '@type': 'SoftwareApplication', '@id': 'https://lifewell.aoneahsan.com/#application',
-        name: 'LifeWell', url: 'https://lifewell.aoneahsan.com',
+        '@type': 'SoftwareApplication', '@id': 'https://lifewellapp.com/#application',
+        name: 'LifeWell', url: 'https://lifewellapp.com',
         applicationCategory: 'LifestyleApplication', operatingSystem: 'Web, Android',
-        image: 'https://lifewell.aoneahsan.com/og-image.png',
+        image: 'https://lifewellapp.com/og-image.png',
         offers: planOffers.offers,
         description: translate({id: 'home.tagline', message: 'Keep the people and moments of your life in one place — and everything around them.'}),
         logo: {'@type': 'ImageObject', url: `${SITE_URL}/img/logo.svg`},

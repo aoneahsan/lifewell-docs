@@ -4,7 +4,7 @@ title: The documentation was wrong, so it was rewritten
 authors:
   - name: "The LifeWell team"
     title: "The people who build and maintain LifeWell"
-    url: https://lifewell.aoneahsan.com
+    url: https://lifewellapp.com
     image_url: /img/logo.svg
 topics: [announcement, lifewell, docs, release]
 description: "LifeWell 3.0.0 is a rebuild on a new backend, and the old documentation described a product that no longer exists, so every page was rewritten from the code."

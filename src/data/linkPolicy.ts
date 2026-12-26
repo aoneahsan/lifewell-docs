@@ -1,6 +1,10 @@
 import ownerProfile from './owner-profile.json';
 
-const ownHosts = [ownerProfile.person.url, ownerProfile.organization.url].map((url) => new URL(url).hostname);
+/** His own domain, the organisation's, and the product domains outside both, `*.` stripped: `docs.` and `www.` follow their apex. */
+const ownHosts = [
+  ...[ownerProfile.person.url, ownerProfile.organization.url].map((url) => new URL(url).hostname),
+  ...ownerProfile.ownedHosts.filter((host) => /^[a-z*.-]+$/.test(host)).map((host) => host.replace(/^\*\./, '')),
+];
 
 /** The owner's domains and profiles, and the one API address the developer guides name. */
 function isOnOwnHost(url: URL): boolean {

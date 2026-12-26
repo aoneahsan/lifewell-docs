@@ -4,7 +4,7 @@ title: "LifeWell 3.25: people first, tours and jobs"
 authors:
   - name: "The LifeWell team"
     title: "The people who build and maintain LifeWell"
-    url: https://lifewell.aoneahsan.com
+    url: https://lifewellapp.com
     image_url: /img/logo.svg
 topics: [lifewell, release]
 description: "What changed from LifeWell 3.23 to 3.25 in October 2026: the menus start with people, pages carry a short tour, and long exports wait on a Jobs list."
@@ -28,7 +28,7 @@ there.
 
 A tour button sits in the header, and each important page shows a one-time hint the first time you open it. A tour
 can be skipped, closed or jumped to any step, on a phone as well as a desktop. To see the whole app at once,
-[How LifeWell works](https://lifewell.aoneahsan.com/how-lifewell-works) walks through it in six screens with real
+[How LifeWell works](https://lifewellapp.com/how-lifewell-works) walks through it in six screens with real
 screenshots. [The page tour and the walkthrough](/getting-started/tours-and-walkthrough) has the details.
 
 ## Jobs

@@ -155,12 +155,12 @@
   "socials": [],
   "sites": {
     "product": {
-      "origin": "https://lifewell.aoneahsan.com",
+      "origin": "https://lifewellapp.com",
       "indexNowKey": "ef753e72211fd4aff7840584fee481f0",
       "touchIcon": "/icon-192x192.png"
     },
     "docs": {
-      "origin": "https://lifewell-docs.aoneahsan.com",
+      "origin": "https://docs.lifewellapp.com",
       "indexNowKey": "c7ad1c61c4de1e87f054f6681e8d913f",
       "touchIcon": "/img/apple-touch-icon.png",
       "ecosystem": "/ecosystem/"

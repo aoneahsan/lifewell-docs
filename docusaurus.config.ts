@@ -7,13 +7,13 @@ import {darkCodeTheme, lightCodeTheme} from './src/data/codeThemes';
 import {OTHER_PLATFORMS} from './src/data/platforms';
 import {seoRedirects} from './plugins/seo-redirects';
 
-const SITE_URL = 'https://lifewell-docs.aoneahsan.com';
+const SITE_URL = 'https://docs.lifewellapp.com';
 const LOCALES = ['en', 'zh-Hans', 'hi', 'es', 'ar', 'fr', 'pt-BR', 'ru', 'ja', 'ur'];
 /** The language this build is for. Docusaurus reads this file once for each, and sets it first. */
 const LOCALE = process.env.DOCUSAURUS_CURRENT_LOCALE ?? 'en';
 /** These bring their own letters; the others are set in the device's. Only the page's own language loads any. */
 const LOCALES_WITH_A_FACE = ['zh-Hans', 'hi', 'ar', 'ur', 'ja', 'ru'];
-const APP_URL = 'https://lifewell.aoneahsan.com';
+const APP_URL = 'https://lifewellapp.com';
 const GITHUB_REPO = 'https://github.com/aoneahsan/lifewell-docs';
 const BLOG_PATH = '/blog';
 // Addresses search engines still request (lifewell-docs#1): the 2.x pages and the retired topic pages.
@@ -173,7 +173,7 @@ const config: Config = {
         docs: {
           sidebarPath: './sidebars.ts',
           // 🔴 THE DOCS LIVE AT THE SITE ROOT, AND THAT IS LOAD-BEARING.
-          // The app links to https://lifewell-docs.aoneahsan.com/reference/export-format
+          // The app links to https://docs.lifewellapp.com/reference/export-format
           // (src/features/export/components/states.tsx). That link already ships,
           // so the path is fixed: with the default `docs` base the page would be
           // at /docs/reference/export-format and the shipped link would 404.

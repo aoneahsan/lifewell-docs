@@ -13,8 +13,8 @@ import path from 'node:path';
 export const PORTFOLIO_PROJECT_URL = 'https://aoneahsan.com/projects/com.aoneahsan.lifewell';
 const PERSON_ID = 'https://aoneahsan.com/#person';
 const ZAIONS_ID = 'https://zaions.com/#organization';
-const APP_ID = 'https://lifewell.aoneahsan.com/#application';
-const APP_ORIGIN = 'https://lifewell.aoneahsan.com';
+const APP_ID = 'https://lifewellapp.com/#application';
+const APP_ORIGIN = 'https://lifewellapp.com';
 const HOME_MIN_WORDS = 500;
 
 type Node = Record<string, unknown>;
