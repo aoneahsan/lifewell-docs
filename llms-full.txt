@@ -443,7 +443,7 @@ Stated here in one place so nothing on this site has to be read hopefully:
 Push notifications Receive-only subscription for team broadcasts; no automatic account-event push Google Play Billing Built and tested against recorded responses; not configured and switched off
 
 Edit this page
-Last updated on Dec 24, 2026
+Last updated on Dec 26, 2026
 
 ---
 
@@ -552,7 +552,7 @@ see Contributing .
 
 The app itself is closed source.
 Edit this page
-Last updated on Dec 24, 2026
+Last updated on Dec 26, 2026
 
 ---
 
@@ -900,7 +900,7 @@ What LifeWell may send you, when, and on which device — three master switches,
 
 ## 📄️Search
 
-One search across your whole record. The server half is built; the page is not finished yet, and the app says so rather than showing an empty result list.
+Search your record, conversations you are in and posts from groups you joined. A result keeps its usual sharing rules.
 
 ## 📄️Community and chats
 
@@ -2801,8 +2801,8 @@ cannot pass. A number has to be a small non-negative integer, so a measurement c
 The scrubbers are tested by pushing real identifiers through them and failing if any survives. A scrubber
 verified by reading is a scrubber that regresses silently.
 
-Session replay is the one to be most aware of, because it records an interface rather than an event. The app
-marks sensitive elements so they are masked in a recording.
+Microsoft Clarity records selected public pages while you are signed out; it is not loaded on your signed-in
+record and receives no LifeWell account identifier.
 
 Firebase Analytics is not banned, and this page used to say it was
 An earlier version of this documentation stated that Firebase Analytics was forbidden and had been replaced.
@@ -2862,7 +2862,7 @@ Where your record lives .
 The legal pages are /privacy and
 /terms . They are written to be read, not to be survived.
 Edit this page
-Last updated on Dec 25, 2026
+Last updated on Dec 26, 2026
 
 ---
 
@@ -4149,7 +4149,7 @@ nothing about you.
 A partner or a family member can be given read access to part of this area rather than all of it. That is a
 sharing decision rather than a life-stage one — see Sharing .
 Edit this page
-Last updated on Dec 24, 2026
+Last updated on Dec 26, 2026
 
 ---
 
@@ -5126,7 +5126,7 @@ see Who builds LifeWell .
 /contact in the app, or
 /support .
 Edit this page
-Last updated on Dec 24, 2026
+Last updated on Dec 26, 2026
 
 ---
 
@@ -5170,7 +5170,7 @@ else's number is not.
 LifeWell does not arrange donations, verify eligibility, or contact a blood service. It is a directory and a
 way to ask. Everything after that happens between two people and a hospital.
 Edit this page
-Last updated on Dec 24, 2026
+Last updated on Dec 26, 2026
 
 ---
 
@@ -5450,17 +5450,18 @@ sentence you read is generated from whatever they currently are.
 The exact thresholds and caps are visible only to signed-in accounts. They are precisely what somebody
 building an abuse ring would want to know.
 
-## Where it stands today
+## Where your link is
 
-The member screen is not built yet
-The programme's server half is live — the ledger, the confirm path, the award, the reward that extends a
-paid plan, and the administrator's controls over all seven numbers. What does not exist yet is the screen
-that shows you your code and your count. Until it does, there is nothing in the app for you to open.
+Achievements carries it, under Invite someone . Anybody who opens this and makes an account counts once
+their email is confirmed. Who joined is never shown — only the count.
 
-When it arrives, what you invited and what it earned are in the
-export as People you invited and What your invitations earned .
+If the page reads Invitations are switched off for now , referrals you have already had are unaffected, and
+the badge you earned for them stays earned.
+
+What you invited and what it earned are in the export as People you
+invited and What your invitations earned .
 Edit this page
-Last updated on Dec 22, 2026
+Last updated on Dec 26, 2026
 
 ---
 
@@ -5534,15 +5535,16 @@ Source: https://docs.lifewellapp.com/features/search/
 /search searches your own record — notes, memories, people, events, medications and the rest — from one
 box in the top bar.
 
-The page is not finished
-The search itself exists: the query that runs across your record is written and deployed. The page that opens
-it is not built yet, and it says so in the app rather than rendering an empty result list, which would read
-as nothing of yours matched .
+Type a word to search: a name, a medicine, a place, a person — whatever you would have written down. Search
+looks at titles and what was written in your entries, chats and joined groups. Searching matches whole words,
+so half a word or a misspelling finds nothing at all.
 
 ## What it will and will not reach
 
-- Your own record only. Search runs as you, under the same row-level rules as every other read. It cannot
-reach another account's rows even when a bug would like it to.
+- Your entries, messages in your conversations and posts in groups you joined can appear here. Other
+people's private records and things shared with you by link are outside this search.
+
+- Pages that have their own search box — settings, tools, the blog, your photos — search only themselves.
 
 - Your record, not the public pages. The blog, the feature pages and the tools are ordinary public pages
 and are found through a search engine, not through this box.
@@ -5551,7 +5553,7 @@ and are found through a search engine, not through this box.
 in a search index is an invitation to probe it.
 
 Edit this page
-Last updated on Dec 22, 2026
+Last updated on Dec 26, 2026
 
 ---
 
@@ -5631,7 +5633,7 @@ something real instead.
 /health/workout-timer and the guided sessions under Mind are part of
 the app rather than the tools directory, because they write to your record and the tools do not.
 Edit this page
-Last updated on Dec 24, 2026
+Last updated on Dec 26, 2026
 
 ---
 
@@ -5761,14 +5763,16 @@ rather than rendering something broken.
 
 ## Adding it to your home screen
 
-The web build is a normal site. Most browsers will offer to add it to a home screen or dock, which gives you
-an icon and a window without the address bar. That is a browser feature rather than a LifeWell one — nothing
-extra is downloaded and nothing changes about how the app works.
+Keep LifeWell on your home screen. It opens in its own window, like any app, and stays up to date by itself.
+Where your browser offers it, Settings → Preferences has Install LifeWell .
+
+On an iPhone or iPad, add LifeWell to your home screen from Safari: tap Share at the bottom of the screen,
+choose Add to Home Screen , tap Add .
 
 If you want the Android build instead, with local reminders and the platform's own notification handling, see
 Install on Android .
 Edit this page
-Last updated on Dec 24, 2026
+Last updated on Dec 26, 2026
 
 ---
 
@@ -5792,7 +5796,7 @@ the first run .
 
 ## The top bar
 
-Control What it does Page tour The signpost beside the star. A short tour of the page you are on — see the page tour and the walkthrough Search Opens the record search. Being built Notifications What the app has sent you — reminders, share activity, admin notices Appearance One icon, one panel, every appearance setting. See Appearance Your account Profile, plan, settings, sign out
+Control What it does Page tour The signpost beside the star. A short tour of the page you are on — see the page tour and the walkthrough Search Search your record, conversations you are in and posts from groups you joined. See Search Notifications What the app has sent you — reminders, share activity, admin notices Appearance One icon, one panel, every appearance setting. See Appearance Your account Profile, plan, settings, sign out
 
 ## Tracking
 
@@ -5825,7 +5829,7 @@ Four public pages carry the things people ask before they trust an app with a li
 They are written to be read, not to be survived — no defined terms in capital letters, no clause numbering,
 no sentence that needs a second reading.
 Edit this page
-Last updated on Dec 24, 2026
+Last updated on Dec 26, 2026
 
 ---
 
@@ -5873,7 +5877,7 @@ Some tasks take longer than a tap: an export, or a recording Speak is reading. L
 Jobs in the footer of the menu, each with its state — Waiting , Working , Ready or Did not finish .
 You can get on with your day while they run, and you are told when each one is ready.
 Edit this page
-Last updated on Dec 24, 2026
+Last updated on Dec 26, 2026
 
 ---
 
@@ -5941,7 +5945,7 @@ delete · the export file format
 - To connect LifeWell to a calendar app, a script or an AI assistant: Developers
 
 Edit this page
-Last updated on Dec 24, 2026
+Last updated on Dec 26, 2026
 
 ---
 
@@ -6041,7 +6045,7 @@ wired to nothing is worse than no button.
 Nothing about your record changes when a plan ends. You drop to Free limits for new writes; what you already
 recorded stays, and export is on every tier.
 Edit this page
-Last updated on Dec 24, 2026
+Last updated on Dec 26, 2026
 
 ---
 
@@ -6122,7 +6126,7 @@ version requires an update.
 
 Removed on 2026-07-16.
 Edit this page
-Last updated on Dec 24, 2026
+Last updated on Dec 26, 2026
 
 ---
 
@@ -6196,7 +6200,7 @@ account is ever set up, this page will say so and will name the version it lande
 Until then, treat any other mention of iOS support — in an old article, an old screenshot, or an earlier
 version of this documentation — as out of date.
 Edit this page
-Last updated on Dec 24, 2026
+Last updated on Dec 26, 2026
 
 ---
 
@@ -6244,7 +6248,7 @@ blood donor directory, the blog, the feature pages, and the four legal pages. Th
 rendered as real HTML rather than assembled by JavaScript after loading, so a search engine or an AI crawler
 reads the same words you do.
 Edit this page
-Last updated on Dec 24, 2026
+Last updated on Dec 26, 2026
 
 ---
 
@@ -6318,7 +6322,7 @@ about the area, and it stays wrong on purpose — see The seven areas .
 person's own records: there is nothing there for a crawler, and a search page in a search index is an
 invitation to probe it.
 Edit this page
-Last updated on Dec 24, 2026
+Last updated on Dec 26, 2026
 
 ---
 
@@ -6521,7 +6525,7 @@ inbox prompt while offline.
 
 ## How we know the product works
 
-Service What it is for What it receives Google Analytics 4 Which pages get used A page path and an event name Amplitude Which actions get taken An event name and allowlisted properties Microsoft Clarity Session replay, to find where the interface fails A recording of the interface, with sensitive elements marked for masking Sentry Errors The failure, the screen and the release, with identifiers redacted
+Service What it is for What it receives Google Analytics 4 Which pages get used A page path and an event name Amplitude Which actions get taken An event name and allowlisted properties Microsoft Clarity Session replay, to find where the interface fails Selected public pages while you are signed out. It is not loaded on your signed-in record Sentry Errors The failure, the screen and the release, with identifiers redacted
 
 All four run, and Firebase Analytics is not banned
 An earlier version of this documentation stated that Firebase Analytics was forbidden and had been replaced by
@@ -6566,7 +6570,7 @@ defects this rebuild fixes is the read-quota exhaustion that took the 2.x app do
 - No external calendar. Nothing is read from or written to Google Calendar or any other.
 
 Edit this page
-Last updated on Dec 22, 2026
+Last updated on Dec 26, 2026
 
 ---
 
@@ -6834,7 +6838,7 @@ lives .
 outlive the account they describe, and they name an action rather than your record.
 
 Edit this page
-Last updated on Dec 24, 2026
+Last updated on Dec 26, 2026
 
 ---
 

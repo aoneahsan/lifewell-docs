@@ -16,7 +16,7 @@
         <summary type="html"><![CDATA[2026年11月19日から、LifeWell の記録をほかのアプリとつなげられます。カレンダーフィード、API 用のアクセストークン、AI アシスタント向けの MCP サーバー、Webhook。]]></summary>
         <content type="html"><![CDATA[<p>2026年11月19日、LifeWell はアプリの外から記録に届く四つの方法と、それを守る二段階認証を有効にしました。どれもあなたが開くまでは動かず、同じページから閉じられます。</p>
 <!-- -->
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="四つの扉開けるのはあなた">四つの扉、開けるのはあなた<a href="https://docs.lifewellapp.com/ja/blog/connect-lifewell-to-other-apps/#%E5%9B%9B%E3%81%A4%E3%81%AE%E6%89%89%E9%96%8B%E3%81%91%E3%82%8B%E3%81%AE%E3%81%AF%E3%81%82%E3%81%AA%E3%81%9F" class="hash-link" aria-label="四つの扉、開けるのはあなたへの直接リンク" title="四つの扉、開けるのはあなたへの直接リンク" translate="no">​</a></h2>
+<h2 class="anchor anchorTargetStickyNavbar_LWgF" id="四つの扉開けるのはあなた">四つの扉、開けるのはあなた<a href="https://docs.lifewellapp.com/ja/blog/connect-lifewell-to-other-apps/#%E5%9B%9B%E3%81%A4%E3%81%AE%E6%89%89%E9%96%8B%E3%81%91%E3%82%8B%E3%81%AE%E3%81%AF%E3%81%82%E3%81%AA%E3%81%9F" class="hash-link" aria-label="四つの扉、開けるのはあなたへの直接リンク" title="四つの扉、開けるのはあなたへの直接リンク" translate="no">​</a></h2>
 <p>四つとも<strong>設定 → ほかのアプリ</strong>にあります。</p>
 <ul>
 <li class=""><strong>カレンダーフィード。</strong> カレンダーアプリが購読する読み取り専用のアドレスです。LifeWell の予定が Google カレンダー、Apple カレンダー、Outlook でほかの予定と並びます。カレンダーアプリからは変更できません。<a class="" href="https://docs.lifewellapp.com/ja/developers/calendar-feeds/">カレンダーフィード</a>。</li>
@@ -24,7 +24,7 @@
 <li class=""><strong>MCP 経由の AI アシスタント。</strong> Claude、ChatGPT、Claude Code、Cursor が、頼んだときに記録を読み、変更できます。LifeWell にログインし、同意ページで何を許すかを選びます。削除は先に確認されます。<a class="" href="https://docs.lifewellapp.com/ja/developers/mcp/">AI アシスタントを接続する</a>。</li>
 <li class=""><strong>Webhook。</strong> 記録が変わるたびに、あなたのアドレスへ署名付きのメッセージを送ります。サーバーが応答しなければ一日少し再送します。<a class="" href="https://docs.lifewellapp.com/ja/developers/webhooks/">Webhook</a>。</li>
 </ul>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="二段階認証">二段階認証<a href="https://docs.lifewellapp.com/ja/blog/connect-lifewell-to-other-apps/#%E4%BA%8C%E6%AE%B5%E9%9A%8E%E8%AA%8D%E8%A8%BC" class="hash-link" aria-label="二段階認証への直接リンク" title="二段階認証への直接リンク" translate="no">​</a></h2>
+<h2 class="anchor anchorTargetStickyNavbar_LWgF" id="二段階認証">二段階認証<a href="https://docs.lifewellapp.com/ja/blog/connect-lifewell-to-other-apps/#%E4%BA%8C%E6%AE%B5%E9%9A%8E%E8%AA%8D%E8%A8%BC" class="hash-link" aria-label="二段階認証への直接リンク" title="二段階認証への直接リンク" translate="no">​</a></h2>
 <p>二段階認証では、Google でログインしたあとに認証アプリの 6 桁のコードを求めます。誰かが Google アカウントに入っても、記録は開けません。あなたには任意で、管理パネルを扱う人には必須です。<strong>設定 → セキュリティ</strong>で有効にしてください。手順は<a class="" href="https://docs.lifewellapp.com/ja/developers/two-step-sign-in/">二段階認証</a>にあります。</p>
 <p>この四つの扉の変更は、新しい順に<a class="" href="https://docs.lifewellapp.com/ja/developers/changelog/">開発者向け変更履歴</a>に載っています。</p>]]></content>
         <author>
@@ -41,13 +41,13 @@
         <content type="html"><![CDATA[<p>バージョン 3.25.0 を Google Play とウェブで公開しました。ウェブアプリは自動で更新され、Android アプリも同じ変更を無線アップデートで受け取るので、再インストールは必要ありません。</p>
 <p>最初に気づくのは次の三つの変更です。</p>
 <!-- -->
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="メニューは人から始まります">メニューは人から始まります<a href="https://docs.lifewellapp.com/ja/blog/lifewell-3-25-people-first/#%E3%83%A1%E3%83%8B%E3%83%A5%E3%83%BC%E3%81%AF%E4%BA%BA%E3%81%8B%E3%82%89%E5%A7%8B%E3%81%BE%E3%82%8A%E3%81%BE%E3%81%99" class="hash-link" aria-label="メニューは人から始まりますへの直接リンク" title="メニューは人から始まりますへの直接リンク" translate="no">​</a></h2>
+<h2 class="anchor anchorTargetStickyNavbar_LWgF" id="メニューは人から始まります">メニューは人から始まります<a href="https://docs.lifewellapp.com/ja/blog/lifewell-3-25-people-first/#%E3%83%A1%E3%83%8B%E3%83%A5%E3%83%BC%E3%81%AF%E4%BA%BA%E3%81%8B%E3%82%89%E5%A7%8B%E3%81%BE%E3%82%8A%E3%81%BE%E3%81%99" class="hash-link" aria-label="メニューは人から始まりますへの直接リンク" title="メニューは人から始まりますへの直接リンク" translate="no">​</a></h2>
 <p>ホームページには「人生をともにする人と、その瞬間を一か所に」と表示されるようになりました。この一文はもともと LifeWell の目的でしたが、メニューはそこから離れていました。今は自分、家族と仕事、思い出から始まります。スマートフォンでは下部のバーに「今日」「人」「話す」「思い出」「その他」が並びます。何があるかは<a class="" href="https://docs.lifewellapp.com/ja/domains/people/">人</a>で説明しています。</p>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="大切なページにツアー">大切なページにツアー<a href="https://docs.lifewellapp.com/ja/blog/lifewell-3-25-people-first/#%E5%A4%A7%E5%88%87%E3%81%AA%E3%83%9A%E3%83%BC%E3%82%B8%E3%81%AB%E3%83%84%E3%82%A2%E3%83%BC" class="hash-link" aria-label="大切なページにツアーへの直接リンク" title="大切なページにツアーへの直接リンク" translate="no">​</a></h2>
+<h2 class="anchor anchorTargetStickyNavbar_LWgF" id="大切なページにツアー">大切なページにツアー<a href="https://docs.lifewellapp.com/ja/blog/lifewell-3-25-people-first/#%E5%A4%A7%E5%88%87%E3%81%AA%E3%83%9A%E3%83%BC%E3%82%B8%E3%81%AB%E3%83%84%E3%82%A2%E3%83%BC" class="hash-link" aria-label="大切なページにツアーへの直接リンク" title="大切なページにツアーへの直接リンク" translate="no">​</a></h2>
 <p>ヘッダーにツアーボタンがあり、大切なページは初めて開いたときに一度だけヒントを表示します。ツアーはスマートフォンでもパソコンでも、スキップ、終了、どの手順からでも再開できます。アプリ全体を一度に見たいときは、<a href="https://lifewellapp.com/how-lifewell-works" target="_blank" rel="noopener">LifeWell のしくみ</a>が実際の画面で六つの画面をたどります。詳しくは<a class="" href="https://docs.lifewellapp.com/ja/getting-started/tours-and-walkthrough/">ページツアーと操作ガイド</a>をご覧ください。</p>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="ジョブ">ジョブ<a href="https://docs.lifewellapp.com/ja/blog/lifewell-3-25-people-first/#%E3%82%B8%E3%83%A7%E3%83%96" class="hash-link" aria-label="ジョブへの直接リンク" title="ジョブへの直接リンク" translate="no">​</a></h2>
+<h2 class="anchor anchorTargetStickyNavbar_LWgF" id="ジョブ">ジョブ<a href="https://docs.lifewellapp.com/ja/blog/lifewell-3-25-people-first/#%E3%82%B8%E3%83%A7%E3%83%96" class="hash-link" aria-label="ジョブへの直接リンク" title="ジョブへの直接リンク" translate="no">​</a></h2>
 <p>長い期間のエクスポートには時間がかかり、「話す」での長い録音も同じです。どちらも <code>/jobs</code> に表示され、エクスポートが完成すると通知が届くので、ページを離れてあとで戻れます。<a class="" href="https://docs.lifewellapp.com/ja/your-data/export/#jobs">コピーをエクスポートする</a>をご覧ください。</p>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="小さな変更">小さな変更<a href="https://docs.lifewellapp.com/ja/blog/lifewell-3-25-people-first/#%E5%B0%8F%E3%81%95%E3%81%AA%E5%A4%89%E6%9B%B4" class="hash-link" aria-label="小さな変更への直接リンク" title="小さな変更への直接リンク" translate="no">​</a></h2>
+<h2 class="anchor anchorTargetStickyNavbar_LWgF" id="小さな変更">小さな変更<a href="https://docs.lifewellapp.com/ja/blog/lifewell-3-25-people-first/#%E5%B0%8F%E3%81%95%E3%81%AA%E5%A4%89%E6%9B%B4" class="hash-link" aria-label="小さな変更への直接リンク" title="小さな変更への直接リンク" translate="no">​</a></h2>
 <ul>
 <li class="">公開ページは、スクリプトが動く前からすでに描画された状態で届きます。</li>
 <li class="">「記録から共有」はチャットに次の予約へのリンクを送ります。記録のコピーを送ることはありません。</li>
@@ -69,21 +69,21 @@
         <content type="html"><![CDATA[<p>以前のサイトには、すでに提供を終了したiOSアプリ、当時は公開されていなかったブラウザー拡張機能、アプリが使わなくなったデータベース、実態とはほぼ逆の分析ツール構成が書かれていました。</p>
 <p>意図して誤った内容を書いたわけではありません。書いたあとに製品が変わり、説明を見直さないままだったのです。</p>
 <!-- -->
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="何が違っていたのか">何が違っていたのか<a href="https://docs.lifewellapp.com/ja/blog/documentation-rewritten-for-3-0-0/#%E4%BD%95%E3%81%8C%E9%81%95%E3%81%A3%E3%81%A6%E3%81%84%E3%81%9F%E3%81%AE%E3%81%8B" class="hash-link" aria-label="何が違っていたのかへの直接リンク" title="何が違っていたのかへの直接リンク" translate="no">​</a></h2>
+<h2 class="anchor anchorTargetStickyNavbar_LWgF" id="何が違っていたのか">何が違っていたのか<a href="https://docs.lifewellapp.com/ja/blog/documentation-rewritten-for-3-0-0/#%E4%BD%95%E3%81%8C%E9%81%95%E3%81%A3%E3%81%A6%E3%81%84%E3%81%9F%E3%81%AE%E3%81%8B" class="hash-link" aria-label="何が違っていたのかへの直接リンク" title="何が違っていたのかへの直接リンク" translate="no">​</a></h2>
 <p>読んだ人が信じたはずの説明を、3つ挙げます。</p>
 <p><strong><code>/feed</code>を交流用のフィードとして説明していました。</strong> 実際には、最近のブログ記事を読める公開フィードです。LifeWellに交流用のフィードはなく、これまでにもありませんでした。</p>
 <p><strong>Firebase Analyticsを禁止して別のものに置き換えたと説明していました。</strong> Google Analytics 4は<em>Firebaseの分析プロパティそのもの</em>です。同じプロパティへの2つの接続方法があり、Amplitude、Clarity、Sentryと併用しています。アプリが何を報告するか知りたい人に、事実と逆の説明をしていました。</p>
 <p><strong>無線での更新を「まだ統合されていない」と説明していました。</strong> 3.0.0向けに書き直した時点では正しい説明でした。現在のLifeWellは、対応するAndroid環境で署名済みのNative Updateバンドルを利用します。現行の<a class="" href="https://docs.lifewellapp.com/ja/platforms/android/#over-the-air-updates">Androidページ</a>には、アプリが何を検証し、何にネイティブビルドが必要かを書いています。</p>
 <p>ほかにも、65ページで再構築後にPostgresへ置き換わったデータモデルを説明し、35ページで2026年7月16日に提供を終了したiOSに触れていました。当時存在しなかった拡張機能のインストール方法を説明する節までありました。</p>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="どう直したのか">どう直したのか<a href="https://docs.lifewellapp.com/ja/blog/documentation-rewritten-for-3-0-0/#%E3%81%A9%E3%81%86%E7%9B%B4%E3%81%97%E3%81%9F%E3%81%AE%E3%81%8B" class="hash-link" aria-label="どう直したのかへの直接リンク" title="どう直したのかへの直接リンク" translate="no">​</a></h2>
+<h2 class="anchor anchorTargetStickyNavbar_LWgF" id="どう直したのか">どう直したのか<a href="https://docs.lifewellapp.com/ja/blog/documentation-rewritten-for-3-0-0/#%E3%81%A9%E3%81%86%E7%9B%B4%E3%81%97%E3%81%9F%E3%81%AE%E3%81%8B" class="hash-link" aria-label="どう直したのかへの直接リンク" title="どう直したのかへの直接リンク" translate="no">​</a></h2>
 <p>全ページを削除しました。新しいページはソースコードを確認して書いています。エクスポート形式はエクスポート処理が読むテーブル一覧から、プランの上限はプランの設定から、Androidの最低要件はビルドファイルから、管理機能は実際の管理画面から確認しました。</p>
 <p>一部だけ完成している機能は、どこまでできているかをページに明記しています。該当する7件は、<a class="" href="https://docs.lifewellapp.com/ja/about/changelog/">3.0.0で変わったこと</a>にまとめました。</p>
 <p>確認できる数値は確認しました。以前のドキュメントはAndroidの最低バージョンを7.0としていましたが、ビルド設定の値は28、つまりAndroid 9です。</p>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="このサイトが守る基準">このサイトが守る基準<a href="https://docs.lifewellapp.com/ja/blog/documentation-rewritten-for-3-0-0/#%E3%81%93%E3%81%AE%E3%82%B5%E3%82%A4%E3%83%88%E3%81%8C%E5%AE%88%E3%82%8B%E5%9F%BA%E6%BA%96" class="hash-link" aria-label="このサイトが守る基準への直接リンク" title="このサイトが守る基準への直接リンク" translate="no">​</a></h2>
+<h2 class="anchor anchorTargetStickyNavbar_LWgF" id="このサイトが守る基準">このサイトが守る基準<a href="https://docs.lifewellapp.com/ja/blog/documentation-rewritten-for-3-0-0/#%E3%81%93%E3%81%AE%E3%82%B5%E3%82%A4%E3%83%88%E3%81%8C%E5%AE%88%E3%82%8B%E5%9F%BA%E6%BA%96" class="hash-link" aria-label="このサイトが守る基準への直接リンク" title="このサイトが守る基準への直接リンク" translate="no">​</a></h2>
 <p><strong>ページには、製品が実際にできることだけを書きます。</strong></p>
 <p>これからできることでも、開発予定にあることでも、聞こえのよい説明でもありません。未実装なら未実装と書きます。操作に見えるほどの働きがないなら、3つ先の節ではなく、その操作のすぐ隣で伝えます。</p>
 <p>守るのが難しいのは、嘘をつくからではありません。正しかった説明を書いたあと、製品が変わっても戻って確認しないことが原因です。そこで、動作を述べるページにはその動作の実装場所を示しています。エクスポート形式のページも、実際のエクスポートと同じ一覧に照らして作られるため、存在しない形式を説明できません。</p>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="古いアドレスの行き先">古いアドレスの行き先<a href="https://docs.lifewellapp.com/ja/blog/documentation-rewritten-for-3-0-0/#%E5%8F%A4%E3%81%84%E3%82%A2%E3%83%89%E3%83%AC%E3%82%B9%E3%81%AE%E8%A1%8C%E3%81%8D%E5%85%88" class="hash-link" aria-label="古いアドレスの行き先への直接リンク" title="古いアドレスの行き先への直接リンク" translate="no">​</a></h2>
+<h2 class="anchor anchorTargetStickyNavbar_LWgF" id="古いアドレスの行き先">古いアドレスの行き先<a href="https://docs.lifewellapp.com/ja/blog/documentation-rewritten-for-3-0-0/#%E5%8F%A4%E3%81%84%E3%82%A2%E3%83%89%E3%83%AC%E3%82%B9%E3%81%AE%E8%A1%8C%E3%81%8D%E5%85%88" class="hash-link" aria-label="古いアドレスの行き先への直接リンク" title="古いアドレスの行き先への直接リンク" translate="no">​</a></h2>
 <p><code>/docs/**</code>以下のアドレスはすべて転送されます。ドキュメントはサイトのルートに移りました。これにより、アプリのエクスポート画面がリンクする<code>/reference/export-format</code>を開けます。</p>
 <p>扱う内容がなくなったページは、現状を説明するページに転送します。拡張機能の操作ガイドは<a class="" href="https://docs.lifewellapp.com/ja/platforms/browser-extension/">ブラウザー拡張機能</a>に移り、完成済みのChromeとFirefox向け機能と公開状況を説明します。iOSのページは<a class="" href="https://docs.lifewellapp.com/ja/platforms/ios/">iOS</a>へ移り、提供を終了した日付と再開の条件を示します。</p>]]></content>
         <author>

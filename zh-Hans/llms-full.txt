@@ -70,7 +70,7 @@
 - [贯穿所有板块的功能](https://docs.lifewellapp.com/zh-Hans/category/features): 跨越多个板块的 LifeWell 功能：日历、提醒、搜索、聊天、名录、邀请、购物清单、地图和工具。
 - [日历与预约](https://docs.lifewellapp.com/zh-Hans/features/calendar-and-appointments): 把带日期的事件和预约放进同一个日历，每次预约都可以附一张清单，写下想问的问题和要去取的检查结果。
 - [提醒：开关与免打扰时段](https://docs.lifewellapp.com/zh-Hans/features/reminders): LifeWell 会在何时、向哪台设备发送什么提醒：三个总开关、免打扰时段，以及应用为什么不向 Android 请求精确闹钟权限。
-- [搜索您的全部记录](https://docs.lifewellapp.com/zh-Hans/features/search): 在一处搜索您的全部记录。服务端部分已经建成，页面尚未完成；应用会如实说明，而不是显示空白结果。
+- [搜索您的全部记录](https://docs.lifewellapp.com/zh-Hans/features/search): 搜索您的记录、您参与的对话，以及您加入的群组中的帖子。搜索结果仍遵循各自原有的分享规则。
 - [社区与聊天](https://docs.lifewellapp.com/zh-Hans/features/community-and-chats): 包含发帖和回复的小组、已建立联系的账号间的一对一消息、屏蔽功能，以及不会向作者透露举报人身份的审核流程。
 - [专业人士名录](https://docs.lifewellapp.com/zh-Hans/features/professionals): 一个由专业人士自行登记的名录。名册核查只确认显示的姓名和号码。这里没有评分，也不推荐任何人。
 - [献血：献血者名录](https://docs.lifewellapp.com/zh-Hans/features/blood-donation): 一个公开的献血者名录，显示血型和地区但从不显示电话号码；能送达献血者的请求；以及您可以撤回的联系许可。

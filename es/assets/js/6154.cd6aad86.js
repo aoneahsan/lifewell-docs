@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunklifewell_docs=self.webpackChunklifewell_docs||[]).push([["6154"],{28193(e,l,s){s.d(l,{createWardleyServices:()=>c.J});var c=s(38117);s(48453)}}]);

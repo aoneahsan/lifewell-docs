@@ -19,7 +19,7 @@
             <content:encoded><![CDATA[<p>On 19 November 2026 LifeWell switched on four ways for something outside the app to reach your record, along with
 two-step sign-in to protect it. None of them is on until you open it, and each one closes from the same page.</p>
 <!-- -->
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="four-doors-each-opened-by-you">Four doors, each opened by you<a href="https://docs.lifewellapp.com/blog/connect-lifewell-to-other-apps/#four-doors-each-opened-by-you" class="hash-link" aria-label="Direct link to Four doors, each opened by you" title="Direct link to Four doors, each opened by you" translate="no">​</a></h2>
+<h2 class="anchor anchorTargetStickyNavbar_LWgF" id="four-doors-each-opened-by-you">Four doors, each opened by you<a href="https://docs.lifewellapp.com/blog/connect-lifewell-to-other-apps/#four-doors-each-opened-by-you" class="hash-link" aria-label="Direct link to Four doors, each opened by you" title="Direct link to Four doors, each opened by you" translate="no">​</a></h2>
 <p>All four live under <strong>Settings → Other apps</strong>.</p>
 <ul>
 <li class=""><strong>Calendar feeds.</strong> A read-only address your calendar app subscribes to, so LifeWell's events show beside the rest
@@ -34,7 +34,7 @@ ask it to. You sign in to LifeWell and choose on a consent page what it may do; 
 <li class=""><strong>Webhooks.</strong> A signed message to an address you own each time something in your record changes, retried for just
 over a day if your server does not answer. <a class="" href="https://docs.lifewellapp.com/developers/webhooks/">Webhooks</a>.</li>
 </ul>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="two-step-sign-in">Two-step sign-in<a href="https://docs.lifewellapp.com/blog/connect-lifewell-to-other-apps/#two-step-sign-in" class="hash-link" aria-label="Direct link to Two-step sign-in" title="Direct link to Two-step sign-in" translate="no">​</a></h2>
+<h2 class="anchor anchorTargetStickyNavbar_LWgF" id="two-step-sign-in">Two-step sign-in<a href="https://docs.lifewellapp.com/blog/connect-lifewell-to-other-apps/#two-step-sign-in" class="hash-link" aria-label="Direct link to Two-step sign-in" title="Direct link to Two-step sign-in" translate="no">​</a></h2>
 <p>Two-step sign-in asks for a six-digit code from an authenticator app after you sign in with Google, so someone who
 gets into your Google account still cannot open your record. It is optional for you and required for everyone who
 runs the admin panel. Turn it on under <strong>Settings → Security</strong>; <a class="" href="https://docs.lifewellapp.com/developers/two-step-sign-in/">Two-step sign-in</a>
@@ -51,21 +51,21 @@ walks through it.</p>
 changes as an over-the-air update, so nobody has to reinstall anything to get them.</p>
 <p>Three changes are the ones you will notice first.</p>
 <!-- -->
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="the-menus-start-with-people">The menus start with people<a href="https://docs.lifewellapp.com/blog/lifewell-3-25-people-first/#the-menus-start-with-people" class="hash-link" aria-label="Direct link to The menus start with people" title="Direct link to The menus start with people" translate="no">​</a></h2>
+<h2 class="anchor anchorTargetStickyNavbar_LWgF" id="the-menus-start-with-people">The menus start with people<a href="https://docs.lifewellapp.com/blog/lifewell-3-25-people-first/#the-menus-start-with-people" class="hash-link" aria-label="Direct link to The menus start with people" title="Direct link to The menus start with people" translate="no">​</a></h2>
 <p>The home page now reads <em>"The people and moments of your life, in one place."</em> That sentence was always the point
 of LifeWell, and the menus had drifted away from it. They now start with you, family and work, and memories. On a
 phone the bottom bar reads Today, People, Speak, Memories and More. <a class="" href="https://docs.lifewellapp.com/domains/people/">People</a> explains what lives
 there.</p>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="a-tour-on-the-pages-that-matter">A tour on the pages that matter<a href="https://docs.lifewellapp.com/blog/lifewell-3-25-people-first/#a-tour-on-the-pages-that-matter" class="hash-link" aria-label="Direct link to A tour on the pages that matter" title="Direct link to A tour on the pages that matter" translate="no">​</a></h2>
+<h2 class="anchor anchorTargetStickyNavbar_LWgF" id="a-tour-on-the-pages-that-matter">A tour on the pages that matter<a href="https://docs.lifewellapp.com/blog/lifewell-3-25-people-first/#a-tour-on-the-pages-that-matter" class="hash-link" aria-label="Direct link to A tour on the pages that matter" title="Direct link to A tour on the pages that matter" translate="no">​</a></h2>
 <p>A tour button sits in the header, and each important page shows a one-time hint the first time you open it. A tour
 can be skipped, closed or jumped to any step, on a phone as well as a desktop. To see the whole app at once,
 <a href="https://lifewellapp.com/how-lifewell-works" target="_blank" rel="noopener">How LifeWell works</a> walks through it in six screens with real
 screenshots. <a class="" href="https://docs.lifewellapp.com/getting-started/tours-and-walkthrough/">The page tour and the walkthrough</a> has the details.</p>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="jobs">Jobs<a href="https://docs.lifewellapp.com/blog/lifewell-3-25-people-first/#jobs" class="hash-link" aria-label="Direct link to Jobs" title="Direct link to Jobs" translate="no">​</a></h2>
+<h2 class="anchor anchorTargetStickyNavbar_LWgF" id="jobs">Jobs<a href="https://docs.lifewellapp.com/blog/lifewell-3-25-people-first/#jobs" class="hash-link" aria-label="Direct link to Jobs" title="Direct link to Jobs" translate="no">​</a></h2>
 <p>An export of a long date range takes a while, and so does a long recording in Speak. Both are now listed on
 <code>/jobs</code>, and a notification arrives when an export is ready, so you can leave the page and come back to it. See
 <a class="" href="https://docs.lifewellapp.com/your-data/export/#jobs">Export a copy</a>.</p>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="the-smaller-things">The smaller things<a href="https://docs.lifewellapp.com/blog/lifewell-3-25-people-first/#the-smaller-things" class="hash-link" aria-label="Direct link to The smaller things" title="Direct link to The smaller things" translate="no">​</a></h2>
+<h2 class="anchor anchorTargetStickyNavbar_LWgF" id="the-smaller-things">The smaller things<a href="https://docs.lifewellapp.com/blog/lifewell-3-25-people-first/#the-smaller-things" class="hash-link" aria-label="Direct link to The smaller things" title="Direct link to The smaller things" translate="no">​</a></h2>
 <ul>
 <li class="">Public pages arrive already drawn, before any script runs.</li>
 <li class=""><em>Share something from my record</em> sends a chat a link to an upcoming appointment, never a copy of your record.</li>
@@ -86,7 +86,7 @@ not shipping at the time, a database the application no longer uses, and an anal
 the opposite of the real one.</p>
 <p>None of that was written dishonestly. It was written, and then the product moved, and nobody went back.</p>
 <!-- -->
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="what-was-wrong">What was wrong<a href="https://docs.lifewellapp.com/blog/documentation-rewritten-for-3-0-0/#what-was-wrong" class="hash-link" aria-label="Direct link to What was wrong" title="Direct link to What was wrong" translate="no">​</a></h2>
+<h2 class="anchor anchorTargetStickyNavbar_LWgF" id="what-was-wrong">What was wrong<a href="https://docs.lifewellapp.com/blog/documentation-rewritten-for-3-0-0/#what-was-wrong" class="hash-link" aria-label="Direct link to What was wrong" title="Direct link to What was wrong" translate="no">​</a></h2>
 <p>Three claims are worth naming, because each one had been read by somebody and believed.</p>
 <p><strong><code>/feed</code> was described as a social feed.</strong> It is the public readable feed of recent blog content. There is no
 social feed in LifeWell and there never was.</p>
@@ -101,7 +101,7 @@ a native build.</p>
 <p>Beyond those, sixty-five pages described a document data model that the rebuild replaced with Postgres,
 thirty-five mentioned an iOS platform that was removed on 2026-07-16, and a whole section explained how to
 install and use an extension that did not exist at the time.</p>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="what-was-done-about-it">What was done about it<a href="https://docs.lifewellapp.com/blog/documentation-rewritten-for-3-0-0/#what-was-done-about-it" class="hash-link" aria-label="Direct link to What was done about it" title="Direct link to What was done about it" translate="no">​</a></h2>
+<h2 class="anchor anchorTargetStickyNavbar_LWgF" id="what-was-done-about-it">What was done about it<a href="https://docs.lifewellapp.com/blog/documentation-rewritten-for-3-0-0/#what-was-done-about-it" class="hash-link" aria-label="Direct link to What was done about it" title="Direct link to What was done about it" translate="no">​</a></h2>
 <p>Every page was deleted. The replacements were written against the source — the export format from the table
 registry the exporter itself reads, the plan limits from the plan registry, the Android minimum from the build
 file, the admin capabilities from the derived admin surface.</p>
@@ -109,7 +109,7 @@ file, the admin capabilities from the derived admin surface.</p>
 place on <a class="" href="https://docs.lifewellapp.com/about/changelog/">What changed in 3.0.0</a>.</p>
 <p>Where a number could be checked, it was. The old documentation said the Android minimum was 7.0; the build
 says 28, which is Android 9.</p>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="the-rule-this-site-now-runs-on">The rule this site now runs on<a href="https://docs.lifewellapp.com/blog/documentation-rewritten-for-3-0-0/#the-rule-this-site-now-runs-on" class="hash-link" aria-label="Direct link to The rule this site now runs on" title="Direct link to The rule this site now runs on" translate="no">​</a></h2>
+<h2 class="anchor anchorTargetStickyNavbar_LWgF" id="the-rule-this-site-now-runs-on">The rule this site now runs on<a href="https://docs.lifewellapp.com/blog/documentation-rewritten-for-3-0-0/#the-rule-this-site-now-runs-on" class="hash-link" aria-label="Direct link to The rule this site now runs on" title="Direct link to The rule this site now runs on" translate="no">​</a></h2>
 <p><strong>A page may only describe what the product actually does.</strong></p>
 <p>Not what it is about to do, not what the roadmap says, and not what would read better. If something is not
 built, the page says not built rather than <em>coming soon</em>. If a control does less than it looks like it does,
@@ -118,7 +118,7 @@ the page says so next to the control rather than three sections away.</p>
 something true and then not going back. So the pages that make a claim about behaviour now name where that
 behaviour lives, and the export format page is generated against the same registry the export reads, so it
 cannot describe a file the product does not produce.</p>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="where-the-old-addresses-went">Where the old addresses went<a href="https://docs.lifewellapp.com/blog/documentation-rewritten-for-3-0-0/#where-the-old-addresses-went" class="hash-link" aria-label="Direct link to Where the old addresses went" title="Direct link to Where the old addresses went" translate="no">​</a></h2>
+<h2 class="anchor anchorTargetStickyNavbar_LWgF" id="where-the-old-addresses-went">Where the old addresses went<a href="https://docs.lifewellapp.com/blog/documentation-rewritten-for-3-0-0/#where-the-old-addresses-went" class="hash-link" aria-label="Direct link to Where the old addresses went" title="Direct link to Where the old addresses went" translate="no">​</a></h2>
 <p>Everything under <code>/docs/**</code> now redirects. The documentation moved to the site root, which is what makes
 <code>/reference/export-format</code> — the address the application itself links to from its export screen — resolve.</p>
 <p>A page whose subject no longer exists redirects to the page that tells the truth about it. The extension

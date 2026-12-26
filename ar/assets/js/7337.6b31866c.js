@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunklifewell_docs=self.webpackChunklifewell_docs||[]).push([["7337"],{53904(e,l,s){s.d(l,{createInfoServices:()=>c.v});var c=s(31345);s(48453)}}]);
