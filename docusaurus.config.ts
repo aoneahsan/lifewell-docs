@@ -151,6 +151,7 @@ const config: Config = {
 
   headTags: [
     { tagName: 'meta', attributes: { name: 'yandex-verification', content: 'bfb02722189028cf' } },
+    { tagName: 'meta', attributes: { name: 'yandex-verification', content: '729d536cf87473b5' } },
     {
       tagName: 'meta',
       attributes: {
