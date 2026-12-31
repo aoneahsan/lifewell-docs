@@ -1,11 +1,11 @@
 ---
 title: "Autenticação em duas etapas com um app autenticador"
-description: Ative a autenticação em duas etapas com um aplicativo autenticador, guarde os códigos de recuperação e escolha se o navegador será lembrado por sete dias.
+description: Ative a autenticação em duas etapas com um aplicativo autenticador, guarde os códigos de recuperação e escolha se o navegador será lembrado por 30 dias.
 keywords: [autenticação em duas etapas LifeWell, autenticação de dois fatores, aplicativo autenticador, códigos de recuperação]
 topics: [developers, security]
 sidebar_position: 7
 last_update:
-  date: 2026-12-24
+  date: 2026-12-31
   author: Equipe LifeWell
 sidebar_label: "Autenticação em duas etapas"
 ---
@@ -28,12 +28,12 @@ Ao ativar o recurso, o LifeWell mostra **dez códigos de recuperação**, uma ú
 - Usar um código leva você diretamente à configuração da autenticação em duas etapas no novo telefone.
 - **Gerar novos códigos** substitui o conjunto inteiro. Os antigos param de funcionar, e você precisa informar um código atual antes.
 
-## O que faz “Lembrar deste navegador por 7 dias”?
+## O que faz “Lembrar deste navegador por 30 dias”?
 
-Depois que você digita um código, a tela oferece **Lembrar deste navegador por 7 dias**. A caixa começa desmarcada e só muda se você marcá-la.
+Depois que você digita um código, a tela oferece **Lembrar deste navegador por 30 dias**. A caixa começa desmarcada e só muda se você marcá-la.
 
 - **Desmarcada** — o LifeWell pede outro código no próximo acesso.
-- **Marcada** — este navegador, neste dispositivo, dispensa o código pelos próximos sete dias. Outros navegadores e dispositivos ainda o pedem.
+- **Marcada** — este navegador, neste dispositivo, dispensa o código pelos próximos 30 dias. Outros navegadores e dispositivos ainda o pedem.
 
 Sair da conta encerra essa confiança no navegador. **Configurações → Segurança → Navegadores que dispensam o código** lista os navegadores lembrados, quando foram adicionados e quando o prazo termina. **Esquecer este navegador** remove um; **Esquecer todos os navegadores** remove todos. Desativar a autenticação em duas etapas também os remove.
 
@@ -47,4 +47,4 @@ Mesmo num navegador lembrado, você precisa digitar um código para revelar um t
 
 ## Administradores precisam usar?
 
-Sim. As [páginas administrativas](../admin.md) incluem controles de contas e planos. Por isso, quem é da equipe entra com um código de aplicativo autenticador além do Google. Um navegador que você pediu para o LifeWell lembrar dispensa a segunda etapa por 7 dias, aqui também.
+Sim. As [páginas administrativas](../admin.md) incluem controles de contas e planos. Por isso, quem é da equipe entra com um código de aplicativo autenticador além do Google. Um navegador que você pediu para o LifeWell lembrar dispensa a segunda etapa por 30 dias, aqui também.

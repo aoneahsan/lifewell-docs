@@ -1,11 +1,11 @@
 ---
 title: "Connexion en deux étapes avec une appli d’authentification"
-description: Activez un code d’application d’authentification pour LifeWell, conservez vos codes de secours et choisissez si un navigateur peut être reconnu pendant sept jours.
+description: Activez un code d’application d’authentification pour LifeWell, conservez vos codes de secours et choisissez si un navigateur peut être reconnu pendant 30 jours.
 keywords: [LifeWell connexion en deux étapes, authentification à deux facteurs, application d’authentification, codes de secours]
 topics: [developers, security]
 sidebar_position: 7
 last_update:
-  date: 2026-12-24
+  date: 2026-12-31
   author: L’équipe LifeWell
 sidebar_label: "Connexion en deux étapes"
 ---
@@ -28,12 +28,12 @@ Lors de l’activation, LifeWell affiche **10 codes de secours**, une seule fois
 - Utiliser un code vous conduit aussitôt à la reconfiguration de la connexion en deux étapes sur votre nouveau téléphone.
 - **Créer de nouveaux codes** remplace la série entière ; les anciens cessent de fonctionner. Un code actuel est d’abord demandé.
 
-## Que fait « Mémoriser ce navigateur pendant 7 jours » ? \{#what-does-remember-this-browser-for-7-days-do}
+## Que fait « Mémoriser ce navigateur pendant 30 jours » ? \{#what-does-remember-this-browser-for-30-days-do}
 
-Après la saisie du code, l’écran propose **Mémoriser ce navigateur pendant 7 jours**. La case est décochée et le reste tant que vous ne la cochez pas.
+Après la saisie du code, l’écran propose **Mémoriser ce navigateur pendant 30 jours**. La case est décochée et le reste tant que vous ne la cochez pas.
 
 - **Non cochée** — LifeWell redemande un code à la prochaine connexion.
-- **Cochée** — ce navigateur, sur cet appareil, évite le code pendant sept jours. Un autre navigateur ou appareil le demande toujours.
+- **Cochée** — ce navigateur, sur cet appareil, évite le code pendant 30 jours. Un autre navigateur ou appareil le demande toujours.
 
 Se déconnecter met fin à cette reconnaissance sur ce navigateur. **Paramètres → Sécurité → Navigateurs qui n’exigent plus le code** les liste avec leurs dates de début et d’expiration. **Oublier ce navigateur** en retire un ; **Oublier tous les navigateurs** les retire tous. Désactiver la connexion en deux étapes les oublie également.
 
@@ -47,4 +47,4 @@ Même reconnu, un navigateur demande encore un code pour afficher un jeton d’a
 
 ## Est-elle obligatoire pour l’administration ? \{#do-admins-have-to-use-it}
 
-Oui. Les [pages d’administration](../admin.md) donnent accès aux réglages des comptes et des offres. Le personnel se connecte donc avec un code d’une application d’authentification en plus de Google. Un navigateur que vous avez demandé à LifeWell de mémoriser en est dispensé pendant 7 jours, ici aussi.
+Oui. Les [pages d’administration](../admin.md) donnent accès aux réglages des comptes et des offres. Le personnel se connecte donc avec un code d’une application d’authentification en plus de Google. Un navigateur que vous avez demandé à LifeWell de mémoriser en est dispensé pendant 30 jours, ici aussi.

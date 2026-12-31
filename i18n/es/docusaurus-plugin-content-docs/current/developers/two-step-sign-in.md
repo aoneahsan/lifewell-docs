@@ -1,11 +1,11 @@
 ---
 title: "Inicio de sesión en dos pasos con una app autenticadora"
-description: Protege tu cuenta de LifeWell con una aplicación de autenticación, guarda tus códigos de recuperación y decide si recordar un navegador durante 7 días.
+description: Protege tu cuenta de LifeWell con una aplicación de autenticación, guarda tus códigos de recuperación y decide si recordar un navegador durante 30 días.
 keywords: [inicio de sesión en dos pasos de lifewell, autenticación de dos factores, aplicación de autenticación, códigos de recuperación]
 topics: [developers, security]
 sidebar_position: 7
 last_update:
-  date: 2026-12-24
+  date: 2026-12-31
   author: El equipo de LifeWell
 sidebar_label: "Inicio de sesión en dos pasos"
 ---
@@ -28,12 +28,12 @@ Al activar la función, LifeWell muestra **10 códigos de recuperación** una so
 - Usar uno te lleva directamente a configurar de nuevo el inicio de sesión en dos pasos en tu teléfono nuevo.
 - **Crear códigos nuevos** sustituye todo el conjunto y anula los anteriores. Antes tendrás que introducir un código actual.
 
-## ¿Qué hace «Recordar este navegador durante 7 días»? \{#what-does-remember-this-browser-for-7-days-do}
+## ¿Qué hace «Recordar este navegador durante 30 días»? \{#what-does-remember-this-browser-for-30-days-do}
 
-Tras introducir un código, la pantalla ofrece **Recordar este navegador durante 7 días**. La casilla aparece desmarcada y solo se activa si tú la marcas.
+Tras introducir un código, la pantalla ofrece **Recordar este navegador durante 30 días**. La casilla aparece desmarcada y solo se activa si tú la marcas.
 
 - **Desmarcada:** LifeWell vuelve a pedirte un código en el siguiente inicio de sesión.
-- **Marcada:** este navegador, en este dispositivo, omite el código durante 7 días desde ese momento. Otro navegador o dispositivo seguirá pidiéndolo.
+- **Marcada:** este navegador, en este dispositivo, omite el código durante 30 días desde ese momento. Otro navegador o dispositivo seguirá pidiéndolo.
 
 Cerrar sesión termina la confianza en ese navegador. **Ajustes → Seguridad → Navegadores que omiten el código** muestra cada navegador recordado, cuándo se añadió y cuándo vence. **Olvidar este navegador** elimina uno; **Olvidar todos los navegadores** los elimina todos. Desactivar el inicio en dos pasos también los elimina.
 
@@ -47,4 +47,4 @@ Un navegador recordado sigue pidiendo un código para mostrar un token de acceso
 
 ## ¿Es obligatorio para administradores? \{#do-admins-have-to-use-it}
 
-Sí. Las [páginas de administración](../admin.md) controlan cuentas y planes. Por eso, el personal inicia sesión con un código de una app de autenticación además de Google. El navegador que le pediste a LifeWell que recordara no lo pide durante 7 días, y aquí tampoco.
+Sí. Las [páginas de administración](../admin.md) controlan cuentas y planes. Por eso, el personal inicia sesión con un código de una app de autenticación además de Google. El navegador que le pediste a LifeWell que recordara no lo pide durante 30 días, y aquí tampoco.

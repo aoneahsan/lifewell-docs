@@ -1,11 +1,11 @@
 ---
 title: "Two-step sign-in with an authenticator app"
-description: Turn on two-step sign-in for your LifeWell account with an authenticator app, keep your recovery codes, and choose whether a browser is remembered for 7 days.
+description: Turn on two-step sign-in for your LifeWell account with an authenticator app, keep your recovery codes, and choose whether a browser is remembered for 30 days.
 keywords: [lifewell two-step sign-in, two-factor authentication, authenticator app, recovery codes]
 topics: [developers, security]
 sidebar_position: 7
 last_update:
-  date: 2026-12-24
+  date: 2026-12-31
   author: The LifeWell team
 sidebar_label: "Two-step sign-in"
 ---
@@ -33,13 +33,13 @@ phone is lost or wiped. Download them or copy them somewhere that is not your ph
 - Using one takes you straight to setting two-step sign-in up again, on your new phone.
 - **Make new codes** replaces the whole set, and the old codes stop working. It asks for a current code first.
 
-## What does "Remember this browser for 7 days" do?
+## What does "Remember this browser for 30 days" do?
 
-After you enter a code, the sign-in screen offers **Remember this browser for 7 days**. It is unticked, and
+After you enter a code, the sign-in screen offers **Remember this browser for 30 days**. It is unticked, and
 it stays that way unless you tick it.
 
 - **Unticked** — the next time you sign in, LifeWell asks for a code again.
-- **Ticked** — this browser, on this device, skips the code for 7 days from now. Another browser, or another
+- **Ticked** — this browser, on this device, skips the code for 30 days from now. Another browser, or another
   device, still asks.
 
 Signing out ends it for that browser. **Settings → Security → Browsers that skip the code** lists every
@@ -58,4 +58,4 @@ two-step sign-in itself.
 ## Do admins have to use it?
 
 Yes. [Admin pages](../admin.md) include account and plan controls, so staff sign in with a code from an
-authenticator app as well as Google. A browser you asked LifeWell to remember skips it for 7 days, here too.
+authenticator app as well as Google. A browser you asked LifeWell to remember skips it for 30 days, here too.
