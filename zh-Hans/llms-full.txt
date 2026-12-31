@@ -128,7 +128,7 @@
 - [连接 AI 助手（MCP）](https://docs.lifewellapp.com/zh-Hans/developers/mcp): 通过 MCP 服务器把 Claude、ChatGPT、Claude Code 或 Cursor 连接到您的 LifeWell 记录：授权页面、删除如何确认，以及如何断开连接。
 - [Webhook：发往您服务器的签名事件](https://docs.lifewellapp.com/zh-Hans/developers/webhooks): 记录发生变化时，LifeWell 的 Webhook 会通知您的服务器，按 Standard Webhooks 签名，服务器无响应时会重试一天多，并附示例代码。
 - [适用于 Google、Apple 和 Outlook 的日历订阅源](https://docs.lifewellapp.com/zh-Hans/developers/calendar-feeds): 使用只读订阅地址，在 Google Calendar、Apple Calendar 或 Outlook 中查看 LifeWell 日历，并可随时撤销。
-- [用验证器应用进行两步登录](https://docs.lifewellapp.com/zh-Hans/developers/two-step-sign-in): 使用身份验证器应用为 LifeWell 账号开启两步登录，保管恢复代码，并决定是否记住浏览器七天。
+- [用验证器应用进行两步登录](https://docs.lifewellapp.com/zh-Hans/developers/two-step-sign-in): 使用身份验证器应用为 LifeWell 账号开启两步登录，保管恢复代码，并决定是否记住浏览器30 天。
 - [开发者更新日志](https://docs.lifewellapp.com/zh-Hans/developers/changelog): LifeWell API、MCP 服务器、Webhook 和日历订阅源的每一次变更，按从新到旧排列并注明日期。API 版本写在地址里，目前是 /v1。
 
 ## 关于

@@ -128,7 +128,7 @@
 - [AI सहायक जोड़ें (MCP)](https://docs.lifewellapp.com/hi/developers/mcp): Claude, ChatGPT, Claude Code या Cursor को MCP सर्वर से अपने LifeWell रिकॉर्ड से जोड़ें: सहमति पेज, मिटाने की पुष्टि कैसे होती है, और कनेक्शन कैसे हटाएँ।
 - [वेबहुक: आपके सर्वर के लिए साइन किए गए इवेंट](https://docs.lifewellapp.com/hi/developers/webhooks): LifeWell वेबहुक आपके रिकॉर्ड में कुछ बदलने पर आपके सर्वर को बताते हैं, Standard Webhooks से साइन किए हुए और एक दिन से कुछ ज़्यादा तक दोबारा भेजे जाते हैं, उदाहरण कोड के साथ।
 - [Google, Apple और Outlook के लिए कैलेंडर फ़ीड](https://docs.lifewellapp.com/hi/developers/calendar-feeds): केवल पढ़े जा सकने वाले फ़ीड पते से Google Calendar, Apple Calendar या Outlook में LifeWell कैलेंडर जोड़ें और चाहें तो कभी भी पहुँच बंद करें।
-- [ऑथेंटिकेटर ऐप के साथ दो चरणों वाला साइन इन](https://docs.lifewellapp.com/hi/developers/two-step-sign-in): प्रमाणक ऐप से LifeWell खाते में दो चरणों वाला साइन इन चालू करें, रिकवरी कोड रखें और चाहें तो ब्राउज़र को 7 दिन के लिए याद रखें।
+- [ऑथेंटिकेटर ऐप के साथ दो चरणों वाला साइन इन](https://docs.lifewellapp.com/hi/developers/two-step-sign-in): प्रमाणक ऐप से LifeWell खाते में दो चरणों वाला साइन इन चालू करें, रिकवरी कोड रखें और चाहें तो ब्राउज़र को 30 दिन के लिए याद रखें।
 - [डेवलपर बदलावों का रिकॉर्ड](https://docs.lifewellapp.com/hi/developers/changelog): LifeWell API, MCP सर्वर, वेबहुक और कैलेंडर फ़ीड का हर बदलाव, नए से पुराने की ओर और तारीख़ के साथ। API का वर्शन उसके पते में है, आज /v1।
 
 ## परिचय

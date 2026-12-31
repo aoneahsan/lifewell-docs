@@ -3327,14 +3327,14 @@ phone is lost or wiped. Download them or copy them somewhere that is not your ph
 
 - Make new codes replaces the whole set, and the old codes stop working. It asks for a current code first.
 
-## What does "Remember this browser for 7 days" do?
+## What does "Remember this browser for 30 days" do?
 
-After you enter a code, the sign-in screen offers Remember this browser for 7 days . It is unticked, and
+After you enter a code, the sign-in screen offers Remember this browser for 30 days . It is unticked, and
 it stays that way unless you tick it.
 
 - Unticked — the next time you sign in, LifeWell asks for a code again.
 
-- Ticked — this browser, on this device, skips the code for 7 days from now. Another browser, or another
+- Ticked — this browser, on this device, skips the code for 30 days from now. Another browser, or another
 device, still asks.
 
 Signing out ends it for that browser. Settings → Security → Browsers that skip the code lists every
@@ -3355,9 +3355,9 @@ two-step sign-in itself.
 ## Do admins have to use it?
 
 Yes. Admin pages include account and plan controls, so staff sign in with a code from an
-authenticator app as well as Google. A browser you asked LifeWell to remember skips it for 7 days, here too.
+authenticator app as well as Google. A browser you asked LifeWell to remember skips it for 30 days, here too.
 Edit this page
-Last updated on Dec 24, 2026
+Last updated on Dec 31, 2026
 
 ---
 

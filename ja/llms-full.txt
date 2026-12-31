@@ -128,7 +128,7 @@
 - [AIアシスタントを接続する（MCP）](https://docs.lifewellapp.com/ja/developers/mcp): Claude、ChatGPT、Claude Code、Cursor を MCP サーバー経由で LifeWell の記録につなぐ方法。同意ページ、削除の確認方法、接続の解除。
 - [Webhook：サーバーへ署名付きイベントを送る](https://docs.lifewellapp.com/ja/developers/webhooks): LifeWell の Webhook は記録が変わるとあなたのサーバーに知らせます。Standard Webhooks で署名され、応答がなければ一日少し再送します。サンプルコード付き。
 - [Google、Apple、Outlook 向けカレンダーフィード](https://docs.lifewellapp.com/ja/developers/calendar-feeds): 読み取り専用のフィードURLを使い、Google Calendar、Apple Calendar、OutlookでLifeWellのカレンダーを購読し、いつでも取り消せます。
-- [認証アプリを使った二段階認証](https://docs.lifewellapp.com/ja/developers/two-step-sign-in): 認証アプリでLifeWellの二段階認証を有効にし、復旧コードを保管し、ブラウザーを7日間記憶するか選びます。
+- [認証アプリを使った二段階認証](https://docs.lifewellapp.com/ja/developers/two-step-sign-in): 認証アプリでLifeWellの二段階認証を有効にし、復旧コードを保管し、ブラウザーを30日間記憶するか選びます。
 - [開発者向け変更履歴](https://docs.lifewellapp.com/ja/developers/changelog): LifeWell API、MCP サーバー、Webhook、カレンダーフィードの変更をすべて、新しい順に日付付きで記録しています。API のバージョンはアドレスに含まれ、現在は /v1 です。
 
 ## LifeWellについて

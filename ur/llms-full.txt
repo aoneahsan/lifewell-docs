@@ -128,7 +128,7 @@
 - [AI معاون جوڑیں (MCP)](https://docs.lifewellapp.com/ur/developers/mcp): Claude، ChatGPT، Claude Code یا Cursor کو MCP سرور کے ذریعے اپنے LifeWell ریکارڈ سے جوڑیں: رضامندی کا صفحہ، مٹانے کی تصدیق کیسے ہوتی ہے، اور رابطہ کیسے ختم کریں۔
 - [ویب ہکس: آپ کے سرور کے لیے دستخط شدہ واقعات](https://docs.lifewellapp.com/ur/developers/webhooks): LifeWell ویب ہکس آپ کے ریکارڈ میں کچھ بدلنے پر آپ کے سرور کو بتاتے ہیں، Standard Webhooks سے دستخط شدہ، اور ایک دن سے کچھ زیادہ تک دوبارہ بھیجے جاتے ہیں، نمونہ کوڈ کے ساتھ۔
 - [Google، Apple اور Outlook کے لیے کیلنڈر فیڈز](https://docs.lifewellapp.com/ur/developers/calendar-feeds): صرف پڑھنے والی فیڈ کے پتے سے اپنا LifeWell کیلنڈر Google Calendar، Apple Calendar یا Outlook میں دکھائیں، اور جب چاہیں رسائی ختم کریں۔
-- [تصدیقی ایپ کے ساتھ دو مرحلہ لاگ اِن](https://docs.lifewellapp.com/ur/developers/two-step-sign-in): تصدیقی ایپ سے LifeWell اکاؤنٹ کا دو مرحلہ لاگ اِن فعال کریں، بحالی کے کوڈ محفوظ رکھیں، اور چنیں کہ براؤزر 7 دن یاد رکھا جائے یا نہیں۔
+- [تصدیقی ایپ کے ساتھ دو مرحلہ لاگ اِن](https://docs.lifewellapp.com/ur/developers/two-step-sign-in): تصدیقی ایپ سے LifeWell اکاؤنٹ کا دو مرحلہ لاگ اِن فعال کریں، بحالی کے کوڈ محفوظ رکھیں، اور چنیں کہ براؤزر 30 دن یاد رکھا جائے یا نہیں۔
 - [ڈویلپرز کے لیے تبدیلیوں کی فہرست](https://docs.lifewellapp.com/ur/developers/changelog): LifeWell API، MCP سرور، ویب ہکس اور کیلنڈر فیڈز کی ہر تبدیلی، نئی سے پرانی کی طرف اور تاریخ کے ساتھ۔ API کا ورژن اس کے پتے میں ہے، آج /v1۔
 
 ## تعارف

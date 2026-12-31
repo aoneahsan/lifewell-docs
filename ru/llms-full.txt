@@ -128,7 +128,7 @@
 - [Подключение ИИ-помощника (MCP)](https://docs.lifewellapp.com/ru/developers/mcp): Подключите Claude, ChatGPT, Claude Code или Cursor к своей записи LifeWell через сервер MCP: страница согласия, подтверждение удалений и как отключить доступ.
 - [Вебхуки: подписанные события для вашего сервера](https://docs.lifewellapp.com/ru/developers/webhooks): Вебхуки LifeWell сообщают вашему серверу об изменениях в записи, подписаны по Standard Webhooks и повторяются чуть больше суток, если сервер не ответил. Есть примеры кода.
 - [Календарные подписки для Google, Apple и Outlook](https://docs.lifewellapp.com/ru/developers/calendar-feeds): Добавьте календарь LifeWell в Google Calendar, Apple Calendar или Outlook через адрес подписки только для чтения и отзовите доступ в любой момент.
-- [Дополнительная проверка при входе через приложение-аутентификатор](https://docs.lifewellapp.com/ru/developers/two-step-sign-in): Включите для LifeWell вход с кодом из приложения-аутентификатора, сохраните резервные коды и решите, запоминать ли браузер на семь дней.
+- [Дополнительная проверка при входе через приложение-аутентификатор](https://docs.lifewellapp.com/ru/developers/two-step-sign-in): Включите для LifeWell вход с кодом из приложения-аутентификатора, сохраните резервные коды и решите, запоминать ли браузер на 30 дней.
 - [Изменения для разработчиков](https://docs.lifewellapp.com/ru/developers/changelog): Каждое изменение в API LifeWell, сервере MCP, вебхуках и календарных подписках, от нового к старому и с датами. Версия API указана в его адресе, сегодня это /v1.
 
 ## О проекте

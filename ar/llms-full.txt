@@ -128,7 +128,7 @@
 - [ربط مساعد ذكاء اصطناعي عبر MCP](https://docs.lifewellapp.com/ar/developers/mcp): اربط Claude أو ChatGPT أو Claude Code أو Cursor بسجلك في LifeWell عبر خادم MCP: صفحة الموافقة، وكيف يُؤكَّد الحذف، وكيف تقطع الاتصال.
 - [خطافات الويب: أحداث موقّعة لخادمك](https://docs.lifewellapp.com/ar/developers/webhooks): تخبر خطافات الويب في LifeWell خادمك حين يتغير شيء في سجلك، موقّعة وفق Standard Webhooks ويُعاد إرسالها لما يزيد قليلاً على يوم، مع شيفرة نموذجية.
 - [موجزات التقويم لـ Google وApple وOutlook](https://docs.lifewellapp.com/ar/developers/calendar-feeds): اشترك في تقويم LifeWell من Google Calendar أوApple Calendar أوOutlook بعنوان موجز للقراءة فقط، واسحبه متى شئت.
-- [تسجيل الدخول بخطوتين عبر تطبيق مصادقة](https://docs.lifewellapp.com/ar/developers/two-step-sign-in): فعّل خطوة ثانية لحساب LifeWell بتطبيق مصادقة، واحتفظ برموز الاسترداد، واختر إن كنت تريد تذكر المتصفح 7 أيام.
+- [تسجيل الدخول بخطوتين عبر تطبيق مصادقة](https://docs.lifewellapp.com/ar/developers/two-step-sign-in): فعّل خطوة ثانية لحساب LifeWell بتطبيق مصادقة، واحتفظ برموز الاسترداد، واختر إن كنت تريد تذكر المتصفح 30 يوماً.
 - [سجل تغييرات المطورين](https://docs.lifewellapp.com/ar/developers/changelog): كل تغيير في واجهة LifeWell البرمجية وخادم MCP وخطافات الويب وموجزات التقويم، من الأحدث إلى الأقدم ومؤرخاً. إصدار الواجهة جزء من عنوانها، وهو اليوم /v1.
 
 ## حول

@@ -128,7 +128,7 @@
 - [Conectar un asistente de IA (MCP)](https://docs.lifewellapp.com/es/developers/mcp): Conecta Claude, ChatGPT, Claude Code o Cursor a tu registro de LifeWell mediante su servidor MCP: la página de consentimiento, cómo se confirman los borrados y cómo desconectar.
 - [Webhooks: eventos firmados para tu servidor](https://docs.lifewellapp.com/es/developers/webhooks): Los webhooks de LifeWell avisan a tu servidor cuando algo cambia en tu registro, firmados con Standard Webhooks y reintentados durante algo más de un día, con código de ejemplo.
 - [Feeds de calendario para Google, Apple y Outlook](https://docs.lifewellapp.com/es/developers/calendar-feeds): Suscríbete a tu calendario LifeWell desde Google Calendar, Apple Calendar u Outlook con una dirección de solo lectura, y anúlala cuando quieras.
-- [Inicio de sesión en dos pasos con una app autenticadora](https://docs.lifewellapp.com/es/developers/two-step-sign-in): Protege tu cuenta de LifeWell con una aplicación de autenticación, guarda tus códigos de recuperación y decide si recordar un navegador durante 7 días.
+- [Inicio de sesión en dos pasos con una app autenticadora](https://docs.lifewellapp.com/es/developers/two-step-sign-in): Protege tu cuenta de LifeWell con una aplicación de autenticación, guarda tus códigos de recuperación y decide si recordar un navegador durante 30 días.
 - [Cambios para desarrolladores](https://docs.lifewellapp.com/es/developers/changelog): Cada cambio en la API de LifeWell, el servidor MCP, los webhooks y los feeds de calendario, del más reciente al más antiguo y con fecha. La versión de la API va en su dirección, hoy /v1.
 
 ## Acerca de

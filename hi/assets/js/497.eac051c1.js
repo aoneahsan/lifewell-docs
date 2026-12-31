@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunklifewell_docs=self.webpackChunklifewell_docs||[]).push([["497"],{13192(e,c,l){l.d(c,{createArchitectureServices:()=>s.S});var s=l(84549);l(80184)}}]);
