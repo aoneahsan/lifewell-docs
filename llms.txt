@@ -1,6 +1,6 @@
 # LifeWell documentation
 
-> LifeWell keeps the people and moments of your life in one place. Start with yourself, add the people who matter, and keep their stories, your plans and the ordinary details around them. The public guide is at https://docs.lifewellapp.com. Last updated: 2026-12-23.
+> LifeWell keeps the people and moments of your life in one place. Start with yourself, add the people who matter, and keep their stories, your plans and the ordinary details around them. The public guide is at https://docs.lifewellapp.com. Last updated: 2026-12-26.
 
 LifeWell is made by the LifeWell team at Zaions. Ahsan Mahmood (aoneahsan) began it after listening to his parents tell the stories of their lives. The app is not a medical device and does not diagnose, treat or interpret a condition.
 
@@ -8,7 +8,7 @@ LifeWell is made by the LifeWell team at Zaions. Ahsan Mahmood (aoneahsan) began
 
 - [Documentation home](https://docs.lifewellapp.com/): choose a part of your record.
 - [LifeWell web app](https://lifewellapp.com/): the live product.
-- [Get LifeWell](https://docs.lifewellapp.com/apps): released web and Android surfaces.
+- [Get LifeWell](https://docs.lifewellapp.com/apps/): released web and Android surfaces.
 - [Features](https://lifewellapp.com/features): what each area does before you sign in.
 - [Plans](https://lifewellapp.com/plans): current public plan information; the signed-in page shows available ways to pay.
 - [Privacy](https://lifewellapp.com/privacy): where records go and who can see them.
@@ -18,33 +18,34 @@ LifeWell is made by the LifeWell team at Zaions. Ahsan Mahmood (aoneahsan) began
 
 People and their connections sit beside memories, everyday plans, sharing, health, mind and life stages. You decide what to enter and what to share. The web app is available in English, Simplified Chinese, Hindi, Spanish, Arabic, French, Brazilian Portuguese, Russian, Japanese and Urdu.
 
-In Android 3.31.0 or later, you can opt in to approximate background location recording. Rounded points remain on the device for up to 90 days; account sync is a second choice. The 3.31.0 binary is prepared, and its Play publication remains with the owner. The web app has no background location recorder. A limited set of quick logs can wait locally when you choose offline logging, then sync when a connection returns.
+In the Android app, from version 3.32.0, you can turn on approximate background location recording. Points stay on the device for up to 90 days; a copy in your account is a second choice. The web app has no background location recorder. Water, mood, steps, a cycle day and an episode of a condition can wait on the device while Keep working offline is on, and are sent when a connection returns. Everything else needs a connection.
 
 ## Guides and developer access
 
-- [People](https://docs.lifewellapp.com/domains/people): the people and connections in your record.
-- [Memories](https://docs.lifewellapp.com/domains/memories): photos, notes and the moments around them.
-- [Calendar and reminders](https://docs.lifewellapp.com/features/calendar-and-appointments): dates and what you asked to remember.
-- [Maps](https://docs.lifewellapp.com/features/maps): the connections view and optional Android location history.
-- [Developer API](https://docs.lifewellapp.com/developers/api): account-authorised access.
-- [MCP](https://docs.lifewellapp.com/developers/mcp): connect an assistant to an account with permission.
-- [Webhooks](https://docs.lifewellapp.com/developers/webhooks): signed delivery to your own endpoint.
+- [People](https://docs.lifewellapp.com/domains/people/): the people and connections in your record.
+- [Memories](https://docs.lifewellapp.com/domains/memories/): photos, notes and the moments around them.
+- [Calendar and reminders](https://docs.lifewellapp.com/features/calendar-and-appointments/): dates and what you asked to remember.
+- [Maps](https://docs.lifewellapp.com/features/maps/): the connections view and optional Android location history.
+- [Developer API](https://docs.lifewellapp.com/developers/api/): account-authorised access.
+- [openapi.json](https://mednqghfhaazsikbmtiz.supabase.co/functions/v1/api/v1/openapi.json): Every route of the API, for tools that read it.
+- [MCP](https://docs.lifewellapp.com/developers/mcp/): connect an assistant to an account with permission.
+- [Webhooks](https://docs.lifewellapp.com/developers/webhooks/): signed delivery to your own endpoint.
 
 ## White-label and licensing
 
-- [White-label and licensing](https://docs.lifewellapp.com/white-label/overview): A LifeWell white-label licence lets an organisation offer LifeWell under its own name, logo and colours. We host it on your domain and keep it updated for you.
-- [What is delivered on each platform](https://docs.lifewellapp.com/white-label/what-you-get): What a LifeWell white-label licence delivers on the web and on Android: your domain, name, logo and colours, hosting and updates, and what we need from you.
-- [Setting up a licensed copy](https://docs.lifewellapp.com/white-label/setup): The steps from payment to a live LifeWell copy under your name: the Wise transfer, the licence email and certificate, your domain and branding, and deployment.
-- [Updates and renewals](https://docs.lifewellapp.com/white-label/updates-and-renewals): Every LifeWell licence and buyout includes six months of product updates from the day you buy: what counts as an update, and how to renew by licence key.
-- [Verify a LifeWell white-label licence](https://docs.lifewellapp.com/white-label/verify-a-licence): Check that a copy of LifeWell is licensed by its licence key or by the file on its website. The answer comes from our licensing service, never from the copy.
-- [White-label questions](https://docs.lifewellapp.com/white-label/faq): Answers to what organisations ask before licensing LifeWell: whether the source code comes with it, exclusivity, iOS, updates and what we need to start.
+- [White-label and licensing](https://docs.lifewellapp.com/white-label/overview/): A LifeWell white-label licence lets an organisation offer LifeWell under its own name, logo and colours. We host it on your domain and keep it updated for you.
+- [What is delivered on each platform](https://docs.lifewellapp.com/white-label/what-you-get/): What a LifeWell white-label licence delivers on the web and on Android: your domain, name, logo and colours, hosting and updates, and what we need from you.
+- [Setting up a licensed copy](https://docs.lifewellapp.com/white-label/setup/): The steps from payment to a live LifeWell copy under your name: the Wise transfer, the licence email and certificate, your domain and branding, and deployment.
+- [Updates and renewals](https://docs.lifewellapp.com/white-label/updates-and-renewals/): Every LifeWell licence and buyout includes six months of product updates from the day you buy: what counts as an update, and how to renew by licence key.
+- [Verify a LifeWell white-label licence](https://docs.lifewellapp.com/white-label/verify-a-licence/): Check that a copy of LifeWell is licensed by its licence key or by the file on its website. The answer comes from our licensing service, never from the copy.
+- [White-label questions](https://docs.lifewellapp.com/white-label/faq/): Answers to what organisations ask before licensing LifeWell: whether the source code comes with it, exclusivity, iOS, updates and what we need to start.
 
 ## Who builds this
 
-- [About the developer](https://docs.lifewellapp.com/about-developer): Ahsan Mahmood, his vision and dated LifeWell milestones.
-- [Zaions products](https://docs.lifewellapp.com/ecosystem): other work from the same maker, with a page for each product.
+- [About the developer](https://docs.lifewellapp.com/about-developer/): Ahsan Mahmood, his vision and dated LifeWell milestones.
+- [Zaions products](https://docs.lifewellapp.com/ecosystem/): other work from the same maker, with a page for each product.
 - [Ahsan Mahmood](https://aoneahsan.com) · [Zaions](https://zaions.com).
-- [Full product index](https://docs.lifewellapp.com/llms-full.txt): details and sources for the other products.
+- [llms-full.txt](https://docs.lifewellapp.com/llms-full.txt): the other products, then the full text of these guides.
 
 ## Discovery files
 

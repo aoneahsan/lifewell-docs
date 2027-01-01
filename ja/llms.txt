@@ -1,21 +1,22 @@
 # LifeWell
 
-> 人生をともにする人と瞬間を一か所に残す LifeWell の公開ドキュメントです。家族、友人、思い出、予定を、ウェブと Android で。
+> LifeWellの公開ドキュメントです。家族、友人、思い出、予定。大切な人と、共に過ごした時間を、一か所に。ウェブとAndroidで。
 
 ## ドキュメント
 
-- [LifeWell：人と瞬間を一か所に](https://docs.lifewellapp.com/ja/intro): LifeWell は人生をともにする人と瞬間を一か所に残します。家族や友人、その人について知っていること、思い出や予定を。ウェブでも Android でも使えます。
-- [プラン：無料、Pro、ファミリー](https://docs.lifewellapp.com/ja/plans): 無料、Pro、ファミリーの各プランに含まれるもの、ファミリーの席のしくみ、二つの支払い方法。Pro は月 9.99 米ドル、ファミリーは 1 席 8.99 米ドルです。
-- [LifeWell の記録を構成する七つの領域](https://docs.lifewellapp.com/ja/domains/overview): あなたを中心に七つの領域。まず人、次に思い出、毎日、共有、そのまわりに健康、こころ、人生の段階。六つはオフにできますが、共有はオフにできません。
-- [人：家族、友人、仕事](https://docs.lifewellapp.com/ja/domains/people): LifeWell の始まり。あなた、大切な人、そしてその人について知っていること。家族と仕事の関係図、つながり、場所、メッセージ、コミュニティ、名簿。
-- [思い出：写真、アルバム、キャプション](https://docs.lifewellapp.com/ja/domains/memories): 写真、アルバム、スクラップブック、そして後で見返したときに意味がわかるキャプション、日付、人物。ファイル本体はあなた自身の Google ドライブに保存されます。
-- [毎日：カレンダー、メモ、リスト](https://docs.lifewellapp.com/ja/domains/everyday): カレンダー、予約、メモ、保存した場所、リマインダー、買い物リスト。ほかのすべてを支える普段の一週間で、いちばんよく開かれる領域です。
-- [共有：誰が何をいつまで読めるか](https://docs.lifewellapp.com/ja/domains/sharing): 切り替えのない唯一の領域です。リンクに含められる内容、相手の画面、終了方法、記録から決して出ないものを説明します。
-- [ホワイトラベルとライセンス](https://docs.lifewellapp.com/ja/white-label/overview): ホワイトラベルライセンスなら、組織は LifeWell を自社の名前、ロゴ、色で提供できます。私たちがあなたのドメインでホストし、最新の状態に保ちます。
-- [LifeWell の記録のコピーをエクスポートする](https://docs.lifewellapp.com/ja/your-data/export): LifeWell の記録を期間を選んで JSON か CSV の zip でエクスポートするか、PDF の要約を作れます。エクスポートファイル 1 つにつき各テーブル 5,000 行が上限です。
-- [LifeWell API：REST と OpenAPI](https://docs.lifewellapp.com/ja/developers/api): LifeWell の REST API。ベースアドレスは一つ、カーソル方式のページングは既定 20 行で最大 50 行、すべてのルートを記述した OpenAPI ファイル付き。
-- [Zaionsの製品](https://docs.lifewellapp.com/ja/ecosystem): Ahsan Mahmood が Zaions で作っているほかの製品。ゲームやメッセージから掃除ツール、開発者向けパッケージまで、それぞれにわかりやすいリンク付き。
-- [Ahsan Mahmoodが開発](https://docs.lifewellapp.com/ja/about-developer): Ahsan Mahmood が LifeWell を作った理由、ここまでの日付つきの歩み、どう作られているか、Zaions と aoneahsan.com でのほかの仕事を見られる場所。
+- [LifeWell：大切な人と、共に過ごした時間を、一か所に](https://docs.lifewellapp.com/ja/intro/): LifeWellは、大切な人と、共に過ごした時間を一か所に残します。家族や友人、その人について知っていること、思い出と予定も。
+- [プラン：Free、Pro、Family](https://docs.lifewellapp.com/ja/plans/): Free、Pro、Familyに含まれるもの、席の仕組み、二つの支払い方法。Proは月$9.99、Familyは一席につき月$8.99です。
+- [LifeWellの記録を作る七つの分野](https://docs.lifewellapp.com/ja/domains/overview/): あなたを囲む七つの分野。まず人物、それから思い出、日常、共有。その周りに健康、心、ライフステージ。六つはオフにでき、共有だけはできません。
+- [人物：家族、友人、仕事の人](https://docs.lifewellapp.com/ja/domains/people/): LifeWellはここから始まります。あなた、大切な人、その人のこと。家系図と仕事の関係図、つながり、場所、チャット、専門家と献血者の一覧も。
+- [思い出：写真、説明文、スクラップブック](https://docs.lifewellapp.com/ja/domains/memories/): 写真、スクラップブック、そして、あとで読み返せるようにする説明文と日付と人。ファイルそのものは、自分のGoogle Driveに置かれます。
+- [日常：カレンダー、メモ、リスト](https://docs.lifewellapp.com/ja/domains/everyday/): カレンダー、予定、メモ、保存した場所、リマインダー、買い物リスト。残りのすべてを支えている、ふつうの一週間です。
+- [共有：誰が何を、いつまで読めるか](https://docs.lifewellapp.com/ja/domains/sharing/): スイッチのないただ一つの分野。つながっている人の共有範囲、リンクに入るもの、相手に見えるもの、終わらせ方、決して外に出ないもの。
+- [ホワイトラベルとライセンス](https://docs.lifewellapp.com/ja/white-label/overview/): ホワイトラベルのライセンスで、組織は自分たちの名前、ロゴ、色でLifeWellを提供できます。運用とアップデートは私たちが行います。
+- [LifeWellの記録のコピーをエクスポートする](https://docs.lifewellapp.com/ja/your-data/export/): 選んだ期間の記録を、JSONかCSVのzipでエクスポートするか、PDFのまとめにします。1回のエクスポートで、一つの表につき5,000行までです。
+- [LifeWell API：RESTとOpenAPI](https://docs.lifewellapp.com/ja/developers/api/): LifeWellのREST API。ベースURLは一つ。一覧はカーソルで進み、1ページ20行、最大50行です。ルートはすべてOpenAPIファイルに。
+- [Zaionsの製品](https://docs.lifewellapp.com/ja/ecosystem/): Ahsan MahmoodがZaionsで作っている、ほかの製品。ゲームやメッセージから、パソコンの掃除、開発者向けのパッケージまで。リンク付きです。
+- [Ahsan Mahmoodが作りました](https://docs.lifewellapp.com/ja/about-developer/): Ahsan MahmoodがLifeWellを作った理由、日付のあるここまでの歩み、作り方。Zaionsとaoneahsan.comのほかの仕事も。
 
-- [サイトマップ](https://docs.lifewellapp.com/ja/sitemap)
-- [フィード](https://docs.lifewellapp.com/ja/feed)
+- [サイトマップ](https://docs.lifewellapp.com/ja/sitemap/)
+- [フィード](https://docs.lifewellapp.com/ja/feed/)
+- [openapi.json](https://mednqghfhaazsikbmtiz.supabase.co/functions/v1/api/v1/openapi.json): APIのすべてのルートを、ツールが読み取れる形で

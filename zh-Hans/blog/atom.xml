@@ -5,87 +5,87 @@
     <updated>2026-12-22T00:00:00.000Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <link rel="alternate" href="https://docs.lifewellapp.com/zh-Hans/blog/"/>
-    <subtitle>LifeWell 团队的动态和版本说明：应用和这份文档改了什么、为什么改，以及这对您保存的记录意味着什么。</subtitle>
-    <icon>https://docs.lifewellapp.com/zh-Hans/img/favicon.ico</icon>
-    <rights>© 2026 LifeWell · LifeWell — 由 Zaions 团队倾心开发。文档采用 CC BY 4.0 许可。</rights>
+    <subtitle>LifeWell 团队的消息和版本说明：应用和这份文档改了什么、为什么改，以及这对您保存的记录意味着什么。</subtitle>
+    <icon>https://docs.lifewellapp.com/zh-Hans/img/favicon-robin.ico</icon>
+    <rights>© 2027 LifeWell · LifeWell — 由 Zaions 团队用心开发。文档采用 CC BY 4.0 许可。</rights>
     <entry>
-        <title type="html"><![CDATA[日历订阅源、API、MCP 与 Webhook]]></title>
+        <title type="html"><![CDATA[日历订阅源、API、MCP 和 Webhook]]></title>
         <id>https://lifewell-docs.aoneahsan.com/zh-Hans/blog/connect-lifewell-to-other-apps/</id>
         <link href="https://docs.lifewellapp.com/zh-Hans/blog/connect-lifewell-to-other-apps/"/>
         <updated>2026-12-22T00:00:00.000Z</updated>
-        <summary type="html"><![CDATA[自 2026 年 11 月 19 日起，您的 LifeWell 记录可以连接其他应用：日历订阅源、用于 API 的访问令牌、面向 AI 助手的 MCP 服务器，以及 Webhook。]]></summary>
-        <content type="html"><![CDATA[<p>2026 年 11 月 19 日，LifeWell 开启了让应用之外的程序访问您记录的四种方式，同时推出了保护记录的两步登录。在您开启之前，它们都不会生效，每一种也都在同一个页面关闭。</p>
+        <summary type="html"><![CDATA[2026年11月19日起，您的 LifeWell 记录可以连到其他应用：日历订阅源、API 访问密钥、给 AI 助手的 MCP 和 Webhook。]]></summary>
+        <content type="html"><![CDATA[<p>2026年11月19日，LifeWell 开通了四种方式，让应用外面的程序可以接触您的记录，同时推出两步验证来保护它。每一种都一直关着，直到您开启；关闭也都在同一个页面上。</p>
 <!-- -->
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="四扇门都由您来开">四扇门，都由您来开<a href="https://docs.lifewellapp.com/zh-Hans/blog/connect-lifewell-to-other-apps/#%E5%9B%9B%E6%89%87%E9%97%A8%E9%83%BD%E7%94%B1%E6%82%A8%E6%9D%A5%E5%BC%80" class="hash-link" aria-label="直接链接到“四扇门，都由您来开”" title="直接链接到“四扇门，都由您来开”" translate="no">​</a></h2>
-<p>四种方式都在<strong>设置 → 其他应用</strong>中。</p>
+<h2 class="anchor anchorTargetStickyNavbar_LWgF" id="四扇门每一扇都由您来开">四扇门，每一扇都由您来开<a href="https://docs.lifewellapp.com/zh-Hans/blog/connect-lifewell-to-other-apps/#%E5%9B%9B%E6%89%87%E9%97%A8%E6%AF%8F%E4%B8%80%E6%89%87%E9%83%BD%E7%94%B1%E6%82%A8%E6%9D%A5%E5%BC%80" class="hash-link" aria-label="直接链接到“四扇门，每一扇都由您来开”" title="直接链接到“四扇门，每一扇都由您来开”" translate="no">​</a></h2>
+<p>四种都在<strong>设置 → 其他应用</strong>里。</p>
 <ul>
-<li class=""><strong>日历订阅源。</strong> 一个只读地址，由您的日历应用订阅，让 LifeWell 的事件和您这一周的其他安排一起出现在 Google 日历、Apple 日历或 Outlook 里。日历应用无法修改它们。<a class="" href="https://docs.lifewellapp.com/zh-Hans/developers/calendar-feeds/">日历订阅源</a>。</li>
-<li class=""><strong>访问令牌与 API。</strong> 您自己创建的令牌，权限和到期日由您决定，让脚本通过 <code>/v1</code> API 读取或修改您的记录。OpenAPI 文件描述了每一条路由。<a class="" href="https://docs.lifewellapp.com/zh-Hans/developers/api/">LifeWell API</a>。</li>
-<li class=""><strong>通过 MCP 连接的 AI 助手。</strong> Claude、ChatGPT、Claude Code 或 Cursor 可以在您要求时读取和修改您的记录。您登录 LifeWell，并在授权页面选择它能做什么；删除会先请您确认。<a class="" href="https://docs.lifewellapp.com/zh-Hans/developers/mcp/">连接 AI 助手</a>。</li>
-<li class=""><strong>Webhook。</strong> 每当记录有变化，就向您自己的地址发送一条签名消息；如果服务器没有响应，会重试一天多。<a class="" href="https://docs.lifewellapp.com/zh-Hans/developers/webhooks/">Webhook</a>。</li>
+<li class=""><strong>日历订阅源</strong>：一个只读的地址，由您的日历应用来订阅，LifeWell 的事项就和您这一周的其他安排一起，出现在 Google 日历、Apple 日历或 Outlook 里。日历应用不能更改它们。见<a class="" href="https://docs.lifewellapp.com/zh-Hans/developers/calendar-feeds/">日历订阅源</a>。</li>
+<li class=""><strong>访问密钥和 API</strong>：您自己创建的一个密钥，权限由您勾选，到什么时候为止由您决定；有了它，脚本就能通过 <code>/v1</code> API 读取或更改您的记录。一份 OpenAPI 文件写明了每一条路由。见 <a class="" href="https://docs.lifewellapp.com/zh-Hans/developers/api/">LifeWell API</a>。</li>
+<li class=""><strong>通过 MCP 连接的 AI 助手</strong>：Claude、ChatGPT、Claude Code 或 Cursor 可以在您要求的时候，读取和更改您的记录。您登录 LifeWell，在连接页面上选择它可以做什么；删除会一直等着，直到您在 LifeWell 里确认。见<a class="" href="https://docs.lifewellapp.com/zh-Hans/developers/mcp/">连接 AI 助手</a>。</li>
+<li class=""><strong>Webhook</strong>：您的记录每次有变化，就向您自己的一个地址发送一条带签名的消息；您的服务器没有响应，就在一天多的时间里反复重试。见 <a class="" href="https://docs.lifewellapp.com/zh-Hans/developers/webhooks/">Webhook</a>。</li>
 </ul>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="两步登录">两步登录<a href="https://docs.lifewellapp.com/zh-Hans/blog/connect-lifewell-to-other-apps/#%E4%B8%A4%E6%AD%A5%E7%99%BB%E5%BD%95" class="hash-link" aria-label="直接链接到“两步登录”" title="直接链接到“两步登录”" translate="no">​</a></h2>
-<p>两步登录会在您用 Google 登录后，再要求输入验证器应用中的六位数字代码，所以即使有人进入了您的 Google 账号，也打不开您的记录。它对您是可选的，对每一位管理后台的人是必需的。在<strong>设置 → 安全</strong>中开启；<a class="" href="https://docs.lifewellapp.com/zh-Hans/developers/two-step-sign-in/">两步登录</a>说明了具体步骤。</p>
-<p>这四扇门的每一次变更都按从新到旧列在<a class="" href="https://docs.lifewellapp.com/zh-Hans/developers/changelog/">开发者更新日志</a>中。</p>]]></content>
+<h2 class="anchor anchorTargetStickyNavbar_LWgF" id="两步验证">两步验证<a href="https://docs.lifewellapp.com/zh-Hans/blog/connect-lifewell-to-other-apps/#%E4%B8%A4%E6%AD%A5%E9%AA%8C%E8%AF%81" class="hash-link" aria-label="直接链接到“两步验证”" title="直接链接到“两步验证”" translate="no">​</a></h2>
+<p>开启两步验证后，您用 Google 登录完，还要输入验证器应用里的六位验证码，所以有人进了您的 Google 账户，也还是打不开您的记录。对您来说，它可开可不开；对每一位使用管理面板的人，它是必需的。在<strong>设置 → 安全</strong>里开启；<a class="" href="https://docs.lifewellapp.com/zh-Hans/developers/two-step-sign-in/">两步验证</a>一步一步讲了怎么做。</p>
+<p>这四种方式的每一次变更，都从新到旧列在<a class="" href="https://docs.lifewellapp.com/zh-Hans/developers/changelog/">开发者更新记录</a>里。</p>]]></content>
         <author>
             <name>LifeWell 团队</name>
             <uri>https://lifewellapp.com</uri>
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[LifeWell 3.25：以人为先、导览与任务]]></title>
+        <title type="html"><![CDATA[LifeWell 3.25：人放在最前面，还有导览和后台任务]]></title>
         <id>https://lifewell-docs.aoneahsan.com/zh-Hans/blog/lifewell-3-25-people-first/</id>
         <link href="https://docs.lifewellapp.com/zh-Hans/blog/lifewell-3-25-people-first/"/>
         <updated>2026-12-22T00:00:00.000Z</updated>
-        <summary type="html"><![CDATA[2026 年 10 月 LifeWell 从 3.23 到 3.25 的变化：菜单从人物开始，页面有了简短导览，耗时较长的导出在任务列表里等待完成。]]></summary>
-        <content type="html"><![CDATA[<p>3.25.0 版已在 Google Play 和网页上发布。网页应用会自动更新，Android 应用也会通过空中更新收到同样的改动，所以谁都不需要重新安装。</p>
-<p>您最先会注意到三处变化。</p>
+        <summary type="html"><![CDATA[2026年10月，LifeWell 从 3.23 到 3.25 有什么变化：菜单从人开始，页面有了简短的导览，耗时的导出在“后台任务”里等您。]]></summary>
+        <content type="html"><![CDATA[<p>3.25.0 版在 2026年10月到了 Google Play 和网页。网页应用会自己更新，Android 应用则以 OTA 更新收到同样的变化，所以谁都不用重新安装。</p>
+<p>有三处变化，您会最先注意到。</p>
 <!-- -->
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="菜单从人物开始">菜单从人物开始<a href="https://docs.lifewellapp.com/zh-Hans/blog/lifewell-3-25-people-first/#%E8%8F%9C%E5%8D%95%E4%BB%8E%E4%BA%BA%E7%89%A9%E5%BC%80%E5%A7%8B" class="hash-link" aria-label="直接链接到“菜单从人物开始”" title="直接链接到“菜单从人物开始”" translate="no">​</a></h2>
-<p>首页现在写着“把您生活中的人和时刻留在同一个地方”。这句话一直是 LifeWell 的意义所在，而菜单曾经偏离了它。现在菜单从您自己、家人与工作关系开始，然后是回忆。手机底栏依次为今日、人物、说出来、回忆和更多。<a class="" href="https://docs.lifewellapp.com/zh-Hans/domains/people/">人物</a>介绍了那里有什么。</p>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="重要页面有导览">重要页面有导览<a href="https://docs.lifewellapp.com/zh-Hans/blog/lifewell-3-25-people-first/#%E9%87%8D%E8%A6%81%E9%A1%B5%E9%9D%A2%E6%9C%89%E5%AF%BC%E8%A7%88" class="hash-link" aria-label="直接链接到“重要页面有导览”" title="直接链接到“重要页面有导览”" translate="no">​</a></h2>
-<p>顶部有导览按钮，每个重要页面第一次打开时会显示一次提示。导览可以跳过、关闭，或从任意一步继续，手机和电脑上都可以。想一次看完整个应用，<a href="https://lifewellapp.com/how-lifewell-works" target="_blank" rel="noopener">LifeWell 如何运作</a>用真实截图带您走完六个界面。详情见<a class="" href="https://docs.lifewellapp.com/zh-Hans/getting-started/tours-and-walkthrough/">页面导览与操作演示</a>。</p>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="任务">任务<a href="https://docs.lifewellapp.com/zh-Hans/blog/lifewell-3-25-people-first/#%E4%BB%BB%E5%8A%A1" class="hash-link" aria-label="直接链接到“任务”" title="直接链接到“任务”" translate="no">​</a></h2>
-<p>导出很长一段时间需要一些时间，“说出来”里的长录音也是如此。两者现在都列在 <code>/jobs</code>，导出完成时会收到通知，您可以先离开页面，之后再回来。参阅<a class="" href="https://docs.lifewellapp.com/zh-Hans/your-data/export/#jobs">导出副本</a>。</p>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="小改动">小改动<a href="https://docs.lifewellapp.com/zh-Hans/blog/lifewell-3-25-people-first/#%E5%B0%8F%E6%94%B9%E5%8A%A8" class="hash-link" aria-label="直接链接到“小改动”" title="直接链接到“小改动”" translate="no">​</a></h2>
+<h2 class="anchor anchorTargetStickyNavbar_LWgF" id="菜单从人开始">菜单从人开始<a href="https://docs.lifewellapp.com/zh-Hans/blog/lifewell-3-25-people-first/#%E8%8F%9C%E5%8D%95%E4%BB%8E%E4%BA%BA%E5%BC%80%E5%A7%8B" class="hash-link" aria-label="直接链接到“菜单从人开始”" title="直接链接到“菜单从人开始”" translate="no">​</a></h2>
+<p>首页现在写着“您生活中的人和时刻，都在一处。”LifeWell 一直就是为了这句话，菜单却慢慢偏离了它。现在，菜单从您、家庭与工作和回忆开始。手机底部的那一栏是今天、人物、Speak、回忆和更多。<a class="" href="https://docs.lifewellapp.com/zh-Hans/domains/people/">人物</a>写明了那里有什么。</p>
+<h2 class="anchor anchorTargetStickyNavbar_LWgF" id="要紧的页面有了导览">要紧的页面有了导览<a href="https://docs.lifewellapp.com/zh-Hans/blog/lifewell-3-25-people-first/#%E8%A6%81%E7%B4%A7%E7%9A%84%E9%A1%B5%E9%9D%A2%E6%9C%89%E4%BA%86%E5%AF%BC%E8%A7%88" class="hash-link" aria-label="直接链接到“要紧的页面有了导览”" title="直接链接到“要紧的页面有了导览”" translate="no">​</a></h2>
+<p>有导览的页面，顶部有一个导览按钮；第一次打开这样的页面，会显示一次提示，只显示这一次。导览可以跳过、关闭，也可以跳到任何一步，手机和电脑上都一样。想一次看完整个应用，<a href="https://lifewellapp.com/how-lifewell-works" target="_blank" rel="noopener">LifeWell 怎么用</a>用六个页面和真实的截图带您走一遍。详情见<a class="" href="https://docs.lifewellapp.com/zh-Hans/getting-started/tours-and-walkthrough/">页面导览和“LifeWell 怎么用”</a>。</p>
+<h2 class="anchor anchorTargetStickyNavbar_LWgF" id="jobs">后台任务<a href="https://docs.lifewellapp.com/zh-Hans/blog/lifewell-3-25-people-first/#jobs" class="hash-link" aria-label="直接链接到“后台任务”" title="直接链接到“后台任务”" translate="no">​</a></h2>
+<p>日期范围长的导出，要花些时间；Speak 里的长录音也一样。两者现在都列在 <code>/jobs</code>，导出做好时会有通知，所以您可以离开页面，之后再回来。见<a class="" href="https://docs.lifewellapp.com/zh-Hans/your-data/export/#jobs">导出副本</a>。</p>
+<h2 class="anchor anchorTargetStickyNavbar_LWgF" id="小一些的变化">小一些的变化<a href="https://docs.lifewellapp.com/zh-Hans/blog/lifewell-3-25-people-first/#%E5%B0%8F%E4%B8%80%E4%BA%9B%E7%9A%84%E5%8F%98%E5%8C%96" class="hash-link" aria-label="直接链接到“小一些的变化”" title="直接链接到“小一些的变化”" translate="no">​</a></h2>
 <ul>
-<li class="">公开页面在任何脚本运行之前就已经渲染好。</li>
-<li class="">“分享我的记录”会在聊天中发送一个即将到来的预约的链接，从不发送记录副本。</li>
-<li class="">在网页上，浏览器只会在您用“说出来”录音时请求麦克风。</li>
-<li class="">免费 AI 额度休息时，会由一个低成本的付费模型在您方案的正常额度内回答。不会额外赠送，也不会额外收费。</li>
+<li class="">公开页面送到时就已经画好，不用等任何脚本运行。</li>
+<li class="">“分享我记录里的内容”会往聊天里发送一个即将到来的预约的链接，从来不是您记录的副本。</li>
+<li class="">在网页上，只有您在 Speak 里录音的时候，浏览器才会请求使用麦克风。</li>
+<li class="">在 Pro 和 Family 方案里，免费的 AI 额度歇着的时候，由一个低成本的付费模型来回答，算在方案平常的额度里。不会多给，也不会多收费。</li>
 </ul>
-<p>完整列表，包括 10 月 27 日至 29 日的修复，见<a class="" href="https://docs.lifewellapp.com/zh-Hans/about/changelog/">更新日志</a>。</p>]]></content>
+<p>完整的清单，连同 10月27日到 29 日的修复，都在<a class="" href="https://docs.lifewellapp.com/zh-Hans/about/changelog/">更新记录</a>里。</p>]]></content>
         <author>
             <name>LifeWell 团队</name>
             <uri>https://lifewellapp.com</uri>
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[文档写错了，所以我们重写了它]]></title>
+        <title type="html"><![CDATA[文档写错了，所以我们重写了]]></title>
         <id>https://lifewell-docs.aoneahsan.com/zh-Hans/blog/documentation-rewritten-for-3-0-0/</id>
         <link href="https://docs.lifewellapp.com/zh-Hans/blog/documentation-rewritten-for-3-0-0/"/>
         <updated>2026-09-08T00:00:00.000Z</updated>
-        <summary type="html"><![CDATA[LifeWell 3.0.0 在新后端上重建，旧文档描述的是一个已不存在的产品，因此每一页都依据代码重新写过。]]></summary>
-        <content type="html"><![CDATA[<p>本站旧版文档描述了已移除的 iOS 应用、当时并未发布的浏览器扩展程序、应用已不再使用的数据库，以及与实际情况几乎相反的数据分析配置。</p>
-<p>这些内容并非有意误导。写下它们之后，产品继续变化，却没有人回来核对。</p>
+        <summary type="html"><![CDATA[LifeWell 3.0.0 在新的后端上重建，旧文档写的产品已经不存在，所以每一页都照着代码重新写过。]]></summary>
+        <content type="html"><![CDATA[<p>这个网站的上一版，写了一个已经移除的 iOS 应用、一个从来没有发布的浏览器扩展、一个应用已经不再使用的数据库，还有一套几乎和实际情况相反的分析服务。</p>
+<p>没有哪一句是存心骗人。写下了，产品后来变了，却没有人回头再看。</p>
 <!-- -->
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="错在哪里">错在哪里<a href="https://docs.lifewellapp.com/zh-Hans/blog/documentation-rewritten-for-3-0-0/#%E9%94%99%E5%9C%A8%E5%93%AA%E9%87%8C" class="hash-link" aria-label="直接链接到“错在哪里”" title="直接链接到“错在哪里”" translate="no">​</a></h2>
-<p>有三处值得讲清楚。每一处都曾被人读到，并当作事实。</p>
-<p><strong><code>/feed</code> 被写成社交动态。</strong> 它其实是公开可读的近期博客文章订阅页。LifeWell 没有社交动态，以前也没有。</p>
-<p><strong>文档说 Firebase Analytics 已被禁用和替换。</strong> Google Analytics 4 <em>就是</em> Firebase 的分析属性——同一个属性的两种接入说法。它与 Amplitude、Clarity 和 Sentry 并行运行，并非被它们替代。想了解应用会报告什么的读者，得到的却是相反的信息。</p>
-<p><strong>文档说无线更新“尚未集成”。</strong> 在 3.0.0 重建时，这句话是对的。如今，兼容的 Android 安装版本已集成签名的 Native Update 更新包。<a class="" href="https://docs.lifewellapp.com/zh-Hans/platforms/android/#over-the-air-updates">Android 页面</a>说明应用会验证什么，以及哪些更新仍需要原生构建版本。</p>
-<p>此外，65 个页面描述了已被 Postgres 取代的文档数据模型；35 个页面提及在 2026 年 7 月 16 日已移除的 iOS 平台；还有一整节教人安装和使用当时尚不存在的扩展程序。</p>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="我们做了什么">我们做了什么<a href="https://docs.lifewellapp.com/zh-Hans/blog/documentation-rewritten-for-3-0-0/#%E6%88%91%E4%BB%AC%E5%81%9A%E4%BA%86%E4%BB%80%E4%B9%88" class="hash-link" aria-label="直接链接到“我们做了什么”" title="直接链接到“我们做了什么”" translate="no">​</a></h2>
-<p>所有页面都已删除。替换文档逐项对照产品源码撰写：导出格式来自导出器实际读取的表注册表，方案额度来自方案配置，Android 最低版本来自构建文件，管理功能来自管理界面的派生清单。</p>
-<p>尚未完成的功能，页面会说明完成到了哪一步。这样的功能有七项，集中列在<a class="" href="https://docs.lifewellapp.com/zh-Hans/about/changelog/">3.0.0 更新了什么</a>中。</p>
-<p>能核对的数字，我们都核对了。旧文档说 Android 最低支持 7.0；构建文件写的是 28，也就是 Android 9。</p>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="本站遵循的规则">本站遵循的规则<a href="https://docs.lifewellapp.com/zh-Hans/blog/documentation-rewritten-for-3-0-0/#%E6%9C%AC%E7%AB%99%E9%81%B5%E5%BE%AA%E7%9A%84%E8%A7%84%E5%88%99" class="hash-link" aria-label="直接链接到“本站遵循的规则”" title="直接链接到“本站遵循的规则”" translate="no">​</a></h2>
-<p><strong>页面只能描述产品目前实际能做的事。</strong></p>
-<p>不写即将实现的功能，不把路线图当作现状，也不为了好看而改写事实。没有建成，就写“尚未建成”。控件的能力比外观暗示的少，就在控件旁说明，而不是藏在三节之后。</p>
-<p>维持这条规则比听起来更难。问题往往不是撒谎，而是写下当时正确的内容后，再也没有回来更新。因此，描述行为的页面现在会指出对应的实现位置；导出格式页面也与实际导出使用同一份注册表生成，不会再描述产品根本不会生成的文件。</p>
-<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="旧地址去了哪里">旧地址去了哪里<a href="https://docs.lifewellapp.com/zh-Hans/blog/documentation-rewritten-for-3-0-0/#%E6%97%A7%E5%9C%B0%E5%9D%80%E5%8E%BB%E4%BA%86%E5%93%AA%E9%87%8C" class="hash-link" aria-label="直接链接到“旧地址去了哪里”" title="直接链接到“旧地址去了哪里”" translate="no">​</a></h2>
-<p><code>/docs/**</code> 下的地址现在都会重定向。文档移到了网站根路径，因此应用导出页面使用的 <code>/reference/export-format</code> 地址可以正常打开。</p>
-<p>主题已不存在的页面，会重定向到如实说明现状的页面。扩展程序教程会前往<a class="" href="https://docs.lifewellapp.com/zh-Hans/platforms/browser-extension/">浏览器扩展程序</a>，那里介绍已建成的 Chrome 和 Firefox 配套扩展程序及其上架状态。iOS 页面会前往 <a class="" href="https://docs.lifewellapp.com/zh-Hans/platforms/ios/">iOS</a>，说明移除日期和恢复所需的条件。</p>]]></content>
+<h2 class="anchor anchorTargetStickyNavbar_LWgF" id="错在哪里">错在哪里<a href="https://docs.lifewellapp.com/zh-Hans/blog/documentation-rewritten-for-3-0-0/#%E9%94%99%E5%9C%A8%E5%93%AA%E9%87%8C" class="hash-link" aria-label="直接链接到“错在哪里”" title="直接链接到“错在哪里”" translate="no">​</a></h2>
+<p>有三处值得点名，因为每一处都有人读过，而且信了。</p>
+<p><strong><code>/feed</code> 被写成了社交动态</strong>。它其实是公开的订阅源页面，给人读最近的博客文章。LifeWell 没有社交动态，从来没有过。</p>
+<p><strong>Firebase Analytics 被写成已经禁用、已经换掉</strong>。Google Analytics 4 就是 Firebase 的那个分析媒体资源：同一个媒体资源，两种接入方式；它和 Amplitude、Clarity、Sentry 一起运行，并不取代它们。想知道应用上报什么的读者，读到的正好与事实相反。</p>
+<p><strong>OTA 更新被写成“尚未集成”</strong>。重写成 3.0.0 的时候，这句话是对的。现在，LifeWell 已经在兼容的 Android 安装版本上集成了带签名的 Native Update 更新包。如今的 <a class="" href="https://docs.lifewellapp.com/zh-Hans/platforms/android/#over-the-air-updates">Android 页面</a>写明了应用会核验什么，以及哪些仍然需要新的原生版本。</p>
+<p>除此之外，有 65 个页面写的是文档式的数据模型，重建时已经换成了 Postgres；有 35 个页面提到 iOS 平台，而它在 2026年7月16日就移除了；还有整整一个部分，教人安装和使用一个谁都装不了的扩展。</p>
+<h2 class="anchor anchorTargetStickyNavbar_LWgF" id="我们怎么改">我们怎么改<a href="https://docs.lifewellapp.com/zh-Hans/blog/documentation-rewritten-for-3-0-0/#%E6%88%91%E4%BB%AC%E6%80%8E%E4%B9%88%E6%94%B9" class="hash-link" aria-label="直接链接到“我们怎么改”" title="直接链接到“我们怎么改”" translate="no">​</a></h2>
+<p>每一页都删掉了。新的页面对照源代码写成：导出格式，来自导出功能自己读取的那份清单，每张数据表都登记在上面；方案的上限，来自方案登记表；Android 的最低版本，来自构建文件；管理员能做什么，来自推导出来的管理界面。</p>
+<p>哪里只做了一半，页面就写明是哪一半。它们集中列在一处：<a class="" href="https://docs.lifewellapp.com/zh-Hans/about/changelog/#not-built-yet">更新记录里“还没做的，或还没开启的”</a>。</p>
+<p>能核对的数字，都核对过。旧文档说 Android 最低是 7.0；构建文件写的是 28，也就是 Android 9。</p>
+<h2 class="anchor anchorTargetStickyNavbar_LWgF" id="这个网站现在守的规矩">这个网站现在守的规矩<a href="https://docs.lifewellapp.com/zh-Hans/blog/documentation-rewritten-for-3-0-0/#%E8%BF%99%E4%B8%AA%E7%BD%91%E7%AB%99%E7%8E%B0%E5%9C%A8%E5%AE%88%E7%9A%84%E8%A7%84%E7%9F%A9" class="hash-link" aria-label="直接链接到“这个网站现在守的规矩”" title="直接链接到“这个网站现在守的规矩”" translate="no">​</a></h2>
+<p><strong>一个页面，只能写产品现在真正能做的事。</strong></p>
+<p>不写它将要做什么，不写路线图上说什么，也不写怎样读起来更好听。没有做的，页面就写“还没做”，不写“即将推出”。某个控件能做的，比看上去的少，页面就在这个控件旁边写明，而不是隔着三节才说。</p>
+<p>这条标准，守起来比听起来难，因为会出的毛病不是撒谎，而是写下了真话，之后再没有回头看。所以，凡是说到某种行为的页面，现在都写明这种行为在哪里；导出格式那一页，也是照着导出功能读取的同一份清单写的。</p>
+<h2 class="anchor anchorTargetStickyNavbar_LWgF" id="旧地址去了哪里">旧地址去了哪里<a href="https://docs.lifewellapp.com/zh-Hans/blog/documentation-rewritten-for-3-0-0/#%E6%97%A7%E5%9C%B0%E5%9D%80%E5%8E%BB%E4%BA%86%E5%93%AA%E9%87%8C" class="hash-link" aria-label="直接链接到“旧地址去了哪里”" title="直接链接到“旧地址去了哪里”" translate="no">​</a></h2>
+<p><code>/docs/**</code> 下的地址，现在都会转到新地址。文档移到了网站的根路径，应用在导出页面上自己链接的 <code>/reference/export-format</code>，也因此才打得开。</p>
+<p>写的东西已经不存在的页面，会转到如实说明它的那一页。扩展的使用教程会转到<a class="" href="https://docs.lifewellapp.com/zh-Hans/platforms/browser-extension/">浏览器扩展</a>，那里写明它从来没有发布过。iOS 的页面会转到 <a class="" href="https://docs.lifewellapp.com/zh-Hans/platforms/ios/">iOS</a>，那里写着移除的日期，和它回来的条件。</p>]]></content>
         <author>
             <name>LifeWell 团队</name>
             <uri>https://lifewellapp.com</uri>

@@ -1,173 +1,174 @@
 # LifeWell
 
-> LifeWell کی عوامی دستاویز، جو آپ کی زندگی کے لوگوں اور لمحات کو ایک جگہ رکھتا ہے: خاندان، دوست، یادیں اور منصوبے، ویب اور Android پر۔
+> LifeWell کی دستاویزات، سب کے لیے کھلی۔ LifeWell آپ کی زندگی کے لوگوں اور لمحوں کو ایک جگہ رکھتا ہے: خاندان، دوست، یادیں اور منصوبے، ویب اور Android پر۔
 
 ## دستاویزات
 
-- [LifeWell: لوگ اور لمحات ایک جگہ](https://docs.lifewellapp.com/ur/intro): LifeWell آپ کی زندگی کے لوگوں اور لمحات کو ایک جگہ رکھتا ہے: خاندان اور دوست، ان کے بارے میں جو آپ جانتے ہیں، آپ کی یادیں اور منصوبے۔ ویب پر اور Android پر۔
-- [پلان: مفت، Pro اور فیملی](https://docs.lifewellapp.com/ur/plans): مفت، Pro اور فیملی: ہر پلان میں کیا ہے، فیملی کی نشستیں کیسے کام کرتی ہیں، اور ادائیگی کے دو طریقے۔ Pro کی قیمت 9.99 امریکی ڈالر ماہانہ اور فیملی 8.99 ڈالر فی نشست ہے۔
-- [ایڈمن پینل: کردار، حدیں اور آڈٹ لاگ](https://docs.lifewellapp.com/ur/admin): دس اسکرینیں، تین کردار، ایسا جانچ ریکارڈ جس میں کوئی براہِ راست نہیں لکھ سکتا، اور منصوبوں اور دعوتی پروگرام کی حدیں نئی ریلیز کے بغیر بدلنے کے اختیارات۔
-- [عام سوالات](https://docs.lifewellapp.com/ur/faq): زندگی کا ریکارڈ ایپ میں رکھنے سے پہلے پوچھے جانے والے سوالات کے جواب: قیمت، رازداری، نقل نکالنا، آف لائن استعمال، اور LifeWell کیا نہیں کرتا۔
+- [‏LifeWell: زندگی کے لوگ اور لمحے، ایک جگہ](https://docs.lifewellapp.com/ur/intro/): LifeWell آپ کی زندگی کے لوگوں اور لمحوں کو ایک جگہ رکھتا ہے: خاندان اور دوست، ان کی باتیں، یادیں، اور آگے کیا کرنا ہے۔ ویب اور Android پر۔
+- [پلانز: Free،‏ Pro اور Family](https://docs.lifewellapp.com/ur/plans/): Free،‏ Pro اور Family: ہر پلان میں کیا ہے، نشستیں کیسے چلتی ہیں، اور ادائیگی کے دو طریقے۔ Pro ماہانہ ‎$9.99،‏ Family فی نشست ‎$8.99، امریکی ڈالر میں۔
+- [انتظامیہ کا پینل: کردار، حدیں اور آڈٹ](https://docs.lifewellapp.com/ur/admin/): گیارہ اسکرینیں، تین کردار، ایک آڈٹ ریکارڈ جس میں کوئی خود کچھ نہیں لکھ سکتا، اور وہ اختیار جو پلان کی حدیں اور دعوتی پروگرام نئی ریلیز کے بغیر بدلتے ہیں۔
+- [جو سوال پوچھے جاتے ہیں](https://docs.lifewellapp.com/ur/faq/): کسی ایپ کو اپنی زندگی سونپنے سے پہلے لوگ جو پوچھتے ہیں: قیمت، رازداری، اپنے ریکارڈ کی نقل، آف لائن استعمال، اور وہ کام جو LifeWell نہیں کرتا۔
 
-## LifeWell پر منتقل ہونا
+## LifeWell پر آنا
 
-- [دوسری ایپ سے LifeWell پر منتقل ہونا](https://docs.lifewellapp.com/ur/compare): 32 فیملی ٹری، آرگنائزر اور صحت ریکارڈ پروڈکٹس سے LifeWell پر آنے کی مرحلہ وار رہنمائی، ہر ایک اسی پروڈکٹ کے اپنے صفحات سے تیار اور تاریخ کے ساتھ۔
-- [FamilySearch سے LifeWell پر آنا](https://docs.lifewellapp.com/ur/compare/familysearch): FamilySearch سے LifeWell پر خاندانی شجرہ کیسے لائیں، دونوں میں کیا فرق ہے اور قیمت کیا ہے۔ 2026-12-20 کو جانچا گیا۔ FamilySearch ایک مشترکہ عالمی شجرہ ہے؛ LifeWell آپ کے اپنے لوگوں کو رکھتا ہے۔
-- [Ancestry سے LifeWell کی طرف](https://docs.lifewellapp.com/ur/compare/ancestry): Ancestry سے LifeWell پر آنے کا طریقہ، دونوں میں فرق اور قیمتیں۔ 2026-12-20 کو جانچ کی گئی۔ Ancestry تاریخی ریکارڈ تلاش کرتا ہے؛ LifeWell ان لوگوں کو رکھتا ہے جنہیں آپ جانتے ہیں۔
-- [MyHeritage سے LifeWell پر آنا](https://docs.lifewellapp.com/ur/compare/myheritage): MyHeritage سے LifeWell پر خاندانی شجرہ کیسے لائیں، دونوں میں کیا فرق ہے اور قیمت کیا ہے۔ 2026-12-20 کو جانچا گیا۔ MyHeritage نسلوں پیچھے جاتا ہے؛ LifeWell زندہ لوگوں کو رکھتا ہے۔
-- [Findmypast سے LifeWell پر آنا](https://docs.lifewellapp.com/ur/compare/findmypast): Findmypast سے LifeWell پر شجرہ کیسے لائیں، دونوں میں کیا فرق ہے اور قیمت کیا ہے۔ 2026-12-22 کو جانچا گیا۔ Findmypast برطانوی اور آئرش ریکارڈ تلاش کرتا ہے؛ LifeWell کوئی تحقیق نہیں کرتا۔
-- [Gramps Web سے LifeWell پر آنا](https://docs.lifewellapp.com/ur/compare/gramps-web): Gramps Web سے LifeWell پر ریکارڈ کیسے لائیں، دونوں میں کیا فرق ہے اور قیمت کیا ہے۔ 2026-12-20 کو جانچا گیا۔ Gramps Web خود ہوسٹ کیا جانے والا شجرہ نسب ہے؛ LifeWell زندہ خاندان کو رکھتا ہے۔
-- [Day One سے LifeWell کی طرف](https://docs.lifewellapp.com/ur/compare/day-one): Day One سے LifeWell پر آنے کا طریقہ، فرق اور قیمتیں۔ 2026-12-20 کو جانچ کی گئی۔ Day One روزانہ کی ڈائری ہے؛ LifeWell اس کے آس پاس کے لوگوں کو رکھتا ہے۔
-- [Storyworth سے LifeWell پر آنا](https://docs.lifewellapp.com/ur/compare/storyworth): Storyworth سے LifeWell پر خاندانی کہانیاں کیسے لائیں، دونوں میں کیا فرق ہے اور قیمت کیا ہے۔ 2026-12-20 کو جانچا گیا۔ Storyworth والدین کے ایک سال کے جوابات کو مجلد کتاب میں باندھتا ہے۔
-- [Remento سے LifeWell پر آنا](https://docs.lifewellapp.com/ur/compare/remento): Remento سے LifeWell پر یادیں کیسے لائیں، دونوں میں کیا فرق ہے اور قیمت کیا ہے۔ 2026-12-20 کو جانچا گیا۔ Remento والدین کی آواز کو کتاب بناتا ہے؛ LifeWell یادیں رکھتا ہے۔
-- [FamilyAlbum سے LifeWell پر آنا](https://docs.lifewellapp.com/ur/compare/familyalbum): FamilyAlbum سے LifeWell پر تصویریں کیسے لائیں، دونوں میں کیا فرق ہے اور قیمت کیا ہے۔ 2026-12-20 کو جانچا گیا۔ FamilyAlbum ایک بچے کی تصاویر شیئر کرتا ہے؛ LifeWell انہیں ریکارڈ میں رکھتا ہے۔
-- [Journey سے LifeWell پر آنا](https://docs.lifewellapp.com/ur/compare/journey): Journey سے LifeWell پر اندراجات کیسے لائیں، دونوں میں کیا فرق ہے اور قیمت کیا ہے۔ 2026-12-20 کو جانچا گیا۔ Journey ایک خفیہ کردہ ڈائری ہے؛ LifeWell لوگوں اور منصوبوں کو بھی رکھتا ہے۔
-- [Tinybeans سے LifeWell پر آنا](https://docs.lifewellapp.com/ur/compare/tinybeans): Tinybeans سے LifeWell پر ریکارڈ کیسے لائیں، دونوں میں کیا فرق ہے اور قیمت کیا ہے۔ 2026-12-20 کو جانچا گیا۔ Tinybeans ایک بچے کی تصویری ڈائری ہے؛ LifeWell پورے خاندان کو رکھتا ہے۔
-- [Monica سے LifeWell کی طرف](https://docs.lifewellapp.com/ur/compare/monica): Monica سے LifeWell پر آنے کا طریقہ، فرق اور قیمتیں۔ 2026-12-20 کو جانچ کی گئی۔ Monica خود ہوسٹ کیا جانے والا ذاتی CRM ہے؛ LifeWell یادیں اور صحت شامل کرتا ہے۔
-- [Mesh سے LifeWell کی طرف](https://docs.lifewellapp.com/ur/compare/mesh): Mesh سے LifeWell پر آنے کا طریقہ، فرق اور قیمتیں۔ 2026-12-20 کو جانچ کی گئی۔ Mesh ایک بڑا نیٹ ورک زندہ رکھتا ہے؛ LifeWell آپ کے قریبی لوگوں کو رکھتا ہے۔
-- [Dex سے LifeWell کی طرف](https://docs.lifewellapp.com/ur/compare/dex): Dex سے LifeWell پر آنے کا طریقہ، فرق اور قیمتیں۔ 2026-12-20 کو جانچ کی گئی۔ Dex لنکڈاِن اور ای میل ہم آہنگ کرتا ہے؛ LifeWell انہیں رکھتا ہے جنہیں آپ اچھی طرح جانتے ہیں۔
-- [Covve سے LifeWell کی طرف](https://docs.lifewellapp.com/ur/compare/covve): Covve سے LifeWell پر آنے کا طریقہ، فرق اور قیمتیں۔ 2026-12-20 کو جانچ کی گئی۔ Covve بزنس کارڈ اسکین کرتا ہے؛ LifeWell خاندان اور دوستوں کو رکھتا ہے۔
-- [Cloze سے LifeWell کی طرف](https://docs.lifewellapp.com/ur/compare/cloze): Cloze سے LifeWell پر آنے کا طریقہ، فرق اور قیمتیں۔ 2026-12-20 کو جانچ کی گئی۔ Cloze آپ کے لیے آپ کی ای میل پڑھتا ہے؛ LifeWell صرف وہی رکھتا ہے جو آپ لکھیں۔
-- [Notion سے LifeWell کی طرف](https://docs.lifewellapp.com/ur/compare/notion): Notion سے LifeWell پر آنے کا طریقہ، فرق اور قیمتیں۔ 2026-12-20 کو جانچ کی گئی۔ Notion ایک جگہ ہے جو آپ خود بناتے ہیں؛ LifeWell پہلے سے ترتیب میں آتا ہے۔
-- [Evernote سے LifeWell کی طرف](https://docs.lifewellapp.com/ur/compare/evernote): Evernote سے LifeWell پر آنے کا طریقہ، فرق اور قیمتیں۔ 2026-12-20 کو جانچ کی گئی۔ Evernote صرف نوٹس کے لیے بنا ہے؛ LifeWell انہیں لوگوں کے ساتھ رکھتا ہے۔
-- [Todoist سے LifeWell پر آنا](https://docs.lifewellapp.com/ur/compare/todoist): Todoist سے LifeWell پر کیسے آئیں، دونوں میں کیا فرق ہے اور قیمت کیا ہے۔ 2026-12-20 کو جانچا گیا۔ Todoist آج کے کاموں کی فہرست ہے؛ LifeWell میں کاموں کی کوئی فہرست نہیں۔
-- [TickTick سے LifeWell کی طرف](https://docs.lifewellapp.com/ur/compare/ticktick): TickTick سے LifeWell پر آنے کا طریقہ، فرق اور قیمتیں۔ 2026-12-20 کو جانچ کی گئی۔ TickTick کام، عادتیں اور کیلنڈر جوڑتا ہے؛ LifeWell میں کاموں کی فہرست نہیں۔
-- [Any.do سے LifeWell کی طرف](https://docs.lifewellapp.com/ur/compare/any-do): Any.do سے LifeWell پر آنے کا طریقہ، دونوں میں فرق اور قیمتیں۔ 2026-12-20 کو جانچ کی گئی۔ Any.do گھر کے کام اور خریداری بانٹتا ہے؛ LifeWell میں کاموں کی فہرست نہیں۔
-- [Obsidian سے LifeWell کی طرف](https://docs.lifewellapp.com/ur/compare/obsidian): Obsidian سے LifeWell پر آنے کا طریقہ، فرق اور قیمتیں۔ 2026-12-20 کو جانچ کی گئی۔ Obsidian سادہ نوٹ فائلیں رکھتا ہے؛ LifeWell ایک منظم ریکارڈ رکھتا ہے۔
-- [Medisafe سے LifeWell پر آنا](https://docs.lifewellapp.com/ur/compare/medisafe): Medisafe سے LifeWell پر دواؤں کی فہرست کیسے لائیں، دونوں میں کیا فرق ہے اور قیمت کیا ہے۔ 2026-12-20 کو جانچا گیا۔ Medisafe وقت پر خوراک لینے کے گرد بنا ہے؛ LifeWell بڑا ریکارڈ رکھتا ہے۔
-- [MyTherapy سے LifeWell کی طرف](https://docs.lifewellapp.com/ur/compare/mytherapy): MyTherapy سے LifeWell پر آنے کا طریقہ، فرق اور قیمت۔ 2026-12-20 کو جانچ کی گئی۔ MyTherapy آپ کی خوراکیں یاد دلاتا ہے؛ LifeWell لوگوں اور لمحات کو بھی رکھتا ہے۔
-- [CareClinic سے LifeWell کی طرف](https://docs.lifewellapp.com/ur/compare/careclinic): CareClinic سے LifeWell پر آنے کا طریقہ، فرق اور قیمت۔ 2026-12-20 کو جانچ کی گئی۔ CareClinic ایک دائمی بیماری سنبھالتا ہے؛ LifeWell پوری زندگی رکھتا ہے۔
-- [Bearable سے LifeWell پر آنا](https://docs.lifewellapp.com/ur/compare/bearable): Bearable سے LifeWell پر ریکارڈ کیسے لائیں، دونوں میں کیا فرق ہے اور قیمت کیا ہے۔ 2026-12-20 کو جانچا گیا۔ Bearable مہینوں تک علامات درج کرتا ہے؛ LifeWell لوگوں کو پہلے رکھتا ہے۔
-- [Apple Health سے LifeWell کی طرف](https://docs.lifewellapp.com/ur/compare/apple-health): Apple Health سے LifeWell پر آنے کا طریقہ، دونوں میں فرق اور قیمتیں۔ 2026-12-20 کو جانچ کی گئی۔ Apple Health ایک Apple Watch پڑھتا ہے؛ LifeWell ویب اور Android پر چلتا ہے۔
-- [MyChart سے LifeWell پر آنا](https://docs.lifewellapp.com/ur/compare/mychart): MyChart سے LifeWell پر ریکارڈ کیسے لائیں، دونوں میں کیا فرق ہے اور قیمت کیا ہے۔ 2026-12-22 کو جانچا گیا۔ MyChart Epic والے ایک کلینک کا ریکارڈ دکھاتا ہے؛ LifeWell آپ کا اپنا رکھتا ہے۔
-- [Withings+ سے LifeWell کی طرف](https://docs.lifewellapp.com/ur/compare/withings-plus): Withings+ سے LifeWell پر آنے کا طریقہ، فرق اور قیمتیں۔ 2026-12-20 کو جانچ کی گئی۔ Withings+ Withings ترازو اور گھڑیوں کی ریڈنگز کو روزانہ کے اسکور میں بدلتا ہے۔
-- [Evergreen Life سے LifeWell کی طرف](https://docs.lifewellapp.com/ur/compare/evergreen-life): Evergreen Life سے LifeWell پر آنے کا طریقہ، فرق اور قیمت۔ 2026-12-20 کو جانچ کی گئی۔ Evergreen Life انگلینڈ کے GP ریکارڈ اور دہرائے جانے والے نسخوں کو جوڑتا ہے۔
-- [Elfie سے LifeWell پر آنا](https://docs.lifewellapp.com/ur/compare/elfie): Elfie سے LifeWell پر ریڈنگز کیسے لائیں، دونوں میں کیا فرق ہے اور قیمت کیا ہے۔ 2026-12-20 کو جانچا گیا۔ Elfie صحت مند عادتوں پر سکے دیتا ہے؛ LifeWell ایک سادہ ریکارڈ رکھتا ہے۔
-- [One Medical سے LifeWell پر آنا](https://docs.lifewellapp.com/ur/compare/one-medical): One Medical کے ساتھ LifeWell میں اپنا ریکارڈ کیسے رکھیں، دونوں میں کیا فرق ہے اور قیمت کیا ہے۔ 2026-12-20 کو جانچا گیا۔ One Medical امریکہ کا ایک ڈاکٹر کلینک ہے؛ LifeWell آپ کا اپنا ریکارڈ ہے۔
+- [دوسری ایپ سے LifeWell پر آنا](https://docs.lifewellapp.com/ur/compare/): خاندانی شجرے، زندگی کی ترتیب اور صحت کے ریکارڈ کی 32 پروڈکٹس سے LifeWell پر آنے کی رہنمائی، قدم بہ قدم، ہر ایک اسی پروڈکٹ کے اپنے صفحوں سے، تاریخ کے ساتھ۔
+- [‏FamilySearch سے LifeWell پر آنا](https://docs.lifewellapp.com/ur/compare/familysearch/): FamilySearch سے LifeWell پر آنے کا طریقہ اور دونوں کی قیمت، 31 دسمبر 2026 کو جانچی ہوئی۔ FamilySearch پوری دنیا کا ایک شجرہ ہے؛ LifeWell آپ کے اپنوں کا۔
+- [‏Ancestry سے LifeWell پر آنا](https://docs.lifewellapp.com/ur/compare/ancestry/): Ancestry سے LifeWell پر آنے کا طریقہ اور دونوں کی قیمت، 20 دسمبر 2026 کو جانچی ہوئی۔ Ancestry تاریخی ریکارڈ میں تلاش کرتا ہے؛ LifeWell آپ کے اپنوں کا ہے۔
+- [‏MyHeritage سے LifeWell پر آنا](https://docs.lifewellapp.com/ur/compare/myheritage/): MyHeritage سے LifeWell پر آنے کا طریقہ اور دونوں کی قیمت، 31 دسمبر 2026 کو جانچی ہوئی۔ MyHeritage پچھلی نسلوں کا ہے؛ LifeWell اُن کا جو آج زندہ ہیں۔
+- [‏Findmypast سے LifeWell پر آنا](https://docs.lifewellapp.com/ur/compare/findmypast/): Findmypast سے LifeWell پر آنے کا طریقہ اور دونوں کی قیمت، 22 دسمبر 2026 کو جانچی ہوئی۔ Findmypast برطانوی اور آئرش ریکارڈ کا ہے؛ LifeWell تحقیق نہیں کرتا۔
+- [‏Gramps Web سے LifeWell پر آنا](https://docs.lifewellapp.com/ur/compare/gramps-web/): Gramps Web سے LifeWell پر آنے کا طریقہ اور دونوں کی قیمت، 31 دسمبر 2026 کو جانچی ہوئی۔ Gramps Web اپنے سرور پر نسب نامہ ہے؛ LifeWell زندہ خاندان کا ہے۔
+- [‏Day One سے LifeWell پر آنا](https://docs.lifewellapp.com/ur/compare/day-one/): Day One سے LifeWell پر آنے کا طریقہ اور دونوں کی قیمت، 31 دسمبر 2026 کو جانچی ہوئی۔ Day One روز کی ڈائری ہے؛ LifeWell میں ڈائری کے لوگ بھی ہیں۔
+- [‏Storyworth سے LifeWell پر آنا](https://docs.lifewellapp.com/ur/compare/storyworth/): Storyworth سے LifeWell پر آنے کا طریقہ اور دونوں کی قیمت، 31 دسمبر 2026 کو جانچی ہوئی۔ Storyworth سال بھر کے جواب سخت جلد کی کتاب میں باندھتا ہے۔
+- [‏Remento سے LifeWell پر آنا](https://docs.lifewellapp.com/ur/compare/remento/): Remento سے LifeWell پر آنے کا طریقہ اور دونوں کی قیمت، 31 دسمبر 2026 کو جانچی ہوئی۔ Remento امی ابو کی آواز سے کتاب بناتا ہے؛ LifeWell یادیں رکھتا ہے۔
+- [‏FamilyAlbum سے LifeWell پر آنا](https://docs.lifewellapp.com/ur/compare/familyalbum/): FamilyAlbum سے LifeWell پر آنے کا طریقہ اور دونوں کی قیمت، 31 دسمبر 2026 کو جانچی ہوئی۔ FamilyAlbum بچے کی تصویروں کا ہے؛ LifeWell پورے ریکارڈ کا۔
+- [‏Journey سے LifeWell پر آنا](https://docs.lifewellapp.com/ur/compare/journey/): Journey سے LifeWell پر آنے کا طریقہ اور دونوں کی قیمت، 31 دسمبر 2026 کو جانچی ہوئی۔ Journey خفیہ کردہ ڈائری ہے؛ LifeWell میں لوگ اور ملاقاتیں بھی ہیں۔
+- [‏Tinybeans سے LifeWell پر آنا](https://docs.lifewellapp.com/ur/compare/tinybeans/): Tinybeans سے LifeWell پر آنے کا طریقہ اور دونوں کی قیمت، 31 دسمبر 2026 کو جانچی ہوئی۔ Tinybeans بچے کی تصویری ڈائری ہے؛ LifeWell پورے خاندان کا ہے۔
+- [‏Monica سے LifeWell پر آنا](https://docs.lifewellapp.com/ur/compare/monica/): Monica سے LifeWell پر آنے کا طریقہ اور دونوں کی قیمت، 31 دسمبر 2026 کو جانچی ہوئی۔ Monica اپنے سرور پر چلتا ہے؛ LifeWell میں یادیں اور صحت بھی ہے۔
+- [‏Mesh سے LifeWell پر آنا](https://docs.lifewellapp.com/ur/compare/mesh/): Mesh سے LifeWell پر آنے کا طریقہ اور دونوں کی قیمت، 31 دسمبر 2026 کو جانچی ہوئی۔ Mesh بڑے حلقے سے رابطہ تازہ رکھتا ہے؛ LifeWell قریبی لوگوں کا ہے۔
+- [‏Dex سے LifeWell پر آنا](https://docs.lifewellapp.com/ur/compare/dex/): Dex سے LifeWell پر آنے کا طریقہ اور دونوں کی قیمت، 31 دسمبر 2026 کو جانچی ہوئی۔ LinkedIn اور ای میل کو Dex سنک کرتا ہے؛ LifeWell آپ کے قریبی لوگوں کا ہے۔
+- [‏Covve سے LifeWell پر آنا](https://docs.lifewellapp.com/ur/compare/covve/): Covve سے LifeWell پر آنے کا طریقہ اور دونوں کی قیمت، 31 دسمبر 2026 کو جانچی ہوئی۔ Covve بزنس کارڈ اسکین کرتا ہے؛ LifeWell خاندان اور دوستوں کا ہے۔
+- [‏Cloze سے LifeWell پر آنا](https://docs.lifewellapp.com/ur/compare/cloze/): Cloze سے LifeWell پر آنے کا طریقہ اور دونوں کی قیمت، 31 دسمبر 2026 کو جانچی ہوئی۔ Cloze آپ کا اِن باکس خود پڑھتا ہے؛ LifeWell میں صرف آپ کا لکھا ہوا ہے۔
+- [‏Notion سے LifeWell پر آنا](https://docs.lifewellapp.com/ur/compare/notion/): Notion سے LifeWell پر آنے کا طریقہ اور دونوں کی قیمت، 31 دسمبر 2026 کو جانچی ہوئی۔ Notion آپ کو خود بنانا پڑتا ہے؛ LifeWell پہلے سے ترتیب میں ہے۔
+- [‏Evernote سے LifeWell پر آنا](https://docs.lifewellapp.com/ur/compare/evernote/): Evernote سے LifeWell پر آنے کا طریقہ اور دونوں کی قیمت، 31 دسمبر 2026 کو جانچی ہوئی۔ Evernote صرف نوٹس کا ہے؛ LifeWell انہیں لوگوں کے ساتھ رکھتا ہے۔
+- [‏Todoist سے LifeWell پر آنا](https://docs.lifewellapp.com/ur/compare/todoist/): Todoist سے LifeWell پر آنے کا طریقہ اور دونوں کی قیمت، 31 دسمبر 2026 کو جانچی ہوئی۔ Todoist آج کے کاموں کی فہرست ہے؛ LifeWell میں ایسی کوئی فہرست نہیں۔
+- [‏TickTick سے LifeWell پر آنا](https://docs.lifewellapp.com/ur/compare/ticktick/): TickTick سے LifeWell پر آنے کا طریقہ اور دونوں کی قیمت، 31 دسمبر 2026 کو جانچی ہوئی۔ TickTick میں کام اور عادتیں ہیں؛ LifeWell میں کاموں کی فہرست نہیں۔
+- [‏Any.do سے LifeWell پر آنا](https://docs.lifewellapp.com/ur/compare/any-do/): Any.do سے LifeWell پر آنے کا طریقہ اور دونوں کی قیمت، 31 دسمبر 2026 کو جانچی ہوئی۔ Any.do گھر کے کام اور سودا بانٹتا ہے؛ LifeWell میں کاموں کی فہرست نہیں۔
+- [‏Obsidian سے LifeWell پر آنا](https://docs.lifewellapp.com/ur/compare/obsidian/): Obsidian سے LifeWell پر آنے کا طریقہ اور دونوں کی قیمت، 31 دسمبر 2026 کو جانچی ہوئی۔ Obsidian میں نوٹس سادہ فائلیں ہیں؛ LifeWell میں ترتیب والا ریکارڈ۔
+- [‏Medisafe سے LifeWell پر آنا](https://docs.lifewellapp.com/ur/compare/medisafe/): Medisafe سے LifeWell پر آنے کا طریقہ اور دونوں کی قیمت، 31 دسمبر 2026 کو جانچی ہوئی۔ Medisafe وقت پر دوا کے لیے بنا ہے؛ LifeWell کا ریکارڈ زیادہ وسیع ہے۔
+- [‏MyTherapy سے LifeWell پر آنا](https://docs.lifewellapp.com/ur/compare/mytherapy/): MyTherapy سے LifeWell پر آنے کا طریقہ اور دونوں کی قیمت، 31 دسمبر 2026 کو جانچی ہوئی۔ MyTherapy خوراک یاد دلاتا ہے؛ LifeWell میں لوگ اور لمحے بھی ہیں۔
+- [‏CareClinic سے LifeWell پر آنا](https://docs.lifewellapp.com/ur/compare/careclinic/): CareClinic سے LifeWell پر آنے کا طریقہ اور دونوں کی قیمت، 31 دسمبر 2026 کو جانچی ہوئی۔ CareClinic ایک لمبی بیماری سنبھالتا ہے؛ LifeWell پوری زندگی۔
+- [‏Bearable سے LifeWell پر آنا](https://docs.lifewellapp.com/ur/compare/bearable/): Bearable سے LifeWell پر آنے کا طریقہ اور دونوں کی قیمت، 31 دسمبر 2026 کو جانچی ہوئی۔ Bearable مہینوں کی علامات دکھاتا ہے؛ LifeWell میں پہلے لوگ ہیں۔
+- [‏Apple Health سے LifeWell پر آنا](https://docs.lifewellapp.com/ur/compare/apple-health/): Apple Health سے LifeWell پر آنے کا طریقہ اور دونوں کی قیمت، 31 دسمبر 2026 کو جانچی ہوئی۔ Apple Health گھڑی سے پڑھتا ہے؛ LifeWell ویب اور Android پر ہے۔
+- [‏MyChart سے LifeWell پر آنا](https://docs.lifewellapp.com/ur/compare/mychart/): MyChart سے LifeWell پر آنے کا طریقہ اور دونوں کی قیمت، 31 دسمبر 2026 کو جانچی ہوئی۔ MyChart ایک Epic کلینک کا ریکارڈ دکھاتا ہے؛ LifeWell آپ کا اپنا ہے۔
+- [‏Withings+‎ سے LifeWell پر آنا](https://docs.lifewellapp.com/ur/compare/withings-plus/): Withings+‎ سے LifeWell پر آنے کا طریقہ اور دونوں کی قیمت، 31 دسمبر 2026 کو جانچی ہوئی۔ Withings+‎ ترازو اور گھڑی کی پیمائشوں سے روز کے اسکور بناتا ہے۔
+- [‏Evergreen Life سے LifeWell پر آنا](https://docs.lifewellapp.com/ur/compare/evergreen-life/): Evergreen Life سے LifeWell پر آنے کا طریقہ اور دونوں کی قیمت، 31 دسمبر 2026 کو جانچی ہوئی۔ انگلینڈ کے GP ریکارڈ اور نسخے Evergreen Life میں آتے ہیں۔
+- [‏Elfie سے LifeWell پر آنا](https://docs.lifewellapp.com/ur/compare/elfie/): Elfie سے LifeWell پر آنے کا طریقہ اور دونوں کی قیمت، 31 دسمبر 2026 کو جانچی ہوئی۔ Elfie صحت مند قدموں پر سکے دیتا ہے؛ LifeWell سادہ ریکارڈ رکھتا ہے۔
+- [‏One Medical سے LifeWell پر آنا](https://docs.lifewellapp.com/ur/compare/one-medical/): One Medical سے LifeWell پر آنے کا طریقہ اور دونوں کی قیمت، 31 دسمبر 2026 کو جانچی ہوئی۔ One Medical امریکا کا کلینک ہے؛ LifeWell آپ کا اپنا ریکارڈ۔
 
-## شروع کریں
+## شروعات
 
-- [LifeWell کے ساتھ آغاز](https://docs.lifewellapp.com/ur/category/get-started): LifeWell کھولیں، Google سے لاگ اِن کریں، اور جانیں کہ پہلی پانچ اسکرینیں کیا پوچھتی ہیں، ویب یا Android پر، ایک مختصر دورے اور صفحات کے تعارف کے ساتھ۔
-- [ویب پر LifeWell استعمال کریں](https://docs.lifewellapp.com/ur/getting-started/install-web): کسی بھی نئے براؤزر میں LifeWell کھولیں اور ریکارڈ شروع کرنے کے لیے Google سے لاگ اِن کریں۔ نہ ڈاؤن لوڈ، نہ پاس ورڈ فارم، اور پہلے کچھ ترتیب دینے کی ضرورت نہیں۔
-- [Android پر LifeWell انسٹال کریں](https://docs.lifewellapp.com/ur/getting-started/install-android): Android پر LifeWell اسی ویب ایپ کا Capacitor بلڈ ہے۔ Google Play سے حاصل کریں، Google سے لاگ اِن کریں؛ ریکارڈ وہی ہو گا جو ویب ورژن پڑھتا ہے۔
-- [پہلی بار: ترتیب کے پانچ مرحلے](https://docs.lifewellapp.com/ur/getting-started/first-run): پہلی بار لاگ اِن پر LifeWell کیا پوچھتا ہے: پانچ مختصر مرحلے، زیادہ تر چھوڑے جا سکتے ہیں، ہر جواب کیا بدلتا ہے، اور بعد میں ترتیبات میں اسے کہاں بدلیں۔
-- [ایپ کا ایک مختصر دورہ](https://docs.lifewellapp.com/ur/getting-started/tour): ڈیش بورڈ، حصوں میں بٹا مینو، اوپر کی پٹی، اور وہ واحد سیٹنگ جو LifeWell کی شکل بدلتی ہے: چیزیں کہاں ہیں، ڈھونڈنے سے پہلے ہی۔
-- [صفحے کی رہنمائی اور عملی تعارف](https://docs.lifewellapp.com/ur/getting-started/tours-and-walkthrough): LifeWell سیکھنے کے دو طریقے: اوپر کی پٹی کے بٹن سے صفحے کا مختصر دورہ، اور LifeWell کیسے کام کرتا ہے، اصل ایپ اسکرین شاٹس والی چھ اسکرینیں۔
+- [LifeWell کے ساتھ شروعات](https://docs.lifewellapp.com/ur/category/get-started/): LifeWell کھولیں، Google سے سائن اِن کریں، اور جانیں کہ ویب یا Android پر پہلی چھ اسکرینیں کیا پوچھتی ہیں۔ ساتھ مختصر تعارف اور پوری ایپ پر ایک نظر۔
+- [ویب پر LifeWell استعمال کریں](https://docs.lifewellapp.com/ur/getting-started/install-web/): کسی بھی جدید براؤزر میں LifeWell کھولیں، Google سے سائن اِن کریں اور اپنا ریکارڈ شروع کریں۔ نہ ڈاؤن لوڈ، نہ پاس ورڈ کا فارم، نہ پہلے سے کچھ طے کرنا۔
+- [‏Android پر LifeWell انسٹال کریں](https://docs.lifewellapp.com/ur/getting-started/install-android/): Android پر LifeWell وہی ایپ ہے جو ویب پر ہے، Capacitor سے بنی ہوئی۔ Google Play سے لیں، Google سے سائن اِن کریں؛ ریکارڈ وہی کھلتا ہے جو ویب پر ہے۔
+- [پہلا استعمال: ابتدائی ترتیب کے چھ مراحل](https://docs.lifewellapp.com/ur/getting-started/first-run/): پہلی بار سائن اِن کرنے پر LifeWell کیا پوچھتا ہے: چھ مختصر مراحل، کوئی سوال لازمی نہیں، کس جواب سے کیا بدلتا ہے، اور بعد میں اسے ترتیبات میں کہاں بدلیں۔
+- [‏LifeWell ایپ کا مختصر تعارف](https://docs.lifewellapp.com/ur/getting-started/tour/): آج کا صفحہ، حصوں میں بٹا ہوا مینو، اوپر کی پٹی، اور وہ ایک جگہ جہاں سے LifeWell کا ظاہری انداز بدلتا ہے: ڈھونڈنے سے پہلے دیکھ لیں کہ کیا کہاں ہے۔
+- [صفحے کا تعارف اور پوری ایپ پر ایک نظر](https://docs.lifewellapp.com/ur/getting-started/tours-and-walkthrough/): LifeWell کو جاننے کے دو طریقے: اوپر کی پٹی کے بٹن سے صفحے کا مختصر تعارف، اور ’LifeWell کیسے کام کرتا ہے‘، ایپ کی اصل تصویروں والی چھ اسکرینیں۔
 
-## سات شعبے
+## سات حصے
 
-- [LifeWell ریکارڈ کے سات حصے](https://docs.lifewellapp.com/ur/domains/overview): آپ کے گرد سات حصے: پہلے لوگ، پھر یادیں، روزمرہ اور شیئرنگ، اور ان کے گرد صحت، ذہن اور زندگی کے مراحل۔ چھ بند کیے جا سکتے ہیں، شیئرنگ کبھی نہیں۔
-- [لوگ: خاندان، دوست اور کام](https://docs.lifewellapp.com/ur/domains/people): جہاں سے LifeWell شروع ہوتا ہے: آپ، اہم لوگ اور ان کے بارے میں جو آپ جانتے ہیں۔ خاندان اور کام کے شجرے، رشتے، جگہیں، پیغامات، کمیونٹی اور ڈائریکٹریاں۔
-- [یادیں: تصاویر، البم اور کیپشن](https://docs.lifewellapp.com/ur/domains/memories): تصاویر، البم، ایک اسکریپ بک، اور وہ کیپشن، تاریخیں اور لوگ جو بعد میں انہیں سمجھنے کے قابل بناتے ہیں، جبکہ فائلیں آپ کی اپنی Google Drive میں رہتی ہیں۔
-- [روزمرہ: کیلنڈر، نوٹس اور فہرستیں](https://docs.lifewellapp.com/ur/domains/everyday): کیلنڈر، ملاقاتیں، نوٹس، محفوظ جگہیں، یاد دہانیاں اور خریداری کی فہرست: عام ہفتہ جو باقی سب کو تھامے رکھتا ہے، اور وہ حصہ جو لوگ سب سے زیادہ کھولتے ہیں۔
-- [شیئرنگ: کون کیا پڑھ سکتا ہے، کب تک](https://docs.lifewellapp.com/ur/domains/sharing): واحد حصہ جسے بند نہیں کیا جا سکتا۔ لنک میں کیا ہو سکتا ہے، اسے کون دیکھ سکتا ہے، دوسرے شخص کو کیا نظر آتا ہے، اشتراک کیسے ختم ہوتا ہے اور آپ کے ریکارڈ سے کیا باہر نہیں جاتا۔
-- [صحت: ٹریکر، دوائیں اور کھانا](https://docs.lifewellapp.com/ur/domains/health): اندراجات، ادویات، خوراک اور کھانے، ورزش اور حالتیں — آپ کی زندگی کے لوگوں کے گرد ایک شعبہ، اگر آپ چاہیں؛ LifeWell کا مرکزی مقصد نہیں۔
-- [ذہن: ڈائری، سانس اور نیند کی آوازیں](https://docs.lifewellapp.com/ur/domains/mind): ایک ڈائری، رہنمائی والی سانس اور نیند کی آوازیں، موڈ، شکرگزاری اور میز پر تندرستی، وہاں رکھی ہوئی جہاں آپ انہیں دوبارہ پڑھ سکیں۔ اس حصے میں کسی چیز کو نمبر نہیں ملتے۔
-- [زندگی کے مراحل: ماہواری، حمل اور ابتدائی سال](https://docs.lifewellapp.com/ur/domains/stages): ماہواری، حمل کی کوشش، بیضہ ریزی، PCOS، سن یاس، حمل اور بچے کے ابتدائی سال؛ چھ اسکرینیں جن کی فہرست آپ کی پروفائل کا ایک جواب طے کرتا ہے۔
+- [‏LifeWell ریکارڈ کے سات حصے](https://docs.lifewellapp.com/ur/domains/overview/): آپ کے گرد سات حصے: سب سے پہلے لوگ، پھر یادیں، روزمرہ اور شیئرنگ، اور ان کے گرد صحت، ذہن اور زندگی کے مراحل۔ چھ آف ہو سکتے ہیں، شیئرنگ کبھی نہیں۔
+- [لوگ: خاندان، دوست اور کام](https://docs.lifewellapp.com/ur/domains/people/): LifeWell یہیں سے شروع ہوتا ہے: آپ، آپ کے اہم لوگ اور ان کی باتیں۔ خاندان اور کام کے شجرے، رابطے، جگہیں، پیغامات، کمیونٹی اور فہرستیں۔
+- [یادیں: تصویریں، کیپشن اور اسکریپ بک](https://docs.lifewellapp.com/ur/domains/memories/): تصویریں، اسکریپ بک، اور وہ کیپشن، تاریخیں اور لوگ جن سے یہ برسوں بعد بھی سمجھ آئیں۔ فائلیں آپ کی اپنی Google Drive میں رہتی ہیں۔
+- [روزمرہ: کیلنڈر، نوٹس اور فہرستیں](https://docs.lifewellapp.com/ur/domains/everyday/): کیلنڈر، ملاقاتیں، نوٹس، محفوظ جگہیں، یاد دہانیاں اور خریداری کی فہرست: وہ عام سا ہفتہ جو باقی سب کو سنبھالے رکھتا ہے۔
+- [شیئرنگ: کون کیا پڑھ سکتا ہے، اور کب تک](https://docs.lifewellapp.com/ur/domains/sharing/): واحد حصہ جس کا کوئی سوئچ نہیں: رابطے والے شخص کی سطح، لنک میں کیا آ سکتا ہے، دوسرے کو کیا نظر آتا ہے، اسے کیسے ختم کریں، اور کیا کبھی باہر نہیں جاتا۔
+- [صحت: ٹریکرز، دوائیں اور کھانے](https://docs.lifewellapp.com/ur/domains/health/): ٹریکرز، دوائیں، کھانا اور غذا، ورزش اور بیماریاں — آپ کی زندگی کے لوگوں کے گرد ایک حصہ، جو اگر آپ چاہیں تو موجود ہے، اور ایپ کا اصل مقصد نہیں۔
+- [ذہن: ڈائری، سانس اور میز پر تندرستی](https://docs.lifewellapp.com/ur/domains/mind/): ڈائری، شکرگزاری، خواب، سانس کی مشق اور میز پر تندرستی، ایسی جگہ جہاں انہیں دوبارہ پڑھا جا سکے۔ اس حصے میں کسی چیز کو نمبر نہیں دیے جاتے۔
+- [زندگی کے مراحل: ماہواری، بچہ اور شروع کے سال](https://docs.lifewellapp.com/ur/domains/stages/): ماہواری، حمل کی کوشش، بیضہ خارج ہونا، PCOS، سنِ یاس اور دودھ پلانا: چھ اسکرینیں، جو پروفائل کے ایک جواب سے طے ہوتی ہیں، اور بچے کا ریکارڈ۔
 
-## خصوصیات
+## سہولتیں
 
-- [ہر حصے میں چلنے والی سہولتیں](https://docs.lifewellapp.com/ur/category/features): LifeWell کی وہ سہولتیں جو ایک سے زیادہ حصوں میں چلتی ہیں: کیلنڈر، یاد دہانیاں، تلاش، چیٹ، ڈائریکٹریاں، ریفرلز، خریداری کی فہرست، نقشے اور اوزار۔
-- [کیلنڈر اور ملاقاتیں](https://docs.lifewellapp.com/ur/features/calendar-and-appointments): تاریخ والے واقعات اور ملاقاتیں ایک کیلنڈر میں رکھیں، ہر ملاقات پر ان سوالوں کی فہرست جو آپ پوچھنا چاہتے تھے اور ان نتائج کی جو لینے ہیں۔
-- [یاد دہانیاں: سوئچ اور خاموش اوقات](https://docs.lifewellapp.com/ur/features/reminders): LifeWell آپ کو کیا، کب اور کس آلے پر بھیج سکتا ہے؛ تین مرکزی سوئچ، خاموش اوقات، اور Android سے عین وقت کے الارم کی اجازت نہ مانگنے کی وجہ۔
-- [اپنے پورے ریکارڈ میں تلاش](https://docs.lifewellapp.com/ur/features/search): اپنے ریکارڈ، ان گفتگوؤں جن میں آپ شریک ہیں، اور ان گروپوں کی پوسٹس میں تلاش کریں جن میں آپ شامل ہوئے ہیں۔ ہر نتیجے پر اس کی شیئرنگ کے معمول کے اصول لاگو رہتے ہیں۔
-- [کمیونٹی اور گفتگو](https://docs.lifewellapp.com/ur/features/community-and-chats): تحریروں اور جوابوں والے گروپ، جڑے ہوئے اکاؤنٹس کے درمیان پیغامات، بلاک کرنے کا اختیار، اور شکایت کا ایسا راستہ جو لکھنے والے کو شکایت کنندہ کا نام نہیں بتاتا۔
-- [ماہرین کی ڈائریکٹری](https://docs.lifewellapp.com/ur/features/professionals): ان ماہرین کی ڈائریکٹری جنہوں نے خود کو درج کیا۔ رجسٹر کی جانچ صرف دکھائے گئے نام اور نمبر کی تصدیق کرتی ہے۔ یہاں کوئی ریٹنگ نہیں اور ہم کسی شخص کی سفارش نہیں کرتے۔
-- [خون کا عطیہ: عطیہ دہندگان کی ڈائریکٹری](https://docs.lifewellapp.com/ur/features/blood-donation): عطیہ دہندگان کی عوامی ڈائریکٹری جو خون کا گروپ اور علاقہ دکھاتی ہے مگر فون نمبر کبھی نہیں، ان تک پہنچنے والی درخواستیں، اور رابطے کی اجازت جو آپ واپس لے سکتے ہیں۔
-- [دعوتی پروگرام](https://docs.lifewellapp.com/ur/features/referrals): کسی کو مدعو کریں: ہر تصدیق شدہ سائن اپ پوائنٹس اور ایک بیج دیتا ہے، اور ایک حد کے بعد ادا شدہ پلان کا ایک مہینہ۔ ہر عدد ایڈمن سیٹنگ ہے، مقررہ قدر نہیں۔
-- [کھانوں اور ترکیبوں سے خریداری کی فہرست](https://docs.lifewellapp.com/ur/features/shopping-list): آپ کے کھانے کے منصوبے، محفوظ کھانے یا ترکیب سے بنی، یا ہاتھ سے لکھی خریداری کی فہرست، دکان پر نشان لگی اور سادہ متن میں شیئر کی گئی، جس کے لیے اکاؤنٹ ضروری نہیں۔
-- [نقشے اور جگہیں: کنکشنز کا منظر](https://docs.lifewellapp.com/ur/features/maps): کنکشنز کا منظر یادوں، نوٹس، لوگوں، واقعات اور آپ کی محفوظ جگہوں کے ناموں کو جوڑتا ہے، جو اصل ریکارڈ سے پڑھے جاتے ہیں۔ مقام کی تاریخ ایک الگ اختیار ہے۔
-- [ٹولز اور کیلکولیٹر](https://docs.lifewellapp.com/ur/features/tools): LifeWell آپ کے صحت اور خاندان کے ریکارڈ رکھتا ہے اور ایک بار کے کیلکولیٹرز کے لیے ZTools کی طرف بھیجتا ہے، جو ایک الگ اور دیکھ بھال والی سائٹ ہے۔ پرانے کیلکولیٹر پتے وہیں جاتے ہیں۔
+- [ہر حصے میں کام آنے والی سہولتیں](https://docs.lifewellapp.com/ur/category/features/): LifeWell کی وہ سہولتیں جو ایک سے زیادہ حصوں میں کام آتی ہیں: کیلنڈر، یاد دہانیاں، تلاش، گفتگوئیں، لوگوں کی فہرستیں، دعوتی پروگرام، خریداری، نقشے اور ٹولز۔
+- [کیلنڈر اور ملاقاتیں](https://docs.lifewellapp.com/ur/features/calendar-and-appointments/): ملاقاتوں، یاد دہانیوں، سالگرہوں، ماہواری کے دنوں اور دواؤں کا ایک ہی کیلنڈر، ساتھ وہ سوال جو ملاقات میں پوچھنے تھے اور یہ کہ وہاں کیا طے پایا۔
+- [یاد دہانیاں: سوئچ اور خاموش اوقات](https://docs.lifewellapp.com/ur/features/reminders/): LifeWell آپ کو کیا بھیج سکتا ہے، کب، اور کس ڈیوائس پر — تین بڑے سوئچ، خاموش اوقات، اور ٹھیک ٹھیک وقت والے الارم کی اجازت کیوں کبھی نہیں مانگی جاتی۔
+- [اپنے ریکارڈ، گفتگوؤں اور گروپوں میں تلاش](https://docs.lifewellapp.com/ur/features/search/): اپنے ریکارڈ میں، اپنی گفتگوؤں میں، اور اُن گروپوں کی پوسٹوں میں تلاش کریں جن کے آپ رکن ہیں۔ ہر نتیجے پر شیئرنگ کے اصول وہی رہتے ہیں۔
+- [کمیونٹی اور گفتگوئیں](https://docs.lifewellapp.com/ur/features/community-and-chats/): پوسٹس اور جوابوں والے گروپ، رابطے والے دو لوگوں کے پیغامات، بلاک کرنا، اور ایسی نگرانی جو لکھنے والے کو کبھی نہیں بتاتی کہ رپورٹ کس نے کی۔
+- [پیشہ ور افراد کی ڈائریکٹری](https://docs.lifewellapp.com/ur/features/professionals/): اُن پیشہ ور افراد کی ڈائریکٹری جنہوں نے خود اپنا نام درج کیا۔ رجسٹر کی جانچ صرف دکھائے گئے نمبر اور نام کی تصدیق ہے۔ نہ ریٹنگ ہے، نہ کسی کی سفارش۔
+- [خون کا عطیہ: خون دینے والوں کی فہرست](https://docs.lifewellapp.com/ur/features/blood-donation/): خون دینے والوں کی ایسی فہرست جس میں بلڈ گروپ اور علاقہ نظر آتا ہے، فون نمبر کبھی نہیں۔ ہر شخص خود جواب دیتا ہے اور اپنی دی ہوئی معلومات واپس لے سکتا ہے۔
+- [دعوتی پروگرام](https://docs.lifewellapp.com/ur/features/referrals/): کسی کو دعوت دیں: تصدیق شدہ اکاؤنٹ پر پوائنٹس اور ایک نشان ملتا ہے، اور گنتی پوری ہونے پر بامعاوضہ پلان کا مہینہ۔ ہر عدد انتظامیہ کی ترتیب ہے۔
+- [کھانے کے منصوبے سے خریداری کی فہرست](https://docs.lifewellapp.com/ur/features/shopping-list/): ہفتے کے طے شدہ کھانوں اور آپ کی خود شامل کی ہوئی چیزوں سے بنی فہرست: دکان میں نشان لگائیں، اور سادہ متن میں شیئر کریں جسے اکاؤنٹ نہیں چاہیے۔
+- [نقشے اور جگہیں: ’رابطے‘ کا صفحہ](https://docs.lifewellapp.com/ur/features/maps/): ’رابطے‘ کا صفحہ یادوں، نوٹس، لوگوں، کیلنڈر اور محفوظ جگہوں کے ناموں کو اصل ریکارڈ سے پڑھ کر جوڑتا ہے۔ مقام کی تاریخ الگ ہے، اور شروع میں آف۔
+- [ٹولز اور کیلکولیٹر](https://docs.lifewellapp.com/ur/features/tools/): LifeWell آپ کا صحت اور خاندان کا ریکارڈ رکھتا ہے، اور ایک بار کے حساب کے لیے ZTools کا لنک دیتا ہے، جو الگ سائٹ ہے۔ پرانے پتے وہیں لے جاتے ہیں۔
 
 ## وائٹ لیبل اور لائسنس
 
-- [وائٹ لیبل اور لائسنس](https://docs.lifewellapp.com/ur/white-label/overview): وائٹ لیبل لائسنس سے کوئی ادارہ LifeWell کو اپنے نام، لوگو اور رنگوں میں پیش کر سکتا ہے۔ ہم اسے آپ کے ڈومین پر ہوسٹ کرتے ہیں اور آپ کے لیے تازہ رکھتے ہیں۔
-- [ہر پلیٹ فارم پر کیا ملتا ہے](https://docs.lifewellapp.com/ur/white-label/what-you-get): ویب اور Android پر LifeWell وائٹ لیبل لائسنس کیا دیتا ہے: آپ کا ڈومین، نام، لوگو اور رنگ، ہوسٹنگ اور اپ ڈیٹس، اور ہمیں آپ سے کیا چاہیے۔
-- [لائسنس یافتہ کاپی قائم کرنا](https://docs.lifewellapp.com/ur/white-label/setup): ادائیگی سے آپ کے نام والی چلتی LifeWell نقل تک کے مرحلے: Wise منتقلی، لائسنس ای میل اور اس کا سرٹیفکیٹ، آپ کا ڈومین اور برانڈ، پھر ڈیپلائے۔
-- [اپ ڈیٹس اور تجدید](https://docs.lifewellapp.com/ur/white-label/updates-and-renewals): ہر LifeWell لائسنس اور خریداری میں خریداری کے دن سے چھ مہینے کی اپ ڈیٹس شامل ہیں: اپ ڈیٹ کسے کہا جاتا ہے، اور لائسنس کلید سے تجدید کیسے کریں۔
-- [LifeWell وائٹ لیبل لائسنس کی تصدیق](https://docs.lifewellapp.com/ur/white-label/verify-a-licence): جانچیں کہ LifeWell کی کوئی نقل لائسنس یافتہ ہے، اس کی لائسنس کلید یا اس کی ویب سائٹ کی فائل سے۔ جواب ہماری لائسنس سروس سے آتا ہے، نقل سے کبھی نہیں۔
-- [وائٹ لیبل سے متعلق سوالات](https://docs.lifewellapp.com/ur/white-label/faq): LifeWell کا لائسنس لینے سے پہلے ادارے جو پوچھتے ہیں ان کے جواب: کیا سورس کوڈ ساتھ آتا ہے، خصوصی حق، iOS، اپ ڈیٹس، اور شروع کرنے کے لیے ہمیں کیا چاہیے۔
+- [وائٹ لیبل اور لائسنس](https://docs.lifewellapp.com/ur/white-label/overview/): LifeWell کا وائٹ لیبل لائسنس ادارے کو LifeWell اپنے نام، لوگو اور رنگوں کے ساتھ دینے دیتا ہے۔ ہم اسے آپ کے ڈومین پر چلاتے ہیں اور اپ ڈیٹ رکھتے ہیں۔
+- [ہر پلیٹ فارم پر کیا ملتا ہے](https://docs.lifewellapp.com/ur/white-label/what-you-get/): LifeWell کے وائٹ لیبل لائسنس میں ویب اور Android پر کیا ملتا ہے: آپ کا ڈومین، نام، لوگو اور رنگ، ہوسٹنگ اور اپ ڈیٹس، اور ہمیں آپ سے کیا چاہیے۔
+- [لائسنس یافتہ ایپ کی تیاری](https://docs.lifewellapp.com/ur/white-label/setup/): ادائیگی سے لے کر آپ کے نام والی چلتی ہوئی LifeWell ایپ تک: Wise منتقلی، لائسنس کی ای میل اور سرٹیفکیٹ، آپ کا ڈومین، نام اور لوگو، اور ایپ کا اجرا۔
+- [اپ ڈیٹس اور تجدید](https://docs.lifewellapp.com/ur/white-label/updates-and-renewals/): LifeWell کے ہر لائسنس اور مکمل خریداری میں خریداری کے دن سے چھ ماہ کی اپ ڈیٹس شامل ہیں: اپ ڈیٹ کیا ہوتی ہے، اور لائسنس کلید سے تجدید کیسے ہوتی ہے۔
+- [‏LifeWell کے وائٹ لیبل لائسنس کی تصدیق](https://docs.lifewellapp.com/ur/white-label/verify-a-licence/): لائسنس کلید یا ویب سائٹ کی فائل سے جانچیں کہ LifeWell کی کوئی ایپ لائسنس یافتہ ہے یا نہیں۔ جواب ہماری لائسنس سروس سے آتا ہے، اُس ایپ سے کبھی نہیں۔
+- [وائٹ لیبل کے بارے میں سوال](https://docs.lifewellapp.com/ur/white-label/faq/): LifeWell کا لائسنس لینے سے پہلے اداروں کے سوال: کیا سورس کوڈ ساتھ ملتا ہے، کیا لائسنس صرف ایک کے لیے ہے، iOS، اپ ڈیٹس، اور شروع میں کیا چاہیے۔
 
 ## آپ کا ڈیٹا
 
-- [آپ کا ڈیٹا: برآمد، مٹانا اور جگہ](https://docs.lifewellapp.com/ur/category/your-data): LifeWell میں آپ کا ڈیٹا: JSON، CSV یا PDF میں نقل کیسے برآمد کریں، اکاؤنٹ یا کوئی حصہ کیسے مٹائیں، اور آپ کے ریکارڈ کا ہر حصہ کہاں رکھا جاتا ہے۔
-- [اپنے LifeWell ریکارڈ کی نقل برآمد کریں](https://docs.lifewellapp.com/ur/your-data/export): اپنے LifeWell ریکارڈ کی کوئی مدت JSON یا CSV کی zip فائل میں برآمد کریں، یا PDF خلاصہ بنائیں۔ ہر ٹیبل کی حد فی برآمد فائل 5,000 قطاریں ہے۔
-- [اپنا LifeWell ریکارڈ یا کوئی حصہ مٹائیں](https://docs.lifewellapp.com/ur/your-data/delete): پورا اکاؤنٹ حذف کریں یا سات میں سے ایک شعبہ ہٹا کر باقی محفوظ رکھیں۔ ہر اختیار کیا ہٹاتا اور کیا برقرار رکھتا ہے، اور آج اس کی حالت کیا ہے۔
-- [آپ کا ریکارڈ کہاں رہتا ہے؟](https://docs.lifewellapp.com/ur/your-data/where-it-lives): آپ کا ریکارڈ Postgres ڈیٹابیس میں، تصاویر آپ کی اپنی Google Drive میں، اور آف لائن اندراجات فعال ہوں تو چند فوری اندراجات عارضی طور پر آلے پر رہتے ہیں۔
+- [آپ کا ڈیٹا: برآمد، حذف اور اس کی جگہ](https://docs.lifewellapp.com/ur/category/your-data/): LifeWell میں آپ کا ڈیٹا: JSON،‏ CSV یا PDF میں نقل کیسے برآمد کریں، اکاؤنٹ یا ایک حصہ کیسے حذف کریں، اور آپ کے ریکارڈ کی کون سی چیز کہاں رہتی ہے۔
+- [اپنے LifeWell ریکارڈ کی نقل برآمد کریں](https://docs.lifewellapp.com/ur/your-data/export/): چنی ہوئی مدت کا LifeWell ریکارڈ JSON یا CSV کی zip فائل میں برآمد کریں، یا خلاصہ PDF میں بنائیں۔ ایک فائل میں ہر جدول کی حد 5,000 قطاریں ہے۔
+- [اپنا LifeWell ریکارڈ یا اس کا ایک حصہ حذف کریں](https://docs.lifewellapp.com/ur/your-data/delete/): اپنا پورا اکاؤنٹ حذف کریں، یا سات حصوں میں سے ایک۔ ہر ایک سے کیا ہٹتا ہے، کیا جان بوجھ کر رکھا جاتا ہے، اور حذف کرنا کہاں تک نہیں پہنچتا۔
+- [آپ کا ریکارڈ کہاں رہتا ہے](https://docs.lifewellapp.com/ur/your-data/where-it-lives/): ریکارڈ Postgres ڈیٹابیس میں، تصویریں آپ کی Google Drive میں، ریکارڈنگز فائلیں رکھنے کی ہماری سروس میں، اور رکے ہوئے فوری اندراجات آپ کی ڈیوائس پر۔
 
 ## یہ کیسے کام کرتا ہے
 
-- [LifeWell اندر سے کیسے کام کرتا ہے](https://docs.lifewellapp.com/ur/category/how-it-works): LifeWell اندر سے کیسے کام کرتا ہے: ساخت، ڈیٹا ماڈل، رازداری اور سلامتی، آف لائن رویہ، ظاہری شکل کا پینل، زبان اور اکائیاں۔
-- [ساخت: LifeWell میں کیا کہاں چلتا ہے](https://docs.lifewellapp.com/ur/concepts/architecture): Postgres کے اوپر ایک سٹیٹک سنگل پیج ایپ، اور edge فنکشن صرف وہاں جہاں براؤزر کو کچھ نہیں رکھنا چاہیے: کیا کہاں چلتا ہے، اور ہمارا اپنا سرور کیوں نہیں ہے۔
-- [LifeWell ریکارڈ کے پیچھے ڈیٹا ماڈل](https://docs.lifewellapp.com/ur/concepts/data-model): LifeWell ایک زندگی کو Postgres میں کیسے رکھتا ہے: ہر خیال کے لیے ایک ٹیبل، ہر ٹریکر کے پیچھے ایک ہی سٹور، اور وہ تین فیصلے جو اوپر بنی ہر چیز کو شکل دیتے ہیں۔
-- [رازداری اور حفاظت](https://docs.lifewellapp.com/ur/concepts/privacy-and-security): آپ کی ڈیوائس سے کیا باہر جاتا ہے اور کیا نہیں: بغیر پاس ورڈ Google لاگ اِن، ہر قطار پر ڈیٹابیس کے اصول، صاف کیے گئے اینالیٹکس، اور وہ دعوے جو LifeWell نہیں کرتا۔
-- [آف لائن اور ہم آہنگی: جب کنکشن ٹوٹ جائے](https://docs.lifewellapp.com/ur/concepts/offline-and-sync): کنکشن ٹوٹنے پر LifeWell ایپ روک دیتا ہے اور واپسی پر بغیر ری لوڈ کے آگے بڑھتا ہے، اور تب تک فوری اندراج اسی ڈیوائس پر رکھنے کا اختیار بھی دیتا ہے۔
-- [ظاہری شکل: تھیم، رنگ، متن اور حرکت](https://docs.lifewellapp.com/ur/concepts/appearance): تھیم، رنگ، گولائی، گنجائش، متن کا سائز، فونٹ، سطح اور حرکت کے لیے ایک ہی پینل۔ پہلی جھلک سے پہلے لاگو ہوتا ہے۔
-- [دس زبانیں، اور زبان سے الگ اکائیاں](https://docs.lifewellapp.com/ur/concepts/language-and-units): LifeWell ایپ، دستاویز اور ایکسٹینشن میں دس زبانیں دیتا ہے، عربی اور اردو کے لیے دائیں سے بائیں ترتیب کے ساتھ۔ اکائیاں زبان سے الگ رہتی ہیں۔
+- [LifeWell اندر سے کیسے کام کرتا ہے](https://docs.lifewellapp.com/ur/category/how-it-works/): LifeWell اندر سے کیسے کام کرتا ہے: تکنیکی ساخت، ڈیٹا ماڈل، رازداری اور سیکیورٹی، انٹرنیٹ نہ ہو تو کیا ہوتا ہے، ظاہری انداز، زبان اور اکائیاں۔
+- [تکنیکی ساخت: LifeWell میں کیا کہاں چلتا ہے](https://docs.lifewellapp.com/ur/concepts/architecture/): ایک صفحے والی اسٹیٹک ایپ، پیچھے Postgres، اور ایج فنکشنز صرف اُس کام کے لیے جو براؤزر کو نہیں دیا جا سکتا: کیا کہاں چلتا ہے، اور سرور کیوں نہیں۔
+- [‏LifeWell کے ریکارڈ کا ڈیٹا ماڈل](https://docs.lifewellapp.com/ur/concepts/data-model/): LifeWell ایک زندگی کو Postgres میں کیسے رکھتا ہے: ہر تصور کی ایک جدول، ہر ٹریکر کے پیچھے ایک ہی ذخیرہ، اور وہ تین فیصلے جن پر باقی سب کھڑا ہے۔
+- [رازداری اور سیکیورٹی](https://docs.lifewellapp.com/ur/concepts/privacy-and-security/): آپ کی ڈیوائس سے کیا باہر جاتا ہے اور کیا نہیں: پاس ورڈ کے بغیر سائن اِن، ہر قطار پر ڈیٹابیس کا اصول، چھنی ہوئی گنتی، اور وہ دعوے جو LifeWell نہیں کرتا۔
+- [آف لائن اور سنک: جب انٹرنیٹ چلا جائے](https://docs.lifewellapp.com/ur/concepts/offline-and-sync/): انٹرنیٹ جائے تو LifeWell رک جاتا ہے، اور واپس آنے پر صفحہ دوبارہ کھولے بغیر چل پڑتا ہے؛ چاہیں تو فوری اندراجات تب تک اسی ڈیوائس پر رکھیں۔
+- [ظاہری انداز: ہلکا یا گہرا، رنگ، متن اور حرکت](https://docs.lifewellapp.com/ur/concepts/appearance/): ایک نشان اور ایک پینل: انداز، رنگ، کونے، فاصلہ، متن کا سائز، حروف کا انداز، پینل اور حرکت۔ سب کچھ صفحہ نظر آنے سے پہلے لاگو ہو جاتا ہے۔
+- [دس زبانیں، اور اکائیاں ان سے الگ](https://docs.lifewellapp.com/ur/concepts/language-and-units/): LifeWell کی ایپ اور یہ دستاویزات دس زبانوں میں ہیں، اور عربی اور اردو کے صفحے دائیں سے بائیں چلتے ہیں۔ اکائیاں زبان سے الگ رہتی ہیں۔
 
 ## پلیٹ فارم
 
-- [پلیٹ فارم: ویب، Android اور مزید](https://docs.lifewellapp.com/ur/category/platforms): LifeWell کہاں چلتا ہے: نئے براؤزرز میں ویب ایپ، Google Play سے Android، تیار مگر غیر شائع شدہ ایکسٹینشن، اور iOS ایپ کیوں ہٹائی گئی۔
-- [ویب پر LifeWell: براؤزر اور حدیں](https://docs.lifewellapp.com/ur/platforms/web): نئے Chrome، Edge، Firefox یا Safari میں LifeWell استعمال کریں، Android والے اسی اکاؤنٹ سے، اور جانیں کہ براؤزر میں یاد دہانیاں، شیئرنگ اور آف لائن موڈ کیسے کام کرتے ہیں۔
-- [Android پر LifeWell: کیا توقع رکھیں](https://docs.lifewellapp.com/ur/platforms/android): Android پر LifeWell: ویب جیسی ہی ایپ اور وہی ریکارڈ، Google Play سے۔ کم از کم Android 9، مانگی جانے والی اجازتیں، مقامی یاد دہانیاں اور دستخط شدہ اپ ڈیٹس۔
-- [iOS پر LifeWell: فی الحال ہٹا دیا گیا](https://docs.lifewellapp.com/ur/platforms/ios): iOS کو 2026-07-16 کو LifeWell سے ہٹا دیا گیا: نہ iPhone ایپ، نہ TestFlight بلڈ، نہ انتظار کی فہرست۔ Apple Developer اکاؤنٹ بننے پر یہ واپس آئے گا۔
-- [LifeWell براؤزر ایکسٹینشن](https://docs.lifewellapp.com/ur/platforms/browser-extension): Chrome اور Firefox کے لیے LifeWell کا ساتھی تیار ہے مگر ابھی کسی اسٹور پر نہیں۔ یہ آپ کے براؤزر میں کیا رکھتا ہے، اور آپ کے LifeWell اکاؤنٹ سے کیسے جڑتا ہے۔
+- [پلیٹ فارم: ویب، Android اور مزید](https://docs.lifewellapp.com/ur/category/platforms/): LifeWell کہاں چلتا ہے: جدید براؤزرز میں ویب ایپ، Google Play سے Android ایپ، براؤزر ایکسٹینشن جو کبھی شائع نہیں ہوئی، اور iOS ایپ کیوں ہٹائی گئی۔
+- [ویب پر LifeWell: براؤزر اور حدیں](https://docs.lifewellapp.com/ur/platforms/web/): جدید Chrome،‏ Edge،‏ Firefox یا Safari میں LifeWell اُسی اکاؤنٹ سے چلائیں جو Android پر ہے، اور پڑھیں کہ براؤزر میں یاد دہانیاں اور شیئرنگ کیسے چلتی ہیں۔
+- [‏Android پر LifeWell: کیا کیا ملتا ہے](https://docs.lifewellapp.com/ur/platforms/android/): Google Play سے LifeWell: وہی ایپ اور وہی ریکارڈ جو ویب پر ہے۔ کم از کم Android 9، وہ اجازتیں جو یہ مانگتی ہے، ڈیوائس پر یاد دہانیاں اور دستخط شدہ اپ ڈیٹس۔
+- [‏iOS پر LifeWell: فی الحال ہٹا دیا گیا](https://docs.lifewellapp.com/ur/platforms/ios/): 16 جولائی 2026 کو LifeWell سے iOS ہٹا دیا گیا: نہ iPhone کی ایپ، نہ TestFlight، نہ انتظار کی فہرست۔ Apple Developer اکاؤنٹ ہونے پر یہ واپس آئے گا۔
+- [‏LifeWell کی براؤزر ایکسٹینشن](https://docs.lifewellapp.com/ur/platforms/browser-extension/): کبھی LifeWell کی Chrome،‏ Firefox اور Edge کے لیے ایک براؤزر ایکسٹینشن تھی، جو شائع نہیں ہوئی۔ یہاں پڑھیں کہ وہ کیا کرتی تھی اور اب کیا استعمال کریں۔
 
 ## حوالہ
 
-- [حوالہ: برآمد، پتے اور سروسز](https://docs.lifewellapp.com/ur/category/reference): LifeWell حوالہ: برآمد فائل کی شکل، ننانوے مقررہ عوامی پتے اور ان کے ری ڈائریکٹس، اور ہر بیرونی سروس جس سے ایپ بات کرتی ہے۔
-- [برآمد شدہ فائل کی ساخت](https://docs.lifewellapp.com/ur/reference/export-format): LifeWell کی برآمد شدہ فائل میں کیا ہوتا ہے: JSON کا ابتدائی حصہ، CSV آرکائیو، PDF میں چھوڑی گئی معلومات اور وہ چیزیں جو کسی شکل میں شامل نہیں ہوتیں۔
-- [وہ پتے جو نہیں بدلتے](https://docs.lifewellapp.com/ur/reference/addresses): LifeWell کے ننانوے اصل عوامی پتے دوبارہ بننے کے بعد بھی کام کرتے ہیں، اور انیس مستقل ری ڈائریکٹس منتقل شدہ لنکس کو چالو رکھتے ہیں۔
-- [بیرونی خدمات](https://docs.lifewellapp.com/ur/reference/integrations): ہر بیرونی سروس جس سے LifeWell بات کرتا ہے، Supabase سے Google لاگ اِن تک: وہ کس لیے ہے، اسے کیا ملتا ہے، اور بغیر کلید والی سروس ٹوٹنے کے بجائے کیوں چھوڑ دی جاتی ہے۔
+- [حوالہ: برآمدات، پتے، سروسز](https://docs.lifewellapp.com/ur/category/reference/): LifeWell کا حوالہ: برآمد کی فائل کا فارمیٹ، وہ عوامی پتے جو نہیں بدلتے اور ان کے ری ڈائریکٹ، اور ہر بیرونی سروس جس سے ایپ بات کرتی ہے۔
+- [برآمد کی فائل کا فارمیٹ](https://docs.lifewellapp.com/ur/reference/export-format/): LifeWell کی برآمد میں کیا ہوتا ہے، خانہ بہ خانہ اور جدول بہ جدول — JSON کا ہیڈر، CSV کی zip،‏ PDF میں کیا نہیں ہوتا، اور کیا کسی فارمیٹ میں نہیں آتا۔
+- [وہ پتے جو نہیں بدلتے](https://docs.lifewellapp.com/ur/reference/addresses/): LifeWell کے جو 96 عوامی پتے نئی تعمیر کے وقت طے ہوئے تھے، وہ اب بھی کھلتے ہیں، 44 اور ان میں جڑے ہیں، اور مستقل ری ڈائریکٹ پرانے لنکس چلاتے ہیں۔
+- [بیرونی سروسز](https://docs.lifewellapp.com/ur/reference/integrations/): ہر بیرونی سروس جس سے LifeWell بات کرتا ہے، Supabase سے Google سائن اِن تک: وہ کس لیے ہے، اسے کیا ملتا ہے، اور کلید نہ ہو تو اسے کیوں چھوڑ دیا جاتا ہے۔
 
-## ڈویلپرز
+## ڈویلپرز کے لیے
 
-- [LifeWell کو دوسری ایپس سے جوڑیں](https://docs.lifewellapp.com/ur/developers): باہر کی کوئی چیز آپ کے LifeWell ریکارڈ تک چار طریقوں سے پہنچ سکتی ہے: کیلنڈر فیڈ، رسائی ٹوکن، MCP کے ذریعے AI معاون اور ویب ہکس، اور ہر راستہ آپ خود کھولتے ہیں۔
-- [رسائی ٹوکن اور توثیق](https://docs.lifewellapp.com/ur/developers/authentication): کوئی اسکرپٹ یا ایپ کیسے ثابت کرتی ہے کہ وہ آپ کا LifeWell ریکارڈ پڑھ سکتی ہے: پڑھنے، لکھنے اور مٹانے کی اجازت والے ٹوکن، ایپس کے لیے OAuth، شرح کی حدیں اور ایرر کوڈ۔
-- [LifeWell API: REST اور OpenAPI](https://docs.lifewellapp.com/ur/developers/api): LifeWell کا REST API: ایک بنیادی پتہ، کرسر والی صفحہ بندی جس میں عام طور پر 20 اور زیادہ سے زیادہ 50 قطاریں، اور OpenAPI فائل جو ہر راستہ بیان کرتی ہے۔
-- [AI معاون جوڑیں (MCP)](https://docs.lifewellapp.com/ur/developers/mcp): Claude، ChatGPT، Claude Code یا Cursor کو MCP سرور کے ذریعے اپنے LifeWell ریکارڈ سے جوڑیں: رضامندی کا صفحہ، مٹانے کی تصدیق کیسے ہوتی ہے، اور رابطہ کیسے ختم کریں۔
-- [ویب ہکس: آپ کے سرور کے لیے دستخط شدہ واقعات](https://docs.lifewellapp.com/ur/developers/webhooks): LifeWell ویب ہکس آپ کے ریکارڈ میں کچھ بدلنے پر آپ کے سرور کو بتاتے ہیں، Standard Webhooks سے دستخط شدہ، اور ایک دن سے کچھ زیادہ تک دوبارہ بھیجے جاتے ہیں، نمونہ کوڈ کے ساتھ۔
-- [Google، Apple اور Outlook کے لیے کیلنڈر فیڈز](https://docs.lifewellapp.com/ur/developers/calendar-feeds): صرف پڑھنے والی فیڈ کے پتے سے اپنا LifeWell کیلنڈر Google Calendar، Apple Calendar یا Outlook میں دکھائیں، اور جب چاہیں رسائی ختم کریں۔
-- [تصدیقی ایپ کے ساتھ دو مرحلہ لاگ اِن](https://docs.lifewellapp.com/ur/developers/two-step-sign-in): تصدیقی ایپ سے LifeWell اکاؤنٹ کا دو مرحلہ لاگ اِن فعال کریں، بحالی کے کوڈ محفوظ رکھیں، اور چنیں کہ براؤزر 30 دن یاد رکھا جائے یا نہیں۔
-- [ڈویلپرز کے لیے تبدیلیوں کی فہرست](https://docs.lifewellapp.com/ur/developers/changelog): LifeWell API، MCP سرور، ویب ہکس اور کیلنڈر فیڈز کی ہر تبدیلی، نئی سے پرانی کی طرف اور تاریخ کے ساتھ۔ API کا ورژن اس کے پتے میں ہے، آج /v1۔
+- [‏LifeWell کو دوسری ایپس سے جوڑیں](https://docs.lifewellapp.com/ur/developers/): باہر سے آپ کے ریکارڈ تک پہنچنے کے چار راستے: کیلنڈر فیڈز، رسائی کلیدیں، MCP کے ذریعے AI معاون، اور ویب ہکس۔ ہر ایک صرف آپ کے کھولنے سے کھلتا ہے۔
+- [رسائی کلیدیں اور شناخت کی تصدیق](https://docs.lifewellapp.com/ur/developers/authentication/): کوئی اسکرپٹ یا ایپ کیسے ثابت کرتی ہے کہ وہ آپ کا LifeWell ریکارڈ پڑھ سکتی ہے: رسائی کلیدیں اور ان کی اجازتیں، OAuth، درخواستوں کی حد اور خرابیوں کے کوڈ۔
+- [‏LifeWell کا API:‏ REST اور OpenAPI](https://docs.lifewellapp.com/ur/developers/api/): LifeWell کا REST API: ایک ہی بنیادی پتہ، ہر صفحے پر عام طور پر 20 اور زیادہ سے زیادہ 50 قطاریں، اور OpenAPI کی وہ فائل جس میں ہر راستہ لکھا ہے۔
+- [‏AI معاون جوڑیں (MCP)](https://docs.lifewellapp.com/ur/developers/mcp/): Claude،‏ ChatGPT،‏ Claude Code یا Cursor کو MCP سرور سے اپنے LifeWell ریکارڈ کے ساتھ جوڑیں: اجازت والا صفحہ، حذف کرنے کی تصدیق، اور معاون کو الگ کرنا۔
+- [ویب ہکس: آپ کے سرور کے لیے دستخط شدہ پیغام](https://docs.lifewellapp.com/ur/developers/webhooks/): آپ کے ریکارڈ میں کچھ بدلے تو LifeWell آپ کے سرور کو بتاتا ہے: Standard Webhooks کے دستخط، ایک دن سے کچھ زیادہ تک دوبارہ کوشش، اور نمونے کا کوڈ۔
+- [‏Google،‏ Apple اور Outlook کے لیے کیلنڈر فیڈز](https://docs.lifewellapp.com/ur/developers/calendar-feeds/): اپنا LifeWell کیلنڈر Google Calendar،‏ Apple Calendar یا Outlook میں ایک ایسے پتے سے دیکھیں جو صرف پڑھا جا سکتا ہے، اور فیڈ جب چاہیں بند کر دیں۔
+- [تصدیقی ایپ کے ساتھ دو مرحلوں میں سائن اِن](https://docs.lifewellapp.com/ur/developers/two-step-sign-in/): اپنے LifeWell اکاؤنٹ پر تصدیقی ایپ سے دو مرحلوں میں سائن اِن آن کریں، بازیابی کوڈ سنبھال کر رکھیں، اور چنیں کہ براؤزر کو 30 دن یاد رکھا جائے یا نہیں۔
+- [ڈویلپرز کے لیے تبدیلیوں کی تاریخ](https://docs.lifewellapp.com/ur/developers/changelog/): LifeWell کے API،‏ MCP سرور، ویب ہکس اور کیلنڈر فیڈز کی ہر تبدیلی، تاریخ کے ساتھ، نئی سب سے اوپر۔ API کا ورژن اس کے پتے میں ہوتا ہے، آج ‎/v1 میں۔
 
 ## تعارف
 
-- [LifeWell کون بناتا ہے](https://docs.lifewellapp.com/ur/about/the-developer): LifeWell کو LifeWell ٹیم بناتی اور سنبھالتی ہے۔ آپ کے سوال کون پڑھتا ہے، کیا ابھی نہیں بنا، اور یہ دستاویز یہ بات صاف کیوں کہتی ہے۔
-- [تبدیلیوں کا ریکارڈ: LifeWell 3.0 اور اس کے بعد](https://docs.lifewellapp.com/ur/about/changelog): LifeWell 3.0 (ورژن 3.22.0) نئے بیک اینڈ پر مکمل طور پر دوبارہ بنایا گیا، پھر اکتوبر 2026 میں 3.23 سے 3.25 تک کے ورژن آئے: کیا نیا ہے، کیا ہٹا، کیا درست ہوا اور نئی شروعات۔
-- [ان دستاویزات میں حصہ ڈالیں](https://docs.lifewellapp.com/ur/about/contributing): صفحہ کیسے درست کریں، یہاں کیا ہونا چاہیے، اور ایک بنیادی اصول: دستاویزات صرف وہی بیان کریں جو پروڈکٹ حقیقت میں کرتی ہے۔
+- [‏LifeWell کون بناتا ہے](https://docs.lifewellapp.com/ur/about/the-developer/): LifeWell کو LifeWell کی ٹیم بناتی اور سنبھالتی ہے۔ آپ کے سوال کون پڑھتا ہے، کیا ابھی نہیں بنا، اور یہ دستاویزات یہ بات صاف صاف کیوں کہتی ہیں۔
+- [تبدیلیوں کی تاریخ: LifeWell 3.0 اور اس کے بعد](https://docs.lifewellapp.com/ur/about/changelog/): LifeWell 3.0 (ورژن 3.22.0) نئے بیک اینڈ پر نئے سرے سے بنا۔ اس کے ساتھ کیا آیا، اس کے بعد کے ہر ورژن نے کیا بڑھایا، اور کون سی چیزیں اب نہیں ہیں۔
+- [ان دستاویزات میں حصہ ڈالنا](https://docs.lifewellapp.com/ur/about/contributing/): کوئی صفحہ کیسے درست کریں، یہاں کیا ہونا چاہیے، اور ایک ہی اصول جو اہم ہے: یہ دستاویزات صرف وہی بتائیں جو پروڈکٹ سچ مچ کرتی ہے۔
 
-## Zaions کی مزید مصنوعات
+## Zaions کی مزید پروڈکٹس
 
-- [Zaions کی مصنوعات](https://docs.lifewellapp.com/ur/ecosystem): احسن محمود Zaions میں جو دوسری پروڈکٹس بناتے ہیں، گیمز اور پیغام رسانی سے صفائی کے اوزاروں اور ڈویلپر پیکجز تک، ہر ایک کے واضح لنک کے ساتھ۔
-- [Ahsan Mahmood کی تخلیق](https://docs.lifewellapp.com/ur/about-developer): احسن محمود نے LifeWell کیوں بنایا، تاریخ والے سنگ میل جو اسے یہاں تک لائے، یہ کیسے بنا ہے، اور Zaions اور aoneahsan.com پر ان کا باقی کام کہاں دیکھیں۔
-- [کھیل میں وقفہ آئے تو Rent Party](https://docs.lifewellapp.com/ur/ecosystem/rentparty): یہ وہ ہے جسے تب شروع کریں جب دوست ایسا جائیداد کا کھیل چاہیں جو راؤنڈ کے بیچ رک سکے اور بعد میں پھر چلے۔
-- [ایپ کی ریلیز کے لیے Native Update](https://docs.lifewellapp.com/ur/ecosystem/native-update): یہ وہ ہے جسے Capacitor ٹیم تب اٹھاتی ہے جب کوئی درستی اسٹور ریویو کا انتظار نہیں کر سکتی۔
-- [جو آپ بنوانا چاہیں، اس کے لیے Ahsan Mahmood](https://docs.lifewellapp.com/ur/ecosystem/aoneahsan-portfolio): یہ وہ ہے جو آپ کو ایک شخص تک لے جاتا ہے: Ahsan Mahmood، جن کے ہر کام کے ساتھ تیس دن تک بغیر معاوضہ بگ ٹھیک کیے جاتے ہیں۔
-- [لیب کے کام کے لیے LabFlow](https://docs.lifewellapp.com/ur/ecosystem/labflow): یہ وہ ہے جس پر ایک تشخیصی لیب چلتی ہے جب ہر نمونے کو آرڈر سے جاری شدہ نتیجے تک ایک ہی نظام میں جانا ہو۔
-- [ویب ویڈیوز کے لیے Video Controls Plus](https://docs.lifewellapp.com/ur/ecosystem/video-controls-plus): یہ وہ ہے جسے تب انسٹال کریں جب کسی ویڈیو کو آہستہ کرنا، دہرانا اور ٹھیک وقت پر نوٹس لگانا ہو۔
-- [اس وقت کے کام کے لیے ZTools](https://docs.lifewellapp.com/ur/ecosystem/ztools): یہ وہ ہے جسے بُک مارک کریں جب جلدی کا کنورٹر چاہیے اور جاننا ہو کہ آپ کا متن براؤزر سے باہر جاتا ہے یا نہیں۔
-- [ڈسک صاف کرنے سے پہلے windowsweep](https://docs.lifewellapp.com/ur/ecosystem/windowsweep): یہ وہ ہے جسے تب چلائیں جب Windows مشین نے خاموشی سے ڈسک کی جگہ کھو دی ہو اور پہلے ہر راستے کا نام چاہیے۔
-- [اپنے منتخب لوگوں کے لیے AchatAI](https://docs.lifewellapp.com/ur/ecosystem/achat): یہ وہ ہے جسے آپ تب کھولتے ہیں جب کسی سے بات کرنی ہو مگر اسے اپنا فون نمبر نہ دینا ہو۔
-- [آپ کے اگلے ریزیومے کے لیے ClearHire](https://docs.lifewellapp.com/ur/ecosystem/clearhire): یہ وہ ہے جس کی طرف ریکروٹر کو بھیجیں جب آپ چاہیں کہ پرانا آجر آپ کے عہدے اور تاریخوں کی تصدیق کرے۔
-- [کسی ایپ کو آف لائن رکھنے کے لیے NetCage](https://docs.lifewellapp.com/ur/ecosystem/netcage): یہ وہ ہے جس کی طرف آپ تب جاتے ہیں جب صرف ایک Android ایپ کا انٹرنیٹ بند ہونا ہو اور کچھ نہیں۔
-- [HabitForge اور نظر آنے والی رسی](https://docs.lifewellapp.com/ur/ecosystem/habitforge): یہ وہ ہے جسے کھلا رکھیں تاکہ ایک نظر میں دکھے کہ آپ کہاں جمے رہے اور کہاں رک گئے۔
-- [WooCommerce اسٹور کے لیے Empora](https://docs.lifewellapp.com/ur/ecosystem/empora): یہ وہ ہے جسے WooCommerce دکان کا مالک ایک ہی پلگ اِن سے دکان کے ماڈیول چلانے کے لیے لگاتا ہے۔
-- [آپ کے بانٹے ہوئے روابط کے لیے Trizlink](https://docs.lifewellapp.com/ur/ecosystem/trizlink): یہ وہ ہے جسے تب استعمال کریں جب چھپا ہوا QR کوڈ، جس صفحے کی طرف جاتا ہے اس کے بدلنے کے بعد بھی کام کرتا رہے۔
-- [قابلِ واپسی کالوں کے لیے CallVault](https://docs.lifewellapp.com/ur/ecosystem/callvault): یہ وہ ہے جس کی ضرورت تب پڑتی ہے جب Android پر ریکارڈ کی گئی کوئی کال نوٹس سمیت دوبارہ ڈھونڈنی ہو۔
-- [ہفتہ بہ ہفتہ PregnancyPal](https://docs.lifewellapp.com/ur/ecosystem/pregnancypal): یہ وہ ہے جسے حمل کا ہر نیا ہفتہ آنے پر کھولیں، اس مرحلے کی ورزش اور غذا آپ کے لاگ کے ساتھ۔
-- [قرآن سیکھنے کے لیے Tilawah](https://docs.lifewellapp.com/ur/ecosystem/tilawah): یہ وہ ہے جسے تب کھولیں جب اپنی رفتار سے تجوید سیکھنی ہو اور براہِ راست تلاوت کے لیے استاد بک کرنا ہو۔
-- [حذف سے پہلے macleanup](https://docs.lifewellapp.com/ur/ecosystem/macleanup): یہ وہ ہے جسے تب چلائیں جب Mac میں جگہ کم ہو اور کسی فائل کو چھونے سے پہلے ڈرائی رن چاہیے۔
-- [linux-cleanup اور واضح راستے](https://docs.lifewellapp.com/ur/ecosystem/linux-cleanup): یہ وہ ہے جسے تب چلائیں جب Linux ڈسک کیش سے بھر رہی ہو اور کچھ بھی ہٹنے سے پہلے فہرست چاہیے۔
-- [ان پڑاؤ کے لیے Waylock جو رہنے چاہییں](https://docs.lifewellapp.com/ur/ecosystem/waylock): یہ وہ ہے جس کی جانچ کئی پڑاؤ والے دن کو صحیح ترتیب سے پورا کرنے کے لیے ہو رہی ہے؛ یہ اندرونی جانچ میں ہے، ابھی عوامی انسٹال نہیں۔
-- [لاگ اِن کے لیے Capacitor Auth Manager](https://docs.lifewellapp.com/ur/ecosystem/capacitor-auth-manager): یہ وہ ہے جسے Capacitor ڈویلپر شامل کرتا ہے تاکہ ایک ہی Google سائن اِن براؤزر بلڈ اور دونوں فون بلڈز میں چلے۔
-- [خوراک سے متعلق سوال کے لیے Eat This](https://docs.lifewellapp.com/ur/ecosystem/eatthis): یہ وہ ہے جس سے پوچھیں جب معلوم ہو کہ کون سا غذائی جز کم ہے اور اسے دینے والی غذائیں چاہییں۔
-- [ٹیم کے پرانے تھریڈز کے لیے SlackVault](https://docs.lifewellapp.com/ur/ecosystem/slackvault): یہ وہ ہے جس کا ایک ہی پلان ہے، قیمت 0 ڈالر: Slack ٹیم اپنا سرکاری ایکسپورٹ اس میں لائے، پھر ایک چینل یا سب کچھ فائل میں محفوظ کر لے۔
-- [آپ کے اپنے فون سے SMS App](https://docs.lifewellapp.com/ur/ecosystem/smsapp): یہ وہ ہے جسے تب استعمال کریں جب ایک پیغام آپ کے اپنے Android فون سے پاکستانی موبائل نمبروں کی لمبی فہرست تک پہنچنا ہو۔
-- [ایپ کی بنیاد میں Strata Storage](https://docs.lifewellapp.com/ur/ecosystem/strata-storage): یہ وہ ہے جسے ویب یا Capacitor ڈویلپر تب لگاتا ہے جب لوکل ڈیٹا ہر پلیٹ فارم پر ایک ہی انٹرفیس کے پیچھے رہنا ہو۔
+- [Zaions کی پروڈکٹس](https://docs.lifewellapp.com/ur/ecosystem/): Ahsan Mahmood کی Zaions میں بنائی ہوئی دوسری پروڈکٹس: گیمز اور پیغام رسانی سے لے کر صفائی کے ٹولز اور ڈویلپرز کے پیکیجز تک، ہر ایک اپنے صاف لنک کے ساتھ۔
+- [اسے Ahsan Mahmood نے بنایا](https://docs.lifewellapp.com/ur/about-developer/): Ahsan Mahmood نے LifeWell کیوں بنایا، وہ تاریخ وار مرحلے جو اسے یہاں تک لائے، یہ کیسے بنا ہے، اور Zaions اور aoneahsan.com پر ان کا باقی کام کہاں ملے گا۔
+- [کھیل میں وقفہ آئے تو Rent Party](https://docs.lifewellapp.com/ur/ecosystem/rentparty/): یہ وہ ہے جسے تب شروع کریں جب دوست ایسا جائیداد کا کھیل چاہیں جو راؤنڈ کے بیچ رک سکے اور بعد میں پھر چلے۔
+- [ایپ کی ریلیز کے لیے Native Update](https://docs.lifewellapp.com/ur/ecosystem/native-update/): یہ وہ ہے جسے Capacitor ٹیم تب اٹھاتی ہے جب کوئی درستی اسٹور ریویو کا انتظار نہیں کر سکتی۔
+- [جو آپ بنوانا چاہیں، اس کے لیے Ahsan Mahmood](https://docs.lifewellapp.com/ur/ecosystem/aoneahsan-portfolio/): یہ وہ ہے جو آپ کو ایک شخص تک لے جاتا ہے: Ahsan Mahmood، جن کے ہر کام کے ساتھ تیس دن تک بغیر معاوضہ بگ ٹھیک کیے جاتے ہیں۔
+- [لیب کے کام کے لیے LabFlow](https://docs.lifewellapp.com/ur/ecosystem/labflow/): یہ وہ ہے جس پر ایک تشخیصی لیب چلتی ہے جب ہر نمونے کو آرڈر سے جاری شدہ نتیجے تک ایک ہی نظام میں جانا ہو۔
+- [ویب ویڈیوز کے لیے Video Controls Plus](https://docs.lifewellapp.com/ur/ecosystem/video-controls-plus/): یہ وہ ہے جسے تب انسٹال کریں جب کسی ویڈیو کو آہستہ کرنا، دہرانا اور ٹھیک وقت پر نوٹس لگانا ہو۔
+- [اس وقت کے کام کے لیے ZTools](https://docs.lifewellapp.com/ur/ecosystem/ztools/): یہ وہ ہے جسے بُک مارک کریں جب جلدی کا کنورٹر چاہیے اور جاننا ہو کہ آپ کا متن براؤزر سے باہر جاتا ہے یا نہیں۔
+- [ڈسک صاف کرنے سے پہلے windowsweep](https://docs.lifewellapp.com/ur/ecosystem/windowsweep/): یہ وہ ہے جسے تب چلائیں جب Windows مشین نے خاموشی سے ڈسک کی جگہ کھو دی ہو اور پہلے ہر راستے کا نام چاہیے۔
+- [اپنے منتخب لوگوں کے لیے AchatAI](https://docs.lifewellapp.com/ur/ecosystem/achat/): یہ وہ ہے جسے آپ تب کھولتے ہیں جب کسی سے بات کرنی ہو مگر اسے اپنا فون نمبر نہ دینا ہو۔
+- [آپ کے اگلے ریزیومے کے لیے ClearHire](https://docs.lifewellapp.com/ur/ecosystem/clearhire/): یہ وہ ہے جس کی طرف ریکروٹر کو بھیجیں جب آپ چاہیں کہ پرانا آجر آپ کے عہدے اور تاریخوں کی تصدیق کرے۔
+- [کسی ایپ کو آف لائن رکھنے کے لیے NetCage](https://docs.lifewellapp.com/ur/ecosystem/netcage/): یہ وہ ہے جس کی طرف آپ تب جاتے ہیں جب صرف ایک Android ایپ کا انٹرنیٹ بند ہونا ہو اور کچھ نہیں۔
+- [HabitForge اور نظر آنے والی رسی](https://docs.lifewellapp.com/ur/ecosystem/habitforge/): یہ وہ ہے جسے کھلا رکھیں تاکہ ایک نظر میں دکھے کہ آپ کہاں جمے رہے اور کہاں رک گئے۔
+- [WooCommerce اسٹور کے لیے Empora](https://docs.lifewellapp.com/ur/ecosystem/empora/): یہ وہ ہے جسے WooCommerce دکان کا مالک ایک ہی پلگ اِن سے دکان کے ماڈیول چلانے کے لیے لگاتا ہے۔
+- [آپ کے بانٹے ہوئے روابط کے لیے Trizlink](https://docs.lifewellapp.com/ur/ecosystem/trizlink/): یہ وہ ہے جسے تب استعمال کریں جب چھپا ہوا QR کوڈ، جس صفحے کی طرف جاتا ہے اس کے بدلنے کے بعد بھی کام کرتا رہے۔
+- [قابلِ واپسی کالوں کے لیے CallVault](https://docs.lifewellapp.com/ur/ecosystem/callvault/): یہ وہ ہے جس کی ضرورت تب پڑتی ہے جب Android پر ریکارڈ کی گئی کوئی کال نوٹس سمیت دوبارہ ڈھونڈنی ہو۔
+- [ہفتہ بہ ہفتہ PregnancyPal](https://docs.lifewellapp.com/ur/ecosystem/pregnancypal/): یہ وہ ہے جسے حمل کا ہر نیا ہفتہ آنے پر کھولیں، اس مرحلے کی ورزش اور غذا آپ کے لاگ کے ساتھ۔
+- [قرآن سیکھنے کے لیے Tilawah](https://docs.lifewellapp.com/ur/ecosystem/tilawah/): یہ وہ ہے جسے تب کھولیں جب اپنی رفتار سے تجوید سیکھنی ہو اور براہِ راست تلاوت کے لیے استاد بک کرنا ہو۔
+- [حذف سے پہلے macleanup](https://docs.lifewellapp.com/ur/ecosystem/macleanup/): یہ وہ ہے جسے تب چلائیں جب Mac میں جگہ کم ہو اور کسی فائل کو چھونے سے پہلے ڈرائی رن چاہیے۔
+- [linux-cleanup اور واضح راستے](https://docs.lifewellapp.com/ur/ecosystem/linux-cleanup/): یہ وہ ہے جسے تب چلائیں جب Linux ڈسک کیش سے بھر رہی ہو اور کچھ بھی ہٹنے سے پہلے فہرست چاہیے۔
+- [ان پڑاؤ کے لیے Waylock جو رہنے چاہییں](https://docs.lifewellapp.com/ur/ecosystem/waylock/): یہ وہ ہے جس کی جانچ کئی پڑاؤ والے دن کو صحیح ترتیب سے پورا کرنے کے لیے ہو رہی ہے؛ یہ اندرونی جانچ میں ہے، ابھی عوامی انسٹال نہیں۔
+- [لاگ اِن کے لیے Capacitor Auth Manager](https://docs.lifewellapp.com/ur/ecosystem/capacitor-auth-manager/): یہ وہ ہے جسے Capacitor ڈویلپر شامل کرتا ہے تاکہ ایک ہی Google سائن اِن براؤزر بلڈ اور دونوں فون بلڈز میں چلے۔
+- [خوراک سے متعلق سوال کے لیے Eat This](https://docs.lifewellapp.com/ur/ecosystem/eatthis/): یہ وہ ہے جس سے پوچھیں جب معلوم ہو کہ کون سا غذائی جز کم ہے اور اسے دینے والی غذائیں چاہییں۔
+- [بچے کی مشق کے لیے LearnQuest](https://docs.lifewellapp.com/ur/ecosystem/learnquest/): یہ وہ ہے جسے تب کھولیں جب بچہ کچھ چھوٹا سا حل کرنا چاہے اور آپ بعد میں پڑھنا چاہیں کہ کیا مشق ہوئی۔
+- [ٹیم کے پرانے تھریڈز کے لیے SlackVault](https://docs.lifewellapp.com/ur/ecosystem/slackvault/): یہ وہ ہے جس کا ایک ہی پلان ہے، قیمت 0 ڈالر: Slack ٹیم اپنا سرکاری ایکسپورٹ اس میں لائے، پھر ایک چینل یا سب کچھ فائل میں محفوظ کر لے۔
+- [آپ کے اپنے فون سے SMS App](https://docs.lifewellapp.com/ur/ecosystem/smsapp/): یہ وہ ہے جسے تب استعمال کریں جب ایک پیغام آپ کے اپنے Android فون سے پاکستانی موبائل نمبروں کی لمبی فہرست تک پہنچنا ہو۔
+- [ایپ کی بنیاد میں Strata Storage](https://docs.lifewellapp.com/ur/ecosystem/strata-storage/): یہ وہ ہے جسے ویب یا Capacitor ڈویلپر تب لگاتا ہے جب لوکل ڈیٹا ہر پلیٹ فارم پر ایک ہی انٹرفیس کے پیچھے رہنا ہو۔
 
 ## بلاگ
 
-- [کیلنڈر فیڈز، API، MCP اور ویب ہکس](https://docs.lifewellapp.com/ur/blog/connect-lifewell-to-other-apps): 19 نومبر 2026 سے آپ کا LifeWell ریکارڈ دوسری ایپس تک پہنچ سکتا ہے: کیلنڈر فیڈز، API کے لیے رسائی ٹوکن، AI معاونین کے لیے MCP سرور، اور ویب ہکس۔
-- [LifeWell 3.25: پہلے لوگ، رہنمائی اور کام](https://docs.lifewellapp.com/ur/blog/lifewell-3-25-people-first): اکتوبر 2026 میں LifeWell 3.23 سے 3.25 تک کیا بدلا: مینو لوگوں سے شروع ہوتے ہیں، صفحات پر مختصر رہنمائی ہے، اور لمبی برآمدات کاموں کی فہرست میں انتظار کرتی ہیں۔
-- [دستاویزات غلط تھیں، اس لیے دوبارہ لکھی گئیں](https://docs.lifewellapp.com/ur/blog/documentation-rewritten-for-3-0-0): LifeWell 3.0.0 نئے بیک اینڈ پر دوبارہ بنا، اور پرانی دستاویز ایسی پروڈکٹ کے بارے میں تھی جو اب موجود نہیں، اس لیے ہر صفحہ کوڈ کی بنیاد پر دوبارہ لکھا گیا۔
+- [کیلنڈر فیڈز، API،‏ MCP اور ویب ہکس](https://docs.lifewellapp.com/ur/blog/connect-lifewell-to-other-apps/): 19 نومبر 2026 سے آپ کا LifeWell ریکارڈ دوسری ایپس تک پہنچ سکتا ہے: کیلنڈر فیڈز، API کی رسائی کلیدیں، AI معاونین کے لیے MCP سرور، اور ویب ہکس۔
+- [‏LifeWell 3.25: سب سے پہلے لوگ، صفحوں کا تعارف، اور جاری کام](https://docs.lifewellapp.com/ur/blog/lifewell-3-25-people-first/): اکتوبر 2026 میں LifeWell 3.23 سے 3.25 تک کیا بدلا: مینو لوگوں سے شروع ہوتے ہیں، صفحوں پر مختصر تعارف ہے، اور لمبی برآمدات ’جاری کام‘ میں انتظار کرتی ہیں۔
+- [دستاویزات غلط تھیں، اس لیے دوبارہ لکھی گئیں](https://docs.lifewellapp.com/ur/blog/documentation-rewritten-for-3-0-0/): LifeWell 3.0.0 نئے بیک اینڈ پر نئے سرے سے بنا، اور پرانی دستاویزات اُس پروڈکٹ کی تھیں جو اب نہیں رہی، اس لیے ہر صفحہ کوڈ دیکھ کر دوبارہ لکھا گیا۔

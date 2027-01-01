@@ -1,21 +1,22 @@
 # LifeWell
 
-> LifeWell کی عوامی دستاویز، جو آپ کی زندگی کے لوگوں اور لمحات کو ایک جگہ رکھتا ہے: خاندان، دوست، یادیں اور منصوبے، ویب اور Android پر۔
+> LifeWell کی دستاویزات، سب کے لیے کھلی۔ LifeWell آپ کی زندگی کے لوگوں اور لمحوں کو ایک جگہ رکھتا ہے: خاندان، دوست، یادیں اور منصوبے، ویب اور Android پر۔
 
 ## دستاویزات
 
-- [LifeWell: لوگ اور لمحات ایک جگہ](https://docs.lifewellapp.com/ur/intro): LifeWell آپ کی زندگی کے لوگوں اور لمحات کو ایک جگہ رکھتا ہے: خاندان اور دوست، ان کے بارے میں جو آپ جانتے ہیں، آپ کی یادیں اور منصوبے۔ ویب پر اور Android پر۔
-- [پلان: مفت، Pro اور فیملی](https://docs.lifewellapp.com/ur/plans): مفت، Pro اور فیملی: ہر پلان میں کیا ہے، فیملی کی نشستیں کیسے کام کرتی ہیں، اور ادائیگی کے دو طریقے۔ Pro کی قیمت 9.99 امریکی ڈالر ماہانہ اور فیملی 8.99 ڈالر فی نشست ہے۔
-- [LifeWell ریکارڈ کے سات حصے](https://docs.lifewellapp.com/ur/domains/overview): آپ کے گرد سات حصے: پہلے لوگ، پھر یادیں، روزمرہ اور شیئرنگ، اور ان کے گرد صحت، ذہن اور زندگی کے مراحل۔ چھ بند کیے جا سکتے ہیں، شیئرنگ کبھی نہیں۔
-- [لوگ: خاندان، دوست اور کام](https://docs.lifewellapp.com/ur/domains/people): جہاں سے LifeWell شروع ہوتا ہے: آپ، اہم لوگ اور ان کے بارے میں جو آپ جانتے ہیں۔ خاندان اور کام کے شجرے، رشتے، جگہیں، پیغامات، کمیونٹی اور ڈائریکٹریاں۔
-- [یادیں: تصاویر، البم اور کیپشن](https://docs.lifewellapp.com/ur/domains/memories): تصاویر، البم، ایک اسکریپ بک، اور وہ کیپشن، تاریخیں اور لوگ جو بعد میں انہیں سمجھنے کے قابل بناتے ہیں، جبکہ فائلیں آپ کی اپنی Google Drive میں رہتی ہیں۔
-- [روزمرہ: کیلنڈر، نوٹس اور فہرستیں](https://docs.lifewellapp.com/ur/domains/everyday): کیلنڈر، ملاقاتیں، نوٹس، محفوظ جگہیں، یاد دہانیاں اور خریداری کی فہرست: عام ہفتہ جو باقی سب کو تھامے رکھتا ہے، اور وہ حصہ جو لوگ سب سے زیادہ کھولتے ہیں۔
-- [شیئرنگ: کون کیا پڑھ سکتا ہے، کب تک](https://docs.lifewellapp.com/ur/domains/sharing): واحد حصہ جسے بند نہیں کیا جا سکتا۔ لنک میں کیا ہو سکتا ہے، اسے کون دیکھ سکتا ہے، دوسرے شخص کو کیا نظر آتا ہے، اشتراک کیسے ختم ہوتا ہے اور آپ کے ریکارڈ سے کیا باہر نہیں جاتا۔
-- [وائٹ لیبل اور لائسنس](https://docs.lifewellapp.com/ur/white-label/overview): وائٹ لیبل لائسنس سے کوئی ادارہ LifeWell کو اپنے نام، لوگو اور رنگوں میں پیش کر سکتا ہے۔ ہم اسے آپ کے ڈومین پر ہوسٹ کرتے ہیں اور آپ کے لیے تازہ رکھتے ہیں۔
-- [اپنے LifeWell ریکارڈ کی نقل برآمد کریں](https://docs.lifewellapp.com/ur/your-data/export): اپنے LifeWell ریکارڈ کی کوئی مدت JSON یا CSV کی zip فائل میں برآمد کریں، یا PDF خلاصہ بنائیں۔ ہر ٹیبل کی حد فی برآمد فائل 5,000 قطاریں ہے۔
-- [LifeWell API: REST اور OpenAPI](https://docs.lifewellapp.com/ur/developers/api): LifeWell کا REST API: ایک بنیادی پتہ، کرسر والی صفحہ بندی جس میں عام طور پر 20 اور زیادہ سے زیادہ 50 قطاریں، اور OpenAPI فائل جو ہر راستہ بیان کرتی ہے۔
-- [Zaions کی مصنوعات](https://docs.lifewellapp.com/ur/ecosystem): احسن محمود Zaions میں جو دوسری پروڈکٹس بناتے ہیں، گیمز اور پیغام رسانی سے صفائی کے اوزاروں اور ڈویلپر پیکجز تک، ہر ایک کے واضح لنک کے ساتھ۔
-- [Ahsan Mahmood کی تخلیق](https://docs.lifewellapp.com/ur/about-developer): احسن محمود نے LifeWell کیوں بنایا، تاریخ والے سنگ میل جو اسے یہاں تک لائے، یہ کیسے بنا ہے، اور Zaions اور aoneahsan.com پر ان کا باقی کام کہاں دیکھیں۔
+- [‏LifeWell: زندگی کے لوگ اور لمحے، ایک جگہ](https://docs.lifewellapp.com/ur/intro/): LifeWell آپ کی زندگی کے لوگوں اور لمحوں کو ایک جگہ رکھتا ہے: خاندان اور دوست، ان کی باتیں، یادیں، اور آگے کیا کرنا ہے۔ ویب اور Android پر۔
+- [پلانز: Free،‏ Pro اور Family](https://docs.lifewellapp.com/ur/plans/): Free،‏ Pro اور Family: ہر پلان میں کیا ہے، نشستیں کیسے چلتی ہیں، اور ادائیگی کے دو طریقے۔ Pro ماہانہ ‎$9.99،‏ Family فی نشست ‎$8.99، امریکی ڈالر میں۔
+- [‏LifeWell ریکارڈ کے سات حصے](https://docs.lifewellapp.com/ur/domains/overview/): آپ کے گرد سات حصے: سب سے پہلے لوگ، پھر یادیں، روزمرہ اور شیئرنگ، اور ان کے گرد صحت، ذہن اور زندگی کے مراحل۔ چھ آف ہو سکتے ہیں، شیئرنگ کبھی نہیں۔
+- [لوگ: خاندان، دوست اور کام](https://docs.lifewellapp.com/ur/domains/people/): LifeWell یہیں سے شروع ہوتا ہے: آپ، آپ کے اہم لوگ اور ان کی باتیں۔ خاندان اور کام کے شجرے، رابطے، جگہیں، پیغامات، کمیونٹی اور فہرستیں۔
+- [یادیں: تصویریں، کیپشن اور اسکریپ بک](https://docs.lifewellapp.com/ur/domains/memories/): تصویریں، اسکریپ بک، اور وہ کیپشن، تاریخیں اور لوگ جن سے یہ برسوں بعد بھی سمجھ آئیں۔ فائلیں آپ کی اپنی Google Drive میں رہتی ہیں۔
+- [روزمرہ: کیلنڈر، نوٹس اور فہرستیں](https://docs.lifewellapp.com/ur/domains/everyday/): کیلنڈر، ملاقاتیں، نوٹس، محفوظ جگہیں، یاد دہانیاں اور خریداری کی فہرست: وہ عام سا ہفتہ جو باقی سب کو سنبھالے رکھتا ہے۔
+- [شیئرنگ: کون کیا پڑھ سکتا ہے، اور کب تک](https://docs.lifewellapp.com/ur/domains/sharing/): واحد حصہ جس کا کوئی سوئچ نہیں: رابطے والے شخص کی سطح، لنک میں کیا آ سکتا ہے، دوسرے کو کیا نظر آتا ہے، اسے کیسے ختم کریں، اور کیا کبھی باہر نہیں جاتا۔
+- [وائٹ لیبل اور لائسنس](https://docs.lifewellapp.com/ur/white-label/overview/): LifeWell کا وائٹ لیبل لائسنس ادارے کو LifeWell اپنے نام، لوگو اور رنگوں کے ساتھ دینے دیتا ہے۔ ہم اسے آپ کے ڈومین پر چلاتے ہیں اور اپ ڈیٹ رکھتے ہیں۔
+- [اپنے LifeWell ریکارڈ کی نقل برآمد کریں](https://docs.lifewellapp.com/ur/your-data/export/): چنی ہوئی مدت کا LifeWell ریکارڈ JSON یا CSV کی zip فائل میں برآمد کریں، یا خلاصہ PDF میں بنائیں۔ ایک فائل میں ہر جدول کی حد 5,000 قطاریں ہے۔
+- [‏LifeWell کا API:‏ REST اور OpenAPI](https://docs.lifewellapp.com/ur/developers/api/): LifeWell کا REST API: ایک ہی بنیادی پتہ، ہر صفحے پر عام طور پر 20 اور زیادہ سے زیادہ 50 قطاریں، اور OpenAPI کی وہ فائل جس میں ہر راستہ لکھا ہے۔
+- [Zaions کی پروڈکٹس](https://docs.lifewellapp.com/ur/ecosystem/): Ahsan Mahmood کی Zaions میں بنائی ہوئی دوسری پروڈکٹس: گیمز اور پیغام رسانی سے لے کر صفائی کے ٹولز اور ڈویلپرز کے پیکیجز تک، ہر ایک اپنے صاف لنک کے ساتھ۔
+- [اسے Ahsan Mahmood نے بنایا](https://docs.lifewellapp.com/ur/about-developer/): Ahsan Mahmood نے LifeWell کیوں بنایا، وہ تاریخ وار مرحلے جو اسے یہاں تک لائے، یہ کیسے بنا ہے، اور Zaions اور aoneahsan.com پر ان کا باقی کام کہاں ملے گا۔
 
-- [سائٹ کا نقشہ](https://docs.lifewellapp.com/ur/sitemap)
-- [فیڈ](https://docs.lifewellapp.com/ur/feed)
+- [سائٹ کا نقشہ](https://docs.lifewellapp.com/ur/sitemap/)
+- [فیڈ](https://docs.lifewellapp.com/ur/feed/)
+- [openapi.json](https://mednqghfhaazsikbmtiz.supabase.co/functions/v1/api/v1/openapi.json): API کا ہر راستہ، اُن ٹولز کے لیے جو یہ فائل پڑھتے ہیں
