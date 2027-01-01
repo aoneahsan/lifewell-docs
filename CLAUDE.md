@@ -1,21 +1,19 @@
-# LifeWell Docs — CLAUDE.md
+# LifeWell docs: guide
 
 <!-- fleet:node-26-15-1 v1 --> Node 26.15.1 (.nvmrc), packages latest — 2027-01-01
 
-**Mirror of `CLAUDE.md`** — byte-identical except this header.
+`CLAUDE.md` and `AGENTS.md` are the same text.
 
-| Last optimized | 2026-11-27 |
-| Next routine optimization eligible | 2026-12-27 |
-| Guide bytes | 8777 B |
-| Covered subtree | LifeWell docs repository |
-| Method | Kept docs routing and release boundaries; refreshed the 30-day measurement. |
-| Context tracker | `/home/ahsan/Documents/01-code/docs/tracking/project-context-budget-tracker.json` |
+| Guidance | Value |
 |---|---|
+| Last optimized | 2027-01-01 |
+| Next routine optimization eligible | 2027-01-31 |
+| Guide bytes | 8,492 B |
+| Covered subtree | The docs repository |
+| Method | Outdated facts corrected; a finished maintenance note and two copies of fleet rules taken out |
+| Fleet record | `docs/tracking/project-context-budget-tracker.json` in the workspace |
 
-**Last Updated:** 2026-12-02. These public pages describe the LifeWell
-3.31.0 web rebuild. For current product work, run `cd ../lifewell && yarn status`
-and read `../STATUS.md`. The sitemap submission remains an owner task;
-the docs build alone does not complete it.
+**Last Updated:** 2027-01-01. The pages describe the version that is live; what is ready for the next release waits on a branch of its own. What to do next: `cd ../lifewell && yarn status`, then `../STATUS.md`.
 
 Public documentation site for **LifeWell** — *it keeps the people and moments of your life in one place, with
 everything else around them to help your life go well* (people first, OD-113, 2026-10-22; never "a health &
@@ -56,13 +54,14 @@ wellness app", OD-25). Built with **Docusaurus 3**. This repo is **documentation
 
 ## What this is
 
-- Docusaurus static site: `docs/` (45 pages) + `blog/` + a custom `src/pages/index.tsx` landing. Brand
+- Docusaurus static site: `docs/` (94 pages, 31 of them comparisons) + `blog/` + a custom `src/pages/index.tsx` landing, each
+  in ten languages (`i18n/<locale>/`; `plugins/i18n-gate.ts` runs before every build and stops it). Brand
   palette emerald `#10B981` → cyan `#06B6D4`, light + dark.
 - Structure mirrors the product: **seven areas around You** (`domains/`), then `features/`, `plans`,
   `your-data/`, `concepts/`, `platforms/`, `admin`, `reference/`, `faq`, `about/`.
 - **`onBrokenLinks: 'throw'`** and `onBrokenMarkdownLinks: 'throw'` — **the build is the link checker.**
 - Local search via `@easyops-cn/docusaurus-search-local` (`docsRouteBasePath: '/'` — it must match).
-- SEO/AEO shipped: JSON-LD `@graph` (WebSite + Organization — no Person since 2026-10-22, team voice) in `docusaurus.config.ts` headTags,
+- SEO/AEO shipped: JSON-LD `@graph` (WebSite, Organization and the owner as Person, `src/theme/Layout/index.tsx`),
   `static/robots.txt`, `static/llms.txt` (rewritten for v3), an IndexNow key file + `indexnow:ping` script,
   `sitemap.xml`, OG/Twitter meta.
 - **Deployment: GitHub Pages from the `gh-pages` branch** (legacy source, custom domain; GitHub Actions are off
@@ -105,24 +104,9 @@ yarn serve          # inspect the real build; never `yarn start`
 
 Every rule below is loaded from `~/.claude/rules/` and is not restated here: docs-site standard + the direct
 push (`docs-sites.md`) · package hierarchy nvm → npm (global) → yarn (local), upgrades via
-`npm-check-updates` (`package-management.md`) · gitignore (`project-config.md`) · sub-agents —
-`aoneahsan-ccca-*` only, `EXCLUSIVE SCOPE` (`subagent-orchestration.md`) · model floor Fable 5 / Opus 5 or
-newer (`01-authorizations.md`) · the storytelling gates for any new prose (`storytelling-content.md`; the
+`npm-check-updates` (`package-management.md`) · gitignore (`project-config.md`) · sub-agents only with his approval in the
+session (`subagent-orchestration.md`) · commit, merge, push and a clean tree before stopping (`git-workflow.md`) · models and grants (`01-authorizations.md`) · the storytelling gates for any new prose (`storytelling-content.md`; the
 Bible lives in `../lifewell/docs/story/`) · task speed over docs (`00-house-rules.md`).
-
-## Fleet maintenance checkpoint
-
-Pass 2 completed 2026-10-21 on Yarn 4.18.1, Docusaurus 3.10.2 and React 19.3.1. Direct Docusaurus search
-peers are declared, Pages uses the current official action majors with Node 24, and immutable install,
-typecheck, production build and exact-output desktop/mobile browser checks passed. The `main` push is the
-only deployment in this pass. Do not repeat this fleet maintenance before 2026-11-20 unless a documented
-exception applies.
-
-## Stop-work Git gate
-
-<!-- RULE:stop-work-git-gate v2026-10-20 -->
-
-Before stopping, commit every legitimate change and work-progress checkpoint in this repository and each independent nested repository, fetch and merge the designated upstream, push the documented working branch, then verify an empty worktree and `0 0` ahead/behind. Never stash, discard, reset, rebase, or force-push. If synchronization is blocked, report the exact repository, branch, blocker, and next action instead of calling the work complete. The full workflow remains authoritative in `~/.claude/rules/git-workflow.md`.
 
 ## Owner-typed exceptions
 
