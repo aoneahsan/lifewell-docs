@@ -1,8 +1,8 @@
 # Packages — LifeWell docs
 
-**Last Updated:** 2026-12-22 — `react-aria-components` 1.23.0, `@types/react` 19.3.4, Biome 2.6.11 and TypeScript 7.1.2. Typecheck, lint and the ten-locale build passed on them. Prior 2026-12-02.
+**Last Updated:** 2027-01-01 — Node 26.15.1, `@mdx-js/react` 3.2.0, and six fixed versions for packages of the build (below). Typecheck, lint, the English and the Arabic build and a look at both passed on them. Prior 2026-12-22.
 
-Node 26.14.0 (`.nvmrc`, `engines.node >=26.14.0`), Yarn 4.19.0 (`packageManager`), `npmMinimalAgeGate: 0`.
+Node 26.15.1 (`.nvmrc`, `engines.node >=26.15.1`), Yarn 4.19.0 (`packageManager`), `npmMinimalAgeGate: 0`.
 Direct packages match the latest stable registry versions; compatible transitive versions were refreshed with
 `yarn up -R '*'`. This file is excluded from the published site
 (`docusaurus.config.ts` → docs `exclude`).
@@ -11,7 +11,7 @@ Direct packages match the latest stable registry versions; compatible transitive
 |---|---|---|---|
 | `@docusaurus/core`, `faster`, `plugin-client-redirects`, `plugin-content-docs`, `preset-classic`, `theme-common`, `theme-mermaid` | 3.10.2 | runtime | The site generator, Rspack build, redirects, docs, theme and Mermaid diagrams |
 | `@easyops-cn/docusaurus-search-local` | ^0.55.3 | runtime | Offline search, no third-party service |
-| `@mdx-js/react` | ^3.1.1 | runtime | MDX rendering |
+| `@mdx-js/react` | ^3.2.0 | runtime | MDX rendering |
 | `clsx` | ^2.1.1 | runtime | Class names in the custom components |
 | `prism-react-renderer` | ^2.4.1 | runtime | Code highlighting |
 | `react` / `react-dom` | ^19.3.1 | runtime | The UI runtime |
@@ -27,21 +27,29 @@ Direct packages match the latest stable registry versions; compatible transitive
 image module, and its transitive Sharp/prebuild-install packages carried advisories. Ordinary static image paths
 remain supported by Docusaurus.
 
+## Fixed versions for packages of the build
+
+Docusaurus 3.10.2 asks for older versions of these; the newer ones build the site unchanged. They stand under
+`resolutions` in `package.json`, each only under the package that asks for it. Take one out when its parent asks for the
+newer version itself.
+
+| Package | Version here | Asked for by |
+|---|---|---|
+| `tinypool` | ^2.2.0 | `@docusaurus/core` (^1.0.2) |
+| `serialize-javascript` | ^7.1.3 | `copy-webpack-plugin`, `css-minimizer-webpack-plugin` (6.x) |
+| `uuid` | ^11.1.1 | `sockjs` (8.x) |
+| `websocket-driver` | ^0.8.3 | `sockjs` (^0.7.4) |
+| `rtlcss` | ~4.5.0 | the right-to-left style sheets: with a newer one Arabic and Urdu pages lose their mirroring |
+
 ## Remaining upstream advisories
 
-The recursive moderate-or-higher Yarn audit found 28 advisory entries on 2026-12-02 (3 critical, 21 high,
-4 moderate), down from 135 before the compatible refresh and unused-plugin removal. These packages belong to the
-site generator and development toolchain; the deployed output is static. Their parent constraints prevent a
-supported transitive major override:
+`yarn npm audit --all --recursive` found 19 entries on 2027-01-01 (5 high, 14 moderate), down from 62 the same day. All of
+them belong to tools that run while the site is built; what is published is static.
 
-| Affected package | Locked version | Parent constraint | Latest registry release | Recheck trigger |
-|---|---:|---|---:|---|
-| `tinypool` | 1.1.1 | `@docusaurus/core@3.10.2` requires `^1.0.2` | 2.2.0 | Docusaurus adopts 2.x |
-| `websocket-driver` | 0.7.5 | `sockjs@0.3.24` requires `^0.7.4` | 0.8.3 | `sockjs` adopts 0.8.x or Docusaurus replaces its dev-server chain |
-| `tar` | 7.5.24 | `node-gyp@13.1.0` requires `^7.5.7` | 8.0.5 | `node-gyp` adopts 8.x |
-| `serialize-javascript` | 6.0.2 | `copy-webpack-plugin@11.0.0` and `css-minimizer-webpack-plugin@5.0.1` require 6.x | 7.1.4 | Docusaurus adopts newer webpack plugins |
-| `uuid` | 8.3.2 | `sockjs@0.3.24` requires 8.x | 14.0.3 | `sockjs` adopts a safe major |
-| `whatwg-encoding` | 3.1.1 | `encoding-sniffer@0.2.1` requires 3.x | 3.1.1 | Parent adopts `encoding-sniffer@1.x` |
+| Affected package | Version here | Comes with | Look again |
+|---|---:|---|---|
+| `html-minifier-terser` | 6.1.0, 7.2.0 | `html-webpack-plugin` and Docusaurus' own minifier | a Docusaurus release on 8.x |
+| `css-what`, `domutils`, `parse5`, `whatwg-encoding` | 6.2.2, 2.8.0 and 3.2.2, 7.3.0, 3.1.1 | `cheerio` 1.2.0, which reads the built pages in our link check | a `cheerio` release on the newer parsers |
 
 `yarn install --immutable` succeeds with `YN0086` warnings from Docusaurus and Algolia transitive peer
 declarations. The site's direct peers are satisfied; these warnings are recorded, not suppressed. Recheck after
@@ -55,6 +63,7 @@ the next Docusaurus or parent-package release. A successful build does not close
 
 ## History
 
+- 2027-01-01 — Node 26.15.1 and `@mdx-js/react` 3.2.0; fixed versions for `tinypool`, `serialize-javascript`, `uuid`, `websocket-driver` and `rtlcss`; `ws`, `tar`, `js-yaml` and `node-gyp` to their newest.
 - 2026-11-26 — Declared Cheerio directly for the rendered-anchor SEO gate and Biome for a repo-wide source lint gate.
 - 2026-11-25 — Added React Aria Components 1.22.1 for the ecosystem controls and refreshed caniuse-lite data to keep the production build free of Browserslist age warnings.
 - 2026-11-16 — Node 26.13.1 LTS pass: `.nvmrc` created at 26.13.1, `engines.node` `>=20.0` → `>=26.13.1`. Every
