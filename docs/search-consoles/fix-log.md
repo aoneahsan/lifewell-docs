@@ -4,6 +4,28 @@ Fixed path in every repo (`aoneahsan-cccs-search-issue-remediation`). Newest fir
 `docusaurus.config.ts` and skipped by `plugins/i18n-gate.ts`. The audit session retests with the commands under
 **Retest**.
 
+## aoneahsan/lifewell-docs#1, closed · 2027-01-02
+
+Status: **live-verified 2027-01-02, google-pending**. Site `e1c8c12c2`, published as `6acfe65bd`. The docs moved to
+`docs.lifewellapp.com` and the app to `lifewellapp.com` since the issue was filed, so both old hosts were asked as well.
+
+| Box | Live proof |
+|---|---|
+| Body 1: the 25 old paths | each ends, over the old host's 301 and its redirect page, on a page that answers 200, names itself as canonical and stands in the sitemap |
+| Comment of 2026-11-27: nine addresses | five pages the same way; `/feed.xml`, `/blog/atom.xml`, `/blog/rss.xml` and `/sitemap.xml` answer 200 as XML |
+| Body 2: every page of both sitemaps | docs 1,350 and app 1,640: 200 without a redirect, one canonical that names the page itself, no `noindex`, one `h1`, one description, all ten languages and `x-default`, a date. No title and no description twice on a site |
+| The move | 1,350 and 1,640 addresses asked for at the old hosts: one 301 or 308 each, to the same path |
+
+Not claimed: that Google indexes them. The counts in the issue belong to the old hosts.
+
+### Retest
+
+```bash
+curl -sIL https://lifewell-docs.aoneahsan.com/docs/tools/interval-timer | grep -iE '^(HTTP|location)'
+curl -s https://docs.lifewellapp.com/sitemap.xml | grep -o '<loc>' | wc -l
+curl -s https://docs.lifewellapp.com/features/maps/ | grep -oE '<link[^>]*canonical[^>]*>'
+```
+
 ## Comparison guides: rival prices read again · 2026-12-20
 
 Status: **live 2026-12-20**. No contract covers the price tables; `yarn typecheck` passes.
