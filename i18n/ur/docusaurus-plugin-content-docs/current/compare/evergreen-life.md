@@ -1,47 +1,46 @@
 ---
 sidebar_position: 31
-title: Evergreen Life سے LifeWell کی طرف
-description: "Evergreen Life سے LifeWell پر آنے کا طریقہ، فرق اور قیمت۔ 2026-12-20 کو جانچ کی گئی۔ Evergreen Life انگلینڈ کے GP ریکارڈ اور دہرائے جانے والے نسخوں کو جوڑتا ہے۔"
+title: "‏Evergreen Life سے LifeWell پر آنا"
+description: "Evergreen Life سے LifeWell پر آنے کا طریقہ اور دونوں کی قیمت، 31 دسمبر 2026 کو جانچی ہوئی۔ انگلینڈ کے GP ریکارڈ اور نسخے Evergreen Life میں آتے ہیں۔"
 topics: [comparison]
 last_update:
-  date: 2026-12-20
+  date: 2026-12-31
   author: LifeWell کی ٹیم
 ---
 
-# Evergreen Life سے LifeWell کی طرف
+# Evergreen Life سے LifeWell پر آنا
 
-Evergreen Life برطانیہ میں ان لوگوں کے لیے مفت ایپ ہے جو انگلینڈ میں GP کے پاس درج ہیں۔ یہ GP کا ریکارڈ لاتی ہے، ملاقاتیں بک کرتی ہے اور NHS کی باقاعدہ دواؤں کا نیا نسخہ منگوانے دیتی ہے۔
+Evergreen Life برطانیہ کی مفت ایپ ہے، اُن لوگوں کے لیے جن کا نام انگلینڈ میں کسی GP کے ہاں درج ہے۔ یہ آپ کا GP ریکارڈ لاتی ہے، GP سے ملاقات کا وقت لیتی ہے، اور NHS کے بار بار لکھے جانے والے نسخے منگواتی ہے۔
 
-LifeWell انگلینڈ سے باہر کے شخص، یا اس فرد کے لیے موزوں ہے جو اپنے زیرِ نگہداشت ہر شخص کا ریکارڈ خود لکھنا چاہتا ہے، یادداشتوں اور شجرے کے ساتھ۔
+LifeWell اُس کے لیے ہے جو انگلینڈ سے باہر ہو، یا جسے ہر اُس شخص کا اپنا لکھا ہوا ریکارڈ چاہیے جس کی دیکھ بھال اس کے ذمے ہے، یادوں اور شجرے کے ساتھ۔
 
-آخری جانچ 2026-12-20 کو ہوئی۔ قطار بہ قطار موازنہ: [LifeWell اور Evergreen Life](https://lifewellapp.com/compare/evergreen-life)۔
+آخری جانچ: 31 دسمبر 2026۔ دونوں، قطار بہ قطار: [LifeWell اور Evergreen Life](https://lifewellapp.com/compare/evergreen-life)۔
 
-## GP کے ریکارڈ کے ساتھ استعمال
+## GP ریکارڈ کے ساتھ ساتھ استعمال \{#using-it-alongside-your-gp-record}
 
-1. Evergreen Life سے اپنا GP طبی ریکارڈ ڈاؤن لوڈ کر کے فائل محفوظ رکھیں۔
+1. نقل کرتے وقت Evergreen Life میں اپنا GP والا طبی ریکارڈ کھلا رکھیں۔
 2. [LifeWell میں سائن اِن کریں](/getting-started/first-run)۔
-3. جو حصے اپنے ریکارڈ میں رکھنا چاہیں، مثلاً طبی حالتیں، دوائیں اور ویکسین، [صحت](/domains/health) میں خود درج کریں۔
-4. جن لوگوں کی دیکھ بھال کرتے ہیں انہیں [لوگ](/domains/people) میں شامل کریں، اور ان کی ملاقاتیں [کیلنڈر](/features/calendar-and-appointments) میں [یاد دہانی](/features/reminders) کے ساتھ درج کریں۔
-5. GP کی ملاقاتیں بک کرنا اور نسخے منگوانا Evergreen Life میں جاری رکھیں۔ LifeWell، NHS یا GP سے نہیں جڑتا اور طبی مشورہ نہیں دیتا۔
+3. جو حصے اپنے ریکارڈ میں چاہییں — بیماریاں، دوائیں، حفاظتی ٹیکے — انہیں [صحت](/domains/health) میں نقل کریں۔
+4. جن لوگوں کی دیکھ بھال آپ کے ذمے ہے، انہیں [لوگ](/domains/people) میں شامل کریں، اور ان کی ملاقاتیں [کیلنڈر](/features/calendar-and-appointments) پر، [یاد دہانی](/features/reminders) کے ساتھ۔
+5. GP سے وقت لینا اور نسخے منگوانا Evergreen Life ہی میں رہنے دیں۔ LifeWell نہ NHS سے جڑتا ہے، نہ آپ کے GP سے، اور یہ طبی مشورہ نہیں ہے۔
 
-## Evergreen Life اور LifeWell
+## Evergreen Life اور LifeWell \{#evergreen-life-and-lifewell}
 
 | سہولت | LifeWell | Evergreen Life |
 |---|---|---|
-| یاد دہانی کے ساتھ ملاقاتیں | ہاں | جزوی طور پر (<a href="https://www.evergreen-life.co.uk/" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a>) |
-| دواؤں، طبی حالتوں اور نتائج کا ریکارڈ | ہاں | ہاں (<a href="https://www.evergreen-life.co.uk/" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a>) |
-| اپنا ڈیٹا ڈاؤن لوڈ کرنا | ہاں | جزوی طور پر (<a href="https://www.evergreen-life.co.uk/" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a>) |
-| اینڈرائیڈ ایپ | ہاں | ہاں (<a href="https://www.evergreen-life.co.uk/" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a>) |
-| ہمیشہ مفت رہنے والا منصوبہ | ہاں | ہاں (<a href="https://www.evergreen-life.co.uk/" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a>) |
+| ملاقاتیں، یاد دہانی کے ساتھ | ہاں | کسی حد تک (<a href="https://www.evergreen-life.co.uk/" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a>) |
+| دواؤں، بیماریوں اور نتائج کا ریکارڈ | ہاں | ہاں (<a href="https://www.evergreen-life.co.uk/" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a>) |
+| Android ایپ | ہاں | کسی حد تک (<a href="https://www.evergreen-life.co.uk/" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a>) |
+| مفت پلان، جو مفت ہی رہتا ہے | ہاں | ہاں (<a href="https://www.evergreen-life.co.uk/" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a>) |
 
-Evergreen Life کے ہوم صفحے پر ہر شخص کا الگ ریکارڈ، خاندانی شجرہ، یادداشتیں، بول کر اندراج، مشترک لنک، نوٹس یا گھر والوں کے منصوبے کا ذکر نہیں تھا۔
+Evergreen Life کے ہوم پیج پر یہ باتیں درج نہیں تھیں: ہر شخص کا اپنا ریکارڈ، خاندانی شجرہ، یادیں، بول کر اندراج، شیئر کرنے کے لنکس، نوٹس، اپنا ڈیٹا ڈاؤن لوڈ کرنا، اور پورے گھر کا پلان۔
 
-## قیمت
+## قیمت \{#price}
 
-| منصوبہ | قیمت | ماخذ |
+| پلان | قیمت | ماخذ |
 |---|---|---|
-| Evergreen Life ایپ | مفت (اسے واضح طور پر مفت ایپ کہا گیا ہے) | <a href="https://www.evergreen-life.co.uk/" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
+| Evergreen Life ایپ | مفت (اسے مفت Evergreen Life ایپ بتایا گیا ہے) | <a href="https://www.evergreen-life.co.uk/" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
 
-LifeWell میں ابتدا مفت ہے۔ Pro اور Family کی تفصیل [منصوبوں کے صفحے](https://lifewellapp.com/plans) پر ہے۔
+LifeWell مفت میں شروع ہوتا ہے۔ Pro اور Family کی تفصیل [پلانز کے صفحے](https://lifewellapp.com/plans) پر ہے۔
 
-Evergreen Life کی اپنی ویب سائٹ: <a href="https://www.evergreen-life.co.uk/" target="_blank" rel="noopener noreferrer nofollow">Evergreen Life</a>۔
+Evergreen Life کی اپنی سائٹ: <a href="https://www.evergreen-life.co.uk/" target="_blank" rel="noopener noreferrer nofollow">Evergreen Life کی ویب سائٹ</a>۔

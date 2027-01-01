@@ -1,52 +1,52 @@
 ---
 sidebar_position: 23
 title: "الانتقال من Obsidian إلى LifeWell"
-description: "نقل ما تحتاجه من Obsidian إلى LifeWell، والفروق والأسعار. روجعت في 2026-12-20. يحفظ Obsidian ملفات ملاحظات عادية، أما LifeWell فيحفظ سجلاً منظماً."
+description: "كيفية الانتقال من Obsidian إلى LifeWell، وتكلفة كل منهما في 31 ديسمبر 2026. يحفظ Obsidian ملفات ملاحظات عادية، ويحفظ LifeWell سجلًا منظمًا."
 topics: [comparison]
 last_update:
-  date: 2026-12-20
+  date: 2026-12-31
   author: فريق LifeWell
 ---
 
 # الانتقال من Obsidian إلى LifeWell
 
-يحفظ Obsidian الملاحظات ملفات نصية على جهازك، مجاناً بلا حدود، مع مزامنة ونشر مدفوعين.
+يحفظ Obsidian الملاحظات ملفات عادية على جهازك أنت، مجانًا وبلا حدود، مع مزامنة ونشر مدفوعين.
 
-يعطيك LifeWell بنية جاهزة: أشخاص وشجرة وذكريات وصحة ومواعيد مترابطة دون أن تصممها.
+يقدم لك LifeWell بنية جاهزة لا يلزمك تصميمها. فالأشخاص والشجرة والذكريات والصحة والمواعيد تأتي مترابطة.
 
-آخر مراجعة في 2026-12-20. [مقارنة LifeWell وObsidian](https://lifewellapp.com/compare/obsidian).
+آخر تحقق: 31 ديسمبر 2026. المقارنة في [LifeWell وObsidian](https://lifewellapp.com/compare/obsidian).
 
 ## من خزنة ملفات إلى سجل \{#from-a-vault-to-a-record}
 
-1. [سجّل الدخول](/getting-started/first-run).
-2. إن كان في خزانة Obsidian ملف لكل شخص، الصق الأسماء في صفحة استيراد [الأشخاص](/domains/people)، اسماً في كل سطر. تظهر القائمة قبل الحفظ.
-3. انقل متن ملاحظة كل شخص إلى سجله أو إلى [الملاحظات](/domains/everyday) المنسقة.
-4. ضع الملاحظات المؤرخة، كفحص طبي أو ذكرى سنوية، في [التقويم](/features/calendar-and-appointments) مع [تذكير](/features/reminders).
-5. احتفظ بملفاتك؛ تبقى ملفات Markdown على جهازك مهما فعلت في LifeWell.
+1. [تسجيل الدخول](/getting-started/first-run).
+2. إذا كانت في خزنتك ملاحظة لكل شخص، تُلصق الأسماء في صفحة الاستيراد ضمن [الأشخاص](/domains/people)، اسم في كل سطر. وتعرض الصفحة كل من وجدته قبل الحفظ.
+3. يُنسخ نص ملاحظة كل شخص إلى سجله، أو إلى [الملاحظات](/domains/everyday)، وهي نصوص منسقة.
+4. توضع الملاحظات المؤرخة، مثل فحص طبي أو ذكرى سنوية، في [التقويم](/features/calendar-and-appointments) مع [تذكير](/features/reminders).
+5. تبقى الخزنة كما هي. فملفات Markdown تظل على جهازك مهما حدث في LifeWell.
 
-## Obsidian بجانب LifeWell \{#obsidian-beside-lifewell}
+## Obsidian إلى جانب LifeWell \{#obsidian-beside-lifewell}
 
 | الميزة | LifeWell | Obsidian |
 |---|---|---|
-| مشاركة صفحة مع شخص بلا حساب | نعم | جزئياً (<a href="https://obsidian.md/pricing" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a>) |
+| مشاركة صفحة مع شخص بلا حساب | نعم | جزئيًا (<a href="https://obsidian.md/pricing" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a>) |
 | ملاحظات | نعم | نعم (<a href="https://obsidian.md/pricing" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a>) |
-| تطبيق Android | نعم | جزئياً (<a href="https://obsidian.md/pricing" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a>) |
-| خطة مجانية دائمة | نعم | نعم (<a href="https://obsidian.md/pricing" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a>) |
+| تطبيق Android | نعم | جزئيًا (<a href="https://obsidian.md/pricing" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a>) |
+| خطة مجانية تبقى مجانية | نعم | نعم (<a href="https://obsidian.md/pricing" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a>) |
 
-لم تذكر صفحة أسعار Obsidian سجلاً لكل شخص أو شجرة عائلة أو ذكريات أو إدخالاً صوتياً أو مواعيد أو سجلات صحية أو تنزيل بياناتك أو خطة للأسرة.
+لم تذكر صفحة أسعار Obsidian سجلًا لكل شخص، ولا شجرة عائلة، ولا ذكريات، ولا إدخالًا بالصوت، ولا مواعيد، ولا سجلات صحية، ولا تنزيل بياناتك، ولا خطة لأهل البيت.
 
-يعيش سجل LifeWell في قاعدة بياناته، لا كملفات على جهازك. يمكنك تنزيله كله بصيغة JSON أو CSV أو PDF في أي وقت ([التصدير](/your-data/export)).
+سجلك في LifeWell موجود في قاعدة بياناته، لا ملفات على جهازك. ويمكنك [تصدير](/your-data/export) فترة زمنية محددة بصيغة JSON أو CSV، حتى 5,000 صف لكل جدول، أو تنزيل ملخص PDF. ولجزء أكبر من السجل تُختار فترات أخرى.
 
-## رسوم Obsidian \{#what-obsidian-charges}
+## تكلفة Obsidian \{#what-obsidian-charges}
 
 | الخطة | السعر | المصدر |
 |---|---|---|
-| Obsidian | مجاني بلا حدود أو تسجيل | <a href="https://obsidian.md/pricing" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
-| Sync | ‎$4 شهرياً للمستخدم بفوترة سنوية | <a href="https://obsidian.md/pricing" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
-| Publish | ‎$8 شهرياً لكل موقع بفوترة سنوية | <a href="https://obsidian.md/pricing" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
+| Obsidian | مجاني (بلا حدود، ودون إنشاء حساب) | <a href="https://obsidian.md/pricing" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
+| Sync | ‎$4 شهريًا (لكل مستخدم، يُحصّل سنويًا) | <a href="https://obsidian.md/pricing" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
+| Publish | ‎$8 شهريًا (لكل موقع، يُحصّل سنويًا) | <a href="https://obsidian.md/pricing" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
 | Catalyst | ‎$25 مرة واحدة | <a href="https://obsidian.md/pricing" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
-| Commercial | ‎$50 سنوياً للمستخدم | <a href="https://obsidian.md/pricing" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
+| Commercial | ‎$50 سنويًا (لكل مستخدم) | <a href="https://obsidian.md/pricing" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
 
-خطط LifeWell المجانية وPro وFamily في [صفحة الخطط](https://lifewellapp.com/plans).
+خطط Free وPro وFamily في LifeWell: [صفحة الخطط](https://lifewellapp.com/plans).
 
-مصدر أسعار Obsidian: <a href="https://obsidian.md/" target="_blank" rel="noopener noreferrer nofollow">موقع Obsidian</a>.
+صفحة أسعار Obsidian: <a href="https://obsidian.md/" target="_blank" rel="noopener noreferrer nofollow">موقع Obsidian</a>.

@@ -1,38 +1,38 @@
 ---
-title: 白标与授权
-description: "白标授权让机构以自己的名称、标志和颜色提供 LifeWell。我们在您的域名上托管，并为您保持更新。"
-keywords: [lifewell 白标, 白标许可证, lifewell 授权, lifewell 买断]
+title: 白标授权
+description: "有了白标授权，机构可以用自己的名称、标志和颜色提供 LifeWell。我们在您的域名上托管它，并替您保持更新。"
+keywords: [lifewell 白标, 白标授权, lifewell 授权, lifewell 买断]
 topics: [white-label]
 sidebar_position: 1
 last_update:
-  date: 2026-11-14
+  date: 2026-12-26
   author: LifeWell 团队
 ---
 
-# 白标与授权
+# 白标授权
 
-白标许可证让机构以自己的名称、标志和颜色，在每个页面向成员提供 LifeWell。我们负责托管，将应用放在您的域名上，并持续更新。除非您选择一次性买断，源码仍由我们持有。
+有了白标授权，机构可以把 LifeWell 提供给自己的成员，每个页面上都是自己的名称、标志和颜色。我们负责托管，把它放在您的域名上，并保持更新。源代码仍归我们所有，除非您整体买断。
 
-价格和购买表单见[白标页面](https://lifewellapp.com/white-label)。本节说明您会得到什么，不重复列出价格，因为价格页面会实时读取当前数值。
+价格和购买的表单，在[白标授权页面](https://lifewellapp.com/white-label)上。这一部分说明您会得到什么，不重复价格，因为价格页面每次打开时，读取的都是当前的价格。
 
-## 适合哪些机构
+## 适合谁
 
-适合与成员一起保存生活记录的机构：让家人记录长辈故事的养老机构、家族历史社团、将其作为员工福利的雇主或工会，以及社区或宗教机构。
+适合想让成员把生活记在一处的机构：家人在里面留住父母故事的养老机构，家族史协会，把它当作员工福利的公司或工会，社区或宗教团体。
 
 ## 两种购买方式
 
-| 项目 | 许可证 | 买断 |
+| | 授权 | 整体买断 |
 |---|---|---|
-| 您会得到什么 | 以您的名称运行的 LifeWell | 网页和 Android 应用的源码 |
+| 您会得到 | 由我们以您的名称为您运行的 LifeWell | 网页应用和 Android 应用的源代码 |
 | 由谁运行 | 我们 | 您 |
-| 是否独家 | 否，我们仍可授权其他机构 | 是，我们会停止向其他人出售 LifeWell |
-| 更新 | 包含六个月，之后可续期 | 包含六个月，之后可续期 |
-| 价格 | [按平台计价](https://lifewellapp.com/white-label/pricing) | [一次性付款](https://lifewellapp.com/white-label/buyout)，另加 LifeWell 持续产生的总收入中 7% 的特许权使用费 |
+| 是不是独家 | 不是，我们也可以授权给其他机构 | 是，我们停止向其他人出售 LifeWell |
+| 更新 | 六个月，之后续期 | 六个月，之后续期 |
+| 价格 | [按平台](https://lifewellapp.com/white-label/pricing) | [一次性付款](https://lifewellapp.com/white-label/buyout)，另加总收入的 7% 作为收入分成，只要它还有收入就要付 |
 
-只为您的版本制作的变更属于[定制工作](https://lifewellapp.com/white-label/custom-work)，会另行报价。
+只为您的专属版本做的更改，属于[定制工作](https://lifewellapp.com/white-label/custom-work)，另外报价。
 
-## 不会改变的事
+## 什么不会变
 
-使用您版本的人，保留所有 LifeWell 用户拥有的权利：输入的内容属于本人，可以在每张表最多 5,000 行的限制内导出所选日期范围，也能自行删除在线账号。它仍不是健康追踪器、医疗设备或临床病历，授权版本也不能以这些用途提供。
+使用您专属版本的人，享有和 LifeWell 其他用户相同的权利：他们输入的内容属于他们自己；他们可以导出选定的日期范围，每张表最多 5,000 行；也可以自己删除现有账户。它仍然不是健康记录工具，不是医疗器械，也不是临床病历，授权版本同样不能当作这些来提供。
 
-通俗版许可证说明见[许可条款](https://lifewellapp.com/white-label/license-terms)；完整协议见[服务条款](https://lifewellapp.com/terms#t-whitelabel)。
+用简单的话写的授权说明，见[授权条款](https://lifewellapp.com/white-label/license-terms)；完整的协议，见[服务条款](https://lifewellapp.com/terms#t-whitelabel)。

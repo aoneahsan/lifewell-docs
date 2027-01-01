@@ -1,47 +1,47 @@
 ---
 sidebar_position: 27
 title: BearableからLifeWellへ移る
-description: "BearableからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。Bearable は症状を何か月も記録し、LifeWell は人を先に置きます。"
+description: "BearableからLifeWellへ移る手順と料金。2026年12月31日確認。症状の移り変わりを見るアプリから、人を中心にした記録へ。"
 topics: [comparison]
 last_update:
-  date: 2026-12-20
-  author: The LifeWell team
+  date: 2026-12-31
+  author: LifeWellチーム
 ---
 
 # BearableからLifeWellへ移る
 
-Bearableは、長期的な健康状態と向き合う人が、症状、気分、睡眠、服薬の変化を数か月にわたって見比べるためのアプリです。多くの機能は無料で、アプリ内からすべてをエクスポート・削除できます。
+Bearableは、長く続く病気や症状のある人に、症状、気分、睡眠、薬が何か月もの間にどう一緒に動くかを見せます。ほとんどの機能は無料で、すべてのデータをアプリの中からエクスポートし、削除できます。
 
-LifeWellでは健康記録を、人、思い出、予定など生活のほかの部分と一緒に保管します。
+LifeWellは、健康の記録を、人、思い出、予定という、暮らしのほかの部分の隣に置きます。
 
-最終確認日：2026-12-20。両者を並べた比較は[LifeWellとBearable](https://lifewellapp.com/compare/bearable)をご覧ください。
+最終確認：2026年12月31日。BearableとLifeWellを1ページで：[LifeWellとBearable](https://lifewellapp.com/compare/bearable)。
 
-## 履歴を残してBearableから移る
+## これまでの記録を持って、Bearableから移る
 
-1. まずBearable内でデータをエクスポートします。
-2. [サインイン](/getting-started/first-run)します。
-3. 気分と睡眠は[健康](/domains/health)のトラッカーに入力します。同じ日の入力では最後の記録が採用されます。薬は服薬ページへ入れます。
-4. 健康状態ごとに継続的な記録を作り、各症状の発生をその下に記録します。
-5. 受診予定は、相談したいことのチェックリストとともに[カレンダー](/features/calendar-and-appointments)へ入れます。
-6. 受診時に見せるレポートにはBearableを使い続けてください。LifeWellは医療上の助言を提供しません。
+1. 何より先に、Bearableの中からデータをエクスポートします。
+2. [ログイン](/getting-started/first-run)します。
+3. 睡眠は[健康](/domains/health)の記録ツールで、気分は[心](/domains/mind)に自分のページがあります。どちらも、その日の最新の記録が残ります。薬は、薬のページに入れます。
+4. 持病や症状を、ずっと残る記録として一つずつ作り、出来事があるたびに、その下に付けていきます。
+5. 予定そのものは[カレンダー](/features/calendar-and-appointments)に入れ、話したいことをリストにしておきます。
+6. 診察に持って行くレポートのために、Bearableは残しておいてください。LifeWellは医療上の助言ではありません。
 
-## BearableとLifeWellの比較
+## BearableとLifeWell
 
 | 機能 | LifeWell | Bearable |
 |---|---|---|
-| 薬、健康状態、検査結果の記録 | あり | 一部あり（<a href="https://bearable.app/" target="_blank" rel="noopener noreferrer nofollow">出典</a>） |
-| 自分のデータをダウンロード | あり | あり（<a href="https://bearable.app/" target="_blank" rel="noopener noreferrer nofollow">出典</a>） |
-| ずっと無料で使えるプラン | あり | あり（<a href="https://bearable.app/pricing" target="_blank" rel="noopener noreferrer nofollow">出典</a>） |
+| 薬、病気、検査結果の記録 | あり | 一部あり（<a href="https://bearable.app/" target="_blank" rel="noopener noreferrer nofollow">相手のページ</a>） |
+| 自分のデータをダウンロードできる | あり | あり（<a href="https://bearable.app/" target="_blank" rel="noopener noreferrer nofollow">相手のページ</a>） |
+| ずっと無料で使えるプラン | あり | あり（<a href="https://bearable.app/pricing" target="_blank" rel="noopener noreferrer nofollow">相手のページ</a>） |
 
-Bearableのページには、人物ごとの記録、家系図、思い出、声での入力、共有リンク、予定、メモ、Androidアプリ、家族向けプランへの言及がありませんでした。
+Bearableのページには、一人ひとりの記録、家系図、思い出、声での記録、共有リンク、予定、メモ、Androidアプリ、家族向けのプランの記載がありませんでした。
 
 ## Bearableの料金
 
-| プラン | 価格 | 出典 |
+| プラン | 料金 | 出典 |
 |---|---|---|
-| Free | 無料（ほとんどの機能） | <a href="https://bearable.app/pricing" target="_blank" rel="noopener noreferrer nofollow">出典</a> |
-| Subscription | 年額$34.99（月払いは月額$6.99。年額は$18.99に割引されることがよくあります） | <a href="https://bearable.app/pricing" target="_blank" rel="noopener noreferrer nofollow">出典</a> |
+| Free | 無料（ほとんどの機能） | <a href="https://bearable.app/pricing" target="_blank" rel="noopener noreferrer nofollow">相手のページ</a> |
+| 定期購入 | 年$34.99（または月$6.99。年額は$18.99に割引されることが多い） | <a href="https://bearable.app/pricing" target="_blank" rel="noopener noreferrer nofollow">相手のページ</a> |
 
-LifeWellの料金は[プランページ](https://lifewellapp.com/plans)をご覧ください。
+LifeWellの料金：[プランのページ](https://lifewellapp.com/plans)。
 
-Bearableの価格ページ：<a href="https://bearable.app/" target="_blank" rel="noopener noreferrer nofollow">BearableのWebサイト</a>。
+Bearableの料金ページ：<a href="https://bearable.app/" target="_blank" rel="noopener noreferrer nofollow">Bearableのサイト</a>。

@@ -1,43 +1,39 @@
 ---
-title: Contribua com a documentação
-description: Como corrigir uma página, o que pertence a esta documentação e a regra principal — ela só pode descrever o que o produto realmente faz.
-keywords: [contribuir com a documentação LifeWell, editar documentação, repositório de documentação]
+title: Contribuir com esta documentação
+description: "Como corrigir uma página, o que cabe aqui e a única regra que importa: esta documentação só pode descrever o que o produto faz de verdade."
+keywords: [contribuir com a documentação LifeWell, editar a documentação, repositório da documentação]
 topics: [about]
 sidebar_position: 3
 ---
 
-# Contribua com a documentação
+# Contribuir com esta documentação
 
-Esta documentação está em um [repositório público](https://github.com/aoneahsan/lifewell-docs). O código do aplicativo não está.
+Esta documentação é um [repositório público](https://github.com/aoneahsan/lifewell-docs). O aplicativo não é.
 
 ## Corrigir uma página
 
-No rodapé de cada página há um link **Editar esta página**. Ele abre o arquivo no GitHub, onde você pode propor uma mudança sem clonar o repositório.
+Todos os guias e todas as publicações têm um link **Editar esta página** no fim. Ele abre o arquivo no GitHub, onde você pode propor uma mudança sem clonar nada. Em uma página traduzida, ele abre o arquivo em inglês; as traduções estão na pasta `i18n`, com uma pasta para cada idioma.
 
-Correções pequenas — um endereço errado, um número de versão desatualizado ou uma frase que deixou de ser verdadeira — são contribuições valiosas e não precisam de uma conversa prévia.
+Pequenas correções, como um endereço errado, um número de versão antigo ou uma frase que deixou de ser verdade, são as contribuições mais úteis e não precisam de conversa antes.
 
-## A regra principal
+## A única regra
 
-**Uma página só pode descrever o que o produto realmente faz.**
+**Uma página só pode descrever o que o produto faz de verdade.** Portanto:
 
-Parece óbvio, mas foi por isso que a documentação foi reescrita do zero para a versão 3.0.0. A versão anterior descrevia um aplicativo iOS que já tinha sido removido, uma extensão que ainda não tinha sido lançada, um banco de dados que o aplicativo não usava mais e um conjunto de ferramentas de análise diferente do real. Tudo havia sido escrito de boa-fé; nada daquilo era verdade.
+- Se algo não foi feito, a página diz **não existe**, e não *em breve*.
+- Se algo está pronto, mas não está ativado, a página diz qual é o caso.
+- Se um número pode ser conferido, ele vem do código, e não da memória.
+- Uma limitação é dita ao lado da afirmação que ela limita, no mesmo parágrafo. Uma ressalva três seções adiante é uma ressalva que ninguém lê.
 
-Portanto:
+## Voz
 
-- Se algo não foi construído, a página diz **não foi construído**, e não *em breve*.
-- Se foi construído, mas não está ativo, a página diz exatamente isso.
-- Se um número pode ser conferido, ele vem do código, não da memória.
-- Uma limitação aparece junto da afirmação que limita, no mesmo parágrafo. Uma ressalva três seções adiante passa despercebida.
+Segunda pessoa. **Sem contrações** em inglês: escreva *it is* e *does not* por extenso. Sem pontos de exclamação. Inglês britânico. Nos títulos, maiúscula só no começo.
 
-## Tom de voz
+Uma frase afirmativa curta e, depois, uma mais longa que a qualifica ou dá permissão a quem lê. A maioria destas páginas tem essa forma, e acompanhá-la é mais útil do que seguir um manual de estilo.
 
-Fale diretamente com a pessoa que lê. Na versão em inglês, escreva as palavras completas, sem contrações e sem exclamações, e use inglês britânico. Escreva os títulos em estilo de frase.
+Nunca *empower*, *journey*, *seamless*, *unlock* ou *effortless*, nem qualquer texto que trate uma lacuna no registro de alguém como um fracasso.
 
-Uma frase declarativa curta, seguida de outra mais longa que dá contexto ou uma opção ao leitor: muitas destas páginas seguem esse ritmo. Mantê-lo ajuda mais do que copiar um manual de estilo.
-
-Evite promessas grandiosas e qualquer linguagem que trate uma lacuna nos registros de alguém como um fracasso.
-
-## Executar localmente
+## Rodar no seu computador
 
 ```bash
 yarn install
@@ -45,10 +41,12 @@ yarn build
 yarn serve
 ```
 
-A compilação também confere os links. Um link interno quebrado causa falha antes da publicação.
+`yarn build` gera os dez idiomas. `yarn build:en` gera só as páginas em inglês, o que basta para conferir uma correção em uma delas.
 
-## O que não pertence aqui
+A compilação também confere os links: um link interno quebrado faz com que ela falhe, em vez de ir para o ar.
 
-- Dados que possam identificar alguém, inclusive uma conta real, um endereço de e-mail real ou uma captura dos registros de uma pessoa.
+## O que não cabe aqui
+
+- Qualquer coisa que possa identificar uma pessoa, inclusive uma conta real, um endereço de e-mail real ou uma captura de tela com o registro de alguém.
 - Credenciais de qualquer tipo. Este repositório é público.
-- Planos internos, roteiros de lançamento ou filas de tarefas.
+- Planejamento interno, planos de futuro ou filas de tarefas.

@@ -2,9 +2,9 @@ import { useEffect, useRef, useState, type ReactNode } from 'react';
 import Link from '@docusaurus/Link';
 import Translate from '@docusaurus/Translate';
 import useBaseUrl from '@docusaurus/useBaseUrl';
-import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
 import Layout from '@theme/Layout';
 import type { SitePagesData, SitePost } from '@site/plugins/site-pages';
+import { useDateFormat } from '@site/src/components/useDateFormat';
 import { feedWords } from './words';
 import styles from './styles.module.css';
 
@@ -19,23 +19,6 @@ type Words = ReturnType<typeof feedWords>;
 /** Props Docusaurus passes: the JSON the site-pages plugin wrote. */
 interface FeedPageProps {
   readonly site: SitePagesData;
-}
-
-/**
- * The post dates' format: the blog's own (the day, the month in words, the year, in UTC), in the site's locale.
- *
- * @returns the formatter
- */
-function useDateFormat(): Intl.DateTimeFormat {
-  const { i18n } = useDocusaurusContext();
-  const locale = i18n.localeConfigs[i18n.currentLocale];
-  return new Intl.DateTimeFormat(locale?.htmlLang ?? i18n.currentLocale, {
-    calendar: locale?.calendar,
-    day: 'numeric',
-    month: 'long',
-    year: 'numeric',
-    timeZone: 'UTC',
-  });
 }
 
 /**

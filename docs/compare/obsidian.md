@@ -1,10 +1,10 @@
 ---
 sidebar_position: 23
 title: Moving from Obsidian to LifeWell
-description: "How to move from Obsidian to LifeWell, and what each one costs, checked 2026-12-20. Obsidian keeps plain note files; LifeWell keeps a structured record."
+description: "How to move from Obsidian to LifeWell, and what each one costs, checked 2026-12-31. Obsidian keeps plain note files; LifeWell keeps a structured record."
 topics: [comparison]
 last_update:
-  date: 2026-12-20
+  date: 2026-12-31
   author: The LifeWell team
 ---
 
@@ -14,7 +14,7 @@ Obsidian keeps notes as plain files on your own device, free without limits, wit
 
 LifeWell gives you structure you did not have to design. People, a tree, memories, health and appointments come already linked.
 
-Last checked 2026-12-20. See the comparison on [LifeWell and Obsidian](https://lifewellapp.com/compare/obsidian).
+Last checked 2026-12-31. See the comparison on [LifeWell and Obsidian](https://lifewellapp.com/compare/obsidian).
 
 ## From a vault to a record
 

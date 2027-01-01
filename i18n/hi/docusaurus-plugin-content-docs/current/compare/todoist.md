@@ -1,45 +1,45 @@
 ---
 sidebar_position: 20
 title: Todoist से LifeWell पर आना
-description: "Todoist से LifeWell पर कैसे आएँ, दोनों में क्या अंतर है और उनकी कीमत क्या है। जाँच की तारीख: 2026-12-20। Todoist आज के कामों की सूची है; LifeWell में कामों की कोई सूची नहीं है।"
+description: "Todoist से LifeWell पर कैसे आएँ और किसकी कीमत कितनी है, जाँच 2026-12-31 को। Todoist आज के कामों की सूची है, LifeWell में कामों की कोई सूची नहीं।"
 topics: [comparison]
 last_update:
-  date: 2026-12-20
+  date: 2026-12-31
   author: LifeWell टीम
 ---
 
 # Todoist से LifeWell पर आना
 
-Todoist कामों की सूची है: आज के काम, परियोजनाएँ और रिमाइंडर। इसका मुफ़्त प्लान है। LifeWell में कामों की सूची नहीं है, इसलिए अगर आपको आज के काम सँभालने हैं तो Todoist जारी रखें।
+Todoist कामों की सूची है: आज के काम, प्रोजेक्ट और रिमाइंडर, एक मुफ़्त प्लान के साथ। LifeWell में कामों की सूची नहीं है, इसलिए अगर आज के कामों की सूची ही चाहिए, तो Todoist पर ही रहें।
 
-LifeWell लोगों से जुड़ी मुलाक़ातों के लिए है। उन्हीं लोगों के साथ यादें, वंशवृक्ष और स्वास्थ्य रिकॉर्ड रहते हैं।
+LifeWell उन मुलाक़ातों के लिए है जो लोगों से जुड़ी हैं, और उन लोगों के लिए जिनके साथ यादें, दवाएँ और वृक्ष में एक जगह भी है।
 
-पिछली जाँच 2026-12-20 को हुई थी। स्रोतों के साथ तुलना देखें: [LifeWell और Todoist](https://lifewellapp.com/compare/todoist)।
+पिछली जाँच 2026-12-31 को हुई। स्रोतों के साथ तुलना: [LifeWell और Todoist](https://lifewellapp.com/compare/todoist)।
 
-## दोनों साथ चलाना
+## दोनों साथ-साथ चलाना \{#running-both}
 
 1. [LifeWell में साइन इन करें](/getting-started/first-run)।
-2. Todoist में किसी व्यक्ति के नाम वाले काम खोजें — बेटे को दंत चिकित्सक के पास ले जाना या पिता से मिलने जाना। उन लोगों को [लोग](/domains/people) में जोड़ें।
-3. तारीख वाले ऐसे काम [मुलाक़ातों](/features/calendar-and-appointments) में दर्ज करें। मुलाक़ात की जाँच-सूची में पूछे जाने वाले सवाल लिखें और [रिमाइंडर](/features/reminders) लगाएँ।
-4. बाकी सब Todoist में रखें। सीधे आयात की सुविधा नहीं है और LifeWell में साधारण काम रखने की जगह नहीं है।
+2. Todoist में वे काम देखें जिन पर किसी का नाम है — बेटे के दाँतों के डॉक्टर, पिता से मिलने जाना। उन लोगों को [लोग](/domains/people) में जोड़ें।
+3. तारीख़ वाले उन कामों को [मुलाक़ातें](/features/calendar-and-appointments) बना लें, पूछने वाले सवाल मुलाक़ात की सूची में और साथ में एक [रिमाइंडर](/features/reminders)।
+4. बाकी सब Todoist में ही रहता है। इंपोर्ट का कोई तरीका नहीं है, और LifeWell में सादे काम के लिए कोई जगह नहीं है।
 
-## Todoist और LifeWell की तुलना
+## Todoist और LifeWell \{#todoist-and-lifewell}
 
 | सुविधा | LifeWell | Todoist |
 |---|---|---|
-| रिमाइंडर के साथ मुलाक़ातें | हाँ | आंशिक रूप से (<a href="https://www.todoist.com/pricing" target="_blank" rel="noopener noreferrer nofollow">उनका पृष्ठ</a>) |
-| स्थायी मुफ़्त प्लान | हाँ | हाँ (<a href="https://www.todoist.com/pricing" target="_blank" rel="noopener noreferrer nofollow">उनका पृष्ठ</a>) |
+| रिमाइंडर के साथ मुलाक़ातें | हाँ | कुछ हद तक (<a href="https://www.todoist.com/pricing" target="_blank" rel="noopener noreferrer nofollow">उनका पेज</a>) |
+| मुफ़्त प्लान, जो मुफ़्त ही रहे | हाँ | हाँ (<a href="https://www.todoist.com/pricing" target="_blank" rel="noopener noreferrer nofollow">उनका पेज</a>) |
 
-Todoist के कीमत वाले पृष्ठ पर हर व्यक्ति का अलग रिकॉर्ड, वंशवृक्ष, यादें, बोलकर दर्ज करना, साझा लिंक, स्वास्थ्य रिकॉर्ड, नोट्स, अपना डेटा डाउनलोड करना, Android ऐप या पूरे परिवार का प्लान नहीं बताया गया था।
+Todoist के कीमतों वाले पेज पर हर व्यक्ति के अलग रिकॉर्ड, परिवार वृक्ष, यादों, बोलकर दर्ज करने, साझा लिंक, स्वास्थ्य रिकॉर्ड, नोट, अपना डेटा डाउनलोड करने, Android ऐप या पूरे घर के लिए एक प्लान के बारे में कुछ नहीं लिखा था।
 
 ## Todoist के प्लान
 
 | प्लान | कीमत | स्रोत |
 |---|---|---|
-| Beginner | मुफ़्त; 5 निजी परियोजनाएँ | <a href="https://www.todoist.com/pricing" target="_blank" rel="noopener noreferrer nofollow">उनका पृष्ठ</a> |
-| Pro | $5 प्रति माह; सालाना बिल $60 | <a href="https://www.todoist.com/pricing" target="_blank" rel="noopener noreferrer nofollow">उनका पृष्ठ</a> |
-| Business | प्रति उपयोगकर्ता $8 प्रति माह; सालाना बिल $96 और स्थानीय कर अलग | <a href="https://www.todoist.com/pricing" target="_blank" rel="noopener noreferrer nofollow">उनका पृष्ठ</a> |
+| Beginner | मुफ़्त (5 निजी प्रोजेक्ट) | <a href="https://www.todoist.com/pricing" target="_blank" rel="noopener noreferrer nofollow">उनका पेज</a> |
+| Pro | $5 हर महीने (साल का बिल $60) | <a href="https://www.todoist.com/pricing" target="_blank" rel="noopener noreferrer nofollow">उनका पेज</a> |
+| Business | $8 हर महीने (हर व्यक्ति, साल का बिल $96, स्थानीय टैक्स अलग) | <a href="https://www.todoist.com/pricing" target="_blank" rel="noopener noreferrer nofollow">उनका पेज</a> |
 
-LifeWell की अपनी कीमतें [प्लान पृष्ठ](https://lifewellapp.com/plans) पर देखें।
+LifeWell की अपनी कीमतों के लिए [प्लान पेज](https://lifewellapp.com/plans) खोलें।
 
-Todoist की कीमतों का स्रोत: <a href="https://www.todoist.com/" target="_blank" rel="noopener noreferrer nofollow">Todoist वेबसाइट</a>।
+Todoist की कीमतें: <a href="https://www.todoist.com/" target="_blank" rel="noopener noreferrer nofollow">Todoist की वेबसाइट</a>।

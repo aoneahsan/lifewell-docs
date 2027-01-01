@@ -1,7 +1,7 @@
 ---
 title: "LifeWell no Android: o que esperar"
-description: "O LifeWell no Android: o mesmo app e o mesmo registro da web, pelo Google Play. Android 9 no mínimo, as permissões que pede, lembretes locais e atualizações assinadas."
-keywords: [LifeWell Android, permissões Android, acesso a contatos, minsdk 28, Capacitor Android, Google Play]
+description: "O LifeWell no Android: o mesmo aplicativo e o mesmo registro da web, pelo Google Play. Android 9 ou superior, permissões, lembretes e atualizações."
+keywords: [LifeWell Android, permissões do Android, permissão de contatos, minsdk 28, Capacitor Android, Google Play]
 topics: [platforms, android]
 sidebar_position: 2
 sidebar_label: "Android"
@@ -9,72 +9,88 @@ sidebar_label: "Android"
 
 # Android
 
-É o mesmo aplicativo da web, dentro de um contêiner Capacitor. Mesma conta, mesmos dados.
+O mesmo aplicativo da versão web, empacotado com o Capacitor. A mesma conta, o mesmo registro.
 
 | | |
 |---|---|
 | Identificador do aplicativo | `com.aoneahsan.lifewell` — permanente |
 | Versão mínima | **Android 9 (API 28)** |
-| Versão atual do código | **3.31.0**; consulte o Google Play para saber qual versão está disponível para seu dispositivo |
+| Versão atual | **3.32.0**; confira no Google Play a versão disponível para o seu dispositivo |
 | Distribuição | [Google Play](https://play.google.com/store/apps/details?id=com.aoneahsan.lifewell) |
 
-:::note[A versão mínima é Android 9, não Android 7]
-Uma versão anterior desta documentação dizia Android 7.0. Estava errado: a versão mínima do SDK na compilação é 28, correspondente ao Android 9. Dispositivos anteriores não instalam o aplicativo, e o Play simplesmente oculta a página, sem explicar o motivo.
+:::note[A versão mínima é o Android 9]
+O SDK mínimo da compilação é o 28, que corresponde ao Android 9. Um dispositivo abaixo disso não consegue instalar o aplicativo, e o Play esconde a página em vez de explicar o motivo.
 :::
 
-## Permissões
+## Permissões \{#permissions}
 
-O aplicativo explica as permissões declaradas em [`/permissions`](https://lifewellapp.com/permissions).
+O aplicativo explica as permissões que declara em [`/permissions`](https://lifewellapp.com/permissions).
 
-| Permissão | Por quê |
+| Permissão | Para quê |
 |---|---|
-| Câmera | Tirar uma foto diretamente para suas memórias ou registros. Pedida na primeira vez que você toca em *Tirar foto*. Se recusar, ainda pode escolher uma imagem do dispositivo |
-| Microfone | Gravar no Speak it. Solicitado ao tocar em gravar; se recusar, você ainda pode digitar. O LifeWell não escuta em segundo plano |
-| Localização aproximada | Ordenar profissionais pela distância enquanto a página deles está aberta. Pedida ao tocar em *Usar minha localização* e nunca armazenada |
-| Contatos (leitura) | Ler o nome e os números de um contato escolhido ao tocar em **Contatos** ao lado de um telefone, para preencher o campo com o número selecionado. Pedida nesse momento, não ao iniciar |
-| Contatos (alteração) | Nenhum uso. O Android concede leitura e alteração numa permissão só; o LifeWell apenas lê e nunca adiciona, altera ou exclui contatos |
-| Notificações | Entregar um lembrete que você pediu |
-| Internet | Sincronizar seus registros |
-| Estado da rede | Saber se há conexão e informar uma falha em vez de falhar silenciosamente |
-| Iniciar com o dispositivo | Manter lembretes após uma reinicialização |
-| Manter o dispositivo ativo | Permitir a entrega de um lembrete agendado |
-| Identificador de publicidade | Declarado; veja abaixo |
+| Câmera | Tirar uma foto ou digitalizar um documento direto para suas memórias, ou fotografar uma receita ou um resultado de exame direto para seu registro. Pedida na primeira vez que você toca em *Tirar uma foto*; se recusar, ainda pode escolher um arquivo do dispositivo |
+| Microfone | O que você diz no Fale e registre, enquanto grava e só enquanto grava. Pedida na primeira vez que você toca em gravar; se recusar, pode digitar |
+| Localização para buscar profissionais | Sua posição enquanto a página de profissionais está aberta, para ordenar por distância. Pedida quando você toca em *Usar minha localização*, e nunca armazenada |
+| Localização em segundo plano | Só depois que você ativa o [registro de localização](#location-recording). O Android pede primeiro a localização aproximada e depois a permissão para continuar registrando com o LifeWell fechado |
+| Serviço de registro de localização e o tipo dele | Mantém uma notificação do Android visível enquanto o registro está ativo e informa ao Android que o serviço lê posições aproximadas. Vem instalado com o aplicativo, sem pedido próprio |
+| Leitura de contatos | O único contato que você escolhe ao tocar em **Contatos** ao lado de um número de telefone, com o nome e os números, para que o número escolhido entre no campo. Pedida quando você toca em Contatos, nunca ao iniciar |
+| Alteração de contatos | Nada. O Android concede a leitura e a alteração de contatos como uma única permissão; o LifeWell só lê e nunca adiciona, altera ou remove um contato |
+| Notificações | Mostrar os lembretes de compromissos e de bem-estar que você ativou |
+| Receber notificações | Receber um comunicado da equipe pelo OneSignal; o serviço de entrega do Google o leva até o seu dispositivo |
+| Contador no ícone do aplicativo | Mostrar quantas notificações estão esperando, nos celulares cuja tela inicial permite isso |
+| Internet | Sincronizar seu registro |
+| Estado da rede | Saber se isso é possível e avisar, em vez de falhar em silêncio |
+| Iniciar com o dispositivo | Para que os lembretes e a limpeza, após 90 dias, dos pontos de localização guardados no dispositivo continuem valendo depois de uma reinicialização. Ela não inicia o registro de localização |
+| Ativar o celular para um lembrete | Para que um lembrete possa aparecer enquanto o celular está inativo |
+| Compras pelo Google Play | Permitir que você assine um plano pago pelo Google Play, se quiser |
+| Identificador de publicidade | Declarado, mas não usado; veja abaixo |
 
-`/people/location-tracking` e `/people/location-history` descrevem uma função separada, **desligada por padrão**. O gravador de localização em segundo plano foi implementado para Android 3.31.0 e versões posteriores. Ao ativar a gravação, o aplicativo solicita permissões de localização específicas. O histórico existente ainda pode ser visto e excluído. A versão 3.31.0 ainda precisa ser enviada ao Google Play pelo responsável e verificada em um aparelho real; não conte com esse gravador na versão que a loja oferece atualmente.
+### Registro de localização \{#location-recording}
 
-Se recusar acesso aos contatos, digite o número. Todos os campos de telefone funcionam das duas maneiras. Sua agenda nunca é enviada, pesquisada ou armazenada.
+`/people/location-tracking` fica **desativado até você ativar** e registra a partir da versão 3.32.0. Os pontos ficam neste dispositivo, a menos que você também mantenha uma cópia na sua conta. Você pode ver o histórico e excluí-lo quando quiser, com o registro ativado ou não. Mais em [Histórico de localização](../features/maps.md#location-history).
 
-O aplicativo não pede acesso a SMS, registros de chamadas ou acesso amplo a fotos e arquivos.
+### O que ele nunca pede \{#what-it-never-asks-for}
 
-### Duas permissões removidas ativamente
+- SMS, histórico de chamadas e estado do telefone.
+- Acesso amplo às suas fotos, vídeos ou arquivos.
+- Serviços de acessibilidade e outras APIs de privilégio elevado.
+- Alarmes exatos, como explica a próxima seção.
+- Sua impressão digital ou seu rosto. O **Bloqueio do aplicativo** é um código de quatro a seis dígitos, guardado neste dispositivo.
 
-A biblioteca de notificações declara `SCHEDULE_EXACT_ALARM` e `USE_EXACT_ALARM` no manifesto dela. O LifeWell **remove as duas** da compilação.
+Se você recusar o acesso aos contatos, basta digitar o número: todos os campos de telefone funcionam das duas formas. Sua lista de contatos nunca é enviada, pesquisada ou armazenada.
 
-O Android reserva alarmes exatos para despertadores e calendários. Mantê-los exigiria uma permissão que o Google não concede a um aplicativo desse tipo. No Android 12 e posteriores, uma tentativa de agendamento sem essa permissão abriria a tela *Alarmes e lembretes* do sistema em vez de agendar. Por isso, cada lembrete é aproximado e pode chegar alguns minutos antes ou depois do horário.
+### Duas que são removidas de propósito
+
+A biblioteca de notificações declara `SCHEDULE_EXACT_ALARM` e `USE_EXACT_ALARM` no próprio manifesto dela. O LifeWell **retira as duas** da compilação.
+
+O Android reserva os alarmes exatos a despertadores e calendários. Mantê-los exigiria pedir uma permissão que o Google não concede a um aplicativo deste tipo, e, no Android 12 e posteriores, uma chamada de agendamento sem ela abre a tela *Alarmes e lembretes* das configurações do sistema, em vez de agendar alguma coisa. Por isso, todos os lembretes são agendados sem hora exata e podem chegar alguns minutos atrasados.
 
 ### O identificador de publicidade
 
-Ele está declarado no manifesto. **Não há rede de publicidade no aplicativo** nem código de anúncios de terceiros. A declaração existe para manter a resposta da loja coerente com o que a compilação poderia fazer, não porque anúncios estejam sendo exibidos a você.
+Ele é declarado, mas não usado. O Android devolve um identificador vazio a um aplicativo que não pede isso na instalação; por isso ele é declarado agora, em vez de surgir discretamente em uma atualização futura, e nada nesta versão o lê. **Não há rede de publicidade no aplicativo** nem código de anúncios de terceiros.
 
-## O que a versão Android acrescenta
+## O que a versão Android acrescenta \{#what-the-android-build-adds}
 
-- **Lembretes locais**, entregues pelo próprio Android mesmo com o aplicativo fechado. Veja [Lembretes](../features/reminders.md).
-- **Acesso nativo à conta**, com a sessão no armazenamento protegido da plataforma, não no armazenamento web.
+- **Lembretes locais** para itens do calendário e pausas no trabalho, entregues pelo próprio Android, então eles chegam com o aplicativo fechado. Veja [Lembretes](../features/reminders.md).
+- **Acesso nativo à conta**, com a sessão no cofre de chaves do sistema, e não no armazenamento web.
+- **Registro de localização**, como descrito acima, e o botão **Contatos** ao lado de um número de telefone.
+- **A janela de compartilhamento do próprio celular** para uma [lista de compras](../features/shopping-list.md).
+- **Ele abre sem conexão** e mostra a mensagem de falta de conexão, o que uma aba fechada do navegador não consegue. Veja [Uso sem conexão e sincronização](../concepts/offline-and-sync.md).
 
-## Push e cobrança pelo Google Play
+## Push e Google Play Billing
 
-### Notificações push
+### Notificações push \{#push-notifications}
 
-Se você ativar o push e a inscrição do aparelho ficar ativa, o LifeWell poderá receber uma mensagem geral da equipe pelo OneSignal. O aplicativo não envia notificações automaticamente por eventos da conta. O push é separado dos lembretes locais, agendados pelo Android no aparelho. Veja [Lembretes](../features/reminders.md#push-notifications).
+Se você ativa o push e a inscrição do dispositivo fica ativa, o LifeWell pode receber um comunicado da equipe pelo OneSignal. O aplicativo não envia push automaticamente por eventos da conta. O push é à parte dos lembretes locais, que o Android agenda no dispositivo. Veja [Lembretes](../features/reminders.md#push-notifications).
 
 ### Google Play Billing
 
-O fluxo de compra, a verificação no servidor e os avisos de renovação do Google foram escritos e compilados. O vínculo entre a resposta do Google e o direito de acesso foi testado com respostas registradas. **Nenhuma compra real foi feita**, a conta de serviço não está configurada e o controle da plataforma que ativa o caminho Play começa desligado. A cobrança só pode ser testada numa compilação assinada para Play e instalada por uma faixa de testes; nada abaixo de um teste interno a comprova. Veja [Planos](../plans.md#no-android).
+Assinar dentro do aplicativo está pronto, mas **desativado no momento**. **Seu plano** mostra o plano em que você está e o que ele inclui, e um plano assinado na web funciona aqui do mesmo jeito. Quando a assinatura estiver ativada, o Google Play cuidará da compra na sua moeda, e o LifeWell a conferirá com o Google antes de mudar seu plano. Veja [Planos](../plans.md#on-android).
 
-## Atualizações pelo ar
+## Atualizações remotas \{#over-the-air-updates}
 
-O LifeWell integra pacotes assinados do Native Update para instalações Android compatíveis. O aplicativo confere o pacote antes de aplicá-lo e pode manter a atualização após um início completo. A chave pública de verificação está incluída na compilação nativa; uma instalação antiga sem essa chave não pode ganhar essa capacidade depois. Código nativo e permissões ainda chegam pelo Google Play. O registro de versões no aplicativo também informa quando uma versão mais nova exige atualização.
+O LifeWell usa pacotes assinados do Native Update em instalações Android compatíveis. O aplicativo verifica um pacote antes de aplicá-lo e pode manter uma atualização aplicada depois de reiniciar do zero. A chave pública de assinatura é incluída na compilação nativa, então uma instalação mais antiga, sem essa chave, não pode ganhar as atualizações remotas depois. O código nativo e as permissões continuam chegando pelo Google Play. O registro de versões do aplicativo também avisa quando uma versão mais nova exige uma atualização.
 
 ## iOS
 
-[Removido em 16 de julho de 2026.](./ios.md)
+[Removido em 16/07/2026.](./ios.md)

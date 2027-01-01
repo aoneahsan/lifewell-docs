@@ -1,6 +1,6 @@
 {
   "title": {
-    "message": "توثيق LifeWell",
+    "message": "وثائق LifeWell",
     "description": "The title in the navbar"
   },
   "logo.alt": {
@@ -8,7 +8,7 @@
     "description": "The alt text of navbar logo"
   },
   "item.label.Documentation": {
-    "message": "التوثيق",
+    "message": "الوثائق",
     "description": "Navbar item with label Documentation"
   },
   "item.label.Blog": {
@@ -20,7 +20,7 @@
     "description": "Navbar item with label About"
   },
   "item.label.Get LifeWell": {
-    "message": "احصل على LifeWell",
+    "message": "الحصول على LifeWell",
     "description": "Navbar item with label Get LifeWell"
   },
   "item.label.GitHub": {
@@ -36,7 +36,7 @@
     "description": "Navbar item with label Google Play"
   },
   "item.label.All apps": {
-    "message": "جميع التطبيقات",
+    "message": "كل التطبيقات",
     "description": "Navbar item with label All apps"
   }
 }

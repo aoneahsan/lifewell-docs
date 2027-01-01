@@ -16,7 +16,7 @@
     "description": "The generated-index page title for category 'Get started' in sidebar 'docsSidebar'"
   },
   "sidebar.docsSidebar.category.Get started.link.generated-index.description": {
-    "message": "Abra o LifeWell, entre com o Google e entenda o que as cinco primeiras telas pedem, na web ou no Android, com um passeio rápido e o guia das páginas.",
+    "message": "Abra o LifeWell, entre com o Google e saiba o que as seis primeiras telas pedem, na web ou no Android, com um passeio rápido e a apresentação.",
     "description": "The generated-index page description for category 'Get started' in sidebar 'docsSidebar'"
   },
   "sidebar.docsSidebar.category.The seven areas": {
@@ -32,11 +32,11 @@
     "description": "The generated-index page title for category 'Features' in sidebar 'docsSidebar'"
   },
   "sidebar.docsSidebar.category.Features.link.generated-index.description": {
-    "message": "Os recursos do LifeWell que atravessam mais de uma área: calendário, lembretes, busca, conversas, diretórios, indicações, lista de compras, mapas e ferramentas.",
+    "message": "Recursos do LifeWell que atravessam as áreas: calendário, lembretes, busca, conversas, diretórios, indicações, lista de compras, mapas e ferramentas.",
     "description": "The generated-index page description for category 'Features' in sidebar 'docsSidebar'"
   },
   "sidebar.docsSidebar.category.White-label & licensing": {
-    "message": "Marca própria e licenciamento",
+    "message": "White-label e licenciamento",
     "description": "The label for category 'White-label & licensing' in sidebar 'docsSidebar'"
   },
   "sidebar.docsSidebar.category.Your data": {
@@ -60,7 +60,7 @@
     "description": "The generated-index page title for category 'How it works' in sidebar 'docsSidebar'"
   },
   "sidebar.docsSidebar.category.How it works.link.generated-index.description": {
-    "message": "Como o LifeWell funciona por dentro: a arquitetura, o modelo de dados, privacidade e segurança, o modo offline, o painel de aparência, idioma e unidades.",
+    "message": "Como o LifeWell funciona por dentro: arquitetura, modelo de dados, privacidade e segurança, uso sem conexão, o painel de aparência, idioma e unidades.",
     "description": "The generated-index page description for category 'How it works' in sidebar 'docsSidebar'"
   },
   "sidebar.docsSidebar.category.Platforms": {
@@ -68,11 +68,11 @@
     "description": "The label for category 'Platforms' in sidebar 'docsSidebar'"
   },
   "sidebar.docsSidebar.category.Platforms.link.generated-index.title": {
-    "message": "Plataformas: web, Android e mais",
+    "message": "Plataformas: web, Android e as outras",
     "description": "The generated-index page title for category 'Platforms' in sidebar 'docsSidebar'"
   },
   "sidebar.docsSidebar.category.Platforms.link.generated-index.description": {
-    "message": "Onde o LifeWell roda: o app web em navegadores atuais, o Android pelo Google Play, a extensão pronta mas não publicada e por que o app de iOS foi removido.",
+    "message": "Onde o LifeWell funciona: a web nos navegadores atuais, o Android pelo Google Play, a extensão nunca publicada e por que o aplicativo iOS foi removido.",
     "description": "The generated-index page description for category 'Platforms' in sidebar 'docsSidebar'"
   },
   "sidebar.docsSidebar.category.Reference": {
@@ -84,7 +84,7 @@
     "description": "The generated-index page title for category 'Reference' in sidebar 'docsSidebar'"
   },
   "sidebar.docsSidebar.category.Reference.link.generated-index.description": {
-    "message": "Referência do LifeWell: o formato do arquivo de exportação, os noventa e nove endereços públicos fixos e seus redirecionamentos, e cada serviço externo usado.",
+    "message": "Referência do LifeWell: o formato do arquivo exportado, os endereços públicos que não mudam e seus redirecionamentos, e cada serviço externo usado.",
     "description": "The generated-index page description for category 'Reference' in sidebar 'docsSidebar'"
   },
   "sidebar.docsSidebar.category.Developers": {

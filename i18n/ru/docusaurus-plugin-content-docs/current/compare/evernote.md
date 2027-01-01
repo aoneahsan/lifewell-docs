@@ -1,51 +1,51 @@
 ---
 sidebar_position: 19
 title: Переход с Evernote на LifeWell
-description: "Как перейти с Evernote на LifeWell, чем они различаются и сколько стоят. Проверено 20 декабря 2026 г. Evernote создан только для заметок; LifeWell хранит их рядом с людьми."
+description: "Как перейти с Evernote на LifeWell и сколько стоят оба. Проверено 31 декабря 2026 г. Evernote — только для заметок; в LifeWell они рядом с людьми."
 topics: [comparison]
 last_update:
-  date: 2026-12-20
+  date: 2026-12-31
   author: Команда LifeWell
 ---
 
 # Переход с Evernote на LifeWell
 
-Evernote подходит, когда главная задача — заметки: блокноты, сохранение веб-страниц, сканирование и поиск документов на разных устройствах.
+Evernote — для случая, когда всё дело в заметках: блокноты, сохранение страниц, сканирование и поиск по документам, на любом вашем устройстве.
 
-В LifeWell заметки — одна часть журнала о людях. Рядом с ними находятся воспоминания, сведения о здоровье и встречи.
+В LifeWell заметки — одна из частей записей о людях. Рядом с ними хранятся воспоминания, здоровье и встречи.
 
-Последняя проверка: 20 декабря 2026 г. Сравнение: [LifeWell и Evernote](https://lifewellapp.com/compare/evernote).
+Последняя проверка: 31 декабря 2026 г. Оба рядом: [LifeWell и Evernote](https://lifewellapp.com/compare/evernote).
 
 ## От блокнотов к людям
 
-1. Экспортируйте нужные блокноты из Evernote в PDF, чтобы сохранить копию.
-2. [Войдите](/getting-started/first-run) и добавьте людей из этих заметок в раздел [«Люди»](/domains/people).
-3. Перенесите текст в [заметки](/domains/everyday). Удаление папки в LifeWell не удалит находившиеся в ней заметки.
-4. Заметки Evernote с датой и напоминанием превратите во [встречи](/features/calendar-and-appointments) с [напоминанием](/features/reminders).
-5. Сохраните Evernote для сбора веб-страниц и сканирования документов.
+1. Экспортируйте из Evernote в PDF те блокноты, которые хотите сохранить, чтобы копия была у вас.
+2. [Войдите](/getting-started/first-run) и добавьте в разделе [Люди](/domains/people) тех, о ком эти заметки.
+3. Перепишите их в [заметки](/domains/everyday) LifeWell. Удаление папки там никогда не удаляет заметки, которые в ней лежат.
+4. Заметки, у которых в Evernote были дата и напоминание, становятся [встречами](/features/calendar-and-appointments) с [напоминанием](/features/reminders).
+5. Оставьте Evernote, чтобы сохранять страницы и сканировать документы.
 
 ## Evernote рядом с LifeWell
 
 | Возможность | LifeWell | Evernote |
 |---|---|---|
-| Встречи с напоминанием | Да | Частично (<a href="https://evernote.com/compare-plans" target="_blank" rel="noopener noreferrer nofollow">страница планов</a>) |
-| Заметки | Да | Да (<a href="https://evernote.com/compare-plans" target="_blank" rel="noopener noreferrer nofollow">страница планов</a>) |
-| Скачивание своих данных | Да | Да (<a href="https://evernote.com/compare-plans" target="_blank" rel="noopener noreferrer nofollow">страница планов</a>) |
-| Приложение Android | Да | Да (<a href="https://evernote.com/compare-plans" target="_blank" rel="noopener noreferrer nofollow">страница планов</a>) |
-| Бесплатный план без срока окончания | Да | Да (<a href="https://evernote.com/compare-plans" target="_blank" rel="noopener noreferrer nofollow">страница планов</a>) |
+| Встречи с напоминанием | Да | Частично (<a href="https://evernote.com/compare-plans" target="_blank" rel="noopener noreferrer nofollow">страница продукта</a>) |
+| Заметки | Да | Да (<a href="https://evernote.com/compare-plans" target="_blank" rel="noopener noreferrer nofollow">страница продукта</a>) |
+| Скачать свои данные | Да | Да (<a href="https://evernote.com/compare-plans" target="_blank" rel="noopener noreferrer nofollow">страница продукта</a>) |
+| Приложение для Android | Да | Да (<a href="https://evernote.com/compare-plans" target="_blank" rel="noopener noreferrer nofollow">страница продукта</a>) |
+| Бесплатный план, который остаётся бесплатным | Да | Да (<a href="https://evernote.com/compare-plans" target="_blank" rel="noopener noreferrer nofollow">страница продукта</a>) |
 
-На странице планов Evernote не упоминались отдельный журнал для каждого человека, семейное дерево, воспоминания, запись голосом, общие ссылки, сведения о здоровье или семейный план.
+На странице планов Evernote ничего не сказано о записях о каждом человеке, семейном дереве, воспоминаниях, вводе голосом, ссылках для других, записях о здоровье и плане на всю семью.
 
-## Стоимость Evernote
+## Сколько стоит Evernote
 
 | План | Цена | Источник |
 |---|---|---|
-| Free | Бесплатно, до 50 заметок и одно синхронизируемое устройство | <a href="https://evernote.com/compare-plans" target="_blank" rel="noopener noreferrer nofollow">страница планов</a> |
-| Starter | $99 в год или $14.99 в месяц; до 1 000 заметок и три устройства | <a href="https://evernote.com/compare-plans" target="_blank" rel="noopener noreferrer nofollow">страница планов</a> |
-| Advanced | $249.99 в год или $24.99 в месяц | <a href="https://evernote.com/compare-plans" target="_blank" rel="noopener noreferrer nofollow">страница планов</a> |
+| Free | Бесплатно: 50 заметок и одно синхронизируемое устройство | <a href="https://evernote.com/compare-plans" target="_blank" rel="noopener noreferrer nofollow">страница продукта</a> |
+| Starter | 99 $ в год или 14,99 $ в месяц; до 1 000 заметок и три устройства | <a href="https://help.evernote.com/hc/en-us/articles/46317642175763-Discontinuing-Evernote-Personal-Professional-Introducing-Starter-Advanced-FAQ" target="_blank" rel="noopener noreferrer nofollow">страница продукта</a> |
+| Advanced | 249,99 $ в год или 24,99 $ в месяц | <a href="https://help.evernote.com/hc/en-us/articles/46317642175763-Discontinuing-Evernote-Personal-Professional-Introducing-Starter-Advanced-FAQ" target="_blank" rel="noopener noreferrer nofollow">страница продукта</a> |
 
-Проверенная страница не называет цену Teams, поэтому мы её не приписываем.
+На проверенной странице планов цены Teams нет, поэтому и здесь мы её не называем.
 
 Цены LifeWell — на [странице планов](https://lifewellapp.com/plans).
 
-Страница Evernote: <a href="https://evernote.com/" target="_blank" rel="noopener noreferrer nofollow">evernote.com</a>.
+Планы Evernote в источнике: <a href="https://evernote.com/" target="_blank" rel="noopener noreferrer nofollow">evernote.com</a>.

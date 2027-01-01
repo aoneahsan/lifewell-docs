@@ -1,10 +1,10 @@
 ---
 sidebar_position: 17
 title: Moving from Cloze to LifeWell
-description: "How to move from Cloze to LifeWell, and what each one costs, checked 2026-12-20. Cloze reads your inbox for you; LifeWell keeps only what you write."
+description: "How to move from Cloze to LifeWell, and what each one costs, checked 2026-12-31. Cloze reads your inbox for you; LifeWell keeps only what you write."
 topics: [comparison]
 last_update:
-  date: 2026-12-20
+  date: 2026-12-31
   author: The LifeWell team
 ---
 
@@ -12,9 +12,9 @@ last_update:
 
 Cloze reads your email and calendar and fills in the contact history for you, with reply reminders and mail merge. For a busy inbox, that is the job.
 
-LifeWell works the other way round. You write the record yourself, it is free, and family memories and health records sit on the same people.
+LifeWell works the other way round. You write the record yourself, it is free, and family memories, medicines and appointments sit on the same people.
 
-Last checked 2026-12-20. Both products, with sources: [LifeWell and Cloze](https://lifewellapp.com/compare/cloze).
+Last checked 2026-12-31. Both products, with sources: [LifeWell and Cloze](https://lifewellapp.com/compare/cloze).
 
 ## Writing it yourself, after Cloze
 
@@ -39,8 +39,8 @@ Cloze's pricing page did not mention a family tree, memories, speaking an entry,
 | Plan | Price | Source |
 |---|---|---|
 | Cloze Pro | $17 a month (billed annually; or $19.99 month-to-month) | <a href="https://www.cloze.com/app/pricing" target="_blank" rel="noopener noreferrer nofollow">their page</a> |
-| Business, small businesses | $21 a month (per user, billed annually; or $24.99 month-to-month) | <a href="https://www.cloze.com/app/pricing" target="_blank" rel="noopener noreferrer nofollow">their page</a> |
-| Business, growing business | $29 a month (per user, billed annually; or $34.99 month-to-month) | <a href="https://www.cloze.com/app/pricing" target="_blank" rel="noopener noreferrer nofollow">their page</a> |
+| Business Silver | $21 a month (per user, billed annually; or $24.99 month-to-month) | <a href="https://www.cloze.com/app/pricing" target="_blank" rel="noopener noreferrer nofollow">their page</a> |
+| Business Gold | $29 a month (per user, billed annually; or $34.99 month-to-month) | <a href="https://www.cloze.com/app/pricing" target="_blank" rel="noopener noreferrer nofollow">their page</a> |
 | Business Platinum | $42 a month (per user, billed annually; or $49.99 month-to-month) | <a href="https://www.cloze.com/app/pricing" target="_blank" rel="noopener noreferrer nofollow">their page</a> |
 
 What LifeWell costs is on the [plans page](https://lifewellapp.com/plans).

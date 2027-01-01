@@ -1,10 +1,10 @@
 ---
 sidebar_position: 15
 title: Moving from Dex to LifeWell
-description: "How to move from Dex to LifeWell, and what each one costs, checked 2026-12-20. Dex syncs LinkedIn and email; LifeWell keeps the people you know well."
+description: "How to move from Dex to LifeWell, and what each one costs, checked 2026-12-31. Dex syncs LinkedIn and email; LifeWell keeps the people you know well."
 topics: [comparison]
 last_update:
-  date: 2026-12-20
+  date: 2026-12-31
   author: The LifeWell team
 ---
 
@@ -12,9 +12,9 @@ last_update:
 
 Dex is a digital rolodex. It syncs LinkedIn, email and calendar into one contacts list, writes briefings, and reminds you to keep in touch.
 
-LifeWell is a free record of the people who matter, with a family tree and their health and appointments beside each name.
+LifeWell is a free record of the people who matter, with a family tree, and their medicines and appointments beside each name.
 
-Last checked 2026-12-20. Dex and LifeWell on one page: [LifeWell and Dex](https://lifewellapp.com/compare/dex).
+Last checked 2026-12-31. Dex and LifeWell on one page: [LifeWell and Dex](https://lifewellapp.com/compare/dex).
 
 ## From a rolodex to a record
 
@@ -37,7 +37,7 @@ Last checked 2026-12-20. Dex and LifeWell on one page: [LifeWell and Dex](https:
 
 Dex's pricing page did not mention a family tree, memories, share links, health records, downloading your data, a free plan or a household plan.
 
-Each Speak it recording is yours alone, kept until you delete it. It has no iPhone app.
+Each Speak it recording is yours alone, kept until you delete it. LifeWell has no iPhone app.
 
 ## Dex's plans
 

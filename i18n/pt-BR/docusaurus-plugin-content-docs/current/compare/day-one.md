@@ -1,53 +1,53 @@
 ---
 sidebar_position: 7
 title: Migrar do Day One para o LifeWell
-description: "Como migrar do Day One para o LifeWell, as diferenças e os preços de cada um. Conferido em 20/12/2026. O Day One é um diário; o LifeWell guarda as pessoas em volta dele."
+description: "Como migrar do Day One para o LifeWell e os preços de cada um, conferidos em 31/12/2026. O Day One é um diário; o LifeWell guarda as pessoas em volta dele."
 topics: [comparison]
 last_update:
-  date: 2026-12-20
+  date: 2026-12-31
   author: Equipe LifeWell
 ---
 
 # Migrar do Day One para o LifeWell
 
-O Day One é um diário para escrever todos os dias. Oferece criptografia de ponta a ponta, sugestões de escrita, áudio, localização e livros impressos das suas entradas. Se você escreve diariamente, ele foi feito para isso.
+O Day One é um diário para todos os dias, com criptografia de ponta a ponta, sugestões de escrita, áudio, localização e livros impressos das suas entradas. Se você escreve todo dia, ele foi feito para você.
 
-O LifeWell organiza uma memória junto das pessoas a quem ela se refere, e seu plano gratuito não limita cada entrada a uma foto.
+O LifeWell liga cada memória às pessoas que aparecem nas fotos, e o plano gratuito dele não para em uma foto.
 
-Última conferência: 20/12/2026. Veja os dois em [LifeWell e Day One](https://lifewellapp.com/compare/day-one).
+Conferido pela última vez em 31/12/2026. Veja os dois em uma só página: [LifeWell e Day One](https://lifewellapp.com/compare/day-one).
 
 ## Transformar entradas do diário em memórias
 
-1. Exporte primeiro seu diário do Day One. Os arquivos CSV e JSON preservam o texto completo durante a mudança; o LifeWell não os importa.
+1. Primeiro, exporte seu diário do Day One. A exportação em CSV e JSON mantém o texto completo a salvo durante a mudança, e o LifeWell não a importa.
 2. [Entre no LifeWell](/getting-started/first-run).
-3. Adicione em [Pessoas](/domains/people) quem aparece com frequência nas suas entradas.
-4. Traga uma a uma as entradas que deseja guardar como [memórias](/domains/memories): foto, data, lugar e quem estava presente.
-5. Nos dias em que preferir falar, o Speak transcreve o que você diz e pede sua confirmação.
-6. Continue usando o Day One para a escrita diária e o livro impresso.
+3. Adicione em [Pessoas](/domains/people) as pessoas a quem suas entradas sempre voltam.
+4. Traga uma a uma, como [memórias](/domains/memories), as entradas que vale a pena guardar: a foto, a data, o lugar e quem aparece.
+5. Para os dias em que você prefere falar a digitar, o Fale e registre escreve o que você diz e pede sua confirmação.
+6. Mantenha o Day One para a escrita diária e o livro impresso.
 
 ## Day One e LifeWell
 
 | Recurso | LifeWell | Day One |
 |---|---|---|
-| Memórias com foto, data e lugar | Sim | Sim (<a href="https://dayoneapp.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">página oficial</a>) |
-| Transcreve o que você fala | Sim | Sim (<a href="https://dayoneapp.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">página oficial</a>) |
-| Página compartilhada com alguém sem conta | Sim | Parcialmente (<a href="https://dayoneapp.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">página oficial</a>) |
-| Download dos próprios dados | Sim | Sim (<a href="https://dayoneapp.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">página oficial</a>) |
-| Aplicativo Android | Sim | Sim (<a href="https://dayoneapp.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">página oficial</a>) |
-| Plano gratuito permanente | Sim | Sim (<a href="https://dayoneapp.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">página oficial</a>) |
+| Memórias com foto, data e lugar | Sim | Sim (<a href="https://dayoneapp.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">página do produto</a>) |
+| Você fala, e fica escrito | Sim | Sim (<a href="https://dayoneapp.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">página do produto</a>) |
+| Compartilha uma página com alguém sem conta | Sim | Em parte (<a href="https://dayoneapp.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">página do produto</a>) |
+| Permite baixar seus próprios dados | Sim | Sim (<a href="https://dayoneapp.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">página do produto</a>) |
+| Aplicativo Android | Sim | Sim (<a href="https://dayoneapp.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">página do produto</a>) |
+| Um plano grátis que continua grátis | Sim | Sim (<a href="https://dayoneapp.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">página do produto</a>) |
 
-A página de preços do Day One não mencionava registro por pessoa, árvore genealógica, compromissos, dados de saúde, notas ou plano familiar.
+A página de preços do Day One não dizia nada sobre um registro por pessoa, uma árvore genealógica, compromissos, registros de saúde, notas ou um plano para a família.
 
-O áudio enviado ao Speak permanece privado até você excluí-lo. Não há aplicativo LifeWell para iPhone; nele, use o Safari. Veja [iOS](/platforms/ios).
+O áudio que você grava no Fale e registre fica privado, só para você, até você excluí-lo. Não há aplicativo para iPhone: no iPhone, o LifeWell funciona no Safari ([iOS](/platforms/ios)).
 
-## Planos do Day One
+## Os planos do Day One
 
 | Plano | Preço | Fonte |
 |---|---|---|
-| Basic | Gratuito, com uma foto por entrada | <a href="https://dayoneapp.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">página oficial</a> |
-| Silver | US$ 49,99 por ano | <a href="https://dayoneapp.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">página oficial</a> |
-| Gold | US$ 74,99 por ano | <a href="https://dayoneapp.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">página oficial</a> |
+| Basic | Grátis (1 foto por entrada) | <a href="https://dayoneapp.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">página do produto</a> |
+| Silver | US$ 49,99 por ano | <a href="https://dayoneapp.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">página do produto</a> |
+| Gold | US$ 74,99 por ano | <a href="https://dayoneapp.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">página do produto</a> |
 
-Os planos e limites do LifeWell estão na [página de planos](https://lifewellapp.com/plans).
+Os planos do LifeWell, com os limites de cada um, estão na [página de planos](https://lifewellapp.com/plans).
 
-Confira os valores atuais: <a href="https://dayoneapp.com/" target="_blank" rel="noopener noreferrer nofollow">site do Day One</a>.
+Os preços do próprio Day One: <a href="https://dayoneapp.com/" target="_blank" rel="noopener noreferrer nofollow">site do Day One</a>.

@@ -1,24 +1,24 @@
 announcement:
-  label: Объявление
+  label: Объявления
   permalink: /announcement
   description: Новости проекта и запуски.
 
 lifewell:
   label: LifeWell
   permalink: /lifewell
-  description: Записи о приложении LifeWell — функциях, выпусках и решениях в дизайне.
+  description: Статьи о приложении LifeWell — возможности, выпуски, заметки о дизайне.
 
 docs:
   label: Документация
   permalink: /docs-tag
-  description: "Записи о документации: что опубликовано и что планируется дальше."
+  description: "Статьи о самой документации: что вышло и что дальше."
 
 release:
-  label: Выпуск
+  label: Выпуски
   permalink: /release
-  description: Новые версии LifeWell для веба, Android и расширения браузера.
+  description: Новые версии LifeWell для веба и Android.
 
 privacy:
   label: Конфиденциальность
   permalink: /privacy
-  description: Обработка данных, меры защиты и то, как LifeWell использует и не использует ваши сведения.
+  description: Как LifeWell обращается с вашими данными, как их защищает и чего с ними не делает.

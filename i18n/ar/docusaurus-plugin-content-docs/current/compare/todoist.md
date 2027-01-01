@@ -1,45 +1,45 @@
 ---
 sidebar_position: 20
 title: "الانتقال من Todoist إلى LifeWell"
-description: "استخدام Todoist للمهام وLifeWell للأشخاص ومواعيدهم، والفروق والأسعار. روجعت في 2026-12-20. Todoist قائمة مهام لليوم، وليس في LifeWell أي قائمة مهام."
+description: "كيفية الانتقال من Todoist إلى LifeWell، وتكلفة كل منهما في 31 ديسمبر 2026. Todoist قائمة مهام لليوم، وليس في LifeWell أي قائمة مهام."
 topics: [comparison]
 last_update:
-  date: 2026-12-20
+  date: 2026-12-31
   author: فريق LifeWell
 ---
 
 # الانتقال من Todoist إلى LifeWell
 
-Todoist قائمة للمهام اليومية والمشروعات والتذكيرات، وله خطة مجانية. لا توجد قائمة مهام في LifeWell؛ إذا كنت تحتاج قائمة اليوم، فاحتفظ بـTodoist.
+Todoist قائمة مهام: مهام اليوم ومشاريع وتذكيرات، مع خطة مجانية. وليس في LifeWell قائمة مهام، فإذا كان ما يلزمك قائمة لليوم، فالأنسب البقاء مع Todoist.
 
-LifeWell للمواعيد التي تخص أشخاصاً، وللأشخاص الذين تحمل سجلاتهم ذكريات وشجرة عائلة ومعلومات صحية.
+LifeWell للمواعيد التي تخص أشخاصًا، وللأشخاص الذين لهم ذكريات وأدوية ومكان في الشجرة.
 
-آخر مراجعة في 2026-12-20. [مقارنة LifeWell وTodoist بالمصادر](https://lifewellapp.com/compare/todoist).
+آخر تحقق: 31 ديسمبر 2026. المقارنة بمصادرها: [LifeWell وTodoist](https://lifewellapp.com/compare/todoist).
 
-## تشغيلهما معاً \{#running-both}
+## استخدام الاثنين معًا \{#running-both}
 
-1. [سجّل الدخول إلى LifeWell](/getting-started/first-run).
-2. ابحث في Todoist عن مهام تحمل اسم شخص، مثل موعد أسنان ابنك أو زيارة والدك، وأضفهم إلى [الأشخاص](/domains/people).
-3. حوّل المهام المؤرخة إلى [مواعيد](/features/calendar-and-appointments)، مع أسئلة الموعد في قائمة التحقق و[تذكير](/features/reminders).
-4. اترك الباقي في Todoist. لا يوجد استيراد مباشر، ولا مكان في LifeWell لمهمة عادية.
+1. [تسجيل الدخول إلى LifeWell](/getting-started/first-run).
+2. في Todoist مهام تحمل اسم شخص، مثل موعد ابنك لدى طبيب الأسنان أو زيارة والدك. ويُضاف أصحابها في [الأشخاص](/domains/people).
+3. تصبح تلك المهام المؤرخة [مواعيد](/features/calendar-and-appointments)، مع الأسئلة في قائمة التحقق للموعد و[تذكير](/features/reminders).
+4. يبقى كل ما عدا ذلك في Todoist. فلا يوجد استيراد، وليس في LifeWell مكان لمهمة عادية.
 
 ## Todoist وLifeWell \{#todoist-and-lifewell}
 
 | الميزة | LifeWell | Todoist |
 |---|---|---|
-| مواعيد مع تذكير | نعم | جزئياً (<a href="https://www.todoist.com/pricing" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a>) |
-| خطة مجانية دائمة | نعم | نعم (<a href="https://www.todoist.com/pricing" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a>) |
+| مواعيد مع تذكير | نعم | جزئيًا (<a href="https://www.todoist.com/pricing" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a>) |
+| خطة مجانية تبقى مجانية | نعم | نعم (<a href="https://www.todoist.com/pricing" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a>) |
 
-لم تذكر صفحة أسعار Todoist سجلاً لكل شخص أو شجرة عائلة أو ذكريات أو إدخالاً صوتياً أو روابط مشاركة أو سجلات صحية أو ملاحظات أو تنزيل البيانات أو تطبيق Android أو خطة للأسرة.
+لم تقل صفحة أسعار Todoist شيئًا عن سجل لكل شخص، ولا شجرة عائلة، ولا ذكريات، ولا إدخال بالصوت، ولا روابط مشاركة، ولا سجلات صحية، ولا ملاحظات، ولا تنزيل بياناتك، ولا تطبيق Android، ولا خطة لأهل البيت.
 
 ## خطط Todoist \{#todoists-plans}
 
 | الخطة | السعر | المصدر |
 |---|---|---|
-| Beginner | مجاني (خمسة مشروعات شخصية) | <a href="https://www.todoist.com/pricing" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
-| Pro | ‎$5 شهرياً، بدفع ‎$60 سنوياً | <a href="https://www.todoist.com/pricing" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
-| Business | ‎$8 شهرياً للمستخدم، بدفع ‎$96 سنوياً إضافة إلى الضريبة المحلية | <a href="https://www.todoist.com/pricing" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
+| Beginner | مجاني (5 مشاريع شخصية) | <a href="https://www.todoist.com/pricing" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
+| Pro | ‎$5 شهريًا (‎$60 تُحصّل سنويًا) | <a href="https://www.todoist.com/pricing" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
+| Business | ‎$8 شهريًا (لكل مستخدم، ‎$96 تُحصّل سنويًا، مع الضريبة المحلية) | <a href="https://www.todoist.com/pricing" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
 
-أسعار LifeWell في [صفحة الخطط](https://lifewellapp.com/plans).
+أسعار LifeWell نفسه في [صفحة الخطط](https://lifewellapp.com/plans).
 
-مصدر أسعار Todoist: <a href="https://www.todoist.com/" target="_blank" rel="noopener noreferrer nofollow">موقع Todoist</a>.
+صفحة أسعار Todoist: <a href="https://www.todoist.com/" target="_blank" rel="noopener noreferrer nofollow">موقع Todoist</a>.

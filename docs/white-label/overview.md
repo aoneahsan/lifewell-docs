@@ -5,7 +5,7 @@ keywords: [lifewell white-label, white-label licence, lifewell licensing, lifewe
 topics: [white-label]
 sidebar_position: 1
 last_update:
-  date: 2026-11-14
+  date: 2026-12-26
   author: The LifeWell team
 ---
 
@@ -16,7 +16,7 @@ every screen. We host it, put it on your domain and keep it updated. The source 
 outright.
 
 Prices, and the form to buy, are on [the white-label pages](https://lifewellapp.com/white-label). This section explains what you get; it
-does not repeat the numbers, because the pricing page reads them live.
+does not repeat the prices, because the pricing page reads them live.
 
 ## Who it suits
 

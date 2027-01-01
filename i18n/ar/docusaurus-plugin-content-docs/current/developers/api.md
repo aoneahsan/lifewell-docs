@@ -1,18 +1,18 @@
 ---
 title: "واجهة LifeWell البرمجية: REST وOpenAPI"
-description: "واجهة LifeWell البرمجية من نوع REST: عنوان أساسي واحد، وترقيم بالمؤشر بعشرين صفاً افتراضياً وخمسين كحد أقصى، وملف OpenAPI يصف كل مسار."
-keywords: [واجهة lifewell البرمجية, rest api, openapi, تقسيم صفحات api, next_cursor]
+description: "واجهة LifeWell البرمجية من نوع REST: عنوان أساسي واحد، وصفحات بمؤشر فيها 20 صفًا افتراضيًا و50 على الأكثر، وملف OpenAPI يصف كل مسار."
+keywords: [واجهة lifewell البرمجية, lifewell rest api, openapi, تقسيم صفحات api, next_cursor]
 topics: [developers, api, reference]
 sidebar_position: 3
 last_update:
-  date: 2026-11-19
+  date: 2026-12-26
   author: فريق LifeWell
 sidebar_label: "واجهة LifeWell البرمجية"
 ---
 
 # واجهة LifeWell البرمجية \{#the-lifewell-api}
 
-واجهة LifeWell هي REST API بعنوان أساسي واحد. يصف ملف OpenAPI المقروء آلياً كل مسار وحقل وخطأ. هذا الملف هو المرجع التفصيلي؛ وتخبرك هذه الصفحة أين تجده وكيف تقرؤه والقاعدتين اللتين تحكمان كل قائمة.
+واجهة LifeWell البرمجية (API) من نوع REST، ولها عنوان أساسي واحد. وكل مسار وحقل فيها موصوف في ملف OpenAPI تقرؤه الأدوات البرمجية، وذلك الملف، لا هذه الصفحة، هو المرجع. أما هذه الصفحة فتوضح مكانه، وطريقة قراءته، والقواعد التي يتبعها كل مسار.
 
 ## ما العنوان الأساسي؟ \{#what-is-the-base-address}
 
@@ -20,43 +20,48 @@ sidebar_label: "واجهة LifeWell البرمجية"
 https://mednqghfhaazsikbmtiz.supabase.co/functions/v1/api/v1
 ```
 
-`v1` في نهاية العنوان إصدار الواجهة. يحتاج كل طلب إلى رمز وصول أو اتصال تطبيق؛ راجع [المصادقة](./authentication.md).
+الجزء `v1` في النهاية هو إصدار الواجهة. ويحتاج كل طلب إلى مفتاح وصول أو تطبيق مرتبط؛ التفاصيل في [المصادقة](./authentication.md). وتُستدعى الواجهة من نص برمجي أو من خادم: فالطلب القادم من صفحة في موقع آخر يُرفض.
 
 ```bash
-curl -H "Authorization: Bearer $LIFEWELL_TOKEN" \
-  https://mednqghfhaazsikbmtiz.supabase.co/functions/v1/api/v1/openapi.json
+curl -H "Authorization: Bearer $LIFEWELL_KEY" \
+  https://mednqghfhaazsikbmtiz.supabase.co/functions/v1/api/v1/token
 ```
+
+المسار `/v1/token` طلب أول جيد: فهو يذكر الصلاحيات التي يحملها المفتاح، ويمكن لأي مفتاح أن يطلبه. ومع الصلاحية `account:read`، يجيب `/v1/account` باسمك وخطتك ولغتك.
 
 ## أين المرجع الكامل؟ \{#where-is-the-full-reference}
 
-| الملف | العنوان | كيف تقرؤه |
+| الملف | العنوان | أداة القراءة |
 |---|---|---|
-| OpenAPI 3.1 بصيغة JSON | [`/v1/openapi.json`](https://mednqghfhaazsikbmtiz.supabase.co/functions/v1/api/v1/openapi.json) | أداة OpenAPI مثل Swagger UI أوRedocly أوPostman أوInsomnia أو مولد عميل |
-| المحتوى نفسه بصيغة Markdown | [`/v1/openapi.md`](https://mednqghfhaazsikbmtiz.supabase.co/functions/v1/api/v1/openapi.md) | متصفح أو محرر نص أو مساعد ذكاء اصطناعي تلصق الملف فيه |
+| OpenAPI 3.1، بصيغة JSON | [`/v1/openapi.json`](https://mednqghfhaazsikbmtiz.supabase.co/functions/v1/api/v1/openapi.json) | أي أداة OpenAPI:‏ Swagger UI أو Redocly أو Postman أو Insomnia، أو مولّد شيفرة العميل |
+| المحتوى نفسه بصيغة Markdown، مع أحداث Webhook لكل جزء | [`/v1/openapi.md`](https://mednqghfhaazsikbmtiz.supabase.co/functions/v1/api/v1/openapi.md) | متصفح، أو محرر نصوص، أو مساعد ذكاء اصطناعي يُلصق فيه النص |
 
-يُبنى الملفان من المصدر نفسه الذي تُبنى منه الواجهة، فلا يصفان مساراً غير موجود ولا يغفلان مساراً قائماً. ستُنشأ صفحات منفصلة للموارد من الملف نفسه؛ وحتى ذلك الحين، التفاصيل فيه.
+لا يحتاج أي منهما إلى مفتاح. ويُبنى كلاهما من المصدر نفسه الذي تُبنى منه الواجهة، فلا يمكن أن يصفا مسارًا غير موجود ولا أن يغفلا مسارًا موجودًا. ولا توجد في هذا الموقع صفحة لكل مورد؛ فالتفاصيل كلها في الملف.
 
 ## كيف أقرأ ملف OpenAPI؟ \{#how-do-i-read-the-openapi-file}
 
-تجيب أربعة أجزاء عن معظم الأسئلة:
+ثلاثة أجزاء منه تجيب عن معظم الأسئلة:
 
-- **`paths`:** كل مسار وطريقته والصلاحية المطلوبة له.
-- **`components.schemas`:** كل حقل قد تحمله الاستجابة ونوعه. لا يُرسل حقل غير مذكور هناك.
-- **`components.securitySchemes`:** طريقتا الدخول، رمز وصول من نوع bearer وOAuth.
-- **استجابات الخطأ:** كل قيمة `code` قد تحملها [استجابة الخطأ](./authentication.md#what-does-an-error-look-like) بحسب المسار.
+- **`paths`**: كل مسار، وطريقته، والصلاحية التي يحتاجها، وعوامل التصفية وطرق الترتيب التي تقبلها القائمة.
+- **`components.schemas`**: كل حقل يمكن أن تحمله الإجابة، مع نوعه. والحقل غير المذكور هناك لا يُرسل أبدًا.
+- **`components.securitySchemes`**: طريقتا الدخول: مفتاح وصول، وOAuth.
 
-الأجزاء التي تصل إليها الواجهة من سجلك وحقول كل جزء هي ما يسرده الملف بدقة. ما يغيب عنه غير متاح عمداً.
+أجزاء سجلك التي تصل إليها الواجهة، وحقول كل منها، هي بالضبط ما يذكره الملف. وما غاب عنه لا يمكن الوصول إليه، بحكم التصميم.
 
-## كيف يعمل تقسيم القوائم؟ \{#how-does-pagination-work}
+## كيف يعمل تقسيم الصفحات؟ \{#how-does-pagination-work}
 
 تُقسم كل قائمة إلى صفحات:
 
-- **20 صفاً للصفحة** افتراضياً، و**50 على الأكثر**.
-- إذا تلت الصفحةَ بيانات أخرى، تحمل `next_cursor`. أرسل هذه القيمة لجلب الصفحة التالية.
-- الصفحة التي لا تحمل `next_cursor` هي الأخيرة.
+- **20 صفًا في الصفحة** افتراضيًا، و**50 على الأكثر**. ويحدد `limit` العدد.
+- الصفحة التي بعدها المزيد تحمل `next_cursor` تحت `meta`. وتُرسل هذه القيمة باسم `cursor` للحصول على الصفحة التالية.
+- في الصفحة الأخيرة تكون قيمة `next_cursor` هي `null`.
 
-المؤشر علامة موضع لا رقم صفحة؛ إذا أضيف صف وأنت تقرأ، لا تتحرك بقية الصفوف بمقدار واحد. أسماء معاملات الحجم والمؤشر في ملف OpenAPI لكل مسار قائمة.
+المؤشر علامة موضع، لا رقم صفحة، فالصف الذي يُضاف أثناء القراءة لا يزيح كل ما بعده بمقدار واحد.
 
-## ماذا عن حدود الطلبات والأخطاء؟ \{#what-about-rate-limits-and-errors}
+## كيف أعيد المحاولة دون إضافة شيء مرتين؟ \{#how-do-i-retry-without-adding-something-twice}
 
-تنطبق القواعد نفسها على كل مسار؛ تجدها في صفحة [المصادقة](./authentication.md#what-are-the-rate-limits).
+بإرسال الترويسة `Idempotency-Key`، وهي أي نص فريد لا يزيد على 128 حرفًا، مع الطلب الذي يضيف شيئًا. وإذا لم تصل الإجابة، يُعاد إرسال الطلب نفسه بالمفتاح نفسه خلال 24 ساعة: فيعود السجل الأول، ولا يُضاف شيء مرتين. أما المفتاح نفسه مع محتوى مختلف فيُرفض بالرمز `409`.
+
+## ماذا عن حدود معدل الطلبات والأخطاء؟ \{#what-about-rate-limits-and-errors}
+
+هي نفسها في كل مسار، وتفاصيلها في صفحة [المصادقة](./authentication.md#what-are-the-rate-limits).

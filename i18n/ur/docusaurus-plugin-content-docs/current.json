@@ -1,26 +1,77 @@
 {
-  "version.label": {"message": "اگلا"},
-  "sidebar.docsSidebar.category.Moving to LifeWell": {"message": "LifeWell پر منتقل ہونا"},
-  "sidebar.docsSidebar.category.Get started": {"message": "شروع کریں"},
-  "sidebar.docsSidebar.category.Get started.link.generated-index.title": {"message": "LifeWell کے ساتھ آغاز"},
-  "sidebar.docsSidebar.category.Get started.link.generated-index.description": {"message": "LifeWell کھولیں، Google سے لاگ اِن کریں، اور جانیں کہ پہلی پانچ اسکرینیں کیا پوچھتی ہیں، ویب یا Android پر، ایک مختصر دورے اور صفحات کے تعارف کے ساتھ۔"},
-  "sidebar.docsSidebar.category.The seven areas": {"message": "سات شعبے"},
-  "sidebar.docsSidebar.category.Features": {"message": "خصوصیات"},
-  "sidebar.docsSidebar.category.Features.link.generated-index.title": {"message": "ہر حصے میں چلنے والی سہولتیں"},
-  "sidebar.docsSidebar.category.Features.link.generated-index.description": {"message": "LifeWell کی وہ سہولتیں جو ایک سے زیادہ حصوں میں چلتی ہیں: کیلنڈر، یاد دہانیاں، تلاش، چیٹ، ڈائریکٹریاں، ریفرلز، خریداری کی فہرست، نقشے اور اوزار۔"},
-  "sidebar.docsSidebar.category.White-label & licensing": {"message": "وائٹ لیبل اور لائسنس"},
-  "sidebar.docsSidebar.category.Your data": {"message": "آپ کا ڈیٹا"},
-  "sidebar.docsSidebar.category.Your data.link.generated-index.title": {"message": "آپ کا ڈیٹا: برآمد، مٹانا اور جگہ"},
-  "sidebar.docsSidebar.category.Your data.link.generated-index.description": {"message": "LifeWell میں آپ کا ڈیٹا: JSON، CSV یا PDF میں نقل کیسے برآمد کریں، اکاؤنٹ یا کوئی حصہ کیسے مٹائیں، اور آپ کے ریکارڈ کا ہر حصہ کہاں رکھا جاتا ہے۔"},
-  "sidebar.docsSidebar.category.How it works": {"message": "یہ کیسے کام کرتا ہے"},
-  "sidebar.docsSidebar.category.How it works.link.generated-index.title": {"message": "LifeWell اندر سے کیسے کام کرتا ہے"},
-  "sidebar.docsSidebar.category.How it works.link.generated-index.description": {"message": "LifeWell اندر سے کیسے کام کرتا ہے: ساخت، ڈیٹا ماڈل، رازداری اور سلامتی، آف لائن رویہ، ظاہری شکل کا پینل، زبان اور اکائیاں۔"},
-  "sidebar.docsSidebar.category.Platforms": {"message": "پلیٹ فارم"},
-  "sidebar.docsSidebar.category.Platforms.link.generated-index.title": {"message": "پلیٹ فارم: ویب، Android اور مزید"},
-  "sidebar.docsSidebar.category.Platforms.link.generated-index.description": {"message": "LifeWell کہاں چلتا ہے: نئے براؤزرز میں ویب ایپ، Google Play سے Android، تیار مگر غیر شائع شدہ ایکسٹینشن، اور iOS ایپ کیوں ہٹائی گئی۔"},
-  "sidebar.docsSidebar.category.Reference": {"message": "حوالہ"},
-  "sidebar.docsSidebar.category.Reference.link.generated-index.title": {"message": "حوالہ: برآمد، پتے اور سروسز"},
-  "sidebar.docsSidebar.category.Reference.link.generated-index.description": {"message": "LifeWell حوالہ: برآمد فائل کی شکل، ننانوے مقررہ عوامی پتے اور ان کے ری ڈائریکٹس، اور ہر بیرونی سروس جس سے ایپ بات کرتی ہے۔"},
-  "sidebar.docsSidebar.category.Developers": {"message": "ڈویلپرز"},
-  "sidebar.docsSidebar.category.About": {"message": "تعارف"}
+  "version.label": {
+    "message": "اگلا"
+  },
+  "sidebar.docsSidebar.category.Moving to LifeWell": {
+    "message": "LifeWell پر آنا"
+  },
+  "sidebar.docsSidebar.category.Get started": {
+    "message": "شروعات"
+  },
+  "sidebar.docsSidebar.category.Get started.link.generated-index.title": {
+    "message": "LifeWell کے ساتھ شروعات"
+  },
+  "sidebar.docsSidebar.category.Get started.link.generated-index.description": {
+    "message": "LifeWell کھولیں، Google سے سائن اِن کریں، اور جانیں کہ ویب یا Android پر پہلی چھ اسکرینیں کیا پوچھتی ہیں۔ ساتھ مختصر تعارف اور پوری ایپ پر ایک نظر۔",
+    "description": "The generated-index page description for category Get started in sidebar docsSidebar"
+  },
+  "sidebar.docsSidebar.category.The seven areas": {
+    "message": "سات حصے"
+  },
+  "sidebar.docsSidebar.category.Features": {
+    "message": "سہولتیں"
+  },
+  "sidebar.docsSidebar.category.Features.link.generated-index.title": {
+    "message": "ہر حصے میں کام آنے والی سہولتیں"
+  },
+  "sidebar.docsSidebar.category.Features.link.generated-index.description": {
+    "message": "LifeWell کی وہ سہولتیں جو ایک سے زیادہ حصوں میں کام آتی ہیں: کیلنڈر، یاد دہانیاں، تلاش، گفتگوئیں، لوگوں کی فہرستیں، دعوتی پروگرام، خریداری، نقشے اور ٹولز۔"
+  },
+  "sidebar.docsSidebar.category.White-label & licensing": {
+    "message": "وائٹ لیبل اور لائسنس"
+  },
+  "sidebar.docsSidebar.category.Your data": {
+    "message": "آپ کا ڈیٹا"
+  },
+  "sidebar.docsSidebar.category.Your data.link.generated-index.title": {
+    "message": "آپ کا ڈیٹا: برآمد، حذف اور اس کی جگہ"
+  },
+  "sidebar.docsSidebar.category.Your data.link.generated-index.description": {
+    "message": "LifeWell میں آپ کا ڈیٹا: JSON،‏ CSV یا PDF میں نقل کیسے برآمد کریں، اکاؤنٹ یا ایک حصہ کیسے حذف کریں، اور آپ کے ریکارڈ کی کون سی چیز کہاں رہتی ہے۔"
+  },
+  "sidebar.docsSidebar.category.How it works": {
+    "message": "یہ کیسے کام کرتا ہے"
+  },
+  "sidebar.docsSidebar.category.How it works.link.generated-index.title": {
+    "message": "LifeWell اندر سے کیسے کام کرتا ہے"
+  },
+  "sidebar.docsSidebar.category.How it works.link.generated-index.description": {
+    "message": "LifeWell اندر سے کیسے کام کرتا ہے: تکنیکی ساخت، ڈیٹا ماڈل، رازداری اور سیکیورٹی، انٹرنیٹ نہ ہو تو کیا ہوتا ہے، ظاہری انداز، زبان اور اکائیاں۔"
+  },
+  "sidebar.docsSidebar.category.Platforms": {
+    "message": "پلیٹ فارم"
+  },
+  "sidebar.docsSidebar.category.Platforms.link.generated-index.title": {
+    "message": "پلیٹ فارم: ویب، Android اور مزید"
+  },
+  "sidebar.docsSidebar.category.Platforms.link.generated-index.description": {
+    "message": "LifeWell کہاں چلتا ہے: جدید براؤزرز میں ویب ایپ، Google Play سے Android ایپ، براؤزر ایکسٹینشن جو کبھی شائع نہیں ہوئی، اور iOS ایپ کیوں ہٹائی گئی۔",
+    "description": "The generated-index page description for category Platforms in sidebar docsSidebar"
+  },
+  "sidebar.docsSidebar.category.Reference": {
+    "message": "حوالہ"
+  },
+  "sidebar.docsSidebar.category.Reference.link.generated-index.title": {
+    "message": "حوالہ: برآمدات، پتے، سروسز"
+  },
+  "sidebar.docsSidebar.category.Reference.link.generated-index.description": {
+    "message": "LifeWell کا حوالہ: برآمد کی فائل کا فارمیٹ، وہ عوامی پتے جو نہیں بدلتے اور ان کے ری ڈائریکٹ، اور ہر بیرونی سروس جس سے ایپ بات کرتی ہے۔",
+    "description": "The generated-index page description for category Reference in sidebar docsSidebar"
+  },
+  "sidebar.docsSidebar.category.Developers": {
+    "message": "ڈویلپرز کے لیے"
+  },
+  "sidebar.docsSidebar.category.About": {
+    "message": "تعارف"
+  }
 }

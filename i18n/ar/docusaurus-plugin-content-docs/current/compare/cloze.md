@@ -1,48 +1,48 @@
 ---
 sidebar_position: 17
 title: "الانتقال من Cloze إلى LifeWell"
-description: "نقل معلومات الأشخاص من Cloze إلى LifeWell، والفروق والأسعار. روجعت في 2026-12-20. يقرأ Cloze بريدك نيابة عنك، أما LifeWell فلا يحفظ إلا ما تكتبه."
+description: "كيفية الانتقال من Cloze إلى LifeWell، وتكلفة كل منهما في 31 ديسمبر 2026. يقرأ Cloze بريدك نيابة عنك، ولا يحفظ LifeWell إلا ما كتبته."
 topics: [comparison]
 last_update:
-  date: 2026-12-20
+  date: 2026-12-31
   author: فريق LifeWell
 ---
 
 # الانتقال من Cloze إلى LifeWell
 
-يقرأ Cloze بريدك وتقويمك ليجمع تاريخ التواصل تلقائياً، مع تذكيرات بالرد وإرسال رسائل جماعية مخصصة. هذه مهمته إذا كان صندوق بريدك مزدحماً.
+يقرأ Cloze بريدك وتقويمك ويملأ سجل التواصل نيابة عنك، مع تذكيرات بالرد ودمج المراسلات. وهذا هو المطلوب لصندوق بريد مزدحم.
 
-في LifeWell تكتب السجل بنفسك. توجد خطة مجانية، وتبقى ذكريات العائلة والسجلات الصحية مع الأشخاص أنفسهم.
+يعمل LifeWell بالعكس. فالسجل من كتابتك أنت، وهو مجاني، وذكريات العائلة والأدوية والمواعيد مرتبطة بالأشخاص أنفسهم.
 
-آخر مراجعة في 2026-12-20. [مقارنة LifeWell وCloze بالمصادر](https://lifewellapp.com/compare/cloze).
+آخر تحقق: 31 ديسمبر 2026. المنتجان مع المصادر: [LifeWell وCloze](https://lifewellapp.com/compare/cloze).
 
-## تدوين السجل بنفسك بعد Cloze \{#writing-it-yourself-after-cloze}
+## الكتابة بنفسك بعد Cloze \{#writing-it-yourself-after-cloze}
 
-1. [سجّل الدخول](/getting-started/first-run).
-2. أضف العائلة والأصدقاء في [الأشخاص](/domains/people). يمكنك إبقاء جهات العمل في Cloze.
-3. انقل الملاحظات المرتبطة بشخص إلى سجله أو إلى [الملاحظات](/domains/everyday) يدوياً.
-4. ضع اللقاءات والمتابعات الشخصية في [التقويم](/features/calendar-and-appointments) مع [تذكير](/features/reminders). لا يقرأ LifeWell بريدك ولا يتصل بتقويم خارجي.
-5. أبقِ إرسال الرسائل الجماعية وتاريخ صندوق البريد في Cloze.
+1. [تسجيل الدخول](/getting-started/first-run).
+2. يُضاف أفراد العائلة والأصدقاء في [الأشخاص](/domains/people). ويمكن أن تبقى جهات اتصال العمل في Cloze.
+3. الملاحظات التي ربطها Cloze بجهة اتصال تُنقل يدويًا إلى سجل ذلك الشخص أو إلى [الملاحظات](/domains/everyday).
+4. توضع اللقاءات والمتابعات الشخصية في [التقويم](/features/calendar-and-appointments) مع [تذكير](/features/reminders). ولا يقرأ LifeWell شيئًا من بريدك ولا يتصل بأي تقويم خارجي.
+5. يبقى دمج المراسلات وسجل البريد في Cloze.
 
-## Cloze بجانب LifeWell \{#cloze-beside-lifewell}
+## Cloze إلى جانب LifeWell \{#cloze-beside-lifewell}
 
 | الميزة | LifeWell | Cloze |
 |---|---|---|
 | سجل لكل شخص في حياتك | نعم | نعم (<a href="https://www.cloze.com/app/pricing" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a>) |
-| مواعيد مع تذكير | نعم | جزئياً (<a href="https://www.cloze.com/app/pricing" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a>) |
+| مواعيد مع تذكير | نعم | جزئيًا (<a href="https://www.cloze.com/app/pricing" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a>) |
 | ملاحظات | نعم | نعم (<a href="https://www.cloze.com/app/pricing" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a>) |
 
-لم تذكر صفحة أسعار Cloze شجرة عائلة أو ذكريات أو إدخالاً صوتياً أو روابط مشاركة أو سجلات صحية أو تنزيل البيانات أو تطبيق Android أو خطة مجانية أو خطة للأسرة.
+لم تذكر صفحة أسعار Cloze شجرة عائلة، ولا ذكريات، ولا إدخالًا بالصوت، ولا روابط مشاركة، ولا سجلات صحية، ولا تنزيل بياناتك، ولا تطبيق Android، ولا خطة مجانية، ولا خطة لأهل البيت.
 
-## رسوم Cloze \{#what-cloze-charges}
+## تكلفة Cloze \{#what-cloze-charges}
 
 | الخطة | السعر | المصدر |
 |---|---|---|
-| Cloze Pro | ‎$17 شهرياً بفوترة سنوية، أو ‎$19.99 شهراً بشهر | <a href="https://www.cloze.com/app/pricing" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
-| Business, small businesses | ‎$21 شهرياً للمستخدم بفوترة سنوية، أو ‎$24.99 شهراً بشهر | <a href="https://www.cloze.com/app/pricing" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
-| Business, growing business | ‎$29 شهرياً للمستخدم بفوترة سنوية، أو ‎$34.99 شهراً بشهر | <a href="https://www.cloze.com/app/pricing" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
-| Business Platinum | ‎$42 شهرياً للمستخدم بفوترة سنوية، أو ‎$49.99 شهراً بشهر | <a href="https://www.cloze.com/app/pricing" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
+| Cloze Pro | ‎$17 شهريًا (يُحصّل سنويًا؛ أو ‎$19.99 شهريًا دون التزام سنوي) | <a href="https://www.cloze.com/app/pricing" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
+| Business Silver | ‎$21 شهريًا (لكل مستخدم، يُحصّل سنويًا؛ أو ‎$24.99 شهريًا دون التزام سنوي) | <a href="https://www.cloze.com/app/pricing" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
+| Business Gold | ‎$29 شهريًا (لكل مستخدم، يُحصّل سنويًا؛ أو ‎$34.99 شهريًا دون التزام سنوي) | <a href="https://www.cloze.com/app/pricing" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
+| Business Platinum | ‎$42 شهريًا (لكل مستخدم، يُحصّل سنويًا؛ أو ‎$49.99 شهريًا دون التزام سنوي) | <a href="https://www.cloze.com/app/pricing" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
 
-تجد أسعار LifeWell في [صفحة الخطط](https://lifewellapp.com/plans).
+تكلفة LifeWell في [صفحة الخطط](https://lifewellapp.com/plans).
 
-مصدر أسعار Cloze: <a href="https://www.cloze.com/" target="_blank" rel="noopener noreferrer nofollow">موقع Cloze</a>.
+أسعار Cloze من المصدر: <a href="https://www.cloze.com/" target="_blank" rel="noopener noreferrer nofollow">موقع Cloze</a>.

@@ -1,42 +1,40 @@
 ---
 sidebar_position: 28
 title: Переход с Apple Health на LifeWell
-description: "Как перейти с Apple Health на LifeWell, чем они различаются и сколько стоят. Проверено 20 декабря 2026 г. Apple Здоровье читает Apple Watch; LifeWell работает в браузере и на Android."
+description: "Как перейти с Apple Health на LifeWell и цены обоих на 31 декабря 2026 г. Apple Health берёт данные с Apple Watch; LifeWell — в браузере и на Android."
 topics: [comparison]
 last_update:
-  date: 2026-12-20
+  date: 2026-12-31
   author: Команда LifeWell
 ---
 
 # Переход с Apple Health на LifeWell
 
-Apple Health работает на iPhone и iPad. Вместе с Apple Watch он сам собирает показания о сердце, сне, цикле и слухе.
+Apple Health живёт на iPhone и iPad. Вместе с Apple Watch он сам собирает измерения сердца, сна, цикла и слуха.
 
-LifeWell подойдёт человеку с Android или вебом, который хочет хранить сведения о здоровье рядом с людьми, воспоминаниями и встречами своей жизни.
+LifeWell — для тех, кто пользуется Android или браузером и хочет хранить записи о здоровье вместе с людьми, воспоминаниями и встречами своей жизни.
 
-Последняя проверка: 20 декабря 2026 г. Сравнение с источниками: [LifeWell и Apple Health](https://lifewellapp.com/compare/apple-health).
+Последняя проверка: 31 декабря 2026 г. Сравнение с источниками: [LifeWell и Apple Health](https://lifewellapp.com/compare/apple-health).
 
-## От записей iPhone к LifeWell
+## От записей на iPhone к LifeWell
 
-1. Установите [приложение Android](/getting-started/install-android) или откройте [lifewellapp.com](https://lifewellapp.com) в Safari на iPhone. Отдельного приложения iPhone нет.
+1. Установите [приложение для Android](/getting-started/install-android), а на iPhone откройте [lifewellapp.com](https://lifewellapp.com) в Safari. Приложения для iPhone нет.
 2. [Войдите](/getting-started/first-run).
-3. Перенесите список лекарств из Apple Health в раздел [«Здоровье»](/domains/health), указав дозы и расписание.
-4. Нужные вам показания — вес, давление, пульс — введите вручную на соответствующих экранах. LifeWell не читает данные из Apple Health или часов.
-5. Встречи добавьте вручную в [календарь LifeWell](/features/calendar-and-appointments). Он не подключается к стороннему календарю.
-6. Оставьте Apple Health для измерений часов. LifeWell не даёт медицинских советов и не подключается к системе вашего врача.
+3. Перепишите лекарства из Apple Health в раздел [Здоровье](/domains/health), с дозой и расписанием.
+4. Измерения, которые хотите сохранить, — вес, артериальное давление, пульс — вводятся вручную, каждое в своём трекере. Ни из Apple Health, ни с часов LifeWell ничего не читает.
+5. Встречи вводятся вручную в [календаре](/features/calendar-and-appointments) LifeWell. Ни к какому внешнему календарю он не подключается.
+6. Оставьте Apple Health для того, что измеряют часы. LifeWell не даёт медицинских советов и не подключается к системе вашего врача.
 
-## Apple Health и LifeWell рядом
+## Apple Health рядом с LifeWell
 
 | Возможность | LifeWell | Apple Health |
 |---|---|---|
-| Воспоминания с фотографией, датой и местом | Да | Частично (<a href="https://www.apple.com/ios/health/" target="_blank" rel="noopener noreferrer nofollow">страница Apple</a>) |
-| Доступ к странице человеку без учётной записи | Да | Частично (<a href="https://www.apple.com/ios/health/" target="_blank" rel="noopener noreferrer nofollow">страница Apple</a>) |
-| Хранение лекарств, состояний и результатов | Да | Да (<a href="https://www.apple.com/ios/health/" target="_blank" rel="noopener noreferrer nofollow">страница Apple</a>) |
-| Скачивание своих данных | Да | Частично (<a href="https://www.apple.com/ios/health/" target="_blank" rel="noopener noreferrer nofollow">страница Apple</a>) |
-| Один план для семьи | Да | Частично (<a href="https://www.apple.com/ios/health/" target="_blank" rel="noopener noreferrer nofollow">страница Apple</a>) |
+| Поделиться страницей с тем, у кого нет аккаунта | Да | Частично (<a href="https://support.apple.com/guide/iphone/share-your-health-data-iph5ede58c3d/ios" target="_blank" rel="noopener noreferrer nofollow">страница продукта</a>) |
+| Лекарства, заболевания и результаты анализов | Да | Да (<a href="https://support.apple.com/guide/iphone/track-your-medications-iph811670c81/ios" target="_blank" rel="noopener noreferrer nofollow">страница продукта</a>) |
+| Один план на всю семью | Да | Частично (<a href="https://support.apple.com/guide/iphone/share-your-health-data-iph5ede58c3d/ios" target="_blank" rel="noopener noreferrer nofollow">страница продукта</a>) |
 
-На странице Apple Health не было цены и упоминаний об отдельном журнале для каждого человека, семейном дереве, записи голосом, встречах, заметках, приложении Android или бесплатном плане.
+На страницах Apple не было цены и ничего не сказано о записях о каждом человеке, семейном дереве, воспоминаниях, вводе голосом, встречах, заметках, скачивании своих данных, приложении для Android и бесплатном плане.
 
-В Safari на iPhone LifeWell не сможет запланировать уведомления, которые приложение Android создаёт на устройстве ([iOS](/platforms/ios)).
+В Safari на iPhone LifeWell не может запланировать напоминания, которые приложение для Android ставит прямо на устройстве ([iOS](/platforms/ios)).
 
-Страница Apple: <a href="https://www.apple.com/ios/health/" target="_blank" rel="noopener noreferrer nofollow">Apple Health</a>.
+Страница самой Apple: <a href="https://www.apple.com/health/" target="_blank" rel="noopener noreferrer nofollow">apple.com</a>.

@@ -1,47 +1,47 @@
 ---
 sidebar_position: 26
 title: Migrar do CareClinic para o LifeWell
-description: "Como migrar do CareClinic para o LifeWell, as diferenças e os preços de cada um. Conferido em 20/12/2026. O CareClinic cuida de uma condição crônica; o LifeWell guarda uma vida inteira."
+description: "Como migrar do CareClinic para o LifeWell e os preços de cada um, conferidos em 31/12/2026. Um acompanha uma condição crônica; o outro, a vida inteira."
 topics: [comparison]
 last_update:
-  date: 2026-12-20
+  date: 2026-12-31
   author: Equipe LifeWell
 ---
 
 # Migrar do CareClinic para o LifeWell
 
-O CareClinic ajuda a acompanhar uma condição crônica: sintomas, medicamentos, exames laboratoriais, vacinas e imagens num lugar pesquisável, com avaliações validadas, planos de cuidado e relatório de 30 dias para o profissional de saúde.
+O CareClinic é para acompanhar uma condição crônica: sintomas, medicamentos, exames de laboratório, vacinas e exames de imagem em um só lugar com busca, com avaliações validadas, planos de cuidado e relatórios para compartilhar com seu profissional de saúde.
 
-O LifeWell guarda registros mais simples de medicamentos, resultados e compromissos num plano gratuito, ao lado das pessoas da sua vida.
+O LifeWell guarda um registro mais simples de medicamentos, resultados e compromissos em um plano gratuito, ao lado das pessoas da sua vida.
 
-Última conferência: 20/12/2026. Veja a [comparação lado a lado](https://lifewellapp.com/compare/careclinic).
+Conferido pela última vez em 31/12/2026. A comparação lado a lado está em [LifeWell e CareClinic](https://lifewellapp.com/compare/careclinic).
 
-## Levar registros do CareClinic
+## Tirar os registros do CareClinic
 
-1. Crie um relatório de 30 dias no CareClinic para consultar durante a transferência.
+1. Exporte um relatório do CareClinic, em PDF ou CSV, para copiar dele.
 2. [Entre no LifeWell](/getting-started/first-run).
-3. Cadastre resultados de exames e vacinas nas páginas correspondentes de [Saúde](/domains/health). Cada condição é um registro permanente; cada crise é um episódio ligado a ela.
-4. Transforme os resumos das consultas em [compromissos](/features/calendar-and-appointments) com uma lista de perguntas, para manter cada resposta junto da pergunta.
-5. Se um profissional precisar consultar os dados, use a exportação em PDF do LifeWell ([Exportar](/your-data/export)). Ela omite algumas informações de propósito.
-6. Mantenha o CareClinic se seu plano de cuidado está lá. O LifeWell não oferece aconselhamento médico.
+3. Registre os resultados de exames e as vacinas nas páginas próprias em [Saúde](/domains/health). Uma condição é um registro permanente, e cada crise é um episódio abaixo dela.
+4. Os resumos de consulta viram [compromissos](/features/calendar-and-appointments). O que você queria perguntar é uma lista no compromisso, e o que resultou dele vai em *Anotar como foi*.
+5. Quando um profissional de saúde quiser ver, a exportação em PDF do LifeWell foi feita para isso ([exportar uma cópia](/your-data/export)). Ela deixa algumas coisas de fora de propósito.
+6. Mantenha o CareClinic se o seu plano de cuidado está nele. O LifeWell não é aconselhamento médico.
 
 ## CareClinic ao lado do LifeWell
 
 | Recurso | LifeWell | CareClinic |
 |---|---|---|
-| Compartilhar uma página com alguém sem conta | Sim | Parcialmente (<a href="https://careclinic.io/" target="_blank" rel="noopener noreferrer nofollow">página oficial</a>) |
-| Compromissos com lembrete | Sim | Parcialmente (<a href="https://careclinic.io/" target="_blank" rel="noopener noreferrer nofollow">página oficial</a>) |
-| Medicamentos, condições e resultados guardados | Sim | Sim (<a href="https://careclinic.io/" target="_blank" rel="noopener noreferrer nofollow">página oficial</a>) |
-| Download dos próprios dados | Sim | Parcialmente (<a href="https://careclinic.io/" target="_blank" rel="noopener noreferrer nofollow">página oficial</a>) |
-| Aplicativo Android | Sim | Sim (<a href="https://careclinic.io/getting-started/" target="_blank" rel="noopener noreferrer nofollow">página oficial</a>) |
-| Plano gratuito permanente | Sim | Sim (<a href="https://careclinic.io/getting-started/" target="_blank" rel="noopener noreferrer nofollow">página oficial</a>) |
+| Compartilha uma página com alguém sem conta | Sim | Em parte (<a href="https://careclinic.io/" target="_blank" rel="noopener noreferrer nofollow">página do produto</a>) |
+| Compromissos com lembrete | Sim | Em parte (<a href="https://careclinic.io/" target="_blank" rel="noopener noreferrer nofollow">página do produto</a>) |
+| Guarda medicamentos, condições e resultados | Sim | Sim (<a href="https://careclinic.io/" target="_blank" rel="noopener noreferrer nofollow">página do produto</a>) |
+| Permite baixar seus próprios dados | Sim | Em parte (<a href="https://careclinic.io/getting-started/" target="_blank" rel="noopener noreferrer nofollow">página do produto</a>) |
+| Aplicativo Android | Sim | Sim (<a href="https://careclinic.io/getting-started/" target="_blank" rel="noopener noreferrer nofollow">página do produto</a>) |
+| Um plano grátis que continua grátis | Sim | Sim (<a href="https://careclinic.io/getting-started/" target="_blank" rel="noopener noreferrer nofollow">página do produto</a>) |
 
-A página inicial do CareClinic diz que a maioria dos recursos é gratuita, mas as páginas conferidas não informavam o preço premium. Elas também não mencionavam registro por pessoa, árvore genealógica, memórias, entrada por voz, notas ou plano familiar.
+A página de primeiros passos do CareClinic diz que a maioria dos recursos é gratuita, mas as páginas conferidas não informam o preço da versão premium. Elas não mencionavam um registro por pessoa, uma árvore genealógica, memórias, registro por voz, notas ou um plano para a família.
 
-## Preços do CareClinic
+## Quanto o CareClinic custa
 
 | Plano | Preço | Fonte |
 |---|---|---|
-| Versão gratuita | Gratuita para a maioria dos recursos; preços premium não informados | <a href="https://careclinic.io/getting-started/" target="_blank" rel="noopener noreferrer nofollow">página oficial</a> |
+| Versão grátis | Grátis na maioria dos recursos; os preços do plano premium não são informados | <a href="https://careclinic.io/getting-started/" target="_blank" rel="noopener noreferrer nofollow">página do produto</a> |
 
-Fonte: <a href="https://careclinic.io/" target="_blank" rel="noopener noreferrer nofollow">site do CareClinic</a>.
+Na fonte: <a href="https://careclinic.io/" target="_blank" rel="noopener noreferrer nofollow">site do CareClinic</a>.

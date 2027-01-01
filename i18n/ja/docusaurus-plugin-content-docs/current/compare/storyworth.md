@@ -1,51 +1,51 @@
 ---
 sidebar_position: 8
 title: StoryworthからLifeWellへ移る
-description: "StoryworthからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。Storyworth は親の一年分の回答をハードカバーの本に綴じます。"
+description: "StoryworthからLifeWellへ移る手順と料金。2026年12月31日確認。親の一年分の答えをまとめた本から、話を残し続ける記録へ。"
 topics: [comparison]
 last_update:
-  date: 2026-12-20
-  author: The LifeWell team
+  date: 2026-12-31
+  author: LifeWellチーム
 ---
 
 # StoryworthからLifeWellへ移る
 
-Storyworthは親や祖父母に毎週1つ、メールや電話で質問を送り、1年分の答えをハードカバー本にまとめます。期間の終わりに本ができる贈り物です。
+Storyworthは、親や祖父母に、メールか電話で毎週一つずつ質問を送り、一年分の答えをハードカバーの本にまとめます。終わりの日が決まっていて、最後に本が届く贈り物です。
 
-LifeWellでは聞いた話を、話してくれた人の記録に無料で残します。記録を保つ限り、そこにあります。
+LifeWellは、聞いた話を、聞いたそのときに、話してくれた人のそばに無料で残します。記録を続けるかぎり、話も残ります。
 
-最終確認日：2026-12-20。比較は[LifeWellとStoryworth](https://lifewellapp.com/compare/storyworth)をご覧ください。
+最終確認：2026年12月31日。並べた比較は[LifeWellとStoryworth](https://lifewellapp.com/compare/storyworth)にあります。
 
-## 本ができた後も話を残す
+## 本のあとも、話を残す
 
-1. これまでの話を無料の電子書籍としてダウンロードします。そのコピーは今後の使い方に関係なく自分のものです。
-2. [LifeWellにサインイン](/getting-started/first-run)し、話してくれた人と自分との関係を[人](/domains/people)に登録します。
-3. 大切な話を、日付、場所、登場する人とともに[思い出](/domains/memories)へ移します。
-4. 次に食卓で話を聞いたら「話す」を使えます。話した内容を書き起こし、自分が確認するまでは保存されません。
-5. 毎週の質問と印刷した本は、プランの間Storyworthに残します。
+1. これまでの話の電子書籍を、無料でダウンロードします。次に何をしても、その一冊は自分のものです。
+2. [LifeWellにログイン](/getting-started/first-run)し、話をしてくれた人を、自分との関係も添えて[人物](/domains/people)に追加します。
+3. 大事な話を、日付、場所、出てくる人を添えて、一つずつ[思い出](/domains/memories)に移します。
+4. 次に食卓で話が出たら、「話して記録」を使ってください。話されたことが文字になり、自分で確かめるまで何も保存されません。
+5. プランが続いている間、毎週の質問と印刷した本は、Storyworthに任せておきます。
 
-## StoryworthとLifeWellの比較
+## StoryworthとLifeWell
 
 | 機能 | LifeWell | Storyworth |
 |---|---|---|
-| 写真、日付、場所を添えた思い出 | あり | 一部あり（<a href="https://welcome.storyworth.com/faq" target="_blank" rel="noopener noreferrer nofollow">出典</a>） |
-| 声で話した内容を書き起こす | あり | あり（<a href="https://welcome.storyworth.com/faq" target="_blank" rel="noopener noreferrer nofollow">出典</a>） |
-| 自分のデータをダウンロード | あり | 一部あり（<a href="https://welcome.storyworth.com/faq" target="_blank" rel="noopener noreferrer nofollow">出典</a>） |
-| 家族で使う1つのプラン | あり | 一部あり（<a href="https://welcome.storyworth.com/faq" target="_blank" rel="noopener noreferrer nofollow">出典</a>） |
+| 写真・日付・場所を付けて残す思い出 | あり | 一部あり（<a href="https://welcome.storyworth.com/faq" target="_blank" rel="noopener noreferrer nofollow">相手のページ</a>） |
+| 話したことが文字になる | あり | あり（<a href="https://welcome.storyworth.com/faq" target="_blank" rel="noopener noreferrer nofollow">相手のページ</a>） |
+| 自分のデータをダウンロードできる | あり | 一部あり（<a href="https://welcome.storyworth.com/faq" target="_blank" rel="noopener noreferrer nofollow">相手のページ</a>） |
+| 家族で使う一つのプラン | あり | 一部あり（<a href="https://welcome.storyworth.com/faq" target="_blank" rel="noopener noreferrer nofollow">相手のページ</a>） |
 
-確認したStoryworthのページには、人物ごとの記録、家系図、共有リンク、予定、健康記録、メモ、Androidアプリ、無料プランへの記載がありませんでした。
+私たちが読んだStoryworthのページは、一人ひとりの記録、家系図、共有リンク、予定、健康の記録、メモ、Androidアプリ、無料プランを扱っていませんでした。
 
-LifeWellは「話す」の録音を削除するまで非公開で保管します。本も家系図も印刷しません。
+LifeWellは、「話して記録」の録音を、自分で削除するまで非公開で保管します。本も家系図も、印刷はしません。
 
 ## Storyworthの料金
 
-| プラン | 価格 | 出典 |
+| プラン | 料金 | 出典 |
 |---|---|---|
-| Basic | 1年間の毎週の質問と白黒のハードカバー本1冊で$69 | <a href="https://welcome.storyworth.com/" target="_blank" rel="noopener noreferrer nofollow">出典</a> |
-| Color | 現在の年末特別価格$89（通常$99）。フルカラーのハードカバー本1冊 | <a href="https://welcome.storyworth.com/" target="_blank" rel="noopener noreferrer nofollow">出典</a> |
-| Unlimited | 現在の年末特別価格$179（通常$199）。2人以上の話し手向けにフルカラー本2冊 | <a href="https://welcome.storyworth.com/" target="_blank" rel="noopener noreferrer nofollow">出典</a> |
-| 追加のカラー本、最大300ページ | 1冊$79 | <a href="https://welcome.storyworth.com/faq" target="_blank" rel="noopener noreferrer nofollow">出典</a> |
+| Basic | $69（毎週の質問一年分と、白黒のハードカバー本一冊） | <a href="https://welcome.storyworth.com/" target="_blank" rel="noopener noreferrer nofollow">相手のページ</a> |
+| Color | 現在のホリデーセール価格$89（通常$99）。フルカラーのハードカバー本一冊付き | <a href="https://welcome.storyworth.com/" target="_blank" rel="noopener noreferrer nofollow">相手のページ</a> |
+| Unlimited | 現在のホリデーセール価格$179（通常$199）。語り手が二人以上のときのフルカラー本二冊付き | <a href="https://welcome.storyworth.com/" target="_blank" rel="noopener noreferrer nofollow">相手のページ</a> |
+| 追加のフルカラー本（300ページまで） | $79（一回払い） | <a href="https://welcome.storyworth.com/faq" target="_blank" rel="noopener noreferrer nofollow">相手のページ</a> |
 
-LifeWellの料金は[プランページ](https://lifewellapp.com/plans)をご覧ください。
+LifeWellの料金：[プランのページ](https://lifewellapp.com/plans)。
 
-Storyworthのプラン情報：<a href="https://welcome.storyworth.com/" target="_blank" rel="noopener noreferrer nofollow">StoryworthのWebサイト</a>。
+Storyworth自身によるプランの説明：<a href="https://welcome.storyworth.com/" target="_blank" rel="noopener noreferrer nofollow">Storyworthのサイト</a>。

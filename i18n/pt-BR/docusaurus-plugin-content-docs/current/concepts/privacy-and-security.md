@@ -1,79 +1,102 @@
 ---
 title: Privacidade e segurança
-description: "O que sai do seu aparelho e o que não sai: login com Google sem senha, regras de banco de dados por linha, analytics filtrado e as afirmações que o LifeWell não faz."
-keywords: [privacidade LifeWell, privacidade de dados de saúde, segurança em nível de linha, dados de análise, segurança, contatos, plano Família]
+description: "O que sai do seu dispositivo e o que não sai: acesso pelo Google sem senha, regras por linha no banco de dados e as afirmações que o LifeWell não faz."
+keywords: [privacidade LifeWell, privacidade de dados de saúde, segurança em nível de linha, filtro de estatísticas, segurança dos dados, permissão de contatos, vagas do plano Family]
 topics: [concepts, privacy]
 sidebar_position: 3
 ---
 
 # Privacidade e segurança
 
-Uma explicação direta, inclusive dos pontos que não caberiam numa página de divulgação.
+A versão honesta, inclusive as partes que uma página de divulgação deixaria de fora por serem menos favoráveis.
 
 ## Acesso à conta
 
-Somente com Google. Não há campo de senha; **nunca vemos nem guardamos uma senha**, pois não existe uma senha LifeWell para guardar.
+Só pelo Google. Não há campo de senha, então **nunca vemos nem guardamos uma senha**: não existe uma para guardar.
 
-Na web, a sessão fica no armazenamento do navegador. No Android, fica no armazenamento protegido da plataforma. Sair da conta só afeta aquele dispositivo. Em **Configurações → Segurança** há **Sair de todos os outros dispositivos**.
+A sessão fica no armazenamento do navegador, na web, e no cofre de chaves do sistema, no Android. Sair da conta não muda nada além daquele dispositivo. **Configurações → Segurança** tem **Sair de todos os outros dispositivos**. Um dispositivo de que você sai por ali perde o acesso em até uma hora, assim que a sessão atual termina.
 
-## O que impede outra conta de ler seus dados
+Outras duas coisas ficam desativadas até você ativá-las em **Configurações → Segurança**:
 
-Todas as tabelas têm segurança em nível de linha, e cada leitura é feita **como você**. Não há uma chave administrativa no navegador nem um caminho que o aplicativo possa tomar em seu nome para ignorar as regras.
+- **[O acesso em duas etapas](../developers/two-step-sign-in.md)** pede, depois do Google, um código de seis dígitos de um aplicativo no seu celular. Assim, alguém que consiga entrar na sua Conta do Google ainda não pode abrir seu registro.
+- **O bloqueio do aplicativo** pede um código de quatro a seis dígitos cada vez que o LifeWell abre naquele dispositivo. O código fica guardado nesse dispositivo e nunca é enviado para nós. Ele não impede alguém que também consiga entrar na sua Conta do Google ali.
 
-Três detalhes importam porque costumam ser onde esse tipo de proteção falha:
+## O que impede outra conta de ler seu registro
 
-- **Uma lista é filtrada, não recusada.** A segurança em nível de linha do Postgres retorna menos linhas em vez de erro. Uma consulta sem filtro de titular pode parecer funcionar. Por isso, toda leitura de lista filtra pela coluna usada na regra.
-- **As regras são comprovadas com linhas reais.** Uma consulta que retorna zero linhas satisfaz qualquer regra sem provar nada. As contas de teste têm dados: uma com 90 dias de medições, outra com 14, nenhuma delas administradora.
-- **Todas as listas têm limite.** Uma leitura retorna 20 linhas por padrão e no máximo 50, com limite aplicado no banco. Não há consulta que percorra a tabela inteira.
+Todas as tabelas têm a segurança em nível de linha ativada, e toda leitura que o aplicativo faz é executada **em seu nome**. Não há chave administrativa no navegador.
 
-## O que coletamos sobre o uso do aplicativo
+Por baixo disso, três coisas merecem ser ditas, porque é em cada uma delas que isso costuma dar errado:
 
-Quatro serviços; cada um fica desligado quando sua chave não está configurada:
+- **Uma lista é filtrada, não recusada.** A segurança em nível de linha do Postgres devolve menos linhas, e não um erro; por isso, uma consulta sem o filtro de proprietário parece um recurso que funciona. Toda leitura de lista filtra pela coluna que a regra lê.
+- **As regras são comprovadas com linhas de teste.** Uma consulta que devolve zero linhas atende a qualquer regra sem provar nada, então elas são testadas com linhas que existem, por uma conta que não é de administrador.
+- **Toda lista tem um limite.** A leitura de uma lista devolve vinte linhas por padrão e cinquenta no máximo, e quem garante isso é o banco de dados.
 
-| Serviço | Finalidade |
+## O que coletamos sobre como você usa o aplicativo
+
+Quatro serviços, e cada um deles fica desativado quando a chave dele não está presente:
+
+| Serviço | Para quê |
 |---|---|
-| Google Analytics 4 | Saber quais páginas são usadas |
-| Amplitude | Saber quais ações são feitas |
-| Microsoft Clarity | Reproduzir sessões para encontrar falhas na interface |
-| Sentry | Registrar erros |
+| Google Analytics 4 | Quais páginas são usadas |
+| Amplitude | Quais ações são feitas |
+| Microsoft Clarity | Reprodução de sessões em algumas páginas públicas enquanto você está fora da conta, para ver onde uma interface falha |
+| Sentry | Erros |
 
-**Nenhum deles recebe o conteúdo dos seus registros.** Isso é aplicado por uma lista de campos permitidos, não apenas por uma orientação à equipe. Uma propriedade de análise só passa se o catálogo a declarar para aquele evento *e* o valor passar pela conferência de tipo. Textos precisam ser identificadores curtos; frases, e-mails e notas não passam. Números precisam ser inteiros pequenos e não negativos; uma medição não passa como contagem.
+**Nenhum deles leva o conteúdo do seu registro.** Quem garante isso é uma lista do que é permitido, e não um combinado: uma propriedade de estatística só passa se o catálogo a declarar para aquele evento *e* se o valor passar por uma verificação de tipo. Um texto precisa ser um termo curto de um conjunto definido, então uma frase, um endereço de e-mail ou o corpo de uma nota não passam. Um número precisa ser um inteiro pequeno e não negativo, então uma medição não passa como contagem.
 
-Os filtros são testados com identificadores reais. Se algum sobreviver, o teste falha. Apenas ler o código do filtro não mostraria uma regressão.
+Os filtros são testados com identificadores de verdade, e o teste falha se algum deles passar. Um filtro verificado só pela leitura do código é um filtro que deixa de funcionar em silêncio.
 
-O Microsoft Clarity grava apenas algumas páginas públicas enquanto você está fora da conta; não é carregado nas páginas do seu registro nem recebe um identificador da sua conta LifeWell.
+O Microsoft Clarity não é carregado no registro da sua conta e não recebe nenhum identificador de conta LifeWell. Os outros três levam um identificador aleatório do dispositivo e, quando você está na sua conta, o identificador dela. Portanto, eles não são anônimos, e esta página não vai chamá-los de anônimos.
 
-:::note[Firebase Analytics não foi proibido, embora esta página já tenha dito o contrário]
-Uma versão anterior desta documentação dizia que Firebase Analytics era proibido e tinha sido substituído. Estava errado. Google Analytics 4 **é** a propriedade de análise do Firebase — uma propriedade, duas maneiras de acessá-la — e funciona junto de Amplitude, Clarity e Sentry. Os quatro formam o conjunto de análise; a afirmação anterior informava incorretamente o que o produto faz.
-:::
+A [Política de Privacidade](https://lifewellapp.com/privacy) cita todos os serviços que podem lidar com algo seu e o que cada um consegue ver.
 
-## Permissões
+## O que vai para uma IA \{#what-goes-to-an-ai}
 
-[`/permissions`](https://lifewellapp.com/permissions) lista todas as permissões declaradas pelo aplicativo e sua finalidade. A lista é curta e conferida contra o manifesto Android final, não apenas contra a intenção da equipe: componentes externos podem adicionar permissões, e um manifesto não verificado acaba pedindo algo que ninguém escolheu.
+O LifeWell usa IA em três lugares e em nenhum outro:
 
-Nada pede acesso a SMS ou registros de chamadas.
+- **Alimentação.** Quando nenhuma das duas tabelas de alimentos reconhece o que você escreveu, são enviadas as palavras que você digitou para aquele item, e nada mais. **Configurações → IA** tem um botão para isso.
+- **Uma nota sobre suas medições de pressão arterial ou peso.** Ela nunca é gerada sozinha. Quando você toca no botão, as medições dos últimos 30 dias daquela página são enviadas, cada uma com o valor e há quantos dias foi feita, sem data nem horário.
+- **Fale e registre.** Depois que você toca em Enviar, um servidor transcreve a gravação, e as transcrições vão para o provedor de IA junto com os nomes dos seus medicamentos, condições e bebês atuais, para que ele saiba de qual você está falando. Ele propõe os registros, e você lê cada um antes que algo seja salvo. Enquanto você fala, o serviço de voz do seu próprio navegador pode processar sua voz nos servidores do provedor dele.
+
+O que você digita no diário e sobre seus sintomas nunca vai para uma IA; só vai o que você decide dizer no Fale e registre.
+
+O LifeWell se reserva o direito de usar o conteúdo de contas Free para melhorar e treinar os recursos que cria. O conteúdo de um plano pago não é usado dessa forma sem seu consentimento explícito. É um direito reservado, não algo que acontece hoje, e avisaremos você antes de começar. Os [Termos de Uso](https://lifewellapp.com/terms) dizem o mesmo.
+
+## Permissões \{#permissions}
+
+[`/permissions`](https://lifewellapp.com/permissions) lista todas as permissões que o aplicativo declara e para que serve cada uma. A lista é curta e é conferida com o manifesto Android final, não com as intenções: plugins acrescentam permissões, e é com um manifesto que ninguém confere que um aplicativo acaba pedindo algo que ninguém escolheu.
+
+Nada pede acesso a SMS ou ao histórico de chamadas, e uma foto que já existe chega pelo seletor de fotos do Android, então não há pedido de acesso à sua biblioteca de fotos. A tabela completa está em [Android](../platforms/android.md#permissions).
 
 ### Contatos
 
-A permissão é pedida apenas quando você toca em **Contatos** ao lado de um número de telefone. O Android pede leitura e alteração juntas, então ambas são declaradas. O LifeWell só lê o contato escolhido — nome e números — e guarda apenas o número que você selecionou. Nunca cria, altera ou remove contatos, e sua agenda nunca é enviada, pesquisada ou armazenada. Se recusar a permissão, digite o número.
+Pedida só quando você toca em **Contatos** ao lado de um número de telefone. O Android pede a leitura e a alteração de contatos como uma única permissão, então as duas são declaradas; o LifeWell só lê o contato que você escolhe, o nome e os números, e guarda apenas o número que você seleciona. Ele nunca acrescenta, altera ou remove um contato, e sua lista de contatos nunca é enviada, pesquisada ou armazenada. Se você recusar, basta digitar o número.
 
-## Foto do documento de identidade de outra pessoa
+### Localização \{#location}
 
-Imagens da frente e do verso que você adiciona ao registro de alguém ficam com o LifeWell, criptografadas, e não no seu Google Drive. São as únicas imagens guardadas dessa forma, pois um administrador precisa poder abri-las para uma conferência. Apenas administradores do LifeWell podem fazê-lo, e toda abertura é registrada. Você vê que a imagem está guardada, seu tamanho e data, mas não consegue abrir a foto. A pessoa a quem pertence, suas conexões e qualquer link compartilhado nunca a veem. Apagar a imagem, excluir a pessoa ou excluir sua conta remove o arquivo do armazenamento ativo; cópias antigas nos backups manuais criptografados permanecem até a rotação. Veja [Pessoas](../domains/people.md#fotos-de-documentos-de-identidade).
+Pedida em dois lugares, sempre aproximada. Na página de profissionais, sua posição é lida quando você toca em *Usar minha localização*, para ordenar por distância, e nunca é armazenada. O registro de localização no aplicativo Android é à parte e fica desativado até você ativá-lo: o Android pede primeiro a localização aproximada e depois a permissão para continuar registrando com o LifeWell fechado. Veja [Mapas e lugares](../features/maps.md#location-history).
 
-## Vagas do plano Família não compartilham dados
+## Seu próprio documento de identidade \{#your-own-identity-card}
 
-Uma vaga no plano Família de outra pessoa muda seu plano, e só isso. Quem paga não vê seus registros, entradas, pessoas ou arquivos; você também não vê os dados de quem paga. Essa pessoa vê apenas que você ocupa uma vaga e a data em que entrou. Veja [Vagas da família](../plans.md#vagas-da-família).
+Adicionar um é escolha sua, e nada no LifeWell depende disso. As duas fotos ficam com o LifeWell, e não no seu Google Drive, porque o administrador que as confere precisa conseguir abri-las, e cada abertura é registrada. Depois que uma pessoa confere o documento, as duas fotos são excluídas: na hora, se ele for verificado, e 30 dias depois, se não for aceito, para dar tempo de você enviar outras. Um backup manual criptografado anterior pode manter uma cópia até ser substituído. O número fica até você remover o documento em **Configurações → Conta** ou excluir sua conta.
+
+## Uma foto do documento de identidade de outra pessoa
+
+As fotos da frente e do verso que você adiciona a uma pessoa do seu próprio registro ficam com o LifeWell, com criptografia, e não no seu Google Drive, pelo mesmo motivo. Só administradores do LifeWell podem abri-las, e cada abertura é registrada. Você vê que a foto está guardada, o tamanho e a data dela, mas não a imagem; a pessoa a quem o documento pertence, suas conexões e os links de compartilhamento nunca a veem. Remover a foto, excluir essa pessoa ou excluir sua conta a tira do armazenamento ativo; backups manuais criptografados mantêm a cópia anterior até serem substituídos. Detalhes: [Pessoas](../domains/people.md#identity-card-pictures) e [Exclusão](../your-data/delete.md).
+
+## As vagas do plano Family não compartilham nada
+
+Uma vaga no plano Family de alguém muda em que plano você está, e mais nada. Quem paga não pode ver seu registro, suas entradas, suas pessoas nem seus arquivos, e você também não pode ver os dessa pessoa; ela vê apenas que você ocupa uma vaga e a data em que a aceitou. Veja [Vagas do plano Family](../plans.md#family-seats).
 
 ## O que o LifeWell não afirma
 
-- **Não há criptografia de ponta a ponta.** Seus dados são criptografados em trânsito e em repouso pelo provedor do banco, mas o banco consegue lê-los. Afirmar o contrário seria falso.
+- **Não há criptografia de ponta a ponta.** Seu registro é criptografado em trânsito e em repouso pelo provedor do banco de dados, e esse banco consegue lê-lo. Afirmar o contrário seria falso.
 - **Não é um dispositivo médico**, e nada nele é um diagnóstico.
-- **Não há rede de publicidade.** Seus dados não são vendidos, e não há código de anúncios de terceiros no produto.
-- **Não há recuperação para um instante específico.** Backups são feitos manualmente e verificados por restauração. Sua cópia é a [exportação](../your-data/export.md), disponível em todos os planos.
+- **Não há rede de publicidade.** Nada sobre você é vendido, e não há código de anúncios de terceiros no produto.
+- **Não há recuperação para um momento específico.** Os backups são feitos à mão e verificados pela restauração. Sua própria cópia é a [exportação](../your-data/export.md), e é por isso que ela está em todos os planos.
 
-## Levar seus dados ou excluí-los
+## Levar seu registro ou acabar com ele
 
-[Exportar uma cópia](../your-data/export.md) · [Excluir seus dados](../your-data/delete.md) · [Onde seus dados ficam](../your-data/where-it-lives.md).
+[Exportar uma cópia](../your-data/export.md) · [Excluir seu registro](../your-data/delete.md) · [Onde seu registro fica](../your-data/where-it-lives.md).
 
-As páginas legais são [`/privacy`](https://lifewellapp.com/privacy) e [`/terms`](https://lifewellapp.com/terms). Foram escritas para serem lidas com clareza.
+As páginas legais são [`/privacy`](https://lifewellapp.com/privacy) e [`/terms`](https://lifewellapp.com/terms). Foram escritas para serem lidas, não para serem suportadas.

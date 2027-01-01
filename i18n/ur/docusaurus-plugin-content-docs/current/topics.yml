@@ -1,20 +1,20 @@
 overview:
-  label: "تعارف"
+  label: "خلاصہ"
   permalink: /overview
 getting-started:
-  label: "شروع کریں"
+  label: "شروعات"
   permalink: /getting-started
 features:
-  label: "خصوصیات"
+  label: "سہولتیں"
   permalink: /features
 concepts:
   label: "بنیادی باتیں"
   permalink: /concepts
 developers:
-  label: "ڈویلپرز"
+  label: "ڈویلپرز کے لیے"
   permalink: /developers
 domains:
-  label: "زندگی کے شعبے"
+  label: "حصے"
   permalink: /domains
 white-label:
   label: "وائٹ لیبل"
@@ -35,7 +35,7 @@ everyday:
   label: "روزمرہ"
   permalink: /everyday
 platforms:
-  label: "پلیٹ فارمز"
+  label: "پلیٹ فارم"
   permalink: /platforms
 api:
   label: "API"
@@ -44,13 +44,13 @@ about:
   label: "تعارف"
   permalink: /about
 plans:
-  label: "منصوبے"
+  label: "پلانز"
   permalink: /plans
 faq:
   label: "سوالات"
   permalink: /faq
 architecture:
-  label: "ساخت"
+  label: "تکنیکی ساخت"
   permalink: /architecture
 android:
   label: "Android"
@@ -59,10 +59,10 @@ web:
   label: "ویب"
   permalink: /web
 changelog:
-  label: "تبدیلیوں کی فہرست"
+  label: "تبدیلیوں کی تاریخ"
   permalink: /changelog
 security:
-  label: "تحفظ"
+  label: "سیکیورٹی"
   permalink: /security
 export:
   label: "برآمد"
@@ -80,13 +80,13 @@ account:
   label: "اکاؤنٹ"
   permalink: /account
 appearance:
-  label: "ظاہری شکل"
+  label: "ظاہری انداز"
   permalink: /appearance
 i18n:
   label: "زبانیں"
   permalink: /i18n
 accessibility:
-  label: "رسائی"
+  label: "ہر ایک کے لیے قابلِ استعمال"
   permalink: /accessibility
 offline:
   label: "آف لائن"
@@ -95,7 +95,7 @@ mcp:
   label: "MCP"
   permalink: /mcp
 ai:
-  label: "مصنوعی ذہانت"
+  label: "AI"
   permalink: /ai
 calendar:
   label: "کیلنڈر"
@@ -110,13 +110,13 @@ stages:
   label: "زندگی کے مراحل"
   permalink: /stages
 sharing:
-  label: "اشتراک"
+  label: "شیئرنگ"
   permalink: /sharing
 seo:
-  label: "تلاش کی بہتری"
+  label: "SEO"
   permalink: /seo
 tools:
-  label: "آلات"
+  label: "ٹولز"
   permalink: /tools
 ios:
   label: "iOS"
@@ -125,5 +125,5 @@ extension:
   label: "براؤزر ایکسٹینشن"
   permalink: /extension
 comparison:
-  label: "موازنہ"
+  label: "موازنے"
   permalink: /comparison

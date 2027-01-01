@@ -1,47 +1,48 @@
 ---
 sidebar_position: 22
 title: Migrar do Any.do para o LifeWell
-description: "Como migrar do Any.do para o LifeWell, as diferenças e os preços de cada um. Conferido em 20/12/2026. O Any.do divide tarefas da casa e compras; o LifeWell não tem lista de tarefas."
+description: "Como migrar do Any.do para o LifeWell e os preços de cada um, conferidos em 31/12/2026. O Any.do divide tarefas e compras; aqui não há lista de tarefas."
 topics: [comparison]
 last_update:
-  date: 2026-12-20
+  date: 2026-12-31
   author: Equipe LifeWell
 ---
 
 # Migrar do Any.do para o LifeWell
 
-O Any.do oferece à família um espaço compartilhado gratuito para tarefas domésticas, compras e lembretes, além de um plano Família para quatro pessoas. O LifeWell não tem lista de tarefas.
+O Any.do dá à casa um só espaço compartilhado para tarefas domésticas, compras e lembretes, de graça, com um plano Family para quatro pessoas. O LifeWell não tem lista de tarefas.
 
-A diferença está no que os registros de uma família guardam: árvore, memórias, informações de saúde e compromissos de cada pessoa.
+A diferença do LifeWell está no que um registro da família guarda: a árvore, as memórias, os medicamentos e os compromissos de cada pessoa.
 
-Última conferência: 20/12/2026. Veja os dois lado a lado em [LifeWell e Any.do](https://lifewellapp.com/compare/any-do).
+Conferido pela última vez em 31/12/2026. Os dois em uma só página: [LifeWell e Any.do](https://lifewellapp.com/compare/any-do).
 
 ## Dividir o espaço da família
 
-1. [Entre no LifeWell](/getting-started/first-run) e adicione as pessoas da casa em [Pessoas](/domains/people).
-2. Lembretes de médico, dentista e reuniões escolares podem ir para [compromissos](/features/calendar-and-appointments), cada um com um [lembrete](/features/reminders).
-3. As compras podem continuar no Any.do ou ir para a [lista de compras](/features/shopping-list) do LifeWell. Ela recebe itens do planejamento de refeições e pode ser enviada como texto simples; quem vai ao mercado não precisa de conta.
-4. As tarefas domésticas continuam no Any.do.
+1. [Entre no LifeWell](/getting-started/first-run) e adicione em [Pessoas](/domains/people) quem mora na casa.
+2. Os lembretes de médico, dentista e reunião da escola vão para os [compromissos](/features/calendar-and-appointments), cada um com um [lembrete](/features/reminders).
+3. As compras podem ficar no Any.do ou passar para a [lista de compras](/features/shopping-list) do LifeWell. Ela se preenche a partir do seu planejador de refeições e sai como texto simples, então quem faz as compras não precisa de conta.
+4. As tarefas domésticas ficam no Any.do.
 
 ## Any.do e LifeWell
 
 | Recurso | LifeWell | Any.do |
 |---|---|---|
-| Compromissos com lembrete | Sim | Sim (<a href="https://www.any.do/pricing" target="_blank" rel="noopener noreferrer nofollow">página oficial</a>) |
-| Plano gratuito permanente | Sim | Sim (<a href="https://www.any.do/pricing" target="_blank" rel="noopener noreferrer nofollow">página oficial</a>) |
-| Um plano para a família | Sim | Sim (<a href="https://www.any.do/pricing" target="_blank" rel="noopener noreferrer nofollow">página oficial</a>) |
+| Compromissos com lembrete | Sim | Sim (<a href="https://www.any.do/pricing" target="_blank" rel="noopener noreferrer nofollow">página do produto</a>) |
+| Aplicativo Android | Sim | Sim (<a href="https://www.any.do/pricing" target="_blank" rel="noopener noreferrer nofollow">página do produto</a>) |
+| Um plano grátis que continua grátis | Sim | Sim (<a href="https://www.any.do/pricing" target="_blank" rel="noopener noreferrer nofollow">página do produto</a>) |
+| Um plano para a família | Sim | Sim (<a href="https://www.any.do/pricing" target="_blank" rel="noopener noreferrer nofollow">página do produto</a>) |
 
-A página de preços do Any.do não mencionava registro por pessoa, árvore genealógica, memórias, transcrição de voz, links de compartilhamento, dados de saúde, notas, download dos seus dados nem aplicativo Android.
+A página de preços do Any.do não informava um registro por pessoa, uma árvore genealógica, memórias, registro por voz, links de compartilhamento, registros de saúde, notas ou o download dos seus dados.
 
-## Planos do Any.do
+## Os planos do Any.do
 
 | Plano | Preço | Fonte |
 |---|---|---|
-| Personal | Gratuito para sempre, sem cartão de crédito | <a href="https://www.any.do/pricing" target="_blank" rel="noopener noreferrer nofollow">página oficial</a> |
-| Premium | US$ 4,99 por mês, com cobrança anual | <a href="https://www.any.do/pricing" target="_blank" rel="noopener noreferrer nofollow">página oficial</a> |
-| Family | US$ 8,33 por mês para quatro pessoas, com cobrança anual | <a href="https://www.any.do/pricing" target="_blank" rel="noopener noreferrer nofollow">página oficial</a> |
-| Teams | US$ 4,99 por mês por pessoa, com cobrança anual | <a href="https://www.any.do/pricing" target="_blank" rel="noopener noreferrer nofollow">página oficial</a> |
+| Personal | Grátis para sempre, sem cartão de crédito | <a href="https://www.any.do/pricing" target="_blank" rel="noopener noreferrer nofollow">página do produto</a> |
+| Premium | US$ 4,99 por mês (cobrado anualmente) | <a href="https://www.any.do/pricing" target="_blank" rel="noopener noreferrer nofollow">página do produto</a> |
+| Family | US$ 8,33 por mês (para 4 membros, cobrado anualmente) | <a href="https://www.any.do/pricing" target="_blank" rel="noopener noreferrer nofollow">página do produto</a> |
+| Teams | US$ 4,99 por mês (por membro, cobrado anualmente) | <a href="https://www.any.do/pricing" target="_blank" rel="noopener noreferrer nofollow">página do produto</a> |
 
-O plano Família e os demais planos do LifeWell estão na [página de planos](https://lifewellapp.com/plans).
+O plano Family do LifeWell e os outros estão na [página de planos](https://lifewellapp.com/plans).
 
-Confira o preço atual na fonte: <a href="https://www.any.do/" target="_blank" rel="noopener noreferrer nofollow">site do Any.do</a>.
+A página de preços do Any.do: <a href="https://www.any.do/" target="_blank" rel="noopener noreferrer nofollow">site do Any.do</a>.

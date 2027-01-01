@@ -1,7 +1,7 @@
 ---
-title: "Aparência: tema, cor, texto e movimento"
-description: Um ícone e um painel para tema, cores, cantos, densidade, tamanho do texto, fonte, superfícies e movimento. As escolhas são aplicadas antes de a página aparecer.
-keywords: [tema LifeWell, modo escuro, opções de aparência, tamanho do texto, movimento reduzido]
+title: "Aparência: tema, cores, texto e animações"
+description: Um ícone e um painel para tema, cores, cantos, espaçamento, tamanho do texto, fonte, painéis e animações. Tudo é aplicado antes de a página aparecer.
+keywords: [tema LifeWell, modo escuro, configurações de aparência, tamanho do texto, animações reduzidas]
 topics: [concepts, appearance]
 sidebar_position: 5
 sidebar_label: "Aparência"
@@ -9,37 +9,39 @@ sidebar_label: "Aparência"
 
 # Aparência
 
-Um ícone na barra superior abre um único painel com todas as opções de aparência. Ele está disponível em qualquer tela, com ou sem uma sessão iniciada.
+Um ícone na barra superior. Um painel. Todas as configurações de aparência nele, em qualquer tela, com ou sem acesso à conta.
 
-## As oito opções
+## As oito configurações
 
-| Opção | O que muda |
-|---|---|
-| Tema | Claro, escuro ou acompanhar o sistema |
-| Cores | A cor de destaque e os tons neutros ao redor |
-| Cantos | O arredondamento dos elementos |
-| Densidade | O espaço ocupado por cada linha |
-| Tamanho do texto | Toda a escala tipográfica, não só o corpo do texto |
-| Fonte | A família tipográfica do aplicativo |
-| Superfícies | A aparência dos painéis sobre a página |
-| Movimento | Animações completas ou reduzidas |
+| Configuração | Opções | O que muda |
+|---|---|---|
+| **Tema** | Escuro, Claro, Sistema | Escuro ou claro, ou o que estiver definido no seu dispositivo |
+| **Cores** | Crepúsculo, Oceano, Musgo | A cor de destaque e os tons neutros ao redor dela |
+| **Cantos** | Retos, Discretos, Suaves, Arredondados | O arredondamento de tudo |
+| **Espaçamento** | Compacto, Confortável, Amplo | O espaço que cada linha ocupa |
+| **Tamanho do texto** | Pequeno, Médio, Grande | Todos os tamanhos de letra, não só o do texto corrido |
+| **Fonte** | Editorial, Simples | A fonte do aplicativo. As duas já estão no seu dispositivo |
+| **Painéis** | Sólidos, Translúcidos | Como os painéis aparecem sobre a página |
+| **Animações** | Sistema, Completas, Reduzidas | O quanto as coisas se movem |
 
-## Antes de a página aparecer
+As alterações são aplicadas imediatamente, e **Restaurar padrões** fica no fim do painel.
 
-As opções são lidas e aplicadas à página **antes de qualquer conteúdo ser exibido**. Assim, o aplicativo não pisca com o tema errado enquanto inicia.
+## Tudo é aplicado antes de a página aparecer
 
-Por isso, todas ficam guardadas em um lugar e são aplicadas a partir de uma tabela única. Uma cor ou um arredondamento fixo dentro de um componente escaparia desse painel; o controle central evita justamente esse problema.
+As configurações são lidas e aplicadas à página **antes de qualquer coisa ser desenhada**. O tema errado não pisca na tela enquanto o aplicativo inicia, porque o tema é decidido antes de o aplicativo rodar.
 
-## Movimento
+É por isso que elas ficam guardadas em um só lugar e são aplicadas a partir de uma única tabela, em vez de espalhadas pelos componentes. Uma cor ou um arredondamento fixo dentro de um componente é invisível para este painel, e é essa falha que o controle único existe para evitar.
 
-**O movimento nunca é a única forma de comunicar algo.** Reduzir animações não retira informações.
+## Animações \{#motion}
 
-A opção guarda o valor final, e não a palavra *sistema*. Isso importa porque uma consulta direta a `prefers-reduced-motion` prevaleceria sobre qualquer escolha. Quem usa movimento reduzido no sistema não conseguiria optar por animações completas no aplicativo. Ao resolver a preferência uma vez, *completo* realmente significa completo.
+**O movimento nunca carrega significado.** A opção *Reduzidas* tira as animações sem tirar informação.
 
-## Onde as escolhas ficam guardadas
+*Sistema* segue o seu dispositivo. A página recebe a resposta, e não a palavra *Sistema*, e esse detalhe importa: uma consulta direta a `prefers-reduced-motion` prevaleceria sobre qualquer configuração, e quem pede movimento reduzido no sistema operacional não poderia escolher animações completas no aplicativo. Resolver isso uma única vez faz com que *Completas* queira dizer completas.
 
-Suas opções ficam neste dispositivo. Se você ativar **Levar minha aparência para outros dispositivos** no mesmo painel, elas também serão salvas na sua conta e poderão acompanhar você em outro dispositivo conectado. Desative essa opção se quiser aparências diferentes no notebook e no celular; cada dispositivo mantém sua própria escolha.
+## Onde as escolhas ficam
+
+Suas escolhas são guardadas neste dispositivo. Enquanto **Usar minha aparência em todos os dispositivos** está ativado, em **Configurações → Preferências**, elas também acompanham sua conta: você muda uma opção em um dispositivo, e os outros ficam iguais na próxima vez que abrirem. Isso começa ativado. Desative se quiser aparências diferentes no notebook e no celular; cada dispositivo mantém então a sua.
 
 ## Contraste e áreas de toque
 
-Todas as telas seguem, no mínimo, contraste AA, áreas de toque de 44 pixels, foco visível, operação completa pelo teclado e um layout que funciona de 320 a 1920 pixels de largura.
+Contraste AA e uma área de toque de pelo menos 44 pixels são o mínimo com que toda tela é construída, junto com foco visível, uso completo pelo teclado e um layout que funciona de 320 a 2560 pixels de largura.

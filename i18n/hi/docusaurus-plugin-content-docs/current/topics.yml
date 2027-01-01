@@ -1,5 +1,5 @@
 overview:
-  label: "सिंहावलोकन"
+  label: "सारांश"
   permalink: /overview
 getting-started:
   label: "शुरू करें"
@@ -8,13 +8,13 @@ features:
   label: "सुविधाएँ"
   permalink: /features
 concepts:
-  label: "अवधारणाएँ"
+  label: "यह कैसे काम करता है"
   permalink: /concepts
 developers:
   label: "डेवलपर"
   permalink: /developers
 domains:
-  label: "जीवन के क्षेत्र"
+  label: "क्षेत्र"
   permalink: /domains
 white-label:
   label: "व्हाइट लेबल"
@@ -35,7 +35,7 @@ everyday:
   label: "रोज़मर्रा"
   permalink: /everyday
 platforms:
-  label: "प्लैटफ़ॉर्म"
+  label: "प्लेटफ़ॉर्म"
   permalink: /platforms
 api:
   label: "API"
@@ -50,7 +50,7 @@ faq:
   label: "सवाल"
   permalink: /faq
 architecture:
-  label: "संरचना"
+  label: "बनावट"
   permalink: /architecture
 android:
   label: "Android"
@@ -59,13 +59,13 @@ web:
   label: "वेब"
   permalink: /web
 changelog:
-  label: "बदलाव"
+  label: "बदलावों का इतिहास"
   permalink: /changelog
 security:
   label: "सुरक्षा"
   permalink: /security
 export:
-  label: "निर्यात"
+  label: "एक्सपोर्ट"
   permalink: /export
 health:
   label: "स्वास्थ्य"
@@ -74,13 +74,13 @@ memories:
   label: "यादें"
   permalink: /memories
 admin:
-  label: "प्रशासन"
+  label: "व्यवस्थापन"
   permalink: /admin
 account:
   label: "खाता"
   permalink: /account
 appearance:
-  label: "रूप-रंग"
+  label: "दिखावट"
   permalink: /appearance
 i18n:
   label: "भाषाएँ"
@@ -113,7 +113,7 @@ sharing:
   label: "साझा करना"
   permalink: /sharing
 seo:
-  label: "खोज अनुकूलन"
+  label: "SEO"
   permalink: /seo
 tools:
   label: "टूल"

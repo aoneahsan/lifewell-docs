@@ -4,7 +4,7 @@
     "description": "The label for version current"
   },
   "sidebar.docsSidebar.category.Moving to LifeWell": {
-    "message": "迁移到 LifeWell",
+    "message": "转到 LifeWell",
     "description": "The label for category 'Moving to LifeWell' in sidebar 'docsSidebar'"
   },
   "sidebar.docsSidebar.category.Get started": {
@@ -16,7 +16,7 @@
     "description": "The generated-index page title for category 'Get started' in sidebar 'docsSidebar'"
   },
   "sidebar.docsSidebar.category.Get started.link.generated-index.description": {
-    "message": "打开 LifeWell，用 Google 登录，了解前五个界面会问什么，网页和 Android 都适用，并附简短导览和页面介绍。",
+    "message": "打开 LifeWell，用 Google 登录，了解最开始的六个页面在问什么，网页和 Android 都适用；还有简短的导览，和“LifeWell 怎么用”页面。",
     "description": "The generated-index page description for category 'Get started' in sidebar 'docsSidebar'"
   },
   "sidebar.docsSidebar.category.The seven areas": {
@@ -28,39 +28,39 @@
     "description": "The label for category 'Features' in sidebar 'docsSidebar'"
   },
   "sidebar.docsSidebar.category.Features.link.generated-index.title": {
-    "message": "贯穿所有板块的功能",
+    "message": "贯穿各个领域的功能",
     "description": "The generated-index page title for category 'Features' in sidebar 'docsSidebar'"
   },
   "sidebar.docsSidebar.category.Features.link.generated-index.description": {
-    "message": "跨越多个板块的 LifeWell 功能：日历、提醒、搜索、聊天、名录、邀请、购物清单、地图和工具。",
+    "message": "LifeWell 里跨越不止一个领域的功能：日历、提醒、搜索、聊天、名录、邀请奖励、购物清单、地图和工具。",
     "description": "The generated-index page description for category 'Features' in sidebar 'docsSidebar'"
   },
   "sidebar.docsSidebar.category.White-label & licensing": {
-    "message": "白标与授权",
+    "message": "白标授权",
     "description": "The label for category 'White-label & licensing' in sidebar 'docsSidebar'"
   },
   "sidebar.docsSidebar.category.Your data": {
-    "message": "您的记录",
+    "message": "您的数据",
     "description": "The label for category 'Your data' in sidebar 'docsSidebar'"
   },
   "sidebar.docsSidebar.category.Your data.link.generated-index.title": {
-    "message": "您的数据：导出、删除与存放位置",
+    "message": "您的数据：导出、删除和存放位置",
     "description": "The generated-index page title for category 'Your data' in sidebar 'docsSidebar'"
   },
   "sidebar.docsSidebar.category.Your data.link.generated-index.description": {
-    "message": "您在 LifeWell 中的数据：如何导出 JSON、CSV 或 PDF 副本，如何删除账号或某个板块，以及记录的每一部分存放在哪里。",
+    "message": "您在 LifeWell 里的数据：怎样导出 JSON、CSV 或 PDF 副本，怎样删除账户或一个领域，以及记录的每一部分存在哪里。",
     "description": "The generated-index page description for category 'Your data' in sidebar 'docsSidebar'"
   },
   "sidebar.docsSidebar.category.How it works": {
-    "message": "运作方式",
+    "message": "工作原理",
     "description": "The label for category 'How it works' in sidebar 'docsSidebar'"
   },
   "sidebar.docsSidebar.category.How it works.link.generated-index.title": {
-    "message": "LifeWell 内部如何运作",
+    "message": "LifeWell 的内部是怎样工作的",
     "description": "The generated-index page title for category 'How it works' in sidebar 'docsSidebar'"
   },
   "sidebar.docsSidebar.category.How it works.link.generated-index.description": {
-    "message": "LifeWell 内部如何运作：架构、数据模型、隐私与安全、离线行为、外观面板、语言和单位。",
+    "message": "LifeWell 的内部是怎样工作的：架构、数据模型、隐私与安全、离线时怎么样、外观面板，以及语言和单位。",
     "description": "The generated-index page description for category 'How it works' in sidebar 'docsSidebar'"
   },
   "sidebar.docsSidebar.category.Platforms": {
@@ -68,11 +68,11 @@
     "description": "The label for category 'Platforms' in sidebar 'docsSidebar'"
   },
   "sidebar.docsSidebar.category.Platforms.link.generated-index.title": {
-    "message": "平台：网页、Android 及其他",
+    "message": "平台：网页、Android 和其他",
     "description": "The generated-index page title for category 'Platforms' in sidebar 'docsSidebar'"
   },
   "sidebar.docsSidebar.category.Platforms.link.generated-index.description": {
-    "message": "LifeWell 能在哪里运行：新版浏览器中的网页应用、Google Play 上的 Android、已做好但未上架的扩展，以及 iOS 应用为什么下线。",
+    "message": "LifeWell 在哪里使用：较新浏览器里的网页应用，Google Play 上的 Android 应用，从来没有发布的浏览器扩展，以及 iOS 应用为什么移除。",
     "description": "The generated-index page description for category 'Platforms' in sidebar 'docsSidebar'"
   },
   "sidebar.docsSidebar.category.Reference": {
@@ -80,11 +80,11 @@
     "description": "The label for category 'Reference' in sidebar 'docsSidebar'"
   },
   "sidebar.docsSidebar.category.Reference.link.generated-index.title": {
-    "message": "参考：导出、地址与服务",
+    "message": "参考资料：导出、地址和服务",
     "description": "The generated-index page title for category 'Reference' in sidebar 'docsSidebar'"
   },
   "sidebar.docsSidebar.category.Reference.link.generated-index.description": {
-    "message": "LifeWell 参考资料：导出文件格式、九十九个固定的公开地址及其重定向，以及应用对接的每一项外部服务。",
+    "message": "LifeWell 的参考资料：导出文件的格式，不会搬动的公开地址和它们的重定向，以及应用对接的每一项外部服务。",
     "description": "The generated-index page description for category 'Reference' in sidebar 'docsSidebar'"
   },
   "sidebar.docsSidebar.category.Developers": {

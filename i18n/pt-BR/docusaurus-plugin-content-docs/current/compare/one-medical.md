@@ -1,46 +1,46 @@
 ---
 sidebar_position: 33
-title: Migrar do One Medical para o LifeWell
-description: "Como migrar do One Medical para o LifeWell, as diferenças e os preços de cada um. Conferido em 20/12/2026. O One Medical é um consultório dos EUA; o LifeWell é o seu próprio registro."
+title: Migrar da One Medical para o LifeWell
+description: "Como migrar da One Medical para o LifeWell e os preços de cada um, conferidos em 31/12/2026. Ela é um consultório nos EUA; o LifeWell é o seu registro."
 topics: [comparison]
 last_update:
-  date: 2026-12-20
+  date: 2026-12-31
   author: Equipe LifeWell
 ---
 
-# Migrar do One Medical para o LifeWell
+# Migrar da One Medical para o LifeWell
 
-O One Medical é o próprio consultório: uma assinatura de atenção primária nos Estados Unidos, com consultas presenciais e por vídeo e o prontuário da clínica no aplicativo.
+A One Medical é o próprio consultório: uma assinatura de atenção primária nos Estados Unidos, com consultas presenciais e por vídeo e o prontuário da clínica no aplicativo dela.
 
-O LifeWell não presta atendimento. É um registro que você mantém de compromissos e saúde em diferentes clínicas, gratuitamente, junto das pessoas da sua vida.
+O LifeWell não presta atendimento. É o seu próprio registro de compromissos e de saúde, de todas as clínicas, gratuito e guardado junto das pessoas da sua vida.
 
-Última conferência: 20/12/2026. Veja os dois com fontes em [LifeWell e One Medical](https://lifewellapp.com/compare/one-medical).
+Conferido pela última vez em 31/12/2026. Os dois produtos, com as fontes: [LifeWell e One Medical](https://lifewellapp.com/compare/one-medical).
 
-## Guardar seu próprio registro das consultas
+## Manter seu próprio registro das consultas na One Medical
 
-1. Mantenha a assinatura para receber atendimento. O LifeWell não agenda consultas nem se conecta ao One Medical.
+1. Mantenha a assinatura para o atendimento. O LifeWell não agenda nada e não se conecta à One Medical.
 2. [Entre no LifeWell](/getting-started/first-run).
-3. Após cada consulta, presencial ou por vídeo, registre um [compromisso](/features/calendar-and-appointments) com o que perguntou e ouviu na lista correspondente.
-4. Resultados e medicamentos da consulta vão para [Saúde](/domains/health).
-5. Medicamentos de uma criança ficam numa lista própria, separados das doses de adultos. O LifeWell não oferece aconselhamento médico.
+3. Depois de cada consulta, no consultório ou por vídeo, adicione-a como um [compromisso](/features/calendar-and-appointments), com o que você perguntou na lista dele e o que disseram a você em *Anotar como foi*.
+4. Os resultados e os medicamentos da consulta vão para [Saúde](/domains/health).
+5. Para o medicamento de uma criança, escolha-a em *Quem toma*, e ele fica no registro dela, não no seu. O LifeWell não é aconselhamento médico.
 
 ## One Medical e LifeWell
 
 | Recurso | LifeWell | One Medical |
 |---|---|---|
-| Compromissos com lembrete | Sim | Sim (<a href="https://www.onemedical.com/membership/" target="_blank" rel="noopener noreferrer nofollow">página oficial</a>) |
-| Medicamentos, condições e resultados guardados | Sim | Parcialmente (<a href="https://www.onemedical.com/membership/" target="_blank" rel="noopener noreferrer nofollow">página oficial</a>) |
-| Aplicativo Android | Sim | Parcialmente (<a href="https://www.onemedical.com/membership/" target="_blank" rel="noopener noreferrer nofollow">página oficial</a>) |
-| Um plano para a família | Sim | Parcialmente (<a href="https://www.onemedical.com/membership/" target="_blank" rel="noopener noreferrer nofollow">página oficial</a>) |
+| Compromissos com lembrete | Sim | Sim (<a href="https://www.onemedical.com/membership/" target="_blank" rel="noopener noreferrer nofollow">página do produto</a>) |
+| Guarda medicamentos, condições e resultados | Sim | Em parte (<a href="https://www.onemedical.com/membership/" target="_blank" rel="noopener noreferrer nofollow">página do produto</a>) |
+| Aplicativo Android | Sim | Em parte (<a href="https://www.onemedical.com/membership/" target="_blank" rel="noopener noreferrer nofollow">página do produto</a>) |
+| Um plano para a família | Sim | Em parte (<a href="https://www.onemedical.com/membership/" target="_blank" rel="noopener noreferrer nofollow">página do produto</a>) |
 
-A página da assinatura One Medical não declarava registro por pessoa, árvore genealógica, memórias, entrada por voz, links de compartilhamento, notas, download dos seus dados nem plano gratuito.
+A página da assinatura da One Medical não informava um registro por pessoa, uma árvore genealógica, memórias, registro por voz, links de compartilhamento, notas, o download dos seus dados ou um plano gratuito.
 
-## Preço do One Medical
+## Quanto a One Medical cobra
 
 | Plano | Preço | Fonte |
 |---|---|---|
-| Membership | US$ 99 por ano com Amazon Prime, ou US$ 27 por 3 meses; consultas presenciais e por vídeo são cobradas separadamente, de você ou do seu seguro | <a href="https://www.onemedical.com/membership/" target="_blank" rel="noopener noreferrer nofollow">página oficial</a> |
+| Assinatura | US$ 99 por ano (com Amazon Prime, ou US$ 27 por 3 meses; consultas presenciais e por vídeo são cobradas separadamente, de você ou do seu seguro) | <a href="https://www.onemedical.com/membership/" target="_blank" rel="noopener noreferrer nofollow">página do produto</a> |
 
-O plano Gratuito do LifeWell não cobra. Pro e Família estão na [página de planos](https://lifewellapp.com/plans).
+O LifeWell não custa nada no plano Free; o Pro e o Family estão na [página de planos](https://lifewellapp.com/plans).
 
-Fonte: <a href="https://www.onemedical.com/" target="_blank" rel="noopener noreferrer nofollow">site do One Medical</a>.
+A página da assinatura da One Medical: <a href="https://www.onemedical.com/" target="_blank" rel="noopener noreferrer nofollow">site da One Medical</a>.

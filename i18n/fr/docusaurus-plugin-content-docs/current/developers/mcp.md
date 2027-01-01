@@ -1,17 +1,19 @@
 ---
 title: Connecter un assistant IA (MCP)
-description: "Connectez Claude, ChatGPT, Claude Code ou Cursor à votre dossier LifeWell via son serveur MCP : la page de consentement, la confirmation des suppressions, la déconnexion."
+description: "Reliez Claude, ChatGPT, Claude Code ou Cursor à votre dossier LifeWell par son serveur MCP : page de connexion, suppressions confirmées, déconnexion."
 keywords: [serveur MCP LifeWell, connecter Claude à LifeWell, connecteur ChatGPT, Claude Code MCP, Cursor MCP]
 topics: [developers, mcp, ai]
 sidebar_position: 4
 last_update:
-  date: 2026-11-19
+  date: 2026-12-26
   author: L’équipe LifeWell
 ---
 
 # Connecter un assistant IA (MCP)
 
-Le serveur MCP de LifeWell permet à un assistant IA de lire ou modifier votre dossier à votre demande : *« Qui, dans ma famille, fête son anniversaire ce mois-ci ? »*, *« Ajoute le dentiste jeudi à 9 h 30. »* Vous lui donnez une adresse, vous connectez à LifeWell, puis choisissez sur la page d’autorisation ce qu’il peut faire. Cela fonctionne avec Claude, ChatGPT, Claude Code, Cursor et tout autre assistant compatible MCP.
+Le serveur MCP de LifeWell permet à un assistant IA de lire et de modifier votre dossier quand vous le lui demandez — *« qui, dans ma famille, fête son anniversaire ce mois-ci ? »*, *« ajoute le dentiste jeudi à 9 h 30 »*. Vous donnez une adresse à l’assistant, vous vous connectez à LifeWell, et vous cochez sur la page de connexion ce qu’il peut faire. Cela fonctionne avec Claude, ChatGPT, Claude Code, Cursor et tout autre assistant qui parle MCP.
+
+Ce qu’il lit est transmis à l’entreprise qui le fabrique : Anthropic pour Claude et Claude Code, OpenAI pour ChatGPT, Anysphere pour Cursor. Les conditions de cette entreprise régissent ce qu’elle conserve.
 
 ## Quelle adresse utiliser ? \{#what-is-the-address}
 
@@ -19,7 +21,7 @@ Le serveur MCP de LifeWell permet à un assistant IA de lire ou modifier votre d
 https://mednqghfhaazsikbmtiz.supabase.co/functions/v1/mcp
 ```
 
-Vous la trouverez aussi sous **Paramètres → Autres applications → Connecter un assistant IA**, avec un bouton de copie. Ne collez jamais un jeton dans l’assistant : il découvre la connexion LifeWell depuis cette adresse et vous y conduit.
+La même adresse se trouve dans **Paramètres → Autres applications → Assistants IA**, avec un bouton pour la copier. Vous ne collez jamais de clé dans un assistant : il trouve la connexion de LifeWell à partir de cette adresse et vous y envoie.
 
 ## Comment connecter chaque assistant ? \{#how-do-i-connect-each-assistant}
 
@@ -27,15 +29,15 @@ Les menus de ces applications changent selon les versions. Si les étapes ci-des
 
 ### Claude
 
-1. Dans Claude, ouvrez **Paramètres → Connecteurs** et ajoutez un connecteur personnalisé.
-2. Collez l’adresse ci-dessus.
-3. Connectez-vous à LifeWell lorsqu’on vous le demande, puis confirmez sur la page d’autorisation.
+1. Dans Claude, ouvrez **Paramètres → Connecteurs**, puis choisissez **Ajouter un connecteur personnalisé**.
+2. Nommez-le LifeWell et collez l’adresse ci-dessus.
+3. Claude ouvre une page LifeWell pour demander ce qu’il peut voir et modifier. Cochez uniquement les accès souhaités, puis appuyez sur **Autoriser**.
 
 ### ChatGPT
 
-1. Dans ChatGPT, ouvrez **Paramètres → Connecteurs**. Certains comptes doivent d’abord activer le mode développeur.
-2. Ajoutez un connecteur avec l’adresse ci-dessus.
-3. Connectez-vous à LifeWell, puis confirmez sur la page d’autorisation.
+1. Dans ChatGPT, ouvrez **Paramètres → Applications et connecteurs**, puis choisissez **Créer**. Certains comptes doivent d’abord activer le mode développeur.
+2. Nommez-le LifeWell, collez l’adresse ci-dessus et conservez OAuth comme méthode de connexion.
+3. ChatGPT vous dirige vers la page de connexion de LifeWell. Cochez les accès souhaités, puis appuyez sur **Autoriser**.
 
 ### Claude Code
 
@@ -43,11 +45,11 @@ Les menus de ces applications changent selon les versions. Si les étapes ci-des
 claude mcp add --transport http lifewell https://mednqghfhaazsikbmtiz.supabase.co/functions/v1/mcp
 ```
 
-Lancez ensuite `/mcp` dans Claude Code, choisissez **lifewell** et connectez-vous dans le navigateur qui s’ouvre.
+Lancez ensuite Claude Code, saisissez `/mcp`, choisissez **lifewell**, puis **Authenticate**. Votre navigateur ouvre la page de connexion de LifeWell. Cochez les accès souhaités, puis appuyez sur **Autoriser**.
 
 ### Cursor
 
-Ajoutez LifeWell à votre `mcp.json` :
+Dans Cursor, ouvrez **Settings → MCP**, puis choisissez **Add new MCP server**. Collez ce texte dans le fichier qui s’ouvre et enregistrez-le :
 
 ```json
 {
@@ -59,37 +61,38 @@ Ajoutez LifeWell à votre `mcp.json` :
 }
 ```
 
-Cursor vous demande de vous connecter à sa première utilisation.
+Cursor signale que lifewell nécessite une connexion. Appuyez dessus, cochez les accès souhaités sur la page de LifeWell, puis appuyez sur **Autoriser**.
 
-## Que demande la page d’autorisation ? \{#what-does-the-consent-page-ask}
+## Que demande la page de connexion ? \{#what-does-the-consent-page-ask}
 
-Avant tout accès à votre dossier, LifeWell affiche à `https://lifewellapp.com/oauth/consent` :
+Avant qu’un assistant n’atteigne votre dossier, LifeWell vous montre, à l’adresse `https://lifewellapp.com/oauth/consent` :
 
-- **l’application qui demande l’accès** et l’adresse vers laquelle elle vous renverra ;
+- **quelle application fait la demande**, et l’adresse vers laquelle elle vous renverra. Si ce n’est pas de là que vous venez, appuyez sur **Refuser** ;
 - **le compte LifeWell concerné** — à vérifier si vous en avez plusieurs ;
-- **les actions autorisées**, en phrases et par groupes lecture, écriture et suppression, avec une case pour chacune. La suppression est décochée au départ ;
+- ce que vous pouvez lui permettre, sous **Peut voir**, **Peut ajouter et modifier** et **Peut supprimer**, écrit en phrases, chacune avec sa propre case à cocher. Ce que l’application peut voir est coché à l’ouverture de la page : décochez ce dont elle n’a pas besoin. Les deux autres parties, c’est à vous de les cocher ;
+- un nom que vous donnez à la connexion ;
 - **Autoriser** et **Refuser**, côte à côte.
 
-Si la [connexion en deux étapes](./two-step-sign-in.md) est active, l’autorisation demande un code. Rien n’est approuvé à votre place : toute nouvelle connexion passe par cette page.
+Quand la [connexion en deux étapes](./two-step-sign-in.md) est activée, connecter un assistant demande un code. Seule exception : un navigateur que vous avez demandé à LifeWell de mémoriser, si l’assistant ne peut que lire. Rien n’est autorisé à votre place : chaque nouvelle connexion passe par cette page.
 
-L’assistant ne voit que les outils correspondant à vos choix. Autorisez uniquement la lecture et il ne pourra rien modifier.
+L’assistant ne voit que les outils que vos choix permettent. Cochez seulement ce qu’il peut voir, et il n’a aucun moyen de modifier quoi que ce soit.
 
 ## Comment les suppressions sont-elles traitées ? \{#how-are-deletes-handled}
 
-Un assistant peut **préparer** une suppression ; vous seul pouvez **l’exécuter**. Si vous lui demandez de retirer quelque chose, il vous montre ce qui disparaîtrait et fournit un lien vers LifeWell. Vous confirmez dans LifeWell sous dix minutes, sinon rien n’est supprimé. Une phrase cachée sur une page Web ou dans un document collé ne peut pas lui faire supprimer votre dossier : il ne peut pas confirmer sa propre demande.
+Un assistant peut **préparer** une suppression ; **l’exécuter** n’appartient qu’à vous. Quand vous lui demandez de supprimer quelque chose, il montre ce qui disparaîtrait et vous donne un lien vers LifeWell. Vous confirmez là, dans LifeWell, dans les 10 minutes, sinon rien n’est supprimé. Quand la connexion en deux étapes est activée, confirmer demande un nouveau code. Une phrase cachée dans une page web ou dans un document collé ne peut pas amener l’assistant à supprimer une partie de votre dossier, car il ne peut pas confirmer sa propre demande.
 
-Cela ne s’applique que si vous avez coché une autorisation de suppression. Sinon, l’assistant ne peut même pas préparer l’opération.
+Cela ne vaut que si vous avez coché, sur la page de connexion, quelque chose qu’il peut supprimer. Sinon, l’assistant ne peut même pas préparer une suppression.
 
 ## Comment déconnecter un assistant ? \{#how-do-i-disconnect-an-assistant}
 
-Ouvrez **Paramètres → Autres applications → Applications connectées** et choisissez **Révoquer** sur sa ligne. Son accès cesse à sa prochaine requête. La liste indique les autorisations de chaque application, sa date de connexion et sa dernière utilisation. Une nouvelle application y apparaît dès votre approbation. LifeWell vous envoie aussi un e-mail lorsqu’une application se connecte.
+Ouvrez **Paramètres → Autres applications → Applications connectées** et appuyez deux fois sur **Déconnecter**, sur sa ligne. Son accès cesse à la prochaine requête qu’il envoie. La liste indique ce que chaque application peut faire, quand elle s’est connectée et quand elle a servi pour la dernière fois ; une nouvelle connexion y apparaît dès que vous l’autorisez. LifeWell vous envoie aussi un e-mail quand une application se connecte. Pour changer ce qu’un assistant peut faire, déconnectez-le, puis reconnectez-le.
 
-## Si cela ne fonctionne pas \{#why-is-it-not-working}
+## Pourquoi cela ne fonctionne-t-il pas ? \{#why-is-it-not-working}
 
 | Ce que vous voyez | Que faire |
 |---|---|
-| L’assistant redemande la connexion | Sa session a expiré. Reconnectez-vous à LifeWell depuis l’assistant |
-| Il manque une autorisation | Elle n’a pas été accordée. Déconnectez l’assistant, reconnectez-le et cochez-la sur la page d’autorisation |
-| LifeWell disparaît de ses outils ou tous les appels échouent | L’accès a été révoqué. Vérifiez **Applications connectées**, puis reconnectez-le si vous le souhaitez |
-| Une suppression n’a rien fait | Elle n’a pas été confirmée dans LifeWell sous dix minutes. Recommencez |
-| Vous souhaitez savoir ce qu’il a fait | **Applications connectées** indique la dernière utilisation de chaque application |
+| L’assistant vous demande de vous reconnecter | Sa connexion a expiré. Reconnectez-vous à LifeWell depuis l’assistant |
+| Il dit qu’il lui manque une permission | Elle ne lui a pas été donnée. Déconnectez-le, reconnectez-le, et cochez-la sur la page de connexion |
+| LifeWell a disparu de sa liste d’outils, ou chaque appel échoue | L’assistant a été déconnecté. Regardez **Applications connectées**, puis reconnectez-le si vous voulez le retrouver |
+| Une suppression n’a rien fait | Elle n’a pas été confirmée dans LifeWell dans les 10 minutes. Refaites la demande |
+| Vous voulez savoir ce qu’il a fait | **Applications connectées** indique quand chaque application a servi pour la dernière fois |

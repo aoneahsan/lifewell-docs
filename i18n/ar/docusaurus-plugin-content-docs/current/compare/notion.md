@@ -1,49 +1,49 @@
 ---
 sidebar_position: 18
 title: "الانتقال من Notion إلى LifeWell"
-description: "نقل سجل الأشخاص من Notion إلى LifeWell، والفروق والخطط. روجعت في 2026-12-20. Notion مساحة تبنيها بنفسك، أما LifeWell فيأتي مرتباً مسبقاً."
+description: "كيفية الانتقال من Notion إلى LifeWell، وتكلفة كل منهما في 31 ديسمبر 2026. Notion مساحة عمل من بنائك أنت، ويأتي LifeWell مرتّبًا مسبقًا."
 topics: [comparison]
 last_update:
-  date: 2026-12-20
+  date: 2026-12-31
   author: فريق LifeWell
 ---
 
 # الانتقال من Notion إلى LifeWell
 
-Notion مساحة عمل تبنيها بنفسك: صفحات وقواعد بيانات وتقويم، بالأداة نفسها التي تستخدمها للعمل. يستمتع بعض الناس ببناء منظّم لحياتهم فيها.
+Notion مساحة عمل من بنائك أنت، فيها صفحات وقواعد بيانات وتقويم، وهي الأداة نفسها المستخدمة في العمل. ويستمتع بعض الناس ببناء منظّم للحياة فيها.
 
-LifeWell جاهز للاستخدام: الأشخاص والذكريات والشجرة والصحة والمواعيد مترابطة دون أن تصمم بنيتها.
+LifeWell مبني مسبقًا. فالأشخاص والذكريات والشجرة والصحة والمواعيد مرتّبة ومترابطة، دون حاجة إلى تصميم شيء.
 
-آخر مراجعة في 2026-12-20. [Notion بجانب LifeWell](https://lifewellapp.com/compare/notion).
+آخر تحقق: 31 ديسمبر 2026. Notion إلى جانب LifeWell في التطبيق: [LifeWell وNotion](https://lifewellapp.com/compare/notion).
 
-## الخروج من قاعدة بيانات Notion \{#out-of-a-notion-database}
+## الخروج من قاعدة بيانات في Notion \{#out-of-a-notion-database}
 
-1. صدّر مساحة العمل من Notion بصيغة CSV. يوفر أيضاً HTML وMarkdown وPDF.
-2. [سجّل الدخول إلى LifeWell](/getting-started/first-run) وافتح استيراد [الأشخاص](/domains/people). اختر CSV لقاعدة الأشخاص؛ يُقرأ العمود الأول اسماً، فضع الأسماء فيه.
-3. أكمل كل شخص واربط أفراد العائلة لتظهر [الشجرة](/domains/people).
-4. حوّل الصفوف المؤرخة إلى [مواعيد](/features/calendar-and-appointments) مع [تذكير](/features/reminders) عند الحاجة. ضع النص الحر في [الملاحظات](/domains/everyday)، وهي نصوص منسقة ضمن مجلدات.
-5. احتفظ بـNotion للعمل. لا يتيح LifeWell إنشاء صفحات أو قواعد بيانات حسب تصميمك.
+1. تُصدَّر مساحة العمل من Notion بصيغة CSV. وهو يتيح أيضًا HTML وMarkdown وPDF.
+2. [تسجيل الدخول إلى LifeWell](/getting-started/first-run)، ثم فتح صفحة الاستيراد ضمن [الأشخاص](/domains/people). يُختار ملف CSV لقاعدة الأشخاص لديك؛ والعمود الأول يُقرأ على أنه الاسم، فهو مكان الأسماء.
+3. يُكمَّل كل شخص مع صلته بك، لترتسم [الشجرة](/domains/people).
+4. تصبح الصفوف المؤرخة [مواعيد](/features/calendar-and-appointments)، مع [تذكير](/features/reminders) عند الرغبة. ويصبح النص الحر [ملاحظات](/domains/everyday)، وهي نصوص منسقة في مجلدات.
+5. يبقى Notion للعمل. فليس في LifeWell صفحات أو قواعد بيانات تُشكَّل.
 
 ## Notion وLifeWell \{#notion-and-lifewell}
 
-| الميزة | LifeWell | لاtion |
+| الميزة | LifeWell | Notion |
 |---|---|---|
-| مواعيد مع تذكير | نعم | جزئياً (<a href="https://www.notion.com/pricing" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a>) |
+| مواعيد مع تذكير | نعم | جزئيًا (<a href="https://www.notion.com/pricing" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a>) |
 | ملاحظات | نعم | نعم (<a href="https://www.notion.com/pricing" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a>) |
 | تنزيل بياناتك | نعم | نعم (<a href="https://www.notion.com/pricing" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a>) |
-| خطة مجانية دائمة | نعم | نعم (<a href="https://www.notion.com/pricing" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a>) |
+| خطة مجانية تبقى مجانية | نعم | نعم (<a href="https://www.notion.com/pricing" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a>) |
 
-لم تذكر صفحة أسعار Notion سجلاً لكل شخص أو شجرة عائلة أو ذكريات أو إدخالاً صوتياً أو روابط مشاركة أو سجلات صحية أو تطبيق Android أو خطة للأسرة.
+لم تذكر صفحة أسعار Notion سجلًا لكل شخص، ولا شجرة عائلة، ولا ذكريات، ولا إدخالًا بالصوت، ولا روابط مشاركة، ولا سجلات صحية، ولا تطبيق Android، ولا خطة لأهل البيت.
 
 ## خطط Notion \{#notions-plans}
 
 | الخطة | السعر | المصدر |
 |---|---|---|
-| مجاني | مجاني | <a href="https://www.notion.com/pricing" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
-| Plus | ‎$10 شهرياً للعضو | <a href="https://www.notion.com/pricing" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
-| Business | ‎$20 شهرياً للعضو | <a href="https://www.notion.com/pricing" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
-| Enterprise | غير مذكور؛ السعر بعرض مخصص | <a href="https://www.notion.com/pricing" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
+| Free | مجاني | <a href="https://www.notion.com/pricing" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
+| Plus | ‎$10 شهريًا (لكل مستخدم) | <a href="https://www.notion.com/pricing" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
+| Business | ‎$20 شهريًا (لكل مستخدم) | <a href="https://www.notion.com/pricing" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
+| Enterprise | لم يُذكر السعر (السعر عند الطلب فقط) | <a href="https://www.notion.com/pricing" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
 
-تعتمد تكلفة LifeWell على خطتك؛ راجع [صفحة الخطط](https://lifewellapp.com/plans).
+تعتمد تكلفة LifeWell، إن وُجدت، على الخطة، والتفاصيل في [صفحة الخطط](https://lifewellapp.com/plans).
 
-مصدر أسعار Notion: <a href="https://www.notion.com/" target="_blank" rel="noopener noreferrer nofollow">موقع Notion</a>.
+صفحة أسعار Notion: <a href="https://www.notion.com/" target="_blank" rel="noopener noreferrer nofollow">موقع Notion</a>.

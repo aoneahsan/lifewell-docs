@@ -1,54 +1,54 @@
 ---
 sidebar_position: 1
-title: 从其他应用转到 LifeWell
-description: "从 32 款家谱、整理和健康记录产品迁移到 LifeWell 的分步指南，每一篇都依据该产品自己的页面整理，并注明核对日期。"
+title: 从别的应用转到 LifeWell
+description: "从 32 种产品转到 LifeWell 的分步指南：家谱、人和日子、健康记录。内容出自各产品自己的页面，并注明日期。"
 topics: [comparison]
 last_update:
   date: 2026-11-26
   author: LifeWell 团队
 ---
 
-# 从其他应用转到 LifeWell
+# 从别的应用转到 LifeWell
 
-**找到您现在使用的产品，按步骤整理记录。** 每篇指南的事实来自该产品自己的页面，并标明核查日期。并列对比见[产品比较中心](https://lifewellapp.com/compare)。
+**先选您现在用的应用，再照着步骤做**。每份指南里的事实，都出自那个产品自己的页面，并注明我们核对的日期。并排对照的版本，在[产品对比](https://lifewellapp.com/compare)。
 
-## 家庭回忆与家族树
+## 家人的回忆和家谱
 
-- [FamilySearch](/compare/familysearch)：家族史
-- [Ancestry](/compare/ancestry)：家族史
-- [MyHeritage](/compare/myheritage)：家族史
-- [Findmypast](/compare/findmypast)：家族史
-- [Gramps Web](/compare/gramps-web)：家族树
-- [Day One](/compare/day-one)：日记
-- [Storyworth](/compare/storyworth)：家庭故事
-- [Remento](/compare/remento)：家庭故事
-- [FamilyAlbum](/compare/familyalbum)：家庭相册
-- [Journey](/compare/journey)：日记
-- [Tinybeans](/compare/tinybeans)：儿童相册
+- [FamilySearch](/compare/familysearch)
+- [Ancestry](/compare/ancestry)
+- [MyHeritage](/compare/myheritage)
+- [Findmypast](/compare/findmypast)
+- [Gramps Web](/compare/gramps-web)
+- [Day One](/compare/day-one)
+- [Storyworth](/compare/storyworth)
+- [Remento](/compare/remento)
+- [FamilyAlbum](/compare/familyalbum)
+- [Journey](/compare/journey)
+- [Tinybeans](/compare/tinybeans)
 
-## 整理生活中的人和日常
+## 理清生活中的人和日子
 
-- [Monica](/compare/monica)：人物记录
-- [Mesh](/compare/mesh)：人脉管理
-- [Dex](/compare/dex)：联系人管理
-- [Covve](/compare/covve)：名片与联系人
-- [Cloze](/compare/cloze)：联系人管理
-- [Notion](/compare/notion)：笔记与工作空间
-- [Evernote](/compare/evernote)：笔记
-- [Todoist](/compare/todoist)：待办事项
-- [TickTick](/compare/ticktick)：待办事项
-- [Any.do](/compare/any-do)：家庭任务
-- [Obsidian](/compare/obsidian)：笔记
+- [Monica](/compare/monica)
+- [Mesh](/compare/mesh)
+- [Dex](/compare/dex)
+- [Covve](/compare/covve)
+- [Cloze](/compare/cloze)
+- [Notion](/compare/notion)
+- [Evernote](/compare/evernote)
+- [Todoist](/compare/todoist)
+- [TickTick](/compare/ticktick)
+- [Any.do](/compare/any-do)
+- [Obsidian](/compare/obsidian)
 
-## 健康记录与预约
+## 健康记录和预约
 
-- [Medisafe](/compare/medisafe)：用药
-- [MyTherapy](/compare/mytherapy)：用药
-- [CareClinic](/compare/careclinic)：慢性病记录
-- [Bearable](/compare/bearable)：症状记录
-- [Apple Health](/compare/apple-health)：健康数据
-- [MyChart](/compare/mychart)：医疗门户
-- [Withings+](/compare/withings-plus)：设备测量
-- [Evergreen Life](/compare/evergreen-life)：全科医生记录
-- [Elfie](/compare/elfie)：生命体征
-- [One Medical](/compare/one-medical)：医疗服务
+- [Medisafe](/compare/medisafe)
+- [MyTherapy](/compare/mytherapy)
+- [CareClinic](/compare/careclinic)
+- [Bearable](/compare/bearable)
+- [Apple Health](/compare/apple-health)
+- [MyChart](/compare/mychart)
+- [Withings+](/compare/withings-plus)
+- [Evergreen Life](/compare/evergreen-life)
+- [Elfie](/compare/elfie)
+- [One Medical](/compare/one-medical)

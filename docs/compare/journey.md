@@ -1,10 +1,10 @@
 ---
 sidebar_position: 11
 title: Moving from Journey to LifeWell
-description: "How to move from Journey to LifeWell, and what each one costs, checked 2026-12-20. Journey is an encrypted diary; LifeWell keeps people and plans too."
+description: "How to move from Journey to LifeWell, and what each one costs, checked 2026-12-31. Journey is an encrypted diary; LifeWell keeps people and plans too."
 topics: [comparison]
 last_update:
-  date: 2026-12-20
+  date: 2026-12-31
   author: The LifeWell team
 ---
 
@@ -12,9 +12,9 @@ last_update:
 
 Journey is a diary: a free version you can use indefinitely, and a membership that adds end-to-end encryption, shared journals and export to ePub and DOCX.
 
-LifeWell is about people as much as days. A memory is filed under the people in it, next to the family tree and their health and appointments.
+LifeWell is about people as much as days. A memory is tied to the people in its photos, next to the family tree and their medicines and appointments.
 
-Last checked 2026-12-20. Compare the two on the app: [LifeWell and Journey](https://lifewellapp.com/compare/journey).
+Last checked 2026-12-31. Compare the two on the app: [LifeWell and Journey](https://lifewellapp.com/compare/journey).
 
 ## From diary entries to people
 
@@ -31,9 +31,10 @@ Last checked 2026-12-20. Compare the two on the app: [LifeWell and Journey](http
 | Memories with a photo, a date and a place | Yes | Yes (<a href="https://journey.cloud/membership" target="_blank" rel="noopener noreferrer nofollow">their page</a>) |
 | Share a page with someone who has no account | Yes | Yes (<a href="https://journey.cloud/membership" target="_blank" rel="noopener noreferrer nofollow">their page</a>) |
 | Download your own data | Yes | Yes (<a href="https://journey.cloud/membership" target="_blank" rel="noopener noreferrer nofollow">their page</a>) |
+| Android app | Yes | Yes (<a href="https://journey.cloud/" target="_blank" rel="noopener noreferrer nofollow">their page</a>) |
 | A free plan that stays free | Yes | Yes (<a href="https://journey.cloud/membership" target="_blank" rel="noopener noreferrer nofollow">their page</a>) |
 
-Journey's membership page did not state a record per person, a family tree, speaking an entry, appointments, health records, notes, an Android app or a household plan.
+Journey's pages did not state a record per person, a family tree, speaking an entry, appointments, health records, notes or a household plan.
 
 A Journey web link shows a journal entry. A LifeWell link shows a tree, a tracker or medications instead ([sharing](/domains/sharing)).
 
@@ -43,6 +44,7 @@ A Journey web link shows a journal entry. A LifeWell link shows a tree, a tracke
 |---|---|---|
 | Free version | Free (can be used indefinitely) | <a href="https://journey.cloud/membership" target="_blank" rel="noopener noreferrer nofollow">their page</a> |
 | Journey Membership | $4.17 a month (billed annually) | <a href="https://journey.cloud/membership" target="_blank" rel="noopener noreferrer nofollow">their page</a> |
+| Lifetime | $199.99 once (one payment) | <a href="https://journey.cloud/membership" target="_blank" rel="noopener noreferrer nofollow">their page</a> |
 
 LifeWell's are on the [plans page](https://lifewellapp.com/plans).
 

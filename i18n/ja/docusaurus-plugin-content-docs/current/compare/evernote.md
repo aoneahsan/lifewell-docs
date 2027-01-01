@@ -1,51 +1,51 @@
 ---
 sidebar_position: 19
 title: EvernoteからLifeWellへ移る
-description: "EvernoteからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。Evernote はメモ専用で、LifeWell はメモを人と並べて残します。"
+description: "EvernoteからLifeWellへ移る手順と料金。2026年12月31日確認。メモのためのアプリから、人のそばにメモを残す記録へ。"
 topics: [comparison]
 last_update:
-  date: 2026-12-20
-  author: The LifeWell team
+  date: 2026-12-31
+  author: LifeWellチーム
 ---
 
 # EvernoteからLifeWellへ移る
 
-Evernoteは、ノートが主な目的の人向けです。ノートブック、Webの切り抜き、スキャン、文書検索を、手元のさまざまな端末で使えます。
+Evernoteは、必要なのがメモだけ、というときのアプリです。ノートブック、切り抜き、スキャン、文書の検索が、持っているどの端末でもできます。
 
-LifeWellではメモは人物に関する記録の一部です。思い出、健康、予定をその横に保管します。
+LifeWellでは、メモは人についての記録の一部です。思い出、健康、予定が、そのそばに残ります。
 
-最終確認日：2026-12-20。並べた比較は[LifeWellとEvernote](https://lifewellapp.com/compare/evernote)をご覧ください。
+最終確認：2026年12月31日。両方を並べて：[LifeWellとEvernote](https://lifewellapp.com/compare/evernote)。
 
-## ノートブックから人物へ
+## ノートブックから人へ
 
-1. 残したいノートブックをEvernoteからPDFとしてエクスポートし、コピーを保管します。
-2. [サインイン](/getting-started/first-run)し、ノートに登場する人を[人](/domains/people)に追加します。
-3. 内容を[メモ](/domains/everyday)に書き写します。そこでフォルダーを削除しても、中のメモは削除されません。
-4. Evernoteで日付とリマインダーを付けたメモは、[リマインダー](/features/reminders)付きの[予定](/features/calendar-and-appointments)にします。
-5. Webの切り抜きや文書のスキャンにはEvernoteを使い続けてください。
+1. 残しておきたいノートブックをEvernoteからPDFでエクスポートし、手元に写しを持っておきます。
+2. [ログイン](/getting-started/first-run)して、そのメモに出てくる人を[人物](/domains/people)に追加します。
+3. 中身を[メモ](/domains/everyday)に書き写します。そこでは、フォルダーを削除しても、中のメモが削除されることは決してありません。
+4. Evernoteで日付とリマインダーの付いていたメモは、[予定](/features/calendar-and-appointments)として入れ、[リマインダー](/features/reminders)を付けます。
+5. 切り抜きと文書のスキャンには、Evernoteを使い続けてください。
 
-## EvernoteとLifeWellの比較
+## EvernoteとLifeWellを並べて
 
 | 機能 | LifeWell | Evernote |
 |---|---|---|
-| リマインダー付きの予定 | あり | 一部あり（<a href="https://evernote.com/compare-plans" target="_blank" rel="noopener noreferrer nofollow">出典</a>） |
-| メモ | あり | あり（<a href="https://evernote.com/compare-plans" target="_blank" rel="noopener noreferrer nofollow">出典</a>） |
-| 自分のデータをダウンロード | あり | あり（<a href="https://evernote.com/compare-plans" target="_blank" rel="noopener noreferrer nofollow">出典</a>） |
-| Androidアプリ | あり | あり（<a href="https://evernote.com/compare-plans" target="_blank" rel="noopener noreferrer nofollow">出典</a>） |
-| ずっと無料で使えるプラン | あり | あり（<a href="https://evernote.com/compare-plans" target="_blank" rel="noopener noreferrer nofollow">出典</a>） |
+| リマインダー付きの予定 | あり | 一部あり（<a href="https://evernote.com/compare-plans" target="_blank" rel="noopener noreferrer nofollow">相手のページ</a>） |
+| メモ | あり | あり（<a href="https://evernote.com/compare-plans" target="_blank" rel="noopener noreferrer nofollow">相手のページ</a>） |
+| 自分のデータをダウンロードできる | あり | あり（<a href="https://evernote.com/compare-plans" target="_blank" rel="noopener noreferrer nofollow">相手のページ</a>） |
+| Androidアプリ | あり | あり（<a href="https://evernote.com/compare-plans" target="_blank" rel="noopener noreferrer nofollow">相手のページ</a>） |
+| ずっと無料で使えるプラン | あり | あり（<a href="https://evernote.com/compare-plans" target="_blank" rel="noopener noreferrer nofollow">相手のページ</a>） |
 
-Evernoteのプランページには、人物ごとの記録、家系図、思い出、声での入力、共有リンク、健康記録、家族向けプランへの言及がありませんでした。
+Evernoteのプランのページは、一人ひとりの記録、家系図、思い出、声での記録、共有リンク、健康の記録、家族向けのプランに触れていませんでした。
 
 ## Evernoteの料金
 
-| プラン | 価格 | 出典 |
+| プラン | 料金 | 出典 |
 |---|---|---|
-| Free | 無料。ノート50件、同期端末1台 | <a href="https://evernote.com/compare-plans" target="_blank" rel="noopener noreferrer nofollow">出典</a> |
-| Starter | 年額$99または月額$14.99。ノート最大1,000件、端末3台 | <a href="https://evernote.com/compare-plans" target="_blank" rel="noopener noreferrer nofollow">出典</a> |
-| Advanced | 年額$249.99または月額$24.99 | <a href="https://evernote.com/compare-plans" target="_blank" rel="noopener noreferrer nofollow">出典</a> |
+| Free | 無料。メモは50件、同期できる端末は1台 | <a href="https://evernote.com/compare-plans" target="_blank" rel="noopener noreferrer nofollow">相手のページ</a> |
+| Starter | 年$99、または月$14.99。メモは1,000件、端末は3台まで | <a href="https://help.evernote.com/hc/en-us/articles/46317642175763-Discontinuing-Evernote-Personal-Professional-Introducing-Starter-Advanced-FAQ" target="_blank" rel="noopener noreferrer nofollow">相手のページ</a> |
+| Advanced | 年$249.99、または月$24.99 | <a href="https://help.evernote.com/hc/en-us/articles/46317642175763-Discontinuing-Evernote-Personal-Professional-Introducing-Starter-Advanced-FAQ" target="_blank" rel="noopener noreferrer nofollow">相手のページ</a> |
 
-確認したプランページにはTeamsの価格がないため、ここでは記載しません。
+確認したプランのページにはTeamsの料金が書かれていないので、この比較にも載せていません。
 
-LifeWellの料金は[プランページ](https://lifewellapp.com/plans)をご覧ください。
+LifeWellの料金：[プランのページ](https://lifewellapp.com/plans)。
 
-Evernoteのプラン情報：<a href="https://evernote.com/" target="_blank" rel="noopener noreferrer nofollow">EvernoteのWebサイト</a>。
+Evernoteのプランを、もとのページで：<a href="https://evernote.com/" target="_blank" rel="noopener noreferrer nofollow">Evernoteのサイト</a>。

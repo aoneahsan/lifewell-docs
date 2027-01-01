@@ -1,44 +1,42 @@
 ---
-title: साधन और कैलकुलेटर
-description: "LifeWell आपके सेहत और परिवार के रिकॉर्ड रखता है और एक बार के कैलकुलेटर के लिए ZTools की ओर भेजता है, जो एक अलग, देखरेख वाली साइट है। पुराने कैलकुलेटर पते वहीं जाते हैं।"
-keywords: [lifewell साधन, स्वास्थ्य कैलकुलेटर, bmi कैलकुलेटर, इंटरवल टाइमर]
+title: टूल और कैलकुलेटर
+description: "LifeWell आपका स्वास्थ्य और परिवार का रिकॉर्ड रखता है। एक बार काम आने वाले कैलकुलेटर ZTools पर हैं, जो एक अलग साइट है। पुराने पते भी वहीं ले जाते हैं।"
+keywords: [lifewell टूल, स्वास्थ्य कैलकुलेटर, bmi कैलकुलेटर, इंटरवल टाइमर, बच्चे का विकास]
 topics: [features, tools]
 sidebar_position: 11
 ---
 
-# साधन और कैलकुलेटर
+# टूल और कैलकुलेटर
 
-[`/tools`](https://lifewellapp.com/tools) एक सूची है। इसमें दिए ज़्यादातर साधन अलग साइट [ZTools](https://ztools.zaions.com) पर हैं, जहाँ बिना रिकॉर्ड रखे कैलकुलेटर चलते हैं। कार्ड आपको वहीं ले जाता है।
+[`/tools`](https://lifewellapp.com/tools) एक सूची है। उसके ज़्यादातर कार्ड LifeWell का कोई रिकॉर्ड खोलते हैं। जिन पर *ZTools पर* लिखा है, वे [ZTools](https://ztools.zaions.com) के कैलकुलेटर हैं, जो एक अलग साइट है, और कार्ड आपको वहीं ले जाता है। कार्डों के नीचे का लिंक उस साइट के सभी कैलकुलेटर तक ले जाता है।
 
-यह सोच-समझकर किया गया है। पहले से मौजूद और सँभाले जा रहे कैलकुलेटर को यहाँ फिर से नहीं बनाया जाता।
+यह जानबूझकर है। जो कैलकुलेटर कहीं पहले से है और जिसकी देखभाल हो रही है, उसे यहाँ दोबारा नहीं लिखा जाता।
 
-## LifeWell के भीतर क्या चलता है
+## LifeWell के अंदर क्या चलता है \{#what-runs-inside-lifewell}
 
-LifeWell आपके चुने हुए स्वास्थ्य और परिवार के रिकॉर्ड रखता है। बच्चे का बढ़त चार्ट सहेजे गए रिकॉर्ड में WHO संदर्भ डेटा इस्तेमाल करता है। सार्वजनिक नाम सूची भी यहीं रहती है।
+LifeWell स्वास्थ्य और परिवार का वह रिकॉर्ड रखता है जिसे आप सहेजना चाहें। बच्चे के विकास का चार्ट सहेजे हुए शिशु के रिकॉर्ड के अंदर WHO के आँकड़ों के साथ चलता है। बच्चों के नामों का सबके लिए खुला पेज भी यहीं है।
 
-## कौन से साधन बाहर गए
+## क्या बाहर चला गया \{#what-moved-out}
 
-LifeWell के चार पुराने कैलकुलेटर पते अब स्थायी रूप से ZTools पर भेजते हैं:
+LifeWell के कैलकुलेटर के चार पुराने पते अब हमेशा के लिए ZTools पर ले जाते हैं:
 
-| ZTools | URL |
+| टूल | URL |
 |---|---|
 | [कमर और कूल्हे का अनुपात](https://ztools.zaions.com/waist-hip-ratio-calculator) | `waist-hip-ratio-calculator` |
-| [बच्चे की बढ़त](https://ztools.zaions.com/child-growth-percentile-calculator) | `child-growth-percentile-calculator` |
-| [वज़न बढ़ना](https://ztools.zaions.com/pregnancy-weight-gain-calculator) | `pregnancy-weight-gain-calculator` |
-| [अंतराल टाइमर](https://ztools.zaions.com/workout-timer) | `workout-timer` |
+| [बच्चे का विकास](https://ztools.zaions.com/child-growth-percentile-calculator) | `child-growth-percentile-calculator` |
+| [गर्भावस्था में वज़न बढ़ना](https://ztools.zaions.com/pregnancy-weight-gain-calculator) | `pregnancy-weight-gain-calculator` |
+| [इंटरवल टाइमर](https://ztools.zaions.com/workout-timer) | `workout-timer` |
 
-अन्य पुराने कैलकुलेटर पते भी ZTools पर जाते हैं। चार पुराने रिकॉर्ड पते LifeWell के सहेजे गए पेजों पर जाते हैं: `/tools/calorie-counter` → `/health/calories`, `/tools/fasting-tracker` → `/health/fasting`, `/tools/sleep-tracker` → `/health/sleep`, और `/tools/step-counter` → `/health/steps`।
+इनसे भी पुराने कैलकुलेटर पते अब भी ZTools पर ले जाते हैं। ट्रैकर के चार पुराने पते LifeWell में उनके सहेजे हुए रिकॉर्ड पर ले जाते हैं: `/tools/calorie-counter` → `/health/calories`, `/tools/fasting-tracker` → `/health/fasting`, `/tools/sleep-tracker` → `/health/sleep`, और `/tools/step-counter` → `/health/steps`।
 
-पूरी सूची [न बदलने वाले पते](../reference/addresses.md#redirects) में है।
+पूरी सूची [जो पते नहीं बदलते](../reference/addresses.md#redirects) में है।
 
 ## `/health-tools`
 
-[`/health-tools`](https://lifewellapp.com/health-tools) उन स्वास्थ्य रिकॉर्ड की सूची है जिन्हें आप LifeWell में रख सकते हैं।
+[`/health-tools`](https://lifewellapp.com/health-tools) पर उन स्वास्थ्य रिकॉर्ड की सूची है जो LifeWell में रखे जा सकते हैं।
 
-:::note[लोकप्रियता की संख्याएँ हटा दी गई हैं]
-इस पेज के 2.x संस्करण में हर साधन के साथ खोज की मात्रा बताई जाती थी—*3.2M* जैसी संख्याएँ। उनका कोई स्रोत नहीं था और उनसे सूची का क्रम तय होता था। वे मनगढ़ंत थीं। 3.0.0 में वे नहीं हैं; पेज अब वास्तविक आधार पर क्रम देता है।
-:::
+## ऐप के अंदर के टाइमर \{#timers-inside-the-app}
 
-## ऐप के भीतर टाइमर
+स्ट्रेचिंग, योग और पेल्विक फ़्लोर के साथ एक टाइमर आता है जो आपके लिए अभ्यास गिनता जाता है। ये अभ्यास और [मन](../domains/mind.md#guided-sessions) के साँस और ध्यान के सत्र ऐप का हिस्सा हैं, टूल की सूची का नहीं, क्योंकि ये आपके रिकॉर्ड में लिख सकते हैं और कैलकुलेटर नहीं लिखते।
 
-`/health/workout-timer` और [मन](../domains/mind.md#मार्गदर्शित-सत्र) के मार्गदर्शित सत्र ऐप का हिस्सा हैं, साधनों की सूची का नहीं। वे आपके रिकॉर्ड में लिखते हैं; साधन ऐसा नहीं करते।
+`/health/workout-timer` का शीर्षक **वर्कआउट** है, और वह बाद का रिकॉर्ड है: क्या किया और कितना समय लगा। व्यायाम करते हुए सेट और आराम का समय गिनने के लिए ZTools का इंटरवल टाइमर है।

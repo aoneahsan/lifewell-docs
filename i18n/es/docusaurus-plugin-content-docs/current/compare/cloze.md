@@ -1,48 +1,50 @@
 ---
 sidebar_position: 17
 title: Pasar de Cloze a LifeWell
-description: "Cómo pasar de Cloze a LifeWell, sus diferencias y precios. Comprobado el 20 de diciembre de 2026. Cloze lee tu correo por ti; LifeWell guarda solo lo que tú escribes."
+description: "Cómo pasar de Cloze a LifeWell, con precios al 31 de diciembre de 2026. Cloze lee tu correo por ti; LifeWell guarda solo lo que tú escribes."
 topics: [comparison]
 last_update:
-  date: 2026-12-20
+  date: 2026-12-31
   author: El equipo de LifeWell
 ---
 
 # Pasar de Cloze a LifeWell \{#moving-from-cloze-to-lifewell}
 
-Cloze lee tu correo y calendario para completar automáticamente el historial de contactos. Incluye avisos para responder y envío de correos combinados. Está pensado para una bandeja de entrada muy activa.
+Cloze lee tu correo y tu calendario y completa por ti el historial de cada contacto, con recordatorios para responder y combinación de correspondencia. Para una bandeja de
+entrada muy activa, eso es justo lo que hace falta.
 
-LifeWell funciona de otra forma. Escribes los datos tú mismo, dispone de un plan gratuito y reúne recuerdos familiares y datos de salud junto a las personas.
+LifeWell funciona al revés. El registro lo escribes tú, es gratis, y los recuerdos de familia, los medicamentos y las citas están junto a esas mismas personas.
 
-Comprobado el 20 de diciembre de 2026. Comparación con fuentes: [LifeWell y Cloze](https://lifewellapp.com/compare/cloze).
+Comprobado el 31 de diciembre de 2026. Los dos productos, con sus fuentes: [LifeWell y Cloze](https://lifewellapp.com/compare/cloze).
 
-## Registrar los datos por tu cuenta \{#writing-it-yourself-after-cloze}
+## Escribirlo tú, después de Cloze \{#writing-it-yourself-after-cloze}
 
 1. [Inicia sesión](/getting-started/first-run).
 2. Añade a familiares y amigos en [Personas](/domains/people). Los contactos de trabajo pueden quedarse en Cloze.
-3. Copia manualmente las notas que Cloze relacionó con un contacto a su registro o a [Notas](/domains/everyday).
-4. Añade reuniones y seguimiento personal al [calendario](/features/calendar-and-appointments), con [recordatorios](/features/reminders). LifeWell no lee tu bandeja de entrada ni se conecta con calendarios externos.
-5. Deja la combinación de correos y el historial de la bandeja en Cloze.
+3. Las notas que Cloze asoció a un contacto pasan, a mano, al registro de esa persona o a [Notas](/domains/everyday).
+4. Los encuentros personales y lo que quedó pendiente van al [calendario](/features/calendar-and-appointments), con un [recordatorio](/features/reminders). LifeWell no lee
+   nada de tu correo y no se conecta con ningún calendario externo.
+5. Deja en Cloze la combinación de correspondencia y el historial del correo.
 
 ## Cloze frente a LifeWell \{#cloze-beside-lifewell}
 
 | Función | LifeWell | Cloze |
 |---|---|---|
-| Un registro por persona | Sí | Sí (<a href="https://www.cloze.com/app/pricing" target="_blank" rel="noopener noreferrer nofollow">su página</a>) |
-| Citas con recordatorio | Sí | Parcialmente (<a href="https://www.cloze.com/app/pricing" target="_blank" rel="noopener noreferrer nofollow">su página</a>) |
+| Una ficha para cada persona de tu vida | Sí | Sí (<a href="https://www.cloze.com/app/pricing" target="_blank" rel="noopener noreferrer nofollow">su página</a>) |
+| Citas con recordatorio | Sí | En parte (<a href="https://www.cloze.com/app/pricing" target="_blank" rel="noopener noreferrer nofollow">su página</a>) |
 | Notas | Sí | Sí (<a href="https://www.cloze.com/app/pricing" target="_blank" rel="noopener noreferrer nofollow">su página</a>) |
 
-La página de precios de Cloze no mencionaba árbol familiar, recuerdos, dictado, enlaces compartidos, registros de salud, descarga de datos, aplicación para Android, plan gratuito ni un plan para el hogar.
+La página de precios de Cloze no mencionaba árbol familiar, recuerdos, entradas por voz, enlaces compartidos, registros de salud, descarga de datos, aplicación para Android, plan gratuito ni un plan para toda la familia.
 
 ## Precios de Cloze \{#what-cloze-charges}
 
 | Plan | Precio | Fuente |
 |---|---|---|
-| Cloze Pro | $17 al mes, facturado anualmente; o $19.99 mes a mes | <a href="https://www.cloze.com/app/pricing" target="_blank" rel="noopener noreferrer nofollow">su página</a> |
-| Business, empresas pequeñas | $21 al mes por usuario, facturado anualmente; o $24.99 mes a mes | <a href="https://www.cloze.com/app/pricing" target="_blank" rel="noopener noreferrer nofollow">su página</a> |
-| Business, empresas en crecimiento | $29 al mes por usuario, facturado anualmente; o $34.99 mes a mes | <a href="https://www.cloze.com/app/pricing" target="_blank" rel="noopener noreferrer nofollow">su página</a> |
-| Business Platinum | $42 al mes por usuario, facturado anualmente; o $49.99 mes a mes | <a href="https://www.cloze.com/app/pricing" target="_blank" rel="noopener noreferrer nofollow">su página</a> |
+| Cloze Pro | $17 al mes (con facturación anual; o $19.99 al mes sin compromiso anual) | <a href="https://www.cloze.com/app/pricing" target="_blank" rel="noopener noreferrer nofollow">su página</a> |
+| Business Silver | $21 al mes (por usuario, con facturación anual; o $24.99 al mes sin compromiso anual) | <a href="https://www.cloze.com/app/pricing" target="_blank" rel="noopener noreferrer nofollow">su página</a> |
+| Business Gold | $29 al mes (por usuario, con facturación anual; o $34.99 al mes sin compromiso anual) | <a href="https://www.cloze.com/app/pricing" target="_blank" rel="noopener noreferrer nofollow">su página</a> |
+| Business Platinum | $42 al mes (por usuario, con facturación anual; o $49.99 al mes sin compromiso anual) | <a href="https://www.cloze.com/app/pricing" target="_blank" rel="noopener noreferrer nofollow">su página</a> |
 
-Precios de LifeWell: [página de planes](https://lifewellapp.com/plans).
+Lo que cuesta LifeWell está en la [página de planes](https://lifewellapp.com/plans).
 
-Precios originales de Cloze: <a href="https://www.cloze.com/" target="_blank" rel="noopener noreferrer nofollow">sitio de Cloze</a>.
+Los precios de Cloze, en la fuente: <a href="https://www.cloze.com/" target="_blank" rel="noopener noreferrer nofollow">sitio web de Cloze</a>.

@@ -1,49 +1,49 @@
 ---
 sidebar_position: 18
 title: Migrar do Notion para o LifeWell
-description: "Como migrar do Notion para o LifeWell, as diferenças e os preços de cada um. Conferido em 20/12/2026. O Notion é um espaço que você monta; o LifeWell já chega organizado."
+description: "Como migrar do Notion para o LifeWell e os preços de cada um, conferidos em 31/12/2026. O Notion é um espaço que você monta; o LifeWell já vem organizado."
 topics: [comparison]
 last_update:
-  date: 2026-12-20
+  date: 2026-12-31
   author: Equipe LifeWell
 ---
 
 # Migrar do Notion para o LifeWell
 
-O Notion é um espaço que você monta: páginas, bancos de dados e calendário, com a mesma ferramenta usada no trabalho. Algumas pessoas gostam de criar ali seu próprio organizador da vida.
+O Notion é um espaço de trabalho que você monta (páginas, bancos de dados, um calendário), e é a mesma ferramenta que você usa no trabalho. Há quem goste de construir nele um organizador da vida.
 
-O LifeWell já vem organizado. Pessoas, memórias, árvore familiar, saúde e compromissos estão estruturados e ligados entre si, sem precisar desenhar o sistema.
+O LifeWell já vem pronto. As pessoas, as memórias, uma árvore, a saúde e os compromissos já têm forma e estão ligados entre si, sem nada para projetar.
 
-Última conferência: 20/12/2026. Veja [Notion e LifeWell lado a lado](https://lifewellapp.com/compare/notion).
+Conferido pela última vez em 31/12/2026. O Notion ao lado do LifeWell, no aplicativo: [LifeWell e Notion](https://lifewellapp.com/compare/notion).
 
 ## Sair de um banco de dados do Notion
 
-1. Exporte o espaço do Notion em CSV. Também há opções HTML, Markdown e PDF.
-2. [Entre no LifeWell](/getting-started/first-run) e abra a importação em [Pessoas](/domains/people). Selecione o CSV da sua lista de pessoas. A primeira coluna é lida como nome; coloque os nomes ali.
-3. Complete cada pessoa e ligue os familiares para formar a [árvore](/domains/people).
-4. Linhas com data viram [compromissos](/features/calendar-and-appointments), com [lembretes](/features/reminders) onde quiser. Textos livres viram [notas](/domains/everyday) formatadas em pastas.
-5. Continue usando o Notion para o trabalho. O LifeWell não oferece páginas ou bancos de dados para você montar.
+1. Exporte o espaço de trabalho do Notion em CSV. Ele também oferece HTML, Markdown e PDF.
+2. [Entre no LifeWell](/getting-started/first-run) e abra a página de importação em [Pessoas](/domains/people). Escolha o CSV do seu banco de dados de pessoas. A primeira coluna é lida como o nome, então coloque os nomes ali.
+3. Preencha cada pessoa, com a relação dela com você, para que a [árvore](/domains/people) se desenhe.
+4. As linhas com data viram [compromissos](/features/calendar-and-appointments), com um [lembrete](/features/reminders) onde você quiser. O texto livre vira [notas](/domains/everyday), que são texto formatado em pastas.
+5. Mantenha o Notion para o trabalho. O LifeWell não tem páginas nem bancos de dados para montar.
 
 ## Notion e LifeWell
 
 | Recurso | LifeWell | Notion |
 |---|---|---|
-| Compromissos com lembrete | Sim | Parcialmente (<a href="https://www.notion.com/pricing" target="_blank" rel="noopener noreferrer nofollow">página oficial</a>) |
-| Notas | Sim | Sim (<a href="https://www.notion.com/pricing" target="_blank" rel="noopener noreferrer nofollow">página oficial</a>) |
-| Download dos próprios dados | Sim | Sim (<a href="https://www.notion.com/pricing" target="_blank" rel="noopener noreferrer nofollow">página oficial</a>) |
-| Plano gratuito permanente | Sim | Sim (<a href="https://www.notion.com/pricing" target="_blank" rel="noopener noreferrer nofollow">página oficial</a>) |
+| Compromissos com lembrete | Sim | Em parte (<a href="https://www.notion.com/pricing" target="_blank" rel="noopener noreferrer nofollow">página do produto</a>) |
+| Notas | Sim | Sim (<a href="https://www.notion.com/pricing" target="_blank" rel="noopener noreferrer nofollow">página do produto</a>) |
+| Permite baixar seus próprios dados | Sim | Sim (<a href="https://www.notion.com/pricing" target="_blank" rel="noopener noreferrer nofollow">página do produto</a>) |
+| Um plano grátis que continua grátis | Sim | Sim (<a href="https://www.notion.com/pricing" target="_blank" rel="noopener noreferrer nofollow">página do produto</a>) |
 
-A página de preços do Notion não declarava registro por pessoa, árvore genealógica, memórias, entrada por voz, links de compartilhamento, dados de saúde, aplicativo Android ou plano familiar.
+A página de preços do Notion não informava um registro por pessoa, uma árvore genealógica, memórias, registro por voz, links de compartilhamento, registros de saúde, um aplicativo Android ou um plano para a família.
 
-## Planos do Notion
+## Os planos do Notion
 
 | Plano | Preço | Fonte |
 |---|---|---|
-| Free | Gratuito | <a href="https://www.notion.com/pricing" target="_blank" rel="noopener noreferrer nofollow">página oficial</a> |
-| Plus | US$ 10 por mês por pessoa | <a href="https://www.notion.com/pricing" target="_blank" rel="noopener noreferrer nofollow">página oficial</a> |
-| Business | US$ 20 por mês por pessoa | <a href="https://www.notion.com/pricing" target="_blank" rel="noopener noreferrer nofollow">página oficial</a> |
-| Enterprise | Valor não informado; somente orçamento | <a href="https://www.notion.com/pricing" target="_blank" rel="noopener noreferrer nofollow">página oficial</a> |
+| Free | Grátis | <a href="https://www.notion.com/pricing" target="_blank" rel="noopener noreferrer nofollow">página do produto</a> |
+| Plus | US$ 10 por mês (por licença) | <a href="https://www.notion.com/pricing" target="_blank" rel="noopener noreferrer nofollow">página do produto</a> |
+| Business | US$ 20 por mês (por licença) | <a href="https://www.notion.com/pricing" target="_blank" rel="noopener noreferrer nofollow">página do produto</a> |
+| Enterprise | Preço não informado (sob consulta) | <a href="https://www.notion.com/pricing" target="_blank" rel="noopener noreferrer nofollow">página do produto</a> |
 
-O preço do LifeWell depende do plano escolhido; veja a [página de planos](https://lifewellapp.com/plans).
+O que o LifeWell cobra, quando cobra, depende do plano: veja a [página de planos](https://lifewellapp.com/plans).
 
-Fonte: <a href="https://www.notion.com/" target="_blank" rel="noopener noreferrer nofollow">site do Notion</a>.
+A página de preços do Notion: <a href="https://www.notion.com/" target="_blank" rel="noopener noreferrer nofollow">site do Notion</a>.

@@ -1,10 +1,10 @@
 ---
 sidebar_position: 30
 title: Moving from Withings+ to LifeWell
-description: "How to move from Withings+ to LifeWell, and what each one costs, checked 2026-12-20. Withings+ turns Withings scale and watch readings into daily scores."
+description: "How to move from Withings+ to LifeWell, and what each one costs, checked 2026-12-31. Withings+ turns Withings scale and watch readings into daily scores."
 topics: [comparison]
 last_update:
-  date: 2026-12-20
+  date: 2026-12-31
   author: The LifeWell team
 ---
 
@@ -14,7 +14,7 @@ Withings+ sits on top of Withings scales and watches. It turns their readings in
 
 LifeWell is for people who record by hand and own none of the hardware, with health kept alongside the people and memories of their life.
 
-Last checked 2026-12-20. Compare them on [LifeWell and Withings+](https://lifewellapp.com/compare/withings-plus).
+Last checked 2026-12-31. Compare them on [LifeWell and Withings+](https://lifewellapp.com/compare/withings-plus).
 
 ## If you are moving off the devices
 
@@ -31,7 +31,7 @@ Last checked 2026-12-20. Compare them on [LifeWell and Withings+](https://lifewe
 | Medications, conditions and results kept | Yes | Partly (<a href="https://www.withings.com/us/en/withings-plus" target="_blank" rel="noopener noreferrer nofollow">their page</a>) |
 | Download your own data | Yes | Partly (<a href="https://www.withings.com/us/en/withings-plus" target="_blank" rel="noopener noreferrer nofollow">their page</a>) |
 | A free plan that stays free | Yes | Yes (<a href="https://www.withings.com/us/en/withings-plus" target="_blank" rel="noopener noreferrer nofollow">their page</a>) |
-| One plan for a household | Yes | Partly (<a href="https://www.withings.com/us/en/withings-plus" target="_blank" rel="noopener noreferrer nofollow">their page</a>) |
+| One plan for a household | Yes | Yes (<a href="https://www.withings.com/us/en/withings-plus" target="_blank" rel="noopener noreferrer nofollow">their page</a>) |
 
 The Withings+ page did not mention a record per person, a family tree, memories, speaking an entry, share links, appointments, notes or an Android app.
 

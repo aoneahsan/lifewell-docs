@@ -1,10 +1,10 @@
 ---
 sidebar_position: 29
 title: Moving from MyChart to LifeWell
-description: "How to move from MyChart to LifeWell, and what each one costs, checked 2026-12-22. MyChart shows one Epic clinic's record; LifeWell keeps your own."
+description: "How to move from MyChart to LifeWell, and what each one costs, checked 2026-12-31. MyChart shows one Epic clinic's record; LifeWell keeps your own."
 topics: [comparison]
 last_update:
-  date: 2026-12-22
+  date: 2026-12-31
   author: The LifeWell team
 ---
 
@@ -14,15 +14,15 @@ MyChart is the patient portal your hospital or clinic offers if it runs Epic. Re
 
 LifeWell is a record you keep yourself, across every clinic, with the people and memories of your life beside it.
 
-Last checked 2026-12-22. See both on [LifeWell and MyChart](https://lifewellapp.com/compare/mychart).
+Last checked 2026-12-31. See both on [LifeWell and MyChart](https://lifewellapp.com/compare/mychart).
 
 ## Keeping your own copy beside MyChart
 
-1. Keep MyChart. What your clinic sends comes from the clinic, and LifeWell does not connect to it.
+1. Keep MyChart. What your clinic sends arrives there, and LifeWell does not connect to it.
 2. [Sign in to LifeWell](/getting-started/first-run).
 3. Copy the results you want to keep into lab results, and current medicines into medications, in [health](/domains/health).
 4. Each visit goes in as an [appointment](/features/calendar-and-appointments), with the questions you mean to ask in its checklist.
-5. If you manage a child's care, their medicines have a list of their own, apart from adult doses. LifeWell is not medical advice.
+5. If you manage a child's care, choose them under *Who takes it* on each medicine, and it is kept on their record, not yours. LifeWell is not medical advice.
 
 ## MyChart and LifeWell
 

@@ -1,47 +1,46 @@
 ---
 sidebar_position: 31
 title: Переход с Evergreen Life на LifeWell
-description: "Как перейти с Evergreen Life на LifeWell, чем они отличаются и сколько стоят. Проверено 20 декабря 2026 г. Evergreen Life связывает английскую карту у терапевта и повторные рецепты."
+description: "Как перейти с Evergreen Life на LifeWell и сколько стоят оба. Проверено 31 декабря 2026 г. Evergreen Life — карта у врача в Англии и повторные рецепты."
 topics: [comparison]
 last_update:
-  date: 2026-12-20
+  date: 2026-12-31
   author: Команда LifeWell
 ---
 
 # Переход с Evergreen Life на LifeWell
 
-Evergreen Life — бесплатное британское приложение для людей, зарегистрированных у врача общей практики в Англии. Оно показывает медицинскую карту, позволяет записаться к этому врачу и заказать повторный рецепт через NHS.
+Evergreen Life — бесплатное британское приложение для тех, кто прикреплён к семейному врачу в Англии. Оно показывает вашу карту у этого врача, записывает к нему на приём и заказывает повторные рецепты NHS.
 
-LifeWell подойдёт тем, кто живёт за пределами Англии, и тем, кто хочет вести собственные записи о каждом близком человеке, сохраняя рядом воспоминания и семейное дерево.
+LifeWell подойдёт тем, кто живёт не в Англии, и всем, кому нужны собственные записи о каждом, о ком они заботятся, рядом с воспоминаниями и деревом.
 
-Последняя проверка — 20 декабря 2026 г. Построчное сравнение: [LifeWell и Evergreen Life](https://lifewellapp.com/compare/evergreen-life).
+Последняя проверка: 31 декабря 2026 г. Оба по пунктам: [LifeWell и Evergreen Life](https://lifewellapp.com/compare/evergreen-life).
 
-## Дополнение к медицинской карте у врача
+## Рядом с картой у вашего врача
 
-1. Выгрузите медицинскую карту из Evergreen Life и сохраните файл.
+1. Держите свою карту у врача открытой в Evergreen Life, пока переписываете.
 2. [Войдите в LifeWell](/getting-started/first-run).
-3. Перепишите то, что хотите хранить у себя, — заболевания, лекарства, прививки — в раздел [«Здоровье»](/domains/health).
-4. Добавьте близких в раздел [«Люди»](/domains/people), а их встречи — в [календарь](/features/calendar-and-appointments) с [напоминанием](/features/reminders).
-5. Продолжайте записываться к врачу и заказывать рецепты через Evergreen Life. LifeWell не подключается к NHS или вашему врачу и не даёт медицинских рекомендаций.
+3. То, что хотите хранить у себя, — заболевания, лекарства, прививки — перепишите в раздел [Здоровье](/domains/health).
+4. Добавьте тех, о ком заботитесь, в разделе [Люди](/domains/people), а их встречи — в [календарь](/features/calendar-and-appointments), с [напоминанием](/features/reminders).
+5. Записываться к врачу и заказывать рецепты продолжайте в Evergreen Life. LifeWell не подключается ни к NHS, ни к вашему врачу и не даёт медицинских советов.
 
 ## Evergreen Life и LifeWell
 
 | Возможность | LifeWell | Evergreen Life |
 |---|---|---|
-| Встречи с напоминаниями | Да | Частично (<a href="https://www.evergreen-life.co.uk/" target="_blank" rel="noopener noreferrer nofollow">страница сервиса</a>) |
-| Хранение лекарств, заболеваний и результатов | Да | Да (<a href="https://www.evergreen-life.co.uk/" target="_blank" rel="noopener noreferrer nofollow">страница сервиса</a>) |
-| Выгрузка собственных данных | Да | Частично (<a href="https://www.evergreen-life.co.uk/" target="_blank" rel="noopener noreferrer nofollow">страница сервиса</a>) |
-| Приложение для Android | Да | Да (<a href="https://www.evergreen-life.co.uk/" target="_blank" rel="noopener noreferrer nofollow">страница сервиса</a>) |
-| Постоянный бесплатный план | Да | Да (<a href="https://www.evergreen-life.co.uk/" target="_blank" rel="noopener noreferrer nofollow">страница сервиса</a>) |
+| Встречи с напоминанием | Да | Частично (<a href="https://www.evergreen-life.co.uk/" target="_blank" rel="noopener noreferrer nofollow">страница продукта</a>) |
+| Лекарства, заболевания и результаты анализов | Да | Да (<a href="https://www.evergreen-life.co.uk/" target="_blank" rel="noopener noreferrer nofollow">страница продукта</a>) |
+| Приложение для Android | Да | Частично (<a href="https://www.evergreen-life.co.uk/" target="_blank" rel="noopener noreferrer nofollow">страница продукта</a>) |
+| Бесплатный план, который остаётся бесплатным | Да | Да (<a href="https://www.evergreen-life.co.uk/" target="_blank" rel="noopener noreferrer nofollow">страница продукта</a>) |
 
-На главной странице Evergreen Life не указаны отдельная запись о каждом человеке, семейное дерево, воспоминания, голосовой ввод записей, ссылки для совместного доступа, заметки и семейный план.
+На главной странице Evergreen Life ничего не сказано о записях о каждом человеке, семейном дереве, воспоминаниях, вводе голосом, ссылках для других, заметках, скачивании своих данных и плане на всю семью.
 
 ## Цена
 
 | План | Цена | Источник |
 |---|---|---|
-| Приложение Evergreen Life | Бесплатно (на сайте названо бесплатным) | <a href="https://www.evergreen-life.co.uk/" target="_blank" rel="noopener noreferrer nofollow">страница сервиса</a> |
+| Приложение Evergreen Life | Бесплатно (описано как бесплатное приложение Evergreen Life) | <a href="https://www.evergreen-life.co.uk/" target="_blank" rel="noopener noreferrer nofollow">страница продукта</a> |
 
-Начать пользоваться LifeWell можно бесплатно. Планы Pro и Family описаны на [странице планов](https://lifewellapp.com/plans).
+Начать с LifeWell можно бесплатно. О планах Pro и Family рассказано на [странице планов](https://lifewellapp.com/plans).
 
-Сайт Evergreen Life: <a href="https://www.evergreen-life.co.uk/" target="_blank" rel="noopener noreferrer nofollow">Evergreen Life</a>.
+Сайт самого Evergreen Life: <a href="https://www.evergreen-life.co.uk/" target="_blank" rel="noopener noreferrer nofollow">evergreen-life.co.uk</a>.

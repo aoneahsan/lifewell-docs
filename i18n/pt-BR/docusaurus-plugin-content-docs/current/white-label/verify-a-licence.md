@@ -1,40 +1,43 @@
 ---
 title: "Verificar uma licença white-label do LifeWell"
-description: "Confira se uma cópia do LifeWell é licenciada pela chave de licença ou pelo arquivo no site dela. A resposta vem do nosso serviço de licenças, nunca da própria cópia."
-keywords: [verificar licença lifewell, conferir licença marca própria, arquivo de licença]
+description: "Confira se uma versão do LifeWell é licenciada, pela chave de licença ou pelo arquivo no site dela. A resposta vem do nosso serviço, nunca da versão."
+keywords: [verificar uma licença do LifeWell, conferir licença white-label, arquivo de licença]
 topics: [white-label]
 sidebar_position: 5
 last_update:
-  date: 2026-11-13
+  date: 2026-12-26
   author: Equipe LifeWell
 sidebar_label: "Verificar uma licença"
 ---
 
 # Verificar uma licença
 
-Cada versão licenciada do LifeWell tem uma chave e publica o arquivo `/.well-known/lifewell-white-label-license.json` no próprio site. Você pode conferir qualquer um dos dois na [página de verificação](https://lifewellapp.com/verify-license). A resposta vem do nosso serviço de licenças, nunca da versão que está sendo verificada.
+Toda versão licenciada do LifeWell tem uma chave de licença e publica um arquivo em `/.well-known/lifewell-white-label-license.json` no próprio site. Qualquer um dos dois pode ser conferido na [página de verificação](https://lifewellapp.com/verify-license). A resposta vem do nosso serviço de licenciamento, nunca da versão que está sendo conferida.
 
 ## Pela chave
 
 | Resposta | Significado |
 |---|---|
-| Ativa | A licença é válida. A página mostra para quem foi emitida, os sites, plataformas e datas. |
-| Em preparação | O pagamento foi feito; a versão ainda não está no ar. |
+| Ativa | A licença é válida. A página mostra para quem ela foi emitida, os sites, as plataformas e as datas. |
+| Em configuração | A compra foi paga; a versão ainda não está no ar. |
 | Revogada | Uma versão que usa esta chave não está licenciada. |
-| Nenhuma licença com esta chave | Confira a chave no certificado. |
-| Não é uma chave LifeWell | As chaves começam com `LIFEWELL-`. |
+| Não há licença com esta chave | Compare a chave com o certificado. |
+| Não é uma chave do LifeWell | As chaves começam com `LIFEWELL-`. |
 
 ## Pelo site
 
 | Resposta | Significado |
 |---|---|
-| Licenciado | O arquivo de licença do site indica uma licença ativa que cobre esse endereço. |
-| Não cobre este site | O arquivo indica uma licença de outro endereço. |
-| Arquivo de licença ausente | O site não publica um arquivo de licença LifeWell. |
+| Licenciado | O arquivo de licença do site identifica uma licença ativa que cobre o site. |
+| Não cobre este site | O arquivo identifica uma licença para outro endereço. |
+| Não identifica uma licença válida | Uma versão que publica esse arquivo não está licenciada. |
+| Sem arquivo de licença | O site não publica um arquivo de licença do LifeWell. |
 | Não foi possível acessar | Tente novamente em alguns minutos. |
 
-A verificação mostra apenas campos públicos. Nunca aparece um endereço de e-mail ou preço.
+Se o próprio serviço de licenciamento não responder, isso não informa nada sobre a licença. Tente novamente em instantes.
+
+Uma verificação mostra somente campos públicos. Nenhum endereço de e-mail nem preço é mostrado.
 
 ## Dentro de uma versão licenciada
 
-Uma versão licenciada verifica a própria chave ao iniciar e novamente quando é aberta. Se a licença for revogada ou não cobrir o site, a versão informa que ela não está ativa. Os registros das pessoas não são excluídos, e uma indisponibilidade do nosso serviço nunca impede o funcionamento da versão.
+Uma versão licenciada confere a própria chave uma vez quando é iniciada e de novo quando é reaberta. Se a licença for revogada ou não cobrir o site, a versão mostra que a licença não está ativa. Nada do que alguém registrou é excluído, e uma falha do nosso lado nunca impede uma versão de funcionar.

@@ -1,7 +1,7 @@
 ---
-title: "La lista de la compra desde comidas y recetas"
-description: "Una lista de la compra hecha desde tu plan de comidas, una comida guardada o una receta, o escrita a mano, marcada en la tienda y compartida como texto sin necesidad de cuenta."
-keywords: [lista de compras lifewell, lista del plan de comidas, compartir lista de compras]
+title: "La lista de compras de tu plan de comidas"
+description: "Una lista de compras con las comidas que planificaste para la semana y lo que añades a mano. La marcas en la tienda y la compartes como texto, sin cuenta."
+keywords: [lista de compras de lifewell, lista de compras del plan de comidas, compartir lista de compras]
 topics: [features, everyday, health]
 sidebar_position: 9
 sidebar_label: "La lista de compras"
@@ -9,29 +9,35 @@ sidebar_label: "La lista de compras"
 
 # La lista de compras \{#the-shopping-list}
 
-Puedes abrirla desde el área de alimentación y comidas, en `/diet-plan`.
+**Crear una lista de compras a partir del plan** está junto a la semana, en el área de alimentos y comidas, `/diet-plan`. Cada
+semana tiene su propia lista.
 
 ## De dónde sale una lista \{#where-a-list-comes-from}
 
-- **Del plan de comidas.** Planea una semana y los ingredientes pasan a una lista.
-- **De una comida guardada o una receta.**
-- **De lo que anotas a mano**, para todo lo que ningún plan puede prever.
+- **Del planificador de comidas.** Todas las comidas planificadas para la semana están en ella, y una planificada tres veces es una
+  sola línea con *× 3* al lado. LifeWell guarda lo que comes, no instrucciones para cocinarlo, así que una comida no se divide en
+  sus ingredientes.
+- **A mano**, para las cosas que ningún planificador conoce, en cuanto hay al menos una comida planificada. **Quitar** retira una
+  línea así. Una línea que viene de una comida se va cuando se va la comida.
 
-Puedes marcar los artículos mientras compras. La lista es tuya y permanece en tu registro hasta que la borres.
+Una línea que marcas pasa a *En la canasta*, y puedes desmarcarla. Si cambias una comida, la lista se recalcula; lo que ya marcaste
+sigue marcado, y lo que añadiste a mano también se queda. Cada marca se guarda en tu cuenta, y para eso hace falta conexión. Si en
+la tienda no hay señal, copia la lista antes de ir.
 
 ## Cómo sacarla de la aplicación \{#getting-it-out-of-the-app}
 
-Hay dos formas. La que aparece se decide al tocar el botón, no al cargar la página:
+**Copiar la lista** la pone en el portapapeles. **Compartir** abre una de dos cosas, y eso se decide cuando pulsas el botón, no
+cuando se carga la página:
 
 | Dónde | Qué ocurre |
 |---|---|
-| Web | Se abre la vista para compartir dentro de la aplicación, con una acción explícita para copiar al portapapeles |
+| Web | Se abre la vista para compartir dentro de la aplicación, con su propio botón para copiar al portapapeles |
 | Android | Se abre la hoja de compartir del sistema |
 
 La lista se comparte como **texto sencillo**. Quien haga las compras no necesita LifeWell, una cuenta ni un enlace
 que caduque.
 
-Si cambias de opinión y cierras la hoja de compartir, no ocurre nada. No es un error y no aparece un aviso.
+Si cambias de opinión y cierras la hoja de compartir, no ocurre nada. No es un fallo, así que no aparece ningún error.
 
 ## Qué incluye la exportación \{#what-is-in-the-export}
 

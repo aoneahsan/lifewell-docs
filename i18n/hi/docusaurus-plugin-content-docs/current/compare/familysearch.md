@@ -1,48 +1,49 @@
 ---
 sidebar_position: 2
 title: FamilySearch से LifeWell पर आना
-description: "FamilySearch से LifeWell पर कैसे आएँ, दोनों में क्या अंतर है और उनकी कीमत क्या है। जाँच की तारीख: 2026-12-20। FamilySearch एक साझा विश्व ट्री है; LifeWell आपके अपने लोगों को रखता है।"
+description: "FamilySearch से LifeWell पर कैसे आएँ और किसकी कीमत कितनी है, जाँच 2026-12-31 को। वह पूरी दुनिया का साझा वृक्ष है, LifeWell में आपके अपने लोग हैं।"
 topics: [comparison]
 last_update:
-  date: 2026-12-20
+  date: 2026-12-31
   author: LifeWell टीम
 ---
 
 # FamilySearch से LifeWell पर आना
 
-FamilySearch एक गैर-लाभकारी संस्था की मुफ़्त पारिवारिक इतिहास साइट है। इसमें दुनिया का एक साझा वंशवृक्ष और अरबों ऐतिहासिक रिकॉर्ड हैं। पुराने चर्च रजिस्टर में परदादी के बारे में खोजने की जगह यही है; स्थानीय केंद्रों पर व्यक्तिगत मदद भी मिलती है।
+FamilySearch परिवार के इतिहास की मुफ़्त, गैर-लाभकारी साइट है, जिसमें पूरी दुनिया का एक साझा वृक्ष और अरबों पुराने रिकॉर्ड हैं। चर्च के रजिस्टर में परदादी या परनानी को खोजना हो, तो जगह यही है, और स्थानीय केंद्रों पर आमने-सामने मदद भी मिलती है।
 
-LifeWell उस परिवार के लिए है जिससे आप आज भी फ़ोन पर बात कर सकते हैं। आपका वंशवृक्ष निजी रहता है, और उन्हीं लोगों के साथ उनकी यादें, मुलाक़ातें और स्वास्थ्य रिकॉर्ड रहते हैं।
+LifeWell उस परिवार के लिए है जिसे आज भी फ़ोन लगाया जा सकता है। वृक्ष निजी रहता है, और उन्हीं लोगों के साथ उनकी यादें, उनकी मुलाक़ातें और उनकी दवाएँ रहती हैं।
 
-पिछली जाँच 2026-12-20 को हुई थी। हर स्रोत के साथ तुलना देखें: [LifeWell और FamilySearch](https://lifewellapp.com/compare/familysearch)।
+पिछली जाँच 2026-12-31 को हुई। दोनों आमने-सामने, हर स्रोत के साथ: [LifeWell और FamilySearch](https://lifewellapp.com/compare/familysearch)।
 
-## परिवार की अपनी शाखा लाना
+## अपनी शाखा लाना \{#bringing-your-branch-across}
 
-1. [LifeWell में साइन इन करें](/getting-started/first-run) और पहले खुद को जोड़ें। बाकी रिश्ते आपसे जुड़ते हैं।
-2. साथ में FamilySearch खोलें और अपनी शाखा के जीवित लोगों को दर्ज करें: माता-पिता, दादा-दादी या नाना-नानी, भाई-बहन, बच्चे। LifeWell FamilySearch का वंशवृक्ष नहीं पढ़ता, इसलिए हर व्यक्ति को [लोग](/domains/people) में खुद लिखना होगा।
-3. हर व्यक्ति से अपना रिश्ता बताएँ। इन्हीं रिश्तों से [वंशवृक्ष](/domains/people) बनता है, जिसमें हर पीढ़ी अलग पंक्ति में होती है।
-4. जो कहानियाँ आपको पहले से पता हैं, उन्हें [यादों](/domains/memories) में रखें — तस्वीर, तारीख, जगह और उसमें मौजूद लोग जोड़ें।
-5. पूर्वजों, ऐतिहासिक रिकॉर्ड और साझा विश्व वंशवृक्ष को FamilySearch पर ही रखें। वहाँ यह शोध मुफ़्त है।
+1. [LifeWell में साइन इन करें](/getting-started/first-run)। आप वृक्ष में शुरू से ही हैं, और हर रिश्ता आपसे ही जुड़ता है।
+2. साथ में FamilySearch खोलें और अपनी शाखा के उन लोगों को देखकर लिखें जो आज हमारे बीच हैं: माता-पिता, दादा-दादी और नाना-नानी, भाई-बहन, बच्चे। LifeWell, FamilySearch का वृक्ष नहीं पढ़ता, इसलिए हर व्यक्ति को [लोग](/domains/people) में खुद लिखना होता है।
+3. बताएँ कि हर एक का आपसे क्या रिश्ता है। [परिवार वृक्ष](/domains/people) उसी से बनता है, हर पट्टी में एक पीढ़ी।
+4. जो कहानियाँ आपको पहले से पता हैं, उन्हें [यादों](/domains/memories) में जगह दें — एक फ़ोटो, तारीख़, जगह, और उसमें कौन है।
+5. पूर्वज, पुराने रिकॉर्ड और दुनिया का साझा वृक्ष FamilySearch पर ही रहने दें। वहाँ यह खोजबीन अब भी मुफ़्त है।
 
-## FamilySearch और LifeWell की पंक्ति-दर-पंक्ति तुलना
+## FamilySearch और LifeWell, एक-एक पंक्ति में \{#familysearch-and-lifewell-row-by-row}
 
 | सुविधा | LifeWell | FamilySearch |
 |---|---|---|
-| परिवार का वंशवृक्ष बनाना | हाँ | हाँ (<a href="https://www.familysearch.org/en/" target="_blank" rel="noopener noreferrer nofollow">उनका पृष्ठ</a>) |
-| तस्वीर, तारीख और जगह वाली यादें | हाँ | हाँ (<a href="https://www.familysearch.org/en/home/about" target="_blank" rel="noopener noreferrer nofollow">उनका पृष्ठ</a>) |
-| Android ऐप | हाँ | आंशिक रूप से (<a href="https://www.familysearch.org/en/home/about" target="_blank" rel="noopener noreferrer nofollow">उनका पृष्ठ</a>) |
-| स्थायी मुफ़्त प्लान | हाँ | हाँ (<a href="https://www.familysearch.org/en/home/about" target="_blank" rel="noopener noreferrer nofollow">उनका पृष्ठ</a>) |
+| परिवार वृक्ष बनाता है | हाँ | हाँ (<a href="https://www.familysearch.org/en/" target="_blank" rel="noopener noreferrer nofollow">उनका पेज</a>) |
+| फ़ोटो, तारीख़ और जगह वाली यादें | हाँ | हाँ (<a href="https://www.familysearch.org/en/memories/" target="_blank" rel="noopener noreferrer nofollow">उनका पेज</a>) |
+| बोलें, और वह लिख लिया जाए | हाँ | कुछ हद तक (<a href="https://www.familysearch.org/en/memories/" target="_blank" rel="noopener noreferrer nofollow">उनका पेज</a>) |
+| Android ऐप | हाँ | हाँ (<a href="https://www.familysearch.org/en/memories/" target="_blank" rel="noopener noreferrer nofollow">उनका पेज</a>) |
+| मुफ़्त प्लान, जो मुफ़्त ही रहे | हाँ | हाँ (<a href="https://www.familysearch.org/en/" target="_blank" rel="noopener noreferrer nofollow">उनका पेज</a>) |
 
-हमने FamilySearch के जिन पृष्ठों को पढ़ा, उनमें हर व्यक्ति का अलग रिकॉर्ड, बोलकर दर्ज करना, साझा लिंक, मुलाक़ातें, स्वास्थ्य रिकॉर्ड, नोट्स, अपना डेटा डाउनलोड करना या पूरे परिवार का प्लान नहीं बताया गया था। इसलिए वे पंक्तियाँ यहाँ नहीं हैं।
+FamilySearch के जो पेज हमने पढ़े, उन पर हर व्यक्ति के अलग रिकॉर्ड, साझा लिंक, मुलाक़ातों, स्वास्थ्य रिकॉर्ड, नोट, अपना डेटा डाउनलोड करने या पूरे घर के लिए एक प्लान के बारे में कुछ नहीं लिखा था, इसलिए वे पंक्तियाँ छोड़ दी गई हैं। उसकी यादों में आवाज़ की रिकॉर्डिंग रखी जा सकती है, पर यह कहीं नहीं लिखा कि वह आपके लिए लिख भी ली जाती है।
 
-LifeWell वंशवृक्ष केवल स्क्रीन पर दिखाता है। दीवार पर लगाने के लिए उसे प्रिंट नहीं कर सकते।
+LifeWell अपना वृक्ष केवल स्क्रीन पर बनाता है। दीवार पर लगाने के लिए वह उसे छाप नहीं सकता।
 
 ## कीमत
 
 | प्लान | कीमत | स्रोत |
 |---|---|---|
-| FamilySearch | सबके लिए मुफ़्त; एक चर्च से वित्तपोषित | <a href="https://www.familysearch.org/en/home/about" target="_blank" rel="noopener noreferrer nofollow">उनका पृष्ठ</a> |
+| FamilySearch | मुफ़्त (सबके लिए मुफ़्त, खर्च एक चर्च उठाता है) | <a href="https://www.familysearch.org/en/" target="_blank" rel="noopener noreferrer nofollow">उनका पेज</a> |
 
-FamilySearch मुफ़्त है और LifeWell में भी मुफ़्त प्लान है। Pro और Family की जानकारी [प्लान पृष्ठ](https://lifewellapp.com/plans) पर है।
+FamilySearch का कोई पैसा नहीं लगता, और LifeWell का भी एक मुफ़्त प्लान है। Pro और Family [प्लान पेज](https://lifewellapp.com/plans) पर दिए हैं।
 
-FamilySearch के अपने पृष्ठ: <a href="https://www.familysearch.org/" target="_blank" rel="noopener noreferrer nofollow">FamilySearch वेबसाइट</a>।
+FamilySearch के अपने पेज: <a href="https://www.familysearch.org/" target="_blank" rel="noopener noreferrer nofollow">FamilySearch की वेबसाइट</a>।

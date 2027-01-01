@@ -1,7 +1,7 @@
 ---
-title: 更新と期間延長
-description: "LifeWell のライセンスと買い取りには、購入日から六か月間の更新が含まれます。何が更新にあたるか、ライセンスキーでの更新方法。"
-keywords: [lifewell licence renewal, white-label updates, renew licence key, ライセンス更新]
+title: アップデートと更新
+description: "LifeWellのライセンスにも買い取りにも、購入の日から6か月の製品アップデートが付きます。何がアップデートなのかと、キーで更新する方法です。"
+keywords: [lifewell licence renewal, white-label updates, renew licence key, ライセンスの更新]
 topics: [white-label]
 sidebar_position: 4
 last_update:
@@ -9,16 +9,16 @@ last_update:
   author: LifeWellチーム
 ---
 
-# 更新と期間延長
+# アップデートと更新
 
-どのライセンスにも、どの買い取りにも、購入日から**6か月間**の製品更新が含まれます。
+ライセンスにも買い取りにも、購入の日から**6か月**の製品アップデートが付いています。
 
-## 更新に含まれるもの
+## アップデートとは
 
-LifeWell本体に加わる修正、改善、新機能を、私たちが組織のコピーにも適用します。その組織のためだけの変更は更新ではなく、[個別の作業](https://lifewellapp.com/white-label/custom-work)です。
+LifeWell本体に入る修正、改善、新しい機能を、私たちがお使いの版にも反映します。お使いの版だけのための変更は、アップデートではなく、[個別制作](https://lifewellapp.com/white-label/custom-work)です。
 
 ## 6か月が過ぎたあと
 
-コピーは最後に適用されたバージョンで動き続けます。3か月、6か月、12か月のいずれかで更新期間を延長すると、新しい更新が再び届きます。延長期間は現在の期間が終わった日から始まり、既に終了している場合はその日から始まります。
+お使いの版は、最後のバージョンのまま動き続けます。3か月、6か月、12か月のいずれかで更新すると、アップデートがまた届くようになります。更新の期間は、今の期間が終わる日から始まります。すでに終わっていれば、今日からです。
 
-[更新ページ](https://lifewellapp.com/white-label/updates)でライセンスキーと発行先のメールアドレスを入力してください。延長料金もそのページに表示されます。
+更新は、[アップデートのページ](https://lifewellapp.com/white-label/updates)で行います。ライセンスキーと、ライセンスの発行先のメールアドレスを使います。更新の料金も、そこにあります。

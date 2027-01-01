@@ -1,46 +1,46 @@
 ---
 sidebar_position: 33
 title: One MedicalからLifeWellへ移る
-description: "One MedicalからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。One Medical は米国のクリニックで、LifeWell はあなた自身の記録です。"
+description: "One MedicalからLifeWellへ移る手順と料金。2026年12月31日確認。診療は米国の診療所で。LifeWellは自分の記録です。"
 topics: [comparison]
 last_update:
-  date: 2026-12-20
-  author: The LifeWell team
+  date: 2026-12-31
+  author: LifeWellチーム
 ---
 
 # One MedicalからLifeWellへ移る
 
-One Medicalは医療機関そのものです。米国のプライマリーケアの会員サービスで、対面やビデオで受診でき、アプリからその医療機関の記録を見られます。
+One Medicalは、かかりつけの診療所そのものです。米国の会員制の医療サービスで、対面とビデオの診察があり、診療記録をアプリで見られます。
 
-LifeWellは医療サービスではありません。複数の医療機関にまたがる予定や健康を、生活に関わる人と一緒に自分で無料で記録する場所です。
+LifeWellは、診療をしません。どの医療機関にかかっても続く、予定と健康の自分の記録です。無料で、大切な人たちと一緒に残します。
 
-最終確認日：2026-12-20。出典付きの比較は[LifeWellとOne Medical](https://lifewellapp.com/compare/one-medical)をご覧ください。
+最終確認：2026年12月31日。二つの比較（出典付き）：[LifeWellとOne Medical](https://lifewellapp.com/compare/one-medical)。
 
-## One Medicalでの受診を自分の記録に残す
+## One Medicalの受診を、自分でも記録する
 
-1. 医療を受けるための会員資格は維持してください。LifeWellは予約を取らず、One Medicalにも接続しません。
-2. [LifeWellにサインイン](/getting-started/first-run)します。
-3. 対面またはビデオで受診したら、聞いたことと伝えられたことをチェックリストに添えて[予定](/features/calendar-and-appointments)に入れます。
-4. 検査結果と薬は[健康](/domains/health)に入れます。
-5. 子どもの薬は、大人の用量とは別の一覧に保管します。LifeWellは医療上の助言を提供しません。
+1. 診療のために、会員のままでいてください。LifeWellは予約を取らず、One Medicalにもつながりません。
+2. [LifeWellにログイン](/getting-started/first-run)します。
+3. 対面でもビデオでも、受診したら[予定](/features/calendar-and-appointments)として追加します。聞いたことはリストに、言われたことは「あとから書き残す」に入れます。
+4. 受診のあとの検査結果と薬は、[健康](/domains/health)に入れます。
+5. 子どもの薬では、「飲む人」でその子を選びます。薬は、あなたではなく、その子の記録に残ります。LifeWellは医療上の助言ではありません。
 
-## One MedicalとLifeWellの比較
+## One MedicalとLifeWell
 
 | 機能 | LifeWell | One Medical |
 |---|---|---|
-| リマインダー付きの予定 | あり | あり（<a href="https://www.onemedical.com/membership/" target="_blank" rel="noopener noreferrer nofollow">出典</a>） |
-| 薬、健康状態、検査結果の記録 | あり | 一部あり（<a href="https://www.onemedical.com/membership/" target="_blank" rel="noopener noreferrer nofollow">出典</a>） |
-| Androidアプリ | あり | 一部あり（<a href="https://www.onemedical.com/membership/" target="_blank" rel="noopener noreferrer nofollow">出典</a>） |
-| 家族で使う1つのプラン | あり | 一部あり（<a href="https://www.onemedical.com/membership/" target="_blank" rel="noopener noreferrer nofollow">出典</a>） |
+| リマインダー付きの予定 | あり | あり（<a href="https://www.onemedical.com/membership/" target="_blank" rel="noopener noreferrer nofollow">相手のページ</a>） |
+| 薬、病気、検査結果の記録 | あり | 一部あり（<a href="https://www.onemedical.com/membership/" target="_blank" rel="noopener noreferrer nofollow">相手のページ</a>） |
+| Androidアプリ | あり | 一部あり（<a href="https://www.onemedical.com/membership/" target="_blank" rel="noopener noreferrer nofollow">相手のページ</a>） |
+| 家族で使う一つのプラン | あり | 一部あり（<a href="https://www.onemedical.com/membership/" target="_blank" rel="noopener noreferrer nofollow">相手のページ</a>） |
 
-One Medicalの会員ページには、人物ごとの記録、家系図、思い出、声での入力、共有リンク、メモ、データのダウンロード、無料プランへの記載がありませんでした。
+One Medicalの会員のページには、一人ひとりの記録、家系図、思い出、声での記録、共有リンク、メモ、データのダウンロード、無料プランの記載がありませんでした。
 
 ## One Medicalの料金
 
-| プラン | 価格 | 出典 |
+| プラン | 料金 | 出典 |
 |---|---|---|
-| Membership | 年額$99（Amazon Prime会員の場合。または3か月$27。院内とビデオの診療は本人または保険に別途請求） | <a href="https://www.onemedical.com/membership/" target="_blank" rel="noopener noreferrer nofollow">出典</a> |
+| 会員 | 年$99（Amazon Primeの会員の場合。または3か月で$27。対面とビデオの診察料は、本人または保険に別に請求） | <a href="https://www.onemedical.com/membership/" target="_blank" rel="noopener noreferrer nofollow">相手のページ</a> |
 
-LifeWellはFreeなら無料です。ProとFamilyは[プランページ](https://lifewellapp.com/plans)をご覧ください。
+LifeWellは、Freeプランなら無料です。ProとFamilyは[プランのページ](https://lifewellapp.com/plans)にあります。
 
-One Medicalの会員ページ：<a href="https://www.onemedical.com/" target="_blank" rel="noopener noreferrer nofollow">One MedicalのWebサイト</a>。
+One Medicalの会員のページ：<a href="https://www.onemedical.com/" target="_blank" rel="noopener noreferrer nofollow">One Medicalのサイト</a>。

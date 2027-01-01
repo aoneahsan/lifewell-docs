@@ -1,10 +1,10 @@
 ---
 sidebar_position: 31
 title: Passer d’Evergreen Life à LifeWell
-description: "Comment passer d’Evergreen Life à LifeWell, ce qui les distingue et ce qu'ils coûtent. Vérifié le 20 décembre 2026. Evergreen Life relie un dossier de médecin traitant anglais et les renouvellements d’ordonnance."
+description: "Passer d’Evergreen Life à LifeWell, et ce que chacun coûte au 31 décembre 2026. Evergreen Life relie un dossier médical anglais et ses ordonnances."
 topics: [comparison]
 last_update:
-  date: 2026-12-20
+  date: 2026-12-31
   author: L’équipe LifeWell
 ---
 
@@ -12,15 +12,15 @@ last_update:
 
 Evergreen Life est une application britannique gratuite destinée aux personnes inscrites auprès d’un généraliste en Angleterre. Elle récupère leur dossier médical, prend des rendez-vous avec ce médecin et commande les renouvellements d’ordonnances du NHS.
 
-LifeWell convient à une personne hors d’Angleterre, ou à quiconque souhaite tenir son propre dossier pour chaque personne dont elle s’occupe, avec les souvenirs et l’arbre familial à côté.
+LifeWell convient aux personnes qui vivent hors d’Angleterre, et à toutes celles qui souhaitent écrire elles-mêmes le dossier de chaque personne dont elles s’occupent, avec les souvenirs et l’arbre familial à côté.
 
-Dernière vérification le 20 décembre 2026. Les deux produits, ligne par ligne : [LifeWell et Evergreen Life](https://lifewellapp.com/compare/evergreen-life).
+Dernière vérification le 31 décembre 2026. Les deux produits, ligne par ligne : [LifeWell et Evergreen Life](https://lifewellapp.com/compare/evergreen-life).
 
 ## L’utiliser à côté du dossier de votre généraliste \{#using-it-alongside-your-gp-record}
 
-1. Téléchargez votre dossier médical auprès de votre généraliste dans Evergreen Life et conservez le fichier.
+1. Gardez le dossier médical tenu par votre généraliste ouvert dans Evergreen Life pendant que vous recopiez.
 2. [Connectez-vous à LifeWell](/getting-started/first-run).
-3. Copiez les éléments que vous voulez dans votre propre dossier — affections, médicaments et vaccins — sous [Santé](/domains/health).
+3. Copiez dans votre propre dossier, sous [Santé](/domains/health), les éléments que vous voulez : maladies, médicaments, vaccinations.
 4. Ajoutez les personnes dont vous vous occupez dans [Personnes](/domains/people) et leurs rendez-vous dans le [calendrier](/features/calendar-and-appointments), avec un [rappel](/features/reminders).
 5. Continuez à prendre rendez-vous chez le généraliste et à renouveler les ordonnances dans Evergreen Life. LifeWell ne se connecte ni au NHS ni à votre médecin et ne donne aucun avis médical.
 
@@ -28,20 +28,19 @@ Dernière vérification le 20 décembre 2026. Les deux produits, ligne par ligne
 
 | Fonction | LifeWell | Evergreen Life |
 |---|---|---|
-| Rendez-vous avec rappel | Oui | En partie (<a href="https://www.evergreen-life.co.uk/" target="_blank" rel="noopener noreferrer nofollow">leur page</a>) |
-| Médicaments, affections et résultats conservés | Oui | Oui (<a href="https://www.evergreen-life.co.uk/" target="_blank" rel="noopener noreferrer nofollow">leur page</a>) |
-| Télécharger ses propres données | Oui | En partie (<a href="https://www.evergreen-life.co.uk/" target="_blank" rel="noopener noreferrer nofollow">leur page</a>) |
-| Application Android | Oui | Oui (<a href="https://www.evergreen-life.co.uk/" target="_blank" rel="noopener noreferrer nofollow">leur page</a>) |
-| Une formule gratuite qui le reste | Oui | Oui (<a href="https://www.evergreen-life.co.uk/" target="_blank" rel="noopener noreferrer nofollow">leur page</a>) |
+| Rendez-vous avec rappel | Oui | En partie (<a href="https://www.evergreen-life.co.uk/" target="_blank" rel="noopener noreferrer nofollow">page du produit</a>) |
+| Médicaments, maladies et résultats conservés | Oui | Oui (<a href="https://www.evergreen-life.co.uk/" target="_blank" rel="noopener noreferrer nofollow">page du produit</a>) |
+| Application Android | Oui | En partie (<a href="https://www.evergreen-life.co.uk/" target="_blank" rel="noopener noreferrer nofollow">page du produit</a>) |
+| Une offre gratuite qui le reste | Oui | Oui (<a href="https://www.evergreen-life.co.uk/" target="_blank" rel="noopener noreferrer nofollow">page du produit</a>) |
 
-La page d’accueil d’Evergreen Life n’indiquait ni dossier par personne, ni arbre familial, souvenirs, entrée dictée, liens de partage, notes ou forfait familial.
+La page d’accueil d’Evergreen Life n’indiquait ni dossier par personne, ni arbre familial, ni souvenirs, ni dictée d’une entrée, ni liens de partage, ni notes, ni téléchargement de vos données, ni offre pour le foyer.
 
 ## Tarif \{#price}
 
-| Formule | Prix | Source |
+| Offre | Prix | Source |
 |---|---|---|
-| Evergreen Life app | Gratuit (présenté comme l’application Evergreen Life gratuite) | <a href="https://www.evergreen-life.co.uk/" target="_blank" rel="noopener noreferrer nofollow">leur page</a> |
+| Application Evergreen Life | Gratuit (l’application est présentée comme gratuite) | <a href="https://www.evergreen-life.co.uk/" target="_blank" rel="noopener noreferrer nofollow">page du produit</a> |
 
-Vous pouvez commencer avec LifeWell gratuitement. Pro et Family sont détaillés sur la [page des tarifs](https://lifewellapp.com/plans).
+Vous pouvez commencer avec LifeWell gratuitement. Pro et Family sont expliquées sur la [page des offres](https://lifewellapp.com/plans).
 
-Site d’Evergreen Life : <a href="https://www.evergreen-life.co.uk/" target="_blank" rel="noopener noreferrer nofollow">site d’Evergreen Life</a>.
+Le site d’Evergreen Life : <a href="https://www.evergreen-life.co.uk/" target="_blank" rel="noopener noreferrer nofollow">site d’Evergreen Life</a>.

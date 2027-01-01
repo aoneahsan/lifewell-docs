@@ -6,16 +6,16 @@
     "message": "フィード"
   },
   "docs.feed.meta.description": {
-    "message": "LifeWell ドキュメントブログのすべての記事を新しい順に。フィードリーダー用の RSS と Atom のリンク、そして各記事の短い要約付き。"
+    "message": "LifeWellドキュメントブログのすべての記事を、新しい順に。フィードリーダーに入れるRSSとAtomのリンクと、各記事の短い要約も。"
   },
   "docs.feed.intro": {
-    "message": "LifeWellドキュメントブログの全記事を新しい順に表示します。"
+    "message": "LifeWellドキュメントブログのすべての記事を、新しい順に並べています。"
   },
   "docs.feed.rss.heading": {
-    "message": "RSSで購読"
+    "message": "RSSで購読する"
   },
   "docs.feed.rss.body": {
-    "message": "RSSは新しい記事をフィードリーダーが確認するための一覧です。下のリンクをリーダーに登録すると、新しい記事が自動で表示されます。"
+    "message": "RSSは、フィードリーダーが代わりに確かめてくれる、新しい記事の一覧です。下のリンクをコピーしてフィードリーダーに入れると、新しい記事がそこに自動で並びます。"
   },
   "docs.feed.rss.link_label": {
     "message": "RSSリンク"
@@ -42,16 +42,16 @@
     "message": "まだ記事はありません"
   },
   "docs.feed.empty.body": {
-    "message": "最初の記事が公開されると、ここにもフィードリーダーにも表示されます。"
+    "message": "最初の記事を公開すると、ここにも、フィードリーダーにも出てきます。"
   },
   "docs.sitemap.title": {
     "message": "サイトマップ"
   },
   "docs.sitemap.meta.description": {
-    "message": "LifeWellのドキュメントを1か所で見られます。はじめに、7つの領域、機能、記録、プラン、更新履歴ごとに探せます。"
+    "message": "LifeWellドキュメントの全ページを一か所に。はじめに、七つの分野、機能、あなたのデータ、プラン、更新履歴。分類してあり、検索もできます。"
   },
   "docs.sitemap.intro": {
-    "message": "LifeWellのドキュメント全ページを、分類して検索できる一覧です。"
+    "message": "LifeWellドキュメントの全ページを、分類して並べています。検索もできます。"
   },
   "docs.sitemap.files.label": {
     "message": "ファイル"
@@ -60,19 +60,19 @@
     "message": "sitemap.xml"
   },
   "docs.sitemap.file.sitemap_xml.hint": {
-    "message": "検索エンジンが読む形式の、同じページ一覧です。"
+    "message": "同じ一覧です。検索エンジンが読む形式になっています。"
   },
   "docs.sitemap.file.feed_xml.label": {
     "message": "feed.xml"
   },
   "docs.sitemap.file.feed_xml.hint": {
-    "message": "フィードリーダー向けの新しいブログ記事です。"
+    "message": "ブログの新しい記事です。フィードリーダーのアプリで読めます。"
   },
   "docs.sitemap.file.rss.label": {
     "message": "RSSフィード"
   },
   "docs.sitemap.file.rss.hint": {
-    "message": "ブログのアドレスで配信する、feed.xmlと同じ記事です。"
+    "message": "feed.xmlと同じ記事を、ブログのアドレスで配信します。"
   },
   "docs.sitemap.file.atom.label": {
     "message": "Atomフィード"
@@ -84,13 +84,17 @@
     "message": "llms.txt"
   },
   "docs.sitemap.file.llms.hint": {
-    "message": "ドキュメントの要約と、各ページへのリンクを含むテキストです。"
+    "message": "ドキュメントの要約です。ふつうのテキストで、主なガイドへのリンクが入っています。"
+  },
+  "docs.machine.openapi": {
+    "message": "APIのすべてのルートを、ツールが読み取れる形で",
+    "description": "In llms.txt, beside the link to the file that describes the API"
   },
   "docs.sitemap.search.label": {
     "message": "ページを検索"
   },
   "docs.sitemap.search.placeholder": {
-    "message": "「エクスポート」や「人」で検索"
+    "message": "「エクスポート」や「人物」で検索"
   },
   "docs.sitemap.search.count": {
     "message": "{count}ページ"
@@ -108,10 +112,10 @@
     "message": "「{query}」に一致するページはありません"
   },
   "docs.sitemap.empty.body": {
-    "message": "短い語で検索するか、検索を消すとすべてのページが表示されます。"
+    "message": "もっと短い言葉で探すか、検索を消去して、すべてのページを見てください。"
   },
   "docs.sitemap.empty.action": {
-    "message": "検索をクリア"
+    "message": "検索を消去"
   },
   "theme.ErrorPageContent.title": {
     "message": "ページを表示できませんでした。",
@@ -122,11 +126,11 @@
     "description": "The ARIA label for the back to top button"
   },
   "theme.blog.archive.title": {
-    "message": "LifeWell ドキュメントのすべての記事",
+    "message": "LifeWellドキュメントのすべての記事",
     "description": "The page & hero title of the blog archive page"
   },
   "theme.blog.archive.description": {
-    "message": "LifeWell ドキュメントブログのすべての記事を、年ごとに新しい順で。リリースノートから、3.0.0 に合わせたこのドキュメントの書き直しまで。",
+    "message": "LifeWellドキュメントブログのすべての記事を、年ごとに、新しい順で。リリースノートから、3.0.0に合わせたドキュメントの書き直しまで。",
     "description": "The page & hero description of the blog archive page"
   },
   "theme.blog.paginator.navAriaLabel": {
@@ -174,7 +178,7 @@
     "description": "The ARIA label for the color mode toggle"
   },
   "theme.docs.breadcrumbs.navAriaLabel": {
-    "message": "現在位置",
+    "message": "パンくずリスト",
     "description": "The ARIA label for the breadcrumbs"
   },
   "theme.docs.paginator.navAriaLabel": {
@@ -190,22 +194,22 @@
     "description": "The label used to navigate to the next doc"
   },
   "theme.docs.tagDocListPageTitle.nDocsTagged": {
-    "message": "タグ付きドキュメント{count}件",
+    "message": "ページ{count}件",
     "description": "Pluralized label for \"{count} docs tagged\". Use as much plural forms (separated by \"|\") as your language support (see https://www.unicode.org/cldr/cldr-aux/charts/34/supplemental/language_plural_rules.html)"
   },
   "theme.docs.tagDocListPageTitle": {
-    "message": "「{tagName}」が付いた{nDocsTagged}",
+    "message": "「{tagName}」のタグが付いた{nDocsTagged}",
     "description": "The title of the page for a docs tag"
   },
   "theme.docs.versionBadge.label": {
     "message": "バージョン：{versionLabel}"
   },
   "theme.docs.versions.unreleasedVersionLabel": {
-    "message": "これは{siteTitle}のバージョン{versionLabel}向けの未公開ドキュメントです。",
+    "message": "これは、{siteTitle}のまだ公開していないバージョン{versionLabel}のドキュメントです。",
     "description": "The label used to tell the user that he's browsing an unreleased doc version"
   },
   "theme.docs.versions.unmaintainedVersionLabel": {
-    "message": "これは{siteTitle}のバージョン{versionLabel}向けのドキュメントで、現在は積極的に保守されていません。",
+    "message": "これは、{siteTitle}のバージョン{versionLabel}のドキュメントです。もう手入れはしていません。",
     "description": "The label used to tell the user that he's browsing an unmaintained doc version"
   },
   "theme.docs.versions.latestVersionSuggestionLabel": {
@@ -229,7 +233,7 @@
     "description": "The words used to describe on which date a page has been last updated"
   },
   "theme.lastUpdated.byUser": {
-    "message": "{user}が更新",
+    "message": "（{user}）",
     "description": "The words used to describe by who the page has been last updated"
   },
   "theme.lastUpdated.lastUpdatedAtBy": {
@@ -341,7 +345,7 @@
     "description": "The title attribute for toggle word wrapping button of code block lines"
   },
   "theme.docs.breadcrumbs.home": {
-    "message": "ホームページ",
+    "message": "ホーム",
     "description": "The ARIA label for the home page in the breadcrumbs"
   },
   "theme.docs.sidebar.collapseButtonTitle": {
@@ -365,7 +369,7 @@
     "description": "The label of the back button to return to main menu, inside the mobile navbar sidebar secondary menu (notably used to display the docs sidebar)"
   },
   "theme.docs.sidebar.toggleSidebarButtonAriaLabel": {
-    "message": "ナビゲーションを切り替える",
+    "message": "ナビゲーションの表示を切り替える",
     "description": "The ARIA label for hamburger menu button of mobile navigation"
   },
   "theme.navbar.mobileDropdown.collapseButton.expandAriaLabel": {
@@ -397,7 +401,7 @@
     "description": "When the user is viewing an offline document"
   },
   "theme.IdealImageMessage.404error": {
-    "message": "404。画像が見つかりません",
+    "message": "画像が見つかりません（404）",
     "description": "When the image is not found"
   },
   "theme.IdealImageMessage.error": {
@@ -432,11 +436,11 @@
     "message": "すべて"
   },
   "theme.SearchPage.documentsFound.plurals": {
-    "message": "見つかったドキュメントは{count}件です",
+    "message": "{count}件のページが見つかりました",
     "description": "Pluralized label for \"{count} documents found\". Use as much plural forms (separated by \"|\") as your language support (see https://www.unicode.org/cldr/cldr-aux/charts/34/supplemental/language_plural_rules.html)"
   },
   "theme.SearchPage.noResultsText": {
-    "message": "ドキュメントが見つかりませんでした",
+    "message": "一致するページはありません",
     "description": "The paragraph for empty search result"
   },
   "theme.blog.post.plurals": {
@@ -444,11 +448,11 @@
     "description": "Pluralized label for \"{count} posts\". Use as much plural forms (separated by \"|\") as your language support (see https://www.unicode.org/cldr/cldr-aux/charts/34/supplemental/language_plural_rules.html)"
   },
   "theme.blog.tagTitle": {
-    "message": "「{tagName}」の付いた{nPosts}",
+    "message": "「{tagName}」のタグが付いた{nPosts}",
     "description": "The title of the page for a blog tag"
   },
   "theme.blog.author.pageTitle": {
-    "message": "{authorName} — {nPosts}",
+    "message": "{authorName}：{nPosts}",
     "description": "The title of the page for a blog author"
   },
   "theme.blog.authorsList.pageTitle": {
@@ -488,7 +492,7 @@
     "description": "The label of the button to try again rendering when the React error boundary captures an error"
   },
   "theme.common.skipToMainContent": {
-    "message": "本文へ移動",
+    "message": "本文に移動",
     "description": "The skip to content label used for accessibility, allowing to rapidly navigate to main content with keyboard tab/enter navigation"
   },
   "theme.tags.tagsPageTitle": {
@@ -496,16 +500,16 @@
     "description": "The title of the tag list page"
   },
   "about.title": {
-    "message": "Ahsan Mahmoodが開発"
+    "message": "Ahsan Mahmoodが作りました"
   },
   "about.description": {
-    "message": "Ahsan Mahmood が LifeWell を作った理由、ここまでの日付つきの歩み、どう作られているか、Zaions と aoneahsan.com でのほかの仕事を見られる場所。"
+    "message": "Ahsan MahmoodがLifeWellを作った理由、日付のあるここまでの歩み、作り方。Zaionsとaoneahsan.comのほかの仕事も。"
   },
   "about.kicker": {
     "message": "開発者について"
   },
   "about.lede": {
-    "message": "Ahsanは、両親が人生の話をするのを聞いてLifeWellを作りました。家族があとで戻れる場所に、その時間を残したいと考えたのです。"
+    "message": "Ahsanは、両親が語る人生の話を聞いて、LifeWellを作りました。その時間を、家族がまた戻ってこられる場所に残したいと思ったのです。"
   },
   "about.portfolio": {
     "message": "Ahsanのポートフォリオを見る"
@@ -517,46 +521,46 @@
     "message": "なぜLifeWellを作ったのですか？"
   },
   "about.why.first": {
-    "message": "父親が話をしてくれました。母親も同じでした。Ahsanは、その会話と語ってくれた人たちを残す方法を探していました。その願いからLifeWellが生まれ、人とのつながり、思い出、日々のことを1か所に置けるようになりました。"
+    "message": "父親が、話を聞かせてくれました。母親もそうでした。Ahsanは、その会話と、その向こうにいる人たちを、手元に残しておく方法がほしいと思いました。LifeWellはその願いから育ち、人とのつながり、思い出、そしてその隣にある普段のことのための、一つの場所になりました。"
   },
   "about.why.second": {
-    "message": "目指しているのは、世代を越えて受け継げる贈り物です。その構想の一部はまだ開発中です。今のアプリには、あとで読み返せる記録を残せます。何を共有するかは自分で選べます。"
+    "message": "もっと大きな願いは、世代を越えて渡せる贈り物にすることです。まだ作っている途中の部分もあります。今のアプリは、いつでも戻ってこられる記録を残し、誰に共有するかは自分で決められます。"
   },
   "about.timeline.heading": {
-    "message": "ここまでの歩みは？"
+    "message": "どうやって、ここまで来たのですか？"
   },
   "about.timeline.2025.date": {
     "message": "2025年8月25日"
   },
   "about.timeline.2025.event": {
-    "message": "LifeWellアプリのリポジトリに残る最初のコミット。"
+    "message": "LifeWellのアプリのリポジトリに残る、いちばん古いコミット。"
   },
   "about.timeline.2026_09.date": {
     "message": "2026年9月19日"
   },
   "about.timeline.2026_09.event": {
-    "message": "再構築したウェブアプリの公開版が、ビルドと一致することを確認。"
+    "message": "作り直したウェブアプリが、ビルドしたものと同じ状態で公開されていることを確かめました。"
   },
   "about.timeline.2026_10.date": {
     "message": "2026年10月25日"
   },
   "about.timeline.2026_10.event": {
-    "message": "バージョン3.25.0がGoogle Playで公開されたことを所有者が確認。"
+    "message": "Google Playでバージョン3.25.0が公開されていることを、オーナーが確認しました。"
   },
   "about.timeline.2026_11.date": {
     "message": "2026年11月20日"
   },
   "about.timeline.2026_11.event": {
-    "message": "公開済みのウェブ、Android、ドキュメントへのリンクを「LifeWellを使う」にまとめました。"
+    "message": "公開済みのウェブ、Android、ドキュメントへの入り口を、「LifeWellを使う」にまとめました。"
   },
   "about.build.heading": {
     "message": "どのように作られていますか？"
   },
   "about.build.body": {
-    "message": "LifeWellはウェブとAndroidで使えるReactとTypeScriptのアプリです。オフライン記録を有効にすると、一部の簡単な入力は通信が戻るまで端末内で待機できます。共有する項目は一つずつ選べます。記録はエクスポートして取り出せます。"
+    "message": "LifeWellは、ReactとTypeScriptで作った、ウェブとAndroidのアプリです。オフライン記録がオンの間は、限られた種類の簡単な記録が、接続が戻るまで端末で待てます。共有するかどうかは、一つずつ自分で選びます。記録はいつまでも自分のもので、エクスポートできます。"
   },
   "about.other.heading": {
-    "message": "ほかの仕事はどこで見られますか？"
+    "message": "ほかの仕事は、どこで見られますか？"
   },
   "about.other.ecosystem": {
     "message": "Zaionsのほかの製品を見る"
@@ -565,19 +569,16 @@
     "message": "Ahsanのプロジェクト"
   },
   "about.contact.heading": {
-    "message": "チームへの連絡方法は？"
-  },
-  "about.contact.prefix": {
-    "message": "連絡には"
+    "message": "チームには、どう連絡すればよいですか？"
   },
   "about.contact.link": {
     "message": "LifeWellのお問い合わせページ"
   },
   "about.contact.body": {
-    "message": "製品についてのメッセージは、その製品の窓口に届きます。"
+    "message": "メッセージは、それが関わる製品の窓口に送ってください。"
   },
   "about.aside.body": {
-    "message": "人生の大切な人と出来事を、1か所に。"
+    "message": "大切な人と、共に過ごした時間を、一か所に。"
   },
   "about.aside.link": {
     "message": "LifeWellについて"
@@ -586,16 +587,16 @@
     "message": "ブラウザーで"
   },
   "apps.web.text": {
-    "message": "どのパソコンでも、人、思い出、メモ、カレンダーを開けます。Googleでログインすると、スマートフォンで見ていた続きから使えます。"
+    "message": "どのパソコンでも、人物、思い出、メモ、カレンダーを開けます。Googleでログインすると、スマートフォンでの続きから始められます。"
   },
   "apps.web.cta": {
     "message": "LifeWellを開く"
   },
   "apps.android.title": {
-    "message": "Androidスマートフォンで"
+    "message": "Androidのスマートフォンで"
   },
   "apps.android.text": {
-    "message": "外出先から出来事を記録したり、誰かの情報を確かめたりできます。ウェブアプリと同じアカウントで同期します。"
+    "message": "出先で、出来事を書き留めたり、誰かのことを確かめたり。ウェブアプリと同じアカウントで、内容もいつも同じです。"
   },
   "apps.android.cta": {
     "message": "Google Playで入手"
@@ -604,7 +605,7 @@
     "message": "このドキュメント"
   },
   "apps.docs.text": {
-    "message": "7つの領域の使い方、記録のエクスポート方法、LifeWellで非公開に保たれる情報を説明します。"
+    "message": "七つの分野それぞれの使い方、記録をエクスポートする方法、LifeWellが非公開に保つもの。"
   },
   "apps.docs.cta": {
     "message": "ドキュメントを読む"
@@ -613,10 +614,10 @@
     "message": "LifeWellを使う"
   },
   "apps.description": {
-    "message": "今 LifeWell を使えるすべての場所。最新のブラウザーで動くウェブアプリ、Google Play の Android アプリ、そして 10 言語のこのドキュメント。"
+    "message": "LifeWellを使える場所のすべて。ブラウザーで開くウェブアプリ、Google PlayのAndroidアプリ、10の言語のこのドキュメント。"
   },
   "apps.intro": {
-    "message": "どこでも同じアカウントを使えます。ウェブで始めてスマートフォンでも使い、必要なときにはこのガイドを開いてください。"
+    "message": "どこにいても、アカウントは一つです。ウェブで始めて、スマートフォンで持ち歩き、このガイドは隣のタブに。"
   },
   "apps.here": {
     "message": "今読んでいるページです"
@@ -628,103 +629,100 @@
     "message": "LifeWellを開く"
   },
   "home.also_on": {
-    "message": "こちらでも利用できます"
+    "message": "こちらでも使えます："
   },
   "home.all_apps": {
     "message": "すべてのアプリ →"
-  },
-  "home.built_by": {
-    "message": "開発と保守"
   },
   "home.team": {
     "message": "LifeWellチーム"
   },
   "home.licence": {
-    "message": "ドキュメントはCC BY 4.0で提供しています。"
+    "message": "ドキュメントは、CC BY 4.0で公開しています。"
   },
   "home.title": {
-    "message": "人生の大切な人と出来事"
+    "message": "大切な人と、共に過ごした時間"
   },
   "home.description": {
-    "message": "人生をともにする人と瞬間を一か所に残す LifeWell の公開ドキュメントです。家族、友人、思い出、予定を、ウェブと Android で。"
+    "message": "LifeWellの公開ドキュメントです。家族、友人、思い出、予定。大切な人と、共に過ごした時間を、一か所に。ウェブとAndroidで。"
   },
   "home.start.intro.label": {
-    "message": "LifeWell とは"
+    "message": "LifeWellとは"
   },
   "home.start.intro.line": {
-    "message": "あなたを囲む 7 つの領域を 1 ページで。"
+    "message": "自分の周りの七つの分野を、一つのページで。"
   },
   "home.start.web.label": {
-    "message": "Web で使う"
+    "message": "ウェブで使う"
   },
   "home.start.web.line": {
-    "message": "最新のブラウザと Google サインインだけ。インストールは不要です。"
+    "message": "最新のブラウザーと、Googleでのログインだけ。インストールは要りません。"
   },
   "home.start.android.label": {
-    "message": "Android にインストール"
+    "message": "Androidにインストール"
   },
   "home.start.android.line": {
-    "message": "同じ記録を Google Play から。"
+    "message": "同じ記録を、Google Playのアプリで。"
   },
   "home.start.firstRun.label": {
-    "message": "初回の起動"
+    "message": "初めて使うとき"
   },
   "home.start.firstRun.line": {
-    "message": "短い 5 つのステップ。ほとんどは飛ばせます。"
+    "message": "短い手順が六つ。どれも必須ではありません。"
   },
   "home.popular.people.label": {
-    "message": "人"
+    "message": "人物"
   },
   "home.popular.people.line": {
-    "message": "あなた、大切な人、そして家族と仕事のツリー。"
+    "message": "自分、大切な人、そして家系図と仕事の関係図。"
   },
   "home.popular.memories.label": {
     "message": "思い出"
   },
   "home.popular.memories.line": {
-    "message": "写真、アルバム、キャプション。ファイルはあなた自身の Google ドライブに。"
+    "message": "写真、説明文、スクラップブックのページ。ファイルは自分のGoogle Driveに。"
   },
   "home.popular.everyday.label": {
-    "message": "日々のこと"
+    "message": "日常"
   },
   "home.popular.everyday.line": {
-    "message": "カレンダー、予約、メモ、リマインダー、買い物リスト。"
+    "message": "カレンダー、予定、メモ、リマインダー、買い物リスト。"
   },
   "home.popular.sharing.label": {
     "message": "共有"
   },
   "home.popular.sharing.line": {
-    "message": "リンクで伝わるもの、見られる人、終わらせ方。"
+    "message": "リンクに入るもの、それを見る人、終わらせ方。"
   },
   "home.popular.export.label": {
-    "message": "コピーを書き出す"
+    "message": "コピーをエクスポートする"
   },
   "home.popular.export.line": {
-    "message": "JSON、CSV、または PDF の要約。1 テーブルあたり 5,000 行まで。"
+    "message": "JSON、CSV、またはPDFのまとめ。一つの表につき5,000行まで。"
   },
   "home.popular.delete.label": {
     "message": "記録を削除する"
   },
   "home.popular.delete.line": {
-    "message": "アカウント全体、または 1 つの領域だけを消して残りは保つ。"
+    "message": "アカウント全体か、ほかを残して一つの分野だけか。"
   },
   "home.popular.where.label": {
-    "message": "記録の置き場所"
+    "message": "記録のある場所"
   },
   "home.popular.where.line": {
-    "message": "データベース、あなたの Google ドライブ、端末を、はっきり示します。"
+    "message": "データベース、自分のGoogle Drive、私たち自身の保管サービス、端末。どこに何があるかを、はっきり書いています。"
   },
   "home.popular.privacy.label": {
     "message": "プライバシーとセキュリティ"
   },
   "home.popular.privacy.line": {
-    "message": "端末の外に出るものと、LifeWell が主張しないこと。"
+    "message": "端末の外に出るものと、LifeWellが言わないこと。"
   },
   "home.popular.offline.label": {
     "message": "オフラインと同期"
   },
   "home.popular.offline.line": {
-    "message": "接続なしで動くものと、接続を待つもの。"
+    "message": "接続がなくても動くものと、接続を待つもの。"
   },
   "home.popular.plans.label": {
     "message": "プラン"
@@ -736,70 +734,70 @@
     "message": "カレンダーフィード"
   },
   "home.popular.feeds.line": {
-    "message": "Google カレンダー、Apple カレンダー、Outlook 向けの読み取り専用フィード。"
+    "message": "Googleカレンダー、Appleのカレンダー、Outlookで購読する、閲覧のみのフィード。"
   },
   "home.popular.compare.label": {
-    "message": "ほかのアプリからの移行"
+    "message": "ほかのアプリから移る"
   },
   "home.popular.compare.line": {
-    "message": "家系図、整理ツール、健康記録の製品から移る人のための、日付つきのガイド。"
+    "message": "家系図、暮らしの整理、健康記録の製品から移るときのガイド。日付入りです。"
   },
   "home.faq.account.q": {
-    "message": "ガイドを読むのにアカウントは必要ですか?"
+    "message": "このガイドを読むのに、アカウントは必要ですか？"
   },
   "home.faq.account.a": {
-    "message": "いいえ。ここのページはすべて公開されています。アカウントが必要なのは LifeWell そのものを使うときだけで、Web または Android アプリでの Google サインインです。"
+    "message": "いいえ。ここにあるページは、すべて公開されています。アカウントが要るのはLifeWellそのものを使うときだけで、ウェブかAndroidアプリから、Googleでログインします。"
   },
   "home.faq.health.q": {
-    "message": "LifeWell は健康管理アプリですか?"
+    "message": "LifeWellは、健康記録のためのアプリですか？"
   },
   "home.faq.health.a": {
-    "message": "いいえ。あなたとあなたの周りの人から始まります。健康は 7 つの領域のひとつで、必要なら使えます。LifeWell は診断も医学的な助言もしません。"
+    "message": "いいえ。始まりは、自分と、自分の周りの人たちです。健康は七つの分野の一つで、使いたければ使えます。LifeWellが何かを診断したり、医療上の助言をしたりすることはありません。"
   },
   "home.faq.cost.q": {
-    "message": "LifeWell の料金は?"
+    "message": "LifeWellの料金は、いくらですか？"
   },
   "home.faq.cost.a": {
-    "message": "Free はずっと無料です。Pro と Family は米ドル建ての有料プランで、月払いか年払いを選べます。各プランの内容はプランのガイドにあります。"
+    "message": "Freeはずっと無料です。ProとFamilyは有料のプランで、料金は米ドル、月払いか年払いです。それぞれに何が入るかは、プランのガイドに並べています。"
   },
   "home.faq.export.q": {
-    "message": "記録を持ち出せますか?"
+    "message": "記録を外に取り出せますか？"
   },
   "home.faq.export.a": {
-    "message": "はい。期間を選んで JSON か CSV で書き出すか、PDF の要約を作れます。1 回の書き出しは 1 テーブルあたり 5,000 行までなので、長い履歴は複数回に分ける必要があるかもしれません。"
+    "message": "はい。期間を選んでJSONかCSVでエクスポートするか、PDFのまとめを作れます。1回のエクスポートで、一つの表につき5,000行までなので、長い記録は何回かに分ける必要があるかもしれません。"
   },
   "home.faq.iphone.q": {
-    "message": "iPhone アプリはありますか?"
+    "message": "iPhoneアプリはありますか？"
   },
   "home.faq.iphone.a": {
-    "message": "いいえ。LifeWell は最新の Web ブラウザと、Google Play の Android アプリで動きます。"
+    "message": "いいえ、ありません。LifeWellは、最新のウェブブラウザーと、Google PlayのAndroidアプリで動きます。"
   },
   "home.faq.mistake.q": {
-    "message": "ガイドの誤りはどこに報告すればよいですか?"
+    "message": "ガイドの間違いは、どこに知らせればよいですか？"
   },
   "home.faq.mistake.a": {
-    "message": "LifeWell サイトのお問い合わせページから連絡してください。各ガイドには GitHub 上のソースへのリンクもあり、そこで本文を編集できます。"
+    "message": "LifeWellのサイトの、お問い合わせページからお知らせください。どのガイドにも、GitHubにある元のファイルへのリンクがあり、そこで文章を編集できます。"
   },
   "home.intro.title": {
     "message": "このガイドについて"
   },
   "home.intro.p1": {
-    "message": "LifeWell の公開ガイドです。LifeWell は、あなたの人生の人と瞬間をひとつの場所にまとめる、Web と Android のアプリです。まずあなた自身と大切な人から始まり、一人ひとりにページを用意し、写真、メモ、予約を、それが属する人と日と一緒に残します。心身の調子や人生の節目は、必要な人のためにその周りにあります。"
+    "message": "ここにあるのは、LifeWellの公開ガイドです。LifeWellは、大切な人と、共に過ごした時間を一か所に残すアプリで、ウェブとAndroidで使えます。始まりは、自分と、大切な人たちです。一人ひとりにページができ、写真、メモ、予定は、それが関わる人と日付のそばに残ります。その周りに健康、心、ライフステージがあり、使いたい人だけが使います。"
   },
   "home.intro.p2": {
-    "message": "ガイドは 3 種類の読者に向けて書かれています。初めての方には、サインインから最初の人、最初の思い出までを案内します。すでに記録をつけている方には、7 つの領域それぞれ、共有リンクで実際に見えるもの、書き出しと削除の仕組みを制限も含めて説明します。ソフトウェアを作る方には、開発者向けページでカレンダーフィード、API、Webhook、MCP サーバーを扱います。"
+    "message": "ガイドは、三とおりの読み手に向けて書いています。初めてなら、ログインから、最初の一人、最初の思い出まで案内します。もう記録をつけているなら、七つの分野のそれぞれと、共有リンクで実際に見えるもの、エクスポートと削除の仕組みを、上限も含めて説明します。ソフトウェアを作っているなら、開発者向けのページに、カレンダーフィード、API、Webhook、MCPサーバーがあります。"
   },
   "home.intro.p3": {
-    "message": "ここを読むのにアカウントは要りません。どのガイドも LifeWell ができることと、できないことを書き、最終更新日を示しています。ガイドとアプリの内容が食い違うときは、アプリが正しく、ガイドが間違っています。"
+    "message": "ここを読むのに、アカウントは要りません。どのガイドにも、LifeWellがすることと、しないことが書いてあり、最後に変わった日付が付いています。ガイドとアプリが食い違うときは、アプリが正しく、ガイドが間違っています。"
   },
   "home.links.app": {
-    "message": "LifeWell アプリへ"
+    "message": "LifeWellのアプリへ"
   },
   "home.links.plans": {
-    "message": "LifeWell のプランと料金"
+    "message": "LifeWellのプランと料金"
   },
   "home.links.project": {
-    "message": "LifeWell のプロジェクトページ"
+    "message": "LifeWellのプロジェクトページ"
   },
   "home.start.title": {
     "message": "まずはここから"
@@ -811,7 +809,7 @@
     "message": "このドキュメントについての質問"
   },
   "home.updated": {
-    "message": "最終更新日:"
+    "message": "最終更新日："
   },
   "home.updated.end": {
     "message": "。"
@@ -829,7 +827,7 @@
     "message": "Zaionsの製品"
   },
   "ecosystem.meta": {
-    "message": "Ahsan Mahmood が Zaions で作っているほかの製品。ゲームやメッセージから掃除ツール、開発者向けパッケージまで、それぞれにわかりやすいリンク付き。"
+    "message": "Ahsan MahmoodがZaionsで作っている、ほかの製品。ゲームやメッセージから、パソコンの掃除、開発者向けのパッケージまで。リンク付きです。"
   },
   "ecosystem.kicker": {
     "message": "ほかの場所"
@@ -838,10 +836,10 @@
     "message": "Zaionsのほかの製品"
   },
   "ecosystem.intro": {
-    "message": "Ahsan MahmoodはLifeWell以外も作っています。Zaionsの製品には、それぞれ違う役割があります。目的の製品を探すことも、一覧を見て回ることもできます。"
+    "message": "Ahsan Mahmoodが作っているのは、LifeWellだけではありません。Zaionsの製品には、それぞれの役目があります。探しに来た一つを見つけるか、ゆっくり見て回ってください。"
   },
   "ecosystem.all": {
-    "message": "Zaionsの全製品を見る"
+    "message": "Zaionsの製品をすべて見る"
   },
   "ecosystem.details": {
     "message": "詳細"
@@ -859,7 +857,7 @@
     "message": "出典確認日：{date}"
   },
   "ecosystem.breadcrumb": {
-    "message": "現在位置"
+    "message": "パンくずリスト"
   },
   "ecosystem.docs_home": {
     "message": "LifeWellドキュメント"
@@ -916,16 +914,16 @@
     "message": "一時停止"
   },
   "ecosystem.count": {
-    "message": "{total}件中{index}件"
+    "message": "{total}件中{index}件目"
   },
   "site.name": {
-    "message": "LifeWell ドキュメント"
+    "message": "LifeWellドキュメント"
   },
   "home.tagline": {
-    "message": "人生の大切な人と出来事を、その周りのことも含めて1か所に。"
+    "message": "大切な人と、共に過ごした時間を、一か所に。その周りのことも、すべて一緒に。"
   },
   "site.description": {
-    "message": "LifeWellの公開ドキュメントです。家族や友人、その人たちについて知っていること、思い出や予定を1か所に残し、その周りに健康、心、人生の段階を置けます。LifeWellチームが執筆しています。"
+    "message": "LifeWellの公開ドキュメントです。LifeWellは、大切な人と、共に過ごした時間を一か所に残します。家族と友人、その人について知っていること、思い出、予定。その周りに、健康、心、ライフステージ。LifeWellチームが書いています。"
   },
   "apps.web.name": {
     "message": "LifeWellウェブアプリ"
@@ -958,424 +956,424 @@
     "message": "ブラウザー拡張機能"
   },
   "ecosystem.platform.chrome_web_store": {
-    "message": "Chrome Web Storeで入手"
+    "message": "Chrome Web Store"
   },
   "site.keywords": {
     "message": "LifeWell, Ahsan Mahmood, aoneahsan, Zaions, family tree, people, memories, family and friends, notes, calendar, wellbeing, Android app, 家系図, 大切な人, 思い出, 予定, 健康, Androidアプリ"
   },
   "home.definition": {
-    "message": "LifeWell は、あなたの人生の人と瞬間をひとつの場所に残します。ここにあるのは、Web アプリと Android アプリのための公開ガイドで、アカウントなしで読めます。"
+    "message": "LifeWellは、大切な人と、共に過ごした時間を一か所に残します。ここは、ウェブアプリとAndroidアプリの公開ガイドで、アカウントは要りません。"
   },
   "home.guide.first-hour.title": {
-    "message": "最初の 1 時間と、各ステップのガイド"
+    "message": "最初の1時間と、手順ごとのガイド"
   },
   "home.guide.first-hour.lede": {
-    "message": "多くの人が初日にたどる順番です。各ステップに説明しているガイドを添えているので、どこで止めても、あとから戻れます。"
+    "message": "初日に、多くの人がたどる順番です。どの手順からも、それを説明するガイドを開けるので、どこで止めても、また戻ってこられます。"
   },
   "home.guide.first-hour.signIn.label": {
-    "message": "Google でログイン"
+    "message": "Googleでログインする"
   },
   "home.guide.first-hour.signIn.body": {
-    "message": "最新のブラウザでアプリを開くか、Google Play からインストールします。入り口は Google だけなので、パスワードを決める必要はなく、LifeWell が保存するパスワードもありません。"
+    "message": "最新のブラウザーでアプリを開くか、Google Playからインストールします。入り口はGoogleだけなので、パスワードを決める必要はなく、LifeWellが預かるパスワードもありません。"
   },
   "home.guide.first-hour.setup.label": {
-    "message": "5 つの初期設定に答える"
+    "message": "初期設定の六つの手順に答える"
   },
   "home.guide.first-hour.setup.body": {
-    "message": "歓迎、あなたについてひとこと、使いたい分野、許可してもよい通知、そして完了。ほとんどの手順は飛ばせて、どの答えもあとで変えられます。"
+    "message": "あいさつ、あなたについて少し、電話番号、使いたい分野、許可してもよいリマインダー、そして完了です。どれも必須ではなく、答えはすべて、あとから変えられます。"
   },
   "home.guide.first-hour.person.label": {
-    "message": "ひとりを追加する"
+    "message": "一人、追加する"
   },
   "home.guide.first-hour.person.body": {
-    "message": "名前と、あなたとの関係があれば十分です。連絡先の取り込みで入るのは名前だけで、追加した相手に連絡が行くことはありません。"
+    "message": "名前と、自分との関係があれば十分です。連絡先から取り込んでも、入るのは名前だけです。追加した人に連絡が行くことは、決してありません。"
   },
   "home.guide.first-hour.memory.label": {
-    "message": "思い出をひとつ残す"
+    "message": "思い出を一つ残す"
   },
   "home.guide.first-hour.memory.body": {
-    "message": "起きたことを、日付とその場にいた人と一緒に書きます。写真を添付する前に Google ドライブをつないでください。ファイルはあなた自身のドライブに入ります。"
+    "message": "あったことを、日付と場所を添えて書きます。写真を付けるなら、先にGoogle Driveを接続してください。ファイルは自分のDriveに入ります。"
   },
   "home.guide.first-hour.tour.label": {
-    "message": "よければツアーを見る"
+    "message": "よければ、ページの案内を見る"
   },
   "home.guide.first-hour.tour.body": {
-    "message": "主なページには短いツアーがあり、始める、飛ばす、閉じるを選べます。紹介ページでは、同じ内容を実際の画面で確かめられます。"
+    "message": "大事なページには、短い案内があります。始めるのも、飛ばすのも、閉じるのも自由です。「LifeWellの使い方」のページでは、同じところを実際の画面で見られます。"
   },
   "home.guide.first-hour.copy.label": {
-    "message": "最初の控えを取る"
+    "message": "最初のコピーを取る"
   },
   "home.guide.first-hour.copy.body": {
-    "message": "期間を指定して JSON や CSV で書き出すか、PDF の要約をつくりましょう。初日から、記録があなたと一緒に持ち出せると分かります。"
+    "message": "期間を選んでJSONかCSVでエクスポートするか、PDFのまとめを作ります。記録を自分で持ち出せることが、初日から分かります。"
   },
   "home.guide.sections.title": {
-    "message": "ガイドの構成"
+    "message": "ガイドの並び方"
   },
   "home.guide.sections.lede": {
-    "message": "サイドバーも同じまとまりで並んでいます。どのまとまりも、多くの人が最初に必要とするガイドから始まります。"
+    "message": "サイドバーも、同じグループに分かれています。どのグループも、多くの人が最初に必要とするガイドから始まります。"
   },
   "home.guide.sections.start.label": {
     "message": "はじめに"
   },
   "home.guide.sections.start.body": {
-    "message": "Web と Android でのログイン、初回の起動、ツアー。一度読めば、あとは必要ありません。"
+    "message": "ウェブとAndroidでのログイン、初めて使うときの画面、ページの案内。一度読めば、もう要りません。"
   },
   "home.guide.sections.domains.label": {
     "message": "七つの分野"
   },
   "home.guide.sections.domains.body": {
-    "message": "LifeWell が扱う暮らしの各部分に一つずつガイドがあり、各画面でできることと、扱わないことを書いています。"
+    "message": "LifeWellに残せる暮らしの部分ごとに、ガイドが一つ。それぞれの画面がすることと、しないことを書いています。"
   },
   "home.guide.sections.features.label": {
     "message": "機能"
   },
   "home.guide.sections.features.body": {
-    "message": "分野をまたぐ道具：カレンダーと予約、リマインダー、検索、地図、買い物リスト、紹介。"
+    "message": "分野をまたぐ道具です。カレンダーと予定、リマインダー、検索、地図、買い物リスト、招待プログラム。"
   },
   "home.guide.sections.concepts.label": {
-    "message": "しくみ"
+    "message": "仕組み"
   },
   "home.guide.sections.concepts.body": {
-    "message": "LifeWell のつくり：データモデル、プライバシーとセキュリティ、オフライン時の動き、見た目、言語と単位。"
+    "message": "LifeWellがどう組み立てられているか。データモデル、プライバシーとセキュリティ、オフラインでの動き、表示設定、言語と単位。"
   },
   "home.guide.sections.data.label": {
     "message": "あなたのデータ"
   },
   "home.guide.sections.data.body": {
-    "message": "記録の種類ごとの保存場所、書き出し方、分野やアカウント全体を削除したときに消えるもの。"
+    "message": "記録の種類ごとの保存先、エクスポートの方法、一つの分野やアカウント全体を削除したときに消えるもの。"
   },
   "home.guide.sections.plans.label": {
     "message": "プランとプラットフォーム"
   },
   "home.guide.sections.plans.body": {
-    "message": "無料、Pro、Family のすべての上限と、Web と Android で動くもの、アプリがない場所。"
+    "message": "Free、Pro、Familyのすべての上限と、ウェブで動くもの、Androidで動くもの、アプリのないところ。"
   },
   "home.guide.sections.developers.label": {
     "message": "開発者向け"
   },
   "home.guide.sections.developers.body": {
-    "message": "API、アクセスキー、Webhook、カレンダーフィード、Claude と ChatGPT のための MCP サーバー。それぞれ上限があります。"
+    "message": "API、アクセスキー、Webhook、カレンダーフィード、ClaudeとChatGPT向けのMCPサーバー。それぞれの上限も書いています。"
   },
   "home.guide.sections.compare.label": {
     "message": "比較"
   },
   "home.guide.sections.compare.body": {
-    "message": "よく使われているアプリと並べたときの LifeWell を日付つきで説明したページ。出典と、相手のアプリのほうが合う場合も書いています。"
+    "message": "よく使われているアプリとLifeWellを並べた、日付入りのページです。出典と、相手のアプリのほうが合う場合も書いています。"
   },
   "home.guide.areas.title": {
-    "message": "七つの分野をひと目で"
+    "message": "七つの分野のあらまし"
   },
   "home.guide.areas.lede": {
-    "message": "六つには設定にスイッチがあります。共有にはありません。人に見せたものは、あなたから見えるままでなければならないからです。"
+    "message": "六つには、設定にスイッチがあります。共有にはありません。人に見せているものは、いつも自分から見えていなければならないからです。"
   },
   "home.guide.areas.people.label": {
-    "message": "人"
+    "message": "人物"
   },
   "home.guide.areas.people.body": {
-    "message": "まずあなた、次に大切な人たち。ひとりひとりに、聞いたことや好きなものを書くページがあります。家系図と仕事の図は入力した関係からつくられ、どちらも親族を探しません。"
+    "message": "まず自分、それから大切な人たち。一人ひとりに、聞いたことや好きなものを書くページがあります。家系図と仕事の関係図は、入力した関係から描きます。どちらも、親族を探すことはありません。"
   },
   "home.guide.areas.memories.label": {
     "message": "思い出"
   },
   "home.guide.areas.memories.body": {
-    "message": "あなたの言葉、写っている人、場所を残す日付つきの記録。写真と動画は Google ドライブに置かれ、LifeWell がつくったファイルだけに届く権限を使います。"
+    "message": "日付のある記録に、自分の言葉と場所、そして写真に写っている人として選んだ人が入ります。写真と動画は自分のGoogle Driveにあり、LifeWellの権限が届くのは、LifeWellが作ったファイルだけです。"
   },
   "home.guide.areas.everyday.label": {
-    "message": "日々のこと"
+    "message": "日常"
   },
   "home.guide.areas.everyday.body": {
-    "message": "記録にある日付をまとめるひとつのカレンダー、聞きたいことを残せる予約、一段のフォルダに入るメモ、リマインダー、買い物リスト。"
+    "message": "記録にある日付を集める一つのカレンダー、聞きたいことを書いておける予定、フォルダーが一段だけのメモ、リマインダー、買い物リスト。"
   },
   "home.guide.areas.sharing.label": {
     "message": "共有"
   },
   "home.guide.areas.sharing.body": {
-    "message": "二つのアカウントのつながりは、項目を選ぶまで何も運びません。リンクで渡せるのは記録の項目、薬、家系図のどれかで、共有ごとに「取り消す」があります。"
+    "message": "二つのアカウントがつながっただけでは、共有するものを選ぶまで、何も共有されません。リンクに入れられるのは、記録ツール、薬、図です。どのリンクにも、「取り消す」があります。"
   },
   "home.guide.areas.health.label": {
     "message": "健康"
   },
   "home.guide.areas.health.body": {
-    "message": "ご自身で入力する値、受信箱に知らせが届く薬、水分と食事。設定した基準範囲を値の横に並べられますが、結果が安全かどうかをアプリが判断することはありません。"
+    "message": "自分で入れる測定値、受信箱で知らせる薬、水分、食事。自分で決めた目標を、記録ツールの横に置けます。結果が安全かどうかを、アプリが決めることは決してありません。"
   },
   "home.guide.areas.mind.label": {
-    "message": "こころ"
+    "message": "心"
   },
   "home.guide.areas.mind.body": {
-    "message": "五つの言葉で表す気分、日記、感謝、呼吸のセッション、睡眠。何もない日は空いたままで、それで何かを失うことはありません。"
+    "message": "五つのふだんの言葉で残す気分、日記、感謝、呼吸、睡眠。何もない日は空いたままで、それで何かを失うことはありません。"
   },
   "home.guide.areas.stages.label": {
     "message": "ライフステージ"
   },
   "home.guide.areas.stages.body": {
-    "message": "周期が揺れるとずれることもある目安つきの周期の日付、週ごとの妊娠の記録、WHO の基準曲線と並べた赤ちゃんの授乳、睡眠、おむつ、成長。"
+    "message": "生理周期の日と、周期がばらつくと外れることのある予測。赤ちゃんの授乳、睡眠、おむつ、そしてWHOの基準曲線と並べて見る成長。"
   },
   "home.guide.platforms.title": {
-    "message": "Web アプリと Android アプリ"
+    "message": "ウェブアプリとAndroidアプリ"
   },
   "home.guide.platforms.lede": {
-    "message": "同じアプリで、アカウントも記録も同じです。いくつか違うのは、スマートフォンにはブラウザのタブにできないことができるからです。"
+    "message": "アカウントも記録も共通の、同じアプリです。違うところが少しあるのは、スマートフォンには、ブラウザーのタブにできないことができるからです。"
   },
   "home.guide.platforms.web.label": {
-    "message": "Web では"
+    "message": "ウェブでは"
   },
   "home.guide.platforms.web.body": {
-    "message": "最新版の Chrome、Edge、Firefox、Safari。古すぎるブラウザでは、崩れた画面を出す代わりに起動画面でそう知らせます。"
+    "message": "Chrome、Edge、Firefox、Safariの今のバージョンで動きます。アプリにはJavaScriptが必要です。公開のページは、なくても読めます。"
   },
   "home.guide.platforms.android.label": {
-    "message": "Android では"
+    "message": "Androidでは"
   },
   "home.guide.platforms.android.body": {
-    "message": "Android 9 以降、Google Play から。それより古い端末にはインストールできず、Play は理由を示さずに掲載ページを表示しません。"
+    "message": "Android 9以降で、Google Playから入れます。それより古い端末には、インストールできません。Playは、理由を説明する代わりに、掲載ページを隠します。"
   },
   "home.guide.platforms.reminders.label": {
-    "message": "アプリを閉じているときの通知"
+    "message": "アプリを閉じているときのリマインダー"
   },
   "home.guide.platforms.reminders.body": {
-    "message": "Android では、アプリが閉じていて端末がオフラインでも、設定した通知が届きます。閉じたブラウザのタブにはできないため、Web では薬の知らせが受信箱で待っています。"
+    "message": "Androidなら、アプリを閉じていても、スマートフォンがオフラインでも、カレンダーとデスクワークのリマインダーが届きます。閉じたブラウザーのタブからは届きません。薬のお知らせは、どちらでもLifeWellの受信箱で待ちます。"
   },
   "home.guide.platforms.permissions.label": {
-    "message": "Android の権限"
+    "message": "Androidの権限"
   },
   "home.guide.platforms.permissions.body": {
-    "message": "それぞれ、必要な機能を初めて使うときに求められ、起動時には求められません。マイクを断っても文字は打てますし、カメラを断っても写真は選べます。"
+    "message": "Androidが権限を尋ねるのは、それが必要なものを初めて使うときで、起動したときに尋ねることは決してありません。マイクを断っても入力でき、カメラを断っても写真を選べます。"
   },
   "home.guide.record.title": {
-    "message": "あなたの記録がある場所"
+    "message": "記録のある場所"
   },
   "home.guide.record.lede": {
-    "message": "記録は三つの場所に分かれています。下のガイドがそれぞれを示し、LifeWell が主張しないことも書いています。"
+    "message": "記録は、四つの場所に分かれて残ります。下のガイドでは、それぞれの名前を挙げ、LifeWellが言わないことも書いています。"
   },
   "home.guide.record.where.label": {
-    "message": "データベース、ドライブ、端末"
+    "message": "データベース、自分のDrive、私たち自身の保管サービス、端末"
   },
   "home.guide.record.where.body": {
-    "message": "記録はデータベースにあり、提供元が通信中も保存時も暗号化し、読み出しはあなたとして行われます。写真はあなた自身のドライブにあります。アプリのロックと一部の簡単な記録は端末に残ります。どれもエンドツーエンドの暗号化ではありません。"
+    "message": "記録はデータベースにあります。通信中も保存中も提供元が暗号化し、読み取りはあなたとして行われます。写真は自分のDriveに、「話して記録」の録音は私たち自身の保管サービスにあります。アプリのロックと、接続を待つ簡単な記録は、端末に残ります。どれも、エンドツーエンドでは暗号化していません。"
   },
   "home.guide.record.privacy.label": {
     "message": "プライバシーとセキュリティ"
   },
   "home.guide.record.privacy.body": {
-    "message": "Google だけのログイン、任意の 2 段階ログイン、端末のロックとその限界、そして何かを処理するサービスのすべての名前。"
+    "message": "Googleだけのログイン、必要なら使える2段階認証、端末のロックとその限界。何かを処理するサービスは、すべて名前を挙げています。"
   },
   "home.guide.record.offline.label": {
     "message": "オフライン"
   },
   "home.guide.record.offline.body": {
-    "message": "接続が切れると、全画面のメッセージがページをそのまま保ちます。オフライン記録をオンにすると、一部の値、周期の日、症状が端末で待ち、接続が戻ると送られます。ほかはすべてサービスが必要です。"
+    "message": "接続が切れると、画面いっぱいのメッセージがページを止めます。「オフライン記録」がオンなら、水分、気分、歩数、生理周期の日、持病や症状の出来事は端末で待ち、接続が戻ったときに送られます。ほかはすべて、サービスへの接続が必要です。"
   },
   "home.guide.record.export.label": {
-    "message": "書き出し"
+    "message": "エクスポート"
   },
   "home.guide.record.export.body": {
-    "message": "選んだ期間を JSON や CSV で、または PDF の要約で。1 回の書き出しで表ごとに 5,000 行までで、上限に届いた表はファイルにそう記されます。"
+    "message": "選んだ期間をJSONかCSVで、またはPDFのまとめで。1回のエクスポートで、一つの表につき5,000行までです。上限に届いた表は、JSONファイルの中にすべて名前が出ます。"
   },
   "home.guide.record.delete.label": {
     "message": "削除"
   },
   "home.guide.record.delete.body": {
-    "message": "ひとつの分野だけを消して残りを保つか、現在のアカウント全体を削除します。暗号化した手動バックアップには、入れ替えまで以前の控えが残ることがあります。"
+    "message": "一つの分野だけを消してほかを残すことも、使用中のアカウントをまるごと削除することもできます。暗号化した手動バックアップには、入れ替わるまで前のコピーが残ることがあります。"
   },
   "home.guide.problems.title": {
     "message": "うまくいかないときは"
   },
   "home.guide.problems.lede": {
-    "message": "お問い合わせページによく届く質問と、それぞれに答えるガイドです。"
+    "message": "お問い合わせページにいちばん多く届く質問と、それぞれに答えるガイドです。"
   },
   "home.guide.problems.photo.label": {
-    "message": "写真を添付できない"
+    "message": "写真を付けられない"
   },
   "home.guide.problems.photo.body": {
-    "message": "写真には先に Google ドライブの接続が必要です。Google アカウント側で接続を外した場合は、思い出の画面からつなぎ直してください。"
+    "message": "写真には、先にGoogle Driveの接続が必要です。Googleアカウントの側で接続を外したときは、「思い出」の画面から、もう一度接続してください。"
   },
   "home.guide.problems.feed.label": {
-    "message": "カレンダーアプリに日付がない"
+    "message": "カレンダーアプリに日付が出てこない"
   },
   "home.guide.problems.feed.body": {
-    "message": "フィードをいつ確かめるかはカレンダーアプリが決め、Google カレンダーでは数時間かかることがあります。LifeWell での変更は、次の確認のときに反映されます。"
+    "message": "フィードをいつ確かめるかは、カレンダーアプリが決めます。Googleカレンダーでは、何時間もかかることがあります。LifeWellでの変更は、次に確かめたときに出てきます。"
   },
   "home.guide.problems.link.label": {
     "message": "共有リンクが開かなくなった"
   },
   "home.guide.problems.link.body": {
-    "message": "リンクは終了されるまで使えます。共有の管理を見てください。すべての人と項目がひとつの一覧にあり、それぞれに「取り消す」があります。"
+    "message": "リンクは、決めておいた最後の日か、取り消したときに止まります。「共有」の中の「リンク」を開いてください。終わったリンクは、止まった日付と一緒に、そこに並びます。"
   },
   "home.guide.problems.offline.label": {
-    "message": "オフラインと表示される"
+    "message": "アプリにオフラインと出る"
   },
   "home.guide.problems.offline.body": {
-    "message": "実際のリクエストが再びアプリに届けば、メッセージは自然に消え、ページは読み込み直さずに続きます。"
+    "message": "実際のリクエストがまたアプリに届くと、メッセージは自然に消えます。ページは、読み込み直さずにそのまま続きます。"
   },
   "home.guide.problems.language.label": {
     "message": "言語や単位が違う"
   },
   "home.guide.problems.language.body": {
-    "message": "言語と単位は別々の設定です。言語はどのページでも上部のメニューから、単位はプロフィールで変えます。"
+    "message": "言語と単位は、別々の設定です。言語は、どのページでも上のメニューから、単位は、「設定」の「環境設定」から変えられます。"
   },
   "home.guide.problems.export.label": {
-    "message": "書き出した内容が少ない"
+    "message": "エクスポートの内容が少なく見える"
   },
   "home.guide.problems.export.body": {
-    "message": "表は 1 回の書き出しで 5,000 行までです。期間を短くするか、何回かに分けて書き出せば、長い履歴もすべて持ち出せます。"
+    "message": "一つの表は、1回のエクスポートで5,000行までです。期間を短くするか、何回かに分けると、長い記録も全部取り出せます。"
   },
   "home.guide.problems.contact.label": {
-    "message": "そのほか"
+    "message": "ほかのこと"
   },
   "home.guide.problems.contact.body": {
-    "message": "LifeWell のサイトのお問い合わせページからお知らせください。何を押して何を期待したかを書き、個人的な内容は書かないでください。"
+    "message": "LifeWellのサイトの、お問い合わせページからお知らせください。何を押して、どうなると思っていたかを書き、人に見せたくないことは書かないでください。"
   },
   "home.guide.plans.title": {
     "message": "プランのあらまし"
   },
   "home.guide.plans.lede": {
-    "message": "どのプランにも七つの分野がすべてそろい、記録の数に上限はありません。料金は米ドルで月払いか年払い、上限はサーバーが適用します。"
+    "message": "どのプランにも七つの分野がすべてあり、記録の数に上限はありません。料金は米ドルで、月払いか年払いです。上限はサーバーが管理しています。"
   },
   "home.guide.plans.free.label": {
-    "message": "無料プラン"
+    "message": "Freeプラン"
   },
   "home.guide.plans.free.body": {
-    "message": "お試しではなく、ずっと続きます：50 人、写真とファイルに 5 GB、いつでも書き出し、医師や家族との閲覧のみの共有。"
+    "message": "お試しではなく、ずっと使えます。50人まで、写真とファイルに5 GB、エクスポートはいつでも。医師や親族と、閲覧のみで共有できます。"
   },
   "home.guide.plans.pro.label": {
-    "message": "Pro プラン"
+    "message": "Proプラン"
   },
   "home.guide.plans.pro.body": {
-    "message": "ひとり分で月 9.99 ドルまたは年 99.90 ドル：人数無制限、50 GB、毎週メールで届く記録の控え。"
+    "message": "一人用で、月$9.99または年$99.90。人物は上限なし、50 GB、そして毎週作られる記録のコピー。リンクはメールで届きます。"
   },
   "home.guide.plans.family.label": {
-    "message": "Family プラン"
+    "message": "Familyプラン"
   },
   "home.guide.plans.family.body": {
-    "message": "1 席あたり月 8.99 ドルまたは年 89.90 ドル、3 席から、200 GB を分け合います。どの席も自分だけの記録を持ちます。"
+    "message": "一席につき月$8.99または年$89.90で、3席から。200 GBを分け合います。どの席にも、その人だけの非公開の記録があります。"
   },
   "home.guide.plans.paying.label": {
     "message": "支払い"
   },
   "home.guide.plans.paying.body": {
-    "message": "Web では、カード払いは販売代理店の Polar を通ります。LifeWell がカード番号を見ることはありません。Android アプリで定期購入を扱う場合は Google Play が処理します。"
+    "message": "ウェブでは、カードでの支払いは再販売者のPolarを通ります。LifeWellがカード番号を見ることは、決してありません。Androidアプリで定期購入が用意されているときは、Google Playが扱います。"
   },
   "home.guide.plans.stop.label": {
-    "message": "支払いをやめたら"
+    "message": "支払いをやめると"
   },
   "home.guide.plans.stop.body": {
-    "message": "記録は残ります。無料プランの上限に戻るので、それを超えて新しく追加はできませんが、すでにある記録が削除されたり隠されたりはしません。"
+    "message": "記録は残ります。Freeプランの上限に戻るので、それを超えて新しく追加することはできませんが、もう記録したものが削除されたり、隠れたりすることはありません。"
   },
   "home.guide.languages.title": {
-    "message": "10 の言語"
+    "message": "10の言語"
   },
   "home.guide.languages.lede": {
-    "message": "アプリ、そのサイト、これらのガイドは、英語、簡体字中国語、ヒンディー語、スペイン語、アラビア語、フランス語、ブラジルポルトガル語、ロシア語、日本語、ウルドゥー語で読めます。"
+    "message": "アプリも、そのサイトも、このガイドも、英語、簡体字中国語、ヒンディー語、スペイン語、アラビア語、フランス語、ブラジルポルトガル語、ロシア語、日本語、ウルドゥー語で読めます。"
   },
   "home.guide.languages.choose.label": {
-    "message": "言語の選び方"
+    "message": "言語を選ぶ"
   },
   "home.guide.languages.choose.body": {
-    "message": "どのページでも上部の「言語」メニューを使います。選んだ言語は記憶され、アカウントについていきます。"
+    "message": "どのページでも、いちばん上にある「言語」のメニューから選べます。選んだ言語は保存され、アカウントに付いてきます。"
   },
   "home.guide.languages.direction.label": {
     "message": "右から左へ"
   },
   "home.guide.languages.direction.body": {
-    "message": "アラビア語とウルドゥー語は右から左へ読み、文字だけでなく画面全体の配置が反転します。"
+    "message": "アラビア語とウルドゥー語は、右から左へ読みます。文字だけでなく、画面の並び全体が逆になります。"
   },
   "home.guide.languages.units.label": {
     "message": "単位"
   },
   "home.guide.languages.units.body": {
-    "message": "メートル法かヤード・ポンド法かはプロフィールで選び、言語とは別です。英語で読んでいても、体重の単位が決まるわけではありません。"
+    "message": "メートル法かヤード・ポンド法かは、「設定」の「環境設定」で選びます。言語とは別なので、どの言語で読んでいても、それで体重の単位が決まることは決してありません。"
   },
   "home.guide.limits.title": {
-    "message": "LifeWell がしないこと"
+    "message": "LifeWellがしないこと"
   },
   "home.guide.limits.lede": {
-    "message": "どのガイドにも埋もれないよう、ここで一度だけまとめて書きます。各行から、その限界を説明するガイドへ進めます。"
+    "message": "どのガイドにも埋もれないように、ここに一度だけ、まとめて書きます。それぞれの行から、詳しく説明しているガイドを開けます。"
   },
   "home.guide.limits.iphone.label": {
-    "message": "iPhone アプリはありません"
+    "message": "iPhoneアプリはありません"
   },
   "home.guide.limits.iphone.body": {
-    "message": "iOS は 2026 年 7 月に取り下げました。iPhone では、Safari で開く Web アプリが同じアプリです。"
+    "message": "iOSアプリは、2026年7月に取り下げました。iPhoneでは、Safariで開くウェブアプリが、同じアプリです。"
   },
   "home.guide.limits.diagnosis.label": {
     "message": "診断はしません"
   },
   "home.guide.limits.diagnosis.body": {
-    "message": "LifeWell は入力されたことを記録します。診断をすることも、値が安全かどうかを判断することも、医療上の助言をすることもありません。"
+    "message": "LifeWellは、入力されたことを記録します。何かを診断することも、測定値が安全かどうかを決めることも、医療上の助言をすることもありません。"
   },
   "home.guide.limits.relatives.label": {
-    "message": "親族を探しません"
+    "message": "親族は探しません"
   },
   "home.guide.limits.relatives.body": {
-    "message": "家系図にあるのは、あなたが追加した人と関係だけです。公的な記録を検索したり DNA を使ったりはしません。"
+    "message": "家系図に入るのは、自分で追加した人と関係です。公的な記録を検索したり、DNAを使ったりはしません。"
   },
   "home.guide.limits.encryption.label": {
     "message": "エンドツーエンドの暗号化ではありません"
   },
   "home.guide.limits.encryption.body": {
-    "message": "記録はデータベースの提供元が通信中も保存時も暗号化し、読み出しはすべてあなたとして行われます。エンドツーエンドの暗号化ではありません。"
+    "message": "記録は、通信中も保存中も、データベースの提供元が暗号化し、読み取りはすべてあなたとして行われます。エンドツーエンドでは暗号化していません。"
   },
   "home.guide.limits.booking.label": {
     "message": "予約はしません"
   },
   "home.guide.limits.booking.body": {
-    "message": "予約の記録には、ほかで決めたことを、聞きたいことや持ち物と一緒に残します。LifeWell が代わりに何かを予約することはありません。"
+    "message": "「予定」には、ほかで決めたことを、聞きたいことや持って行くものと一緒に残します。LifeWellが、代わりに何かを予約することはありません。"
   },
   "home.guide.limits.cache.label": {
-    "message": "オフラインアプリではありません"
+    "message": "オフラインのアプリではありません"
   },
   "home.guide.limits.cache.body": {
-    "message": "ページは端末に保存されません。まだ開いていないページや初回の起動には、接続が必要です。"
+    "message": "ページは端末に保存されません。ウェブでは、閉じたタブをもう一度開くのに接続が必要です。Androidアプリは接続がなくても開き、オフラインだと伝えます。"
   },
   "home.guide.tasks.title": {
-    "message": "よくある作業と、アプリでの場所"
+    "message": "よくある作業と、アプリの中での場所"
   },
   "home.guide.tasks.lede": {
-    "message": "下の道順はガイドと同じです。どのガイドも画面を最後まで案内し、うまくいかないときに起きることも説明しています。"
+    "message": "下の道順は、ガイドで使っているものと同じです。どのガイドも、うまくいかなかったときに起きることまで、画面に沿って説明します。"
   },
   "home.guide.tasks.feed.label": {
     "message": "日付をほかのカレンダーに入れる"
   },
   "home.guide.tasks.feed.body": {
-    "message": "「設定」、「ほかのアプリ」、「カレンダーフィード」の順に開き、「新しいフィード」を選びます。アドレスをコピーして、Google カレンダー、Apple のカレンダー、Outlook から登録します。"
+    "message": "設定 → ほかのアプリ → カレンダーフィードを開き、「フィードを作る」を選びます。アドレスをコピーして、Googleカレンダー、Appleのカレンダー、Outlookで購読します。"
   },
   "home.guide.tasks.medications.label": {
     "message": "薬を医師に見せる"
   },
   "home.guide.tasks.medications.body": {
-    "message": "薬のページそのものか、「人」にある共有リンクのページからリンクをつくります。医師が開くのは閲覧のみのページで、診察が終わったらあなたがリンクを終了します。"
+    "message": "薬のページそのものか、「共有」の中の「リンク」から、リンクを作ります。医師が開くのは閲覧のみのページで、診察が終わったら、自分でリンクを終わらせます。"
   },
   "home.guide.tasks.revoke.label": {
-    "message": "共有したものをすべて確かめる"
+    "message": "共有したものをすべて見る"
   },
   "home.guide.tasks.revoke.body": {
-    "message": "「人」にある共有の管理ページに、すべての人と項目がひとつにまとまり、それぞれに「取り消す」があります。"
+    "message": "「共有」を開きます。最初のページに、つながっている人と、開いているリンクがすべて並びます。「共有の管理」では、どのリンクの横にも「取り消す」があります。"
   },
   "home.guide.tasks.twoStep.label": {
-    "message": "2 段階ログインをオンにする"
+    "message": "2段階認証をオンにする"
   },
   "home.guide.tasks.twoStep.body": {
-    "message": "「設定」、「セキュリティ」、「2 段階ログイン」の順に開き、認証アプリでコードを読み取ります。復旧コードはスマートフォン以外の場所に保管してください。"
+    "message": "設定 → セキュリティ → 2段階認証を開き、認証アプリでコードを読み取ります。リカバリーコードは、スマートフォンとは別の場所に保管してください。"
   },
   "home.guide.tasks.assistant.label": {
-    "message": "Claude や ChatGPT をつなぐ"
+    "message": "ClaudeやChatGPTを接続する"
   },
   "home.guide.tasks.assistant.body": {
-    "message": "「設定」、「ほかのアプリ」、「AI アシスタントをつなぐ」の順に開きます。アドレスにはコピーボタンがあり、アシスタントが読める記録の範囲はあなたが選びます。"
+    "message": "設定 → ほかのアプリ → AIアシスタントを開きます。アドレスにはコピーのボタンがあります。アシスタントが記録のどの部分を読み、どの部分を変えてよいかは、自分で選びます。"
   },
   "home.guide.tasks.deleteArea.label": {
-    "message": "ひとつの分野を消す"
+    "message": "一つの分野を削除する"
   },
   "home.guide.tasks.deleteArea.body": {
-    "message": "「設定」、「あなたのデータ」の順に開きます。この画面では書き出しが削除の上にあり、何かが消える前にワンタップで控えを取れるようにしてあります。"
+    "message": "設定 → あなたのデータを開きます。この画面では、エクスポートを、あえて削除の上に置いています。何かが消える前に、一度押すだけでコピーを取れるようにするためです。"
   },
   "home.guide.tasks.deleteAll.label": {
-    "message": "アカウントをすべて削除する"
+    "message": "アカウントをまるごと削除する"
   },
   "home.guide.tasks.deleteAll.body": {
-    "message": "「あなたのデータ」でまず控えを取り、「アカウントを削除」を選んで、確認のため DELETE と入力します。終わるとログアウトします。"
+    "message": "「あなたのデータ」で、まずコピーを取ります。それから「アカウントを削除」を選び、確認のためにDELETEと入力します。終わると、ログアウトされます。"
   },
   "home.guide.words.title": {
-    "message": "ガイドで使うことば"
+    "message": "ガイドで使う言葉"
   },
   "home.guide.words.lede": {
     "message": "いくつかは、ほかの場所より狭い意味で使っています。"
@@ -1384,132 +1382,132 @@
     "message": "記録"
   },
   "home.guide.words.record.body": {
-    "message": "LifeWell に書き留めたすべてのこと。すべての分野にまたがります。あなた自身の記録で、診療記録ではありません。"
+    "message": "LifeWellに書き留めたすべてのこと。どの分野のものも含みます。自分の記録で、診療の記録ではありません。"
   },
   "home.guide.words.entry.term": {
-    "message": "項目"
+    "message": "一件の記録"
   },
   "home.guide.words.entry.body": {
-    "message": "書き留めたひとつのこと。値、メモ、思い出、気分。"
+    "message": "書き留めた一つのこと。測定値、メモ、思い出、気分。"
   },
   "home.guide.words.area.term": {
     "message": "分野"
   },
   "home.guide.words.area.body": {
-    "message": "LifeWell が扱う暮らしの七つの部分のひとつ。六つはオフにできます。"
+    "message": "LifeWellに残せる、暮らしの七つの部分の一つ。六つはオフにできます。"
   },
   "home.guide.words.connection.term": {
     "message": "つながり"
   },
   "home.guide.words.connection.body": {
-    "message": "招待によって結ばれる、二つのアカウントの関係。項目を共有するまで、何も運びません。"
+    "message": "招待によってできる、二つのアカウントのつながり。項目を共有するまで、何も渡りません。"
   },
   "home.guide.words.shareLink.term": {
     "message": "共有リンク"
   },
   "home.guide.words.shareLink.body": {
-    "message": "記録の項目、薬、家系図のための、長く推測できないアドレス。持っている人は誰でも、あなたが終了するまで開けます。"
+    "message": "記録ツール、薬、図のための、推測できない長いアドレスです。最後の日が来るか、自分で終わらせるまで、持っている人は誰でも開けます。"
   },
   "home.guide.words.speakIt.term": {
     "message": "話して記録"
   },
   "home.guide.words.speakIt.body": {
-    "message": "声に出して話し、それをもとに LifeWell が記録を提案すること。提案を読んで「保存」を押すまで、何も保存されません。"
+    "message": "声に出して話すと、LifeWellがそこから記録の案を出します。案を読んで「選んだものを保存」を押すまで、記録には何も加わりません。"
   },
   "home.guide.words.seat.term": {
     "message": "席"
   },
   "home.guide.words.seat.body": {
-    "message": "Family プランでのひとり分の枠。その人だけの記録があり、支払う人も読めません。"
+    "message": "Familyプランでの、一人分の場所。その人だけの非公開の記録があり、支払う人も読めません。"
   },
   "home.guide.words.scope.term": {
-    "message": "範囲"
+    "message": "スコープ"
   },
   "home.guide.words.scope.body": {
-    "message": "アクセスキー、アシスタント、フィードが読める記録の部分。つくるときにあなたが選び、それぞれ個別に止められます。"
+    "message": "アクセスキー、アシスタント、フィードが読んでよい記録の部分と、キーやアシスタントがそこを変えてよいかどうか。作るときに自分で選び、一つずつ止められます。"
   },
   "home.guide.developers.title": {
     "message": "開発者向け"
   },
   "home.guide.developers.lede": {
-    "message": "LifeWell にはオープンプラットフォームがあります。そこにあるものはすべて、ログインしたひとりとして動き、その人が許したものだけに届き、上限はプランのページに書かれています。"
+    "message": "LifeWellは、ほかのアプリからも使えます。どの入り口も、ログインした一人の人として動き、その人が許したものだけに届きます。上限は、プランのページに書いてあります。"
   },
   "home.guide.developers.api.label": {
-    "message": "API の使い方"
+    "message": "LifeWell API"
   },
   "home.guide.developers.api.body": {
-    "message": "アクセスキーを使い、HTTPS で自分の記録を読み書きします。ガイドには、すべてのエンドポイント、レスポンスの形、1 日のリクエスト上限があります。"
+    "message": "アクセスキーを使い、HTTPSで自分の記録を読み書きします。ガイドにはアドレス、ページ分け、1日のリクエスト数の上限があり、すべてのルートは、OpenAPIファイルに並んでいます。"
   },
   "home.guide.developers.auth.label": {
     "message": "アクセスキー"
   },
   "home.guide.developers.auth.body": {
-    "message": "キーのつくり方と範囲の決め方、書き込みが削除を意味しない理由、キーを再表示するための 10 分ルール。"
+    "message": "キーの作り方とスコープの決め方、書き込みに削除が含まれることのない理由、キーをもう一度見るときの10分の決まり。"
   },
   "home.guide.developers.webhooks.label": {
-    "message": "Webhook の通知"
+    "message": "Webhook"
   },
   "home.guide.developers.webhooks.body": {
-    "message": "記録に変化があったとき、あなたのサーバーへ送られる署名付きのメッセージ。再試行と配信ログがあります。"
+    "message": "記録の何かが変わったときに、自分のサーバーへ送られる、署名付きのメッセージです。届かなければ送り直し、送ったものの一覧も残ります。"
   },
   "home.guide.developers.mcp.label": {
-    "message": "MCP サーバー"
+    "message": "MCPサーバー"
   },
   "home.guide.developers.mcp.body": {
-    "message": "LifeWell の接続ページで Claude や ChatGPT をつなぎ、自分の言葉で記録について尋ねられます。"
+    "message": "LifeWellの接続ページでClaudeかChatGPTを接続し、自分の言葉で、記録について尋ねられます。"
   },
   "home.guide.developers.twoStep.label": {
-    "message": "2 段階ログイン"
+    "message": "2段階認証"
   },
   "home.guide.developers.twoStep.body": {
-    "message": "Google に加えて認証アプリの 6 桁のコード、復旧コード、スマートフォンを替えるときの手順。"
+    "message": "Googleに加えて使う、認証アプリの6桁のコード。リカバリーコードと、スマートフォンを替えるときにすることも。"
   },
   "home.guide.reading.title": {
-    "message": "ガイドの中で迷わないために"
+    "message": "ガイドの中での探し方"
   },
   "home.guide.reading.lede": {
-    "message": "サイドバーだけでは足りないときの四つの入り口です。どれもアカウントなしで無料で使えます。"
+    "message": "サイドバーだけでは足りないときの、四つの入り口です。どれも、アカウントなしで、無料で使えます。"
   },
   "home.guide.reading.search.label": {
     "message": "検索"
   },
   "home.guide.reading.search.body": {
-    "message": "上部の検索ボックスは、ガイド、ブログ、これらのページをブラウザの中で探し、選んだページを入力した言葉を強調して開きます。"
+    "message": "いちばん上の検索ボックスは、ガイド、ブログ、そのほかのページを、ブラウザーの中で探します。選んだページは、探した言葉に色が付いて開きます。"
   },
   "home.guide.reading.sitemap.label": {
-    "message": "すべてのページを一覧で"
+    "message": "すべてのページを、一つの一覧で"
   },
   "home.guide.reading.sitemap.body": {
-    "message": "サイトマップのページには、すべてのガイド、比較、記事がひとつにまとまっています。探すものはだいたい分かっているのに、どこにあるか分からないときに役立ちます。"
+    "message": "サイトマップのページに、ガイド、比較、記事がすべて並んでいます。探しているものは大体分かるのに、どこにあるか分からないときに役立ちます。"
   },
   "home.guide.reading.blog.label": {
     "message": "ブログとそのフィード"
   },
   "home.guide.reading.blog.body": {
-    "message": "LifeWell がなぜ今のように動くのかを書いた長めの記事です。RSS フィードは、新しい記事をお使いのフィードリーダーに届けます。"
+    "message": "LifeWellがなぜこう動くのかを書いた、少し長めの記事です。RSSフィードで、新しい記事を、もう使っているフィードリーダーに届けられます。"
   },
   "home.guide.reading.llms.label": {
-    "message": "AI アシスタント向け"
+    "message": "AIアシスタント向け"
   },
   "home.guide.reading.llms.body": {
-    "message": "一部の AI アシスタントは、テキストファイル llms.txt と llms-full.txt を読みます。そこにはこれらのガイドが一行ずつ説明つきで並んでいます。Google 検索には影響せず、アプリの中も何も変わりません。"
+    "message": "AIアシスタントの中には、二つのテキストファイルを読むものがあります。llms.txtはこのガイドの短い一覧で、llms-full.txtには全文が入っています。Google検索には影響せず、アプリの中も何も変わりません。"
   },
   "home.guide.keeping.title": {
-    "message": "ガイドの手入れ"
+    "message": "このガイドの手入れ"
   },
   "home.guide.keeping.body": {
-    "message": "ガイドは LifeWell チームが 10 の言語で書き、CC BY 4.0 で公開しています。どのページにも最終更新日があり、GitHub 上の元ファイルにつながっていて、そこで修正を提案できます。ガイドとアプリが食い違うときは、アプリが正しく、直すべきはガイドです。"
+    "message": "ガイドは、LifeWellチームが10の言語で書き、CC BY 4.0で公開しています。どのページにも、最後に変わった日付と、GitHubにある元のファイルへのリンクがあり、そこで直しを提案できます。ガイドとアプリが食い違うときは、アプリが正しく、直すのはガイドのほうです。"
   },
   "apps.meta.title": {
-    "message": "LifeWell を入手：ウェブ、Android、ドキュメント",
+    "message": "LifeWellを使う：ウェブ、Android、ドキュメント",
     "description": "The <title> of the page, longer than its h1"
   },
   "docs.feed.meta.title": {
-    "message": "フィード：LifeWell ドキュメントのすべての記事",
+    "message": "フィード：LifeWellドキュメントのすべての記事",
     "description": "The <title> of the page, longer than its h1"
   },
   "docs.sitemap.meta.title": {
-    "message": "サイトマップ：LifeWell ドキュメントの全ページ",
+    "message": "サイトマップ：LifeWellドキュメントの全ページ",
     "description": "The <title> of the page, longer than its h1"
   },
   "nav.language.button": {
@@ -1519,5 +1517,14 @@
   "nav.language.menu": {
     "message": "言語を選ぶ",
     "description": "The name of the list of the ten languages"
+  },
+  "about.other.sentence": {
+    "message": "{products}。ほかに、{projects}、{github}、{linkedin}もあります。"
+  },
+  "about.contact.sentence": {
+    "message": "連絡先：{link}。"
+  },
+  "home.built_by_sentence": {
+    "message": "作成と手入れ：{team}。"
   }
 }

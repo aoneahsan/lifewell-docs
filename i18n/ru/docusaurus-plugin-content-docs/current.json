@@ -16,7 +16,7 @@
     "description": "The generated-index page title for category 'Get started' in sidebar 'docsSidebar'"
   },
   "sidebar.docsSidebar.category.Get started.link.generated-index.description": {
-    "message": "Откройте LifeWell, войдите через Google и разберитесь, что спрашивают первые пять экранов, в браузере или на Android, с короткой экскурсией и знакомством со страницами.",
+    "message": "Как открыть LifeWell, войти через Google и о чём спрашивают первые шесть экранов, в браузере и на Android, а ещё обзор страницы и «Как работает LifeWell».",
     "description": "The generated-index page description for category 'Get started' in sidebar 'docsSidebar'"
   },
   "sidebar.docsSidebar.category.The seven areas": {
@@ -24,19 +24,19 @@
     "description": "The label for category 'The seven areas' in sidebar 'docsSidebar'"
   },
   "sidebar.docsSidebar.category.Features": {
-    "message": "Функции",
+    "message": "Возможности",
     "description": "The label for category 'Features' in sidebar 'docsSidebar'"
   },
   "sidebar.docsSidebar.category.Features.link.generated-index.title": {
-    "message": "Функции, общие для всех разделов",
+    "message": "Возможности, общие для всех разделов",
     "description": "The generated-index page title for category 'Features' in sidebar 'docsSidebar'"
   },
   "sidebar.docsSidebar.category.Features.link.generated-index.description": {
-    "message": "Функции LifeWell, которые проходят через несколько разделов: календарь, напоминания, поиск, чаты, справочники, приглашения, список покупок, карты и инструменты.",
+    "message": "Возможности LifeWell, общие для нескольких разделов: календарь, напоминания, поиск, чаты, справочники, приглашения, список покупок, карты и инструменты.",
     "description": "The generated-index page description for category 'Features' in sidebar 'docsSidebar'"
   },
   "sidebar.docsSidebar.category.White-label & licensing": {
-    "message": "Лицензирование и версия под вашей маркой",
+    "message": "Лицензия под своим брендом",
     "description": "The label for category 'White-label & licensing' in sidebar 'docsSidebar'"
   },
   "sidebar.docsSidebar.category.Your data": {
@@ -48,7 +48,7 @@
     "description": "The generated-index page title for category 'Your data' in sidebar 'docsSidebar'"
   },
   "sidebar.docsSidebar.category.Your data.link.generated-index.description": {
-    "message": "Ваши данные в LifeWell: как экспортировать копию в JSON, CSV или PDF, как удалить аккаунт или раздел и где хранится каждая часть вашей записи.",
+    "message": "Ваши данные в LifeWell: как экспортировать копию в JSON, CSV или PDF, как удалить аккаунт или один раздел и где хранится каждая часть ваших записей.",
     "description": "The generated-index page description for category 'Your data' in sidebar 'docsSidebar'"
   },
   "sidebar.docsSidebar.category.How it works": {
@@ -60,7 +60,7 @@
     "description": "The generated-index page title for category 'How it works' in sidebar 'docsSidebar'"
   },
   "sidebar.docsSidebar.category.How it works.link.generated-index.description": {
-    "message": "Как LifeWell устроен изнутри: архитектура, модель данных, конфиденциальность и безопасность, работа без сети, панель оформления, язык и единицы измерения.",
+    "message": "Как LifeWell устроен изнутри: архитектура, модель данных, конфиденциальность и безопасность, работа без сети, внешний вид, язык и единицы измерения.",
     "description": "The generated-index page description for category 'How it works' in sidebar 'docsSidebar'"
   },
   "sidebar.docsSidebar.category.Platforms": {
@@ -72,7 +72,7 @@
     "description": "The generated-index page title for category 'Platforms' in sidebar 'docsSidebar'"
   },
   "sidebar.docsSidebar.category.Platforms.link.generated-index.description": {
-    "message": "Где работает LifeWell: веб-приложение в современных браузерах, Android из Google Play, готовое, но не опубликованное расширение, и почему убрали приложение для iOS.",
+    "message": "Где работает LifeWell: современные браузеры, Android из Google Play, расширение для браузера, которое так и не вышло, и почему убрали приложение для iOS.",
     "description": "The generated-index page description for category 'Platforms' in sidebar 'docsSidebar'"
   },
   "sidebar.docsSidebar.category.Reference": {
@@ -84,7 +84,7 @@
     "description": "The generated-index page title for category 'Reference' in sidebar 'docsSidebar'"
   },
   "sidebar.docsSidebar.category.Reference.link.generated-index.description": {
-    "message": "Справочник LifeWell: формат файла экспорта, девяносто девять закреплённых публичных адресов и их перенаправления, и каждый внешний сервис, с которым работает приложение.",
+    "message": "Справочник LifeWell: формат файла экспорта, адреса, которые не меняются, с перенаправлениями и все сторонние сервисы, к которым обращается приложение.",
     "description": "The generated-index page description for category 'Reference' in sidebar 'docsSidebar'"
   },
   "sidebar.docsSidebar.category.Developers": {
@@ -92,7 +92,7 @@
     "description": "The label for category 'Developers' in sidebar 'docsSidebar'"
   },
   "sidebar.docsSidebar.category.About": {
-    "message": "О проекте",
+    "message": "О LifeWell",
     "description": "The label for category 'About' in sidebar 'docsSidebar'"
   }
 }

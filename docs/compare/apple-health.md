@@ -1,10 +1,10 @@
 ---
 sidebar_position: 28
 title: Moving from Apple Health to LifeWell
-description: "How to move from Apple Health to LifeWell, and what each one costs, checked 2026-12-20. Apple Health reads an Apple Watch; LifeWell runs on web and Android."
+description: "How to move from Apple Health to LifeWell, and what each one costs, checked 2026-12-31. Apple Health reads an Apple Watch; LifeWell runs on web and Android."
 topics: [comparison]
 last_update:
-  date: 2026-12-20
+  date: 2026-12-31
   author: The LifeWell team
 ---
 
@@ -14,7 +14,7 @@ Apple Health lives on iPhone and iPad. With an Apple Watch it gathers heart, sle
 
 LifeWell is for someone on Android or the web who wants the health record kept with the people, memories and appointments of their life.
 
-Last checked 2026-12-20. The comparison with sources: [LifeWell and Apple Health](https://lifewellapp.com/compare/apple-health).
+Last checked 2026-12-31. The comparison with sources: [LifeWell and Apple Health](https://lifewellapp.com/compare/apple-health).
 
 ## From an iPhone record to LifeWell
 
@@ -29,14 +29,12 @@ Last checked 2026-12-20. The comparison with sources: [LifeWell and Apple Health
 
 | Feature | LifeWell | Apple Health |
 |---|---|---|
-| Memories with a photo, a date and a place | Yes | Partly (<a href="https://www.apple.com/ios/health/" target="_blank" rel="noopener noreferrer nofollow">their page</a>) |
-| Share a page with someone who has no account | Yes | Partly (<a href="https://www.apple.com/ios/health/" target="_blank" rel="noopener noreferrer nofollow">their page</a>) |
-| Medications, conditions and results kept | Yes | Yes (<a href="https://www.apple.com/ios/health/" target="_blank" rel="noopener noreferrer nofollow">their page</a>) |
-| Download your own data | Yes | Partly (<a href="https://www.apple.com/ios/health/" target="_blank" rel="noopener noreferrer nofollow">their page</a>) |
-| One plan for a household | Yes | Partly (<a href="https://www.apple.com/ios/health/" target="_blank" rel="noopener noreferrer nofollow">their page</a>) |
+| Share a page with someone who has no account | Yes | Partly (<a href="https://support.apple.com/guide/iphone/share-your-health-data-iph5ede58c3d/ios" target="_blank" rel="noopener noreferrer nofollow">their page</a>) |
+| Medications, conditions and results kept | Yes | Yes (<a href="https://support.apple.com/guide/iphone/track-your-medications-iph811670c81/ios" target="_blank" rel="noopener noreferrer nofollow">their page</a>) |
+| One plan for a household | Yes | Partly (<a href="https://support.apple.com/guide/iphone/share-your-health-data-iph5ede58c3d/ios" target="_blank" rel="noopener noreferrer nofollow">their page</a>) |
 
-Apple's Health page showed no price, and did not mention a record per person, a family tree, speaking an entry, appointments, notes, an Android app or a free plan.
+Apple's pages showed no price, and did not mention a record per person, a family tree, memories, speaking an entry, appointments, notes, downloading your data, an Android app or a free plan.
 
 In Safari on an iPhone, LifeWell cannot schedule the reminders the Android app sets on the device ([iOS](/platforms/ios)).
 
-Apple's own page: <a href="https://www.apple.com/ios/health/" target="_blank" rel="noopener noreferrer nofollow">Apple Health website</a>.
+Apple's own page: <a href="https://www.apple.com/health/" target="_blank" rel="noopener noreferrer nofollow">Apple Health website</a>.

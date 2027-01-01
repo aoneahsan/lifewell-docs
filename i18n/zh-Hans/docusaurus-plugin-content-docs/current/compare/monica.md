@@ -1,42 +1,42 @@
 ---
 sidebar_position: 13
 title: 从 Monica 转到 LifeWell
-description: "了解如何从 Monica 转到 LifeWell、两者的区别和费用。核查日期：2026-12-20。Monica 是自托管的个人 CRM；LifeWell 还加入回忆和健康。"
+description: "从 Monica 转到 LifeWell 的步骤和价格，2026-12-31 核对。Monica 装在自己服务器上；LifeWell 另有回忆和健康。"
 topics: [comparison]
 last_update:
-  date: 2026-12-20
+  date: 2026-12-31
   author: LifeWell 团队
 ---
 
 # 从 Monica 转到 LifeWell
 
-Monica 是开源的个人联系人管理工具，可以免费放在自己的服务器上运行，也有托管版。它朴素地记录人物、关系、谈话和“给母亲打电话”之类的提醒。
+Monica 是开源的私人关系管理工具，装在自己的服务器上就免费，也有托管版本。它朴素地记下人、关系、谈话，还有“给妈妈打电话”这样的提醒。
 
-LifeWell 是现在就能在 Android 或网页上使用的托管应用，可在这些人物名下加入回忆、家族树和健康记录。
+LifeWell 是托管好的应用，今天就能用，Android 和网页都可以。同样这些人名下，还有回忆、家谱、用药和预约。
 
-最后核查：2026-12-20。附来源的对比见 [LifeWell 与 Monica](https://lifewellapp.com/compare/monica)。
+上次核对：2026-12-31。两者的对比，附有来源，见 [LifeWell 与 Monica](https://lifewellapp.com/compare/monica)。
 
-## 从 Monica 移出人物
+## 把您记下的人从 Monica 里搬出来
 
 1. [登录 LifeWell](/getting-started/first-run)。
-2. 如果您有姓名清单或 .vcf 联系人文件，可在[人物](/domains/people)导入页粘贴或选择文件。应用只读取姓名，保存前会展示找到的所有人。
-3. 手动补全每个人与您的关系，以及您曾在 Monica 记录的细节。
-4. 将 Monica 的提醒改为[预约](/features/calendar-and-appointments)，为每项设置[提醒](/features/reminders)。
-5. 关于某个人的文字可整理进[笔记](/domains/everyday)文件夹。
-6. 在需要的内容都转移完成前，请继续运行 Monica 服务器。
+2. 手里有名单或联系人文件（.vcf）的话，在[人物](/domains/people)的“导入名单”页面上粘贴或选中它。它只读取名字，保存之前会先给您看找到的每一个人。
+3. 逐个手动补全：这个人是您的什么人，还有您记在 Monica 里的详情。
+4. Monica 里的提醒变成[预约](/features/calendar-and-appointments)，每一条都设好[提醒](/features/reminders)。
+5. 您写过的关于某个人的内容，放进[笔记](/domains/everyday)，分文件夹存放。
+6. 需要的内容全部搬过来之前，让 Monica 服务器继续运行。
 
 ## Monica 与 LifeWell
 
 | 功能 | LifeWell | Monica |
 |---|---|---|
-| 为生活中的每个人保存记录 | 有 | 有（<a href="https://www.monicahq.com/" target="_blank" rel="noopener noreferrer nofollow">来源</a>） |
-| 绘制家族树 | 有 | 部分支持（<a href="https://www.monicahq.com/" target="_blank" rel="noopener noreferrer nofollow">来源</a>） |
-| 带提醒的预约 | 有 | 部分支持（<a href="https://www.monicahq.com/" target="_blank" rel="noopener noreferrer nofollow">来源</a>） |
-| 笔记 | 有 | 有（<a href="https://www.monicahq.com/" target="_blank" rel="noopener noreferrer nofollow">来源</a>） |
-| 下载自己的数据 | 有 | 有（<a href="https://www.monicahq.com/" target="_blank" rel="noopener noreferrer nofollow">来源</a>） |
-| 长期免费的方案 | 有 | 有（<a href="https://www.monicahq.com/" target="_blank" rel="noopener noreferrer nofollow">来源</a>） |
+| 为生活中的每个人建一份记录 | 有 | 有（<a href="https://www.monicahq.com/" target="_blank" rel="noopener noreferrer nofollow">对方页面</a>） |
+| 画出您的家谱 | 有 | 有一部分（<a href="https://www.monicahq.com/" target="_blank" rel="noopener noreferrer nofollow">对方页面</a>） |
+| 预约带提醒 | 有 | 有一部分（<a href="https://www.monicahq.com/" target="_blank" rel="noopener noreferrer nofollow">对方页面</a>） |
+| 笔记 | 有 | 有（<a href="https://www.monicahq.com/" target="_blank" rel="noopener noreferrer nofollow">对方页面</a>） |
+| 下载自己的数据 | 有 | 有（<a href="https://www.monicahq.com/en/pricing/" target="_blank" rel="noopener noreferrer nofollow">对方页面</a>） |
+| 始终免费的方案 | 有 | 有（<a href="https://www.monicahq.com/en/pricing/" target="_blank" rel="noopener noreferrer nofollow">对方页面</a>） |
 
-Monica 的页面没有说明是否支持回忆、语音写入、分享链接、健康记录、Android 应用或家庭方案。
+Monica 的页面没有提到：回忆、说出来记一条、分享链接、健康记录、Android 应用、全家共用的方案。
 
 LifeWell 没有 iPhone 应用。
 
@@ -44,10 +44,10 @@ LifeWell 没有 iPhone 应用。
 
 | 方案 | 价格 | 来源 |
 |---|---|---|
-| 自行托管 | 免费；服务器由您自行提供 | <a href="https://www.monicahq.com/" target="_blank" rel="noopener noreferrer nofollow">来源</a> |
-| 托管版 | 每月 $9 或每年 $90，联系人和提醒数量不限 | <a href="https://www.monicahq.com/en/pricing/" target="_blank" rel="noopener noreferrer nofollow">来源</a> |
-| 终身方案 | 一次性支付 $250，使用托管版 | <a href="https://www.monicahq.com/en/pricing/" target="_blank" rel="noopener noreferrer nofollow">来源</a> |
+| 自行托管 | 免费；服务器由您自己准备 | <a href="https://www.monicahq.com/en/pricing/" target="_blank" rel="noopener noreferrer nofollow">对方页面</a> |
+| 托管版 | 每月 $9 或每年 $90，联系人和提醒不限数量 | <a href="https://www.monicahq.com/en/pricing/" target="_blank" rel="noopener noreferrer nofollow">对方页面</a> |
+| 终身 | $250，一次付清，使用托管版 | <a href="https://www.monicahq.com/en/pricing/" target="_blank" rel="noopener noreferrer nofollow">对方页面</a> |
 
-LifeWell 各方案见[方案页面](https://lifewellapp.com/plans)。
+LifeWell 的方案，见[方案页面](https://lifewellapp.com/plans)。
 
-Monica 网站：<a href="https://www.monicahq.com/" target="_blank" rel="noopener noreferrer nofollow">Monica</a>。
+请看对方自己的网站：<a href="https://www.monicahq.com/" target="_blank" rel="noopener noreferrer nofollow">Monica 网站</a>。

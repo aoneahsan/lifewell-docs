@@ -1,7 +1,7 @@
 ---
-title: "Sin conexión y sincronización: cuando se corta la red"
-description: "LifeWell pausa la aplicación cuando se pierde la conexión y sigue sin recargar cuando vuelve, con una opción para guardar los registros rápidos en este dispositivo mientras tanto."
-keywords: [lifewell sin conexión, sincronización, sin internet, uso sin conexión]
+title: "Sin conexión y sincronización: cuando se corta la conexión"
+description: "LifeWell se detiene cuando se pierde la conexión y sigue sin recargar cuando vuelve, con la opción de guardar entradas rápidas en este dispositivo."
+keywords: [lifewell sin conexión, registrar sin conexión, sincronización, sin internet, seguir registrando sin conexión]
 topics: [concepts, offline]
 sidebar_position: 4
 sidebar_label: "Sin conexión y sincronización"
@@ -15,43 +15,46 @@ se completa; la página continúa sin recargarse.
 
 ## Qué funciona sin señal \{#what-works-with-no-signal}
 
-Si activaste **Seguir trabajando sin conexión** en la configuración del dispositivo, el mensaje ofrece
-**Seguir registrando sin conexión**. Así vuelves a la página con una barra discreta que indica que no hay red.
-Las lecturas métricas admitidas, los cambios en días del ciclo y los episodios de síntomas pueden esperar en
-este dispositivo y enviarse cuando vuelva la conexión. La cola tiene un límite y avisa si no puede guardar
-un cambio; nunca dice que un cambio fallido ya llegó al servidor.
+**Seguir trabajando sin conexión**, en **Ajustes → Preferencias**, está activado hasta que lo desactives. Con él activado, el mensaje
+de conexión ofrece **Seguir registrando sin conexión**, que te devuelve la página con una barra fina encima. El agua, el estado de
+ánimo y los pasos pueden entonces esperar en este dispositivo, y también un día del ciclo y un episodio de una afección, cada uno
+desde su propia página. Se envían cuando vuelve la conexión.
 
-Un recordatorio Android que ya estaba programado en el dispositivo puede llegar sin conexión.
+Las entradas que esperan aparecen como guardadas en este dispositivo y todavía sin sincronizar, con **Intentar sincronizar ahora** al
+lado. Compruébalo antes de contar con una. Un dispositivo guarda hasta 1000 entradas en espera y rechaza la siguiente con un mensaje,
+así que ninguna de las que ya esperan se pierde para hacerle sitio.
+
+Al cerrar sesión se envía primero lo que está en espera, si tu conexión lo permite. Lo que no se pueda enviar se elimina del
+dispositivo junto con todo lo demás que es tuyo.
+
+Un recordatorio de Android que ya estaba programado en el dispositivo puede llegar sin conexión.
 
 ## Qué no funciona \{#what-does-not}
 
 - **Páginas nuevas y recursos no cargados.** El service worker no guarda páginas ni intercepta solicitudes.
   Necesitas conexión para abrir una página que aún no se ha cargado.
-- **Lecturas del servidor y otras escrituras.** Mensajes, comunidad, enlaces compartidos, fotos, citas e
-  inicio de sesión necesitan el servicio. La cola local solo admite los registros rápidos indicados arriba.
-- **El primer acceso sin conexión.** LifeWell no guarda una versión completa de la aplicación que pueda
-  iniciarse desde una pestaña cerrada sin red.
+- **Todo lo demás que lees o escribes.** Las notas, el diario, los medicamentos, los demás seguimientos, los mensajes, la comunidad, lo
+  que compartes, las fotos, las citas y el inicio de sesión necesitan el servicio. Solo pueden esperar las entradas mencionadas arriba.
+- **Una primera carga sin conexión.** En la web, LifeWell no puede arrancar sin conexión desde una pestaña cerrada. La aplicación para
+  Android se abre y muestra el mismo mensaje.
 
-## Cómo se resuelven los cambios \{#how-a-conflict-is-settled}
+## Cómo se resuelve un conflicto \{#how-a-conflict-is-settled}
 
-Los cambios en espera se envían cuando vuelve una conexión real. Cada operación lleva una identidad que
-permite reintentarla sin duplicarla. El registro de destino mantiene su propia regla:
+Las entradas en espera se envían cuando vuelve una conexión real, y cada una lleva su propia identidad, así que enviarla dos veces no la registra dos veces. El seguimiento sigue aplicando su propia regla:
 
-- Uno que **suma** trata una segunda entrada como otra lectura.
-- Uno donde **prevalece la última** trata la segunda como una corrección.
+- Un seguimiento que **suma** trata la segunda entrada como otra medición.
+- Un seguimiento que se queda con **la última** la trata como una corrección.
 
-Dos vasos de agua siguen siendo dos lecturas; un registro que conserva el último valor trata el segundo como
-una corrección. Un cambio en espera no aparece en otro dispositivo hasta que el servidor lo acepta.
+Dos vasos de agua siguen siendo dos entradas. Un segundo estado de ánimo del mismo día ocupa el lugar del primero. Una entrada
+pertenece al día en que la hiciste, no al día en que se envió, y no se ve en otro dispositivo hasta que se envía.
 
 ## El mensaje de conexión \{#the-banner}
 
-Por defecto, el mensaje bloquea la aplicación y ofrece volver a intentar. Solo puedes pasar de largo con
-**Seguir registrando sin conexión** si activaste esa opción en el dispositivo. La barra discreta mantiene
-visible el estado sin conexión. Al recuperar la red, LifeWell envía los cambios pendientes y actualiza las
-lecturas abiertas sin recargar la página.
+El mensaje de conexión cubre la página y ofrece **Intentar de nuevo**. **Seguir registrando sin conexión** es la única forma de pasarlo,
+y solo mientras ese ajuste está activado y tienes la sesión iniciada. La barra fina mantiene entonces a la vista que no hay conexión.
+Cuando vuelve, LifeWell envía lo que está en espera y pone la página al día sin recargarla.
 
-## Lo que no está construido por decisión \{#what-is-deliberately-not-built}
+## Lo que no se construyó a propósito \{#what-is-deliberately-not-built}
 
-No hay una copia de toda la aplicación guardada para usarla sin conexión, ni sincronización en segundo plano
-con la pestaña cerrada. La cola de registros rápidos es una forma limitada de conservar una anotación durante
-una pérdida temporal de conexión.
+No hay una copia sin conexión de toda la aplicación, y no se envía nada mientras LifeWell está cerrado. Dejar que esperen unas pocas
+entradas pequeñas es una forma limitada de conservarlas durante un corte breve.

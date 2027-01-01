@@ -1,6 +1,6 @@
 {
   "link.title.Get LifeWell": {
-    "message": "Acessar o LifeWell",
+    "message": "Obter o LifeWell",
     "description": "The title of the footer links column with title=Get LifeWell in the footer"
   },
   "link.title.Documentation": {
@@ -16,11 +16,11 @@
     "description": "The title of the footer links column with title=The LifeWell team in the footer"
   },
   "link.title.Find everything": {
-    "message": "Encontre tudo",
+    "message": "Encontrar tudo",
     "description": "The title of the footer links column with title=Find everything in the footer"
   },
   "link.item.label.LifeWell web app": {
-    "message": "LifeWell na web",
+    "message": "Aplicativo web do LifeWell",
     "description": "The label of footer link with label=LifeWell web app linking to https://lifewellapp.com"
   },
   "link.item.label.Google Play": {
@@ -44,7 +44,7 @@
     "description": "The label of footer link with label=People linking to /domains/people"
   },
   "link.item.label.Export your record": {
-    "message": "Exporte uma cópia dos seus registros",
+    "message": "Exportar seu registro",
     "description": "The label of footer link with label=Export your record linking to /your-data/export"
   },
   "link.item.label.Privacy and security": {
@@ -80,11 +80,11 @@
     "description": "The label of footer link with label=Who builds LifeWell linking to /about/the-developer"
   },
   "link.item.label.Contact the team": {
-    "message": "Fale com a equipe",
+    "message": "Falar com a equipe",
     "description": "The label of footer link with label=Contact the team linking to https://lifewellapp.com/contact"
   },
   "link.item.label.Tours and the walkthrough": {
-    "message": "Guias e apresentação",
+    "message": "Passeios e apresentação",
     "description": "The label of footer link with label=Tours and the walkthrough linking to /getting-started/tours-and-walkthrough"
   },
   "link.item.label.Sitemap": {
@@ -100,7 +100,7 @@
     "description": "The label of footer link with label=Blog archive linking to /blog/archive"
   },
   "copyright": {
-    "message": "© 2026 LifeWell · LifeWell — desenvolvido com carinho pela <a href=\"https://zaions.com\" target=\"_blank\" rel=\"noopener\">equipe Zaions</a>. Documentação sob licença CC BY 4.0.",
+    "message": "© {year} LifeWell · LifeWell — desenvolvido com carinho pela <a href=\"https://zaions.com\" target=\"_blank\" rel=\"noopener\">equipe Zaions</a>. Documentação sob licença CC BY 4.0.",
     "description": "The footer copyright"
   },
   "logo.alt": {

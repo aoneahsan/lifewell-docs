@@ -17,7 +17,7 @@ domains:
   label: "Áreas"
   permalink: /domains
 white-label:
-  label: "Marca própria"
+  label: "White-label"
   permalink: /white-label
 people:
   label: "Pessoas"
@@ -32,7 +32,7 @@ your-data:
   label: "Seu registro"
   permalink: /your-data
 everyday:
-  label: "Cotidiano"
+  label: "Dia a dia"
   permalink: /everyday
 platforms:
   label: "Plataformas"
@@ -59,7 +59,7 @@ web:
   label: "Web"
   permalink: /web
 changelog:
-  label: "Histórico de mudanças"
+  label: "Histórico de versões"
   permalink: /changelog
 security:
   label: "Segurança"
@@ -122,7 +122,7 @@ ios:
   label: "iOS"
   permalink: /ios
 extension:
-  label: "Extensão do navegador"
+  label: "Extensão de navegador"
   permalink: /extension
 comparison:
   label: "Comparações"

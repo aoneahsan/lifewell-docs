@@ -1,51 +1,51 @@
 ---
 sidebar_position: 8
 title: Storyworth से LifeWell पर आना
-description: "Storyworth से LifeWell पर कैसे आएँ, दोनों में क्या अंतर है और उनकी कीमत क्या है। जाँच की तारीख: 2026-12-20। Storyworth माता या पिता के एक साल के जवाबों को हार्डकवर किताब में बाँधता है।"
+description: "Storyworth से LifeWell पर कैसे आएँ और किसकी कीमत कितनी है, जाँच 2026-12-31 को। Storyworth साल भर के जवाबों की पक्की जिल्द वाली किताब बनाता है।"
 topics: [comparison]
 last_update:
-  date: 2026-12-20
+  date: 2026-12-31
   author: LifeWell टीम
 ---
 
 # Storyworth से LifeWell पर आना
 
-Storyworth माता-पिता या दादा-दादी, नाना-नानी को ईमेल या फ़ोन पर हर हफ़्ते एक सवाल भेजता है और साल भर के जवाबों की हार्डकवर किताब बनाता है। यह तय अवधि वाला तोहफ़ा है जिसके अंत में एक किताब मिलती है।
+Storyworth माता-पिता या दादा-दादी, नाना-नानी को हर हफ़्ते ईमेल या फ़ोन पर एक सवाल भेजता है, और साल भर के जवाबों से पक्की जिल्द वाली किताब बनाता है। यह ऐसा तोहफ़ा है जिसकी आख़िरी तारीख़ तय है और जिसके आख़िर में एक किताब मिलती है।
 
-LifeWell कहानियाँ सुनते ही मुफ़्त में दर्ज करने देता है। वे सुनाने वाले व्यक्ति के रिकॉर्ड में तब तक रहती हैं जब तक आप वह रिकॉर्ड रखते हैं।
+LifeWell में कहानियाँ जैसे-जैसे सुनें, वैसे-वैसे रखी जाती हैं, मुफ़्त, सुनाने वाले के नाम के साथ, और तब तक जब तक आप रिकॉर्ड रखें।
 
-पिछली जाँच 2026-12-20 को हुई थी। दोनों की तुलना [LifeWell और Storyworth](https://lifewellapp.com/compare/storyworth) पर है।
+पिछली जाँच 2026-12-31 को हुई। आमने-सामने की तुलना [LifeWell और Storyworth](https://lifewellapp.com/compare/storyworth) पर है।
 
-## किताब के बाद कहानियाँ सँभालना
+## किताब के बाद कहानियों को रखना \{#keeping-the-stories-after-the-book}
 
-1. अब तक की कहानियों की मुफ़्त ई-बुक डाउनलोड करें। आगे आप जो भी करें, यह प्रति आपकी है।
-2. [LifeWell में साइन इन करें](/getting-started/first-run) और कहानी सुनाने वाले व्यक्ति को अपने रिश्ते के साथ [लोग](/domains/people) में जोड़ें।
-3. महत्वपूर्ण कहानियों को तारीख, जगह और उनमें मौजूद लोगों के साथ [यादों](/domains/memories) में दर्ज करें।
-4. अगली बार खाने की मेज़ पर कोई कहानी सुनाए तो Speak it इस्तेमाल करें। यह कही हुई बात लिखता है; आपकी पुष्टि से पहले कुछ सहेजा नहीं जाता।
-5. योजना चलने तक साप्ताहिक सवाल और छपी किताब Storyworth पर रहने दें।
+1. अब तक की कहानियों की मुफ़्त ई-बुक डाउनलोड करें। आगे आप कुछ भी करें, वह कॉपी आपकी है।
+2. [LifeWell में साइन इन करें](/getting-started/first-run), कहानी सुनाने वाले को [लोग](/domains/people) में जोड़ें, और बताएँ कि उनका आपसे क्या रिश्ता है।
+3. जो कहानियाँ मायने रखती हैं, उन्हें [यादों](/domains/memories) के रूप में लाएँ, हर एक अपनी तारीख़, अपनी जगह और उसमें आए लोगों के साथ।
+4. अगली बार खाने की मेज़ पर कोई कहानी सुनाई जाए, तो “बोलकर दर्ज करें” इस्तेमाल करें। वह कही हुई बात लिख लेता है, और आपकी पुष्टि से पहले कुछ नहीं सहेजा जाता।
+5. जब तक प्लान चल रहा है, हर हफ़्ते के सवाल और छपी हुई किताब Storyworth पर छोड़ दें।
 
-## Storyworth और LifeWell की तुलना
+## Storyworth और LifeWell \{#storyworth-and-lifewell}
 
 | सुविधा | LifeWell | Storyworth |
 |---|---|---|
-| तस्वीर, तारीख और जगह वाली यादें | हाँ | आंशिक रूप से (<a href="https://welcome.storyworth.com/faq" target="_blank" rel="noopener noreferrer nofollow">उनका पृष्ठ</a>) |
-| Speak it में बोलकर लिखवाना | हाँ | हाँ (<a href="https://welcome.storyworth.com/faq" target="_blank" rel="noopener noreferrer nofollow">उनका पृष्ठ</a>) |
-| अपना डेटा डाउनलोड करना | हाँ | आंशिक रूप से (<a href="https://welcome.storyworth.com/faq" target="_blank" rel="noopener noreferrer nofollow">उनका पृष्ठ</a>) |
-| पूरे परिवार के लिए एक प्लान | हाँ | आंशिक रूप से (<a href="https://welcome.storyworth.com/faq" target="_blank" rel="noopener noreferrer nofollow">उनका पृष्ठ</a>) |
+| फ़ोटो, तारीख़ और जगह वाली यादें | हाँ | कुछ हद तक (<a href="https://welcome.storyworth.com/faq" target="_blank" rel="noopener noreferrer nofollow">उनका पेज</a>) |
+| बोलें, और वह लिख लिया जाए | हाँ | हाँ (<a href="https://welcome.storyworth.com/faq" target="_blank" rel="noopener noreferrer nofollow">उनका पेज</a>) |
+| अपना डेटा डाउनलोड करना | हाँ | कुछ हद तक (<a href="https://welcome.storyworth.com/faq" target="_blank" rel="noopener noreferrer nofollow">उनका पेज</a>) |
+| पूरे घर के लिए एक प्लान | हाँ | कुछ हद तक (<a href="https://welcome.storyworth.com/faq" target="_blank" rel="noopener noreferrer nofollow">उनका पेज</a>) |
 
-Storyworth के जिन पृष्ठों को हमने पढ़ा, उनमें हर व्यक्ति का अलग रिकॉर्ड, वंशवृक्ष, साझा लिंक, मुलाक़ातें, स्वास्थ्य रिकॉर्ड, नोट्स, Android ऐप या मुफ़्त प्लान नहीं बताया गया था।
+Storyworth के जो पेज हमने पढ़े, उन पर हर व्यक्ति के अलग रिकॉर्ड, परिवार वृक्ष, साझा लिंक, मुलाक़ातों, स्वास्थ्य रिकॉर्ड, नोट, Android ऐप या मुफ़्त प्लान के बारे में कुछ नहीं था।
 
-LifeWell Speak it की हर रिकॉर्डिंग आपके मिटाने तक निजी रखता है। यह किताब या वंशवृक्ष प्रिंट नहीं करता।
+“बोलकर दर्ज करें” की हर रिकॉर्डिंग LifeWell आपके मिटाने तक निजी रूप से रखता है। वह कुछ नहीं छापता — न किताब, न वृक्ष।
 
-## Storyworth की कीमत
+## Storyworth की कीमत कितनी है \{#what-storyworth-costs}
 
 | प्लान | कीमत | स्रोत |
 |---|---|---|
-| Basic | एक साल तक हर हफ़्ते सवाल और एक श्वेत-श्याम हार्डकवर किताब के लिए $69 | <a href="https://welcome.storyworth.com/" target="_blank" rel="noopener noreferrer nofollow">उनका पृष्ठ</a> |
-| Color | मौजूदा त्योहारी ऑफ़र $89 (सामान्य दाम $99), एक पूरी रंगीन हार्डकवर किताब सहित | <a href="https://welcome.storyworth.com/" target="_blank" rel="noopener noreferrer nofollow">उनका पृष्ठ</a> |
-| Unlimited | मौजूदा त्योहारी ऑफ़र $179 (सामान्य दाम $199), दो या अधिक कहानी सुनाने वालों के लिए दो पूरी रंगीन किताबें | <a href="https://welcome.storyworth.com/" target="_blank" rel="noopener noreferrer nofollow">उनका पृष्ठ</a> |
-| अतिरिक्त रंगीन किताब, अधिकतम 300 पृष्ठ | एक बार $79 | <a href="https://welcome.storyworth.com/faq" target="_blank" rel="noopener noreferrer nofollow">उनका पृष्ठ</a> |
+| Basic | $69 में साल भर हर हफ़्ते के सवाल और पक्की जिल्द वाली एक ब्लैक एंड व्हाइट किताब | <a href="https://welcome.storyworth.com/" target="_blank" rel="noopener noreferrer nofollow">उनका पेज</a> |
+| Color | छुट्टियों का मौजूदा ऑफ़र $89 (आम कीमत $99), पक्की जिल्द वाली एक रंगीन किताब के साथ | <a href="https://welcome.storyworth.com/" target="_blank" rel="noopener noreferrer nofollow">उनका पेज</a> |
+| Unlimited | छुट्टियों का मौजूदा ऑफ़र $179 (आम कीमत $199), दो या ज़्यादा सुनाने वालों के लिए दो रंगीन किताबों के साथ | <a href="https://welcome.storyworth.com/" target="_blank" rel="noopener noreferrer nofollow">उनका पेज</a> |
+| एक और रंगीन किताब, 300 पेज तक | $79 एक बार | <a href="https://welcome.storyworth.com/faq" target="_blank" rel="noopener noreferrer nofollow">उनका पेज</a> |
 
-LifeWell की कीमतें [प्लान पृष्ठ](https://lifewellapp.com/plans) पर हैं।
+LifeWell की कीमतें: [प्लान पेज](https://lifewellapp.com/plans)।
 
-Storyworth के अपने शब्दों में प्लान: <a href="https://welcome.storyworth.com/" target="_blank" rel="noopener noreferrer nofollow">Storyworth वेबसाइट</a>।
+Storyworth के प्लान, उनके अपने शब्दों में: <a href="https://welcome.storyworth.com/" target="_blank" rel="noopener noreferrer nofollow">Storyworth की वेबसाइट</a>।

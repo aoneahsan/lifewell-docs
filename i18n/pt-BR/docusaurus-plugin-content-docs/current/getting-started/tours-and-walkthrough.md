@@ -1,36 +1,36 @@
 ---
-title: O passeio pela página e o guia
-description: "Duas formas de aprender o LifeWell: um passeio curto pela página a partir do botão na barra superior, e Como o LifeWell funciona, seis telas com capturas reais do app."
-keywords: [passeio LifeWell, guia LifeWell, como o LifeWell funciona, primeiro acesso LifeWell, tarefas LifeWell]
+title: O passeio pela página e a apresentação
+description: "Duas formas de conhecer o LifeWell: o passeio curto que a placa na barra superior abre e Como o LifeWell funciona, seis telas com capturas reais."
+keywords: [passeio LifeWell, apresentação LifeWell, como o LifeWell funciona, primeiros passos LifeWell, tarefas em andamento LifeWell, passeio pela página]
 topics: [getting-started]
 sidebar_position: 5
 ---
 
-# O passeio pela página e o guia
+# O passeio pela página e a apresentação
 
-Há duas maneiras de conhecer o LifeWell. O passeio mostra a página em que você está. O guia apresenta o aplicativo inteiro em seis telas.
+Há duas maneiras de conhecer o LifeWell. O passeio mostra a página em que você está. A apresentação mostra o aplicativo inteiro em seis telas.
 
 ## O passeio pela página
 
-Cada página importante tem um **botão com uma placa** na barra superior, ao lado da estrela. Toque nele para ver, uma etapa de cada vez, o que há naquela página.
+Onze páginas têm um **botão com uma placa de direção** na barra superior: a página inicial, Hoje, Fale e registre, Pessoas, Fotos e memórias, o calendário, o acompanhamento de água, Notificações, Configurações, os planos e **Obter o LifeWell**. Toque nele, e um passeio curto percorre aquela página, uma etapa de cada vez.
 
-- **O aviso aparece uma vez.** Na primeira visita a uma página, uma nota curta aponta para a placa. Depois disso, não aparece novamente nessa página, em nenhum dos seus dispositivos.
-- **Você decide o ritmo.** Pode pular o passeio, fechá-lo em qualquer etapa ou ir direto à etapa desejada.
-- **Funciona no celular.** Em telas pequenas, cada etapa aparece num painel que sobe da parte inferior.
+- **O aviso aparece uma vez.** Na primeira vez que você abre uma página, uma nota curta aponta para a placa. Depois disso, ela não aparece mais naquela página, em nenhum dos seus dispositivos.
+- **Quem conduz é você.** Você pode pular o passeio, fechá-lo em qualquer etapa ou ir direto para a etapa que quiser.
+- **Funciona no celular.** Em uma tela pequena, cada etapa abre em um painel que sobe da parte inferior.
 
 ## Como o LifeWell funciona
 
-**Como o LifeWell funciona** usa seis telas com capturas reais do aplicativo, nesta ordem:
+**Como o LifeWell funciona** são seis telas com capturas reais do aplicativo, nesta ordem:
 
 1. As pessoas da sua vida
-2. Memórias, guardadas com quem participou delas
+2. Memórias guardadas com quem participou
 3. Seu dia em um só lugar
 4. Fale em vez de digitar
-5. O que ajuda sua vida a correr bem
-6. Seus dados, para guardar ou excluir
+5. O que ajuda sua vida a ir bem
+6. Seu, para guardar ou para excluir
 
-O guia fica no rodapé do menu lateral no computador e no menu **Mais** no celular. Você também pode abri-lo em [lifewellapp.com/how-lifewell-works](https://lifewellapp.com/how-lifewell-works).
+A apresentação fica no rodapé do menu, que é a barra lateral no computador e o menu **Mais** no celular, e também em [lifewellapp.com/how-lifewell-works](https://lifewellapp.com/how-lifewell-works).
 
-## Tarefas
+## Tarefas em andamento \{#jobs}
 
-Algumas ações demoram mais que um toque, como uma exportação ou uma gravação que o Speak está processando. Elas aparecem em **Tarefas**, no rodapé do menu, com o estado *Aguardando*, *Em andamento*, *Pronta* ou *Não concluída*. Você pode continuar usando o aplicativo e recebe um aviso quando cada tarefa fica pronta.
+Algumas tarefas demoram mais que um toque: uma exportação ou uma gravação que o Fale e registre está lendo. As tarefas demoradas aparecem em **Tarefas em andamento**, no rodapé do menu, cada uma com a sua situação: *Em andamento*, *Pronta* ou *Não concluída*. Você pode seguir com seu dia enquanto elas acontecem, e uma notificação avisa quando uma exportação fica pronta. Saiba mais em [Exportar uma cópia](../your-data/export.md#jobs).

@@ -1,0 +1,29 @@
+{
+  "card": "孩子想来一次简短的探险，而您想在之后读到练了什么，就打开它。",
+  "title": "LearnQuest：孩子的日常练习",
+  "intro": "LearnQuest 为 1 到 15 岁的孩子准备了简短的探险。全班用一个班级码就能加入，家长每周都能读到孩子练了什么。",
+  "sections": [
+    {
+      "heading": "LearnQuest 适合谁？",
+      "body": "1 到 15 岁的孩子，在家或在班级里都可以用。"
+    },
+    {
+      "heading": "学生怎样加入班级？",
+      "body": "输入一个班级码就行，不需要邮箱地址。"
+    },
+    {
+      "heading": "家长会读到什么？",
+      "body": "每周一份旅行日志，写着每个孩子练了什么。"
+    },
+    {
+      "heading": "LearnQuest 与 LifeWell 有什么关系？",
+      "body": "LifeWell 可以为您的孩子留一个页面，放照片、笔记和您想留住的回忆。探险、提示和每周的旅行日志在 LearnQuest 里。"
+    }
+  ],
+  "facts": [
+    "learnquest-1",
+    "learnquest-2",
+    "learnquest-3",
+    "learnquest-4"
+  ]
+}

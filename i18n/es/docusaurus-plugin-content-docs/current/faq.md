@@ -10,84 +10,113 @@ sidebar_position: 10
 
 ## ¿Es una aplicación de salud? \{#is-it-a-health-app}
 
-No. LifeWell reúne a las personas y los momentos de tu vida. Empiezas por ti, añades a las personas importantes, conservas lo que sabes de ellas y los momentos que comparten. Las demás funciones ayudan a organizar una vida que vaya bien. Hay [siete áreas](./domains/overview.md): personas, recuerdos, vida diaria y compartir; alrededor están salud, mente y etapas de la vida. **Tú** estás en el centro. La salud es una parte, no el propósito principal de LifeWell.
+No. LifeWell reúne a las personas y los momentos de tu vida en un solo lugar. Empiezas por ti, añades a quienes te importan y
+conservas lo que sabes de esas personas y los momentos que comparten. Todo lo demás que guarda LifeWell está ahí para
+ayudar a que tu vida vaya bien. Tiene [siete áreas](./domains/overview.md): personas, recuerdos, día a día y compartir, con
+salud, mente y etapas de la vida alrededor, y **tú** en el centro. La salud es una de ellas. No es el sentido de la
+aplicación.
 
-Presentarla como un monitor de salud daría una idea equivocada del producto.
+Presentarla como una aplicación de seguimiento de la salud da una idea equivocada del producto.
 
 ## ¿Cuánto cuesta? \{#what-does-it-cost}
 
-Hay un plan Free y dos de pago en dólares estadounidenses: Pro cuesta $9.99 al mes o $99.90 al año; Family cuesta $8.99 por plaza al mes o $89.90 por plaza al año, con un mínimo de tres plazas. Los pagos con tarjeta se procesan en Polar, que cobra como revendedor y te envía las facturas. Cuando hay suscripciones disponibles dentro de la app, Google Play procesa la compra en tu moneda. Consulta la comparación completa en [Planes](./plans.md).
+Hay un plan Free y dos de pago en dólares estadounidenses: Pro cuesta $9.99 al mes o $99.90 al año; Family cuesta $8.99 por plaza al mes o $89.90 por plaza al año, con un mínimo de tres plazas. Los pagos con tarjeta se procesan en Polar, que cobra como revendedor y te envía las facturas. Cuando las suscripciones están disponibles en la aplicación, Google Play procesa la compra en tu moneda. Consulta la comparación completa en [Planes](./plans.md).
 
-**Puedes exportar tus datos en cualquier plan, incluso Free.** No deberías pagar para obtener una copia de tu propia vida.
+**Exportar está en todos los planes, también en Free.** Un producto que guarda tu vida y te cobra por darte una copia tiene
+un rehén.
 
 ## ¿Qué obtiene una persona con una plaza Family? \{#what-does-a-family-seat-give-the-person-who-holds-it}
 
-Los límites del plan Family y ninguno de tus datos. Una plaza no comparte registros, entradas, personas ni archivos en ninguna dirección. Quien paga solo ve que ocupas una plaza y desde qué fecha. Solo puedes recibirla de alguien con quien ya estés conectado como familiar en LifeWell. Cualquiera de los dos puede terminarla. Si termina el plan, terminan todas sus plazas; lo que exceda los límites de Free pasa a ser de solo lectura. Consulta [Plazas Family](./plans.md#family-seats).
+Los límites del plan Family y ningún dato de quien paga. Una plaza no comparte registros, entradas, personas ni archivos en ninguna dirección. Quien paga solo ve que ocupas una plaza y desde qué fecha. Una plaza solo puede darse a alguien que ya tenga una conexión de familia con quien paga. Cualquiera de las dos partes puede
+terminarla. Si termina el plan, terminan todas sus plazas; lo que exceda los límites de Free pasa a ser de solo lectura. Consulta [Plazas Family](./plans.md#family-seats).
 
 ## ¿Puedo obtener una copia de mis datos? \{#can-i-get-my-record-out}
 
-Sí. Elige un intervalo de fechas y descarga los datos en JSON o CSV, o un resumen en PDF. Cada tabla tiene un máximo de 5.000 filas por exportación. [La guía de formatos](./reference/export-format.md) explica qué contiene cada archivo.
+Sí. Elige un intervalo de fechas y descarga los datos en JSON o CSV, o un resumen en PDF. Cada tabla tiene un máximo de 5000 filas por exportación. [La guía de formatos](./reference/export-format.md) explica qué contiene cada archivo.
 
-El navegador crea el archivo a partir de una lectura autenticada de tu cuenta. La exportación manual no deja otro archivo almacenado en el servidor.
+Una copia que descargas se crea en la página que tienes abierta y no se guarda nada de ella en nuestros servidores. En Pro
+y Family también puedes programar una. Esa la prepara LifeWell y la conserva siete días. Consulta
+[Exportar una copia](./your-data/export.md#scheduled-exports).
 
 ## ¿Puedo eliminarlo todo? \{#can-i-delete-everything}
 
-Puedes eliminar la cuenta activa desde **Configuración → Tus datos** después de confirmar la acción. Las copias de seguridad manuales cifradas pueden conservar datos anteriores hasta su rotación. Si no puedes iniciar sesión, la página pública [`/delete-account`](https://lifewellapp.com/delete-account) explica cómo pedir ayuda. Consulta [Eliminar tus datos](./your-data/delete.md).
+Puedes eliminar la cuenta activa desde **Ajustes → Tus datos** después de confirmar la acción. Las copias de seguridad manuales cifradas pueden conservar datos anteriores hasta su rotación. Si no puedes iniciar sesión, la página pública [`/delete-account`](https://lifewellapp.com/delete-account) explica cómo pedir ayuda. Consulta [Eliminar tu registro](./your-data/delete.md).
 
-También puedes eliminar un área y conservar las demás desde **Configuración → Tus datos → Eliminar un área**. La aplicación muestra cuántos elementos se eliminaron de cada tabla. Consulta [Eliminar un área](./your-data/delete.md#delete-one-area).
+También puedes eliminar un área y conservar el resto, desde **Ajustes → Tus datos → Eliminar una sola área**. La aplicación
+indica cuántos registros eliminó. Consulta [Eliminar un área](./your-data/delete.md#delete-one-area).
 
 ## ¿Funciona sin conexión? \{#does-it-work-offline}
 
-LifeWell detiene la aplicación al perder la conexión. Si activaste **Seguir trabajando sin conexión**, puedes elegir registrar ciertas mediciones, cambios del ciclo y episodios de síntomas en este dispositivo hasta recuperar la conexión. Las páginas no se guardan para uso sin conexión. Consulta [Uso sin conexión y sincronización](./concepts/offline-and-sync.md).
+LifeWell pausa la aplicación cuando se pierde la conexión. Si **Seguir trabajando sin conexión** está activado, puedes
+seguir anotando agua, estado de ánimo, pasos, un día del ciclo o un episodio de una afección en este dispositivo hasta que
+vuelva. Las páginas no se guardan para usarlas sin conexión. Consulta
+[Sin conexión y sincronización](./concepts/offline-and-sync.md).
 
 ## ¿Dónde están mis fotos? \{#where-are-my-photos}
 
-En **tu propio Google Drive**, con un permiso que solo alcanza los archivos creados por LifeWell. Guardamos una referencia al archivo, no el archivo. Consulta [Dónde viven tus datos](./your-data/where-it-lives.md).
+En **tu propio Google Drive**, con un permiso que solo alcanza los archivos creados por LifeWell. Guardamos una referencia al archivo, no el archivo. Consulta [Dónde vive tu registro](./your-data/where-it-lives.md).
 
 ## ¿Tiene cifrado de extremo a extremo? \{#is-it-end-to-end-encrypted}
 
-No. Tus datos están cifrados durante el tránsito y cuando los guarda el proveedor de la base de datos, pero la base puede leerlos. No vendemos esos datos, no los utilizamos para extraer perfiles ni mostramos publicidad basada en ellos.
+No, y sería fácil dar a entender lo contrario. El proveedor de la base de datos cifra tu registro en tránsito y en reposo,
+y esa base de datos puede leerlo. No se vende nada de él, y en el producto no hay ninguna red publicitaria.
 
 ## ¿Me insistirá para que registre cosas? \{#will-it-nag-me}
 
-Los avisos de la hora de tomar un medicamento aparecen en la bandeja de LifeWell; no envían notificaciones al teléfono ni correos. Las notificaciones del dispositivo para eventos compatibles necesitan tu permiso. El registro de agua de la aplicación no crea recordatorios para beber. Consulta el canal de cada recordatorio antes de depender de él.
+Solo hasta donde tú se lo pidas. Un medicamento te avisa en la bandeja de entrada de LifeWell si marcas su recordatorio, y
+nunca con una notificación en el teléfono ni por correo. Una entrada del calendario con hora puede avisarte una hora antes,
+en Android, si permites las notificaciones. Las pausas del escritorio están desactivadas hasta que las actives, y el
+registro de agua no programa recordatorios para beber. Consulta [Recordatorios](./features/reminders.md).
 
-No hay rachas, puntuaciones, clasificaciones, insignias por empezar ni informes semanales que juzguen cómo te fue. Un registro con espacios en blanco sigue siendo un registro.
+No hay rachas, puntuaciones ni clasificaciones. Los **Logros** cuentan lo que hay en tu propio registro, y un interruptor
+los oculta. El resumen semanal del domingo está desactivado hasta que lo actives, y no dice cómo te fue en la semana. Un
+registro con huecos sigue siendo un registro.
 
 ## ¿Hay una aplicación para iPhone? \{#is-there-an-iphone-app}
 
 No. [iOS se retiró el 16 de julio de 2026](./platforms/ios.md) y volverá cuando exista una cuenta de Apple Developer. La aplicación web funciona en Safari y es la misma aplicación.
 
-## ¿Hay una extensión para el navegador? \{#is-there-a-browser-extension}
+## ¿Hay una extensión de navegador? \{#is-there-a-browser-extension}
 
-Está desarrollada para Chrome y Firefox, pero [todavía no está disponible en ninguna de las dos tiendas](./platforms/browser-extension.md). La extensión guarda los registros de bienestar en el navegador; conectar tu cuenta no los sube.
+No. La extensión [nunca se publicó en una tienda de navegadores](./platforms/browser-extension.md), así que no hay nada que
+instalar. La aplicación web se abre en cualquier navegador actual.
 
 ## ¿Por qué Android solicita acceso a mis contactos? \{#why-does-android-ask-about-my-contacts}
 
-Porque tocaste **Contactos** junto a un número de teléfono, y solo entonces. Android combina la lectura y modificación de contactos en un mismo permiso. LifeWell solo lee el contacto que eliges, su nombre y números; conserva únicamente el número seleccionado y nunca añade, cambia ni elimina contactos. Tu agenda no se sube, busca ni guarda. Si rechazas el permiso, puedes escribir el número. Consulta [Privacidad y seguridad](./concepts/privacy-and-security.md#permissions).
+Porque pulsaste **Contactos** junto a un número de teléfono, y solo entonces. Android pide leer y cambiar los contactos en un
+mismo permiso. LifeWell solo lee el contacto que eliges, su nombre y sus números; conserva únicamente el número que
+seleccionas y nunca añade, cambia ni elimina un contacto. Tu agenda nunca se sube, nunca se recorre y nunca se guarda. Si rechazas el permiso, puedes escribir el número. Consulta [Privacidad y seguridad](./concepts/privacy-and-security.md#permissions).
 
-## ¿Quién puede ver la foto de la identificación de otra persona? \{#who-can-see-a-picture-of-somebody-elses-identity-card}
+## ¿Quién puede ver la foto del documento de identidad de otra persona? \{#who-can-see-a-picture-of-somebody-elses-identity-card}
 
-Solo los administradores de LifeWell pueden abrirla para una comprobación, y cada acceso queda registrado. Tú puedes ver que la imagen está guardada, su tamaño y su fecha, pero no la imagen misma. Nunca se muestra a la persona identificada, a tus contactos ni mediante un enlace compartido. Se guarda cifrada en LifeWell, no en tu Google Drive, hasta que la elimines, elimines a esa persona o cierres tu cuenta. Consulta [Personas](./domains/people.md#identity-card-pictures).
+Solo los administradores de LifeWell pueden abrirla para una comprobación, y cada acceso queda registrado. Tú puedes ver que la imagen está guardada, su tamaño y su fecha, pero no la imagen misma. Nunca se muestra a esa persona, a ninguna conexión ni en ningún enlace compartido. Se guarda cifrada en LifeWell, no en tu
+Google Drive, hasta que la elimines, elimines a esa persona o elimines tu cuenta. Consulta [Personas](./domains/people.md#identity-card-pictures).
 
 ## ¿Cómo dejo mis páginas habituales arriba del menú? \{#how-do-i-keep-the-pages-i-use-at-the-top-of-the-menu}
 
-Toca la estrella de la barra superior de cualquier página. Aparece en **Favoritos**, al principio del menú. Puedes guardar hasta 12 en tu cuenta; se pide confirmación antes de quitar una. **Todas las páginas**, al final del menú, muestra el listado completo. Cada página termina con una fila *Más en…* de páginas relacionadas.
+Pulsa la estrella de la barra superior. La página queda en **Favoritos**, al principio del menú. Caben hasta 12, se guardan
+en tu cuenta y, antes de quitar una, se te pregunta. **Todas las páginas**, al pie del menú, muestra cada página con una
+estrella al lado.
 
 ## ¿Dónde puedo cerrar sesión? \{#where-is-sign-out}
 
-En el menú del teléfono, bajo tu nombre; al final de la barra lateral en una computadora; en tu perfil; y como primera opción de Ajustes → Seguridad.
+En el menú del teléfono, bajo tu nombre; en una computadora, al pie de la barra lateral; en tu perfil; y como primera opción
+de Ajustes → Seguridad.
 
 ## ¿Quién puede ver lo que registro? \{#who-can-see-what-i-record}
 
-Nadie, salvo que [lo compartas](./domains/sharing.md). Un enlace puede incluir un seguimiento, tus medicamentos o un árbol familiar, y nada más. No hay permisos para compartir tu diario, recuerdos, notas o ubicación.
+Nadie, salvo que [lo compartas](./domains/sharing.md). Un enlace puede llevar un seguimiento, tus medicamentos o un árbol, y
+nada más: no hay forma de incluir en él tu diario, tus recuerdos, tus notas ni tu ubicación. Quien tiene una conexión
+contigo ve las partes para las que le diste [un nivel](./domains/sharing.md#a-level-for-a-connected-person), y ninguna otra.
 
-Un administrador tampoco puede leer tus registros personales: la lista de cuentas solo devuelve columnas permitidas y ninguna contiene datos de salud.
+Un administrador tampoco puede leer tu registro: la lista de cuentas solo devuelve las columnas permitidas, y ninguna contiene
+datos de salud.
 
-## ¿Quién desarrolla LifeWell? \{#who-builds-it}
+## ¿Quién crea LifeWell? \{#who-builds-it}
 
-El equipo de LifeWell. Explica claramente lo que aún no puede hacer, como en gran parte de esta página. Consulta [Quién desarrolla LifeWell](./about/the-developer.md).
+El equipo de LifeWell. Dice sin rodeos lo que la aplicación no puede hacer, y de eso trata casi toda esta página. Consulta
+[Quién crea LifeWell](./about/the-developer.md).
 
-## Encontré un problema \{#something-is-wrong}
+## Algo no funciona \{#something-is-wrong}
 
 Escríbenos desde [`/contact`](https://lifewellapp.com/contact) o [`/support`](https://lifewellapp.com/support).

@@ -1,6 +1,6 @@
 ---
-title: "Dez idiomas e unidades independentes"
-description: "O LifeWell oferece dez idiomas no aplicativo, na documentação e na extensão, com layout da direita para a esquerda em árabe e urdu. As unidades não dependem do idioma."
+title: "Dez idiomas, e unidades à parte"
+description: "O LifeWell oferece dez idiomas no aplicativo e nesta documentação, com leitura da direita para a esquerda em árabe e urdu. As unidades são à parte."
 keywords: [idioma LifeWell, tradução, i18n, unidades métricas e imperiais, en-GB]
 topics: [concepts, i18n, accessibility]
 sidebar_position: 6
@@ -11,34 +11,34 @@ sidebar_label: "Idioma e unidades"
 
 ## Escolha um idioma
 
-O LifeWell oferece inglês, chinês simplificado, hindi, espanhol, árabe, francês, português do Brasil, russo, japonês e urdu. Escolha pelo cabeçalho. Árabe e urdu também mudam a direção da página para que a leitura aconteça naturalmente da direita para a esquerda.
+O LifeWell oferece inglês, chinês simplificado, hindi, espanhol, árabe, francês, português do Brasil, russo, japonês e urdu. Escolha um idioma no cabeçalho ou em **Configurações → Preferências**. O árabe e o urdu também mudam a direção da página, para que o layout seja lido naturalmente da direita para a esquerda.
 
-Sua escolha acompanha a conta quando você entra em outro dispositivo ou conecta a extensão. Ela não altera as unidades escolhidas para seus registros. A documentação e as páginas públicas têm endereços próprios para cada idioma; você pode enviar a alguém o link direto para a versão que essa pessoa lê.
+Sua escolha acompanha sua conta em todos os dispositivos. Ela não muda as unidades que você escolheu para suas medições. A documentação e as páginas públicas têm um endereço em cada idioma, então você pode enviar a alguém o link direto da versão que essa pessoa lê.
 
-Se um dia você olhar os arquivos de tradução, há dois detalhes:
+Dois detalhes, se um dia você ler os arquivos de tradução:
 
-- **As chaves descrevem o significado, não o texto em inglês.** Reescrever uma frase não quebra as referências.
-- **As frases não são montadas com trechos traduzidos separadamente.** Cada chave contém uma frase inteira, com valores inseridos nela, porque a ordem das palavras muda de idioma para idioma.
+- **As chaves descrevem o significado, não o texto em inglês.** Reescrever uma frase não quebra nada.
+- **Nada é montado com pedaços traduzidos.** Uma chave é uma frase inteira, com os valores inseridos nela, porque a ordem das palavras não é a mesma em todos os idiomas.
 
-## Unidade de medida é uma preferência, não um idioma
+## As unidades são uma preferência, não um idioma
 
-Usar o sistema métrico ou o imperial é **uma escolha sua**, no perfil, separada do idioma. Alguém no Reino Unido pode preferir medir o peso em *stone*; outra pessoa pode preferir quilogramas. O idioma da interface não decide isso.
+**Métrico** ou **Imperial** é uma escolha sua, em **Configurações → Preferências**, separada do idioma de propósito. Uma pessoa que lê inglês pensa em libras, outra em quilogramas; nem uma coisa nem outra decorre do idioma da interface.
 
-Por trás da interface, **o registro usa uma unidade canônica e converte os valores na leitura**. Isso significa que:
+Por baixo, **o registro guarda uma unidade canônica e converte na leitura**. Duas consequências:
 
-- Mudar a preferência exibe novamente o histórico, sem reescrevê-lo.
-- Cada entrada mantém a unidade com que foi registrada; a mudança não reinterpreta silenciosamente anos de medições.
+- Mudar a preferência mostra seu histórico de outra forma, sem reescrevê-lo.
+- Cada entrada leva a própria unidade, então trocar a preferência não pode reinterpretar em silêncio doze anos de medições.
 
-## Datas, números e início da semana
+## Datas, números e o primeiro dia da semana
 
-Datas e números seguem o idioma escolhido, com os recursos de internacionalização do dispositivo. Assim, a ordem de uma data pode mudar de um idioma para outro. O primeiro dia da semana é uma configuração separada do dispositivo; mudar o idioma não o desloca sem avisar.
+As datas e os números seguem o idioma que você escolheu, com os recursos de internacionalização do dispositivo. Por isso, uma data pode aparecer como *8 September 2026* em inglês e em outra ordem em outro idioma. **Primeiro dia da semana** é uma configuração à parte, guardada neste dispositivo: segunda-feira, domingo ou sábado. Mudar o idioma não a altera em silêncio.
 
-O dia ao qual um registro pertence vem **do seu dispositivo**, não do servidor. Veja [O modelo de dados](./data-model.md#a-data-vem-do-seu-dispositivo).
+O dia a que uma entrada pertence vem do **seu dispositivo**, não de um servidor. Veja [O modelo de dados](./data-model.md#the-date-comes-from-your-device).
 
 ## Acessibilidade
 
-A interface usa React Aria Components, que cuida do teclado e da integração com leitores de tela nos controles interativos, em vez de deixar cada página implementar isso por conta própria.
+A interface é construída com o React Aria Components, que cuida do teclado e da integração com leitores de tela em todos os controles interativos, em vez de deixar que cada tela se lembre disso.
 
-Todas as telas seguem, no mínimo, contraste AA, foco visível, operação completa pelo teclado, áreas de toque de pelo menos 44 pixels, layout de 320 a 1920 pixels de largura e uma [opção de movimento reduzido](./appearance.md#movimento) que tira as animações sem retirar informação.
+O mínimo com que toda tela é construída: contraste AA, foco visível, uso completo pelo teclado, áreas de toque de pelo menos 44 pixels, um layout que funciona de 320 a 2560 pixels de largura e uma [opção de animações reduzidas](./appearance.md#motion) que tira as animações sem tirar informação.
 
-Os gráficos também têm uma tabela legível com os mesmos números. Ninguém depende apenas de um gráfico para consultar um valor.
+Os gráficos trazem uma tabela legível com os mesmos números, então um gráfico nunca é a única forma de chegar a um valor.

@@ -1,49 +1,49 @@
 ---
 sidebar_position: 10
 title: FamilyAlbumからLifeWellへ移る
-description: "FamilyAlbumからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。FamilyAlbum は子どもの写真を共有し、LifeWell は記録として残します。"
+description: "FamilyAlbumからLifeWellへ移る手順と料金。2026年12月31日確認。子どもの写真の共有から、家族の記録の中に残す写真へ。"
 topics: [comparison]
 last_update:
-  date: 2026-12-20
-  author: The LifeWell team
+  date: 2026-12-31
+  author: LifeWellチーム
 ---
 
 # FamilyAlbumからLifeWellへ移る
 
-FamilyAlbumは子どもの写真と動画を無制限に入れられる無料アルバムです。月ごとに並び、親族と共有でき、印刷物やフォトブックも購入できます。
+FamilyAlbumは、子どもの写真と動画を、無料で、容量の制限なく残せるアルバムです。月ごとに並び、親族と共有でき、プリントとフォトブックも買えます。
 
-LifeWellではアルバムを家族全体の記録の中に置きます。写真の横に家系図、健康に関するメモ、予定があります。
+LifeWellは、写真を家族全体の記録の中に残します。家系図、健康のメモ、予定が、そのそばに並びます。
 
-最終確認日：2026-12-20。詳しい比較は[LifeWellとFamilyAlbum](https://lifewellapp.com/compare/familyalbum)をご覧ください。
+最終確認：2026年12月31日。詳しい比較：[LifeWellとFamilyAlbum](https://lifewellapp.com/compare/familyalbum)。
 
 ## 子どものアルバムを移す
 
-1. [サインイン](/getting-started/first-run)し、子ども、自分、アルバムを見ている親族を[人](/domains/people)に追加します。
-2. 初めての日や初めての旅行など、物語を伝える写真を選び、日付と場所を付けて[思い出](/domains/memories)にします。各ファイルは自分のGoogle Driveに保存されます。
-3. 写真に写る人を指定すると、その人の記録にも思い出が表示されます。
-4. アルバムにはなかった予防接種や薬を[健康](/domains/health)に、予定を[カレンダー](/features/calendar-and-appointments)に追加します。
-5. 親族との写真共有にはFamilyAlbumを使い続けてください。LifeWellのリンクで共有できるのは家系図、トラッカー、薬などで、アルバムではありません（[共有](/domains/sharing)）。
+1. [ログイン](/getting-started/first-run)して、子どもと、アルバムを見ている親族を[人物](/domains/people)に追加します。家系図には、最初からあなたがいます。
+2. 物語になる写真、たとえば最初の日や初めての旅行の写真を選び、日付と場所を添えて[思い出](/domains/memories)に追加します。ファイルはどれも、自分のGoogle Driveに入ります。
+3. それぞれの写真に写っている人を選ぶと、その思い出が、その人の記録にも出ます。
+4. アルバムには入らなかったものを足します。子どもの薬は[健康](/domains/health)に、成長とその節目は[ライフステージ](/domains/stages)に、予定は[カレンダー](/features/calendar-and-appointments)に入れます。
+5. 親族との写真の共有には、FamilyAlbumを使い続けてください。LifeWellのリンクに入れられるのは、図、記録ツール、薬で、アルバムは入れられません（[共有](/domains/sharing)）。
 
-## FamilyAlbumとLifeWellの比較
+## FamilyAlbumとLifeWellを並べて
 
 | 機能 | LifeWell | FamilyAlbum |
 |---|---|---|
-| 写真、日付、場所を添えた思い出 | あり | あり（<a href="https://family-album.com/" target="_blank" rel="noopener noreferrer nofollow">出典</a>） |
-| メモ | あり | 一部あり（<a href="https://family-album.com/premium" target="_blank" rel="noopener noreferrer nofollow">出典</a>） |
-| ずっと無料で使えるプラン | あり | あり（<a href="https://family-album.com/" target="_blank" rel="noopener noreferrer nofollow">出典</a>） |
-| 家族で使う1つのプラン | あり | あり（<a href="https://family-album.com/premium" target="_blank" rel="noopener noreferrer nofollow">出典</a>） |
+| 写真・日付・場所を付けて残す思い出 | あり | あり（<a href="https://family-album.com/" target="_blank" rel="noopener noreferrer nofollow">相手のページ</a>） |
+| メモ | あり | 一部あり（<a href="https://family-album.com/premium" target="_blank" rel="noopener noreferrer nofollow">相手のページ</a>） |
+| ずっと無料で使えるプラン | あり | あり（<a href="https://family-album.com/" target="_blank" rel="noopener noreferrer nofollow">相手のページ</a>） |
+| 家族で使う一つのプラン | あり | あり（<a href="https://family-album.com/premium" target="_blank" rel="noopener noreferrer nofollow">相手のページ</a>） |
 
-FamilyAlbumのページには、人物ごとの記録、家系図、声での入力、共有リンク、予定、健康記録、データのダウンロード、Androidアプリへの言及がありませんでした。
+FamilyAlbumのページは、一人ひとりの記録、家系図、声での記録、共有リンク、予定、健康の記録、データのダウンロード、Androidアプリに触れていませんでした。
 
 ## FamilyAlbumのプラン
 
-| プラン | 価格 | 出典 |
+| プラン | 料金 | 出典 |
 |---|---|---|
-| Free | 無料（保存容量は無制限） | <a href="https://family-album.com/" target="_blank" rel="noopener noreferrer nofollow">出典</a> |
-| Premium One | 月額$2.99（契約者のみ） | <a href="https://family-album.com/premium" target="_blank" rel="noopener noreferrer nofollow">出典</a> |
-| Premium Family | 月額$5.99（または年額$59） | <a href="https://family-album.com/premium" target="_blank" rel="noopener noreferrer nofollow">出典</a> |
-| Premium Family Pro | 月額$10.99（または年額$109） | <a href="https://family-album.com/premium" target="_blank" rel="noopener noreferrer nofollow">出典</a> |
+| Free | 無料（保存容量は無制限） | <a href="https://family-album.com/" target="_blank" rel="noopener noreferrer nofollow">相手のページ</a> |
+| Premium One | 月$2.99（定期購入した本人だけが対象） | <a href="https://family-album.com/premium" target="_blank" rel="noopener noreferrer nofollow">相手のページ</a> |
+| Premium Family | 月$5.99（または年$59） | <a href="https://family-album.com/premium" target="_blank" rel="noopener noreferrer nofollow">相手のページ</a> |
+| Premium Family Pro | 月$10.99（または年$109） | <a href="https://family-album.com/premium" target="_blank" rel="noopener noreferrer nofollow">相手のページ</a> |
 
-LifeWellのFree、Pro、Familyと各上限は[プランページ](https://lifewellapp.com/plans)にあります。
+Free、Pro、Familyと、それぞれに入っているもの：LifeWellの[プランのページ](https://lifewellapp.com/plans)。
 
-FamilyAlbumのページ：<a href="https://family-album.com/" target="_blank" rel="noopener noreferrer nofollow">FamilyAlbumのWebサイト</a>。
+FamilyAlbumについては、<a href="https://family-album.com/" target="_blank" rel="noopener noreferrer nofollow">FamilyAlbumのサイト</a>をご覧ください。

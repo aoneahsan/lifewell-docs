@@ -1,49 +1,51 @@
 ---
 sidebar_position: 11
 title: Переход с Journey на LifeWell
-description: "Как перейти с Journey на LifeWell, чем они различаются и сколько стоят. Проверено 20 декабря 2026 г. Journey это зашифрованный дневник; LifeWell хранит ещё людей и планы."
+description: "Как перейти с Journey на LifeWell и сколько стоят оба. Проверено 31 декабря 2026 г. Journey — зашифрованный дневник; LifeWell хранит ещё людей и планы."
 topics: [comparison]
 last_update:
-  date: 2026-12-20
+  date: 2026-12-31
   author: Команда LifeWell
 ---
 
 # Переход с Journey на LifeWell
 
-Journey — дневник с бесплатной версией без срока окончания. Подписка добавляет сквозное шифрование, общие дневники и экспорт в ePub и DOCX.
+Journey — это дневник: бесплатной версией можно пользоваться сколько угодно, а подписка добавляет сквозное шифрование, общие дневники и экспорт в ePub и DOCX.
 
-LifeWell хранит записи не только по дням, но и рядом с людьми, о которых они. Воспоминание связано с человеком, семейным деревом, сведениями о здоровье и встречами.
+LifeWell — о людях не меньше, чем о днях. Воспоминание связано с людьми на его фото, а рядом — семейное дерево, их лекарства и встречи.
 
-Последняя проверка: 20 декабря 2026 г. Сравнение в приложении: [LifeWell и Journey](https://lifewellapp.com/compare/journey).
+Последняя проверка: 31 декабря 2026 г. Сравнить оба в самом приложении: [LifeWell и Journey](https://lifewellapp.com/compare/journey).
 
-## От дневника к людям
+## От записей в дневнике к людям
 
-1. Экспортируйте дневник Journey в DOCX или ePub через подписку, чтобы полный текст остался у вас в файле.
+1. Экспортируйте дневник в DOCX или ePub — это входит в подписку Journey, — чтобы весь текст остался у вас в файле.
 2. [Войдите в LifeWell](/getting-started/first-run).
-3. Добавьте людей из записей в раздел [«Люди»](/domains/people).
-4. Перенесите нужные записи как [воспоминания](/domains/memories) со снимками, датой и местом.
-5. Оставьте Journey для личного ежедневного дневника.
+3. Добавьте в разделе [Люди](/domains/people) тех, о ком ваши записи.
+4. Нужные записи перенесите как [воспоминания](/domains/memories), с фотографиями, датой и местом.
+5. Оставьте Journey для личного дневника на каждый день.
 
 ## Journey и LifeWell
 
 | Возможность | LifeWell | Journey |
 |---|---|---|
-| Воспоминания с фотографией, датой и местом | Да | Да (<a href="https://journey.cloud/membership" target="_blank" rel="noopener noreferrer nofollow">страница подписки</a>) |
-| Доступ к странице человеку без учётной записи | Да | Да (<a href="https://journey.cloud/membership" target="_blank" rel="noopener noreferrer nofollow">страница подписки</a>) |
-| Скачивание своих данных | Да | Да (<a href="https://journey.cloud/membership" target="_blank" rel="noopener noreferrer nofollow">страница подписки</a>) |
-| Бесплатный план без срока окончания | Да | Да (<a href="https://journey.cloud/membership" target="_blank" rel="noopener noreferrer nofollow">страница подписки</a>) |
+| Воспоминания с фото, датой и местом | Да | Да (<a href="https://journey.cloud/membership" target="_blank" rel="noopener noreferrer nofollow">страница продукта</a>) |
+| Поделиться страницей с тем, у кого нет аккаунта | Да | Да (<a href="https://journey.cloud/membership" target="_blank" rel="noopener noreferrer nofollow">страница продукта</a>) |
+| Скачать свои данные | Да | Да (<a href="https://journey.cloud/membership" target="_blank" rel="noopener noreferrer nofollow">страница продукта</a>) |
+| Приложение для Android | Да | Да (<a href="https://journey.cloud/" target="_blank" rel="noopener noreferrer nofollow">страница продукта</a>) |
+| Бесплатный план, который остаётся бесплатным | Да | Да (<a href="https://journey.cloud/membership" target="_blank" rel="noopener noreferrer nofollow">страница продукта</a>) |
 
-На странице подписки Journey не были заявлены отдельный журнал для каждого человека, семейное дерево, запись голосом, встречи, сведения о здоровье, заметки, приложение Android или семейный план.
+На страницах Journey ничего не сказано о записях о каждом человеке, семейном дереве, вводе голосом, встречах, записях о здоровье, заметках и плане на всю семью.
 
-Веб-ссылка Journey показывает запись дневника. Ссылка LifeWell вместо неё может открыть дерево, показатель или лекарства ([общий доступ](/domains/sharing)).
+Веб-ссылка Journey показывает запись из дневника. Ссылка LifeWell показывает другое: дерево, трекер или лекарства ([общий доступ](/domains/sharing)).
 
 ## Цены Journey
 
 | План | Цена | Источник |
 |---|---|---|
-| Бесплатная версия | Бесплатно, без срока окончания | <a href="https://journey.cloud/membership" target="_blank" rel="noopener noreferrer nofollow">страница подписки</a> |
-| Journey Membership | $4.17 в месяц при оплате за год | <a href="https://journey.cloud/membership" target="_blank" rel="noopener noreferrer nofollow">страница подписки</a> |
+| Бесплатная версия | Бесплатно (можно пользоваться сколько угодно) | <a href="https://journey.cloud/membership" target="_blank" rel="noopener noreferrer nofollow">страница продукта</a> |
+| Journey Membership | 4,17 $ в месяц (оплата за год) | <a href="https://journey.cloud/membership" target="_blank" rel="noopener noreferrer nofollow">страница продукта</a> |
+| Lifetime | 199,99 $ один раз (один платёж) | <a href="https://journey.cloud/membership" target="_blank" rel="noopener noreferrer nofollow">страница продукта</a> |
 
-Планы LifeWell — на [странице планов](https://lifewellapp.com/plans).
+Цены LifeWell — на [странице планов](https://lifewellapp.com/plans).
 
-Страница Journey: <a href="https://journey.cloud/" target="_blank" rel="noopener noreferrer nofollow">journey.cloud</a>.
+Страница подписки Journey: <a href="https://journey.cloud/" target="_blank" rel="noopener noreferrer nofollow">journey.cloud</a>.

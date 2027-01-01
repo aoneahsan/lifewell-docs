@@ -1,47 +1,47 @@
 ---
-title: 不会改变的地址
-description: "重建之后，LifeWell 原有的九十九个公开地址仍然可用，十九条永久重定向让已迁移的链接继续有效。"
-keywords: [lifewell 网址, 永久链接, 重定向, 站点地图, 固定网址]
+title: 不会搬动的地址
+description: "重建时固定下来的九十六个 LifeWell 公开地址仍然打得开，后来又加了四十四个；永久重定向让旧链接继续有效。"
+keywords: [lifewell 网址, 永久链接, 重定向, 网站地图, 固定网址]
 topics: [reference, seo]
 sidebar_position: 2
 ---
 
-# 不会改变的地址
+# 不会搬动的地址
 
-重建时，[lifewellapp.com](https://lifewellapp.com) 上有 96 个公开地址被固定下来。它们在 3.0.0 中全部可用，一个也没有更改。之后又加入三个，并以同样方式固定：`/features/professionals`、`/changelog` 和 `/how-lifewell-works`，合计 99 个。
+重建时，[lifewellapp.com](https://lifewellapp.com) 上的九十六个公开地址固定了下来，每一个现在都还打得开：九十二个仍是原来的那个页面，四个旧的计算器则是永久重定向。之后又加了四十四个，也同样固定下来：`/features/professionals`、`/changelog`、`/how-lifewell-works`、`/apps`、`/verify-license`、`/compare` 和它的三十二个产品对比，以及 `/white-label` 和它下面的五个页面。
 
-地址之所以固定，是因为它们已经公开：被搜索引擎收录、交给已安装的应用使用，或被我们无法控制的地方引用。**重建可以更换代码，不能破坏这些约定。**
+它们固定下来，是因为早就公开了：搜索引擎收录了，装好的应用里带着，或者有我们管不到的地方链接着。**重建改的是代码，不是约定。**
 
-## 最初的 96 个地址
+## 这九十六个里有什么
 
-| 类别 | 数量 | 示例 |
+| 类别 | 数量 | 例子 |
 |---|---|---|
 | 核心公开页面 | 9 | `/` · `/features` · `/about` · `/contact` · `/get-involved` · `/support` · `/sitemap` · `/blog` · `/feed` |
 | 博客文章 | 47 | `/blog/<slug>` |
-| 功能介绍页 | 28 | `/features/<slug>` |
-| 工具 | 5 | 原工具组包含 `/tools` 和四个现已重定向到 ZTools 的地址。 |
-| 独立页面 | 3 | `/baby-names` · `/blood-donors` · `/health-tools` |
-| 法律与合规页面 | 4 | `/privacy` · `/terms` · `/delete-account` · `/permissions` |
+| 功能页面 | 28 | `/features/<slug>` |
+| 工具 | 5 | 原来的工具这一组，包括 `/tools`，和四个现在会转到 ZTools 的地址。|
+| 单独的页面 | 3 | `/baby-names` · `/blood-donors` · `/health-tools` |
+| 法律和合规 | 4 | `/privacy` · `/terms` · `/delete-account` · `/permissions` |
 
-专业人员目录本身是登录后才能访问的 `/professionals` 页面，不会被搜索引擎收录。公开的功能介绍页 `/features/professionals` 已发布，包含在上述 99 个地址中。参阅[专业人员](../features/professionals.md)。
+专业人士名录本身是 `/professionals`，要登录才看得到，不会被收录。公开的功能页面 `/features/professionals`，是后来加的四十四个之一，见[专业人士](../features/professionals.md)。
 
-:::note[`/feed` 是博客订阅页，不是社交动态]
-旧文档曾把 `/feed` 描述为社交动态。它不是，也从来不是。它是**公开可读的近期博客内容订阅页**，与 `/feed.xml` 配套。登录后的 `/community` 有自己的群组帖子动态，不使用 `/feed`。
+:::note[`/feed` 是博客的订阅页面，从来不是社交动态]
+它是**博客公开可读的订阅页面**，也就是 `/feed.xml` 给人读的那一版。登录后的 `/community` 有自己的群组帖子列表，用的不是 `/feed`。
 :::
 
-Google Play 商店页面和 Data Safety 表单引用了四个法律地址。如果 `/privacy` 或 `/delete-account` 返回 404，那是政策问题，不只是一个坏链接，因此它们属于必须保留的地址。
+Google Play 的应用页面和“数据安全”表单，都引用了这四个法律地址。`/privacy` 或 `/delete-account` 要是返回 404，就不只是一个断掉的链接，而是违反政策，所以它们在这份清单里，不在“有了更好”的清单里。
 
-## 功能介绍页继续介绍功能
+## 功能页面一直写着那项功能
 
-重建时合并了一些重复的页面。即便如此，对应的功能介绍页仍可打开、仍说明您能做什么，并指向新位置，而不是旧页面。
+重建时，有些重复的页面合并了。合并了的地方，功能页面仍然打得开，仍然写着您能做什么，只是指向新的位置，不再指向旧的。
 
 ## 重定向 \{#redirects}
 
-基础地址共有 19 条永久重定向。四个已停用的计算器路径在九种翻译语言的网址前缀下也会重定向。
+二十一个基本地址，全都是永久的。四个停用的计算器路径，在九种翻译语言的网址前缀下也会重定向。
 
-### 跳转到 ZTools
+### 往外，到 ZTools
 
-| 原地址 | 目标地址 |
+| 从 | 到 |
 |---|---|
 | `/tools/child-growth` | [ZTools](https://ztools.zaions.com/child-growth-percentile-calculator) |
 | `/tools/waist-hip-ratio` | [ZTools](https://ztools.zaions.com/waist-hip-ratio-calculator) |
@@ -57,31 +57,33 @@ Google Play 商店页面和 Data Safety 表单引用了四个法律地址。如�
 | `/tools/heart-rate-zones` | `ztools.zaions.com/heart-rate-zone-calculator` |
 | `/tools/age-calculator` | `ztools.zaions.com/age-calculator` |
 | `/tools/workout-timer` | `ztools.zaions.com/workout-timer` |
+| `/features/tdee-calculator` | `ztools.zaions.com/tdee-calculator-advanced` |
 
-### 跳转到取代旧页面的新页面
+### 往里，到取代它们的页面
 
-| 原地址 | 目标地址 |
+| 从 | 到 |
 |---|---|
 | `/data-deletion` | `/delete-account` |
 | `/tools/calorie-counter` | `/health/calories` |
 | `/tools/fasting-tracker` | `/health/fasting` |
 | `/tools/sleep-tracker` | `/health/sleep` |
 | `/tools/step-counter` | `/health/steps` |
+| `/features/health-tracking` | `/features/health-tracking-vitals` |
 
-页面位置改变时，重定向的目标可以随之调整；重定向本身不会删除。
+背后的页面搬了，重定向的目标可以跟着改。重定向本身，从不删除。
 
-## 网站根目录中的文件
+## 根目录下的文件
 
-根目录提供这些文件：`sitemap.xml` · `feed.xml` · `robots.txt` · `llms.txt` · `ai.txt` · `pricing.txt` · `humans.txt`。
+`sitemap.xml` · `feed.xml` · `robots.txt` · `llms.txt` · `llms-full.txt` · `ai.txt` · `pricing.txt` · `humans.txt`
 
-站点地图和订阅源在构建时根据路由登记表生成，而不是手工维护，因此不会与实际提供的页面脱节。2.x 应用中，这两份文件都靠手工编写，后来确实出现了不一致。
+网站地图和订阅源都是**构建时**从路由登记表**生成**的，不靠手工维护，所以不会和网站实际提供的内容对不上。在 2.x 版的应用里，两份都是手写的，后来真的对不上了。
 
-`robots.txt` 明确允许 GPTBot、ChatGPT-User、ClaudeBot、anthropic-ai、PerplexityBot、Google-Extended、CCBot、Applebot 和 Bingbot 等 AI 抓取程序，并在每个命名分组内重复私人页面规则。抓取程序会遵循自己的分组，而忽略通配分组。
+`robots.txt` 点名允许这些 AI 爬虫：GPTBot、ChatGPT-User、OAI-SearchBot、ClaudeBot、Claude-User、anthropic-ai、PerplexityBot、Perplexity-User、Google-Extended、Applebot、Amazonbot、CCBot 和 Bytespider。私人路径的规则也一并写给它们，因为爬虫只听自己那一组的，不理会通配的那一组。
 
-## 为什么地址与领域名称不一致
+## 为什么地址和领域对不上 \{#why-the-addresses-do-not-match-the-areas}
 
-`/health/mood-journal` 属于心灵领域，`/health/menopause` 属于人生阶段领域。地址前缀并未反映现在的领域，这是有意保留的。参阅[七个领域](../domains/overview.md#why-the-addresses-do-not-match-the-areas)。
+`/health/mood-journal` 在“身心”领域，`/health/menopause` 在“人生阶段”领域。地址的前半段和领域对不上，而且是特意一直留着的，见[七个领域](../domains/overview.md#why-the-addresses-do-not-match-the-areas)。
 
-## 不在清单中的地址
+## 不在清单里的
 
-`/search` 被刻意排除在站点地图之外，并标记为 `noindex`。这是登录后搜索个人记录的页面；抓取程序在这里没有可读取的公开内容，把它列入搜索结果反而会招来探测。
+`/search` 特意不放进网站地图，还标了 `noindex`。它要登录才能用，搜的是一个人自己的记录：那里没有什么是给爬虫的，而把一个搜索页面放进搜索引擎，等于请人来试探它。

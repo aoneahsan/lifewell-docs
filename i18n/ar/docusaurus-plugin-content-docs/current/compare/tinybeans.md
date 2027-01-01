@@ -1,37 +1,50 @@
 ---
 sidebar_position: 12
 title: "الانتقال من Tinybeans إلى LifeWell"
-description: "كيف تنتقل من Tinybeans إلى LifeWell، وأين يختلفان، وما تكلفة كل منهما. تم التحقق في 2026-12-20. Tinybeans يوميات صور لطفل، أما LifeWell فيحفظ العائلة كلها."
+description: "كيفية الانتقال من Tinybeans إلى LifeWell، وتكلفة كل منهما في 31 ديسمبر 2026. Tinybeans يوميات صور لطفل، ويحفظ LifeWell العائلة كلها."
 topics: [comparison]
 last_update:
-  date: 2026-12-20
+  date: 2026-12-31
   author: فريق LifeWell
 ---
 
 # الانتقال من Tinybeans إلى LifeWell \{#moving-from-tinybeans-to-lifewell}
 
-Tinybeans دفتر صور خاص لأيام الطفل. يتابع الأجداد أخباره عبر البريد الإلكتروني، وهذا الموجز البسيط هو فكرة التطبيق الأساسية.
+Tinybeans يوميات صور خاصة لأيام طفل. يتابعها الأجداد بالبريد الإلكتروني، وتوالي الصور بهذه البساطة هو الفكرة كلها.
 
-صُمم LifeWell ليستمر بعد الطفولة. يرافق الأشخاص أنفسهم بشجرة عائلتهم وذكرياتهم وصحتهم، وتفاصيل خطته المجانية منشورة كاملة.
+صُمم LifeWell ليمتد إلى ما بعد الطفولة. فالأشخاص أنفسهم تبقى لهم ذكرياتهم وأدويتهم ومكانهم في الشجرة.
 
-آخر تحقق: 2026-12-20. المقارنة في التطبيق: [LifeWell وTinybeans](https://lifewellapp.com/compare/tinybeans).
+آخر تحقق: 31 ديسمبر 2026. المقارنة في التطبيق: [LifeWell وTinybeans](https://lifewellapp.com/compare/tinybeans).
 
-## حين تصبح صور الطفل سجلاً للأسرة \{#when-the-baby-photos-become-a-family-record}
+## حين تصبح صور الطفل سجلًا للعائلة \{#when-the-baby-photos-become-a-family-record}
 
-1. [سجّل الدخول](/getting-started/first-run) وأضف طفلك في [الأشخاص](/domains/people)، مع من يتابعون دفتره.
-2. أضف الصور التي لا تريد فقدانها إلى [الذكريات](/domains/memories)، مع تاريخ ومكان لكل منها.
-3. اربط الأشخاص بعضهم ببعض لتظهر [شجرة العائلة](/domains/people).
-4. احتفظ بـTinybeans للموجز الذي يقرؤه الأجداد.
+1. [تسجيل الدخول](/getting-started/first-run)، ثم إضافة طفلك في [الأشخاص](/domains/people)، مع من يتابعون اليوميات.
+2. تُضاف الصور التي يعزّ عليك فقدانها إلى [الذكريات](/domains/memories)، كل منها بتاريخ ومكان.
+3. تُحدَّد صلة كل واحد بك، فتظهر [شجرة العائلة](/domains/people).
+4. يبقى Tinybeans للصور التي يتابعها الأجداد.
 
 ## Tinybeans وLifeWell \{#tinybeans-and-lifewell}
 
 | الميزة | LifeWell | Tinybeans |
 |---|---|---|
-| ذكريات فيها صورة وتاريخ ومكان | نعم | نعم (<a href="https://tinybeans.com/" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a>) |
-| مشاركة صفحة مع شخص بلا حساب | نعم | جزئياً (<a href="https://tinybeans.com/" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a>) |
+| ذكريات مع صورة وتاريخ ومكان | نعم | نعم (<a href="https://tinybeans.com/" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a>) |
+| مشاركة صفحة مع شخص بلا حساب | نعم | جزئيًا (<a href="https://tinybeans.com/" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a>) |
+| تنزيل بياناتك | نعم | جزئيًا (<a href="https://tinybeans.com/gift/" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a>) |
+| تطبيق Android | نعم | نعم (<a href="https://tinybeans.com/" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a>) |
+| خطة مجانية تبقى مجانية | نعم | نعم (<a href="https://play.google.com/store/apps/details?id=com.tinybeans&hl=en_US&gl=US" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a>) |
+| خطة واحدة لأهل البيت | نعم | جزئيًا (<a href="https://tinybeans.com/gift/" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a>) |
 
-لم نجد سعراً مقروءاً لـTinybeans عند التحقق؛ أعادت صفحات الأسعار والخطط والتطبيق رسالة «غير موجود». ولم تذكر الصفحة الرئيسية سجلاً لكل شخص أو شجرة عائلة أو إملاء إدخال أو مواعيد أو سجلات صحية أو ملاحظات أو تنزيل بياناتك أو تطبيق Android أو خطة مجانية أو خطة للأسرة.
+لم تذكر صفحات Tinybeans سجلًا لكل شخص، ولا شجرة عائلة، ولا إدخالًا بالصوت، ولا مواعيد، ولا سجلات صحية، ولا ملاحظات. أما التنزيل ومشاركة اشتراك واحد فلا يُذكران إلا في صفحة الهدايا فيه.
 
-لا يوجد تطبيق LifeWell أصلي لـiPhone. يعمل عليه عبر Safari؛ راجع [iOS](/platforms/ios).
+لا يوجد تطبيق iPhone من LifeWell. وهو يعمل على iPhone في Safari ([iOS](/platforms/ios)).
 
-موقع Tinybeans: <a href="https://tinybeans.com/" target="_blank" rel="noopener noreferrer nofollow">زيارة Tinybeans</a>.
+## تكلفة Tinybeans \{#what-tinybeans-charges}
+
+| الخطة | السعر | المصدر |
+|---|---|---|
+| Tinybeans (مجاني) | مجاني (20 ملفًا شهريًا و‎5 GB من مساحة التخزين) | <a href="https://play.google.com/store/apps/details?id=com.tinybeans&hl=en_US&gl=US" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
+| Tinybeans+‎ | لم يُذكر السعر (يُباع هدية لمدة 6 أشهر أو سنة) | <a href="https://tinybeans.com/gift/" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
+
+خطط LifeWell: [صفحة الخطط](https://lifewellapp.com/plans).
+
+وهذا <a href="https://tinybeans.com/" target="_blank" rel="noopener noreferrer nofollow">موقع Tinybeans</a> نفسه.

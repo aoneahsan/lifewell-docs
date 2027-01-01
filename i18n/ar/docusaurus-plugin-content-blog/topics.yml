@@ -9,14 +9,14 @@ lifewell:
   description: مقالات عن تطبيق LifeWell وميزاته وإصداراته وقرارات تصميمه.
 
 docs:
-  label: التوثيق
+  label: الوثائق
   permalink: /docs-tag
-  description: مقالات عن التوثيق نفسه وما نُشر فيه وما يليه.
+  description: مقالات عن الوثائق نفسها، ما نُشر منها وما يأتي بعده.
 
 release:
   label: إصدار
   permalink: /release
-  description: إصدارات LifeWell الجديدة على الويب وAndroid وإضافة المتصفح.
+  description: إصدارات LifeWell الجديدة على الويب وAndroid.
 
 privacy:
   label: الخصوصية

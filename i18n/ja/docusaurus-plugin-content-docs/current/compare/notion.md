@@ -1,49 +1,49 @@
 ---
 sidebar_position: 18
 title: NotionからLifeWellへ移る
-description: "NotionからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。Notion は自分で組み立てる場所で、LifeWell は最初から整っています。"
+description: "NotionからLifeWellへ移る手順と料金。2026年12月31日確認。自分で組み立てるワークスペースから、最初から整っている記録へ。"
 topics: [comparison]
 last_update:
-  date: 2026-12-20
-  author: The LifeWell team
+  date: 2026-12-31
+  author: LifeWellチーム
 ---
 
 # NotionからLifeWellへ移る
 
-Notionはページ、データベース、カレンダーを自分で組み立てる作業空間で、仕事にも使えます。生活の整理をそこで作るのが好きな人もいます。
+Notionは、ページ、データベース、カレンダーを使って自分で組み立てるワークスペースです。仕事にも、同じ道具を使えます。その中に暮らしの整理帳を作るのが楽しい、という人もいます。
 
-LifeWellはすでに形ができています。人、思い出、家系図、健康、予定が結び付いており、自分で設計する必要はありません。
+LifeWellは、もうできあがっています。人物、思い出、家系図、健康、予定が形になっていて、互いにつながっています。自分で設計するものはありません。
 
-最終確認日：2026-12-20。比較は[LifeWellとNotion](https://lifewellapp.com/compare/notion)をご覧ください。
+最終確認：2026年12月31日。NotionとLifeWellを、アプリで並べて：[LifeWellとNotion](https://lifewellapp.com/compare/notion)。
 
 ## Notionのデータベースから移す
 
-1. Notionから作業空間をCSVでエクスポートします。HTML、Markdown、PDFも選べます。
-2. [LifeWellにサインイン](/getting-started/first-run)し、[人](/domains/people)のインポート画面を開きます。人物データベースのCSVを選びます。最初の列を名前として読むため、名前をそこに置いてください。
-3. 各人物の情報と家族関係を追加すると、[家系図](/domains/people)が描かれます。
-4. 日付のある行は、必要なら[リマインダー](/features/reminders)付きの[予定](/features/calendar-and-appointments)にします。自由に書いた文章は、フォルダーに整理できるリッチテキストの[メモ](/domains/everyday)へ入れます。
-5. 仕事にはNotionを使い続けてください。LifeWellに自由に設計するページやデータベースはありません。
+1. Notionから、ワークスペースをCSVでエクスポートします。HTML、Markdown、PDFも選べます。
+2. [LifeWellにログイン](/getting-started/first-run)し、[人物](/domains/people)の取り込みのページを開きます。人を入れていたデータベースのCSVを選んでください。最初の列を名前として読み取るので、名前をそこに置いておきます。
+3. 一人ずつ書き足し、自分とどういう関係かを選ぶと、[家系図](/domains/people)が描かれます。
+4. 日付のある行は[予定](/features/calendar-and-appointments)になり、必要なら[リマインダー](/features/reminders)を付けます。自由に書いた文章は[メモ](/domains/everyday)になります。メモでは文字の装飾ができ、フォルダーに分けられます。
+5. 仕事には、Notionを使い続けてください。LifeWellには、自分で形を作るページもデータベースもありません。
 
-## NotionとLifeWellの比較
+## NotionとLifeWell
 
 | 機能 | LifeWell | Notion |
 |---|---|---|
-| リマインダー付きの予定 | あり | 一部あり（<a href="https://www.notion.com/pricing" target="_blank" rel="noopener noreferrer nofollow">出典</a>） |
-| メモ | あり | あり（<a href="https://www.notion.com/pricing" target="_blank" rel="noopener noreferrer nofollow">出典</a>） |
-| 自分のデータをダウンロード | あり | あり（<a href="https://www.notion.com/pricing" target="_blank" rel="noopener noreferrer nofollow">出典</a>） |
-| ずっと無料で使えるプラン | あり | あり（<a href="https://www.notion.com/pricing" target="_blank" rel="noopener noreferrer nofollow">出典</a>） |
+| リマインダー付きの予定 | あり | 一部あり（<a href="https://www.notion.com/pricing" target="_blank" rel="noopener noreferrer nofollow">相手のページ</a>） |
+| メモ | あり | あり（<a href="https://www.notion.com/pricing" target="_blank" rel="noopener noreferrer nofollow">相手のページ</a>） |
+| 自分のデータをダウンロードできる | あり | あり（<a href="https://www.notion.com/pricing" target="_blank" rel="noopener noreferrer nofollow">相手のページ</a>） |
+| ずっと無料で使えるプラン | あり | あり（<a href="https://www.notion.com/pricing" target="_blank" rel="noopener noreferrer nofollow">相手のページ</a>） |
 
-Notionの価格ページには、人物ごとの記録、家系図、思い出、声での入力、共有リンク、健康記録、Androidアプリ、家族向けプランへの記載がありませんでした。
+Notionの料金ページには、一人ひとりの記録、家系図、思い出、声での記録、共有リンク、健康の記録、Androidアプリ、家族向けのプランの記載がありませんでした。
 
 ## Notionのプラン
 
-| プラン | 価格 | 出典 |
+| プラン | 料金 | 出典 |
 |---|---|---|
-| Free | 無料 | <a href="https://www.notion.com/pricing" target="_blank" rel="noopener noreferrer nofollow">出典</a> |
-| Plus | 1人あたり月額$10 | <a href="https://www.notion.com/pricing" target="_blank" rel="noopener noreferrer nofollow">出典</a> |
-| Business | 1人あたり月額$20 | <a href="https://www.notion.com/pricing" target="_blank" rel="noopener noreferrer nofollow">出典</a> |
-| Enterprise | 価格の記載なし（見積もりのみ） | <a href="https://www.notion.com/pricing" target="_blank" rel="noopener noreferrer nofollow">出典</a> |
+| Free | 無料 | <a href="https://www.notion.com/pricing" target="_blank" rel="noopener noreferrer nofollow">相手のページ</a> |
+| Plus | 月$10（一席あたり） | <a href="https://www.notion.com/pricing" target="_blank" rel="noopener noreferrer nofollow">相手のページ</a> |
+| Business | 月$20（一席あたり） | <a href="https://www.notion.com/pricing" target="_blank" rel="noopener noreferrer nofollow">相手のページ</a> |
+| Enterprise | 料金の記載なし（見積もりのみ） | <a href="https://www.notion.com/pricing" target="_blank" rel="noopener noreferrer nofollow">相手のページ</a> |
 
-LifeWellの料金はプランによります。[プランページ](https://lifewellapp.com/plans)をご覧ください。
+LifeWellに料金がかかるかどうか、いくらかかるかは、プランによります。[プランのページ](https://lifewellapp.com/plans)をご覧ください。
 
-Notionの価格ページ：<a href="https://www.notion.com/" target="_blank" rel="noopener noreferrer nofollow">NotionのWebサイト</a>。
+Notionの料金ページ：<a href="https://www.notion.com/" target="_blank" rel="noopener noreferrer nofollow">Notionのサイト</a>。

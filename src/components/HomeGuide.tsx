@@ -46,7 +46,7 @@ function Items({section}: {section: GuideSection}): ReactNode {
   );
 }
 
-/** AMENDMENT 344: the thirteen sections after "Questions about these docs", and how the guides are kept. */
+/** The thirteen sections after "Questions about these docs", and how the guides are kept. */
 export default function HomeGuide(): ReactNode {
   return (
     <>

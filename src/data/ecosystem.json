@@ -1,6 +1,6 @@
 {
-  "sourceCommit": "18807c9f5a7b28f8b6c7b84b58fdb7d8580b6363",
-  "vendoredOn": "2026-12-19",
+  "sourceCommit": "b516cbf97cd0ab76a6b17bb430f4f0a01253c185",
+  "vendoredOn": "2027-01-01",
   "note": "Vendored from the record repo ecosystem/products.json: showcase rows only, LifeWell removed, private source paths stripped. mainOrder is the owner's order for the carousel; SlackVault's category is written as web-app.",
   "products": [
     {
@@ -14,7 +14,7 @@
         "playStore": "https://play.google.com/store/apps/details?id=com.aoneahsan.achat"
       },
       "palette": {
-        "accent": null
+        "accent": "#4f58e5"
       },
       "logo": {
         "svg": "ecosystem/assets/achat/logo.svg",
@@ -36,6 +36,31 @@
           "id": "achat-3",
           "text": "Anonymous rooms can be opened without an account.",
           "checked": "2026-11-25"
+        },
+        {
+          "id": "achat-4",
+          "text": "People find you by username, invite link or QR code.",
+          "checked": "2026-12-22"
+        },
+        {
+          "id": "achat-5",
+          "text": "Nobody needs your phone number.",
+          "checked": "2026-12-22"
+        },
+        {
+          "id": "achat-6",
+          "text": "An anonymous room opens without an account.",
+          "checked": "2026-12-22"
+        },
+        {
+          "id": "achat-7",
+          "text": "Personal chats, groups and communities share one app.",
+          "checked": "2026-12-22"
+        },
+        {
+          "id": "achat-8",
+          "text": "Messages wait while you are offline.",
+          "checked": "2026-12-22"
         }
       ],
       "showcase": true
@@ -89,6 +114,31 @@
           "id": "aoneahsan-portfolio-6",
           "text": "25 packages on npm and more than eight years of shipping production software, since January 2018",
           "checked": "2026-12-19"
+        },
+        {
+          "id": "aoneahsan-portfolio-7",
+          "text": "He is a full-stack developer in Lahore who works with clients worldwide.",
+          "checked": "2026-12-22"
+        },
+        {
+          "id": "aoneahsan-portfolio-8",
+          "text": "He builds web apps, Android apps and browser extensions.",
+          "checked": "2026-12-22"
+        },
+        {
+          "id": "aoneahsan-portfolio-9",
+          "text": "He has more than eight years of shipped work behind him.",
+          "checked": "2026-12-22"
+        },
+        {
+          "id": "aoneahsan-portfolio-10",
+          "text": "He hands over the repository with its full history.",
+          "checked": "2026-12-22"
+        },
+        {
+          "id": "aoneahsan-portfolio-11",
+          "text": "Bugs found in the first thirty days are fixed at no charge.",
+          "checked": "2026-12-22"
         }
       ],
       "showcase": true
@@ -102,7 +152,7 @@
       "docsUrl": "https://callvault-docs.aoneahsan.com",
       "platforms": {},
       "palette": {
-        "accent": null
+        "accent": "#1F899C"
       },
       "logo": {
         "svg": "ecosystem/assets/callvault/logo.svg",
@@ -124,6 +174,31 @@
           "id": "callvault-3",
           "text": "Recordings stay on the phone unless the user enables private cloud backup.",
           "checked": "2026-11-25"
+        },
+        {
+          "id": "callvault-4",
+          "text": "It records your own calls on an Android phone.",
+          "checked": "2026-12-22"
+        },
+        {
+          "id": "callvault-5",
+          "text": "Recordings stay on the phone by default.",
+          "checked": "2026-12-22"
+        },
+        {
+          "id": "callvault-6",
+          "text": "Private cloud backup is off until you turn it on.",
+          "checked": "2026-12-22"
+        },
+        {
+          "id": "callvault-7",
+          "text": "You can search a recording, add notes and export it.",
+          "checked": "2026-12-22"
+        },
+        {
+          "id": "callvault-8",
+          "text": "Every release comes with a checksum file.",
+          "checked": "2026-12-22"
         }
       ],
       "showcase": true
@@ -138,7 +213,7 @@
         "npm": "https://www.npmjs.com/package/capacitor-auth-manager"
       },
       "palette": {
-        "accent": null
+        "accent": "#4F46E5"
       },
       "logo": {
         "svg": "ecosystem/assets/capacitor-auth-manager/logo.svg",
@@ -222,6 +297,31 @@
           "text": "Nothing about your employment history appears anywhere until you publish a profile or a resume link",
           "checked": "2026-12-18",
           "id": "clearhire-8"
+        },
+        {
+          "text": "A past employer can confirm the company, the title and the dates.",
+          "checked": "2026-12-22",
+          "id": "clearhire-9"
+        },
+        {
+          "text": "The answer shows beside that line of your history.",
+          "checked": "2026-12-22",
+          "id": "clearhire-10"
+        },
+        {
+          "text": "The resume builder exports real PDF and DOCX files.",
+          "checked": "2026-12-22",
+          "id": "clearhire-11"
+        },
+        {
+          "text": "The career tools are free, the salary calculator among them.",
+          "checked": "2026-12-22",
+          "id": "clearhire-12"
+        },
+        {
+          "text": "Nothing is public until you publish it.",
+          "checked": "2026-12-22",
+          "id": "clearhire-13"
         }
       ],
       "showcase": true
@@ -232,9 +332,11 @@
       "category": "mobile-app",
       "liveUrl": "https://eatthis.aoneahsan.com/",
       "docsUrl": "https://eatthis-docs.aoneahsan.com/",
-      "platforms": {},
+      "platforms": {
+        "playStore": "https://play.google.com/store/apps/details?id=com.aoneahsan.eatthis"
+      },
       "palette": {
-        "accent": null
+        "accent": "#a65c0f"
       },
       "logo": {
         "svg": "ecosystem/assets/eatthis/logo.svg",
@@ -269,7 +371,7 @@
       "docsUrl": "https://docs.emporacommerce.com",
       "platforms": {},
       "palette": {
-        "accent": null
+        "accent": "#4f46e5"
       },
       "logo": {
         "svg": "ecosystem/assets/empora/logo.svg",
@@ -291,6 +393,31 @@
           "id": "empora-3",
           "text": "Its web dashboard handles licences and optional store connections.",
           "checked": "2026-11-25"
+        },
+        {
+          "id": "empora-4",
+          "text": "It is one WordPress plugin with many shop modules inside.",
+          "checked": "2026-12-22"
+        },
+        {
+          "id": "empora-5",
+          "text": "A shop switches on only the modules it uses.",
+          "checked": "2026-12-22"
+        },
+        {
+          "id": "empora-6",
+          "text": "The free modules keep working without a licence.",
+          "checked": "2026-12-22"
+        },
+        {
+          "id": "empora-7",
+          "text": "Filters, wishlists and product comparison are among the free ones.",
+          "checked": "2026-12-22"
+        },
+        {
+          "id": "empora-8",
+          "text": "Licences and connected stores are managed from a web dashboard.",
+          "checked": "2026-12-22"
         }
       ],
       "showcase": true
@@ -333,6 +460,31 @@
           "text": "Web and Android, from one account",
           "checked": "2026-11-10",
           "id": "habitforge-4"
+        },
+        {
+          "text": "Every check-in thickens a rope you can see.",
+          "checked": "2026-12-22",
+          "id": "habitforge-5"
+        },
+        {
+          "text": "The rope frays where you stopped and holds the rest.",
+          "checked": "2026-12-22",
+          "id": "habitforge-6"
+        },
+        {
+          "text": "One missed day does not put you back to zero.",
+          "checked": "2026-12-22",
+          "id": "habitforge-7"
+        },
+        {
+          "text": "Friends can join you in a challenge.",
+          "checked": "2026-12-22",
+          "id": "habitforge-8"
+        },
+        {
+          "text": "You can leave the leaderboard whenever you like.",
+          "checked": "2026-12-22",
+          "id": "habitforge-9"
         }
       ],
       "showcase": true
@@ -348,12 +500,12 @@
         "playStore": "https://play.google.com/store/apps/details?id=com.aoneahsan.labflow"
       },
       "palette": {
-        "accent": "#0EA5E9"
+        "accent": "#6e2bf6"
       },
       "logo": {
         "svg": "ecosystem/assets/labflow/logo.svg",
         "png": "ecosystem/assets/labflow/logo-512.png",
-        "status": "verified 2026-11-25"
+        "status": "verified 2026-12-29"
       },
       "facts": [
         {
@@ -375,6 +527,75 @@
           "text": "Billing, inventory and quality control built in",
           "checked": "2026-11-10",
           "id": "labflow-4"
+        },
+        {
+          "text": "It follows a patient's sample from the order to the released result.",
+          "checked": "2026-12-22",
+          "id": "labflow-5"
+        },
+        {
+          "text": "A second person approves each result before it is released.",
+          "checked": "2026-12-22",
+          "id": "labflow-6"
+        },
+        {
+          "text": "A corrected result becomes a new version, and the earlier one stays released.",
+          "checked": "2026-12-22",
+          "id": "labflow-7"
+        },
+        {
+          "text": "A critical result cannot be released without a recorded escalation.",
+          "checked": "2026-12-22",
+          "id": "labflow-8"
+        },
+        {
+          "text": "A share opens one frozen report, has an expiry and can be revoked.",
+          "checked": "2026-12-22",
+          "id": "labflow-9"
+        }
+      ],
+      "showcase": true
+    },
+    {
+      "id": "learnquest",
+      "name": "LearnQuest",
+      "category": "web-app",
+      "liveUrl": "https://learnqai.aoneahsan.com",
+      "docsUrl": "https://learnqai-docs.aoneahsan.com",
+      "platforms": {},
+      "palette": {
+        "accent": "#006267"
+      },
+      "logo": {
+        "svg": "ecosystem/assets/learnquest/logo.svg",
+        "png": "ecosystem/assets/learnquest/logo-512.png",
+        "status": "verified 2027-01-01"
+      },
+      "facts": [
+        {
+          "id": "learnquest-1",
+          "text": "LearnQuest has short quests for children aged 1 to 15.",
+          "checked": "2027-01-01"
+        },
+        {
+          "id": "learnquest-2",
+          "text": "Parents read a weekly journal of what each child practised.",
+          "checked": "2027-01-01"
+        },
+        {
+          "id": "learnquest-3",
+          "text": "Students join a class with one code and no email.",
+          "checked": "2027-01-01"
+        },
+        {
+          "id": "learnquest-4",
+          "text": "A stuck child gets a hint, never the answer.",
+          "checked": "2027-01-01"
+        },
+        {
+          "id": "learnquest-5",
+          "text": "Children cheer each other with stamps; there is nowhere to type a message.",
+          "checked": "2027-01-01"
         }
       ],
       "showcase": true
@@ -423,6 +644,31 @@
           "id": "linux-cleanup-4",
           "text": "The MIT-licensed command line runs with npx; scan and dry run never delete.",
           "checked": "2026-11-26"
+        },
+        {
+          "id": "linux-cleanup-5",
+          "text": "It shows which cache paths it can remove.",
+          "checked": "2026-12-22"
+        },
+        {
+          "id": "linux-cleanup-6",
+          "text": "Scan and dry run never delete.",
+          "checked": "2026-12-22"
+        },
+        {
+          "id": "linux-cleanup-7",
+          "text": "The desktop app gives you a receipt after a real run.",
+          "checked": "2026-12-22"
+        },
+        {
+          "id": "linux-cleanup-8",
+          "text": "Your file paths never leave the machine.",
+          "checked": "2026-12-22"
+        },
+        {
+          "id": "linux-cleanup-9",
+          "text": "It comes as an AppImage, a .deb and an npx command.",
+          "checked": "2026-12-22"
         }
       ],
       "showcase": true
@@ -434,7 +680,10 @@
       "mainOrder": 18,
       "liveUrl": "https://macleanup.aoneahsan.com",
       "docsUrl": "https://macleanup-docs.aoneahsan.com",
-      "platforms": {},
+      "platforms": {
+        "npm": "https://www.npmjs.com/package/macleanup",
+        "github": "https://github.com/aoneahsan/macleanup"
+      },
       "palette": {
         "accent": "#64748b"
       },
@@ -463,6 +712,31 @@
           "text": "A dry run shows what would go and deletes nothing",
           "checked": "2026-12-16",
           "id": "macleanup-4"
+        },
+        {
+          "text": "It cleans a Mac in 28 numbered sections.",
+          "checked": "2026-12-22",
+          "id": "macleanup-5"
+        },
+        {
+          "text": "You can read what a section removes before you run it.",
+          "checked": "2026-12-22",
+          "id": "macleanup-6"
+        },
+        {
+          "text": "The dry run deletes no files.",
+          "checked": "2026-12-22",
+          "id": "macleanup-7"
+        },
+        {
+          "text": "Sections that delete ask you first by default.",
+          "checked": "2026-12-22",
+          "id": "macleanup-8"
+        },
+        {
+          "text": "The command line has an MIT licence and no limits.",
+          "checked": "2026-12-22",
+          "id": "macleanup-9"
         }
       ],
       "showcase": true
@@ -512,6 +786,31 @@
           "text": "A Flutter SDK updates images and config over the air on Android, and a React Native SDK updates the JavaScript bundle.",
           "checked": "2026-12-11",
           "id": "native-update-5"
+        },
+        {
+          "text": "It sends a signed fix to the copies of your app already installed.",
+          "checked": "2026-12-22",
+          "id": "native-update-6"
+        },
+        {
+          "text": "A release can go to a percentage of people first.",
+          "checked": "2026-12-22",
+          "id": "native-update-7"
+        },
+        {
+          "text": "A bad release can be rolled back.",
+          "checked": "2026-12-22",
+          "id": "native-update-8"
+        },
+        {
+          "text": "It covers Capacitor, React Native, Flutter and Android.",
+          "checked": "2026-12-22",
+          "id": "native-update-9"
+        },
+        {
+          "text": "Every feature is on the Free plan.",
+          "checked": "2026-12-22",
+          "id": "native-update-10"
         }
       ],
       "showcase": true
@@ -525,7 +824,7 @@
       "docsUrl": "https://netcage-docs.aoneahsan.com",
       "platforms": {},
       "palette": {
-        "accent": null
+        "accent": "#204E4C"
       },
       "logo": {
         "svg": "ecosystem/assets/netcage/logo.svg",
@@ -547,6 +846,31 @@
           "id": "netcage-3",
           "text": "Profiles can group apps and apply rules on chosen days and times.",
           "checked": "2026-11-25"
+        },
+        {
+          "id": "netcage-4",
+          "text": "It refuses one Android app the internet and leaves the rest online.",
+          "checked": "2026-12-22"
+        },
+        {
+          "id": "netcage-5",
+          "text": "A rule can cover Wi-Fi, mobile data or both.",
+          "checked": "2026-12-22"
+        },
+        {
+          "id": "netcage-6",
+          "text": "A profile applies its rules on the days and times you set.",
+          "checked": "2026-12-22"
+        },
+        {
+          "id": "netcage-7",
+          "text": "It reads an address and a port, never the contents.",
+          "checked": "2026-12-22"
+        },
+        {
+          "id": "netcage-8",
+          "text": "It does no ad blocking and no traffic inspection.",
+          "checked": "2026-12-22"
         }
       ],
       "showcase": true
@@ -589,6 +913,31 @@
           "text": "A one-page doctor-visit report and PDF record on the Plus and Family plans",
           "checked": "2026-12-16",
           "id": "pregnancypal-4"
+        },
+        {
+          "text": "One record covers the time before, during and after a pregnancy.",
+          "checked": "2026-12-22",
+          "id": "pregnancypal-5"
+        },
+        {
+          "text": "Visits, medication, kicks and feeds are kept together.",
+          "checked": "2026-12-22",
+          "id": "pregnancypal-6"
+        },
+        {
+          "text": "You choose what your partner can see.",
+          "checked": "2026-12-22",
+          "id": "pregnancypal-7"
+        },
+        {
+          "text": "It has a place for the questions you want to ask your doctor.",
+          "checked": "2026-12-22",
+          "id": "pregnancypal-8"
+        },
+        {
+          "text": "It suggests, and your doctor advises.",
+          "checked": "2026-12-22",
+          "id": "pregnancypal-9"
         }
       ],
       "showcase": true
@@ -604,7 +953,7 @@
         "playStore": "https://play.google.com/store/apps/details?id=com.aoneahsan.rentparty"
       },
       "palette": {
-        "accent": null
+        "accent": "#861d77"
       },
       "logo": {
         "svg": "ecosystem/assets/rentparty/logo.svg",
@@ -626,6 +975,31 @@
           "id": "rentparty-3",
           "text": "The game handles the bank and keeps deeds in place when play resumes.",
           "checked": "2026-11-25"
+        },
+        {
+          "id": "rentparty-4",
+          "text": "It is a property-trading game you can pause and finish days later.",
+          "checked": "2026-12-22"
+        },
+        {
+          "id": "rentparty-5",
+          "text": "Pass one phone around the table, or play against CPU characters.",
+          "checked": "2026-12-22"
+        },
+        {
+          "id": "rentparty-6",
+          "text": "Friends elsewhere join an online room with its code.",
+          "checked": "2026-12-22"
+        },
+        {
+          "id": "rentparty-7",
+          "text": "Auctions, rent, building and mortgages are worked out for you.",
+          "checked": "2026-12-22"
+        },
+        {
+          "id": "rentparty-8",
+          "text": "You can start a game in your browser without an account.",
+          "checked": "2026-12-22"
         }
       ],
       "showcase": true
@@ -725,7 +1099,7 @@
         "npm": "https://www.npmjs.com/package/strata-storage"
       },
       "palette": {
-        "accent": "#8b5cf6"
+        "accent": "#b63250"
       },
       "logo": {
         "svg": "ecosystem/assets/strata-storage/logo.svg",
@@ -749,8 +1123,8 @@
           "id": "strata-storage-3"
         },
         {
-          "text": "The iOS Keychain and Android's encrypted preferences for secure values",
-          "checked": "2026-12-16",
+          "text": "The iOS Keychain and an Android Keystore key (AES-256-GCM) for secure values",
+          "checked": "2026-12-24",
           "id": "strata-storage-4"
         }
       ],
@@ -762,31 +1136,81 @@
       "category": "web-app",
       "mainOrder": 17,
       "liveUrl": "https://tilawah.aoneahsan.com",
-      "docsUrl": null,
+      "docsUrl": "https://tilawah-docs.aoneahsan.com",
       "platforms": {},
       "palette": {
-        "accent": null
+        "accent": "#735601"
       },
       "logo": {
         "svg": "ecosystem/assets/tilawah/logo.svg",
         "png": "ecosystem/assets/tilawah/logo-512.png",
-        "status": "verified 2026-11-25"
+        "status": "verified 2026-12-31"
       },
       "facts": [
         {
           "id": "tilawah-1",
           "text": "Tilawah offers recorded Tajweed and Tafseer lessons.",
-          "checked": "2026-11-25"
+          "checked": "2026-12-31"
         },
         {
           "id": "tilawah-2",
           "text": "Learners can track progress through self-paced lessons.",
-          "checked": "2026-11-25"
+          "checked": "2026-12-31"
         },
         {
           "id": "tilawah-3",
           "text": "It offers live one-on-one recitation sessions booked in the learner’s timezone.",
-          "checked": "2026-11-25"
+          "checked": "2026-12-31"
+        },
+        {
+          "id": "tilawah-4",
+          "text": "Recorded lessons cover Tajweed and Tafseer.",
+          "checked": "2026-12-31"
+        },
+        {
+          "id": "tilawah-5",
+          "text": "Your progress through each course is kept.",
+          "checked": "2026-12-31"
+        },
+        {
+          "id": "tilawah-6",
+          "text": "A teacher can hear you recite, one to one.",
+          "checked": "2026-12-31"
+        },
+        {
+          "id": "tilawah-7",
+          "text": "Session times are shown in your own timezone.",
+          "checked": "2026-12-31"
+        },
+        {
+          "id": "tilawah-8",
+          "text": "A parent manages the profile of a younger learner.",
+          "checked": "2026-12-31"
+        },
+        {
+          "id": "tilawah-9",
+          "text": "Each mistake is marked on the exact word of the ayah.",
+          "checked": "2026-12-31"
+        },
+        {
+          "id": "tilawah-10",
+          "text": "Marked ayahs come back for revision, further apart each time they hold.",
+          "checked": "2026-12-31"
+        },
+        {
+          "id": "tilawah-11",
+          "text": "Learners and parents pay nothing for Tilawah.",
+          "checked": "2026-12-31"
+        },
+        {
+          "id": "tilawah-12",
+          "text": "Cover the words of a Surah, recite, then tap an ayah to check it.",
+          "checked": "2026-12-31"
+        },
+        {
+          "id": "tilawah-13",
+          "text": "A parent sees every child’s week on one page.",
+          "checked": "2026-12-31"
         }
       ],
       "showcase": true
@@ -829,6 +1253,31 @@
           "text": "A QR code on every link, and its own best-effort click count",
           "checked": "2026-12-16",
           "id": "trizlink-4"
+        },
+        {
+          "text": "You choose the words at the end of a short link.",
+          "checked": "2026-12-22",
+          "id": "trizlink-5"
+        },
+        {
+          "text": "Change where a link goes and its address stays the same.",
+          "checked": "2026-12-22",
+          "id": "trizlink-6"
+        },
+        {
+          "text": "Every link has a QR code.",
+          "checked": "2026-12-22",
+          "id": "trizlink-7"
+        },
+        {
+          "text": "A bio page keeps your links together.",
+          "checked": "2026-12-22",
+          "id": "trizlink-8"
+        },
+        {
+          "text": "It is free to use on the web and Android.",
+          "checked": "2026-12-22",
+          "id": "trizlink-9"
         }
       ],
       "showcase": true
@@ -871,6 +1320,31 @@
           "text": "Screenshots, timestamped notes and 40+ shortcuts",
           "checked": "2026-11-10",
           "id": "video-controls-plus-4"
+        },
+        {
+          "text": "It changes the speed of a web video from 0.1 to 16 times.",
+          "checked": "2026-12-22",
+          "id": "video-controls-plus-5"
+        },
+        {
+          "text": "It loops one passage between two points you choose.",
+          "checked": "2026-12-22",
+          "id": "video-controls-plus-6"
+        },
+        {
+          "text": "It raises quiet audio up to 400 per cent.",
+          "checked": "2026-12-22",
+          "id": "video-controls-plus-7"
+        },
+        {
+          "text": "Notes carry the moment in the video they were written at.",
+          "checked": "2026-12-22",
+          "id": "video-controls-plus-8"
+        },
+        {
+          "text": "It is made for Chrome, Firefox and Edge.",
+          "checked": "2026-12-22",
+          "id": "video-controls-plus-9"
         }
       ],
       "showcase": true
@@ -884,7 +1358,7 @@
       "docsUrl": "https://waylock-docs.aoneahsan.com",
       "platforms": {},
       "palette": {
-        "accent": null
+        "accent": "#FF8A4A"
       },
       "logo": {
         "svg": "ecosystem/assets/waylock/logo.svg",
@@ -906,6 +1380,31 @@
           "id": "waylock-3",
           "text": "After a wrong turn, the plan is for the chosen route to stay on the map beside the option to return to it or take a new one.",
           "checked": "2026-12-16"
+        },
+        {
+          "id": "waylock-4",
+          "text": "It puts the stops of a day in order.",
+          "checked": "2026-12-22"
+        },
+        {
+          "id": "waylock-5",
+          "text": "It opens the finished route in Google Maps.",
+          "checked": "2026-12-22"
+        },
+        {
+          "id": "waylock-6",
+          "text": "Holding one stop in place is a planned control.",
+          "checked": "2026-12-22"
+        },
+        {
+          "id": "waylock-7",
+          "text": "Its guides are open to read today.",
+          "checked": "2026-12-22"
+        },
+        {
+          "id": "waylock-8",
+          "text": "The Android app is still in internal testing.",
+          "checked": "2026-12-22"
         }
       ],
       "showcase": true
@@ -916,7 +1415,7 @@
       "category": "desktop-app-cli",
       "mainOrder": 8,
       "liveUrl": "https://windowsweep.aoneahsan.com",
-      "docsUrl": null,
+      "docsUrl": "https://windowsweep-docs.aoneahsan.com",
       "platforms": {},
       "palette": {
         "accent": "#38bdf8"
@@ -951,6 +1450,31 @@
           "text": "Reclaims the disk space that quietly disappears on a Windows machine: package, build, browser and app caches, and Windows temp and update leftovers",
           "checked": "2026-12-18",
           "id": "windowsweep-5"
+        },
+        {
+          "text": "It names every path before it touches one.",
+          "checked": "2026-12-22",
+          "id": "windowsweep-6"
+        },
+        {
+          "text": "The dry run removes nothing.",
+          "checked": "2026-12-22",
+          "id": "windowsweep-7"
+        },
+        {
+          "text": "Documents, credentials and browser profiles are refused outright.",
+          "checked": "2026-12-22",
+          "id": "windowsweep-8"
+        },
+        {
+          "text": "It never picks one of your own large or old files for you.",
+          "checked": "2026-12-22",
+          "id": "windowsweep-9"
+        },
+        {
+          "text": "It runs from npx or as a Windows desktop app.",
+          "checked": "2026-12-22",
+          "id": "windowsweep-10"
         }
       ],
       "showcase": true
@@ -999,6 +1523,31 @@
           "text": "A random picker that fairly picks one or more items from your list, in the browser",
           "checked": "2026-12-18",
           "id": "ztools-5"
+        },
+        {
+          "text": "More than 500 small tools sit in one place.",
+          "checked": "2026-12-22",
+          "id": "ztools-6"
+        },
+        {
+          "text": "Many of them do their work in your browser.",
+          "checked": "2026-12-22",
+          "id": "ztools-7"
+        },
+        {
+          "text": "Each tool says when a file or text goes to a server.",
+          "checked": "2026-12-22",
+          "id": "ztools-8"
+        },
+        {
+          "text": "Formatters, converters, encoders and generators are all here.",
+          "checked": "2026-12-22",
+          "id": "ztools-9"
+        },
+        {
+          "text": "It is on the web, Google Play and the Chrome Web Store.",
+          "checked": "2026-12-22",
+          "id": "ztools-10"
         }
       ],
       "showcase": true

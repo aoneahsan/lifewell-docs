@@ -1,22 +1,22 @@
 ---
 title: Actualizaciones y renovaciones
-description: "Cada licencia y cada compra de LifeWell incluye seis meses de actualizaciones desde el día de la compra: qué cuenta como actualización y cómo renovar con la clave de licencia."
-keywords: [renovar licencia lifewell, actualizaciones de marca blanca, clave de licencia]
+description: "Cada licencia y cada compra total de LifeWell incluye seis meses de actualizaciones: qué cuenta como actualización y cómo renovar con la clave de licencia."
+keywords: [renovar la licencia de lifewell, actualizaciones de marca blanca, clave de licencia]
 topics: [white-label]
 sidebar_position: 4
 last_update:
   date: 2026-11-13
-  author: El equipo LifeWell
+  author: El equipo de LifeWell
 ---
 
 # Actualizaciones y renovaciones \{#updates-and-renewals}
 
-Cada licencia y cada compra del código incluye **seis meses** de actualizaciones del producto desde la fecha de compra.
+Cada licencia y cada compra total incluye **seis meses** de actualizaciones del producto desde el día de la compra.
 
 ## Qué cuenta como actualización \{#what-counts-as-an-update}
 
 Correcciones, mejoras y nuevas funciones que recibe LifeWell y que aplicamos a tu copia. Los cambios hechos solo
-para ti no cuentan como actualizaciones; son [trabajo a medida](https://lifewellapp.com/white-label/custom-work).
+para ti no cuentan como actualizaciones; son [trabajo personalizado](https://lifewellapp.com/white-label/custom-work).
 
 ## Después de los seis meses \{#after-the-six-months}
 

@@ -1,52 +1,52 @@
 ---
 sidebar_position: 23
 title: ObsidianからLifeWellへ移る
-description: "ObsidianからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。Obsidian は素のメモファイルを持ち、LifeWell は構造化された記録を持ちます。"
+description: "ObsidianからLifeWellへ移る手順と料金。2026年12月31日確認。ファイルのまま残るメモから、形の整った記録へ。"
 topics: [comparison]
 last_update:
-  date: 2026-12-20
-  author: The LifeWell team
+  date: 2026-12-31
+  author: LifeWellチーム
 ---
 
 # ObsidianからLifeWellへ移る
 
-Obsidianはメモを自分の端末に通常のファイルとして保存します。制限なく無料で使え、同期と公開は有料です。
+Obsidianは、メモをふつうのファイルのまま、自分の端末に残します。制限なしで無料です。同期と公開は有料です。
 
-LifeWellでは自分で設計しなくても、人、家系図、思い出、健康、予定が結び付いた構成を使えます。
+LifeWellでは、自分で考えなくても、形が用意されています。人物、家系図、思い出、健康、予定が、最初からつながっています。
 
-最終確認日：2026-12-20。[LifeWellとObsidian](https://lifewellapp.com/compare/obsidian)で比較できます。
+最終確認：2026年12月31日。比較は[LifeWellとObsidian](https://lifewellapp.com/compare/obsidian)にあります。
 
-## ファイルの保管庫から人物の記録へ
+## 保管庫から、記録へ
 
-1. [サインイン](/getting-started/first-run)します。
-2. 人物ごとのメモがあるなら、[人](/domains/people)のインポート画面に名前を1行ずつ貼り付けます。保存前に見つかった全員を確認できます。
-3. 各人物のメモ本文を、その人の記録かリッチテキストの[メモ](/domains/everyday)に移します。
-4. 健診や記念日など日付のあるメモは、[リマインダー](/features/reminders)付きで[カレンダー](/features/calendar-and-appointments)に入れます。
-5. 元の保管庫は残してください。LifeWellで何をしても、Markdownファイルは端末に残ります。
+1. [ログイン](/getting-started/first-run)します。
+2. 保管庫に一人ずつのメモがあるなら、その名前を[人物](/domains/people)の取り込みのページに、1行に一人ずつ貼り付けます。保存する前に、見つかった人を全員お見せします。
+3. それぞれの人のメモの本文を、その人の記録か[メモ](/domains/everyday)に書き写します。LifeWellのメモでは、文字の装飾ができます。
+4. 日付のあるメモ、たとえば健診や記念日は、[カレンダー](/features/calendar-and-appointments)に入れて[リマインダー](/features/reminders)を付けます。
+5. 保管庫は残しておいてください。LifeWellで何をしても、Markdownのファイルは自分の端末に残ります。
 
-## ObsidianとLifeWellの比較
+## ObsidianとLifeWellを並べて
 
 | 機能 | LifeWell | Obsidian |
 |---|---|---|
-| アカウントのない人へページを共有 | あり | 一部あり（<a href="https://obsidian.md/pricing" target="_blank" rel="noopener noreferrer nofollow">出典</a>） |
-| メモ | あり | あり（<a href="https://obsidian.md/pricing" target="_blank" rel="noopener noreferrer nofollow">出典</a>） |
-| Androidアプリ | あり | 一部あり（<a href="https://obsidian.md/pricing" target="_blank" rel="noopener noreferrer nofollow">出典</a>） |
-| ずっと無料で使えるプラン | あり | あり（<a href="https://obsidian.md/pricing" target="_blank" rel="noopener noreferrer nofollow">出典</a>） |
+| アカウントのない人ともページを共有できる | あり | 一部あり（<a href="https://obsidian.md/pricing" target="_blank" rel="noopener noreferrer nofollow">相手のページ</a>） |
+| メモ | あり | あり（<a href="https://obsidian.md/pricing" target="_blank" rel="noopener noreferrer nofollow">相手のページ</a>） |
+| Androidアプリ | あり | 一部あり（<a href="https://obsidian.md/pricing" target="_blank" rel="noopener noreferrer nofollow">相手のページ</a>） |
+| ずっと無料で使えるプラン | あり | あり（<a href="https://obsidian.md/pricing" target="_blank" rel="noopener noreferrer nofollow">相手のページ</a>） |
 
-Obsidianの価格ページには、人物ごとの記録、家系図、思い出、声での入力、予定、健康記録、データのダウンロード、家族向けプランへの言及がありませんでした。
+Obsidianの料金ページは、一人ひとりの記録、家系図、思い出、声での記録、予定、健康の記録、データのダウンロード、家族向けのプランに触れていませんでした。
 
-LifeWellの記録は端末上のファイルではなくデータベースにあります。選択した期間を、テーブルごとに最大5,000行までJSONまたはCSVとして[エクスポート](/your-data/export)でき、PDFの要約もダウンロードできます。さらに必要なら別の期間を選んでください。
+LifeWellの記録は、端末のファイルではなく、LifeWellのデータベースにあります。期間を選んで、JSONかCSVで[エクスポート](/your-data/export)できます。一つの表につき5,000行までです。PDFのまとめをダウンロードすることもできます。記録がもっと必要なときは、続きの期間を選んでください。
 
 ## Obsidianの料金
 
-| プラン | 価格 | 出典 |
+| プラン | 料金 | 出典 |
 |---|---|---|
-| Obsidian | 無料（制限なし、登録不要） | <a href="https://obsidian.md/pricing" target="_blank" rel="noopener noreferrer nofollow">出典</a> |
-| Sync | 1人あたり月額$4（年払い） | <a href="https://obsidian.md/pricing" target="_blank" rel="noopener noreferrer nofollow">出典</a> |
-| Publish | 1サイトあたり月額$8（年払い） | <a href="https://obsidian.md/pricing" target="_blank" rel="noopener noreferrer nofollow">出典</a> |
-| Catalyst | 一括$25 | <a href="https://obsidian.md/pricing" target="_blank" rel="noopener noreferrer nofollow">出典</a> |
-| Commercial | 1人あたり年額$50 | <a href="https://obsidian.md/pricing" target="_blank" rel="noopener noreferrer nofollow">出典</a> |
+| Obsidian | 無料（制限なし、登録不要） | <a href="https://obsidian.md/pricing" target="_blank" rel="noopener noreferrer nofollow">相手のページ</a> |
+| Sync | 月$4（一人あたり、年払い） | <a href="https://obsidian.md/pricing" target="_blank" rel="noopener noreferrer nofollow">相手のページ</a> |
+| Publish | 月$8（1サイトあたり、年払い） | <a href="https://obsidian.md/pricing" target="_blank" rel="noopener noreferrer nofollow">相手のページ</a> |
+| Catalyst | $25（一回払い） | <a href="https://obsidian.md/pricing" target="_blank" rel="noopener noreferrer nofollow">相手のページ</a> |
+| Commercial | 年$50（一人あたり） | <a href="https://obsidian.md/pricing" target="_blank" rel="noopener noreferrer nofollow">相手のページ</a> |
 
-LifeWellのFree、Pro、Familyは[プランページ](https://lifewellapp.com/plans)をご覧ください。
+LifeWellのFree、Pro、Familyプラン：[プランのページ](https://lifewellapp.com/plans)。
 
-Obsidianの価格ページ：<a href="https://obsidian.md/" target="_blank" rel="noopener noreferrer nofollow">ObsidianのWebサイト</a>。
+Obsidianの料金ページ：<a href="https://obsidian.md/" target="_blank" rel="noopener noreferrer nofollow">Obsidianのサイト</a>。

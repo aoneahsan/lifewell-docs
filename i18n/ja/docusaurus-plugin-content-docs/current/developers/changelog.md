@@ -1,20 +1,40 @@
 ---
-title: 開発者向け変更履歴
-description: "LifeWell API、MCP サーバー、Webhook、カレンダーフィードの変更をすべて、新しい順に日付付きで記録しています。API のバージョンはアドレスに含まれ、現在は /v1 です。"
-keywords: [LifeWell API変更履歴, LifeWell APIの変更, APIバージョン]
+title: 開発者向けの更新履歴
+description: "LifeWellのAPI、MCPサーバー、Webhook、カレンダーフィードの変更を、新しい順に日付付きで。今のAPIのバージョンは/v1です。"
+keywords: [lifewell api changelog, lifewell api changes, api versions, 開発者向けの更新履歴]
 topics: [developers, changelog]
 sidebar_position: 8
 last_update:
-  date: 2026-11-19
-  author: The LifeWell team
+  date: 2026-12-26
+  author: LifeWellチーム
 ---
 
-# 開発者向け変更履歴
+# 開発者向けの更新履歴
 
-LifeWell API、MCPサーバー、Webhook、カレンダーフィードの変更を、新しい順に記録します。APIのバージョンはURLの`/v1`に含まれ、[OpenAPIファイル](./api.md#where-is-the-full-reference)には、そのURLのバージョンが記述されています。
+LifeWell API、MCPサーバー、Webhook、カレンダーフィードの変更を、すべて、新しい順に載せています。APIのバージョンは、アドレスの一部です。今は`/v1`で、[OpenAPIファイル](./api.md#where-is-the-full-reference)が説明しているのは、いつでも、そのファイルが置かれているバージョンです。
 
-アプリ自体の変更は[主な変更履歴](../about/changelog.md)をご覧ください。
+アプリそのものの変更は、[アプリの更新履歴](../about/changelog.md)にあります。
+
+## 2026年12月 \{#december-2026}
+
+- **アカウント**：キーと接続中のアプリに、`account:read`を渡せるようになりました。`GET /v1/account`と、アシスタントのツール`list_account`が、名前、プラン、言語を返します。アカウントについて、ほかのことは何も返しません。
+- **予定**：予定に`with_name`が加わりました。会う相手が自分の人物の中にいないときに、入力したとおりの名前が入ります。
+- **アクセスキー**：キーが止まる1週間前に、LifeWellからメールが届くようになりました。
+- **LifeWellのアドレス**：接続ページと、削除を確認するページは、今は`https://lifewellapp.com`にあります。APIのベースURL、MCPサーバーのアドレス、自分のフィードのアドレスは、変わっていません。
+
+## 2026年11月27日 \{#27-november-2026}
+
+- **カレンダーフィード**：フィードに、予定の繰り返しがすべて入るようになりました。人物の生年月日から出した誕生日も入ります。
+
+## 2026年11月26日 \{#26-november-2026}
+
+- **二重にならない送り直し**：何かを追加するすべてのリクエストで、`Idempotency-Key`が使えます。24時間以内なら、同じ値と同じ本文に、最初の記録が返ります。
+
+## 2026年11月20日 \{#20-november-2026}
+
+- **Webhook**：一つのメッセージが8回失敗しても、そのアドレスがオフになることはなくなりました。アドレスがオフになるのは、`410 Gone`が返ったときと、5日間一つも届かなかったときです。
+- **エラー**：LifeWell自身の規則が断ったものには、`409`か、理由の分かるほかの`4xx`を返します。以前は`500`でした。
 
 ## 2026年11月19日
 
-- LifeWellで、アクセストークン（設定 → ほかのアプリ）、OpenAPIファイルを含む`/v1` API、AIアシスタント向けMCPサーバー、Webhook、カレンダーフィード、二段階認証（設定 → セキュリティ）を有効にしました。
+- LifeWellで、次のものが使えるようになりました。アクセスキー（設定 → ほかのアプリ）、`/v1`のAPIとそのOpenAPIファイル、AIアシスタントのためのMCPサーバー、Webhook、カレンダーフィード、2段階認証（設定 → セキュリティ）です。

@@ -1,0 +1,29 @@
+{
+  "card": "C’est celle à confier à un enfant qui veut une courte quête, quand vous voulez lire ensuite ce qu’il a travaillé.",
+  "title": "LearnQuest, pour s’entraîner en petites quêtes",
+  "intro": "LearnQuest propose de courtes quêtes aux enfants de 1 à 15 ans. On rejoint une classe avec un seul code, et les parents lisent chaque semaine ce qui a été travaillé.",
+  "sections": [
+    {
+      "heading": "À qui s’adresse LearnQuest ?",
+      "body": "Aux enfants de 1 à 15 ans, à la maison ou en classe."
+    },
+    {
+      "heading": "Comment un élève rejoint-il une classe ?",
+      "body": "Avec un seul code de classe. Aucune adresse e-mail n’est nécessaire."
+    },
+    {
+      "heading": "Que lisent les parents ?",
+      "body": "Un carnet hebdomadaire de ce que chaque enfant a travaillé."
+    },
+    {
+      "heading": "Quelle place occupe LearnQuest à côté de LifeWell ?",
+      "body": "Dans LifeWell, votre enfant peut avoir sa fiche, avec des photos, des notes et les souvenirs que vous voulez garder. Les quêtes, les indices et le carnet de la semaine sont dans LearnQuest."
+    }
+  ],
+  "facts": [
+    "learnquest-1",
+    "learnquest-2",
+    "learnquest-3",
+    "learnquest-4"
+  ]
+}

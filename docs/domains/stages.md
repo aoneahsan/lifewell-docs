@@ -1,6 +1,6 @@
 ---
-title: "Life stages: cycle, pregnancy and early years"
-description: Cycle, trying to conceive, ovulation, PCOS, menopause, pregnancy and a child's early years — the six screens one profile answer decides you see.
+title: "Life stages: cycle, baby and the early years"
+description: Cycle, trying to conceive, ovulation, PCOS, menopause and breastfeeding, the six screens one profile answer decides, and a child's feeds, sleep and growth.
 keywords: [lifewell cycle tracking, period tracker, fertility, menopause, baby tracker, growth chart]
 topics: [domains, stages]
 sidebar_position: 8
@@ -9,7 +9,7 @@ sidebar_label: "Life stages"
 
 # Life stages
 
-The area that covers the parts of a life that are not the same every year.
+The area that covers the parts of a life that are not the same every year. Pregnancy has no screen of its own.
 
 ## The six that depend on who you are
 
@@ -32,28 +32,34 @@ if you go to it directly.
 
 ## Cycle
 
-`/period` records days and predicts the next one from **your** history rather than from a 28-day assumption.
-Predictions carry their own caveat on the page: a cycle that varies produces a prediction that varies, and the
-app says so instead of presenting a date as a fact.
+`/period` records days and, once you have recorded three periods, estimates the next one from **your** history rather
+than from a 28-day assumption. `/fertility` and `/health/ovulation` read the same record. Every estimate carries its own
+caveat on the page: a cycle that varies produces an estimate that varies, and the app says so instead of presenting a
+date as a fact. It is not a contraceptive method and must not be used as one.
 
 ## Baby
 
 `/baby` holds a child's early record, and it is per child rather than one merged list:
 
-- **Feeds** — `/baby/feeding`
+- **Feeds** — `/baby/feeding`, and `/health/breastfeeding` for the side and the time
 - **Sleep** — `/baby/sleep`
 - **Nappies** — `/baby/diapers`
-- **Growth** — `/baby/growth`, plotted rather than tabulated
-- **Milestones** — `/baby/milestones`
+- **Growth** — `/baby/growth`, plotted, with the numbers behind the chart in a table
+- **Milestones** — `/baby/milestones`, recorded when they happen, never ticked off a list
 
-The saved growth chart uses the WHO reference table within LifeWell. The former public `/tools/child-growth` URL now redirects to the [ZTools child growth calculator](https://ztools.zaions.com/child-growth-percentile-calculator).
+The growth chart reads weight and length against the WHO Child Growth Standards, which cover birth to five years. Head
+size is plotted with no reference band. LifeWell plots what you measured and does not interpret it. The former public
+`/tools/child-growth` address redirects to the
+[ZTools child growth calculator](https://ztools.zaions.com/child-growth-percentile-calculator).
 
 ## Baby names
 
-[`/baby-names`](https://lifewellapp.com/baby-names) is a public page. It needs no account and stores
-nothing about you.
+[`/baby-names`](https://lifewellapp.com/baby-names) is a public page: names from eighteen naming traditions, each with
+its origin and its literal meaning where one is known, and no rankings. It needs no account and stores nothing about you.
 
 ## Sharing a stage with someone
 
-A partner or a family member can be given read access to part of this area rather than all of it. That is a
-sharing decision rather than a life-stage one — see [Sharing](./sharing.md).
+A partner or a family member who is connected to you can be given a level for part of this area rather than all of it:
+the cycle, the basal temperature, a baby's log or the growth charts. They open it on the page of your connection, and a
+note on a day of your cycle is never in it. That is a sharing decision rather than a life-stage one — see
+[Sharing](./sharing.md#a-level-for-a-connected-person).

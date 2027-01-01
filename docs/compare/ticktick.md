@@ -1,10 +1,10 @@
 ---
 sidebar_position: 21
 title: Moving from TickTick to LifeWell
-description: "How to move from TickTick to LifeWell, and what each one costs, checked 2026-12-20. TickTick holds tasks, habits and a calendar; LifeWell has no task list."
+description: "How to move from TickTick to LifeWell, and what each one costs, checked 2026-12-31. TickTick holds tasks, habits and a calendar; LifeWell has no task list."
 topics: [comparison]
 last_update:
-  date: 2026-12-20
+  date: 2026-12-31
   author: The LifeWell team
 ---
 
@@ -12,15 +12,15 @@ last_update:
 
 TickTick puts tasks, habits and a calendar in one app on every platform, free, with a yearly Premium. LifeWell has no task list.
 
-LifeWell's calendar is for the people in it, and those people carry memories, a tree and health records.
+LifeWell's calendar is for the people in it, and those people carry memories, medicines and a place in the tree.
 
-Last checked 2026-12-20. Both, row by row: [LifeWell and TickTick](https://lifewellapp.com/compare/ticktick).
+Last checked 2026-12-31. Both, row by row: [LifeWell and TickTick](https://lifewellapp.com/compare/ticktick).
 
 ## Using TickTick and LifeWell together
 
 1. [Sign in](/getting-started/first-run).
 2. Find the TickTick lists that are really about family — a parent's medicines, a child's appointments — and add those people in [People](/domains/people).
-3. Move a family list's dated items to the LifeWell [calendar](/features/calendar-and-appointments). The month view shows them with everything else dated in your record.
+3. Move a family list's dated items to the LifeWell [calendar](/features/calendar-and-appointments). The month view shows them with birthdays, cycle days and medication.
 4. If a list was someone's medicines, put them in [health](/domains/health) instead, with the dose, the schedule and a [reminder](/features/reminders).
 5. Habits and tasks stay in TickTick.
 

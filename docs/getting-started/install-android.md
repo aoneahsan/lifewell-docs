@@ -23,7 +23,7 @@ signs in against the same account, so what you write on the phone is on the lapt
 | Version series this documentation covers | **3.x** |
 
 A device below Android 9 cannot install it. That floor is a build setting rather than a policy, and it is
-stated here because Play will simply hide the listing rather than explaining why.
+stated here because Play hides the listing rather than explaining why.
 
 ## What the Android build adds
 
@@ -32,16 +32,18 @@ stated here because Play will simply hide the listing rather than explaining why
   inbox. See [Reminders](../features/reminders.md).
 - **Native sign-in and session storage.** The session lives in the platform keystore rather than in browser
   storage.
+- **Location recording**, which stays off until you turn it on, and a **Contacts** button beside every phone number.
+
+The whole list is on [Android](../platforms/android.md#what-the-android-build-adds).
 
 ## What it does not ask for
 
 The app declares a deliberately small set of permissions, and each one is explained inside the app at
 `/permissions`. Nothing asks for SMS or call logs, contacts are asked for only when you press Contacts beside a phone
-number (see the Android permissions table), and the reminder engine never requests the
-exact-alarm permission — a reminder is scheduled inexactly on purpose, because the exact one is reserved by
-Google for alarm clocks and calendars.
+number, and the reminder engine never requests the exact-alarm permission — a reminder is scheduled inexactly on purpose,
+because the exact one is reserved by Google for alarm clocks and calendars.
 
-The full picture, including what changed from 2.x, is on [Android](../platforms/android.md).
+The whole table is on [Android](../platforms/android.md#permissions).
 
 ## Updating
 

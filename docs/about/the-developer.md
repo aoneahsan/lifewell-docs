@@ -15,7 +15,7 @@ The team is direct about what the product cannot do:
 - **Questions go to one inbox**, and the LifeWell team reads everything sent there.
 - **Not everything is built.** Several things in this documentation say plainly that they are not, and that is
   better than a page describing something that does not exist.
-- **There is no schedule.** Where something is planned, this documentation says planned rather than *soon*.
+- **There is no schedule.** Where something is not built, this documentation says *not built* rather than *soon*.
 
 ## Contact
 

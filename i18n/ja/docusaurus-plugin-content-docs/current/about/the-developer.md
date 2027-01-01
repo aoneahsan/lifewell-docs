@@ -1,31 +1,31 @@
 ---
 title: LifeWellを作っている人
-description: "LifeWell は LifeWell チームが作り、保守しています。質問を読むのは誰か、まだできていないものは何か、そしてこのドキュメントがそれを率直に書く理由。"
-keywords: [lifewell team, who builds lifewell, contact lifewell, lifewell support, 開発チーム]
+description: "LifeWellを作り、手入れしているのはLifeWellチームです。質問を読むのは誰か、まだ作っていないものは何か、なぜはっきり書くのか。"
+keywords: [lifewell team, who builds lifewell, contact lifewell, lifewell support, LifeWellチーム]
 topics: [about]
 sidebar_position: 1
 ---
 
 # LifeWellを作っている人
 
-**LifeWellチーム**が、LifeWellとこのドキュメントを開発・保守しています。
+LifeWellとこのドキュメントを作り、手入れしているのは、**LifeWellチーム**です。
 
-できないことも率直に伝えます。
+チームは、この製品にできないことも、はっきり言います。
 
-- **質問は1つの窓口に届きます。** LifeWellチームはそこに届いたメッセージをすべて読みます。
-- **まだ完成していないものがあります。** このドキュメントには未完成と明記したものがあります。存在しない機能を説明するより、そのほうが正確です。
-- **公開時期は約束しません。** 計画段階のものは、*まもなく*ではなく計画中と書きます。
+- **質問が届く先は、一つです**。そこに送られたものは、LifeWellチームがすべて読みます。
+- **すべてができているわけではありません**。このドキュメントには、作っていないとはっきり書いたところがいくつもあります。ないものを説明するページより、そのほうがよいと考えています。
+- **予定表はありません**。作っていないものについて、このドキュメントは、「まもなく」ではなく「作っていません」と書きます。
 
-## 連絡先
+## お問い合わせ
 
-アプリの[お問い合わせ](https://lifewellapp.com/contact)または[サポート](https://lifewellapp.com/support)から連絡できます。
+アプリの[`/contact`](https://lifewellapp.com/contact)か、[`/support`](https://lifewellapp.com/support)からどうぞ。
 
-## 協力する
+## 参加する
 
-テスト、文章、デザインの確認、まだ誰も気付いていないことなどに協力したい場合は、[参加する](https://lifewellapp.com/get-involved)をご覧ください。
+手伝いたいときの入り口は、[`/get-involved`](https://lifewellapp.com/get-involved)です。実際に試すこと、文章、デザインを見る目。まだ誰も思いついていないことでも、かまいません。
 
 ## このドキュメント
 
-アプリと並行して[公開リポジトリ](https://github.com/aoneahsan/lifewell-docs)で執筆・保守しています。各ページの末尾に編集リンクがあります。誤りを見つけたら、そのリンクから知らせるのが最短です。詳しくは[協力について](./contributing.md)をご覧ください。
+アプリと並べて、[公開リポジトリ](https://github.com/aoneahsan/lifewell-docs)で書き、手入れしています。どのページにも、いちばん下に編集のリンクがあります。ここのページに間違いがあれば、そのリンクが、知らせるいちばんの近道です。[このドキュメントへの協力](./contributing.md)をご覧ください。
 
-アプリ本体のソースコードは公開されていません。
+アプリそのもののソースコードは、公開していません。

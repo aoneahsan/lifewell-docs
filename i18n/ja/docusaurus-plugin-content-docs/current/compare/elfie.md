@@ -1,45 +1,45 @@
 ---
 sidebar_position: 32
 title: ElfieからLifeWellへ移る
-description: "ElfieからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。Elfie は健康習慣にコインを出し、LifeWell は素朴な記録を残します。"
+description: "ElfieからLifeWellへ移る手順と料金。2026年12月31日確認。健康によい行動でコインがもらえるアプリから、飾らない記録へ。"
 topics: [comparison]
 last_update:
-  date: 2026-12-20
-  author: The LifeWell team
+  date: 2026-12-31
+  author: LifeWellチーム
 ---
 
 # ElfieからLifeWellへ移る
 
-Elfieはバイタルや服薬を記録する無料アプリで、健康に関する行動ごとにコインを受け取れます。特典が測定を続ける助けになるなら、使い続ける理由になります。
+Elfieは、健康の測定値と薬を記録する無料のアプリで、健康によい行動をするたびにコインがもらえます。ごほうびがあるから測り続けられるのなら、使う理由として十分です。
 
-LifeWellは健康行動にコインや連続記録の特典を付けません。健康記録を人、思い出、予定とともに静かに保管します。任意の紹介ポイントは健康記録とは別の仕組みです。
+LifeWellは、健康のための行動にコインも連続記録も付けません。大切な人、思い出、予定のそばに、静かな健康の記録を残します。人を招待すると付くポイントは、使うかどうかを選べるもので、健康の記録とは別です。
 
-最終確認日：2026-12-20。比較は[LifeWellとElfie](https://lifewellapp.com/compare/elfie)をご覧ください。
+最終確認：2026年12月31日。アプリにある比較：[LifeWellとElfie](https://lifewellapp.com/compare/elfie)。
 
 ## 測定値を移す
 
-1. [サインイン](/getting-started/first-run)します。
-2. 血圧は[健康](/domains/health)のトラッカーにあります。残したい値を入力してください。同じ日の2回目の測定値は1回目を置き換えます。
-3. 薬と服用予定を追加します。服薬の[リマインダー](/features/reminders)は初期状態で有効です。
-4. 親を支えている場合、予定に相手を記録できるので、誰の健診か[カレンダー](/features/calendar-and-appointments)で分かります。
-5. コインが継続の助けになるならElfieを残してください。LifeWellは医療上の助言を提供しません。
+1. [ログイン](/getting-started/first-run)します。
+2. 血圧は、[健康](/domains/health)にある記録ツールの一つです。残しておきたい測定値を入れてください。同じ日の二つ目の測定値は、一つ目と入れ替わります。
+3. 薬を、飲む時刻と一緒に追加します。LifeWellの受信箱で知らせてほしいときは、その薬の「この薬を知らせる」にチェックを入れます。[初めはオフです](/features/reminders)。
+4. 親の世話をしているなら、予定の名前に誰の健診かを書いておくと、[カレンダー](/features/calendar-and-appointments)で見分けられます。
+5. コインが続ける力になっているなら、Elfieを残しておいてください。LifeWellは医療上の助言ではありません。
 
-## ElfieとLifeWellの比較
+## ElfieとLifeWellを並べて
 
 | 機能 | LifeWell | Elfie |
 |---|---|---|
-| 薬、健康状態、検査結果の記録 | あり | 一部あり（<a href="https://www.elfie.co/" target="_blank" rel="noopener noreferrer nofollow">出典</a>） |
-| ずっと無料で使えるプラン | あり | あり（<a href="https://www.elfie.co/" target="_blank" rel="noopener noreferrer nofollow">出典</a>） |
-| 家族で使う1つのプラン | あり | 一部あり（<a href="https://www.elfie.co/" target="_blank" rel="noopener noreferrer nofollow">出典</a>） |
+| 薬、病気、検査結果の記録 | あり | 一部あり（<a href="https://www.elfie.co/" target="_blank" rel="noopener noreferrer nofollow">相手のページ</a>） |
+| ずっと無料で使えるプラン | あり | あり（<a href="https://www.elfie.co/" target="_blank" rel="noopener noreferrer nofollow">相手のページ</a>） |
+| 家族で使う一つのプラン | あり | 一部あり（<a href="https://www.elfie.co/" target="_blank" rel="noopener noreferrer nofollow">相手のページ</a>） |
 
-Elfieのホームページには、人物ごとの記録、家系図、思い出、声での入力、共有リンク、予定、メモ、データのダウンロード、Androidアプリへの言及がありませんでした。
+Elfieのトップページは、一人ひとりの記録、家系図、思い出、声での記録、共有リンク、予定、メモ、データのダウンロード、Androidアプリに触れていませんでした。
 
 ## 料金
 
-| プラン | 価格 | 出典 |
+| プラン | 料金 | 出典 |
 |---|---|---|
-| Elfie | 無料（すべての利用者と家族が無料） | <a href="https://www.elfie.co/" target="_blank" rel="noopener noreferrer nofollow">出典</a> |
+| Elfie | 無料（すべての人が無料。家族も無料） | <a href="https://www.elfie.co/" target="_blank" rel="noopener noreferrer nofollow">相手のページ</a> |
 
-LifeWellのプランは[プランページ](https://lifewellapp.com/plans)をご覧ください。
+LifeWellのプラン：[プランのページ](https://lifewellapp.com/plans)。
 
-Elfieのページ：<a href="https://www.elfie.co/" target="_blank" rel="noopener noreferrer nofollow">ElfieのWebサイト</a>。
+Elfieについては、<a href="https://www.elfie.co/" target="_blank" rel="noopener noreferrer nofollow">Elfieのサイト</a>をご覧ください。

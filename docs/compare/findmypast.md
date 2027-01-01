@@ -4,7 +4,7 @@ title: Moving from Findmypast to LifeWell
 description: "How to move from Findmypast to LifeWell, and what each one costs, checked 2026-12-22. Findmypast searches British and Irish records; LifeWell does no research."
 topics: [comparison]
 last_update:
-  date: 2026-12-22
+  date: 2026-12-26
   author: The LifeWell team
 ---
 
@@ -18,9 +18,9 @@ Last checked 2026-12-22. Both products on one page: [LifeWell and Findmypast](ht
 
 ## Starting from a Findmypast tree
 
-1. [Sign in](/getting-started/first-run). Yourself first.
-2. Take the most recent generations from your Findmypast tree and add them in [People](/domains/people), one at a time. LifeWell has no import.
-3. Join them up, and the [family tree](/domains/people) follows.
+1. [Sign in](/getting-started/first-run). You are in the tree from the start.
+2. Take the most recent generations from your Findmypast tree and add them in [People](/domains/people). LifeWell reads no family tree file; its import page takes a list of names and nothing else.
+3. Say how each one is related to you, and the [family tree](/domains/people) follows.
 4. What the archive cannot tell you — the wedding photograph, the house on the corner — goes into [Memories](/domains/memories) with a date and a place.
 5. The censuses, parish registers and newspapers stay a Findmypast subscription.
 

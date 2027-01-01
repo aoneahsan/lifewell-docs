@@ -1,7 +1,7 @@
 ---
 title: "LifeWell no iOS: removido por enquanto"
-description: "O iOS foi removido do LifeWell em 2026-07-16: não há app para iPhone, nem versão no TestFlight, nem lista de espera. Ele volta quando existir uma conta Apple Developer."
-keywords: [lifewell ios, aplicativo iphone, ipad, apple, suporte ios]
+description: "O iOS foi removido do LifeWell em 16/07/2026: não há aplicativo para iPhone, versão no TestFlight nem lista de espera. Volta com uma conta da Apple."
+keywords: [LifeWell iOS, aplicativo para iPhone, iPad, Apple, suporte a iOS]
 topics: [platforms, ios]
 sidebar_position: 3
 sidebar_label: "iOS"
@@ -9,22 +9,22 @@ sidebar_label: "iOS"
 
 # iOS
 
-**iOS: removido em 16 de julho de 2026 — só voltará quando houver uma conta Apple Developer.**
+**iOS: removido em 16/07/2026; volta quando existir uma conta Apple Developer.**
 
 ## O que isso significa
 
-Não há aplicativo para iPhone ou iPad, versão TestFlight ou lista de espera. A plataforma iOS foi retirada por inteiro do projeto: a pasta, a dependência e os comandos de compilação foram removidos, não apenas desativados.
+Não há aplicativo para iPhone ou iPad, não há versão no TestFlight e não há lista de espera. A plataforma iOS foi removida do projeto por inteiro: a pasta da plataforma, a dependência e os comandos de compilação foram eliminados, não apenas desativados.
 
-O motivo é simples e não é técnico. Publicar na App Store exige uma conta Apple Developer paga, e não há uma. Criar um aplicativo iOS que não pudesse ser distribuído não colocaria o produto nas mãos de ninguém.
+O motivo é simples e não é técnico. Publicar na App Store exige uma conta paga de desenvolvedor da Apple, e não existe uma. Criar um aplicativo iOS que não pode ser distribuído seria um trabalho sem ninguém para usá-lo no fim.
 
 ## O que usar no lugar
 
-**O aplicativo web.** [lifewellapp.com](https://lifewellapp.com) funciona no Safari do iPhone e do iPad, com a mesma conta e o mesmo registro.
+**O aplicativo web.** O endereço [lifewellapp.com](https://lifewellapp.com) funciona no Safari de um iPhone e de um iPad, e é o mesmo aplicativo, com o mesmo registro.
 
-Adicione o site à tela inicial para ter um ícone e uma janela em tela cheia. O que falta em comparação com a versão nativa são os lembretes locais: no Android, eles são agendados pelo sistema operacional; o Safari não oferece o mesmo recurso.
+Adicione-o à tela inicial, e ele ganha um ícone e uma janela em tela cheia. O que falta em comparação com o aplicativo Android, entre outras coisas um lembrete que chega com o LifeWell fechado, está listado em [Web](./web.md#what-the-web-build-does-not-have).
 
-## Se o iOS voltar
+## Se ele voltar
 
-Adicionar o iOS novamente depende de uma decisão do proprietário. Se uma conta Apple Developer for criada, esta página indicará isso e a versão em que o aplicativo voltou.
+Trazer o iOS de volta é uma decisão do proprietário, não algo que acontece em silêncio. Se um dia houver uma conta de desenvolvedor da Apple, esta página dirá isso e informará em que versão ele chegou.
 
-Até lá, qualquer outra menção a suporte para iOS — em um artigo antigo, uma captura de tela ou uma versão anterior desta documentação — está desatualizada.
+Até lá, considere desatualizada qualquer outra menção ao suporte a iOS, seja em um artigo antigo, em uma captura de tela antiga ou em uma versão anterior desta documentação.

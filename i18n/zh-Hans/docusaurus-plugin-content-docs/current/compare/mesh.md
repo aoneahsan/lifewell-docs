@@ -1,49 +1,50 @@
 ---
 sidebar_position: 14
 title: 从 Mesh 转到 LifeWell
-description: "了解如何从 Mesh 转到 LifeWell、两者的区别和费用。核查日期：2026-12-20。Mesh 维护庞大的人脉；LifeWell 保存身边的人。"
+description: "从 Mesh 转到 LifeWell 的步骤和价格，2026-12-31 核对。Mesh 维系广阔的人脉；LifeWell 记下您亲近的人。"
 topics: [comparison]
 last_update:
-  date: 2026-12-20
+  date: 2026-12-31
   author: LifeWell 团队
 ---
 
 # 从 Mesh 转到 LifeWell
 
-Mesh 用来维系庞大的职业人脉。它从邮件、LinkedIn 和日历导入联系人，关注他们的生活动态，并提醒您何时重新联系；另有 macOS、Windows 和 iOS 应用。
+Mesh 帮您维系广阔的职业人脉。它从邮件、LinkedIn 和日历导入联系人，留意他们的近况，告诉您什么时候该重新联系；macOS、Windows、Android 和 iOS 上都有应用。
 
-LifeWell 记录的是家人与朋友，而不是职业人脉。回忆和健康记录放在每个人名下，免费方案无需信用卡。
+LifeWell 记的是家人和朋友，不是人脉。回忆、用药和预约都跟着每个人，免费方案不需要绑卡。
 
-最后核查：2026-12-20。并列对比见 [LifeWell 与 Mesh](https://lifewellapp.com/compare/mesh)。
+上次核对：2026-12-31。两者并排对照见 [LifeWell 与 Mesh](https://lifewellapp.com/compare/mesh)。
 
-## 从 Mesh 中挑出家人与朋友
+## 从 Mesh 里挑出家人和朋友
 
 1. [登录](/getting-started/first-run)。
-2. 从 Mesh 的联系人中挑出家人和亲近朋友，加入[人物](/domains/people)。
-3. 把他们重要的日期放进[日历](/features/calendar-and-appointments)，并设置[提醒](/features/reminders)。
-4. 职业人脉继续留在 Mesh。LifeWell 不读取您的邮件或 LinkedIn，也不连接外部日历。
+2. 从 Mesh 里的联系人中，只挑出家人和好朋友，添加到[人物](/domains/people)里。
+3. 对他们重要的日子放进[日历](/features/calendar-and-appointments)，每一个都配上[提醒](/features/reminders)。
+4. 职业人脉留在 Mesh。LifeWell 不读取您的邮件或 LinkedIn，也不连接任何外部日历。
 
 ## Mesh 与 LifeWell
 
 | 功能 | LifeWell | Mesh |
 |---|---|---|
-| 为生活中的每个人保存记录 | 有 | 有（<a href="https://me.sh/pricing" target="_blank" rel="noopener noreferrer nofollow">来源</a>） |
-| 带提醒的预约 | 有 | 部分支持（<a href="https://me.sh/pricing" target="_blank" rel="noopener noreferrer nofollow">来源</a>） |
-| 长期免费的方案 | 有 | 有（<a href="https://me.sh/pricing" target="_blank" rel="noopener noreferrer nofollow">来源</a>） |
+| 为生活中的每个人建一份记录 | 有 | 有（<a href="https://me.sh/pricing" target="_blank" rel="noopener noreferrer nofollow">对方页面</a>） |
+| 预约带提醒 | 有 | 有一部分（<a href="https://me.sh/pricing" target="_blank" rel="noopener noreferrer nofollow">对方页面</a>） |
+| Android 应用 | 有 | 有（<a href="https://me.sh/" target="_blank" rel="noopener noreferrer nofollow">对方页面</a>） |
+| 始终免费的方案 | 有 | 有（<a href="https://me.sh/pricing" target="_blank" rel="noopener noreferrer nofollow">对方页面</a>） |
 
-Mesh 定价页没有说明是否支持家族树、回忆、语音写入、分享链接、健康记录、笔记、下载数据、Android 应用或家庭方案。
+Mesh 的页面没有提到：家谱、回忆、说出来记一条、分享链接、健康记录、笔记、下载自己的数据、全家共用的方案。
 
-Mesh 有 iOS 应用。LifeWell 没有 iOS 应用，但可在 iPhone 的 Safari 中使用。
+Mesh 有 iOS 应用，LifeWell 没有；在 iPhone 上，它在 Safari 里使用。
 
-## Mesh 的收费
+## Mesh 要多少钱
 
 | 方案 | 价格 | 来源 |
 |---|---|---|
-| Personal | 免费（需信用卡；最多 1,000 位联系人） | <a href="https://me.sh/pricing" target="_blank" rel="noopener noreferrer nofollow">来源</a> |
-| Pro | 每月 $10（页面显示减价 50%） | <a href="https://me.sh/pricing" target="_blank" rel="noopener noreferrer nofollow">来源</a> |
-| Team | 每月每席 $40（页面显示减价 18%） | <a href="https://me.sh/pricing" target="_blank" rel="noopener noreferrer nofollow">来源</a> |
-| Enterprise | 未标价（需询价） | <a href="https://me.sh/pricing" target="_blank" rel="noopener noreferrer nofollow">来源</a> |
+| Personal | 免费（要绑定信用卡；最多 1,000 位联系人） | <a href="https://me.sh/pricing" target="_blank" rel="noopener noreferrer nofollow">对方页面</a> |
+| Pro | 每月 $10（按年扣款；按月扣款则每月 $20） | <a href="https://me.sh/pricing" target="_blank" rel="noopener noreferrer nofollow">对方页面</a> |
+| Team | 每月 $40（按席位计价，按年扣款；按月扣款则每席位每月 $49） | <a href="https://me.sh/pricing" target="_blank" rel="noopener noreferrer nofollow">对方页面</a> |
+| Enterprise | 没有写明价格（需要询问） | <a href="https://me.sh/pricing" target="_blank" rel="noopener noreferrer nofollow">对方页面</a> |
 
-LifeWell 的 Free 方案无需信用卡。付费方案见[方案页面](https://lifewellapp.com/plans)。
+LifeWell 的免费方案不需要绑卡。付费方案，见[方案页面](https://lifewellapp.com/plans)。
 
-Mesh 定价来源：<a href="https://me.sh/" target="_blank" rel="noopener noreferrer nofollow">Mesh 网站</a>。
+Mesh 的价格，以对方页面为准：<a href="https://me.sh/" target="_blank" rel="noopener noreferrer nofollow">Mesh 网站</a>。

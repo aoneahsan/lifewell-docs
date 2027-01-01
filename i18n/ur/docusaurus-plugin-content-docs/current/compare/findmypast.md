@@ -1,49 +1,49 @@
 ---
 sidebar_position: 5
-title: Findmypast سے LifeWell پر آنا
-description: "Findmypast سے LifeWell پر شجرہ کیسے لائیں، دونوں میں کیا فرق ہے اور قیمت کیا ہے۔ 2026-12-22 کو جانچا گیا۔ Findmypast برطانوی اور آئرش ریکارڈ تلاش کرتا ہے؛ LifeWell کوئی تحقیق نہیں کرتا۔"
+title: "‏Findmypast سے LifeWell پر آنا"
+description: "Findmypast سے LifeWell پر آنے کا طریقہ اور دونوں کی قیمت، 22 دسمبر 2026 کو جانچی ہوئی۔ Findmypast برطانوی اور آئرش ریکارڈ کا ہے؛ LifeWell تحقیق نہیں کرتا۔"
 topics: [comparison]
 last_update:
-  date: 2026-12-22
-  author: LifeWell ٹیم
+  date: 2026-12-26
+  author: LifeWell کی ٹیم
 ---
 
 # Findmypast سے LifeWell پر آنا
 
-Findmypast برطانیہ اور آئرلینڈ کی خاندانی تاریخ کے لیے رکنیت والی خدمت ہے: مردم شماری، کلیسائی رجسٹر اور اخبارات۔ اگر آپ کے خاندان کی پرانی کہانی ان ریکارڈوں سے گزرتی ہے تو انہیں وہیں تلاش کریں۔
+Findmypast نسب نامے کی سبسکرپشن ہے جس کا مرکز برطانیہ اور آئرلینڈ ہیں: مردم شماریاں، چرچ کے رجسٹر اور پرانے اخبار۔ آپ کے خاندان کی تاریخ انہی سے گزرتی ہو، تو انہیں تلاش کرنے کی جگہ یہی ہے۔
 
-LifeWell کسی آرکائیو میں تلاش نہیں کرتا۔ یہ مفت پلان پر آپ کے موجودہ خاندان کا ریکارڈ رکھتا ہے، اور اس کا شجرہ صرف انہی لوگوں کو دکھاتا ہے جنہیں آپ شامل کریں۔
+LifeWell کسی ذخیرے میں تلاش نہیں کرتا۔ یہ آج کے خاندان کا ریکارڈ رکھتا ہے، مفت پلان پر، اور اس کا شجرہ صرف وہی لوگ دکھاتا ہے جو آپ درج کریں۔
 
-آخری جانچ 2026-12-22 کو ہوئی۔ ایک صفحے پر دونوں: [LifeWell اور Findmypast](https://lifewellapp.com/compare/findmypast)۔
+آخری جانچ: 22 دسمبر 2026۔ دونوں پروڈکٹس ایک ہی صفحے پر: [LifeWell اور Findmypast](https://lifewellapp.com/compare/findmypast)۔
 
-## Findmypast کے شجرے سے آغاز {/* #starting-from-a-findmypast-tree */}
+## Findmypast کے شجرے سے شروعات \{#starting-from-a-findmypast-tree}
 
-1. [سائن اِن کریں](/getting-started/first-run)۔ پہلے اپنا اندراج کریں۔
-2. Findmypast کے شجرے کی حالیہ نسلوں کو ایک ایک کر کے [لوگوں](/domains/people) میں شامل کریں۔ LifeWell میں براہ راست درآمد نہیں ہے۔
-3. ان کے باہمی رشتے جوڑیں تو [خاندانی شجرہ](/domains/people) بن جاتا ہے۔
-4. جو بات آرکائیو نہیں بتا سکتا، جیسے شادی کی تصویر یا گلی کے کونے والا گھر، اسے تاریخ اور جگہ کے ساتھ [یادوں](/domains/memories) میں رکھیں۔
-5. مردم شماری، کلیسائی رجسٹر اور اخبارات Findmypast کی رکنیت میں ہی رہیں گے۔
+1. [سائن اِن کریں](/getting-started/first-run)۔ آپ خود شروع ہی سے شجرے میں ہیں۔
+2. Findmypast والے شجرے سے سب سے نئی نسلیں لیں اور انہیں [لوگ](/domains/people) میں شامل کریں۔ LifeWell شجرے کی کوئی فائل نہیں پڑھتا؛ اس کا درآمد والا صفحہ صرف ناموں کی فہرست لیتا ہے، اور کچھ نہیں۔
+3. بتائیں کہ ہر شخص آپ کا کیا لگتا ہے، اور [خاندانی شجرہ](/domains/people) خود بن جاتا ہے۔
+4. جو باتیں وہ ذخیرہ نہیں بتا سکتا — شادی کی تصویر، نکڑ والا گھر — وہ تاریخ اور جگہ کے ساتھ [یادیں](/domains/memories) میں جاتی ہیں۔
+5. مردم شماریاں، چرچ کے رجسٹر اور پرانے اخبار Findmypast کی سبسکرپشن ہی میں رہتے ہیں۔
 
-## دونوں کیا پیش کرتے ہیں {/* #what-each-one-offers */}
+## دونوں میں کیا ملتا ہے \{#what-each-one-offers}
 
-| خصوصیت | LifeWell | Findmypast |
+| سہولت | LifeWell | Findmypast |
 |---|---|---|
-| اپنا خاندانی شجرہ دکھانا | ہاں | ہاں (<a href="https://www.findmypast.co.uk/subscribe" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a>) |
-| بغیر اکاؤنٹ والے شخص سے صفحہ شیئر کرنا | ہاں | جزوی طور پر (<a href="https://www.findmypast.co.uk/family-tree" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a>) |
-| Android ایپ | ہاں | جزوی طور پر (<a href="https://www.findmypast.co.uk/subscribe" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a>) |
+| آپ کا خاندانی شجرہ بناتا ہے | ہاں | ہاں (<a href="https://www.findmypast.co.uk/subscribe" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a>) |
+| ایسے شخص کے ساتھ صفحہ شیئر کریں جس کا اکاؤنٹ نہیں | ہاں | کسی حد تک (<a href="https://www.findmypast.co.uk/family-tree" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a>) |
+| Android ایپ | ہاں | کسی حد تک (<a href="https://www.findmypast.co.uk/subscribe" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a>) |
 
-Findmypast کے رکنیت والے صفحے پر ہر شخص کا الگ ریکارڈ، یادیں، بول کر اندراج، ملاقاتیں، صحت کا ریکارڈ، نوٹس، اپنا ڈیٹا ڈاؤن لوڈ کرنا، مفت پلان یا گھرانے کا پلان درج نہیں تھا۔
+Findmypast کے سبسکرپشن والے صفحے پر یہ باتیں درج نہیں تھیں: ہر شخص کا اپنا ریکارڈ، یادیں، بول کر اندراج، ملاقاتیں، صحت کا ریکارڈ، نوٹس، اپنا ڈیٹا ڈاؤن لوڈ کرنا، مفت پلان، اور پورے گھر کا پلان۔
 
-LifeWell اپنا بنایا شجرہ چھاپ نہیں سکتا۔
+LifeWell اپنا بنایا ہوا شجرہ چھاپ نہیں سکتا۔
 
-## Findmypast کی رکنیتیں {/* #findmypasts-subscriptions */}
+## Findmypast کی سبسکرپشنز \{#findmypasts-subscriptions}
 
 | پلان | قیمت | ماخذ |
 |---|---|---|
-| Discover | £9.99 ماہانہ | <a href="https://www.findmypast.co.uk/subscribe" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
-| Explore | £10.83 ماہانہ سے (چھ ماہ کا بل دینے پر ماہانہ اوسط) | <a href="https://www.findmypast.co.uk/subscribe" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
-| Everything | £14.16 ماہانہ سے (سالانہ بل دینے پر ماہانہ اوسط) | <a href="https://www.findmypast.co.uk/subscribe" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
+| Discover | ‎£9.99 ماہانہ | <a href="https://www.findmypast.co.uk/subscribe" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
+| Explore | ‎£10.83 ماہانہ سے شروع (بل ہر چھ مہینے پر؛ یہ ایک مہینے کا حساب ہے) | <a href="https://www.findmypast.co.uk/subscribe" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
+| Everything | ‎£14.16 ماہانہ سے شروع (بل سال میں ایک بار؛ یہ ایک مہینے کا حساب ہے) | <a href="https://www.findmypast.co.uk/subscribe" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
 
-LifeWell کی قیمتیں، مفت پلان سے شروع ہو کر، [پلانز کے صفحے](https://lifewellapp.com/plans) پر ہیں۔
+LifeWell پر کیا خرچ آتا ہے، مفت پلان سے شروع، یہ [پلانز کے صفحے](https://lifewellapp.com/plans) پر ہے۔
 
-Findmypast کی ویب سائٹ: <a href="https://www.findmypast.co.uk/" target="_blank" rel="noopener noreferrer nofollow">Findmypast</a>۔
+Findmypast کے اپنے صفحے: <a href="https://www.findmypast.co.uk/" target="_blank" rel="noopener noreferrer nofollow">Findmypast کی ویب سائٹ</a>۔

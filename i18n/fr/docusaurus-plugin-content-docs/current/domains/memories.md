@@ -1,7 +1,7 @@
 ---
-title: "Souvenirs : photos, albums et légendes"
-description: "Photos, albums, un album de souvenirs et les légendes, dates et personnes qui les rendent lisibles plus tard, les fichiers restant dans votre propre Google Drive."
-keywords: [souvenirs LifeWell, album photo, carnet de souvenirs, photos Google Drive]
+title: "Souvenirs : photos, légendes et carnet"
+description: "Photos, carnet de souvenirs, et les légendes, dates et personnes qui les rendent lisibles plus tard. Les fichiers restent dans votre propre Google Drive."
+keywords: [souvenirs LifeWell, album photo, carnet de souvenirs, photos Google Drive, garder ses souvenirs]
 topics: [domains, memories]
 sidebar_position: 3
 sidebar_label: "Souvenirs"
@@ -9,37 +9,38 @@ sidebar_label: "Souvenirs"
 
 # Souvenirs
 
-Une photo sans légende ni date reste un fichier. Cet espace conserve ce qui vous permettra de la comprendre plus tard.
+Une photo sans légende ni date est un fichier. Ce domaine s’occupe de ce qui la rendra lisible plus tard.
 
 ## Photos et souvenirs \{#photos-and-memories}
 
-`/photos` est votre bibliothèque. Un souvenir peut être une photo ou un ensemble de photos, accompagné des détails qui lui donnent du sens : date, légende, lieu et personnes présentes.
+`/photos` est la bibliothèque : chaque photo, vidéo ou PDF que vous ajoutez, avec sa légende, sa date, son lieu et ses personnes. Un souvenir en réunit plusieurs autour d’un événement, d’un jour ou d’une période, et d’un lieu.
 
-Vous en créez un sous `/memories/create`. `/scrapbook` est un carnet plus libre : des choses gardées parce qu’elles méritent de l’être, sans formulaire à remplir.
+`/memories/create` en crée un avec ce que vous avez déjà : choisissez les dates, et la page propose tout ce que contient votre bibliothèque pour ces jours-là. `/scrapbook` garde les pages, chacune étant une mise en page faite à partir d’un souvenir. Ni l’un ni l’autre n’est une copie, et supprimer une page ne supprime jamais une photo.
 
-## Où se trouvent les fichiers \{#where-the-files-actually-live}
+## Où se trouvent vraiment les fichiers \{#where-the-files-actually-live}
 
 **Dans votre propre Google Drive**, pas sur nos serveurs.
 
-LifeWell demande une autorisation Drive limitée aux fichiers qu’il a lui-même créés. Il ne peut pas voir le reste de votre Drive ; c’est une limite de l’autorisation, pas une simple promesse de notre part.
+LifeWell demande une autorisation Drive qui n’atteint que les fichiers créés par LifeWell. Il ne peut pas voir le reste de votre Drive, et cela tient à l’autorisation elle-même, pas à une promesse sur notre conduite.
 
-Nous conservons une référence au fichier, pas le fichier lui-même. Concrètement :
+Nous gardons une référence au fichier, pas le fichier lui-même. En pratique :
 
-- Déconnecter Drive conserve vos légendes, dates et albums, mais rend les images inaccessibles.
-- Supprimer un fichier dans Drive efface l’image ; LifeWell garde la trace de son existence.
-- [L’exportation](../your-data/export.md) comprend les références et les légendes, pas les images elles-mêmes : leurs octets n’ont jamais été à nous.
+- Déconnecter Drive laisse intacts vos légendes, vos dates et vos souvenirs, mais les images ne sont plus accessibles.
+- Supprimer un fichier dans Drive retire l’image ; LifeWell sait toujours qu’il y en avait une.
+- L’[export](../your-data/export.md) contient les références et les légendes. Il ne contient pas les images elles-mêmes : elles n’ont jamais été à nous, nous ne pouvons donc pas les remettre.
 
-Pour le détail, voir [Où se trouve votre dossier](../your-data/where-it-lives.md).
+Tous les détails : [Où se trouve votre dossier](../your-data/where-it-lives.md).
 
-## Albums, étiquettes et personnes \{#albums-tags-and-people}
+## Souvenirs, pages et personnes \{#albums-tags-and-people}
 
-- Les **albums** regroupent les souvenirs.
-- Les **étiquettes** les relient entre eux ; une même étiquette peut aussi figurer sur une note ou un élément du carnet.
-- **Les personnes présentes sur une photo** relient le souvenir à une personne de l’espace [Proches](./people.md).
+- **Un souvenir** regroupe des photos. Chaque photo appartient à un souvenir au plus.
+- **Une page de carnet** les met en page. La même photo peut figurer sur autant de pages que vous voulez, et une page contient jusqu’à 200 éléments.
+- **Personnes présentes** relie une photo à une personne du domaine [Personnes](./people.md). Vous choisissez chacune à la main, et rien dans LifeWell ne reconnaît les visages.
 
-Ce dernier lien a une conséquence à connaître : supprimer l’espace Proches retire aussi les références aux personnes dans les photos, puisqu’elles pointeraient vers une personne disparue. L’application compte ces lignes et vous en informe. Voir [Supprimer un espace](../your-data/delete.md#delete-one-area).
+Ce dernier lien a une conséquence à connaître avant de vous en servir : supprimer **Famille et travail** retire aussi les personnes indiquées sur les photos, car chaque indication renvoie à une personne qui n’existe plus. L’application compte ces lignes dans le nombre qu’elle vous affiche ensuite, au lieu de les laisser disparaître dans un domaine que vous n’avez pas choisi. Voir [Supprimer un domaine](../your-data/delete.md#delete-one-area).
 
+## Les souvenirs sur les cartes \{#maps-over-memories}
 
-`/maps/memories` montre les liens entre un souvenir, sa date, le nom du lieu et les autres enregistrements associés. Le lieu est le nom que vous avez saisi, pas des coordonnées déduites de la photo par LifeWell. Cette vue lit les mêmes enregistrements, sans créer de copie géographique.
+`/maps/memories` montre les liens entre un souvenir, sa date, le nom de son lieu et les éléments qui s’y rattachent. Un lieu est ici le nom que vous avez saisi, pas des coordonnées déduites de la photo par LifeWell. La page lit les mêmes lignes ; il n’y a pas de seconde copie géographique.
 
 Pour voir comment un souvenir se relie à ses personnes, à sa date et à son lieu, lisez [Cartes et lieux](../features/maps.md).

@@ -1,49 +1,49 @@
 ---
 sidebar_position: 9
 title: "الانتقال من Remento إلى LifeWell"
-description: "حفظ قصص Remento بجانب الأشخاص في LifeWell، والفروق والتكلفة. روجعت في 2026-12-20. يحوّل Remento صوت أحد الوالدين إلى كتاب، أما LifeWell فيحفظ الذكريات."
+description: "كيفية الانتقال من Remento إلى LifeWell، وتكلفة كل منهما في 31 ديسمبر 2026. يحوّل Remento صوت أحد الوالدين إلى كتاب، ويحفظ LifeWell الذكريات."
 topics: [comparison]
 last_update:
-  date: 2026-12-20
+  date: 2026-12-31
   author: فريق LifeWell
 ---
 
 # الانتقال من Remento إلى LifeWell
 
-يهتم Remento بصوت أحد الوالدين. يرسل أسئلة صوتية بلا تطبيق أو تسجيل دخول، ويحوّل كل تسجيل إلى فصل مكتوب، ثم يطبع كتاباً بغلاف صلب ورمز QR يشغّل الصوت.
+محور Remento صوت أحد الوالدين. يرسل أسئلة صوتية دون تطبيق أو تسجيل دخول، ويحوّل كل تسجيل إلى فصل مكتوب، ويطبع كتابًا بغلاف مقوّى ومعه رمز QR يشغّل الصوت.
 
-LifeWell ليس مشروع كتاب؛ إنه مكان مجاني للأشخاص وذكرياتهم والشجرة والمواعيد.
+LifeWell ليس مشروع كتاب. إنه مكان مجاني واحد للأشخاص وذكرياتهم والشجرة والمواعيد.
 
-آخر مراجعة في 2026-12-20. [LifeWell وRemento بالمصادر](https://lifewellapp.com/compare/remento).
+آخر تحقق: 31 ديسمبر 2026. كل حقيقة هنا موجودة أيضًا في [LifeWell وRemento](https://lifewellapp.com/compare/remento).
 
 ## بعد كتابة الفصول \{#after-the-chapters-are-written}
 
-1. نزّل التسجيلات والصور من Remento؛ يتيح لك إخراجها وهي النسخ الأصلية.
-2. [سجّل الدخول إلى LifeWell](/getting-started/first-run) وأضف الوالد الذي روى القصص في [الأشخاص](/domains/people).
-3. أنشئ [ذكرى](/domains/memories) لكل فصل تريده بجانبه، مع الصور والتاريخ.
-4. للقصص الجديدة يسجل Speak الكلام ويكتبه. يبقى التسجيل خاصاً بك حتى تحذفه.
-5. احتفظ بـRemento للكتاب المطبوع ورمز QR الذي يشغّل الصوت.
+1. تُنزَّل التسجيلات والصور من Remento. فهو يتيح إخراجها، وهي النسخ الأصلية.
+2. [تسجيل الدخول إلى LifeWell](/getting-started/first-run)، ثم إضافة من روى الحكايات من والديك في [الأشخاص](/domains/people).
+3. تُنشأ [ذكرى](/domains/memories) لكل فصل يستحق أن يكون إلى جانب صاحبه، مع الصور والتاريخ.
+4. للحكايات الجديدة، يسجّل «إدخال بالصوت» ما يُقال ويكتبه. ويبقى التسجيل خاصًا بك إلى حين حذفه.
+5. يبقى Remento للكتاب المطبوع ورمز QR الذي يشغّل الصوت.
 
 ## Remento وLifeWell \{#remento-and-lifewell}
 
 | الميزة | LifeWell | Remento |
 |---|---|---|
-| ذكريات بصورة وتاريخ ومكان | نعم | جزئياً (<a href="https://www.remento.co/" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a>) |
-| تتحدث فيُكتب كلامك | نعم | نعم (<a href="https://www.remento.co/" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a>) |
+| ذكريات مع صورة وتاريخ ومكان | نعم | جزئيًا (<a href="https://www.remento.co/" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a>) |
+| كلام بصوتك يُكتب لك | نعم | نعم (<a href="https://www.remento.co/" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a>) |
 | تنزيل بياناتك | نعم | نعم (<a href="https://www.remento.co/" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a>) |
 | تطبيق Android | نعم | لا (<a href="https://www.remento.co/" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a>) |
-| خطة واحدة للأسرة | نعم | جزئياً (<a href="https://www.remento.co/" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a>) |
+| خطة واحدة لأهل البيت | نعم | جزئيًا (<a href="https://www.remento.co/" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a>) |
 
-لم تذكر صفحة Remento الرئيسية سجلاً لكل شخص أو شجرة عائلة أو روابط مشاركة أو مواعيد أو سجلات صحية أو ملاحظات أو خطة مجانية.
+لم تذكر صفحة Remento الرئيسية سجلًا لكل شخص، ولا شجرة عائلة، ولا روابط مشاركة، ولا مواعيد، ولا سجلات صحية، ولا ملاحظات، ولا خطة مجانية.
 
-لا يطبع LifeWell كتاباً أو شجرة.
+لا يطبع LifeWell كتابًا ولا شجرة.
 
-## رسوم Remento \{#what-remento-charges}
+## تكلفة Remento \{#what-remento-charges}
 
 | الخطة | السعر | المصدر |
 |---|---|---|
-| Life Story Book | ‎$84 للسنة الأولى ضمن عرض العطلات الحالي (المعتاد ‎$99) مع كتاب واحد بغلاف صلب؛ التجديد ‎$99 سنوياً أو ‎$12 شهرياً، والكتاب الإضافي ‎$69 | <a href="https://www.remento.co/" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
+| Life Story Book | ‎$99 سنويًا (السنة الأولى مع كتاب واحد بغلاف مقوّى؛ التجديد ‎$99 سنويًا أو ‎$12 شهريًا) | <a href="https://www.remento.co/" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
 
-لدى LifeWell خطة مجانية؛ الخطط المدفوعة في [صفحة الخطط](https://lifewellapp.com/plans).
+في LifeWell خطة مجانية، والخطط المدفوعة في [صفحة الخطط](https://lifewellapp.com/plans).
 
-صفحة Remento: <a href="https://www.remento.co/" target="_blank" rel="noopener noreferrer nofollow">موقع Remento</a>.
+وهذا <a href="https://www.remento.co/" target="_blank" rel="noopener noreferrer nofollow">موقع Remento</a> نفسه.

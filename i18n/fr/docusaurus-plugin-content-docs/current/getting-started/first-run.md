@@ -1,47 +1,54 @@
 ---
-title: "Le premier lancement : cinq étapes"
-description: "Ce que LifeWell demande à la première connexion : cinq étapes courtes, la plupart facultatives, ce que change chaque réponse, et où la modifier ensuite dans les paramètres."
+title: "Le premier lancement : six étapes"
+description: "Ce que LifeWell vous demande à la première connexion : six étapes courtes, aucune question obligatoire, ce que change chaque réponse et où la modifier."
 keywords: [première connexion LifeWell, configuration initiale, démarrage LifeWell]
 topics: [getting-started]
 sidebar_position: 3
-sidebar_label: "Votre première ouverture"
+sidebar_label: "Le premier lancement"
 ---
 
-# Votre première ouverture
+# Le premier lancement
 
-À la première connexion, cinq étapes vous accueillent. Deux se résument à une phrase. Aucune réponse n’est définitive : vous pourrez toutes les retrouver ensuite dans les paramètres.
+La première connexion ouvre une configuration en six étapes. Aucune de ses questions n’est obligatoire et aucune réponse n’est définitive : chacune se retrouve ensuite dans l’application.
 
-## Les cinq étapes \{#the-five-steps}
+## Les six étapes \{#the-five-steps}
 
-| Étape | Ce qui est demandé | Facultative |
-|---|---|---|
-| Bienvenue | Rien. L’écran explique à quoi sert l’application | — |
-| À propos de vous | Un nom affiché, un prénom d’usage et la manière dont vous vous définissez | Oui, les trois champs |
-| Ce qui compte | Lesquels des six espaces avec interrupteur vous souhaitez garder | Oui — si vous ne choisissez rien, les six restent actifs |
-| Rappels | Les catégories de rappels que vous souhaitez autoriser plus tard ; aucun rappel quotidien n’est créé | Oui |
-| Terminé | Rien. Vous arrivez au tableau de bord | — |
+| Étape | Ce qu’elle demande |
+|---|---|
+| **Bienvenue** | Rien. Elle annonce ce qui vient et rappelle que ce dossier est le vôtre |
+| **À votre sujet** | Comment l’application doit vous appeler, votre date de naissance, qui vous êtes, et le choix entre unités métriques et impériales |
+| **Votre téléphone** | Un numéro de téléphone, facultatif pour le moment. Si votre pays ne figure pas dans la liste, choisissez *Un autre pays* et saisissez le numéro complet |
+| **Vos priorités** | Lesquels des six domaines avec interrupteur vous voulez garder. Les six sont activés au départ |
+| **Rappels** | Les types de rappels à autoriser plus tard. Aucun rappel quotidien n’est créé |
+| **Terminé** | Rien. **Ouvrir mon dossier** mène au tableau de bord, et **Noter quelque chose** au suivi de l’eau |
+
+**Passer le reste**, sous chaque étape sauf la dernière, et **Passer la configuration**, dans l’en-tête, gardent ce que vous avez déjà répondu et terminent la configuration. Vos réponses restent aussi en place si la page se recharge : vous pouvez vous arrêter à mi-chemin et revenir.
 
 ## La réponse qui change ce que vous voyez \{#the-one-answer-that-changes-what-you-see}
 
-**La manière dont vous vous définissez** détermine si six écrans figurent au menu : cycle, conception, ovulation, SOPK, ménopause et allaitement.
+**Qui vous êtes** décide si six écrans figurent au menu : cycle, projet de grossesse, ovulation, SOPK, ménopause et allaitement.
 
-Le choix **Homme** masque ces écrans dans le menu. Toutes les autres réponses, y compris *Je préfère ne pas répondre*, les laissent visibles.
+Choisir **Homme** écarte ces parties. Toute autre réponse, y compris *Je préfère ne pas répondre*, les laisse toutes où elles sont.
 
 *Je préfère ne pas répondre* est une réponse, pas un champ vide. Elle est enregistrée, empêche l’application de vous reposer la question et laisse tout visible.
 
-Masqué ne veut pas dire supprimé. Les écrans disparaissent du menu, mais vos notes restent et leurs pages s’ouvrent directement. Vous pouvez modifier cette réponse à tout moment dans votre profil ; rien n’est supprimé dans un cas comme dans l’autre.
+Écarté ne veut pas dire supprimé. Le menu ne montre plus ces pages, vos entrées restent en place et un lien direct ouvre toujours chacune d’elles. Vous pouvez changer cette réponse à tout moment sur votre profil ; rien n’est supprimé dans un cas comme dans l’autre.
 
-## Ce qui compte \{#what-matters}
+## Votre numéro de téléphone \{#your-phone-number}
 
-La troisième étape présente les six [espaces](../domains/overview.md) dotés d’un interrupteur. En désactiver un ici revient à utiliser le même réglage dans les paramètres : il se fait discret, sans être supprimé.
+Lorsque LifeWell pourra vérifier un numéro par SMS, le numéro de téléphone deviendra obligatoire et vous devrez alors confirmer le vôtre. Aujourd’hui, il sert à une seule chose : une personne qui a déjà votre numéro et vous ajoute à sa famille apprend que vous êtes sur LifeWell, jamais votre nom ni quoi que ce soit de votre dossier. Rien n’est envoyé à ce numéro.
 
-**Vous** ne figurez pas dans cette liste, car il s’agit du compte et non d’un espace désactivable. Le Partage n’y figure pas non plus : c’est le seul espace sans interrupteur.
+## Vos priorités \{#what-matters}
+
+Cette étape présente les six [domaines](../domains/overview.md) qui ont un interrupteur. En désactiver un ici revient exactement à utiliser l’interrupteur des paramètres, avec le même effet : le domaine devient discret, rien n’est supprimé.
+
+« Vous » n’est pas dans cette liste, car il s’agit du compte et non d’un domaine que l’on peut désactiver. Le Partage n’y est pas non plus : c’est le seul domaine sans interrupteur.
 
 ## Après ces étapes \{#afterwards}
 
 Vous retrouverez toutes vos réponses à deux endroits :
 
-- **Profil** — vos noms, la manière dont vous vous définissez et vos informations médicales de base.
-- **Paramètres** — les six interrupteurs des espaces, les rappels, l’apparence et les réglages de vos informations.
+- **Profil** — votre nom, votre date de naissance et qui vous êtes, sous **Modifier les renseignements**.
+- **Paramètres** — votre numéro de téléphone, les unités, les six interrupteurs des domaines et les rappels.
 
 Aucune décision prise ici n’est irréversible.

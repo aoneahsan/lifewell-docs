@@ -1,45 +1,45 @@
 ---
 sidebar_position: 32
-title: Elfie سے LifeWell پر آنا
-description: "Elfie سے LifeWell پر ریڈنگز کیسے لائیں، دونوں میں کیا فرق ہے اور قیمت کیا ہے۔ 2026-12-20 کو جانچا گیا۔ Elfie صحت مند عادتوں پر سکے دیتا ہے؛ LifeWell ایک سادہ ریکارڈ رکھتا ہے۔"
+title: "‏Elfie سے LifeWell پر آنا"
+description: "Elfie سے LifeWell پر آنے کا طریقہ اور دونوں کی قیمت، 31 دسمبر 2026 کو جانچی ہوئی۔ Elfie صحت مند قدموں پر سکے دیتا ہے؛ LifeWell سادہ ریکارڈ رکھتا ہے۔"
 topics: [comparison]
 last_update:
-  date: 2026-12-20
-  author: LifeWell ٹیم
+  date: 2026-12-31
+  author: LifeWell کی ٹیم
 ---
 
 # Elfie سے LifeWell پر آنا
 
-Elfie جسمانی پیمائشوں اور دواؤں کی مفت ایپ ہے جو ہر صحت سے متعلق عمل پر سکے دیتی ہے۔ اگر انعامات آپ کو ریڈنگز درج کرتے رہنے میں مدد دیتے ہیں تو اسے استعمال کرنے کی یہ معقول وجہ ہے۔
+Elfie اہم جسمانی پیمائشوں اور دواؤں کی مفت ایپ ہے جو ہر صحت مند قدم پر سکے دیتی ہے۔ اگر انعام سے پیمائش کی عادت بنی رہتی ہے، تو اسے استعمال کرنے کی یہ معقول وجہ ہے۔
 
-LifeWell صحت سے متعلق کام درج کرنے پر سکے یا مسلسل دنوں کے انعام نہیں دیتا۔ یہ صحت کا خاموش ریکارڈ ہے جو آپ کی زندگی کے لوگوں، یادوں اور ملاقاتوں کے ساتھ رہتا ہے۔ اس کے اختیاری ریفرل پوائنٹس صحت کی نگرانی سے الگ ہیں۔
+LifeWell صحت کے کسی کام پر سکے یا لگاتار دنوں کا انعام نہیں دیتا۔ یہ آپ کی زندگی کے لوگوں، یادوں اور ملاقاتوں کے ساتھ صحت کا پرسکون ریکارڈ رکھتا ہے۔ اس کے دعوت والے اختیاری پوائنٹس صحت کے اندراجات سے الگ ہیں۔
 
-آخری جانچ 2026-12-20 کو ہوئی۔ ایپ میں موازنہ: [LifeWell اور Elfie](https://lifewellapp.com/compare/elfie)۔
+آخری جانچ: 31 دسمبر 2026۔ ایپ کا اپنا موازنہ: [LifeWell اور Elfie](https://lifewellapp.com/compare/elfie)۔
 
-## اپنی ریڈنگز لانا {/* #moving-your-readings */}
+## اپنی پیمائشیں ساتھ لانا \{#moving-your-readings}
 
 1. [سائن اِن کریں](/getting-started/first-run)۔
-2. بلڈ پریشر [صحت](/domains/health) میں ایک ٹریکر ہے۔ جو ریڈنگز رکھنا چاہتے ہیں درج کریں؛ ایک ہی دن کی دوسری ریڈنگ پہلی کی جگہ لے لیتی ہے۔
-3. اپنی دوائیں اور ان کے اوقات شامل کریں۔ دواؤں کی [یاد دہانیاں](/features/reminders) پہلے سے فعال ہیں۔
-4. والد یا والدہ کی دیکھ بھال کرتے ہیں؟ ملاقات میں یہ بھی درج ہوتا ہے کہ کس کے ساتھ ہے، تاکہ ان کا معائنہ [کیلنڈر](/features/calendar-and-appointments) میں واضح رہے۔
-5. اگر Elfie کے سکے آپ کے لیے مددگار ہیں تو اسے بھی رکھیں۔ LifeWell طبی مشورہ نہیں دیتا۔
+2. بلڈ پریشر [صحت](/domains/health) کا ایک ٹریکر ہے۔ جو پیمائشیں رکھنی ہوں، وہ درج کریں — ایک ہی دن کی دوسری پیمائش پہلی کی جگہ لے لیتی ہے۔
+3. اپنی دوائیں ان کے شیڈول کے ساتھ شامل کریں۔ LifeWell کے اِن باکس میں یاد دہانی چاہیے ہو، تو دوا پر ’اس کی یاد دہانی کرائیں‘ پر نشان لگائیں: [یہ شروع میں آف ہوتا ہے](/features/reminders)۔
+4. امی یا ابو کی دیکھ بھال آپ کے ذمے ہے؟ ملاقات کے نام میں ان کا نام لکھ دیں، تو ان کا معائنہ آپ کے [کیلنڈر](/features/calendar-and-appointments) پر صاف نظر آتا ہے۔
+5. سکوں ہی سے یہ سلسلہ چلتا ہو تو Elfie رہنے دیں۔ LifeWell طبی مشورہ نہیں ہے۔
 
-## Elfie اور LifeWell {/* #elfie-beside-lifewell */}
+## Elfie اور LifeWell \{#elfie-beside-lifewell}
 
-| خصوصیت | LifeWell | Elfie |
+| سہولت | LifeWell | Elfie |
 |---|---|---|
-| دوائیں، طبی حالتیں اور نتائج محفوظ کرنا | ہاں | جزوی طور پر (<a href="https://www.elfie.co/" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a>) |
-| ہمیشہ مفت رہنے والا پلان | ہاں | ہاں (<a href="https://www.elfie.co/" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a>) |
-| گھرانے کے لیے ایک پلان | ہاں | جزوی طور پر (<a href="https://www.elfie.co/" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a>) |
+| دواؤں، بیماریوں اور نتائج کا ریکارڈ | ہاں | کسی حد تک (<a href="https://www.elfie.co/" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a>) |
+| مفت پلان، جو مفت ہی رہتا ہے | ہاں | ہاں (<a href="https://www.elfie.co/" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a>) |
+| پورے گھر کے لیے ایک پلان | ہاں | کسی حد تک (<a href="https://www.elfie.co/" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a>) |
 
-Elfie کے ہوم پیج پر ہر شخص کا الگ ریکارڈ، خاندانی شجرہ، یادیں، بول کر اندراج، شیئر لنکس، ملاقاتیں، نوٹس، اپنا ڈیٹا ڈاؤن لوڈ کرنا یا Android ایپ درج نہیں تھے۔
+Elfie کے ہوم پیج پر ان باتوں کا ذکر نہیں تھا: ہر شخص کا اپنا ریکارڈ، خاندانی شجرہ، یادیں، بول کر اندراج، شیئر کرنے کے لنکس، ملاقاتیں، نوٹس، اپنا ڈیٹا ڈاؤن لوڈ کرنا، اور Android ایپ۔
 
-## قیمت {/* #price */}
+## قیمت \{#price}
 
 | پلان | قیمت | ماخذ |
 |---|---|---|
-| Elfie | مفت (تمام صارفین اور اہلِ خانہ کے لیے مفت) | <a href="https://www.elfie.co/" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
+| Elfie | مفت (سب صارفین کے لیے، خاندان کے لوگوں کے لیے بھی) | <a href="https://www.elfie.co/" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
 
-LifeWell کے پلان: [پلانز کا صفحہ](https://lifewellapp.com/plans)۔
+LifeWell کے پلانز: [پلانز کا صفحہ](https://lifewellapp.com/plans)۔
 
-Elfie کی ویب سائٹ: <a href="https://www.elfie.co/" target="_blank" rel="noopener noreferrer nofollow">Elfie</a>۔
+Elfie کی اپنی سائٹ: <a href="https://www.elfie.co/" target="_blank" rel="noopener noreferrer nofollow">Elfie کی ویب سائٹ</a>۔

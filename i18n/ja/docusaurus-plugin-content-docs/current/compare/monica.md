@@ -1,53 +1,53 @@
 ---
 sidebar_position: 13
 title: MonicaからLifeWellへ移る
-description: "MonicaからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。Monica は自前ホストの個人 CRM で、LifeWell は思い出と健康も加えます。"
+description: "MonicaからLifeWellへ移る手順と料金。2026年12月31日確認。自分のサーバーで動かす個人向けCRMから、思い出と健康も残す記録へ。"
 topics: [comparison]
 last_update:
-  date: 2026-12-20
-  author: The LifeWell team
+  date: 2026-12-31
+  author: LifeWellチーム
 ---
 
 # MonicaからLifeWellへ移る
 
-Monicaはオープンソースの個人向けCRMです。自分のサーバーなら無料で運用でき、ホスト型もあります。人物、関係、会話、「母に電話する」といったリマインダーを簡潔に記録します。
+Monicaは、オープンソースの個人向けCRM（人とのつながりの管理ツール）です。自分のサーバーで動かせば無料で、運営側のサーバーで使う版もあります。人、関係、会話、そして「お母さんに電話する」のようなリマインダーを、飾らずに残す記録です。
 
-LifeWellはAndroidとWebですぐ使えるホスト型アプリです。同じ人物に、思い出、家系図、健康記録を結び付けます。
+LifeWellは、サーバーを用意しなくても、今日からAndroidでもウェブでも使えるアプリです。同じ人たちに、思い出、家系図、薬、予定を結び付けます。
 
-最終確認日：2026-12-20。出典付きの比較は[LifeWellとMonica](https://lifewellapp.com/compare/monica)をご覧ください。
+最終確認：2026年12月31日。二つの比較（出典付き）：[LifeWellとMonica](https://lifewellapp.com/compare/monica)。
 
-## Monicaから人物を移す
+## Monicaから、大切な人を移す
 
-1. [LifeWellにサインイン](/getting-started/first-run)します。
-2. 名前の一覧か連絡先ファイル（`.vcf`）があれば、[人](/domains/people)のインポート画面に貼り付けるか選びます。読み取るのは名前だけで、保存前に全員を確認できます。
-3. 各人と自分との関係や、Monicaに残した詳細を手動で入力します。
-4. Monicaのリマインダーを、[リマインダー](/features/reminders)付きの[予定](/features/calendar-and-appointments)にします。
-5. 人物について書いた内容は、フォルダーに整理できる[メモ](/domains/everyday)へ入れます。
-6. 必要なものを移し終えるまでMonicaのサーバーを動かしておいてください。
+1. [LifeWellにログイン](/getting-started/first-run)します。
+2. 名前の一覧か連絡先ファイル（.vcf）が手元にあるなら、[人物](/domains/people)の取り込みのページで、貼り付けるか選びます。読み取るのは名前だけで、保存する前に、見つかった人を全員お見せします。
+3. 一人ずつ、手で書き足します。自分にとってどういう人か、そしてMonicaに残していた細かなことです。
+4. Monicaのリマインダーは、[予定](/features/calendar-and-appointments)として入れ、それぞれに[リマインダー](/features/reminders)を付けます。
+5. その人について書いたことは、フォルダーに分けて[メモ](/domains/everyday)に入れます。
+6. 必要なものがすべて移るまで、Monicaのサーバーは動かしておいてください。
 
-## MonicaとLifeWellの比較
+## MonicaとLifeWell
 
 | 機能 | LifeWell | Monica |
 |---|---|---|
-| 生活に関わる人物ごとの記録 | あり | あり（<a href="https://www.monicahq.com/" target="_blank" rel="noopener noreferrer nofollow">出典</a>） |
-| 家系図を描く | あり | 一部あり（<a href="https://www.monicahq.com/" target="_blank" rel="noopener noreferrer nofollow">出典</a>） |
-| リマインダー付きの予定 | あり | 一部あり（<a href="https://www.monicahq.com/" target="_blank" rel="noopener noreferrer nofollow">出典</a>） |
-| メモ | あり | あり（<a href="https://www.monicahq.com/" target="_blank" rel="noopener noreferrer nofollow">出典</a>） |
-| 自分のデータをダウンロード | あり | あり（<a href="https://www.monicahq.com/" target="_blank" rel="noopener noreferrer nofollow">出典</a>） |
-| ずっと無料で使えるプラン | あり | あり（<a href="https://www.monicahq.com/" target="_blank" rel="noopener noreferrer nofollow">出典</a>） |
+| 大切な人ごとの記録 | あり | あり（<a href="https://www.monicahq.com/" target="_blank" rel="noopener noreferrer nofollow">相手のページ</a>） |
+| 家系図を描ける | あり | 一部あり（<a href="https://www.monicahq.com/" target="_blank" rel="noopener noreferrer nofollow">相手のページ</a>） |
+| リマインダー付きの予定 | あり | 一部あり（<a href="https://www.monicahq.com/" target="_blank" rel="noopener noreferrer nofollow">相手のページ</a>） |
+| メモ | あり | あり（<a href="https://www.monicahq.com/" target="_blank" rel="noopener noreferrer nofollow">相手のページ</a>） |
+| 自分のデータをダウンロードできる | あり | あり（<a href="https://www.monicahq.com/en/pricing/" target="_blank" rel="noopener noreferrer nofollow">相手のページ</a>） |
+| ずっと無料で使えるプラン | あり | あり（<a href="https://www.monicahq.com/en/pricing/" target="_blank" rel="noopener noreferrer nofollow">相手のページ</a>） |
 
-Monicaのページには、思い出、声での入力、共有リンク、健康記録、Androidアプリ、家族向けプランへの記載がありませんでした。
+Monicaのページには、思い出、声での記録、共有リンク、健康の記録、Androidアプリ、家族向けのプランの記載がありませんでした。
 
 LifeWellにiPhoneアプリはありません。
 
 ## Monicaの料金
 
-| プラン | 価格 | 出典 |
+| プラン | 料金 | 出典 |
 |---|---|---|
-| 自分でホスト | 無料。サーバーは自分で用意 | <a href="https://www.monicahq.com/" target="_blank" rel="noopener noreferrer nofollow">出典</a> |
-| ホスト型 | 月額$9または年額$90。連絡先とリマインダーは無制限 | <a href="https://www.monicahq.com/en/pricing/" target="_blank" rel="noopener noreferrer nofollow">出典</a> |
-| Lifetime | ホスト型へのアクセスに一括$250 | <a href="https://www.monicahq.com/en/pricing/" target="_blank" rel="noopener noreferrer nofollow">出典</a> |
+| 自分のサーバーで運用 | 無料。サーバーは自分で用意 | <a href="https://www.monicahq.com/en/pricing/" target="_blank" rel="noopener noreferrer nofollow">相手のページ</a> |
+| 運営側のサーバーで利用 | 月$9または年$90。連絡先もリマインダーも無制限 | <a href="https://www.monicahq.com/en/pricing/" target="_blank" rel="noopener noreferrer nofollow">相手のページ</a> |
+| 買い切り | $250（一回払い）。運営側のサーバーで使う権利 | <a href="https://www.monicahq.com/en/pricing/" target="_blank" rel="noopener noreferrer nofollow">相手のページ</a> |
 
-LifeWellのプランは[プランページ](https://lifewellapp.com/plans)をご覧ください。
+LifeWellのプラン：[プランのページ](https://lifewellapp.com/plans)。
 
-Monicaのページ：<a href="https://www.monicahq.com/" target="_blank" rel="noopener noreferrer nofollow">MonicaのWebサイト</a>。
+Monicaについては、<a href="https://www.monicahq.com/" target="_blank" rel="noopener noreferrer nofollow">Monicaのサイト</a>をご覧ください。

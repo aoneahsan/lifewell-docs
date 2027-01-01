@@ -4,7 +4,7 @@ title: Moving from Ancestry to LifeWell
 description: "How to move from Ancestry to LifeWell, and what each one costs, checked 2026-12-20. Ancestry searches historical records; LifeWell keeps the people you know."
 topics: [comparison]
 last_update:
-  date: 2026-12-20
+  date: 2026-12-26
   author: The LifeWell team
 ---
 
@@ -20,7 +20,7 @@ Last checked 2026-12-20. Every row below links to the page it came from, and the
 
 1. [Sign in](/getting-started/first-run) and start with yourself.
 2. Pick the living people out of your Ancestry tree first — the ones whose birthdays you remember. Add each of them in [People](/domains/people). There is no import from Ancestry.
-3. Link each person to the next. The [family tree](/domains/people) in LifeWell shows only the people you entered, so it stays the size of the family you know. Photos of them go into [Memories](/domains/memories), with a date and a place.
+3. Say how each one is related to you, and they appear in the [family tree](/domains/people). It shows only the people you entered, so it stays the size of the family you know. Photos of them go into [Memories](/domains/memories), with a date and a place.
 4. If you used the voice memos in the Ancestry app, Speak it is how LifeWell takes a story by voice: you say it, it is written down, and you confirm it before anything is saved.
 5. Keep the subscription while the research is live. Hints, record collections and DNA matches stay in Ancestry, and LifeWell replaces none of them.
 
@@ -38,7 +38,7 @@ Last checked 2026-12-20. Every row below links to the page it came from, and the
 
 Ancestry's subscribe page did not mention a record for each person, memories with a date and a place, appointments, health records or downloading your data, so those rows are not shown.
 
-A Speak it recording is kept privately for you, and it goes when you delete it. It has no way to print the tree, and no iPhone app.
+A Speak it recording is kept privately for you, and it goes when you delete it. LifeWell has no way to print the tree, and no iPhone app.
 
 ## What Ancestry charges
 

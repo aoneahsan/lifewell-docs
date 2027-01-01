@@ -1,49 +1,49 @@
 ---
 sidebar_position: 5
 title: Переход с Findmypast на LifeWell
-description: "Как перейти с Findmypast на LifeWell, чем они отличаются и сколько стоят. Проверено 26 ноября 2026 г. Findmypast ищет в британских и ирландских архивах; LifeWell поиском не занимается."
+description: "Как перейти с Findmypast на LifeWell и сколько стоят оба. Проверено 22 декабря 2026 г. Findmypast ищет в архивах Британии и Ирландии; LifeWell не ищет."
 topics: [comparison]
 last_update:
-  date: 2026-12-22
+  date: 2026-12-26
   author: Команда LifeWell
 ---
 
 # Переход с Findmypast на LifeWell
 
-Findmypast — генеалогический сервис по подписке, ориентированный на Великобританию и Ирландию: переписи населения, церковные книги и газеты. Если история вашей семьи связана с этими документами, искать их стоит именно там.
+Findmypast — сервис генеалогии по подписке, прежде всего для Великобритании и Ирландии: переписи, церковные книги и газеты. Если история вашей семьи проходит через эти документы, искать их надо там.
 
-LifeWell не ищет в архивах. Здесь можно вести записи о семье, которая рядом с вами сейчас, в том числе на бесплатном плане. На дереве появляются только люди, которых вы добавили сами.
+LifeWell ни в каких архивах не ищет. В нём вы записываете ту семью, которая у вас есть сейчас, на бесплатном плане, а на дереве — только те, кого вы добавили.
 
-Последняя проверка — 26 ноября 2026 г. Сравнение двух продуктов на одной странице: [LifeWell и Findmypast](https://lifewellapp.com/compare/findmypast).
+Последняя проверка: 22 декабря 2026 г. Оба продукта на одной странице: [LifeWell и Findmypast](https://lifewellapp.com/compare/findmypast).
 
 ## Если у вас есть дерево в Findmypast
 
-1. [Войдите в LifeWell](/getting-started/first-run). Сначала добавьте себя.
-2. Перенесите из дерева Findmypast ближайшие поколения в раздел [«Люди»](/domains/people), по одному человеку. Импорта из Findmypast нет.
-3. Укажите родственные связи — и [семейное дерево](/domains/people) выстроится по ним.
-4. То, о чём архив не расскажет — свадебную фотографию или дом на углу, — сохраните в [воспоминаниях](/domains/memories), добавив дату и место.
-5. Переписи, церковные книги и газеты останутся в подписке Findmypast.
+1. [Войдите](/getting-started/first-run). Вы на дереве с самого начала.
+2. Возьмите из дерева Findmypast последние поколения и добавьте их в разделе [Люди](/domains/people). Файлов семейного дерева LifeWell не читает; его страница импорта берёт список имён и больше ничего.
+3. Укажите, кем вам приходится каждый, и появится [семейное дерево](/domains/people).
+4. То, чего архив рассказать не может, — свадебную фотографию, дом на углу — сохраните в [Воспоминаниях](/domains/memories), с датой и местом.
+5. Переписи, церковные книги и газеты остаются в подписке Findmypast.
 
-## Возможности двух продуктов
+## Что предлагает каждый
 
 | Возможность | LifeWell | Findmypast |
 |---|---|---|
-| Показывает семейное дерево | Да | Да (<a href="https://www.findmypast.co.uk/subscribe" target="_blank" rel="noopener noreferrer nofollow">страница сервиса</a>) |
-| Позволяет поделиться страницей с человеком без аккаунта | Да | Частично (<a href="https://www.findmypast.co.uk/family-tree" target="_blank" rel="noopener noreferrer nofollow">страница сервиса</a>) |
-| Есть приложение для Android | Да | Частично (<a href="https://www.findmypast.co.uk/subscribe" target="_blank" rel="noopener noreferrer nofollow">страница сервиса</a>) |
+| Рисует ваше семейное дерево | Да | Да (<a href="https://www.findmypast.co.uk/subscribe" target="_blank" rel="noopener noreferrer nofollow">страница продукта</a>) |
+| Поделиться страницей с тем, у кого нет аккаунта | Да | Частично (<a href="https://www.findmypast.co.uk/family-tree" target="_blank" rel="noopener noreferrer nofollow">страница продукта</a>) |
+| Приложение для Android | Да | Частично (<a href="https://www.findmypast.co.uk/subscribe" target="_blank" rel="noopener noreferrer nofollow">страница продукта</a>) |
 
-На странице подписки Findmypast не указаны отдельные записи о каждом человеке, воспоминания, голосовой ввод записей, встречи, данные о здоровье, заметки, выгрузка своих данных, бесплатный или семейный план.
+На странице подписки Findmypast ничего не сказано о записях о каждом человеке, воспоминаниях, вводе голосом, встречах, записях о здоровье, заметках, скачивании своих данных, бесплатном плане и плане на всю семью.
 
-LifeWell не умеет печатать семейное дерево.
+Напечатать дерево, которое он рисует, LifeWell не может.
 
 ## Подписки Findmypast
 
 | План | Цена | Источник |
 |---|---|---|
-| Discover | £9,99 в месяц | <a href="https://www.findmypast.co.uk/subscribe" target="_blank" rel="noopener noreferrer nofollow">страница сервиса</a> |
-| Explore | от £10,83 в месяц (эквивалент месячной цены при оплате за полгода) | <a href="https://www.findmypast.co.uk/subscribe" target="_blank" rel="noopener noreferrer nofollow">страница сервиса</a> |
-| Everything | от £14,16 в месяц (эквивалент месячной цены при оплате за год) | <a href="https://www.findmypast.co.uk/subscribe" target="_blank" rel="noopener noreferrer nofollow">страница сервиса</a> |
+| Discover | 9,99 £ в месяц | <a href="https://www.findmypast.co.uk/subscribe" target="_blank" rel="noopener noreferrer nofollow">страница продукта</a> |
+| Explore | От 10,83 £ в месяц (в пересчёте на месяц при оплате за полгода) | <a href="https://www.findmypast.co.uk/subscribe" target="_blank" rel="noopener noreferrer nofollow">страница продукта</a> |
+| Everything | От 14,16 £ в месяц (в пересчёте на месяц при оплате за год) | <a href="https://www.findmypast.co.uk/subscribe" target="_blank" rel="noopener noreferrer nofollow">страница продукта</a> |
 
-Цены LifeWell, начиная с бесплатного плана, приведены на [странице планов](https://lifewellapp.com/plans).
+Сколько стоит LifeWell, начиная с бесплатного плана, сказано на [странице планов](https://lifewellapp.com/plans).
 
-Страница Findmypast: <a href="https://www.findmypast.co.uk/" target="_blank" rel="noopener noreferrer nofollow">сайт Findmypast</a>.
+Страницы самого Findmypast: <a href="https://www.findmypast.co.uk/" target="_blank" rel="noopener noreferrer nofollow">findmypast.co.uk</a>.

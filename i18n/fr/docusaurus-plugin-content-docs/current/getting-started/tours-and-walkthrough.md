@@ -1,36 +1,36 @@
 ---
-title: La visite de page et le parcours de découverte
-description: "Deux façons d’apprendre LifeWell : une courte visite de la page depuis le bouton panneau de la barre du haut, et Comment fonctionne LifeWell, six écrans avec de vraies captures."
-keywords: [visite LifeWell, parcours LifeWell, fonctionnement LifeWell, démarrage LifeWell, tâches LifeWell]
+title: La visite guidée et le parcours de découverte
+description: "Deux façons de découvrir LifeWell : la visite guidée d’une page, depuis la barre du haut, et Comment fonctionne LifeWell, six écrans avec des captures."
+keywords: [visite LifeWell, parcours LifeWell, fonctionnement LifeWell, démarrage LifeWell, tâches LifeWell, visite guidée]
 topics: [getting-started]
 sidebar_position: 5
 ---
 
-# La visite de page et le parcours de découverte
+# La visite guidée et le parcours de découverte
 
-Deux parcours vous aident à découvrir LifeWell. La visite de page explique l’écran que vous consultez. Le parcours de découverte présente toute l’application en six écrans.
+Il y a deux façons de découvrir LifeWell. La visite guidée vous montre la page où vous êtes. Le parcours de découverte vous montre toute l’application en six écrans.
 
-## La visite de page \{#the-page-tour}
+## La visite guidée \{#the-page-tour}
 
-Chaque page importante comporte un **bouton en forme de panneau indicateur** dans la barre supérieure, près de l’étoile. Il ouvre une courte visite de la page, étape par étape.
+Onze pages ont un **bouton en forme de panneau indicateur** dans la barre du haut : la page d’accueil, Aujourd’hui, Dicter, Personnes, Photos et souvenirs, le calendrier, le suivi de l’eau, Notifications, Paramètres, les offres et **Obtenir LifeWell**. Appuyez dessus : une courte visite vous guide dans la page, étape par étape.
 
 - **Un seul signalement.** À la première ouverture d’une page, une courte indication désigne le bouton. Elle ne revient plus sur cette page, quel que soit votre appareil.
-- **Vous gardez la main.** Vous pouvez ignorer la visite, la fermer à tout moment ou passer directement à une étape.
+- **Vous gardez la main.** Vous pouvez passer la visite, la fermer à n’importe quelle étape ou aller directement à celle de votre choix.
 - **Elle fonctionne sur téléphone.** Sur un petit écran, chaque étape s’ouvre dans un panneau au bas de l’écran.
 
-## Comprendre LifeWell \{#how-lifewell-works}
+## Comment fonctionne LifeWell \{#how-lifewell-works}
 
-**Comprendre LifeWell** présente six écrans avec de vraies captures de l’application, dans cet ordre :
+**Comment fonctionne LifeWell** présente six écrans avec de vraies captures de l’application, dans cet ordre :
 
-1. Les personnes de votre vie.
-2. Les souvenirs, auprès des personnes qui en font partie.
-3. Votre journée, au même endroit.
-4. Dicter au lieu de saisir.
-5. Ce qui aide votre vie à bien se passer.
-6. À conserver ou à supprimer, selon votre choix.
+1. Les personnes de votre vie
+2. Les souvenirs, gardés avec les personnes qui y sont
+3. Votre journée, au même endroit
+4. Dites-le plutôt que de l’écrire
+5. Ce qui vous aide à bien vivre
+6. À vous de le garder, ou de le supprimer
 
 Ce parcours se trouve au bas du menu — dans la barre latérale sur ordinateur, dans **Plus** sur téléphone — ou à l’adresse [lifewellapp.com/how-lifewell-works](https://lifewellapp.com/how-lifewell-works).
 
-## Tâches longues \{#jobs}
+## Tâches en cours \{#jobs}
 
-Certaines tâches prennent plus d’un geste : une exportation ou l’enregistrement que Speak est en train de lire. Vous les retrouvez sous **Tâches** au bas du menu, avec leur état : *En attente*, *En cours*, *Prête* ou *Échec*. Vous pouvez continuer vos activités pendant leur exécution. L’application vous prévient quand chacune est prête.
+Certaines tâches durent plus longtemps qu’un appui : un export, ou un enregistrement que Speak est en train de lire. Elles figurent sous **Tâches en cours**, au bas du menu, chacune avec son état : *En cours*, *Prête* ou *Non terminée*. Vous pouvez faire autre chose en attendant, et une notification vous prévient quand un export est prêt. La suite est dans [Exporter une copie](../your-data/export.md#jobs).

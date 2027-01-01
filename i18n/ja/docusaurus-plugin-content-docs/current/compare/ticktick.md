@@ -1,50 +1,50 @@
 ---
 sidebar_position: 21
 title: TickTickからLifeWellへ移る
-description: "TickTickからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。TickTick はタスク、習慣、カレンダーをまとめ、LifeWell には ToDo がありません。"
+description: "TickTickからLifeWellへ移る手順と料金。2026年12月31日確認。タスクは今のまま。LifeWellにやることリストはありません。"
 topics: [comparison]
 last_update:
-  date: 2026-12-20
-  author: The LifeWell team
+  date: 2026-12-31
+  author: LifeWellチーム
 ---
 
 # TickTickからLifeWellへ移る
 
-TickTickはタスク、習慣、カレンダーを各プラットフォームの1つのアプリにまとめます。無料で使え、年額のPremiumもあります。LifeWellにはタスクリストはありません。
+TickTickは、タスク、習慣、カレンダーを一つのアプリにまとめたもので、どの環境でも無料で使えます。年額のPremiumもあります。LifeWellには、やることリストがありません。
 
-LifeWellのカレンダーは人物に関わる予定のためにあり、その人たちに思い出、家系図、健康記録を結び付けます。
+LifeWellのカレンダーは、そこにいる人のためのものです。その人たちには、思い出と薬があり、家系図の中に居場所があります。
 
-最終確認日：2026-12-20。項目ごとの比較は[LifeWellとTickTick](https://lifewellapp.com/compare/ticktick)をご覧ください。
+最終確認：2026年12月31日。両方を一行ずつ：[LifeWellとTickTick](https://lifewellapp.com/compare/ticktick)。
 
-## TickTickとLifeWellを併用する
+## TickTickとLifeWellを一緒に使う
 
-1. [サインイン](/getting-started/first-run)します。
-2. TickTickの一覧から、親の薬や子どもの受診など家族に関わるものを探し、その人を[人](/domains/people)に追加します。
-3. 家族の一覧のうち日付のある項目をLifeWellの[カレンダー](/features/calendar-and-appointments)へ移します。月表示では記録内のほかの日付付き項目と並びます。
-4. 薬の一覧なら、用量、予定、[リマインダー](/features/reminders)とともに[健康](/domains/health)へ入れます。
-5. 習慣とタスクはTickTickに残します。
+1. [ログイン](/getting-started/first-run)します。
+2. TickTickのリストの中から、実は家族のことを書いたもの（親の薬、子どもの予定）を探し、その人たちを[人物](/domains/people)に追加します。
+3. 家族のリストにある日付付きの項目を、LifeWellの[カレンダー](/features/calendar-and-appointments)に移します。月の表示では、誕生日、生理周期の日、服薬と一緒に並びます。
+4. そのリストが誰かの薬のものなら、カレンダーではなく[健康](/domains/health)に入れます。1回の量と飲む時刻、そして[リマインダー](/features/reminders)を付けられます。
+5. 習慣とタスクは、TickTickに残します。
 
-## TickTickとLifeWellの比較
+## TickTickとLifeWellを並べて
 
 | 機能 | LifeWell | TickTick |
 |---|---|---|
-| 声で話した内容を書き起こす | あり | 一部あり（<a href="https://ticktick.com/about/upgrade" target="_blank" rel="noopener noreferrer nofollow">出典</a>） |
-| リマインダー付きの予定 | あり | 一部あり（<a href="https://ticktick.com/about/upgrade" target="_blank" rel="noopener noreferrer nofollow">出典</a>） |
-| メモ | あり | 一部あり（<a href="https://ticktick.com/about/upgrade" target="_blank" rel="noopener noreferrer nofollow">出典</a>） |
-| Androidアプリ | あり | 一部あり（<a href="https://ticktick.com/about/upgrade" target="_blank" rel="noopener noreferrer nofollow">出典</a>） |
-| ずっと無料で使えるプラン | あり | あり（<a href="https://ticktick.com/about/upgrade" target="_blank" rel="noopener noreferrer nofollow">出典</a>） |
+| 話したことが文字になる | あり | 一部あり（<a href="https://ticktick.com/about/upgrade" target="_blank" rel="noopener noreferrer nofollow">相手のページ</a>） |
+| リマインダー付きの予定 | あり | 一部あり（<a href="https://ticktick.com/about/upgrade" target="_blank" rel="noopener noreferrer nofollow">相手のページ</a>） |
+| メモ | あり | 一部あり（<a href="https://ticktick.com/about/upgrade" target="_blank" rel="noopener noreferrer nofollow">相手のページ</a>） |
+| Androidアプリ | あり | 一部あり（<a href="https://ticktick.com/about/upgrade" target="_blank" rel="noopener noreferrer nofollow">相手のページ</a>） |
+| ずっと無料で使えるプラン | あり | あり（<a href="https://ticktick.com/about/upgrade" target="_blank" rel="noopener noreferrer nofollow">相手のページ</a>） |
 
-TickTickのアップグレードページには、人物ごとの記録、家系図、思い出、共有リンク、健康記録、データのダウンロード、家族向けプランへの言及がありませんでした。
+TickTickのアップグレードのページは、一人ひとりの記録、家系図、思い出、共有リンク、健康の記録、データのダウンロード、家族向けのプランに触れていませんでした。
 
-「話す」で作った録音は、削除するまで本人だけに非公開で保管されます。
+「話して記録」の録音は、自分で削除するまで非公開です。
 
 ## TickTickの料金
 
-| プラン | 価格 | 出典 |
+| プラン | 料金 | 出典 |
 |---|---|---|
-| Free | 無料（一覧9件、1一覧あたりタスク99件） | <a href="https://ticktick.com/about/upgrade" target="_blank" rel="noopener noreferrer nofollow">出典</a> |
-| Premium | 年額$49.99 | <a href="https://ticktick.com/about/upgrade" target="_blank" rel="noopener noreferrer nofollow">出典</a> |
+| Free | 無料（リスト9件、1リストにつきタスク99件） | <a href="https://ticktick.com/about/upgrade" target="_blank" rel="noopener noreferrer nofollow">相手のページ</a> |
+| Premium | 年$49.99 | <a href="https://ticktick.com/about/upgrade" target="_blank" rel="noopener noreferrer nofollow">相手のページ</a> |
 
-LifeWellの料金は[プランページ](https://lifewellapp.com/plans)をご覧ください。
+LifeWellの料金：[プランのページ](https://lifewellapp.com/plans)。
 
-TickTickのアップグレードページ：<a href="https://ticktick.com/" target="_blank" rel="noopener noreferrer nofollow">TickTickのWebサイト</a>。
+TickTickのアップグレードのページ：<a href="https://ticktick.com/" target="_blank" rel="noopener noreferrer nofollow">TickTickのサイト</a>。

@@ -1,21 +1,21 @@
 {
   "docs.feed.item.published": {
-    "message": "نُشر في {published_date}"
+    "message": "نُشرت في {published_date}"
   },
   "docs.feed.title": {
     "message": "الموجز"
   },
   "docs.feed.meta.description": {
-    "message": "كل منشورات مدونة وثائق LifeWell، من الأحدث إلى الأقدم، مع روابط RSS وAtom لقارئ الموجزات لديك وملخص قصير لما يتناوله كل منشور."
+    "message": "كل مقالات مدونة وثائق LifeWell، الأحدث أولًا، مع روابط RSS وAtom لقارئ الموجزات لديك وملخص قصير لما تتناوله كل مقالة."
   },
   "docs.feed.intro": {
-    "message": "مقالات مدونة توثيق LifeWell، الأحدث أولاً."
+    "message": "كل مقالات مدونة وثائق LifeWell، الأحدث أولًا."
   },
   "docs.feed.rss.heading": {
-    "message": "تابع عبر RSS"
+    "message": "المتابعة عبر RSS"
   },
   "docs.feed.rss.body": {
-    "message": "RSS قائمة بسيطة بالمقالات الجديدة يتحقق منها قارئ الموجز نيابة عنك. انسخ الرابط أدناه إلى قارئك، وستظهر المقالات الجديدة فيه تلقائياً."
+    "message": "RSS قائمة بسيطة بالمقالات الجديدة يتحقق منها قارئ الموجزات بدلًا منك. ويكفي نسخ الرابط أدناه إليه، فتظهر فيه المقالات الجديدة تلقائيًا."
   },
   "docs.feed.rss.link_label": {
     "message": "رابط RSS"
@@ -27,7 +27,7 @@
     "message": "نُسخ"
   },
   "docs.feed.copy_failed": {
-    "message": "تعذر نسخ الرابط. حدده وانسخه بنفسك."
+    "message": "تعذّر نسخ الرابط. يمكنك تحديده ونسخه بنفسك."
   },
   "docs.feed.atom.label": {
     "message": "موجز Atom"
@@ -36,22 +36,22 @@
     "message": "المقالات نفسها بصيغة Atom."
   },
   "docs.feed.item.read": {
-    "message": "اقرأ المقال"
+    "message": "قراءة المقالة"
   },
   "docs.feed.empty.title": {
     "message": "لا توجد مقالات بعد"
   },
   "docs.feed.empty.body": {
-    "message": "ستظهر أول مقالة هنا وفي قارئ الموجز لديك عند نشرها."
+    "message": "تظهر المقالة الأولى هنا، وفي قارئ الموجزات لديك، عند نشرها."
   },
   "docs.sitemap.title": {
     "message": "خريطة الموقع"
   },
   "docs.sitemap.meta.description": {
-    "message": "جميع صفحات توثيق LifeWell في مكان واحد، منظمة وقابلة للبحث: البدء والمجالات السبعة والميزات وبياناتك والخطط وسجل التغييرات."
+    "message": "كل صفحات وثائق LifeWell في مكان واحد، مجمّعة وقابلة للبحث: البدء، والمجالات السبعة، والميزات، وبياناتك، والخطط، وسجل التغييرات."
   },
   "docs.sitemap.intro": {
-    "message": "جميع صفحات توثيق LifeWell، منظمة وقابلة للبحث."
+    "message": "كل صفحات وثائق LifeWell، مجمّعة وقابلة للبحث."
   },
   "docs.sitemap.files.label": {
     "message": "الملفات"
@@ -60,19 +60,19 @@
     "message": "sitemap.xml"
   },
   "docs.sitemap.file.sitemap_xml.hint": {
-    "message": "القائمة نفسها بالتنسيق الذي تقرؤه محركات البحث."
+    "message": "القائمة نفسها، بالصيغة التي تقرؤها محركات البحث."
   },
   "docs.sitemap.file.feed_xml.label": {
     "message": "feed.xml"
   },
   "docs.sitemap.file.feed_xml.hint": {
-    "message": "مقالات المدونة الجديدة لتطبيق قارئ الموجز لديك."
+    "message": "مقالات المدونة الجديدة، لتطبيق قارئ الموجزات لديك."
   },
   "docs.sitemap.file.rss.label": {
     "message": "موجز RSS"
   },
   "docs.sitemap.file.rss.hint": {
-    "message": "المقالات نفسها الموجودة في feed.xml، عند عنوان المدونة."
+    "message": "المقالات نفسها التي في feed.xml، على عنوان المدونة."
   },
   "docs.sitemap.file.atom.label": {
     "message": "موجز Atom"
@@ -84,13 +84,17 @@
     "message": "llms.txt"
   },
   "docs.sitemap.file.llms.hint": {
-    "message": "ملخص نصي للتوثيق، مع رابط لكل صفحة."
+    "message": "ملخص نصي للوثائق، مع روابط إلى الأدلة الرئيسية."
+  },
+  "docs.machine.openapi": {
+    "message": "كل مسارات واجهة API، للأدوات التي تقرؤها",
+    "description": "In llms.txt, beside the link to the file that describes the API"
   },
   "docs.sitemap.search.label": {
-    "message": "ابحث في الصفحات"
+    "message": "البحث في الصفحات"
   },
   "docs.sitemap.search.placeholder": {
-    "message": "جرّب «التصدير» أو «الأشخاص»"
+    "message": "مثل «التصدير» أو «الأشخاص»"
   },
   "docs.sitemap.search.count": {
     "message": "لا صفحات|صفحة واحدة|صفحتان|{count} صفحات|{count} صفحة|{count} صفحة"
@@ -99,7 +103,7 @@
     "message": "لا صفحات تطابق «{query}»|صفحة واحدة تطابق «{query}»|صفحتان تطابقان «{query}»|{count} صفحات تطابق «{query}»|{count} صفحة تطابق «{query}»|{count} صفحة تطابق «{query}»"
   },
   "docs.sitemap.group.docs": {
-    "message": "التوثيق"
+    "message": "الوثائق"
   },
   "docs.sitemap.group.posts": {
     "message": "المدونة"
@@ -108,13 +112,13 @@
     "message": "لا توجد صفحات تطابق «{query}»"
   },
   "docs.sitemap.empty.body": {
-    "message": "جرّب كلمة أقصر، أو امسح البحث لرؤية جميع الصفحات."
+    "message": "قد تفيد كلمة أقصر، أو مسح البحث لعرض كل الصفحات."
   },
   "docs.sitemap.empty.action": {
     "message": "مسح البحث"
   },
   "theme.ErrorPageContent.title": {
-    "message": "تعذر عرض هذه الصفحة.",
+    "message": "تعطّلت هذه الصفحة.",
     "description": "The title of the fallback page when the page crashed"
   },
   "theme.BackToTopButton.buttonAriaLabel": {
@@ -122,11 +126,11 @@
     "description": "The ARIA label for the back to top button"
   },
   "theme.blog.archive.title": {
-    "message": "كل منشورات وثائق LifeWell",
+    "message": "كل مقالات وثائق LifeWell",
     "description": "The page & hero title of the blog archive page"
   },
   "theme.blog.archive.description": {
-    "message": "كل منشورات مدونة وثائق LifeWell مرتبة حسب السنة من الأحدث إلى الأقدم، من ملاحظات الإصدارات إلى إعادة كتابة هذه الوثائق للإصدار 3.0.0.",
+    "message": "كل مقالات مدونة وثائق LifeWell، مرتبة حسب السنة من الأحدث إلى الأقدم، من ملاحظات الإصدارات إلى إعادة كتابة هذه الصفحات للإصدار 3.0.0.",
     "description": "The page & hero description of the blog archive page"
   },
   "theme.blog.paginator.navAriaLabel": {
@@ -146,11 +150,11 @@
     "description": "The ARIA label for the blog posts pagination"
   },
   "theme.blog.post.paginator.newerPost": {
-    "message": "مقال أحدث",
+    "message": "مقالة أحدث",
     "description": "The blog post button label to navigate to the newer/previous post"
   },
   "theme.blog.post.paginator.olderPost": {
-    "message": "مقال أقدم",
+    "message": "مقالة أقدم",
     "description": "The blog post button label to navigate to the older/next post"
   },
   "theme.tags.tagsPageLink": {
@@ -174,11 +178,11 @@
     "description": "The ARIA label for the color mode toggle"
   },
   "theme.docs.breadcrumbs.navAriaLabel": {
-    "message": "مسار التصفح",
+    "message": "مسار الصفحة",
     "description": "The ARIA label for the breadcrumbs"
   },
   "theme.docs.paginator.navAriaLabel": {
-    "message": "صفحات التوثيق",
+    "message": "صفحات الوثائق",
     "description": "The ARIA label for the docs pagination"
   },
   "theme.docs.paginator.previous": {
@@ -190,7 +194,7 @@
     "description": "The label used to navigate to the next doc"
   },
   "theme.docs.tagDocListPageTitle.nDocsTagged": {
-    "message": "لا مستندات موسومة|مستند واحد موسوم|مستندان موسومان|{count} مستندات موسومة|{count} مستنداً موسوماً|{count} مستند موسوم",
+    "message": "لا صفحات|صفحة واحدة|صفحتان|{count} صفحات|{count} صفحة|{count} صفحة",
     "description": "Pluralized label for \"{count} docs tagged\". Use as much plural forms (separated by \"|\") as your language support (see https://www.unicode.org/cldr/cldr-aux/charts/34/supplemental/language_plural_rules.html)"
   },
   "theme.docs.tagDocListPageTitle": {
@@ -201,15 +205,15 @@
     "message": "الإصدار: {versionLabel}"
   },
   "theme.docs.versions.unreleasedVersionLabel": {
-    "message": "هذا توثيق لم يُنشر بعد للإصدار {versionLabel} من {siteTitle}.",
+    "message": "هذه وثائق لم تُنشر بعد للإصدار {versionLabel} من {siteTitle}.",
     "description": "The label used to tell the user that he's browsing an unreleased doc version"
   },
   "theme.docs.versions.unmaintainedVersionLabel": {
-    "message": "هذا توثيق للإصدار {versionLabel} من {siteTitle}، ولم يعد يُصان بصورة نشطة.",
+    "message": "هذه وثائق الإصدار {versionLabel} من {siteTitle}، ولم تعد تُحدَّث.",
     "description": "The label used to tell the user that he's browsing an unmaintained doc version"
   },
   "theme.docs.versions.latestVersionSuggestionLabel": {
-    "message": "للتوثيق المحدث، راجع {latestVersionLink} ({versionLabel}).",
+    "message": "أحدث الوثائق في {latestVersionLink} ({versionLabel}).",
     "description": "The label used to tell the user to check the latest version"
   },
   "theme.docs.versions.latestVersionLinkLabel": {
@@ -293,7 +297,7 @@
     "description": "The ARIA label for the external link icon"
   },
   "theme.NavBar.navAriaLabel": {
-    "message": "الرئيسية",
+    "message": "التنقل الرئيسي",
     "description": "The ARIA label for the main navigation"
   },
   "theme.navbar.mobileLanguageDropdown.label": {
@@ -301,11 +305,11 @@
     "description": "The label for the mobile language switcher dropdown"
   },
   "theme.NotFound.p1": {
-    "message": "لم نجد ما تبحث عنه.",
+    "message": "لم نعثر على الصفحة المطلوبة.",
     "description": "The first paragraph of the 404 page"
   },
   "theme.NotFound.p2": {
-    "message": "يرجى التواصل مع مالك الموقع الذي أحالك إلى العنوان الأصلي وإبلاغه بأن الرابط لا يعمل.",
+    "message": "يُرجى التواصل مع مالك الموقع الذي أحالك إلى العنوان الأصلي، وإبلاغه بأن رابطه لا يعمل.",
     "description": "The 2nd paragraph of the 404 page"
   },
   "theme.TOCCollapsible.toggleButtonLabel": {
@@ -313,11 +317,11 @@
     "description": "The label used by the button on the collapsible TOC component"
   },
   "theme.blog.post.readMore": {
-    "message": "اقرأ المزيد",
+    "message": "قراءة المزيد",
     "description": "The label used in blog post item excerpts to link to full blog posts"
   },
   "theme.blog.post.readMoreLabel": {
-    "message": "اقرأ المزيد عن {title}",
+    "message": "قراءة المزيد عن {title}",
     "description": "The ARIA label for the link to full blog posts from excerpts"
   },
   "theme.blog.post.readingTime.plurals": {
@@ -353,7 +357,7 @@
     "description": "The title attribute for collapse button of doc sidebar"
   },
   "theme.docs.sidebar.navAriaLabel": {
-    "message": "شريط التوثيق الجانبي",
+    "message": "الشريط الجانبي للوثائق",
     "description": "The ARIA label for the sidebar navigation"
   },
   "theme.docs.sidebar.closeSidebarButtonAriaLabel": {
@@ -365,7 +369,7 @@
     "description": "The label of the back button to return to main menu, inside the mobile navbar sidebar secondary menu (notably used to display the docs sidebar)"
   },
   "theme.docs.sidebar.toggleSidebarButtonAriaLabel": {
-    "message": "تبديل شريط التنقل",
+    "message": "إظهار شريط التنقل أو إخفاؤه",
     "description": "The ARIA label for hamburger menu button of mobile navigation"
   },
   "theme.navbar.mobileDropdown.collapseButton.expandAriaLabel": {
@@ -385,11 +389,11 @@
     "description": "The ARIA label and title attribute for expand button of doc sidebar"
   },
   "theme.IdealImageMessage.loading": {
-    "message": "جارٍ التحميل...",
+    "message": "جارٍ التحميل…",
     "description": "When the full-scale image is loading"
   },
   "theme.IdealImageMessage.load": {
-    "message": "انقر للتحميل{sizeMessage}",
+    "message": "النقر للتحميل{sizeMessage}",
     "description": "To prompt users to load the full image. sizeMessage is a parenthesized size figure."
   },
   "theme.IdealImageMessage.offline": {
@@ -401,7 +405,7 @@
     "description": "When the image is not found"
   },
   "theme.IdealImageMessage.error": {
-    "message": "حدث خطأ. انقر لإعادة التحميل",
+    "message": "خطأ. النقر لإعادة التحميل",
     "description": "When the image fails to load for unknown error"
   },
   "theme.SearchBar.noResultsText": {
@@ -425,22 +429,22 @@
     "description": "The search page title for non-empty query"
   },
   "theme.SearchPage.emptyResultsTitle": {
-    "message": "ابحث في التوثيق",
+    "message": "البحث في الوثائق",
     "description": "The search page title for empty query"
   },
   "theme.SearchPage.searchContext.everywhere": {
     "message": "في كل مكان"
   },
   "theme.SearchPage.documentsFound.plurals": {
-    "message": "لم يُعثر على مستندات|عُثر على مستند واحد|عُثر على مستندين|عُثر على {count} مستندات|عُثر على {count} مستنداً|عُثر على {count} مستند",
+    "message": "لم يُعثر على صفحات|عُثر على صفحة واحدة|عُثر على صفحتين|عُثر على {count} صفحات|عُثر على {count} صفحة|عُثر على {count} صفحة",
     "description": "Pluralized label for \"{count} documents found\". Use as much plural forms (separated by \"|\") as your language support (see https://www.unicode.org/cldr/cldr-aux/charts/34/supplemental/language_plural_rules.html)"
   },
   "theme.SearchPage.noResultsText": {
-    "message": "لم يُعثر على مستندات",
+    "message": "لم يُعثر على صفحات",
     "description": "The paragraph for empty search result"
   },
   "theme.blog.post.plurals": {
-    "message": "لا مقالات|مقال واحد|مقالان|{count} مقالات|{count} مقالاً|{count} مقال",
+    "message": "لا مقالات|مقالة واحدة|مقالتان|{count} مقالات|{count} مقالة|{count} مقالة",
     "description": "Pluralized label for \"{count} posts\". Use as much plural forms (separated by \"|\") as your language support (see https://www.unicode.org/cldr/cldr-aux/charts/34/supplemental/language_plural_rules.html)"
   },
   "theme.blog.tagTitle": {
@@ -448,7 +452,7 @@
     "description": "The title of the page for a blog tag"
   },
   "theme.blog.author.pageTitle": {
-    "message": "{authorName} — {nPosts}",
+    "message": "{authorName}: {nPosts}",
     "description": "The title of the page for a blog author"
   },
   "theme.blog.authorsList.pageTitle": {
@@ -460,7 +464,7 @@
     "description": "The label of the link targeting the blog authors page"
   },
   "theme.blog.author.noPosts": {
-    "message": "لم يكتب هذا المؤلف أي مقال بعد.",
+    "message": "لم يكتب هذا الكاتب أي مقالة بعد.",
     "description": "The text for authors with 0 blog post"
   },
   "theme.contentVisibility.unlistedBanner.title": {
@@ -468,7 +472,7 @@
     "description": "The unlisted content banner title"
   },
   "theme.contentVisibility.unlistedBanner.message": {
-    "message": "هذه الصفحة غير مدرجة. لن تفهرسها محركات البحث، ولا يصل إليها إلا من يملك رابطها المباشر.",
+    "message": "هذه الصفحة غير مدرجة. لن تفهرسها محركات البحث، ولا يصل إليها إلا من لديه رابطها المباشر.",
     "description": "The unlisted content banner message"
   },
   "theme.contentVisibility.draftBanner.title": {
@@ -480,15 +484,15 @@
     "description": "The draft content banner message"
   },
   "theme.docs.DocCard.categoryDescription.plurals": {
-    "message": "لا عناصر|عنصر واحد|عنصران|{count} عناصر|{count} عنصراً|{count} عنصر",
+    "message": "لا عناصر|عنصر واحد|عنصران|{count} عناصر|{count} عنصرًا|{count} عنصر",
     "description": "The default description for a category card in the generated index about how many items this category includes"
   },
   "theme.ErrorPageContent.tryAgain": {
-    "message": "إعادة المحاولة",
+    "message": "المحاولة مجددًا",
     "description": "The label of the button to try again rendering when the React error boundary captures an error"
   },
   "theme.common.skipToMainContent": {
-    "message": "تجاوز إلى المحتوى الرئيسي",
+    "message": "الانتقال إلى المحتوى الرئيسي",
     "description": "The skip to content label used for accessibility, allowing to rapidly navigate to main content with keyboard tab/enter navigation"
   },
   "theme.tags.tagsPageTitle": {
@@ -499,85 +503,82 @@
     "message": "بناه Ahsan Mahmood"
   },
   "about.description": {
-    "message": "لماذا صنع أحسن محمود LifeWell، والمحطات المؤرخة التي أوصلته إلى هنا، وكيف بُني، وأين تجد أعماله الأخرى مع Zaions وعلى aoneahsan.com."
+    "message": "لماذا بنى Ahsan Mahmood تطبيق LifeWell، والمحطات المؤرخة التي أوصلته إلى هنا، وكيف بُني، وأين توجد أعماله الأخرى مع Zaions وعلى aoneahsan.com."
   },
   "about.kicker": {
-    "message": "عن المطور"
+    "message": "عن المطوّر"
   },
   "about.lede": {
-    "message": "بنى Ahsan تطبيق LifeWell بعدما استمع إلى والديه وهما يرويان قصص حياتهما. أراد أن تبقى تلك اللحظات في مكان تستطيع الأسرة العودة إليه."
+    "message": "بنى Ahsan تطبيق LifeWell بعد أن استمع إلى والديه وهما يرويان قصص حياتهما. أراد أن تُحفظ تلك اللحظات في مكان يمكن للعائلة العودة إليه."
   },
   "about.portfolio": {
-    "message": "زيارة معرض أعمال Ahsan"
+    "message": "زيارة أعمال Ahsan"
   },
   "about.zaions": {
     "message": "زيارة Zaions"
   },
   "about.why.heading": {
-    "message": "لماذا أنشأ LifeWell؟"
+    "message": "لماذا بنى LifeWell؟"
   },
   "about.why.first": {
-    "message": "روى له والده قصصاً، وكذلك والدته. أراد Ahsan وسيلة للاحتفاظ بتلك الأحاديث وبالأشخاص الذين يقفون وراءها. من تلك الرغبة نشأ LifeWell ليجمع العلاقات والذكريات والأشياء اليومية المحيطة بها."
+    "message": "حكى له والده قصصًا، وكذلك والدته. أراد Ahsan أن يحتفظ بتلك الأحاديث وبالأشخاص وراءها. نما LifeWell من هذه الرغبة ليجمع العلاقات والذكريات والأمور اليومية المحيطة بها."
   },
   "about.why.second": {
-    "message": "الرؤية الأوسع هدية يمكن أن تنتقل بين الأجيال. لا تزال بعض أجزائها قيد البناء. اليوم يحفظ التطبيق سجلاً تستطيع العودة إليه، مع مشاركة تتحكم فيها بنفسك."
+    "message": "الرؤية الأوسع هدية يمكن أن تنتقل بين الأجيال. بعض أجزائها لا يزال قيد البناء. أما اليوم، فيحتفظ التطبيق بسجل يمكنك العودة إليه، وتبقى مشاركة محتواه بيدك."
   },
   "about.timeline.heading": {
-    "message": "كيف وصل إلى هذه المرحلة؟"
+    "message": "كيف وصل إلى هنا؟"
   },
   "about.timeline.2025.date": {
     "message": "25 أغسطس 2025"
   },
   "about.timeline.2025.event": {
-    "message": "أول تعديل مسجل في مستودع تطبيق LifeWell."
+    "message": "أقدم تسجيل تغيير في مستودع تطبيق LifeWell."
   },
   "about.timeline.2026_09.date": {
     "message": "19 سبتمبر 2026"
   },
   "about.timeline.2026_09.event": {
-    "message": "التحقق من نسخة الويب المعاد بناؤها على الموقع الحي ومطابقتها لنسخة البناء."
+    "message": "جرى التحقق من تطبيق الويب المعاد بناؤه على الموقع المنشور بمقارنته بالإصدار نفسه."
   },
   "about.timeline.2026_10.date": {
     "message": "25 أكتوبر 2026"
   },
   "about.timeline.2026_10.event": {
-    "message": "تأكيد المالك ظهور الإصدار 3.25.0 على Google Play."
+    "message": "تأكيد المالك أن الإصدار 3.25.0 متاح على Google Play."
   },
   "about.timeline.2026_11.date": {
     "message": "20 نوفمبر 2026"
   },
   "about.timeline.2026_11.event": {
-    "message": "جمع مسارات الويب وAndroid والتوثيق المنشورة تحت صفحة «احصل على LifeWell»."
+    "message": "جُمعت روابط الويب وAndroid والوثائق المنشورة تحت صفحة الحصول على LifeWell."
   },
   "about.build.heading": {
     "message": "كيف بُني؟"
   },
   "about.build.body": {
-    "message": "LifeWell تطبيق مبني بـReact وTypeScript للويب وAndroid. إذا فعّلت التسجيل دون اتصال، يمكن لعدد محدود من الإدخالات السريعة الانتظار على جهازك حتى تعود الشبكة. أنت تختار مشاركة كل عنصر على حدة، ويظل السجل قابلاً للتصدير."
+    "message": "LifeWell تطبيق مبني على React وTypeScript، على الويب وAndroid. وما دام العمل دون اتصال مفعّلًا، يمكن لمجموعة صغيرة من الإدخالات السريعة أن تنتظر على جهازك إلى أن يعود الاتصال. والمشاركة قرار منك لكل عنصر على حدة، ويبقى السجل لك ويمكنك تصديره."
   },
   "about.other.heading": {
-    "message": "أين تجد الأعمال الأخرى؟"
+    "message": "أين توجد الأعمال الأخرى؟"
   },
   "about.other.ecosystem": {
-    "message": "شاهد منتجات Zaions الأخرى"
+    "message": "عرض منتجات Zaions الأخرى"
   },
   "about.other.projects": {
-    "message": "مشاريع Ahsan"
+    "message": "مشروعات Ahsan"
   },
   "about.contact.heading": {
-    "message": "كيف تتواصل مع الفريق؟"
-  },
-  "about.contact.prefix": {
-    "message": "استخدم"
+    "message": "كيف يمكن التواصل مع الفريق؟"
   },
   "about.contact.link": {
-    "message": "صفحة التواصل الخاصة بـLifeWell"
+    "message": "صفحة التواصل في LifeWell"
   },
   "about.contact.body": {
-    "message": "ينبغي أن تصل رسالتك إلى الفريق المعني بالمنتج الذي تتحدث عنه."
+    "message": "فمكان كل رسالة هو المنتج الذي تخصه."
   },
   "about.aside.body": {
-    "message": "الأشخاص واللحظات في حياتك، في مكان واحد."
+    "message": "الأشخاص واللحظات في حياتك، محفوظون في مكان واحد."
   },
   "about.aside.link": {
     "message": "عن LifeWell"
@@ -586,67 +587,64 @@
     "message": "في متصفحك"
   },
   "apps.web.text": {
-    "message": "الأشخاص والذكريات والملاحظات والتقويم على أي حاسوب. سجّل الدخول باستخدام Google وتابع من حيث توقفت على الهاتف."
+    "message": "الأشخاص في حياتك وذكرياتك وملاحظاتك وتقويمك على أي حاسوب. وبعد تسجيل الدخول باستخدام Google، يمكنك المتابعة من حيث توقفت على الهاتف."
   },
   "apps.web.cta": {
-    "message": "افتح LifeWell"
+    "message": "فتح LifeWell"
   },
   "apps.android.title": {
     "message": "على هاتف Android"
   },
   "apps.android.text": {
-    "message": "دوّن لحظة أو اطمئن على شخص من هاتفك. الحساب نفسه، متزامن مع تطبيق الويب."
+    "message": "تدوين لحظة أو الاطمئنان على شخص من هاتفك. الحساب نفسه، متزامنًا مع تطبيق الويب."
   },
   "apps.android.cta": {
-    "message": "احصل عليه من Google Play"
+    "message": "الحصول عليه من Google Play"
   },
   "apps.docs.title": {
-    "message": "هذا التوثيق"
+    "message": "هذه الوثائق"
   },
   "apps.docs.text": {
-    "message": "كيف تعمل المجالات السبعة، وكيف تصدّر سجلك، وما الذي يبقيه LifeWell خاصاً."
+    "message": "كيف يعمل كل مجال من المجالات السبعة، وكيف يُصدَّر سجلك، وما الذي يبقيه LifeWell خاصًا."
   },
   "apps.docs.cta": {
-    "message": "اقرأ التوثيق"
+    "message": "قراءة الوثائق"
   },
   "apps.title": {
-    "message": "احصل على LifeWell"
+    "message": "الحصول على LifeWell"
   },
   "apps.description": {
-    "message": "كل مكان يتوفر فيه LifeWell اليوم: تطبيق الويب في أي متصفح حديث، وتطبيق Android على Google Play، وهذه الوثائق بعشر لغات."
+    "message": "كل مكان يتوفر فيه LifeWell اليوم: تطبيق الويب في أي متصفح حديث، وتطبيق Android على Google Play، وهذه الوثائق المكتوبة بعشر لغات."
   },
   "apps.intro": {
-    "message": "حساب واحد أينما كنت. ابدأ على الويب، واصطحبه على هاتفك، واحتفظ بهذه الإرشادات في تبويب قريب."
+    "message": "حساب واحد أينما كنت: البداية على الويب، والمتابعة على هاتفك، وهذه الأدلة في تبويب قريب."
   },
   "apps.here": {
-    "message": "أنت تقرؤه الآن"
+    "message": "قيد القراءة الآن"
   },
   "home.get_started": {
-    "message": "ابدأ ←"
+    "message": "البدء ←"
   },
   "home.open_lifewell": {
-    "message": "افتح LifeWell"
+    "message": "فتح LifeWell"
   },
   "home.also_on": {
-    "message": "متاح أيضاً على"
+    "message": "متاح أيضًا على"
   },
   "home.all_apps": {
-    "message": "جميع التطبيقات ←"
-  },
-  "home.built_by": {
-    "message": "بناه ويصونه"
+    "message": "كل التطبيقات ←"
   },
   "home.team": {
     "message": "فريق LifeWell"
   },
   "home.licence": {
-    "message": "التوثيق مرخص بموجب CC BY 4.0."
+    "message": "الوثائق مرخّصة بموجب CC BY 4.0."
   },
   "home.title": {
     "message": "الأشخاص واللحظات في حياتك"
   },
   "home.description": {
-    "message": "الوثائق العامة لـ LifeWell، الذي يحفظ الأشخاص واللحظات في حياتك في مكان واحد: العائلة والأصدقاء والذكريات والخطط، على الويب وعلى Android."
+    "message": "الوثائق العامة لتطبيق LifeWell، الذي يحفظ الأشخاص واللحظات في حياتك في مكان واحد: العائلة والأصدقاء والذكريات والخطط، على الويب وAndroid."
   },
   "home.start.intro.label": {
     "message": "ما هو LifeWell"
@@ -655,22 +653,22 @@
     "message": "المجالات السبعة من حولك، في صفحة واحدة."
   },
   "home.start.web.label": {
-    "message": "استخدمه على الويب"
+    "message": "الاستخدام على الويب"
   },
   "home.start.web.line": {
-    "message": "أي متصفح حديث، وتسجيل دخول بحساب Google، ولا شيء لتثبيته."
+    "message": "أي متصفح حديث، وتسجيل دخول بحساب Google، ولا شيء يلزم تثبيته."
   },
   "home.start.android.label": {
-    "message": "ثبّته على Android"
+    "message": "التثبيت على Android"
   },
   "home.start.android.line": {
     "message": "السجل نفسه، من Google Play."
   },
   "home.start.firstRun.label": {
-    "message": "التشغيل الأول"
+    "message": "أول استخدام"
   },
   "home.start.firstRun.line": {
-    "message": "خمس خطوات قصيرة، يمكن تخطي معظمها."
+    "message": "ست خطوات قصيرة، ولا واحدة منها إلزامية."
   },
   "home.popular.people.label": {
     "message": "الأشخاص"
@@ -682,10 +680,10 @@
     "message": "الذكريات"
   },
   "home.popular.memories.line": {
-    "message": "الصور والألبومات والتعليقات، والملفات في Google Drive الخاص بك."
+    "message": "الصور والأوصاف وصفحات دفتر القصاصات، والملفات في Google Drive الخاص بك."
   },
   "home.popular.everyday.label": {
-    "message": "اليوميات"
+    "message": "الحياة اليومية"
   },
   "home.popular.everyday.line": {
     "message": "التقويم والمواعيد والملاحظات والتذكيرات وقائمة التسوق."
@@ -694,7 +692,7 @@
     "message": "المشاركة"
   },
   "home.popular.sharing.line": {
-    "message": "ما يحمله الرابط، ومن يراه، وكيف تنهيه."
+    "message": "ما يحمله الرابط، ومن يراه، وكيف يُنهى."
   },
   "home.popular.export.label": {
     "message": "تصدير نسخة"
@@ -709,91 +707,91 @@
     "message": "الحساب كله، أو مجال واحد مع بقاء الباقي."
   },
   "home.popular.where.label": {
-    "message": "أين يوجد سجلك"
+    "message": "أين يُحفظ سجلك"
   },
   "home.popular.where.line": {
-    "message": "قاعدة البيانات وGoogle Drive الخاص بك والجهاز، بأسمائها الواضحة."
+    "message": "قاعدة البيانات وGoogle Drive الخاص بك وتخزيننا نحن والجهاز، مسمّاة بوضوح."
   },
   "home.popular.privacy.label": {
     "message": "الخصوصية والأمان"
   },
   "home.popular.privacy.line": {
-    "message": "ما يغادر جهازك، والادعاءات التي لا يقدّمها LifeWell."
+    "message": "ما يغادر جهازك، وما لا يدّعيه LifeWell."
   },
   "home.popular.offline.label": {
-    "message": "دون اتصال والمزامنة"
+    "message": "العمل دون اتصال والمزامنة"
   },
   "home.popular.offline.line": {
-    "message": "ما يستمر في العمل دون اتصال، وما ينتظره."
+    "message": "ما يستمر في العمل دون اتصال، وما ينتظر عودته."
   },
   "home.popular.plans.label": {
     "message": "الخطط"
   },
   "home.popular.plans.line": {
-    "message": "المجانية وPro وFamily، بأسعار بالدولار الأمريكي."
+    "message": "Free وPro وFamily، بأسعار بالدولار الأمريكي."
   },
   "home.popular.feeds.label": {
-    "message": "موجزات التقويم"
+    "message": "خلاصات التقويم"
   },
   "home.popular.feeds.line": {
-    "message": "موجز للقراءة فقط لتقويم Google أو تقويم Apple أو Outlook."
+    "message": "خلاصة للقراءة فقط في Google Calendar أو Apple Calendar أو Outlook."
   },
   "home.popular.compare.label": {
     "message": "الانتقال من تطبيق آخر"
   },
   "home.popular.compare.line": {
-    "message": "أدلة مؤرخة لمنتجات شجرة العائلة والتنظيم والسجل الصحي التي يتركها الناس."
+    "message": "أدلة مؤرخة لمنتجات شجرة العائلة والتنظيم والسجل الصحي التي ينتقل الناس منها."
   },
   "home.faq.account.q": {
     "message": "هل أحتاج إلى حساب لقراءة هذه الأدلة؟"
   },
   "home.faq.account.a": {
-    "message": "لا. كل صفحة هنا عامة. تحتاج إلى حساب فقط لاستخدام LifeWell نفسه، وهو تسجيل دخول بحساب Google على الويب أو في تطبيق Android."
+    "message": "لا. كل صفحة هنا عامة. ولا يلزم الحساب إلا لاستخدام LifeWell نفسه، وهو تسجيل دخول بحساب Google على الويب أو في تطبيق Android."
   },
   "home.faq.health.q": {
-    "message": "هل LifeWell تطبيق لتتبع الصحة؟"
+    "message": "هل LifeWell تطبيق لمتابعة الصحة؟"
   },
   "home.faq.health.a": {
-    "message": "لا. يبدأ بك وبالأشخاص في حياتك. الصحة مجال واحد من سبعة، متاح إن أردته، ولا يشخّص LifeWell أي شيء ولا يقدّم نصيحة طبية."
+    "message": "لا. يبدأ LifeWell بك وبالأشخاص في حياتك. والصحة واحد من سبعة مجالات، موجود إن أردته، ولا يشخّص LifeWell أي شيء ولا يقدّم مشورة طبية."
   },
   "home.faq.cost.q": {
     "message": "كم يكلّف LifeWell؟"
   },
   "home.faq.cost.a": {
-    "message": "الخطة المجانية دائمة. Pro وFamily خطتان مدفوعتان بأسعار بالدولار الأمريكي، شهرياً أو سنوياً، ودليل الخطط يسرد ما تتضمنه كل منهما."
+    "message": "خطة Free دائمة. وPro وFamily خطتان مدفوعتان بأسعار بالدولار الأمريكي، شهريًا أو سنويًا، ويسرد دليل الخطط ما تتضمنه كل منهما."
   },
   "home.faq.export.q": {
-    "message": "هل يمكنني إخراج سجلي؟"
+    "message": "هل يمكنني أخذ سجلي معي؟"
   },
   "home.faq.export.a": {
-    "message": "نعم. صدّر فترة زمنية تختارها بصيغة JSON أو CSV، أو أنشئ ملخص PDF. كل جدول محدود بـ 5,000 صف في كل تصدير، لذلك قد يحتاج تاريخ طويل إلى أكثر من تصدير."
+    "message": "نعم. يمكنك تصدير فترة زمنية مختارة بصيغة JSON أو CSV، أو إنشاء ملخص PDF. والحد لكل جدول 5,000 صف في كل تصدير، ولذلك قد يحتاج سجل طويل إلى أكثر من تصدير."
   },
   "home.faq.iphone.q": {
-    "message": "هل يوجد تطبيق لـ iPhone؟"
+    "message": "هل يوجد تطبيق iPhone؟"
   },
   "home.faq.iphone.a": {
-    "message": "لا. يعمل LifeWell في متصفح ويب حديث وكتطبيق Android على Google Play."
+    "message": "لا. يعمل LifeWell في أي متصفح حديث، وتطبيقًا على Android من Google Play."
   },
   "home.faq.mistake.q": {
-    "message": "أين أبلّغ عن خطأ في دليل؟"
+    "message": "أين أبلّغ عن خطأ في أحد الأدلة؟"
   },
   "home.faq.mistake.a": {
-    "message": "اكتب عبر صفحة التواصل في موقع LifeWell. كما يرتبط كل دليل بمصدره على GitHub، حيث يمكن تعديل النص."
+    "message": "عبر صفحة التواصل في موقع LifeWell. وفي كل دليل أيضًا رابط إلى مصدره على GitHub، حيث يمكن تعديل النص."
   },
   "home.intro.title": {
     "message": "ما الغرض من هذه الأدلة"
   },
   "home.intro.p1": {
-    "message": "هذه هي الأدلة العامة لـ LifeWell، وهو تطبيق على الويب وAndroid يحفظ الأشخاص واللحظات في حياتك في مكان واحد. يبدأ LifeWell بك وبالأشخاص المهمين لك، ويعطي كلاً منهم صفحة، ويحفظ الصور والملاحظات والمواعيد مع الأشخاص والأيام التي تخصها. وتحيط بذلك العافية والحالة النفسية ومراحل الحياة لمن يريدها."
+    "message": "هذه هي الأدلة العامة لتطبيق LifeWell، وهو تطبيق على الويب وAndroid يحفظ الأشخاص واللحظات في حياتك في مكان واحد. يبدأ LifeWell بك وبالأشخاص المهمين لك، ويعطي كلًا منهم صفحة، ويحفظ الصور والملاحظات والمواعيد مع الأشخاص والأيام التي تخصها. وحول ذلك العافية والذهن ومراحل الحياة لمن يريدها."
   },
   "home.intro.p2": {
-    "message": "كُتبت الأدلة لثلاثة أنواع من القرّاء. إن كنت جديداً، فهي تأخذك من تسجيل الدخول إلى أول شخص وأول ذكرى. وإن كنت تحتفظ بسجل بالفعل، فهي تشرح كل مجال من المجالات السبعة، وما الذي يعرضه الرابط المشترك فعلاً، وكيف يعمل التصدير والحذف، بما في ذلك الحدود. وإن كنت تبني برمجيات، فصفحات المطوّرين تغطي موجزات التقويم والواجهة البرمجية وخطافات الويب وخادم MCP."
+    "message": "كُتبت الأدلة لثلاثة أنواع من القرّاء. لمن يستخدم LifeWell للمرة الأولى، تبدأ من تسجيل الدخول وتصل إلى أول شخص وأول ذكرى. ولمن لديه سجل بالفعل، تشرح كل مجال من المجالات السبعة، وما يعرضه الرابط المشترك فعلًا، وكيف يعمل التصدير والحذف، بما في ذلك الحدود. ولمن يبني برمجيات، تغطي صفحات المطوّرين خلاصات التقويم وواجهة API وWebhooks وخادم MCP."
   },
   "home.intro.p3": {
-    "message": "لا شيء هنا يحتاج إلى حساب. كل دليل يقول ما يفعله LifeWell وما لا يفعله، ويعرض تاريخ آخر تغيير له. وحين يختلف دليل مع التطبيق، فالتطبيق هو الصحيح والدليل هو المخطئ."
+    "message": "لا شيء هنا يحتاج إلى حساب. يذكر كل دليل ما يفعله LifeWell وما لا يفعله أيضًا، ويعرض تاريخ آخر تغيير فيه. وعندما يختلف دليل مع التطبيق، فالتطبيق هو الصحيح والدليل هو الخاطئ."
   },
   "home.links.app": {
-    "message": "اذهب إلى تطبيق LifeWell"
+    "message": "الانتقال إلى تطبيق LifeWell"
   },
   "home.links.plans": {
     "message": "خطط LifeWell وأسعارها"
@@ -802,13 +800,13 @@
     "message": "صفحة مشروع LifeWell"
   },
   "home.start.title": {
-    "message": "ابدأ من هنا"
+    "message": "البداية من هنا"
   },
   "home.popular.title": {
     "message": "الأدلة الأكثر قراءة"
   },
   "home.faq.title": {
-    "message": "أسئلة عن هذا التوثيق"
+    "message": "أسئلة عن هذه الوثائق"
   },
   "home.updated": {
     "message": "آخر تحديث:"
@@ -817,31 +815,31 @@
     "message": "."
   },
   "about.schema.name": {
-    "message": "عن مطور LifeWell"
+    "message": "عن مطوّر LifeWell"
   },
   "about.schema.job_title": {
-    "message": "المؤسس والمطور، Zaions"
+    "message": "المؤسس والمطوّر، Zaions"
   },
   "about.schema.docs": {
-    "message": "توثيق LifeWell"
+    "message": "وثائق LifeWell"
   },
   "ecosystem.title": {
     "message": "منتجات Zaions"
   },
   "ecosystem.meta": {
-    "message": "المنتجات الأخرى التي يبنيها أحسن محمود في Zaions، من الألعاب والمراسلة إلى أدوات التنظيف وحزم المطورين، ولكل منها رابط واضح لزيارته."
+    "message": "المنتجات الأخرى التي يبنيها Ahsan Mahmood في Zaions، من الألعاب والمراسلة إلى أدوات التنظيف وحزم المطوّرين، ولكل منها رابط واضح لزيارته."
   },
   "ecosystem.kicker": {
-    "message": "أماكن أخرى"
+    "message": "مساحات أخرى"
   },
   "ecosystem.showcase": {
     "message": "المزيد من Zaions"
   },
   "ecosystem.intro": {
-    "message": "يبني Ahsan Mahmood منتجات أخرى إلى جانب LifeWell. لكل منتج من Zaions عمله الخاص. اعثر على ما جئت من أجله، أو تصفح البقية."
+    "message": "بنى Ahsan Mahmood منتجات أخرى إلى جانب LifeWell، ولكل منتج من Zaions مهمته. هنا المنتج الذي جئت لأجله، وبقية المنتجات إن أردت التصفح."
   },
   "ecosystem.all": {
-    "message": "شاهد جميع منتجات Zaions"
+    "message": "عرض جميع منتجات Zaions"
   },
   "ecosystem.details": {
     "message": "التفاصيل"
@@ -850,22 +848,22 @@
     "message": "زيارة {name}"
   },
   "ecosystem.read_docs": {
-    "message": "اقرأ توثيق {name}"
+    "message": "قراءة وثائق {name}"
   },
   "ecosystem.glance": {
     "message": "لمحة سريعة"
   },
   "ecosystem.source_checked": {
-    "message": "فُحص المصدر في {date}"
+    "message": "آخر تحقق من المصدر: {date}"
   },
   "ecosystem.breadcrumb": {
-    "message": "مسار التصفح"
+    "message": "مسار الصفحة"
   },
   "ecosystem.docs_home": {
-    "message": "توثيق LifeWell"
+    "message": "وثائق LifeWell"
   },
   "ecosystem.choose_view": {
-    "message": "اختر طريقة العرض"
+    "message": "اختيار طريقة العرض"
   },
   "ecosystem.view.grid": {
     "message": "شبكة"
@@ -907,7 +905,7 @@
     "message": "تشغيل المعرض"
   },
   "ecosystem.pause": {
-    "message": "إيقاف المعرض مؤقتاً"
+    "message": "إيقاف المعرض مؤقتًا"
   },
   "ecosystem.play_label": {
     "message": "تشغيل"
@@ -919,19 +917,19 @@
     "message": "{index} من {total}"
   },
   "site.name": {
-    "message": "توثيق LifeWell"
+    "message": "وثائق LifeWell"
   },
   "home.tagline": {
-    "message": "احتفظ بالأشخاص واللحظات في حياتك في مكان واحد، وبكل ما يحيط بهم."
+    "message": "الأشخاص واللحظات في حياتك في مكان واحد، وكل ما يحيط بهم."
   },
   "site.description": {
-    "message": "التوثيق العام لـLifeWell، الذي يجمع الأشخاص واللحظات في حياتك في مكان واحد: عائلتك وأصدقاءك وما تعرفه عنهم وذكرياتك وخططك، مع العافية والذهن ومراحل الحياة حولهم. كتبه فريق LifeWell."
+    "message": "الوثائق العامة لتطبيق LifeWell، الذي يحفظ الأشخاص واللحظات في حياتك في مكان واحد: عائلتك وأصدقاءك، وما عرفته عنهم، وذكرياتك وخططك، وحولها العافية والذهن ومراحل الحياة. كتبها فريق LifeWell."
   },
   "apps.web.name": {
     "message": "تطبيق LifeWell على الويب"
   },
   "apps.docs.name": {
-    "message": "التوثيق"
+    "message": "الوثائق"
   },
   "ecosystem.category.web_app": {
     "message": "تطبيق ويب"
@@ -964,73 +962,73 @@
     "message": "LifeWell, Ahsan Mahmood, aoneahsan, Zaions, شجرة العائلة, الأشخاص, الذكريات, العائلة والأصدقاء, الملاحظات, التقويم, العافية, تطبيق Android"
   },
   "home.definition": {
-    "message": "يحفظ LifeWell الأشخاص واللحظات في حياتك في مكان واحد. هذه أدلته العامة، لتطبيق الويب وتطبيق Android، ويمكن قراءتها دون حساب."
+    "message": "يحفظ LifeWell الأشخاص واللحظات في حياتك في مكان واحد. وهذه أدلته العامة، لتطبيق الويب وتطبيق Android، وقراءتها مجانية ولا تحتاج إلى حساب."
   },
   "home.guide.first-hour.title": {
     "message": "ساعتك الأولى، مع دليل لكل خطوة"
   },
   "home.guide.first-hour.lede": {
-    "message": "الترتيب الذي يتبعه معظم الناس في يومهم الأول. كل خطوة تذكر الدليل الذي يشرحها، فيمكنك التوقف في أي لحظة والعودة لاحقاً."
+    "message": "الترتيب الذي يتبعه معظم الناس في يومهم الأول. وتذكر كل خطوة الدليل الذي يشرحها، فيمكنك التوقف في أي لحظة والعودة لاحقًا."
   },
   "home.guide.first-hour.signIn.label": {
-    "message": "سجّل الدخول باستخدام Google"
+    "message": "تسجيل الدخول باستخدام Google"
   },
   "home.guide.first-hour.signIn.body": {
-    "message": "افتح التطبيق في متصفح حديث أو ثبّته من Google Play. Google هو الطريق الوحيد للدخول، فلا كلمة مرور تختارها ولا كلمة مرور يحتفظ بها LifeWell."
+    "message": "يُفتح التطبيق في متصفح حديث أو يُثبَّت من Google Play. وGoogle هو طريق الدخول الوحيد، فلا كلمة مرور يلزم اختيارها، ولا كلمة مرور يحفظها LifeWell."
   },
   "home.guide.first-hour.setup.label": {
-    "message": "أجب عن خطوات الإعداد الخمس"
+    "message": "الإجابة عن خطوات الإعداد الست"
   },
   "home.guide.first-hour.setup.body": {
-    "message": "ترحيب، وكلمات قليلة عنك، والأقسام التي تريدها، والتذكيرات التي قد تسمح بها، ثم الانتهاء. يمكن تخطي معظم الخطوات وتغيير كل إجابة لاحقاً."
+    "message": "ترحيب، وكلمات قليلة عنك، ورقم هاتفك، والمجالات التي تهمك، والتذكيرات التي قد يُسمح بها، ثم الانتهاء. ولا شيء منها إلزامي، ويمكن تغيير كل إجابة لاحقًا."
   },
   "home.guide.first-hour.person.label": {
-    "message": "أضف شخصاً واحداً"
+    "message": "إضافة شخص واحد"
   },
   "home.guide.first-hour.person.body": {
-    "message": "يكفي اسم وصلته بك. استيراد جهات الاتصال يجلب الأسماء فقط، وإضافة شخص لا تتواصل معه أبداً."
+    "message": "يكفي اسم وصلته بك. واستيراد جهات الاتصال يجلب الأسماء فقط، ولا تعني إضافة شخص التواصل معه أبدًا."
   },
   "home.guide.first-hour.memory.label": {
-    "message": "احفظ ذكرى واحدة"
+    "message": "حفظ ذكرى واحدة"
   },
   "home.guide.first-hour.memory.body": {
-    "message": "اكتب ما حدث، مع التاريخ والأشخاص الحاضرين. اربط Google Drive قبل إرفاق صورة، لأن الملف يذهب إلى Drive الخاص بك."
+    "message": "يُكتب ما حدث، مع التاريخ والمكان. ويلزم ربط Google Drive قبل إرفاق صورة، لأن الملف يذهب إلى Drive الخاص بك."
   },
   "home.guide.first-hour.tour.label": {
-    "message": "خذ الجولة إن أردت"
+    "message": "الجولة، إن أردت"
   },
   "home.guide.first-hour.tour.body": {
-    "message": "في الصفحات المهمة جولة قصيرة يمكنك بدؤها أو تخطيها أو إغلاقها. وتعرض صفحة الشرح المسار نفسه بشاشات حقيقية."
+    "message": "في الصفحات المهمة جولة قصيرة يمكنك بدؤها أو تخطيها أو إغلاقها. وتعرض صفحة الجولة التعريفية الأشياء نفسها بشاشات حقيقية."
   },
   "home.guide.first-hour.copy.label": {
-    "message": "خذ نسختك الأولى"
+    "message": "أخذ نسخة أولى"
   },
   "home.guide.first-hour.copy.body": {
-    "message": "صدّر فترة زمنية بصيغة JSON أو CSV، أو أنشئ ملخصاً بصيغة PDF، لتعرف من اليوم الأول أن سجلك يرحل معك."
+    "message": "تصدير فترة زمنية بصيغة JSON أو CSV، أو إنشاء ملخص PDF، ليكون واضحًا من اليوم الأول أن سجلك يرحل معك."
   },
   "home.guide.sections.title": {
     "message": "كيف رُتّبت الأدلة"
   },
   "home.guide.sections.lede": {
-    "message": "يتبع الشريط الجانبي المجموعات نفسها. وتبدأ كل مجموعة بالدليل الذي يحتاجه معظم الناس أولاً."
+    "message": "يتبع الشريط الجانبي المجموعات نفسها. وتبدأ كل مجموعة بالدليل الذي يحتاجه معظم الناس أولًا."
   },
   "home.guide.sections.start.label": {
-    "message": "البداية"
+    "message": "البدء"
   },
   "home.guide.sections.start.body": {
-    "message": "تسجيل الدخول على الويب وعلى Android، والتشغيل الأول، والجولات. تُقرأ مرة واحدة ثم لا تحتاج إليها."
+    "message": "تسجيل الدخول على الويب وعلى Android، وأول استخدام، والجولات. تكفي قراءتها مرة واحدة."
   },
   "home.guide.sections.domains.label": {
-    "message": "الأقسام السبعة"
+    "message": "المجالات السبعة"
   },
   "home.guide.sections.domains.body": {
-    "message": "دليل لكل جزء من الحياة يحفظه LifeWell، مع ما تفعله كل شاشة وما تتركه."
+    "message": "دليل لكل جزء من أجزاء الحياة التي يحفظها LifeWell، مع ما تفعله كل شاشة وما لا تتضمنه."
   },
   "home.guide.sections.features.label": {
     "message": "الميزات"
   },
   "home.guide.sections.features.body": {
-    "message": "الأدوات التي تعبر الأقسام: التقويم والمواعيد، والتذكيرات، والبحث، والخرائط، وقائمة التسوق، والإحالات."
+    "message": "الأدوات التي تمتد عبر المجالات: التقويم والمواعيد، والتذكيرات، والبحث، والخرائط، وقائمة التسوق، والإحالات."
   },
   "home.guide.sections.concepts.label": {
     "message": "المفاهيم"
@@ -1042,139 +1040,139 @@
     "message": "بياناتك"
   },
   "home.guide.sections.data.body": {
-    "message": "أين يُحفظ كل نوع من السجلات، وكيف تصدّره، وما الذي يزول عند حذف قسم أو الحساب كله."
+    "message": "أين يُحفظ كل نوع من السجلات، وكيف يُصدَّر، وما الذي يزول عند حذف مجال أو الحساب كله."
   },
   "home.guide.sections.plans.label": {
     "message": "الخطط والمنصات"
   },
   "home.guide.sections.plans.body": {
-    "message": "المجانية وPro وFamily مع كل حد مكتوب، وما يعمل على الويب وعلى Android وأين لا يوجد تطبيق."
+    "message": "Free وPro وFamily مع كل حد مكتوب، وما يعمل على الويب وعلى Android، وأين لا يوجد تطبيق."
   },
   "home.guide.sections.developers.label": {
     "message": "المطوّرون"
   },
   "home.guide.sections.developers.body": {
-    "message": "الواجهة البرمجية، ومفاتيح الوصول، وخطافات الويب، وموجزات التقويم، وخادم MCP لـ Claude وChatGPT، ولكلٍّ حدوده."
+    "message": "واجهة API، ومفاتيح الوصول، وWebhooks، وخلاصات التقويم، وخادم MCP لاستخدام Claude وChatGPT، ولكل منها حدوده."
   },
   "home.guide.sections.compare.label": {
     "message": "المقارنات"
   },
   "home.guide.sections.compare.body": {
-    "message": "صفحات مؤرخة عن موقع LifeWell بجانب التطبيقات التي يستخدمها الناس أصلاً، مع المصادر والحالات التي يناسبك فيها التطبيق الآخر أكثر."
+    "message": "صفحات مؤرخة عن LifeWell إلى جانب التطبيقات التي يستخدمها الناس بالفعل، مع المصادر والحالات التي يناسبك فيها التطبيق الآخر أكثر."
   },
   "home.guide.areas.title": {
-    "message": "الأقسام السبعة باختصار"
+    "message": "المجالات السبعة باختصار"
   },
   "home.guide.areas.lede": {
-    "message": "لستة منها مفتاح في الإعدادات. أما المشاركة فلا، لأن ما أظهرته للآخرين يجب أن يبقى أمام عينيك."
+    "message": "لستة منها مفتاح في الإعدادات. أما المشاركة فلا مفتاح لها، لأن ما أظهرته للآخرين يجب أن يبقى أمام عينيك."
   },
   "home.guide.areas.people.label": {
     "message": "الأشخاص"
   },
   "home.guide.areas.people.body": {
-    "message": "أنت أولاً، ثم من يهمّك، ولكل منهم صفحة لما قاله لك وما يحبه. شجرة العائلة وشجرة العمل تُبنيان من العلاقات التي تدخلها، ولا تبحث أيٌّ منهما عن أقارب."
+    "message": "أنت أولًا، ثم الأشخاص المهمون لك، ولكل منهم صفحة لما قاله لك وما يحبه. وتُرسم شجرة العائلة وشجرة العمل من العلاقات التي أدخلتها؛ ولا تبحث أي منهما عن أقارب."
   },
   "home.guide.areas.memories.label": {
     "message": "الذكريات"
   },
   "home.guide.areas.memories.body": {
-    "message": "إدخالات مؤرخة بكلماتك والأشخاص والمكان. تبقى الصور والفيديو في Google Drive الخاص بك، بإذن لا يتجاوز الملفات التي أنشأها LifeWell."
+    "message": "إدخالات مؤرخة بكلماتك والمكان والأشخاص الموسومين في الصورة. وتبقى الصور والفيديوهات في Google Drive الخاص بك، بصلاحية لا تصل إلا إلى الملفات التي أنشأها LifeWell."
   },
   "home.guide.areas.everyday.label": {
     "message": "الحياة اليومية"
   },
   "home.guide.areas.everyday.body": {
-    "message": "تقويم واحد للتواريخ الموجودة أصلاً في سجلك، ومواعيد تحفظ أسئلتك، وملاحظات في مجلدات من مستوى واحد، وتذكيرات وقائمة تسوق."
+    "message": "تقويم واحد للتواريخ الموجودة أصلًا في سجلك، ومواعيد تحفظ أسئلتك، وملاحظات في مجلدات من مستوى واحد، وتذكيرات، وقائمة تسوق."
   },
   "home.guide.areas.sharing.label": {
     "message": "المشاركة"
   },
   "home.guide.areas.sharing.body": {
-    "message": "الاتصال بين حسابين لا يحمل شيئاً حتى تختار عنصراً. يمكن للرابط أن يحمل متتبّعاً أو أدويتك أو شجرة، ولكل مشاركة زر إلغاء خاص بها."
+    "message": "الارتباط بين حسابين لا يحمل شيئًا قبل اختيارك عنصرًا. ويمكن للرابط أن يحمل أداة متابعة أو أدويتك أو شجرة، ولكل رابط زر «إلغاء» خاص به."
   },
   "home.guide.areas.health.label": {
     "message": "الصحة"
   },
   "home.guide.areas.health.body": {
-    "message": "قراءات تدخلها بنفسك، وأدوية مع تنبيهات في صندوق الوارد، والماء والطعام. يمكن أن يظهر نطاق مرجعي تحدده بجانب القراءة، ولا يقرر التطبيق أبداً إن كانت النتيجة آمنة."
+    "message": "قراءات من إدخالك، وأدوية مع تذكيرات في صندوق الوارد، والماء والطعام. ويمكن أن يظهر هدف حددته بجانب أداة المتابعة؛ ولا يقرر التطبيق أبدًا ما إذا كانت النتيجة آمنة."
   },
   "home.guide.areas.mind.label": {
-    "message": "النفس"
+    "message": "الذهن"
   },
   "home.guide.areas.mind.body": {
-    "message": "المزاج بخمس كلمات بسيطة، ودفتر يوميات، والامتنان، وجلسات التنفس، والنوم. الأيام الخالية تبقى خالية ولا تكلّفك شيئاً."
+    "message": "المزاج بخمس كلمات بسيطة، واليوميات، والامتنان، وجلسات التنفس، والنوم. والأيام التي لا شيء فيها تبقى فارغة ولا تكلفك شيئًا."
   },
   "home.guide.areas.stages.label": {
     "message": "مراحل الحياة"
   },
   "home.guide.areas.stages.body": {
-    "message": "تواريخ الدورة مع تقدير قد يخطئ حين تتفاوت الدورات، والحمل أسبوعاً بأسبوع، ورضعات الطفل ونومه وحفاضاته ونموه بجانب منحنيات منظمة الصحة العالمية المرجعية."
+    "message": "تواريخ الدورة مع تقدير قد يكون خاطئًا عندما تتفاوت الدورات، ورضعات الطفل ونومه وحفاضاته ونموه إلى جانب المنحنيات المرجعية لمنظمة الصحة العالمية."
   },
   "home.guide.platforms.title": {
     "message": "تطبيق الويب وتطبيق Android"
   },
   "home.guide.platforms.lede": {
-    "message": "هما التطبيق نفسه، بالحساب نفسه والسجل نفسه. تختلف أشياء قليلة لأن الهاتف يستطيع ما لا تستطيعه علامة تبويب في المتصفح."
+    "message": "هما التطبيق نفسه، بالحساب نفسه والسجل نفسه. وتختلف أشياء قليلة لأن الهاتف يستطيع ما لا تستطيعه علامة تبويب في المتصفح."
   },
   "home.guide.platforms.web.label": {
     "message": "على الويب"
   },
   "home.guide.platforms.web.body": {
-    "message": "الإصدارات الحديثة من Chrome وEdge وFirefox وSafari. المتصفح القديم جداً يقول ذلك في شاشة البدء بدل أن يعرض شيئاً معطوباً."
+    "message": "الإصدارات الحالية من Chrome وEdge وFirefox وSafari. ويحتاج التطبيق إلى JavaScript؛ أما صفحاته العامة فتمكن قراءتها من دونه."
   },
   "home.guide.platforms.android.label": {
     "message": "على Android"
   },
   "home.guide.platforms.android.body": {
-    "message": "Android 9 أو أحدث، من Google Play. الجهاز الأقدم لا يستطيع تثبيت التطبيق، ويُخفي Play الصفحة بدل أن يشرح السبب."
+    "message": "Android 9 أو أحدث، من Google Play. ولا يمكن تثبيت التطبيق على جهاز أقدم من ذلك، ويخفي Play صفحة التطبيق بدلًا من شرح السبب."
   },
   "home.guide.platforms.reminders.label": {
     "message": "التذكيرات والتطبيق مغلق"
   },
   "home.guide.platforms.reminders.body": {
-    "message": "يستطيع Android إيصال تذكير ضبطته حتى والتطبيق مغلق والهاتف دون اتصال. علامة التبويب المغلقة لا تستطيع، لذا تنتظر تنبيهات الأدوية على الويب في صندوق الوارد."
+    "message": "يستطيع Android إيصال تذكير من التقويم أو تذكير للعمل المكتبي حتى والتطبيق مغلق والهاتف دون اتصال. ولا تستطيع ذلك علامة تبويب مغلقة في المتصفح. أما تذكيرات الأدوية فتنتظر في صندوق الوارد في LifeWell في الحالتين."
   },
   "home.guide.platforms.permissions.label": {
     "message": "الأذونات على Android"
   },
   "home.guide.platforms.permissions.body": {
-    "message": "يُطلب كل إذن حين تستخدم لأول مرة ما يحتاجه، ولا يُطلب عند البدء أبداً. ارفض الميكروفون وستظل تكتب؛ ارفض الكاميرا وستظل تختار صورة."
+    "message": "يطلب Android الإذن عند أول استخدام لما يحتاجه، ولا يطلبه عند البدء أبدًا. وعند رفض الميكروفون تبقى الكتابة ممكنة، وعند رفض الكاميرا يبقى اختيار صورة ممكنًا."
   },
   "home.guide.record.title": {
-    "message": "أين يعيش سجلك"
+    "message": "أين يُحفظ سجلك"
   },
   "home.guide.record.lede": {
-    "message": "ثلاثة أماكن تحفظ أجزاءه. الأدلة أدناه تسمّي كل مكان، وتقول ما لا يدّعيه LifeWell."
+    "message": "في أربعة أماكن أجزاء منه. تسمّي الأدلة أدناه كل مكان، وتذكر ما لا يدّعيه LifeWell."
   },
   "home.guide.record.where.label": {
-    "message": "قاعدة البيانات وDrive الخاص بك والجهاز"
+    "message": "قاعدة البيانات وDrive الخاص بك وتخزيننا والجهاز"
   },
   "home.guide.record.where.body": {
-    "message": "تعيش الإدخالات في قاعدة البيانات، مشفّرة أثناء النقل والتخزين لدى مزوّدها ومقروءة باسمك. وتعيش الصور في Drive الخاص بك. ويبقى قفل التطبيق وبعض التسجيلات السريعة على الجهاز. لا شيء من ذلك مشفّر من طرف إلى طرف."
+    "message": "الإدخالات في قاعدة البيانات، مشفّرة أثناء النقل وأثناء التخزين لدى مزوّدها، وتُقرأ باسمك أنت. والصور في Drive الخاص بك، وتسجيل «إدخال بالصوت» في تخزيننا نحن. ويبقى على الجهاز قفل التطبيق والتسجيلات السريعة التي تنتظر الاتصال. ولا شيء من ذلك مشفّر بين الطرفين."
   },
   "home.guide.record.privacy.label": {
     "message": "الخصوصية والأمان"
   },
   "home.guide.record.privacy.body": {
-    "message": "تسجيل الدخول عبر Google وحده، وتسجيل الدخول بخطوتين اختيارياً، وقفل الجهاز وحدوده، وكل خدمة تعالج أي شيء، باسمها."
+    "message": "تسجيل الدخول عبر Google وحده، وتسجيل الدخول بخطوتين اختياريًا، وقفل الجهاز وحدوده، والخدمات التي تعالج أي شيء، بأسمائها."
   },
   "home.guide.record.offline.label": {
-    "message": "دون اتصال"
+    "message": "العمل دون اتصال"
   },
   "home.guide.record.offline.body": {
-    "message": "حين ينقطع الاتصال، تثبّت رسالة بملء الشاشة الصفحة في مكانها. ومع تفعيل التسجيل دون اتصال، تنتظر بعض القراءات وأيام الدورة والأعراض على الجهاز وتُرسل عند عودته؛ وكل ما عدا ذلك يحتاج إلى الخدمة."
+    "message": "عند انقطاع الاتصال، تغطي الصفحة رسالة بملء الشاشة. ومع تفعيل «متابعة العمل دون اتصال»، يمكن للماء والمزاج والخطوات ويوم من الدورة ونوبة من حالة صحية أن تنتظر على الجهاز، وتُرسل عند عودة الاتصال؛ وكل ما عدا ذلك يحتاج إلى الخدمة."
   },
   "home.guide.record.export.label": {
     "message": "التصدير"
   },
   "home.guide.record.export.body": {
-    "message": "فترة زمنية تختارها بصيغة JSON أو CSV، أو ملخص PDF. الحد الأقصى لكل جدول 5,000 صف في التصدير الواحد، ويذكر الملف ذلك حين يبلغه جدول."
+    "message": "فترة زمنية مختارة بصيغة JSON أو CSV، أو ملخص PDF. والحد لكل جدول 5,000 صف في كل تصدير، ويذكر ملف JSON كل جدول بلغ هذا الحد."
   },
   "home.guide.record.delete.label": {
     "message": "الحذف"
   },
   "home.guide.record.delete.body": {
-    "message": "أزل قسماً واحداً واحتفظ بالباقي، أو احذف الحساب الحالي كله. قد تحتفظ النسخ الاحتياطية اليدوية المشفّرة بنسخة أقدم حتى يحين تدويرها."
+    "message": "يمكنك إزالة مجال واحد والاحتفاظ بالباقي، أو حذف الحساب الحالي كله. وقد تحتفظ النسخ الاحتياطية اليدوية المشفّرة بنسخة أقدم إلى أن تُستبدل."
   },
   "home.guide.problems.title": {
     "message": "إذا لم يعمل شيء ما"
@@ -1183,94 +1181,94 @@
     "message": "الأسئلة التي تصل إلى صفحة التواصل أكثر من غيرها، والدليل الذي يجيب عن كل منها."
   },
   "home.guide.problems.photo.label": {
-    "message": "لا تُرفق الصورة"
+    "message": "تعذّر إرفاق صورة"
   },
   "home.guide.problems.photo.body": {
-    "message": "تحتاج الصور إلى ربط Google Drive أولاً. إذا أُزيل الربط من حسابك على Google، فاربطه من جديد من شاشة الذكريات."
+    "message": "تحتاج الصور إلى ربط Google Drive أولًا. وإذا أُزيل الربط من حسابك في Google، يمكنك ربطه من جديد من شاشة الذكريات."
   },
   "home.guide.problems.feed.label": {
-    "message": "تاريخ ناقص في تطبيق التقويم"
+    "message": "تاريخ لا يظهر في تطبيق التقويم"
   },
   "home.guide.problems.feed.body": {
-    "message": "تطبيق التقويم هو من يقرر متى يتفقد الموجز، وقد يستغرق Google Calendar ساعات. يظهر التغيير في LifeWell هناك في تفقّده التالي."
+    "message": "تطبيق التقويم لديك هو الذي يقرر متى يراجع الخلاصة، وقد يستغرق Google Calendar ساعات. ويظهر أي تغيير في LifeWell هناك عند المراجعة التالية."
   },
   "home.guide.problems.link.label": {
-    "message": "رابط المشاركة لم يعد يفتح"
+    "message": "رابط مشترك لم يعد يُفتح"
   },
   "home.guide.problems.link.body": {
-    "message": "يعمل الرابط حتى يُنهى. ابحث عنه في ضوابط المشاركة، حيث كل شخص وكل عنصر في قائمة واحدة بجانبه زر إلغاء."
+    "message": "يتوقف الرابط في آخر يوم حددته له، أو عند إلغائه. وفي «الروابط»، ضمن «المشاركة»، يظهر الرابط المنتهي مع تاريخ توقفه."
   },
   "home.guide.problems.offline.label": {
-    "message": "التطبيق يقول إنه دون اتصال"
+    "message": "التطبيق يقول إنه غير متصل"
   },
   "home.guide.problems.offline.body": {
-    "message": "تختفي الرسالة من تلقاء نفسها بمجرد أن يصل طلب حقيقي إلى التطبيق من جديد، وتستمر الصفحة دون إعادة تحميل."
+    "message": "تختفي الرسالة تلقائيًا بمجرد أن يصل طلب حقيقي إلى التطبيق من جديد، وتتابع الصفحة عملها دون إعادة تحميل."
   },
   "home.guide.problems.language.label": {
     "message": "اللغة أو الوحدات غير صحيحة"
   },
   "home.guide.problems.language.body": {
-    "message": "اللغة والوحدات إعدادان منفصلان. غيّر اللغة من القائمة في أعلى أي صفحة، والوحدات من ملفك الشخصي."
+    "message": "اللغة والوحدات إعدادان منفصلان. تُغيَّر اللغة من القائمة في أعلى أي صفحة، والوحدات من الإعدادات، ضمن «التفضيلات»."
   },
   "home.guide.problems.export.label": {
-    "message": "التصدير يبدو ناقصاً"
+    "message": "ملف التصدير يبدو ناقصًا"
   },
   "home.guide.problems.export.body": {
-    "message": "يتوقف الجدول عند 5,000 صف في التصدير الواحد. صدّر فترة أقصر، أو عدة فترات، لتأخذ تاريخاً طويلاً كاملاً."
+    "message": "يتوقف الجدول عند 5,000 صف في كل تصدير. ولإخراج سجل طويل كاملًا، يكفي تصدير فترة أقصر، أو عدة فترات."
   },
   "home.guide.problems.contact.label": {
     "message": "شيء آخر"
   },
   "home.guide.problems.contact.body": {
-    "message": "اكتب إلينا عبر صفحة التواصل في موقع LifeWell. قل ما الذي ضغطته وما الذي توقعته، ولا تكتب أي شيء خاص."
+    "message": "عبر صفحة التواصل في موقع LifeWell. يفيدنا ذكر ما ضغطت عليه وما توقعته، دون أي شيء خاص."
   },
   "home.guide.plans.title": {
     "message": "الخطط باختصار"
   },
   "home.guide.plans.lede": {
-    "message": "في كل خطة الأقسام السبعة وإدخالات غير محدودة. الأسعار بالدولار الأمريكي، شهرياً أو سنوياً، والخادم هو من يطبّق الحدود."
+    "message": "في كل خطة المجالات السبعة كلها وإدخالات بلا حد. الأسعار بالدولار الأمريكي، شهريًا أو سنويًا، والخادم هو الذي يطبّق الحدود."
   },
   "home.guide.plans.free.label": {
-    "message": "الخطة المجانية"
+    "message": "خطة Free"
   },
   "home.guide.plans.free.body": {
-    "message": "دائمة، وليست تجربة: 50 شخصاً، و5 GB للصور والملفات، والتصدير في أي وقت، والمشاركة للقراءة فقط مع طبيب أو قريب."
+    "message": "دائمة، وليست تجربة: 50 شخصًا، و5 GB للصور والملفات، والتصدير في أي وقت، والمشاركة للقراءة فقط مع طبيب أو قريب."
   },
   "home.guide.plans.pro.label": {
     "message": "خطة Pro"
   },
   "home.guide.plans.pro.body": {
-    "message": "9.99 دولار شهرياً أو 99.90 دولار سنوياً لشخص واحد: عدد غير محدود من الأشخاص، و50 GB، ونسخة من سجلك تصلك بالبريد كل أسبوع."
+    "message": "‎$9.99 شهريًا أو ‎$99.90 سنويًا لشخص واحد: أشخاص بلا حد، و50 GB، ونسخة من سجلك تُعدّ لك كل أسبوع، ورابطها في رسالة بريد."
   },
   "home.guide.plans.family.label": {
     "message": "خطة Family"
   },
   "home.guide.plans.family.body": {
-    "message": "8.99 دولار للمقعد شهرياً أو 89.90 دولار للمقعد سنوياً، بدءاً من ثلاثة مقاعد، مع 200 GB مشتركة بينها. يحتفظ كل مقعد بسجله الخاص."
+    "message": "‎$8.99 للمقعد شهريًا أو ‎$89.90 للمقعد سنويًا، بدءًا من ثلاثة مقاعد، مع 200 GB مشتركة بينها. ويحتفظ كل مقعد بسجله الخاص."
   },
   "home.guide.plans.paying.label": {
     "message": "الدفع"
   },
   "home.guide.plans.paying.body": {
-    "message": "على الويب يمر الدفع بالبطاقة عبر Polar بصفته بائعاً معتمداً؛ ولا يرى LifeWell رقم البطاقة أبداً. وحيث يقدّم تطبيق Android اشتراكاً، يتولاه Google Play."
+    "message": "على الويب يمر الدفع بالبطاقة عبر Polar بصفته معيد البيع؛ ولا يرى LifeWell رقم البطاقة أبدًا. وحيث يعرض تطبيق Android اشتراكًا، يتولاه Google Play."
   },
   "home.guide.plans.stop.label": {
     "message": "إذا توقفت عن الدفع"
   },
   "home.guide.plans.stop.body": {
-    "message": "يبقى سجلك. تعود إلى حدود الخطة المجانية، فلا يمكن إضافة جديد يتجاوزها، لكن لا يُحذف ولا يُخفى شيء مما سُجّل."
+    "message": "يبقى سجلك. ويعود حسابك إلى حدود خطة Free، فلا يمكن إضافة شيء جديد يتجاوزها، لكن لا يُحذف ولا يُخفى شيء مما سُجّل."
   },
   "home.guide.languages.title": {
     "message": "عشر لغات"
   },
   "home.guide.languages.lede": {
-    "message": "التطبيق وموقعه وهذه الأدلة متاحة بالإنجليزية والصينية المبسطة والهندية والإسبانية والعربية والفرنسية والبرتغالية البرازيلية والروسية واليابانية والأردية."
+    "message": "التطبيق وموقعه وهذه الأدلة متاحة بالإنجليزية، والصينية المبسطة، والهندية، والإسبانية، والعربية، والفرنسية، والبرتغالية البرازيلية، والروسية، واليابانية، والأردية."
   },
   "home.guide.languages.choose.label": {
     "message": "اختيار اللغة"
   },
   "home.guide.languages.choose.body": {
-    "message": "استخدم قائمة اللغة في أعلى أي صفحة. يُحفظ اختيارك ويتبع حسابك."
+    "message": "قائمة «اللغة» في أعلى كل صفحة. يُحفظ اختيارك ويتبع حسابك."
   },
   "home.guide.languages.direction.label": {
     "message": "من اليمين إلى اليسار"
@@ -1282,109 +1280,109 @@
     "message": "الوحدات"
   },
   "home.guide.languages.units.body": {
-    "message": "النظام المتري أو الإمبراطوري اختيار في ملفك الشخصي، منفصل عن اللغة، فالقراءة بالإنجليزية لا تقرر أبداً كيف تزن نفسك."
+    "message": "النظام المتري أو الإمبراطوري اختيار في الإعدادات، ضمن «التفضيلات»، منفصل عن اللغة، فلغة القراءة لا تحدد أبدًا وحدة قياس وزنك."
   },
   "home.guide.limits.title": {
     "message": "ما لا يفعله LifeWell"
   },
   "home.guide.limits.lede": {
-    "message": "نقوله هنا مرة واحدة، كي لا يضطر أي دليل إلى إخفائه. كل سطر يقود إلى الدليل الذي يشرح هذا الحد."
+    "message": "نقوله هنا مرة واحدة، حتى لا يُدفن في أي دليل. ومع كل سطر رابط إلى الدليل الذي يشرح الحد."
   },
   "home.guide.limits.iphone.label": {
-    "message": "لا تطبيق لـ iPhone"
+    "message": "لا يوجد تطبيق iPhone"
   },
   "home.guide.limits.iphone.body": {
-    "message": "أُزيل iOS في يوليو 2026. على iPhone، تطبيق الويب في Safari هو التطبيق نفسه."
+    "message": "أُزيل iOS في يوليو 2026. وعلى iPhone، تطبيق الويب في Safari هو التطبيق نفسه."
   },
   "home.guide.limits.diagnosis.label": {
     "message": "لا تشخيص"
   },
   "home.guide.limits.diagnosis.body": {
-    "message": "يسجّل LifeWell ما تدخله. لا يشخّص أي شيء، ولا يقرر إن كانت القراءة آمنة، ولا يقدّم نصيحة طبية."
+    "message": "يسجّل LifeWell ما أدخلته. لا يشخّص أي شيء، ولا يقرر ما إذا كانت القراءة آمنة، ولا يقدّم مشورة طبية."
   },
   "home.guide.limits.relatives.label": {
     "message": "لا بحث عن أقارب"
   },
   "home.guide.limits.relatives.body": {
-    "message": "تحتوي شجرة العائلة على الأشخاص والعلاقات التي تضيفها. لا تبحث في السجلات العامة ولا تستخدم الحمض النووي."
+    "message": "تحتوي شجرة العائلة على الأشخاص والعلاقات التي أضفتها. ولا تبحث في السجلات العامة ولا تستخدم الحمض النووي."
   },
   "home.guide.limits.encryption.label": {
-    "message": "لا تشفير من طرف إلى طرف"
+    "message": "لا تشفير بين الطرفين"
   },
   "home.guide.limits.encryption.body": {
-    "message": "يُشفَّر سجلك أثناء النقل والتخزين لدى مزوّد قاعدة البيانات، وكل قراءة تتم باسمك. وهو ليس مشفّراً من طرف إلى طرف."
+    "message": "يُشفَّر سجلك أثناء النقل وأثناء التخزين لدى مزوّد قاعدة البيانات، وتتم كل قراءة باسمك أنت. وهو ليس مشفّرًا بين الطرفين."
   },
   "home.guide.limits.booking.label": {
     "message": "لا حجز"
   },
   "home.guide.limits.booking.body": {
-    "message": "يحفظ الموعد ما رتّبته في مكان آخر، مع أسئلتك وما يجب أن تحضره. لا يحجز LifeWell أي شيء نيابة عنك."
+    "message": "يحفظ الموعد ما رتّبته في مكان آخر، مع أسئلتك وما يلزم إحضاره. ولا يحجز LifeWell أي شيء نيابة عنك."
   },
   "home.guide.limits.cache.label": {
     "message": "لا تطبيق يعمل دون اتصال"
   },
   "home.guide.limits.cache.body": {
-    "message": "لا تُحفظ الصفحات على الجهاز. الصفحة التي لم تفتحها تحتاج إلى اتصال، وكذلك التشغيل الأول."
+    "message": "لا تُحفظ الصفحات على الجهاز. على الويب، تحتاج علامة التبويب المغلقة إلى اتصال لتُفتح من جديد؛ أما تطبيق Android فيُفتح من دون اتصال ويذكر أنه غير متصل."
   },
   "home.guide.tasks.title": {
-    "message": "مهام شائعة، وأين تجدها في التطبيق"
+    "message": "مهام شائعة، ومكانها في التطبيق"
   },
   "home.guide.tasks.lede": {
-    "message": "المسارات أدناه هي التي تستخدمها الأدلة. كل دليل يمر بالشاشة كاملة، بما في ذلك ما يحدث حين يسوء شيء."
+    "message": "المسارات أدناه هي التي تستخدمها الأدلة. ويشرح كل دليل الشاشة كاملة، بما في ذلك ما يحدث عند وقوع خطأ."
   },
   "home.guide.tasks.feed.label": {
-    "message": "ضع تواريخك في تقويم آخر"
+    "message": "عرض تواريخك في تقويم آخر"
   },
   "home.guide.tasks.feed.body": {
-    "message": "افتح الإعدادات، ثم تطبيقات أخرى، ثم موجزات التقويم، واختر موجزاً جديداً. انسخ العنوان واشترك فيه من Google Calendar أو Apple Calendar أو Outlook."
+    "message": "من الإعدادات ← التطبيقات الأخرى ← خلاصات التقويم، يُضغط على «إنشاء خلاصة». ثم يُنسخ العنوان ويكون الاشتراك فيه من Google Calendar أو Apple Calendar أو Outlook."
   },
   "home.guide.tasks.medications.label": {
-    "message": "أرِ طبيبك أدويتك"
+    "message": "عرض أدويتك على طبيب"
   },
   "home.guide.tasks.medications.body": {
-    "message": "أنشئ رابطاً من صفحة الأدوية نفسها، أو من صفحة روابط المشاركة في الأشخاص. يفتح الطبيب صفحة للقراءة فقط، وتنهي الرابط حين تنتهي الزيارة."
+    "message": "يُنشأ الرابط من صفحة الأدوية نفسها، أو من «الروابط» ضمن «المشاركة». ويفتح الطبيب صفحة للقراءة فقط، وبعد انتهاء الزيارة يمكنك إنهاء الرابط."
   },
   "home.guide.tasks.revoke.label": {
-    "message": "اطّلع على كل ما شاركته"
+    "message": "رؤية كل ما شاركته"
   },
   "home.guide.tasks.revoke.body": {
-    "message": "صفحة ضوابط المشاركة في الأشخاص تعرض كل شخص وكل عنصر في مكان واحد، مع زر إلغاء بجانب كل منها."
+    "message": "في «المشاركة»، تعرض الصفحة الأولى كل شخص مرتبط بك وكل رابط مفتوح في مكان واحد، وفي «إعدادات المشاركة» زر «إلغاء» بجانب كل رابط."
   },
   "home.guide.tasks.twoStep.label": {
-    "message": "فعّل تسجيل الدخول بخطوتين"
+    "message": "تفعيل تسجيل الدخول بخطوتين"
   },
   "home.guide.tasks.twoStep.body": {
-    "message": "افتح الإعدادات، ثم الأمان، ثم تسجيل الدخول بخطوتين، وامسح الرمز بتطبيق مصادقة. احفظ رموز الاسترداد في مكان غير الهاتف."
+    "message": "من الإعدادات ← الأمان ← تسجيل الدخول بخطوتين، يُمسح الرمز بتطبيق مصادقة. والأفضل حفظ رموز الاسترداد في مكان غير الهاتف."
   },
   "home.guide.tasks.assistant.label": {
-    "message": "اربط Claude أو ChatGPT"
+    "message": "ربط Claude أو ChatGPT"
   },
   "home.guide.tasks.assistant.body": {
-    "message": "افتح الإعدادات، ثم تطبيقات أخرى، ثم ربط مساعد ذكاء اصطناعي. للعنوان زر نسخ، وأنت من يختار أجزاء سجلك التي يمكن للمساعد قراءتها."
+    "message": "من الإعدادات ← التطبيقات الأخرى ← مساعدو الذكاء الاصطناعي. للعنوان زر نسخ، والقرار لك في أجزاء سجلك التي يمكن للمساعد قراءتها أو تغييرها."
   },
   "home.guide.tasks.deleteArea.label": {
-    "message": "أزل قسماً واحداً"
+    "message": "إزالة مجال واحد"
   },
   "home.guide.tasks.deleteArea.body": {
-    "message": "افتح الإعدادات، ثم بياناتك. التصدير فوق الحذف في تلك الشاشة عن قصد، لتكون النسخة على بُعد ضغطة قبل أن يزول أي شيء."
+    "message": "من الإعدادات ← بياناتك. والتصدير فوق الحذف في تلك الشاشة عن قصد، لتكون النسخة على بُعد ضغطة واحدة قبل أن يزول أي شيء."
   },
   "home.guide.tasks.deleteAll.label": {
-    "message": "احذف الحساب كله"
+    "message": "حذف الحساب كله"
   },
   "home.guide.tasks.deleteAll.body": {
-    "message": "من بياناتك، خذ نسخة أولاً، ثم اختر حذف الحساب واكتب DELETE للتأكيد. يُسجَّل خروجك حين ينتهي."
+    "message": "من «بياناتك»، تُؤخذ نسخة أولًا، ثم يُضغط على «حذف الحساب» ويُكتب DELETE للتأكيد. ويُسجَّل خروجك عند الانتهاء."
   },
   "home.guide.words.title": {
     "message": "كلمات تستخدمها الأدلة"
   },
   "home.guide.words.lede": {
-    "message": "بعضها يعني هنا شيئاً أضيق مما يعنيه في أي مكان آخر."
+    "message": "بعضها يعني هنا شيئًا أضيق مما يعنيه في أي مكان آخر."
   },
   "home.guide.words.record.term": {
     "message": "السجل"
   },
   "home.guide.words.record.body": {
-    "message": "كل ما دوّنته في LifeWell، في كل الأقسام. إنه سجلك الشخصي، وليس سجلاً طبياً."
+    "message": "كل ما دوّنته في LifeWell، في كل المجالات. إنه سجلك الشخصي، وليس سجلًا طبيًا."
   },
   "home.guide.words.entry.term": {
     "message": "الإدخال"
@@ -1393,119 +1391,119 @@
     "message": "شيء واحد مدوّن: قراءة، أو ملاحظة، أو ذكرى، أو مزاج."
   },
   "home.guide.words.area.term": {
-    "message": "القسم"
+    "message": "المجال"
   },
   "home.guide.words.area.body": {
-    "message": "واحد من أجزاء الحياة السبعة التي يحفظها LifeWell. يمكن إيقاف ستة منها."
+    "message": "واحد من أجزاء الحياة السبعة التي يحفظها LifeWell. ويمكن إيقاف ستة منها."
   },
   "home.guide.words.connection.term": {
-    "message": "الاتصال"
+    "message": "الارتباط"
   },
   "home.guide.words.connection.body": {
-    "message": "رابط بين حسابين، يُنشأ بدعوة. لا يحمل شيئاً حتى تشارك عنصراً عبره."
+    "message": "صلة بين حسابين، تُنشأ بدعوة. ولا تحمل شيئًا قبل مشاركة عنصر عبرها."
   },
   "home.guide.words.shareLink.term": {
     "message": "رابط المشاركة"
   },
   "home.guide.words.shareLink.body": {
-    "message": "عنوان طويل لا يمكن تخمينه لمتتبّع أو لأدويتك أو لشجرة. يستطيع أي شخص يملكه فتحه حتى تنهيه."
+    "message": "عنوان طويل لا يمكن تخمينه لأداة متابعة أو لأدويتك أو لشجرة. ويمكن لكل من لديه العنوان فتحه حتى آخر يوم له، أو إلى حين إنهائه بقرار منك."
   },
   "home.guide.words.speakIt.term": {
-    "message": "قلها بصوتك"
+    "message": "إدخال بالصوت"
   },
   "home.guide.words.speakIt.body": {
-    "message": "أن تقول شيئاً بصوت عالٍ ليقترح LifeWell منه سجلات. لا يُحفظ شيء حتى تقرأ الاقتراحات وتضغط حفظ."
+    "message": "قول شيء بصوت مسموع ليقترح LifeWell منه سجلات. ولا ينضم شيء إلى سجلك قبل قراءة الاقتراحات والضغط على «حفظ ما أبقيته»."
   },
   "home.guide.words.seat.term": {
     "message": "المقعد"
   },
   "home.guide.words.seat.body": {
-    "message": "مكان شخص واحد في خطة Family، مع سجل خاص به لا يستطيع الدافع قراءته."
+    "message": "مكان شخص واحد في خطة Family، مع سجل خاص به لا يستطيع من يدفع قراءته."
   },
   "home.guide.words.scope.term": {
-    "message": "النطاق"
+    "message": "الصلاحية"
   },
   "home.guide.words.scope.body": {
-    "message": "الجزء من سجلك الذي يمكن لمفتاح وصول أو مساعد أو موجز أن يقرأه. تختاره حين تنشئه، ويمكنك إيقاف كل واحد وحده."
+    "message": "الجزء من سجلك الذي يمكن لمفتاح وصول أو مساعد أو خلاصة قراءته، وهل يمكن للمفتاح أو المساعد تغيير شيء فيه. يُحدَّد ذلك عند الإنشاء، ويمكنك إيقاف كل منها على حدة."
   },
   "home.guide.developers.title": {
     "message": "للمطوّرين"
   },
   "home.guide.developers.lede": {
-    "message": "لدى LifeWell منصة مفتوحة. كل ما فيها يعمل باسم شخص واحد مسجّل الدخول، ولا يصل إلا إلى ما سمح به، وحدوده مكتوبة في صفحة الخطط."
+    "message": "لدى LifeWell منصة مفتوحة. كل ما فيها يعمل باسم شخص واحد سجّل دخوله، ولا يصل إلا إلى ما سمح به ذلك الشخص، وحدوده مكتوبة في صفحة الخطط."
   },
   "home.guide.developers.api.label": {
-    "message": "الواجهة البرمجية"
+    "message": "واجهة API"
   },
   "home.guide.developers.api.body": {
-    "message": "اقرأ سجلك واكتب فيه عبر HTTPS بمفتاح وصول. يسرد الدليل كل نقطة نهاية، وشكل الاستجابة، وحدود الطلبات اليومية."
+    "message": "قراءة سجلك أنت والكتابة فيه عبر HTTPS بمفتاح وصول. ويغطي الدليل العنوان وتقسيم الصفحات وحدود الطلبات اليومية، ويسرد ملف OpenAPI كل مسار."
   },
   "home.guide.developers.auth.label": {
     "message": "مفاتيح الوصول"
   },
   "home.guide.developers.auth.body": {
-    "message": "كيف يُنشأ المفتاح ويُحدَّد نطاقه، ولماذا لا تتضمن الكتابة الحذف أبداً، وقاعدة الدقائق العشر لعرض المفتاح من جديد."
+    "message": "كيف يُنشأ المفتاح وتُحدَّد صلاحياته، ولماذا لا تعني الكتابة الحذف أبدًا، وقاعدة الدقائق العشر لعرض المفتاح من جديد."
   },
   "home.guide.developers.webhooks.label": {
-    "message": "خطافات الويب"
+    "message": "Webhooks"
   },
   "home.guide.developers.webhooks.body": {
-    "message": "رسائل موقّعة إلى خادمك الخاص حين يتغيّر شيء في سجلك، مع إعادة المحاولة وسجل للتسليم."
+    "message": "رسائل موقّعة إلى خادمك الخاص عندما يتغيّر شيء في سجلك، مع إعادة المحاولة وسجل بما أُرسل."
   },
   "home.guide.developers.mcp.label": {
     "message": "خادم MCP"
   },
   "home.guide.developers.mcp.body": {
-    "message": "اربط Claude أو ChatGPT من صفحة الربط الخاصة بـ LifeWell، واسأل عن سجلك بكلماتك."
+    "message": "يُربط Claude أو ChatGPT من صفحة الربط في LifeWell نفسه، وبعدها يمكنك السؤال عن سجلك بكلماتك."
   },
   "home.guide.developers.twoStep.label": {
     "message": "تسجيل الدخول بخطوتين"
   },
   "home.guide.developers.twoStep.body": {
-    "message": "رمز من ستة أرقام من تطبيق مصادقة فوق Google، ورموز الاسترداد، وما تفعله حين تغيّر هاتفك."
+    "message": "رمز من ستة أرقام من تطبيق مصادقة بعد الدخول عبر Google، ورموز الاسترداد، وما يلزم عند تغيير الهاتف."
   },
   "home.guide.reading.title": {
-    "message": "كيف تجد طريقك في هذه الأدلة"
+    "message": "كيفية التنقل بين هذه الأدلة"
   },
   "home.guide.reading.lede": {
-    "message": "أربعة مداخل حين لا يكفي الشريط الجانبي، وكلها مجانية دون حساب."
+    "message": "أربعة مداخل عندما لا يكفي الشريط الجانبي، وكلها مجانية ودون حساب."
   },
   "home.guide.reading.search.label": {
     "message": "البحث"
   },
   "home.guide.reading.search.body": {
-    "message": "يبحث مربع البحث في الأعلى في الأدلة والمدونة وهذه الصفحات داخل متصفحك، ويفتح الصفحة التي تختارها مع تمييز كلماتك."
+    "message": "يبحث مربع البحث في الأعلى في الأدلة والمدونة وهذه الصفحات داخل متصفحك، ويفتح الصفحة التي اخترتها مع تمييز كلماتك."
   },
   "home.guide.reading.sitemap.label": {
     "message": "كل الصفحات في قائمة واحدة"
   },
   "home.guide.reading.sitemap.body": {
-    "message": "تجمع صفحة خريطة الموقع كل دليل ومقارنة ومقالة في مكان واحد، وهذا يفيد حين تعرف تقريباً ما تحتاجه ولا تعرف أين يقع."
+    "message": "تجمع صفحة خريطة الموقع كل دليل ومقارنة ومقالة في مكان واحد، وهذا يفيد عندما يكون المطلوب معروفًا على وجه التقريب ومكانه غير معروف."
   },
   "home.guide.reading.blog.label": {
     "message": "المدونة وموجزها"
   },
   "home.guide.reading.blog.body": {
-    "message": "مقالات أطول عن سبب عمل LifeWell بالطريقة التي يعمل بها. ويحمل موجز RSS كل مقالة جديدة إلى أي قارئ موجزات تستخدمه."
+    "message": "مقالات أطول عن سبب عمل LifeWell بالطريقة التي يعمل بها. ويحمل موجز RSS كل مقالة جديدة إلى قارئ الموجزات الذي لديك بالفعل."
   },
   "home.guide.reading.llms.label": {
     "message": "لمساعدي الذكاء الاصطناعي"
   },
   "home.guide.reading.llms.body": {
-    "message": "بعض مساعدي الذكاء الاصطناعي يقرؤون الملفين النصيين llms.txt وllms-full.txt، وفيهما هذه الأدلة مع سطر لكل منها. لا يغيّران شيئاً في بحث Google ولا في التطبيق."
+    "message": "يقرأ بعض مساعدي الذكاء الاصطناعي ملفين نصيين: llms.txt قائمة قصيرة بهذه الأدلة، وllms-full.txt فيه نصها الكامل. ولا أثر لهما في بحث Google، ولا يغيّران شيئًا في التطبيق."
   },
   "home.guide.keeping.title": {
-    "message": "كيف تُحفظ هذه الأدلة"
+    "message": "كيف تُصان هذه الأدلة"
   },
   "home.guide.keeping.body": {
-    "message": "يكتب فريق LifeWell الأدلة بعشر لغات وينشرها بترخيص CC BY 4.0. كل صفحة تعرض تاريخ آخر تغيير لها وترتبط بمصدرها على GitHub، حيث يمكن اقتراح تصحيح. حين يختلف دليل مع التطبيق، فالتطبيق هو الصحيح، والدليل هو ما يجب إصلاحه."
+    "message": "يكتب فريق LifeWell الأدلة بعشر لغات وينشرها بموجب CC BY 4.0. وتعرض كل صفحة تاريخ آخر تغيير فيها، وفيها رابط إلى مصدرها على GitHub، حيث يمكن اقتراح تصحيح. وعندما يختلف دليل مع التطبيق، فالتطبيق هو الصحيح، والدليل هو ما يلزم إصلاحه."
   },
   "apps.meta.title": {
-    "message": "احصل على LifeWell: الويب وAndroid والوثائق",
+    "message": "الحصول على LifeWell: الويب وAndroid وهذه الوثائق",
     "description": "The <title> of the page, longer than its h1"
   },
   "docs.feed.meta.title": {
-    "message": "الموجز: كل منشورات وثائق LifeWell",
+    "message": "الموجز: كل مقالات وثائق LifeWell",
     "description": "The <title> of the page, longer than its h1"
   },
   "docs.sitemap.meta.title": {
@@ -1519,5 +1517,14 @@
   "nav.language.menu": {
     "message": "اختيار لغة",
     "description": "The name of the list of the ten languages"
+  },
+  "about.other.sentence": {
+    "message": "{products}، أو {projects}، أو {github}، أو {linkedin}."
+  },
+  "about.contact.sentence": {
+    "message": "عبر {link}."
+  },
+  "home.built_by_sentence": {
+    "message": "بناه ويصونه {team}."
   }
 }

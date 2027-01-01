@@ -1,10 +1,10 @@
 ---
 sidebar_position: 8
 title: Moving from Storyworth to LifeWell
-description: "How to move from Storyworth to LifeWell, and what each one costs, checked 2026-12-20. Storyworth binds a year of a parent's answers into a hardcover book."
+description: "How to move from Storyworth to LifeWell, and what each one costs, checked 2026-12-31. Storyworth binds a year of a parent's answers into a hardcover book."
 topics: [comparison]
 last_update:
-  date: 2026-12-20
+  date: 2026-12-31
   author: The LifeWell team
 ---
 
@@ -12,9 +12,9 @@ last_update:
 
 Storyworth sends a parent or grandparent one question a week, by email or phone, and binds the year's answers into a hardcover. It is a gift with an end date and a book at the end.
 
-LifeWell keeps the stories as you hear them, free, filed under the person who told them, for as long as you keep the record.
+LifeWell keeps the stories as you hear them, free, beside the person who told them, for as long as you keep the record.
 
-Last checked 2026-12-20. The side-by-side is on [LifeWell and Storyworth](https://lifewellapp.com/compare/storyworth).
+Last checked 2026-12-31. The side-by-side is on [LifeWell and Storyworth](https://lifewellapp.com/compare/storyworth).
 
 ## Keeping the stories after the book
 

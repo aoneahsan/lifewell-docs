@@ -8,7 +8,7 @@
 |---|---|
 | Last optimized | 2027-01-01 |
 | Next routine optimization eligible | 2027-01-31 |
-| Guide bytes | 8,492 B |
+| Guide bytes | 8,834 B |
 | Covered subtree | The docs repository |
 | Method | Outdated facts corrected; a finished maintenance note and two copies of fleet rules taken out |
 | Fleet record | `docs/tracking/project-context-budget-tracker.json` in the workspace |
@@ -16,8 +16,8 @@
 **Last Updated:** 2027-01-01. The pages describe the version that is live; what is ready for the next release waits on a branch of its own. What to do next: `cd ../lifewell && yarn status`, then `../STATUS.md`.
 
 Public documentation site for **LifeWell** — *it keeps the people and moments of your life in one place, with
-everything else around them to help your life go well* (people first, OD-113, 2026-10-22; never "a health &
-wellness app", OD-25). Built with **Docusaurus 3**. This repo is **documentation source only** and is itself **public**
+everything else around them to help your life go well* (people first, since 2026-10-22; never "a health &
+wellness app"). Built with **Docusaurus 3**. This repo is **documentation source only** and is itself **public**
 (CC-BY-4.0 content; no secrets, no private tooling names, ever).
 
 - Live docs: https://docs.lifewellapp.com · App: https://lifewellapp.com (`com.aoneahsan.lifewell`)
@@ -54,11 +54,15 @@ wellness app", OD-25). Built with **Docusaurus 3**. This repo is **documentation
 
 ## What this is
 
-- Docusaurus static site: `docs/` (94 pages, 31 of them comparisons) + `blog/` + a custom `src/pages/index.tsx` landing, each
-  in ten languages (`i18n/<locale>/`; `plugins/i18n-gate.ts` runs before every build and stops it). Brand
-  palette emerald `#10B981` → cyan `#06B6D4`, light + dark.
+- Docusaurus static site: `docs/` (97 pages, 32 of them comparisons) + `blog/` + a custom `src/pages/index.tsx` landing, each
+  in ten languages (`i18n/<locale>/`; `plugins/i18n-gate.ts` runs before every build and stops it). The
+  app's own colours, light and dark: rose `#aa206e` / `#dd5f9d`, blue `#016881` / `#3cbbe1` for lines and light only.
 - Structure mirrors the product: **seven areas around You** (`domains/`), then `features/`, `plans`,
-  `your-data/`, `concepts/`, `platforms/`, `admin`, `reference/`, `faq`, `about/`.
+  `your-data/`, `concepts/`, `platforms/`, `developers/`, `compare/`, `white-label/`, `admin`, `reference/`, `faq`,
+  `about/`.
+- 🔴 **An English text of the interface stands twice.** `src/pages/`, `src/data/home-guide.ts` and `sidebars.ts` have
+  a twin in `i18n/en/` (`code.json`, `docusaurus-plugin-content-docs/current.json`), and the twin wins in the build:
+  change both.
 - **`onBrokenLinks: 'throw'`** and `onBrokenMarkdownLinks: 'throw'` — **the build is the link checker.**
 - Local search via `@easyops-cn/docusaurus-search-local` (`docsRouteBasePath: '/'` — it must match).
 - SEO/AEO shipped: JSON-LD `@graph` (WebSite, Organization and the owner as Person, `src/theme/Layout/index.tsx`),

@@ -4,7 +4,7 @@
     "description": "The label for version current"
   },
   "sidebar.docsSidebar.category.Moving to LifeWell": {
-    "message": "LifeWellへの移行",
+    "message": "LifeWellへ移る",
     "description": "The label for category 'Moving to LifeWell' in sidebar 'docsSidebar'"
   },
   "sidebar.docsSidebar.category.Get started": {
@@ -12,15 +12,15 @@
     "description": "The label for category 'Get started' in sidebar 'docsSidebar'"
   },
   "sidebar.docsSidebar.category.Get started.link.generated-index.title": {
-    "message": "LifeWellを始める",
+    "message": "LifeWellを使い始める",
     "description": "The generated-index page title for category 'Get started' in sidebar 'docsSidebar'"
   },
   "sidebar.docsSidebar.category.Get started.link.generated-index.description": {
-    "message": "LifeWell を開き、Google でログインし、最初の五つの画面が何を尋ねるかを理解しましょう。ウェブでも Android でも、短いツアーとページの紹介付きです。",
+    "message": "LifeWellを開き、Googleでログインし、最初の六つの画面に答える。ウェブでも、Androidでも。短い案内と「LifeWellの使い方」も。",
     "description": "The generated-index page description for category 'Get started' in sidebar 'docsSidebar'"
   },
   "sidebar.docsSidebar.category.The seven areas": {
-    "message": "7つの領域",
+    "message": "七つの分野",
     "description": "The label for category 'The seven areas' in sidebar 'docsSidebar'"
   },
   "sidebar.docsSidebar.category.Features": {
@@ -28,11 +28,11 @@
     "description": "The label for category 'Features' in sidebar 'docsSidebar'"
   },
   "sidebar.docsSidebar.category.Features.link.generated-index.title": {
-    "message": "すべての領域にまたがる機能",
+    "message": "すべての分野にまたがる機能",
     "description": "The generated-index page title for category 'Features' in sidebar 'docsSidebar'"
   },
   "sidebar.docsSidebar.category.Features.link.generated-index.description": {
-    "message": "複数の領域にまたがる LifeWell の機能。カレンダー、リマインダー、検索、チャット、名簿、紹介、買い物リスト、地図、ツール。",
+    "message": "一つの分野に収まらない、LifeWellの機能。カレンダー、リマインダー、検索、チャット、専門家と献血、招待、買い物リスト、地図、計算ツール。",
     "description": "The generated-index page description for category 'Features' in sidebar 'docsSidebar'"
   },
   "sidebar.docsSidebar.category.White-label & licensing": {
@@ -40,7 +40,7 @@
     "description": "The label for category 'White-label & licensing' in sidebar 'docsSidebar'"
   },
   "sidebar.docsSidebar.category.Your data": {
-    "message": "あなたの記録",
+    "message": "あなたのデータ",
     "description": "The label for category 'Your data' in sidebar 'docsSidebar'"
   },
   "sidebar.docsSidebar.category.Your data.link.generated-index.title": {
@@ -48,7 +48,7 @@
     "description": "The generated-index page title for category 'Your data' in sidebar 'docsSidebar'"
   },
   "sidebar.docsSidebar.category.Your data.link.generated-index.description": {
-    "message": "LifeWell のあなたのデータ。JSON、CSV、PDF でのコピーのエクスポート、アカウントや領域の削除、記録の各部分が保存されている場所。",
+    "message": "LifeWellにある、あなたのデータ。JSON、CSV、PDFでコピーを取る方法、アカウントや一つの分野を削除する方法、記録のそれぞれの保存場所。",
     "description": "The generated-index page description for category 'Your data' in sidebar 'docsSidebar'"
   },
   "sidebar.docsSidebar.category.How it works": {
@@ -56,23 +56,23 @@
     "description": "The label for category 'How it works' in sidebar 'docsSidebar'"
   },
   "sidebar.docsSidebar.category.How it works.link.generated-index.title": {
-    "message": "LifeWell の内側のしくみ",
+    "message": "LifeWellの内側の仕組み",
     "description": "The generated-index page title for category 'How it works' in sidebar 'docsSidebar'"
   },
   "sidebar.docsSidebar.category.How it works.link.generated-index.description": {
-    "message": "LifeWell の内側のしくみ。アーキテクチャ、データモデル、プライバシーとセキュリティ、オフライン時の動き、外観パネル、言語と単位。",
+    "message": "LifeWellの内側の仕組み。アーキテクチャ、データモデル、プライバシーとセキュリティ、オフラインでの動き、表示設定、言語と単位。",
     "description": "The generated-index page description for category 'How it works' in sidebar 'docsSidebar'"
   },
   "sidebar.docsSidebar.category.Platforms": {
-    "message": "対応環境",
+    "message": "プラットフォーム",
     "description": "The label for category 'Platforms' in sidebar 'docsSidebar'"
   },
   "sidebar.docsSidebar.category.Platforms.link.generated-index.title": {
-    "message": "プラットフォーム：ウェブ、Android ほか",
+    "message": "プラットフォーム：ウェブ、Androidほか",
     "description": "The generated-index page title for category 'Platforms' in sidebar 'docsSidebar'"
   },
   "sidebar.docsSidebar.category.Platforms.link.generated-index.description": {
-    "message": "LifeWell が動く場所。最新ブラウザーのウェブアプリ、Google Play の Android、できあがっていて未公開の拡張機能、そして iOS アプリを終了した理由。",
+    "message": "LifeWellが動く場所。ブラウザーで使うウェブアプリ、Google PlayのAndroidアプリ、公開しなかった拡張機能、iOSをやめた理由。",
     "description": "The generated-index page description for category 'Platforms' in sidebar 'docsSidebar'"
   },
   "sidebar.docsSidebar.category.Reference": {
@@ -84,7 +84,7 @@
     "description": "The generated-index page title for category 'Reference' in sidebar 'docsSidebar'"
   },
   "sidebar.docsSidebar.category.Reference.link.generated-index.description": {
-    "message": "LifeWell のリファレンス。エクスポートファイルの形式、固定された 99 件の公開アドレスとそのリダイレクト、アプリがやり取りする外部サービス。",
+    "message": "LifeWellのリファレンス。エクスポートファイルの形式、変わらない公開のアドレスと転送、アプリがやり取りする外部のサービスすべて。",
     "description": "The generated-index page description for category 'Reference' in sidebar 'docsSidebar'"
   },
   "sidebar.docsSidebar.category.Developers": {

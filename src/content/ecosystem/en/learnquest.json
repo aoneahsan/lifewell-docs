@@ -1,0 +1,29 @@
+{
+  "card": "It is the one to hand over when a child wants something short to solve and you want to read later what was practised.",
+  "title": "LearnQuest for a child's practice",
+  "intro": "LearnQuest has short quests for children aged 1 to 15. A class joins with one code, and a journal tells the parents every week what was practised.",
+  "sections": [
+    {
+      "heading": "Who is LearnQuest for?",
+      "body": "Children aged 1 to 15, at home or in a class."
+    },
+    {
+      "heading": "How does a student join a class?",
+      "body": "With one code. No email address is needed."
+    },
+    {
+      "heading": "What do parents read?",
+      "body": "A weekly journal of what each child practised."
+    },
+    {
+      "heading": "Where does LearnQuest fit beside LifeWell?",
+      "body": "LifeWell can hold a page for your child, with photos, notes and the memories you want to keep. LearnQuest holds the quests, the hints and the weekly journal."
+    }
+  ],
+  "facts": [
+    "learnquest-1",
+    "learnquest-2",
+    "learnquest-3",
+    "learnquest-4"
+  ]
+}

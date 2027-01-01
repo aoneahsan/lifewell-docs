@@ -16,9 +16,9 @@ docs:
 release:
   label: Versión
   permalink: /release
-  description: Nuevas versiones de LifeWell para la web, Android y la extensión para navegador.
+  description: Nuevas versiones de LifeWell para la web y Android.
 
 privacy:
   label: Privacidad
   permalink: /privacy
-  description: Cómo LifeWell trata tu información y qué hace —o no hace— con ella.
+  description: Cómo trata LifeWell tus datos, y qué hace y qué no hace con ellos.

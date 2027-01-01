@@ -1,49 +1,51 @@
 ---
 sidebar_position: 11
 title: 从 Journey 转到 LifeWell
-description: "了解如何从 Journey 转到 LifeWell、两者的区别和费用。核查日期：2026-12-20。Journey 是加密日记；LifeWell 还保存人物和计划。"
+description: "从 Journey 转到 LifeWell 的步骤和价格，2026-12-31 核对。Journey 是加密的日记；LifeWell 也记人和安排。"
 topics: [comparison]
 last_update:
-  date: 2026-12-20
+  date: 2026-12-31
   author: LifeWell 团队
 ---
 
 # 从 Journey 转到 LifeWell
 
-Journey 是日记应用：免费版可一直使用，会员方案增加端到端加密、共用日记，以及 ePub 和 DOCX 导出。
+Journey 是日记应用：免费版可以一直用下去；会员另有端到端加密、可以和别人共写的日记本，以及导出为 ePub 和 DOCX。
 
-LifeWell 同样看重日子里的人。一段回忆会放在其中人物的记录下，旁边是家族树、健康记录和预约。
+LifeWell 既写日子，也写人。回忆和照片里的人连在一起，旁边是家谱，还有他们的用药和预约。
 
-最后核查：2026-12-20。应用内的两款产品对比见 [LifeWell 与 Journey](https://lifewellapp.com/compare/journey)。
+上次核对：2026-12-31。两者的对比，在 LifeWell 的网站上：[LifeWell 与 Journey](https://lifewellapp.com/compare/journey)。
 
-## 从日记条目转到人物
+## 从日记到人
 
-1. 通过 Journey 会员功能把日记导出为 DOCX 或 ePub，把全文保存在您自己的文件中。
+1. 用 Journey 会员把日记导出成 DOCX 或 ePub，全文就在一个您自己保管的文件里。
 2. [登录 LifeWell](/getting-started/first-run)。
-3. 在[人物](/domains/people)中加入日记提到的人。
-4. 将想保留的条目连同照片、日期和地点复制到[回忆](/domains/memories)。
-5. 私人的每日写作仍可继续留在 Journey。
+3. 把日记里写到的人添加到[人物](/domains/people)里。
+4. 想留下的日记，抄过来存成[回忆](/domains/memories)，带上照片、日期和地点。
+5. 每天私下写的日记，继续用 Journey。
 
 ## Journey 与 LifeWell
 
 | 功能 | LifeWell | Journey |
 |---|---|---|
-| 带照片、日期和地点的回忆 | 有 | 有（<a href="https://journey.cloud/membership" target="_blank" rel="noopener noreferrer nofollow">来源</a>） |
-| 向没有账号的人分享页面 | 有 | 有（<a href="https://journey.cloud/membership" target="_blank" rel="noopener noreferrer nofollow">来源</a>） |
-| 下载自己的数据 | 有 | 有（<a href="https://journey.cloud/membership" target="_blank" rel="noopener noreferrer nofollow">来源</a>） |
-| 长期免费的方案 | 有 | 有（<a href="https://journey.cloud/membership" target="_blank" rel="noopener noreferrer nofollow">来源</a>） |
+| 回忆带照片、日期和地点 | 有 | 有（<a href="https://journey.cloud/membership" target="_blank" rel="noopener noreferrer nofollow">对方页面</a>） |
+| 把一个页面分享给没有账户的人 | 有 | 有（<a href="https://journey.cloud/membership" target="_blank" rel="noopener noreferrer nofollow">对方页面</a>） |
+| 下载自己的数据 | 有 | 有（<a href="https://journey.cloud/membership" target="_blank" rel="noopener noreferrer nofollow">对方页面</a>） |
+| Android 应用 | 有 | 有（<a href="https://journey.cloud/" target="_blank" rel="noopener noreferrer nofollow">对方页面</a>） |
+| 始终免费的方案 | 有 | 有（<a href="https://journey.cloud/membership" target="_blank" rel="noopener noreferrer nofollow">对方页面</a>） |
 
-Journey 会员页没有说明是否支持每人一份记录、家族树、语音写入、预约、健康记录、笔记、Android 应用或家庭方案。
+Journey 的页面没有提到：每个人一份记录、家谱、说出来记一条、预约、健康记录、笔记、全家共用的方案。
 
-Journey 的网页链接展示一条日记；LifeWell 链接则可展示关系树、记录工具或用药信息。参阅[分享](/domains/sharing)。
+Journey 的网页链接给人看的是一篇日记。LifeWell 的链接给人看的，是家谱、一种记录工具或用药（见[分享](/domains/sharing)）。
 
 ## Journey 的价格
 
 | 方案 | 价格 | 来源 |
 |---|---|---|
-| Free version | 免费（可长期使用） | <a href="https://journey.cloud/membership" target="_blank" rel="noopener noreferrer nofollow">来源</a> |
-| Journey Membership | 每月 $4.17（按年付款） | <a href="https://journey.cloud/membership" target="_blank" rel="noopener noreferrer nofollow">来源</a> |
+| 免费版 | 免费（可以一直用下去） | <a href="https://journey.cloud/membership" target="_blank" rel="noopener noreferrer nofollow">对方页面</a> |
+| Journey Membership | 每月 $4.17（按年扣款） | <a href="https://journey.cloud/membership" target="_blank" rel="noopener noreferrer nofollow">对方页面</a> |
+| 终身 | $199.99，一次付清 | <a href="https://journey.cloud/membership" target="_blank" rel="noopener noreferrer nofollow">对方页面</a> |
 
-LifeWell 的费用见[方案页面](https://lifewellapp.com/plans)。
+LifeWell 的价格，见[方案页面](https://lifewellapp.com/plans)。
 
-Journey 会员页：<a href="https://journey.cloud/" target="_blank" rel="noopener noreferrer nofollow">Journey 网站</a>。
+Journey 的会员页面：<a href="https://journey.cloud/" target="_blank" rel="noopener noreferrer nofollow">Journey 网站</a>。

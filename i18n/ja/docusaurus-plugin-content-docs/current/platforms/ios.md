@@ -1,6 +1,6 @@
 ---
-title: "iOS 版 LifeWell：現在は提供を終了"
-description: "2026-07-16 に iOS 版の提供を終了しました。iPhone アプリも TestFlight 版も順番待ちリストもありません。Apple Developer アカウントができたら戻ってきます。"
+title: "iOS版LifeWell：今は取り下げています"
+description: "2026年7月16日に取り下げました。iPhoneアプリもTestFlightも順番待ちもありません。Appleの開発者アカウントができたら戻します。"
 keywords: [lifewell ios, iphone app, ipad, apple, ios support, iPhone]
 topics: [platforms, ios]
 sidebar_position: 3
@@ -9,22 +9,22 @@ sidebar_label: "iOS"
 
 # iOS
 
-**iOS版は2026年7月16日に削除されました。Apple Developerアカウントが用意された場合に再び加えられます。**
+**iOS：2026年7月16日に取り下げました。Apple Developerアカウントができたら、もう一度加えます**。
 
-## 現在の状態
+## つまり、どういうことか
 
-iPhoneやiPad向けのアプリはなく、TestFlightビルドも、順番待ちの一覧もありません。iOSのプラットフォーム全体をプロジェクトから削除しました。フォルダー、依存パッケージ、ビルド用コマンドは休止中ではなく、存在しません。
+iPhoneやiPadのアプリはなく、TestFlightのビルドも、順番待ちのリストもありません。iOSは、プロジェクトからまるごと取り除きました。プラットフォームのフォルダーも、依存パッケージも、ビルドのスクリプトも、眠らせてあるのではなく、もうありません。
 
-理由は技術的なものではありません。App Storeで公開するには有料のApple Developerアカウントが必要で、現在はありません。配布できないiOSアプリを作っても、使える人がいないためです。
+理由は単純で、技術の問題ではありません。App Storeに出すには有料のApple Developerアカウントが必要で、それがありません。配れないiOSアプリを作っても、その先に、使う人が一人もいません。
 
 ## 代わりに使えるもの
 
-**ウェブアプリ**を使えます。[lifewellapp.com](https://lifewellapp.com)はiPhoneとiPadのSafariで動き、同じ記録を開ける同じアプリです。
+**ウェブアプリ**です。[lifewellapp.com](https://lifewellapp.com)は、iPhoneとiPadのSafariで動きます。同じアプリで、記録も同じです。
 
-ホーム画面に追加すると、アイコンと全画面のウィンドウで開けます。ネイティブ版と比べて使えないのはローカルのリマインダーです。Android版ではOSが予定を設定しますが、Safariに同じ機能はありません。
+ホーム画面に追加すると、アイコンが付き、全画面で開きます。LifeWellを閉じていても届くリマインダーなど、Androidアプリにあってここにないものは、[ウェブ](./web.md#what-the-web-build-does-not-have)のページに並べてあります。
 
-## 再開する場合
+## 戻ってくるとしたら
 
-iOSを再び加えるかどうかは、所有者が決めます。Apple Developerアカウントが用意された場合は、このページにそのことと公開バージョンを記します。
+iOSを戻すことは、いつの間にか起こるのではなく、LifeWellのオーナーが決めることです。Apple Developerアカウントができたら、このページにそう書き、どのバージョンから入ったかも書きます。
 
-それまでは、古い記事や画像、以前のドキュメントにあるiOS対応の説明は、現状と異なるものとして読んでください。
+それまでは、古い記事、古いスクリーンショット、このドキュメントの以前の版など、ほかのところにiOS対応と書いてあっても、古い情報だと考えてください。

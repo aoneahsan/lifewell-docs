@@ -4,7 +4,7 @@
     "description": "The title for the blog used in SEO"
   },
   "description": {
-    "message": "تحديثات وملاحظات إصدارات من فريق LifeWell: ما الذي تغيّر في التطبيق وفي هذه الوثائق، ولماذا تغيّر، وماذا يعني ذلك للسجل الذي تحفظه.",
+    "message": "تحديثات وملاحظات إصدارات من فريق LifeWell: ما الذي تغيّر في التطبيق وفي هذه الوثائق، ولماذا تغيّر، وما الذي يعنيه ذلك لسجلك.",
     "description": "The description for the blog used in SEO"
   },
   "sidebar.title": {

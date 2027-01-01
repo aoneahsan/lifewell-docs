@@ -17,7 +17,7 @@ English source: en-GB. The product speaks as the LifeWell team. Keep the voice c
 | people | Family and chosen people; avoid reducing this to patients. |
 | moments | The memories and small events a person records. |
 | mind | LifeWell's named area, not a diagnosis. |
-| stages | Life stages including pregnancy and baby records. |
+| stages | Life stages: a cycle, and a baby's own record. |
 | sharing | A deliberate, item-by-item permission. |
 | export | Taking a copy of one's record out of LifeWell. |
 | offline | A device without a working network connection. |

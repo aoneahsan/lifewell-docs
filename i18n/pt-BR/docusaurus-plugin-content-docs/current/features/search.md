@@ -1,21 +1,25 @@
 ---
-title: "Busca em todo o seu registro"
-description: Busque no seu registro, nas suas conversas e nas publicações dos grupos de que você participa. Cada resultado mantém suas regras de compartilhamento de sempre.
-keywords: [pesquisa lifewell, pesquisar registros]
+title: "Busca no seu registro, nas conversas e nos grupos"
+description: Busque no seu registro, nas suas conversas e nas publicações dos grupos em que você entrou. Cada resultado mantém as regras de compartilhamento dele.
+keywords: [busca LifeWell, buscar no registro]
 topics: [features]
 sidebar_position: 3
-sidebar_label: "Pesquisa"
+sidebar_label: "Busca"
 ---
 
-# Pesquisa
+# Busca
 
-`/search` pesquisa seu próprio registro — notas, lembranças, pessoas, eventos, medicamentos e outros itens — em um campo na barra superior.
+`/search` busca no seu próprio registro a partir de um campo na barra superior: notas, diário, pessoas, refeições, medicamentos, condições de saúde e seus episódios, memórias, páginas do álbum de recortes, fotos e calendário. No celular, **Buscar** fica no topo do menu.
 
-Digite uma palavra para buscar: um nome, um medicamento, um lugar, uma pessoa, o que você teria anotado. A busca olha os títulos e o que foi escrito nas suas entradas, nas conversas e nos grupos de que você participa. Ela encontra palavras inteiras; por isso, parte de uma palavra ou um erro de digitação não traz nenhum resultado.
+Digite uma palavra para buscar: um nome, um medicamento, um lugar, uma pessoa, qualquer coisa que você possa ter anotado. As outras formas de uma palavra também são encontradas: *médico* encontra *médicos*, e em russo, árabe e híndi é igual. Um acento que faltar não faz diferença. A busca olha os títulos e o que foi escrito nas suas entradas, nas conversas e nos grupos em que você entrou. Ela encontra palavras inteiras; por isso, parte de uma palavra ou um erro de digitação não traz nenhum resultado.
 
-## O que ela pesquisa e o que não pesquisa
+O japonês e o chinês são escritos sem espaços; por isso, neles uma palavra é encontrada dentro de uma frase, e parte de uma palavra também. Um erro de digitação, não.
 
-- **Suas entradas, as mensagens das suas conversas e as publicações dos grupos de que você participa podem aparecer aqui.** Registros privados de outras pessoas e itens compartilhados com você por link ficam fora desta busca.
-- **Páginas com uma busca própria,** como configurações, ferramentas, blog e fotos, pesquisam apenas seu próprio conteúdo.
-- **Seu registro, não as páginas públicas.** Blog, páginas de recursos e ferramentas são páginas públicas encontradas por mecanismos de busca, não por esse campo.
-- **Fora do índice de busca.** `/search` tem `noindex` e fica fora do mapa do site. Uma página de pesquisa indexada convidaria tentativas de exploração.
+Os resultados aparecem em grupos, um para cada área, e **Mostrar mais** continua a lista de um grupo. **Todas as áreas** abrange tudo, e os nomes ao lado limitam a página a uma parte do seu registro. Um resultado abre a própria entrada.
+
+## O que ela alcança e o que não alcança
+
+- **Suas entradas, as mensagens das suas conversas e as publicações dos grupos em que você entrou podem aparecer aqui.** Os registros privados de outras pessoas e o que foi compartilhado com você por link ficam fora desta busca.
+- **A busca não alcança** as medições registradas, as doses de medicamentos, as atividades físicas nem nada de Fases da vida. Cada um tem a própria página.
+- **As páginas que têm uma busca própria**, como as configurações, as ferramentas, o blog e as suas fotos, buscam apenas nelas mesmas.
+- **Nunca indexada.** `/search` leva a marca `noindex` e está fora do mapa do site, de propósito. Uma página de busca em um índice de busca é um convite para alguém explorá-la.

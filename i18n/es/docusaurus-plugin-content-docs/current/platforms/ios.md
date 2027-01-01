@@ -1,6 +1,6 @@
 ---
 title: "LifeWell en iOS: retirado por ahora"
-description: "iOS se retiró de LifeWell el 2026-07-16: no hay app para iPhone, ni versión TestFlight, ni lista de espera. Volverá cuando exista una cuenta de Apple Developer."
+description: "iOS se retiró de LifeWell el 16 de julio de 2026: no hay aplicación para iPhone, TestFlight ni lista de espera. Volverá con una cuenta de Apple Developer."
 keywords: [lifewell ios, aplicación iphone, ipad, apple, compatibilidad ios]
 topics: [platforms, ios]
 sidebar_position: 3
@@ -13,27 +13,23 @@ sidebar_label: "iOS"
 
 ## Qué significa \{#what-that-means}
 
-No hay aplicación para iPhone o iPad, ni compilación de TestFlight, ni lista de espera. La plataforma iOS se
-eliminó por completo del proyecto: desaparecieron la carpeta, la dependencia y los comandos de compilación.
-No están simplemente desactivados.
+No hay aplicación para iPhone ni para iPad, no hay versión de TestFlight y no hay lista de espera. La plataforma iOS se eliminó por completo
+del proyecto: la carpeta, la dependencia y los comandos de compilación ya no están, en lugar de quedar dormidos.
 
-El motivo es sencillo y no es técnico. Publicar en App Store requiere una cuenta de Apple Developer de pago,
-y no existe una para este proyecto. Crear una aplicación iOS que no puede distribuirse sería trabajo sin una
-persona que pudiera usarla al final.
+El motivo es sencillo y no es técnico. Publicar en App Store requiere una cuenta de Apple Developer de pago, y no la hay. Crear una aplicación
+para iOS que no se puede distribuir sería un trabajo sin nadie que la use al final.
 
 ## Qué puedes usar en su lugar \{#what-to-use-instead}
 
-**La aplicación web.** [lifewellapp.com](https://lifewellapp.com) funciona en Safari desde un
-iPhone o un iPad. Es la misma aplicación y usa el mismo registro.
+**La aplicación web.** [lifewellapp.com](https://lifewellapp.com) funciona en Safari en un iPhone y en un iPad, y es la misma aplicación con el mismo registro.
 
-Puedes añadirla a la pantalla de inicio para tener un icono y una ventana completa. Frente a una compilación
-nativa pierdes los recordatorios locales: Android los programa mediante el sistema operativo, y Safari no
-ofrece un equivalente.
+Añádela a tu pantalla de inicio y tendrá un icono y una ventana a pantalla completa. Lo que le falta frente a la aplicación para Android,
+entre otras cosas un recordatorio que llegue con LifeWell cerrado, está en [Web](./web.md#what-the-web-build-does-not-have).
 
 ## Si vuelve \{#if-it-comes-back}
 
-Recuperar iOS sería una decisión del propietario, no un cambio silencioso. Si algún día se configura una
-cuenta de Apple Developer, esta página indicará en qué versión volvió.
+Volver a añadir iOS es una decisión del propietario, no algo que ocurra en silencio. Si algún día hay una cuenta de Apple Developer, esta
+página lo dirá y nombrará la versión en que llegó.
 
-Hasta entonces, cualquier mención a la compatibilidad con iOS en un artículo antiguo, una captura vieja o
-una versión anterior de la documentación está desactualizada.
+Hasta entonces, considera desactualizada cualquier otra mención de la compatibilidad con iOS, ya sea en un artículo antiguo, en una captura
+antigua o en una versión anterior de esta documentación.

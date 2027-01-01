@@ -1,7 +1,7 @@
 ---
 title: "Doação de sangue: o diretório de doadores"
-description: "Um diretório público de doadores que mostra o tipo sanguíneo e a região, mas nunca um telefone, pedidos que chegam até eles e uma liberação de contato que você pode retirar."
-keywords: [diretório de doadores de sangue, doação de sangue, pedido de sangue, doadores lifewell]
+description: "Um diretório de doadores que mostra o tipo sanguíneo e uma área, nunca um telefone. Cada pessoa responde por si e pode retirar os dados de contato."
+keywords: [diretório de doadores de sangue, doação de sangue, pedido de sangue, doadores de sangue LifeWell]
 topics: [features, people]
 sidebar_position: 6
 sidebar_label: "Doação de sangue"
@@ -9,31 +9,47 @@ sidebar_label: "Doação de sangue"
 
 # Doação de sangue
 
+:::warning[Isto não é um serviço de emergência]
+Se alguém está sangrando ou precisa de uma transfusão agora, ligue para o serviço de emergência local e procure um hospital. Os hospitais têm sangue testado; este diretório tem pessoas que ainda precisam receber o pedido, se deslocar e passar por triagem.
+:::
+
 ## O diretório
 
-[`/blood-donors`](https://lifewellapp.com/blood-donors) é público. Não é preciso ter uma conta para consultá-lo.
+[`/blood-donors`](https://lifewellapp.com/blood-donors) é público. Não é preciso ter conta para consultá-lo. Para fazer um pedido a alguém, é.
 
-Uma ficha mostra o grupo sanguíneo e uma região aproximada. **Ela não mostra o número de telefone.** Essa proteção faz parte do projeto, não é um recurso que falta acrescentar.
+Uma listagem mostra o primeiro nome e a inicial do sobrenome, o tipo sanguíneo, a área que a pessoa escolheu, se ela aceita pedidos no momento e o mês da última doação, se ela informou. **Ela não mostra um número de telefone**, e a ideia é exatamente essa: não é um recurso que falta acrescentar.
 
-## Cadastrar-se como doador
+O LifeWell não conferiu o tipo sanguíneo de ninguém. Tudo em uma listagem foi digitado pela própria pessoa, e o sangue sempre passa por nova tipagem e triagem no hospital que o recebe.
 
-`/profile/blood-donor` cria sua ficha. Ela não inclui seu histórico de saúde — apenas grupo sanguíneo, região e disponibilidade atual.
+## Oferecer-se para doar
+
+`/profile/blood-donor` cria uma listagem. Você escolhe seu tipo sanguíneo e a área que aceita mostrar: um bairro ou uma cidade, nunca uma rua. Você pode informar o mês da sua última doação; *Prefiro não dizer* fica selecionado até você escolher um. Nada do seu registro de saúde vai junto. O que qualquer pessoa poderá ver está acima do botão, e nada aparece até você concordar.
+
+Você pode mudar de ideia a qualquer momento:
+
+- **Pausar minha listagem** mantém você na lista, com a indicação de pausa, e ninguém pode fazer um pedido a você por três meses. **Voltar a receber pedidos** encerra a pausa antes disso.
+- **Remover minha listagem** tira você da lista na hora. Um pedido que chegou antes continua lá, e você ainda pode responder. **Voltar para a lista** coloca você de volta.
 
 ## Pedidos
 
-Os pedidos que você fez ficam em `/dashboard/blood-requests`. Um pedido chega a doadores compatíveis; não é enviado a todos.
+Você faz o pedido a uma pessoa e, ao mesmo tempo, a até nove outras com o mesmo tipo sanguíneo na mesma cidade. Cada uma vê o mesmo pedido, com seu primeiro nome e a inicial do sobrenome, o hospital, a data e o que você escreveu, e responde separadamente. Ninguém recebe seu número, seu endereço, seu sobrenome nem dados do seu registro de saúde.
 
-## Revelar o contato
+A pessoa doadora recebe um aviso no LifeWell e um e-mail. Ela sempre pode recusar, e nunca se pergunta o motivo. Quem fez o pedido recebe um aviso com a resposta.
 
-Quando uma pessoa doadora decide responder, ela revela seus dados de contato **a uma pessoa, uma única vez**.
+`/dashboard/blood-requests` reúne os dois lados: as pessoas a quem você pediu e as que pediram a você.
 
-Isso tem duas consequências concretas:
+## A liberação do contato
 
-- **A revelação pode ser retirada.** Se a pessoa doadora a retirar, o contato também desaparece da tela de quem fez o pedido.
-- **O contato não entra na exportação.** Um dado em um arquivo baixado não seria visto uma única vez nem poderia ser retirado. A pessoa que fez o pedido já viu o contato no aplicativo; torná-lo permanente não foi uma escolha da pessoa doadora.
+Quem aceita doar escolhe o que compartilhar, **com uma pessoa, uma vez**: o nome completo, um número de telefone digitado naquele momento, uma conversa pelo LifeWell, algumas palavras. Duas pessoas que já têm uma conversa continuam nela.
 
-Sua própria ficha e os pedidos enviados entram na [exportação](../reference/export-format.md). O número de outra pessoa, não.
+Três coisas decorrem disso, e as três são reais:
 
-## O que isso não faz
+- **A liberação pode ser retirada.** Se a pessoa doadora a retirar, os dados também desaparecem da tela de quem pediu, e quem pediu recebe um aviso. O que já foi visto, já foi visto.
+- **O pedido também.** Quem pediu pode retirá-lo, mesmo depois de um sim. A pessoa doadora recebe um aviso, e o que ela compartilhou deixa de aparecer ali.
+- **O que a pessoa doadora liberou não está na exportação, de propósito.** Uma linha em um arquivo baixado não vale uma só vez nem pode ser retirada, e quem pediu já viu os dados no aplicativo. Torná-los permanentes é uma decisão que a pessoa doadora nunca tomou.
 
-O LifeWell não organiza doações, verifica elegibilidade nem entra em contato com serviços de sangue. É um diretório e uma forma de fazer um pedido. O restante acontece entre as duas pessoas e o hospital.
+Sua própria listagem e os pedidos que você enviou estão na [exportação](../reference/export-format.md). O número de outra pessoa, não.
+
+## O que isto não é
+
+O LifeWell não organiza doações, não verifica se alguém pode doar nem entra em contato com serviços de sangue. É um diretório e uma forma de pedir. Tudo o que vem depois acontece entre duas pessoas e um hospital.

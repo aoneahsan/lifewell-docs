@@ -1,45 +1,45 @@
 ---
 sidebar_position: 20
 title: TodoistからLifeWellへ移る
-description: "TodoistからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。Todoist は今日の ToDo リストで、LifeWell には ToDo リストがありません。"
+description: "TodoistからLifeWellへ移る手順と料金。2026年12月31日確認。今日のタスクはそのまま。LifeWellにやることリストはありません。"
 topics: [comparison]
 last_update:
-  date: 2026-12-20
-  author: The LifeWell team
+  date: 2026-12-31
+  author: LifeWellチーム
 ---
 
 # TodoistからLifeWellへ移る
 
-Todoistは今日のタスク、プロジェクト、リマインダーを扱うToDoリストで、無料プランがあります。LifeWellにはタスクリストがありません。今日の作業一覧が必要ならTodoistを使い続けてください。
+Todoistは、やることリストです。今日のタスク、プロジェクト、リマインダーがあり、無料プランもあります。LifeWellにはやることリストがないので、必要なのが今日のリストなら、そのままTodoistを使ってください。
 
-LifeWellは人に関わる予定と、その人の思い出、家系図、健康記録のためのものです。
+LifeWellが残すのは、それぞれの人の予定と、その人たち自身のことです。思い出も、薬も、家系図の中の居場所もあります。
 
-最終確認日：2026-12-20。出典付きの比較は[LifeWellとTodoist](https://lifewellapp.com/compare/todoist)をご覧ください。
+最終確認：2026年12月31日。出典の付いた比較：[LifeWellとTodoist](https://lifewellapp.com/compare/todoist)。
 
 ## 両方を使う
 
-1. [LifeWellにサインイン](/getting-started/first-run)します。
-2. Todoistのタスクから、息子の歯科や父への訪問など、人物の名前が付くものを探します。その人たちを[人](/domains/people)に追加します。
-3. 日付のあるタスクを、聞きたい質問のチェックリストと[リマインダー](/features/reminders)を付けた[予定](/features/calendar-and-appointments)にします。
-4. ほかのタスクはTodoistに残します。インポート機能はなく、LifeWellには単なるタスクを置く場所もありません。
+1. [LifeWellにログイン](/getting-started/first-run)します。
+2. Todoistの中から、人の名前が付いたタスクを探します。息子の歯医者、父を訪ねる日などです。その人たちを[人物](/domains/people)に追加してください。
+3. 日付のあるそのタスクを[予定](/features/calendar-and-appointments)にします。聞こうと思っていることは予定のリストに書き、[リマインダー](/features/reminders)も付けます。
+4. それ以外はすべて、Todoistに残します。取り込みの機能はなく、LifeWellには、ただのタスクを置く場所がありません。
 
-## TodoistとLifeWellの比較
+## TodoistとLifeWell
 
 | 機能 | LifeWell | Todoist |
 |---|---|---|
-| リマインダー付きの予定 | あり | 一部あり（<a href="https://www.todoist.com/pricing" target="_blank" rel="noopener noreferrer nofollow">出典</a>） |
-| ずっと無料で使えるプラン | あり | あり（<a href="https://www.todoist.com/pricing" target="_blank" rel="noopener noreferrer nofollow">出典</a>） |
+| リマインダー付きの予定 | あり | 一部あり（<a href="https://www.todoist.com/pricing" target="_blank" rel="noopener noreferrer nofollow">相手のページ</a>） |
+| ずっと無料で使えるプラン | あり | あり（<a href="https://www.todoist.com/pricing" target="_blank" rel="noopener noreferrer nofollow">相手のページ</a>） |
 
-Todoistの価格ページには、人物ごとの記録、家系図、思い出、声での入力、共有リンク、健康記録、メモ、データのダウンロード、Androidアプリ、家族向けプランへの記載がありませんでした。
+Todoistの料金ページには、一人ひとりの記録、家系図、思い出、声での記録、共有リンク、健康の記録、メモ、データのダウンロード、Androidアプリ、家族向けのプランについて、何も書かれていませんでした。
 
 ## Todoistのプラン
 
-| プラン | 価格 | 出典 |
+| プラン | 料金 | 出典 |
 |---|---|---|
-| Beginner | 無料（個人プロジェクト5件） | <a href="https://www.todoist.com/pricing" target="_blank" rel="noopener noreferrer nofollow">出典</a> |
-| Pro | 月額$5（年払いは$60） | <a href="https://www.todoist.com/pricing" target="_blank" rel="noopener noreferrer nofollow">出典</a> |
-| Business | 1人あたり月額$8（年払いは$96。地域の税が別途加算） | <a href="https://www.todoist.com/pricing" target="_blank" rel="noopener noreferrer nofollow">出典</a> |
+| Beginner | 無料（個人プロジェクト5件） | <a href="https://www.todoist.com/pricing" target="_blank" rel="noopener noreferrer nofollow">相手のページ</a> |
+| Pro | 月$5（年払いで$60） | <a href="https://www.todoist.com/pricing" target="_blank" rel="noopener noreferrer nofollow">相手のページ</a> |
+| Business | 月$8（一人あたり。年払いで$96、地域の税金は別） | <a href="https://www.todoist.com/pricing" target="_blank" rel="noopener noreferrer nofollow">相手のページ</a> |
 
-LifeWellの料金は[プランページ](https://lifewellapp.com/plans)をご覧ください。
+LifeWell自身の料金は、[プランのページ](https://lifewellapp.com/plans)を開いてください。
 
-Todoistの価格ページ：<a href="https://www.todoist.com/" target="_blank" rel="noopener noreferrer nofollow">TodoistのWebサイト</a>。
+Todoistの料金ページ：<a href="https://www.todoist.com/" target="_blank" rel="noopener noreferrer nofollow">Todoistのサイト</a>。

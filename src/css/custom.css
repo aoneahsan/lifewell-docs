@@ -1,39 +1,76 @@
 /**
  * LifeWell Documentation theme.
- * Brand tokens (per LIFEWELL_portfolio-info_*.md):
- *   Primary   = Emerald 500   #10B981
- *   Secondary = Cyan 500      #06B6D4
- *   Surface L = Slate 50      #F8FAFC
- *   Surface D = Slate 900     #0F172A
- *   Warning   = Amber 500     #F59E0B
- *   Danger    = Red 500       #EF4444
+ * The colours are the app's own, written out as plain values. Rose leads, the app's blue comes second, and every grey
+ * leans a little towards the rose. When the app's colours move, these follow them.
+ *
+ *                         light     dark
+ *   Page                  #fef8fb   #0d0508
+ *   Header, cards, menus  #ffffff   #190c12
+ *   Words                 #23121a   #f7eff3
+ *   Quieter words         #614b55   #bcacb3
+ *   Rose                  #aa206e   #dd5f9d
+ *   Blue                  #016881   #3cbbe1
  */
 
 :root {
-  /* The brand's emerald, #10b981, is too pale for words on white (2.5 : 1). Links and filled buttons take a deeper step
-     of the same green (5.5 : 1); the emerald itself stays in the mark and in lines nobody has to read. */
-  --ifm-color-primary: #047857;
-  --ifm-color-primary-dark: #046c4e;
-  --ifm-color-primary-darker: #03664a;
-  --ifm-color-primary-darkest: #03543d;
-  --ifm-color-primary-light: #048460;
-  --ifm-color-primary-lighter: #058a64;
-  --ifm-color-primary-lightest: #059d72;
+  /* Links, filled buttons and what is chosen: 6.4 : 1 on the page. */
+  --ifm-color-primary: #aa206e;
+  --ifm-color-primary-dark: #991d63;
+  --ifm-color-primary-darker: #901b5d;
+  --ifm-color-primary-darkest: #77164d;
+  --ifm-color-primary-light: #bb2379;
+  --ifm-color-primary-lighter: #c3257e;
+  --ifm-color-primary-lightest: #d82f8e;
 
-  /* Words on a filled button. */
+  /* Words on a filled button, the button's ground under the pointer, the soft ground under the pointer, the keyboard's ring. */
   --lifewell-on-primary: #ffffff;
+  --lifewell-primary-hover: #90005a;
+  --lifewell-soft: #ffe7f0;
+  --lifewell-focus: #9a0060;
 
-  /* Secondary — Cyan accent */
-  --lifewell-cyan: #06b6d4;
-  --lifewell-cyan-light: #22d3ee;
+  /* Secondary — the app's blue, for lines and light, never for words */
+  --lifewell-blue: #016881;
 
   /* Surfaces */
-  --ifm-background-color: #ffffff;
-  --ifm-background-surface-color: #f8fafc;
+  --ifm-background-color: #fef8fb;
+  --ifm-background-surface-color: #ffffff;
+
+  /* Words, lines and greys */
+  --ifm-color-gray-100: #f9eff3;
+  --ifm-color-gray-200: #efe4e9;
+  --ifm-color-gray-300: #e6dadf;
+  --ifm-color-gray-400: #d7c5cc;
+  --ifm-color-gray-500: #967e88;
+  --ifm-color-gray-600: #705d65;
+  --ifm-color-gray-700: #614b55;
+  --ifm-color-gray-800: #422f38;
+  --ifm-color-gray-900: #23121a;
+  --ifm-color-content-secondary: #614b55;
+
+  /* The edge of a field, a table and a box that can be clicked: 3 : 1 or more on every ground here. A plain dividing line is
+     quieter, as in the app. */
+  --ifm-table-border-color: var(--ifm-color-emphasis-500);
+
+  /* The second button, and the box of a note. */
+  --ifm-color-secondary: #efe4e9;
+  --ifm-color-secondary-dark: #dec7d1;
+  --ifm-color-secondary-darker: #d5b8c5;
+  --ifm-color-secondary-darkest: #bb8ca1;
+  --ifm-color-secondary-contrast-background: #ffffff;
+  --ifm-color-secondary-contrast-foreground: #422f38;
+
+  /* The list under the search field: the theme's own path line is 2.6 : 1. */
+  --search-local-modal-background: #f9eff3;
+  --search-local-modal-shadow: inset 1px 1px 0 0 rgba(255, 255, 255, 0.5), 0 3px 8px 0 #705d65;
+  --search-local-hit-shadow: 0 1px 3px 0 #e6dadf;
+  --search-local-hit-color: var(--ifm-font-color-base);
+  --search-local-hit-active-color: var(--lifewell-on-primary);
+  --search-local-muted-color: #705d65;
 
   /* Code blocks */
   --ifm-code-font-size: 92%;
-  --docusaurus-highlighted-code-line-bg: rgba(16, 185, 129, 0.12);
+  --ifm-code-background: #f9eff3;
+  --docusaurus-highlighted-code-line-bg: rgba(170, 32, 110, 0.1);
 
   /* Typography */
   --ifm-font-family-base:
@@ -51,24 +88,84 @@
   --ifm-container-width-xl: 1320px;
 }
 
-/* Dark mode — lighten primary for contrast on slate-900 background */
+/* Dark mode — the app's evening: a lighter rose on a ground that is nearly black, 5.9 : 1 */
 [data-theme='dark'] {
-  --ifm-color-primary: #34d399;
-  --ifm-color-primary-dark: #20c48f;
-  --ifm-color-primary-darker: #18bd87;
-  --ifm-color-primary-darkest: #109b6f;
-  --ifm-color-primary-light: #4ddca7;
-  --ifm-color-primary-lighter: #58dfb1;
-  --ifm-color-primary-lightest: #75e5be;
-  --lifewell-on-primary: #08251d;
+  --ifm-color-primary: #dd5f9d;
+  /* The darker steps stay close: the small labels of the apps page are words in them. */
+  --ifm-color-primary-dark: #db5a99;
+  --ifm-color-primary-darker: #da5495;
+  --ifm-color-primary-darkest: #d7458d;
+  --ifm-color-primary-light: #e379ad;
+  --ifm-color-primary-lighter: #e586b5;
+  --ifm-color-primary-lightest: #eeadcd;
+  --lifewell-on-primary: #0d0508;
+  --lifewell-primary-hover: #f683b3;
+  --lifewell-soft: #341122;
+  --lifewell-focus: #ffb4d4;
 
-  --lifewell-cyan: #22d3ee;
-  --lifewell-cyan-light: #67e8f9;
+  --lifewell-blue: #3cbbe1;
 
-  --ifm-background-color: #0f172a;
-  --ifm-background-surface-color: #1e293b;
+  --ifm-background-color: #0d0508;
+  --ifm-background-surface-color: #190c12;
 
-  --docusaurus-highlighted-code-line-bg: rgba(52, 211, 153, 0.18);
+  --ifm-color-emphasis-0: #0d0508;
+  --ifm-color-emphasis-100: #190c12;
+  --ifm-color-emphasis-200: #24151c;
+  --ifm-color-emphasis-300: #312128;
+  --ifm-color-emphasis-400: #4b3640;
+  --ifm-color-emphasis-500: #866b76;
+  --ifm-color-emphasis-600: #9d8d94;
+  --ifm-color-emphasis-700: #bcacb3;
+  --ifm-color-emphasis-800: #dcd1d5;
+  --ifm-color-emphasis-900: #f7eff3;
+  --ifm-color-content: #f7eff3;
+  --ifm-color-content-secondary: #bcacb3;
+  --ifm-color-secondary-contrast-background: #24151c;
+  --ifm-color-secondary-contrast-foreground: #f7eff3;
+  --ifm-navbar-search-input-background-color: #312128;
+  --ifm-toc-border-color: #312128;
+  /* An open menu stands one step lighter than the header it hangs from. */
+  --ifm-dropdown-background-color: #24151c;
+
+  --search-local-modal-background: #0d0508;
+  --search-local-modal-shadow: inset 1px 1px 0 0 #312128, 0 3px 8px 0 #060204;
+  --search-local-hit-shadow: none;
+  --search-local-muted-color: #9d8d94;
+
+  --ifm-code-background: rgba(255, 255, 255, 0.05);
+  --docusaurus-highlighted-code-line-bg: rgba(221, 95, 157, 0.18);
+}
+
+/* The second button, the two boxes at the foot of a page and the cards of an overview have an edge that can be seen. */
+.button--secondary,
+.pagination-nav__link:not(:hover),
+.theme-doc-card-container:not(:hover) {
+  border-color: var(--ifm-color-emphasis-500);
+}
+
+/* Between two results of a search the app's own line, not the plugin's cool one. */
+article[class*='searchResultItem'] {
+  border-bottom-color: var(--ifm-toc-border-color);
+}
+
+/* A word that was searched for, in the results and on the page they open: the app's soft rose. The browser's own yellow
+   knows neither the palette nor the dark page. 5.7 : 1, dark 5 : 1. */
+mark {
+  color: var(--ifm-color-primary);
+  background-color: var(--lifewell-soft);
+}
+
+/* The line at the side of a note and of a warning can be told from the page: 3 : 1 or more. */
+.alert--secondary {
+  --ifm-alert-border-color: #a18993;
+}
+
+[data-theme='dark'] .alert--secondary {
+  --ifm-alert-border-color: #9d8d94;
+}
+
+[data-theme='light'] .alert--warning {
+  --ifm-alert-border-color: #9a6100;
 }
 
 /* A link in running text is told by its line too, not by its colour alone. */
@@ -79,38 +176,38 @@
 
 /* Subtle gradient accent for landing buttons */
 .button--primary {
-  background: linear-gradient(135deg, #047857 0%, #0e7490 100%);
+  background: linear-gradient(135deg, #aa206e 0%, #90005a 100%);
   border: none;
   transition: transform 0.15s ease, box-shadow 0.15s ease;
 }
 
 .button--primary:hover {
   transform: translateY(-1px);
-  box-shadow: 0 8px 22px -8px rgba(4, 120, 87, 0.55);
+  box-shadow: 0 8px 22px -8px rgba(144, 0, 90, 0.55);
 }
 
 [data-theme='dark'] .button--primary {
-  background: linear-gradient(135deg, #34d399 0%, #22d3ee 100%);
-  color: #0f172a;
+  background: linear-gradient(135deg, #dd5f9d 0%, #f683b3 100%);
+  color: #0d0508;
 }
 
 /* Footer brand polish */
 .footer--dark {
-  --ifm-footer-background-color: #0f172a;
-  --ifm-footer-color: #e2e8f0;
-  --ifm-footer-link-color: #94a3b8;
-  --ifm-footer-link-hover-color: #34d399;
+  --ifm-footer-background-color: #0d0508;
+  --ifm-footer-color: #f7eff3;
+  --ifm-footer-link-color: #bcacb3;
+  --ifm-footer-link-hover-color: #dd5f9d;
 }
 
 /* A link inside a sentence, on the footer's own dark ground in both looks. */
 .footer__copyright a {
-  color: #34d399;
+  color: #dd5f9d;
   text-decoration: underline;
   text-underline-offset: 3px;
 }
 
 .footer__title {
-  color: #f1f5f9;
+  color: #f7eff3;
 }
 
 /* On a phone every footer link is as wide as its words. A long one breaks instead of making the page wider. */
@@ -124,6 +221,8 @@
   line-height: 1.2;
   text-wrap: balance;
   white-space: normal;
+  /* The Japanese name may break after LifeWell (an invisible break stands there), and nowhere inside its second word. */
+  word-break: keep-all;
 }
 
 .navbar__link {
@@ -133,6 +232,11 @@
 @media (max-width: 359px) {
   .navbar__title {
     font-size: 0.875rem;
+  }
+
+  /* Up to the globe, or "Documentación" and its sisters lose their last letter to a second line. */
+  .navbar__brand {
+    margin-inline-end: 0.25rem;
   }
 }
 
@@ -198,7 +302,7 @@
 
 /* Article reading polish */
 .markdown h2 {
-  border-bottom: 1px solid var(--ifm-color-emphasis-200);
+  border-bottom: 1px solid var(--ifm-toc-border-color);
   padding-bottom: 0.4em;
   margin-top: 2.4rem;
 }
@@ -215,7 +319,7 @@
 
 /* Honest framing block — used on "what LifeWell does NOT do" callouts */
 .honest-framing {
-  border-inline-start: 4px solid var(--lifewell-cyan);
+  border-inline-start: 4px solid var(--lifewell-blue);
   background: var(--ifm-background-surface-color);
   padding: 1rem 1.25rem;
   border-radius: 0.4rem;
@@ -223,18 +327,23 @@
 }
 
 [data-theme='dark'] .honest-framing {
-  background: rgba(34, 211, 238, 0.05);
+  background: rgba(60, 187, 225, 0.05);
 }
 
-/* The other places — LifeWell's editorial rhythm on a contrasting band. */
+/* The other places — LifeWell's editorial rhythm on a contrasting band. The band stands on the other look's ground, a light
+   page's on the dark plum behind the robin, so it takes the other look's colours. Its cards are light on both. */
 .ecosystem-showcase {
-  background: #103c35;
-  color: #eaf9f2;
+  --ifm-color-primary: #dd5f9d;
+  --lifewell-on-primary: #0d0508;
+  --lifewell-soft: #4b1a33;
+  --lifewell-focus: #ffb4d4;
+  background: #2a0e1e;
+  color: #f7eff3;
   padding-block: 4rem 3rem;
 }
 [data-theme='dark'] .ecosystem-showcase {
-  background: #eaf9f2;
-  color: #13352f;
+  background: #f9eff3;
+  color: #23121a;
 }
 .eco-showcase-heading, .eco-card__head, .eco-actions, .eco-carousel-controls,
 .eco-detail-head, .eco-breadcrumb, .eco-view-switch { display: flex; align-items: center; gap: 1rem; }
@@ -248,26 +357,35 @@
 .eco-carousel-controls { justify-content: center; margin-block-start: 1rem; }
 .eco-control, .eco-view-button { border: 1px solid currentColor; border-radius: .4rem; background: transparent; color: inherit; font: inherit; min-width: 44px; min-height: 44px; padding: .45rem .8rem; }
 .eco-control { cursor: pointer; }
-.eco-view-button[data-hovered] { background: rgba(16, 185, 129, .18); }
-@media (hover: hover) { .eco-control:hover { background: rgba(16, 185, 129, .18); } }
-.eco-control:active, .eco-view-button[data-selected] { background: #10b981; border-color: #10b981; color: #08251d; }
-.eco-control:focus-visible, .eco-view-button[data-focus-visible] { outline: 3px solid #06b6d4; outline-offset: 3px; }
+.eco-view-button[data-hovered] { background: var(--lifewell-soft); }
+@media (hover: hover) { .eco-control:hover { background: var(--lifewell-soft); } }
+.eco-control:active, .eco-view-button[data-selected] { background: var(--ifm-color-primary); border-color: var(--ifm-color-primary); color: var(--lifewell-on-primary); }
+.eco-control:focus-visible, .eco-view-button[data-focus-visible] { outline: 3px solid var(--lifewell-focus); outline-offset: 3px; }
 .eco-card { border: 1px solid var(--ifm-color-emphasis-300); border-radius: .7rem; background: var(--ifm-background-surface-color); color: var(--ifm-font-color-base); padding: 1.4rem; display: flex; flex-direction: column; min-width: 0; }
-.ecosystem-showcase .eco-card { height: 100%; background: #f8fcfa; color: #16372f; border: 0; }
+.ecosystem-showcase .eco-card { height: 100%; background: #ffffff; color: #23121a; border: 0; }
+/* The cards are white on both looks of the band, so they keep the light look's colours. */
+[data-theme='dark'] .ecosystem-showcase, .ecosystem-showcase .eco-card {
+  --ifm-color-primary: #aa206e;
+  --lifewell-on-primary: #ffffff;
+  --lifewell-primary-hover: #90005a;
+  --lifewell-soft: #ffe7f0;
+  --lifewell-focus: #9a0060;
+}
 .eco-card__head { align-items: flex-start; }
 .eco-card__head img, .eco-detail-head img, .eco-table img { object-fit: contain; flex-shrink: 0; }
 .eco-card .eco-card__name { margin: .15rem 0 0; font-size: 1.2rem; }
 .eco-card p { flex: 1; margin-block: 1.2rem; }
 .eco-actions { flex-wrap: wrap; gap: .65rem; }
+.eco-about .eco-actions { margin-block-end: 2.5rem; }
 .eco-action { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: .6rem 1rem; border-radius: .4rem; font-weight: 700; text-decoration: none; }
-.eco-action:focus-visible, .eco-card a:focus-visible { outline: 3px solid #06b6d4; outline-offset: 3px; }
-.eco-action--primary { color: #083129; background: #49d6a1; }
-.eco-action--primary:hover { color: #04261f; background: #7fe6bd; text-decoration: none; }
+.eco-action:focus-visible, .eco-card a:focus-visible { outline: 3px solid var(--lifewell-focus); outline-offset: 3px; }
+.eco-action--primary { color: var(--lifewell-on-primary); background: var(--ifm-color-primary); }
+.eco-action--primary:hover { color: var(--lifewell-on-primary); background: var(--lifewell-primary-hover); text-decoration: none; }
 .eco-action--quiet { color: inherit; border: 1px solid currentColor; }
-.eco-action--quiet:hover { color: inherit; text-decoration: none; background: rgba(16, 185, 129, .12); }
+.eco-action--quiet:hover { color: inherit; text-decoration: none; background: var(--lifewell-soft); }
 .eco-page { padding-block: 4rem 5rem; }
 .eco-page h1 { max-width: 24ch; margin-block: .35rem 1rem; }
-.eco-lede { font-size: clamp(1.1rem, 2vw, 1.4rem); max-width: 60ch; line-height: 1.6; }
+.eco-lede { font-size: clamp(1.1rem, 2vw, 1.4rem); max-width: 60ch; }
 .eco-view-switch { margin-block: 2.5rem 1.5rem; flex-wrap: wrap; }
 .eco-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr)); gap: 1rem; }
 .eco-list { display: grid; gap: .8rem; }
@@ -276,7 +394,7 @@
 .eco-table-scroll { overflow-x: auto; }
 .eco-table { width: 100%; border-collapse: collapse; }
 .eco-table caption { text-align: start; font-weight: 700; padding-block-end: .5rem; }
-.eco-table th, .eco-table td { text-align: start; border-bottom: 1px solid var(--ifm-color-emphasis-300); padding: .9rem; vertical-align: middle; }
+.eco-table th, .eco-table td { text-align: start; border-bottom: 1px solid var(--ifm-table-border-color); padding: .9rem; vertical-align: middle; }
 .eco-table th[scope='row'] { white-space: nowrap; }
 .eco-table img { vertical-align: middle; margin-inline-end: .7rem; }
 .eco-next { margin-block-start: 2rem; }
@@ -288,23 +406,12 @@
 .eco-detail-section h2 { font-size: 1.45rem; }
 .eco-detail-section p { max-width: 68ch; }
 .eco-list .eco-card p { margin: 0; }
-.eco-factbox { border-inline-start: 3px solid #10b981; background: var(--ifm-background-surface-color); padding: 1.5rem; }
+.eco-factbox { border-inline-start: 3px solid var(--ifm-color-primary); background: var(--ifm-background-surface-color); padding: 1.5rem; }
 .eco-factbox h2 { font-size: 1.15rem; }
-.eco-timeline { list-style: none; padding: 0; border-inline-start: 2px solid #10b981; }
+.eco-timeline { list-style: none; padding: 0; border-inline-start: 2px solid var(--ifm-color-primary); }
 .eco-timeline li { padding: .2rem 0 1.2rem 1.2rem; }
 .eco-timeline time { font-weight: 700; }
 @media (min-width: 700px) { .eco-slide { flex-basis: calc((100% - 2rem) / 3); } }
 @media (max-width: 800px) { .eco-list .eco-card { flex-direction: column; align-items: stretch; } .eco-list .eco-card__head { min-width: 0; } .eco-detail-grid { grid-template-columns: 1fr; gap: 1rem; } }
 @media (max-width: 480px) { .eco-page { padding-block: 2.5rem 3rem; } .eco-detail-head { flex-direction: column; } .eco-actions .eco-action { width: 100%; } }
 @media (prefers-reduced-motion: reduce) { .eco-track { scroll-behavior: auto; } }
-
-/* Code keeps its own direction inside Arabic and Urdu sentences. Without this the last bracket of `<token>` jumps to the front.
-   Never `direction: ltr` here: the right-to-left build mirrors every `direction`, so it would arrive as `rtl`. */
-[dir='rtl'] :not(pre) > code {
-  unicode-bidi: plaintext;
-}
-
-/* A Japanese heading breaks between words, not inside one, where the browser knows them. */
-html[lang='ja'] :is(h1, h2, h3) {
-  word-break: auto-phrase;
-}

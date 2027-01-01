@@ -1,47 +1,53 @@
 ---
 title: Programa de indicações
-description: "Convide alguém: um cadastro confirmado rende pontos, um selo e, depois de um limite, um mês de plano pago. Cada número é uma configuração de administração, não uma constante."
-keywords: [indicação lifewell, convidar amigo, recompensa por indicação, mês de plano]
+description: "Convide alguém: um cadastro confirmado rende pontos, uma conquista e, a partir de certo número, um mês de plano pago. Todos os números são configurações."
+keywords: [indicação LifeWell, convidar alguém, recompensa por indicação, mês de plano]
 topics: [features, plans]
 sidebar_position: 8
 ---
 
 # Programa de indicações
 
-Você recebe um código. Outra pessoa se cadastra com ele. Quando o cadastro é **confirmado**, você ganha pontos e um distintivo; depois de atingir o limite definido, recebe um mês de um plano pago.
+Você recebe um link. Alguém o abre e cria uma conta. Quando o cadastro dessa pessoa é **confirmado**, você ganha pontos e uma conquista e, ao atingir o número necessário, um mês de um plano pago.
 
 ## O que significa confirmado
 
-É um sinal real, não um clique: a conta convidada precisa existir **e** ter um endereço de e-mail verificado. O servidor confirma a indicação quando as duas condições são verdadeiras.
+Confirmado é um sinal real, não um clique: a conta convidada precisa ser nova **e** ter um endereço de e-mail verificado. Quem decide é o servidor, no momento em que as duas coisas são verdadeiras. Um link aberto por alguém que já tem conta não entra na contagem.
 
-Essa regra é deliberada, pois a confirmação concede tempo de um plano pago. Premiar um clique seria pagar por alguém abrir um link.
+Esse rigor é de propósito, porque a confirmação concede um plano pago. Um programa que premiasse um clique pagaria para alguém abrir um link.
 
-## Regras aplicadas pelo banco de dados
+## As regras que o banco de dados garante
 
-- **Cada pessoa só pode ser indicada uma vez.** Excluir uma conta e criar outra não produz novas recompensas.
-- **Você não pode indicar a si mesmo.** O formulário avisa; o banco de dados é quem aplica a regra.
-- **O caminho que concede a recompensa não pode ser chamado pelo navegador.** Se o cliente pudesse chamar *confirme minha indicação*, também poderia chamar *conceda meu pagamento*.
+- **Uma conta só pode ser indicada uma vez.**
+- **Você não pode indicar sua própria conta.** O formulário diz isso; quem decide é o banco de dados.
+- **Nada no caminho da recompensa pode ser chamado a partir do navegador.** Um *me confirme* que o cliente pudesse chamar seria um *me pague* que o cliente pode chamar.
 
-## O que você vê sobre as pessoas convidadas
+## O que você pode ver sobre as pessoas que convidou
 
-Quantidade e situação. Nunca o nome.
+Só a quantidade. Nunca um nome.
 
-As pessoas convidadas não aparecem individualmente para quem fez a indicação. Isso é garantido pela permissão das colunas, não apenas pela tela: a consulta disponível nem retorna o identificador.
+A pessoa convidada nunca é identificada para quem a convidou, e essa promessa é cumprida pela permissão da coluna, e não por uma tela que escolhe não mostrá-la: a consulta que você pode fazer nem sequer devolve o identificador.
 
-## Um mês que se soma ao período atual
+## Um mês que se soma, em vez de substituir
 
-Se você já tiver um plano pago quando receber a recompensa, o mês é acrescentado ao fim do período. Ele não substitui o tempo pelo qual você pagou.
+Se você já tem um plano pago quando uma recompensa chega, o mês é acrescentado ao fim dele. Ele não substitui o que você pagou.
 
-## Cada número é uma configuração administrativa
+Os meses de plano por indicações têm um limite, somando todas as pessoas, em cada período de 30 dias. Depois dele, os pontos e a conquista continuam chegando, e o mês de plano espera sua vez até haver espaço.
 
-Pontos por cadastro confirmado, distintivo, limite, número de meses, plano concedido e teto mensal são configurações da plataforma, não constantes do código. Podem mudar sem uma nova versão; a frase exibida usa os valores atuais.
+## Links de plano sem custo \{#free-plan-links}
 
-Os limites exatos só aparecem para contas conectadas. São justamente os números que alguém tentando abusar do programa gostaria de conhecer.
+Uma segunda recompensa conta as pessoas que ficam. Uma indicação *se qualifica* quando a pessoa que você convidou assina um plano, ou quando ela usa o LifeWell em dias suficientes logo depois de entrar, salva algo em cada um deles e tem algumas conexões. A cada certo número de indicações qualificadas, você ganha links para dar. Cada link dá a uma pessoa um plano pago por um tempo, funciona uma vez e fica disponível por um ano. Um plano pago que ela já tenha é estendido, nunca substituído.
 
-## Onde está seu link \{#where-it-stands-today}
+## Todos os números são configurações do administrador
 
-Ele está em **Conquistas**, em **Convidar alguém**. Quem abrir este link e criar uma conta entra na contagem depois de confirmar o e-mail. A identidade de quem entrou nunca é mostrada; apenas a quantidade.
+Os pontos por cadastro confirmado, a conquista, o número necessário, quantos meses, qual plano, o limite em cada período de 30 dias, e o que uma indicação qualificada exige e rende: tudo isso são configurações da plataforma, não constantes no código. Esses números podem mudar sem uma nova versão, e a frase que você lê é gerada a partir dos valores atuais.
 
-Se a página disser *Os convites estão desativados no momento*, as indicações que você já recebeu não são afetadas, e a conquista que ganhou continua sua.
+Os números exatos e os limites só são visíveis para quem entrou na conta. São justamente o que alguém montando um esquema de abuso gostaria de saber.
 
-As indicações feitas e as recompensas recebidas estão na [exportação](../reference/export-format.md) como **Pessoas que você convidou** e **O que suas indicações renderam**.
+## Onde está o seu link \{#where-it-stands-today}
+
+Ele está em **Conquistas**, na parte **Convidar alguém**. Quem abre esse link e cria uma conta entra na contagem depois de confirmar o e-mail. Quem entrou nunca é mostrado, só a quantidade.
+
+Se a página disser *Os convites estão desativados no momento*, as indicações que você já recebeu não são afetadas, e a conquista que ganhou por elas continua sua.
+
+As pessoas que você convidou e o que isso rendeu estão na [exportação](../reference/export-format.md) como **Pessoas que você convidou** e **Benefícios obtidos com seus convites**.

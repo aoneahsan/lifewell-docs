@@ -1,10 +1,10 @@
 ---
 sidebar_position: 25
 title: Moving from MyTherapy to LifeWell
-description: "How to move from MyTherapy to LifeWell, and what each one costs, checked 2026-12-20. MyTherapy reminds you of doses; LifeWell keeps people and moments too."
+description: "How to move from MyTherapy to LifeWell, and what each one costs, checked 2026-12-31. MyTherapy reminds you of doses; LifeWell keeps people and moments too."
 topics: [comparison]
 last_update:
-  date: 2026-12-20
+  date: 2026-12-31
   author: The LifeWell team
 ---
 
@@ -14,12 +14,12 @@ MyTherapy is free medication reminders and an intake diary, paid for through par
 
 LifeWell keeps the medication record with the person — their memories, the family tree, and everything else you keep about your life.
 
-Last checked 2026-12-20. Both, with sources: [LifeWell and MyTherapy](https://lifewellapp.com/compare/mytherapy).
+Last checked 2026-12-31. Both, with sources: [LifeWell and MyTherapy](https://lifewellapp.com/compare/mytherapy).
 
 ## From MyTherapy's plan to LifeWell
 
 1. Make the health report and medication plan in MyTherapy. It is the list you will copy from.
-2. [Sign in](/getting-started/first-run), then add each medicine with its dose and schedule in [health](/domains/health). The doses you actually take are recorded there too.
+2. [Sign in](/getting-started/first-run), then add each medicine with its dose and schedule in [health](/domains/health). The doses you actually take are recorded there too. LifeWell sounds no alarm for a dose: a medicine you tick prompts you [in the LifeWell inbox](/features/reminders).
 3. Doctor's appointments go on the [calendar](/features/calendar-and-appointments), each with a checklist of the questions you mean to ask.
 4. Measurements MyTherapy reminded you about — blood pressure, blood sugar, weight — each have their own tracker in [health](/domains/health).
 5. Keep MyTherapy's one-time code if your doctor reads your plan that way. LifeWell sends nothing to your doctor's system, and it is not medical advice.

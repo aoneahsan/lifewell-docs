@@ -1,53 +1,53 @@
 ---
 sidebar_position: 7
 title: Day OneからLifeWellへ移る
-description: "Day OneからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。Day One は毎日の日記で、LifeWell はそのまわりの人を残します。"
+description: "Day OneからLifeWellへ移る手順と料金。2026年12月31日確認。毎日の日記から、そこに出てくる人たちの記録へ。"
 topics: [comparison]
 last_update:
-  date: 2026-12-20
-  author: The LifeWell team
+  date: 2026-12-31
+  author: LifeWellチーム
 ---
 
 # Day OneからLifeWellへ移る
 
-Day Oneは毎日書くための日記アプリです。エンドツーエンド暗号化、書くきっかけになる質問、音声、場所、日記を印刷した本があります。毎日書く人のために作られています。
+Day Oneは、毎日の日記のためのアプリです。エンドツーエンドで暗号化され、書くきっかけになる問いかけ、音声、場所、日記を印刷した本があります。毎日書く人なら、まさにそのために作られています。
 
-LifeWellでは思い出を関係する人物と結び付けます。無料プランでも写真を1枚に制限しません。
+LifeWellは、思い出を、写真に写っている人と結び付けます。無料のプランも、写真一枚では終わりません。
 
-最終確認日：2026-12-20。[LifeWellとDay One](https://lifewellapp.com/compare/day-one)で両者を並べています。
+最終確認：2026年12月31日。両方を1ページで見る：[LifeWellとDay One](https://lifewellapp.com/compare/day-one)。
 
-## 日記を思い出として残す
+## 日記を思い出に変える
 
-1. まずDay Oneから日記をエクスポートします。CSVとJSONで全文を保管できます。LifeWellにはインポート機能がありません。
-2. [LifeWellにサインイン](/getting-started/first-run)します。
-3. 日記によく登場する人を[人](/domains/people)に追加します。
-4. 残したい記録を、写真、日付、場所、一緒にいた人とともに、1件ずつ[思い出](/domains/memories)へ移します。
-5. 文字で打つより話したい日は、「話す」が声を書き起こします。保存前に自分で確認します。
-6. 毎日の日記や印刷した本にはDay Oneを使い続けてください。
+1. まず、Day Oneから日記をエクスポートします。CSVかJSONのファイルにしておけば、移している間も本文全体が安全に残ります。LifeWellは、このファイルを取り込みません。
+2. [LifeWellにログイン](/getting-started/first-run)します。
+3. 日記に何度も出てくる人を、[人物](/domains/people)に追加します。
+4. 残しておきたい日の日記を、一つずつ[思い出](/domains/memories)として移します。写真、日付、場所、そして写っている人です。
+5. 書くより話したい日は、「話して記録」が話したことを文字にし、確かめるよう求めます。
+6. 毎日書くことと印刷した本のために、Day Oneは残しておいてください。
 
-## Day OneとLifeWellの比較
+## Day OneとLifeWell
 
 | 機能 | LifeWell | Day One |
 |---|---|---|
-| 写真、日付、場所を添えた思い出 | あり | あり（<a href="https://dayoneapp.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">出典</a>） |
-| 声で話した内容を書き起こす | あり | あり（<a href="https://dayoneapp.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">出典</a>） |
-| アカウントのない人へページを共有 | あり | 一部あり（<a href="https://dayoneapp.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">出典</a>） |
-| 自分のデータをダウンロード | あり | あり（<a href="https://dayoneapp.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">出典</a>） |
-| Androidアプリ | あり | あり（<a href="https://dayoneapp.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">出典</a>） |
-| ずっと無料で使えるプラン | あり | あり（<a href="https://dayoneapp.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">出典</a>） |
+| 写真・日付・場所を付けて残す思い出 | あり | あり（<a href="https://dayoneapp.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">相手のページ</a>） |
+| 話したことが文字になる | あり | あり（<a href="https://dayoneapp.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">相手のページ</a>） |
+| アカウントのない人ともページを共有できる | あり | 一部あり（<a href="https://dayoneapp.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">相手のページ</a>） |
+| 自分のデータをダウンロードできる | あり | あり（<a href="https://dayoneapp.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">相手のページ</a>） |
+| Androidアプリ | あり | あり（<a href="https://dayoneapp.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">相手のページ</a>） |
+| ずっと無料で使えるプラン | あり | あり（<a href="https://dayoneapp.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">相手のページ</a>） |
 
-Day Oneの価格ページには、人物ごとの記録、家系図、予定、健康記録、メモ、家族向けプランへの言及がありませんでした。
+Day Oneの料金ページには、一人ひとりの記録、家系図、予定、健康の記録、メモ、家族向けのプランについて、何も書かれていませんでした。
 
-「話す」に渡した音声は削除するまで本人だけに非公開で保管されます。iPhoneアプリはなく、iPhoneではSafariでLifeWellを使います（[iOS](/platforms/ios)）。
+「話して記録」に渡した音声は、自分で削除するまで、自分だけのものとして非公開のままです。iPhoneアプリはありません。iPhoneでは、LifeWellはSafariで動きます（[iOS](/platforms/ios)）。
 
 ## Day Oneのプラン
 
-| プラン | 価格 | 出典 |
+| プラン | 料金 | 出典 |
 |---|---|---|
-| Basic | 無料（1件につき写真1枚） | <a href="https://dayoneapp.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">出典</a> |
-| Silver | 年額$49.99 | <a href="https://dayoneapp.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">出典</a> |
-| Gold | 年額$74.99 | <a href="https://dayoneapp.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">出典</a> |
+| Basic | 無料（1件につき写真1枚） | <a href="https://dayoneapp.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">相手のページ</a> |
+| Silver | 年$49.99 | <a href="https://dayoneapp.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">相手のページ</a> |
+| Gold | 年$74.99 | <a href="https://dayoneapp.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">相手のページ</a> |
 
-LifeWellのプランと上限は[プランページ](https://lifewellapp.com/plans)にあります。
+LifeWellのプランは、それぞれの上限と一緒に[プランのページ](https://lifewellapp.com/plans)に並んでいます。
 
-Day Oneの価格情報：<a href="https://dayoneapp.com/" target="_blank" rel="noopener noreferrer nofollow">Day OneのWebサイト</a>。
+Day One自身の料金ページ：<a href="https://dayoneapp.com/" target="_blank" rel="noopener noreferrer nofollow">Day Oneのサイト</a>。

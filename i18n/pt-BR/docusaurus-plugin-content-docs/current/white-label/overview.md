@@ -1,38 +1,38 @@
 ---
-title: Marca própria e licenciamento
-description: "Uma licença white-label permite que uma organização ofereça o LifeWell com o próprio nome, logo e cores. Nós hospedamos no seu domínio e mantemos tudo atualizado."
-keywords: [marca própria lifewell, licença marca própria, licenciamento lifewell, compra do lifewell]
+title: White-label e licenciamento
+description: "Uma licença white-label permite que uma organização ofereça o LifeWell com o próprio nome, logotipo e cores. Hospedamos no seu domínio e atualizamos tudo."
+keywords: [LifeWell white-label, licença white-label, licenciamento do LifeWell, compra integral do LifeWell]
 topics: [white-label]
 sidebar_position: 1
 last_update:
-  date: 2026-11-14
+  date: 2026-12-26
   author: Equipe LifeWell
 ---
 
-# Marca própria e licenciamento
+# White-label e licenciamento
 
-Uma licença de marca própria permite que uma organização ofereça o LifeWell a seu público com nome, logotipo e cores próprios em todas as telas. Nós hospedamos a versão, colocamos no seu domínio e a mantemos atualizada. O código-fonte permanece conosco, a menos que você compre o produto integralmente.
+Uma licença white-label permite que uma organização ofereça o LifeWell às pessoas dela, com seu nome, seu logotipo e suas cores em todas as telas. Nós o hospedamos, colocamos no seu domínio e mantemos atualizado. O código-fonte permanece conosco, a menos que você compre o produto integralmente.
 
-Os preços e o formulário de compra estão nas [páginas de marca própria](https://lifewellapp.com/white-label). Esta seção explica o que você recebe; não repete valores porque a página de preços os consulta em tempo real.
+Os preços e o formulário de compra estão nas [páginas de white-label](https://lifewellapp.com/white-label). Esta seção explica o que você recebe; não repete os preços, porque a página de preços os consulta na hora.
 
 ## Para quem serve
 
-Uma organização cujas pessoas querem guardar uma vida em conjunto: um lar de idosos cujas famílias preservam histórias, uma associação de história familiar, uma empresa ou sindicato que oferece um benefício à equipe, uma comunidade ou organização religiosa.
+Uma organização cujas pessoas cuidam da vida em conjunto: uma casa de repouso em que as famílias guardam as histórias de um pai ou de uma mãe, uma associação de história da família, uma empresa ou um sindicato que oferece um benefício à equipe, uma organização comunitária ou religiosa.
 
 ## Duas formas de comprar
 
-| | Licença | Compra integral |
+| | Uma licença | Uma compra integral |
 |---|---|---|
-| O que você recebe | LifeWell operado por nós, sob seu nome | Código-fonte dos aplicativos web e Android |
+| O que você recebe | O LifeWell operado por nós, com seu nome | O código-fonte dos aplicativos web e Android |
 | Quem opera | Nós | Você |
-| Exclusividade | Não — podemos licenciar para outras pessoas | Sim — deixamos de vender o LifeWell a outras pessoas |
-| Atualizações | Seis meses, com opção de renovação | Seis meses, com opção de renovação |
-| Preço | [Por plataforma](https://lifewellapp.com/white-label/pricing) | [Pagamento único](https://lifewellapp.com/white-label/buyout), mais 7% da receita bruta enquanto o produto gerar receita |
+| Exclusividade | Não: podemos licenciar o LifeWell a outras organizações | Sim: paramos de vender o LifeWell a outras pessoas |
+| Atualizações | Seis meses, depois renovações | Seis meses, depois renovações |
+| Preço | [Por plataforma](https://lifewellapp.com/white-label/pricing) | [Pagamento único](https://lifewellapp.com/white-label/buyout), mais royalties de 7% da receita bruta enquanto ele gerar receita |
 
-Mudanças feitas só para sua versão são [trabalho personalizado](https://lifewellapp.com/white-label/custom-work), com orçamento separado.
+Mudanças feitas só para sua versão são [trabalho personalizado](https://lifewellapp.com/white-label/custom-work), com orçamento à parte.
 
 ## O que não muda
 
-Quem usa sua versão mantém os direitos de qualquer pessoa que usa o LifeWell: os registros são seus, é possível exportar um período selecionado com limite de 5.000 linhas por tabela, e a conta ativa pode ser excluída pela própria pessoa. O produto continua sem ser um rastreador de saúde, dispositivo médico ou prontuário clínico; uma versão licenciada também não pode ser oferecida como tal.
+Quem usa sua versão mantém os direitos de qualquer pessoa que usa o LifeWell: o que ela registra é dela, ela pode exportar um período escolhido, com o limite de 5.000 linhas por tabela, e pode excluir a própria conta ativa. O LifeWell continua não sendo um aplicativo para acompanhar a saúde, um dispositivo médico nem um prontuário médico, e uma versão licenciada não pode ser oferecida como tal.
 
-A licença em linguagem direta: [termos da licença](https://lifewellapp.com/white-label/license-terms). O acordo completo: [Termos de Serviço](https://lifewellapp.com/terms#t-whitelabel).
+A licença em palavras simples: [termos da licença](https://lifewellapp.com/white-label/license-terms). O acordo completo: [Termos de Uso](https://lifewellapp.com/terms#t-whitelabel).

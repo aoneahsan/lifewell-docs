@@ -1,48 +1,48 @@
 ---
 sidebar_position: 16
-title: Covve سے LifeWell کی طرف
-description: "Covve سے LifeWell پر آنے کا طریقہ، فرق اور قیمتیں۔ 2026-12-20 کو جانچ کی گئی۔ Covve بزنس کارڈ اسکین کرتا ہے؛ LifeWell خاندان اور دوستوں کو رکھتا ہے۔"
+title: "‏Covve سے LifeWell پر آنا"
+description: "Covve سے LifeWell پر آنے کا طریقہ اور دونوں کی قیمت، 31 دسمبر 2026 کو جانچی ہوئی۔ Covve بزنس کارڈ اسکین کرتا ہے؛ LifeWell خاندان اور دوستوں کا ہے۔"
 topics: [comparison]
 last_update:
-  date: 2026-12-20
+  date: 2026-12-31
   author: LifeWell کی ٹیم
 ---
 
-# Covve سے LifeWell کی طرف
+# Covve سے LifeWell پر آنا
 
-Covve ان لوگوں کے لیے ہے جو تقریبات سے کاروباری کارڈوں کا ڈھیر لے کر لوٹتے ہیں۔ یہ کارڈ اسکین کرتا ہے، ان پر ٹیگ لگاتا ہے اور انہیں برآمد کرتا ہے۔ قیمت فی نشست ماہانہ یا سالانہ ہے۔
+Covve اُن لوگوں کے لیے ہے جو کاروباری تقریبات سے بزنس کارڈوں کا ڈھیر لے کر لوٹتے ہیں۔ یہ انہیں اسکین کرتا ہے، ٹیگ لگاتا ہے اور برآمد کرتا ہے؛ قیمت فی نشست ہے، ماہانہ یا سالانہ۔
 
-LifeWell ان لوگوں کے لیے ہے جو کاروباری ممکنہ گاہک نہیں: خاندان اور دوست، ان کی یادداشتوں، شجرے اور صحت کا ایک مفت ریکارڈ۔
+LifeWell اُن لوگوں کے لیے ہے جو گاہک نہیں: خاندان اور دوست، ان کی یادیں، ان کا شجرہ اور ان کی دوائیں، سب ایک ہی مفت ریکارڈ میں۔
 
-آخری جانچ 2026-12-20 کو ہوئی۔ مکمل موازنہ [LifeWell اور Covve](https://lifewellapp.com/compare/covve) پر ہے۔
+آخری جانچ: 31 دسمبر 2026۔ پورا موازنہ: [LifeWell اور Covve](https://lifewellapp.com/compare/covve)۔
 
-## Covve سے ذاتی رابطے نکالنا
+## ذاتی رابطے Covve سے نکالنا \{#taking-the-personal-contacts-out-of-covve}
 
-1. Covve سے فون کے رابطوں یا Excel میں برآمد کریں؛ دونوں طریقے اس کے قیمتوں والے صفحے پر ہیں۔ پھر [LifeWell میں سائن اِن کریں](/getting-started/first-run)۔
-2. اسپریڈشیٹ کو CSV میں محفوظ کر کے [لوگ](/domains/people) کے درآمدی صفحے پر چنیں۔ صرف نام آتے ہیں اور محفوظ ہونے سے پہلے فہرست دکھتی ہے۔ کاروباری رابطے باہر رکھیں۔
-3. اینڈرائیڈ پر فون نمبر کے ساتھ رابطے کا بٹن آپ کے فون سے نمبر بھر دیتا ہے۔ LifeWell صرف منتخب رابطہ پڑھتا ہے۔
-4. Covve کے نوٹس متعلقہ شخص کے ریکارڈ یا [نوٹس](/domains/everyday) میں لکھیں۔
-5. دوستوں کے ساتھ منصوبے [کیلنڈر](/features/calendar-and-appointments) میں رکھیں؛ چاہیں تو [یاد دہانی](/features/reminders) بھی لگائیں۔
-6. کارڈ اسکین کرنے کے لیے Covve استعمال کرتے رہیں۔
+1. Covve سے اپنے فون کے رابطوں میں یا Excel میں برآمد کریں۔ دونوں کا ذکر اس کے قیمتوں والے صفحے پر ہے۔ پھر [LifeWell میں سائن اِن کریں](/getting-started/first-run)۔
+2. اسپریڈشیٹ کو CSV میں محفوظ کریں اور [لوگ](/domains/people) کے درآمد والے صفحے پر چنیں۔ وہاں صرف نام رکھے جاتے ہیں، اور محفوظ ہونے سے پہلے فہرست دکھائی جاتی ہے۔ کاروباری گاہک اس میں نہ لائیں۔
+3. Android پر فون نمبر کے خانے کے ساتھ ’رابطے‘ کا بٹن ہے جو نمبر آپ کے فون سے بھر دیتا ہے۔ LifeWell صرف وہی رابطہ پڑھتا ہے جو آپ چنیں۔
+4. Covve میں لکھے ہوئے نوٹس ہر شخص کے ریکارڈ میں، یا [نوٹس](/domains/everyday) میں لکھ لیں۔
+5. دوستوں کے ساتھ جو کچھ طے ہو، وہ [کیلنڈر](/features/calendar-and-appointments) پر جاتا ہے، چاہیں تو [یاد دہانی](/features/reminders) کے ساتھ۔
+6. کارڈ اسکین کرنے کے لیے Covve رہنے دیں۔
 
-## Covve اور LifeWell
+## Covve اور LifeWell \{#covve-and-lifewell}
 
 | سہولت | LifeWell | Covve |
 |---|---|---|
-| زندگی کے ہر شخص کا ریکارڈ | ہاں | ہاں (<a href="https://www.covve.com/pricing" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a>) |
+| آپ کی زندگی کے ہر شخص کا اپنا ریکارڈ | ہاں | ہاں (<a href="https://www.covve.com/pricing" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a>) |
 | نوٹس | ہاں | ہاں (<a href="https://www.covve.com/pricing" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a>) |
-| اپنا ڈیٹا ڈاؤن لوڈ کرنا | ہاں | ہاں (<a href="https://www.covve.com/pricing" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a>) |
+| اپنا ڈیٹا ڈاؤن لوڈ کریں | ہاں | ہاں (<a href="https://www.covve.com/pricing" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a>) |
 
-Covve کے قیمتوں والے صفحے میں خاندانی شجرہ، یادداشتیں، بول کر اندراج، مشترک لنک، ملاقاتیں، صحت کے ریکارڈ، اینڈرائیڈ ایپ، مفت منصوبے یا گھر والوں کے منصوبے کا ذکر نہیں تھا۔
+Covve کے قیمتوں والے صفحے پر یہ باتیں درج نہیں تھیں: خاندانی شجرہ، یادیں، بول کر اندراج، شیئر کرنے کے لنکس، ملاقاتیں، صحت کا ریکارڈ، Android ایپ، مفت پلان، اور پورے گھر کا پلان۔
 
-## Covve کی قیمتیں
+## Covve کی قیمتیں \{#covves-prices}
 
-| منصوبہ | قیمت | ماخذ |
+| پلان | قیمت | ماخذ |
 |---|---|---|
-| Essential | سالانہ بل پر ‎$9.92 فی نشست ماہانہ، یا ماہانہ بل پر ‎$12 فی نشست ماہانہ | <a href="https://www.covve.com/pricing" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
-| Pro | سالانہ بل پر ‎$16.59 فی نشست ماہانہ، یا ماہانہ بل پر ‎$20 فی نشست ماہانہ | <a href="https://www.covve.com/pricing" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
-| Enterprise | قیمت درج نہیں؛ رابطے پر بتائی جاتی ہے | <a href="https://www.covve.com/pricing" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
+| Essential | ‎$9.92 فی نشست ماہانہ، بل سال میں ایک بار؛ ہر مہینے بل ہو تو ‎$12 فی نشست ماہانہ | <a href="https://www.covve.com/pricing" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
+| Pro | ‎$16.59 فی نشست ماہانہ، بل سال میں ایک بار؛ ہر مہینے بل ہو تو ‎$20 فی نشست ماہانہ | <a href="https://www.covve.com/pricing" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
+| Enterprise | قیمت درج نہیں (پوچھنے پر بتائی جاتی ہے) | <a href="https://www.covve.com/pricing" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
 
-LifeWell کی قیمتیں، مفت منصوبے سمیت، [منصوبوں کے صفحے](https://lifewellapp.com/plans) پر ہیں۔
+LifeWell کی قیمتیں، مفت پلان سمیت: [پلانز کا صفحہ](https://lifewellapp.com/plans)۔
 
-Covve کی اپنی ویب سائٹ: <a href="https://www.covve.com/" target="_blank" rel="noopener noreferrer nofollow">Covve</a>۔
+Covve کی اپنی قیمتیں: <a href="https://www.covve.com/" target="_blank" rel="noopener noreferrer nofollow">Covve کی ویب سائٹ</a>۔

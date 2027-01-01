@@ -1,47 +1,46 @@
 ---
 sidebar_position: 31
 title: "الانتقال من Evergreen Life إلى LifeWell"
-description: "استخدام LifeWell بجانب سجل Evergreen Life، والفروق والتكلفة. روجعت في 2026-12-20. يربط Evergreen Life سجل طبيب عام في إنجلترا ووصفات التكرار."
+description: "كيفية الانتقال من Evergreen Life إلى LifeWell، وتكلفة كل منهما في 31 ديسمبر 2026. يربط Evergreen Life سجل الطبيب العام في إنجلترا والوصفات المتكررة."
 topics: [comparison]
 last_update:
-  date: 2026-12-20
+  date: 2026-12-31
   author: فريق LifeWell
 ---
 
 # الانتقال من Evergreen Life إلى LifeWell
 
-Evergreen Life تطبيق مجاني في المملكة المتحدة للمسجلين لدى طبيب عام في إنجلترا. يجلب السجل الطبي للطبيب، ويحجز مواعيده ويطلب تجديد الوصفات من NHS.
+Evergreen Life تطبيق مجاني في المملكة المتحدة لمن لديهم تسجيل عند طبيب عام في إنجلترا. يجلب سجلك لدى طبيبك العام، ويحجز مواعيده، ويطلب الوصفات المتكررة من NHS.
 
-قد يناسب LifeWell من يعيش خارج إنجلترا، أو من يريد سجلاً يكتبه بنفسه لكل من يعتني بهم، إلى جانب الذكريات والشجرة.
+يناسب LifeWell من يقيم خارج إنجلترا، أو من يريد سجلًا من كتابته هو عن كل شخص في رعايته، وإلى جانبه الذكريات والشجرة.
 
-آخر مراجعة في 2026-12-20. [مقارنة LifeWell وEvergreen Life صفاً بصف](https://lifewellapp.com/compare/evergreen-life).
+آخر تحقق: 31 ديسمبر 2026. كلاهما صفًا بصف: [LifeWell وEvergreen Life](https://lifewellapp.com/compare/evergreen-life).
 
-## استخدامه بجانب سجل الطبيب العام \{#using-it-alongside-your-gp-record}
+## استخدامه إلى جانب سجلك لدى طبيبك العام \{#using-it-alongside-your-gp-record}
 
-1. نزّل سجلك الطبي من Evergreen Life واحتفظ بالملف.
-2. [سجّل الدخول إلى LifeWell](/getting-started/first-run).
-3. انقل ما تريده في سجلك الشخصي من الحالات والأدوية والتطعيمات إلى [الصحة](/domains/health).
-4. أضف من تعتني بهم في [الأشخاص](/domains/people)، ومواعيدهم إلى [التقويم](/features/calendar-and-appointments) مع [تذكير](/features/reminders).
-5. واصل حجز مواعيد الطبيب وطلب الوصفات عبر Evergreen Life. لا يتصل LifeWell بـNHS أو طبيبك، ولا يقدم نصيحة طبية.
+1. يبقى سجلك الطبي لدى طبيبك العام مفتوحًا في Evergreen Life أثناء النقل.
+2. [تسجيل الدخول إلى LifeWell](/getting-started/first-run).
+3. تُنقل الأجزاء اللازمة لسجلك أنت، من حالات صحية وأدوية ولقاحات، إلى [الصحة](/domains/health).
+4. يُضاف من هم في رعايتك في [الأشخاص](/domains/people)، ومواعيدهم في [التقويم](/features/calendar-and-appointments) مع [تذكير](/features/reminders).
+5. يستمر حجز مواعيد الطبيب العام وطلب الوصفات في Evergreen Life. ولا يتصل LifeWell بخدمة NHS ولا بطبيبك العام، وهو ليس مشورة طبية.
 
 ## Evergreen Life وLifeWell \{#evergreen-life-and-lifewell}
 
 | الميزة | LifeWell | Evergreen Life |
 |---|---|---|
-| مواعيد مع تذكير | نعم | جزئياً (<a href="https://www.evergreen-life.co.uk/" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a>) |
-| حفظ الأدوية والحالات والنتائج | نعم | نعم (<a href="https://www.evergreen-life.co.uk/" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a>) |
-| تنزيل بياناتك | نعم | جزئياً (<a href="https://www.evergreen-life.co.uk/" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a>) |
-| تطبيق Android | نعم | نعم (<a href="https://www.evergreen-life.co.uk/" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a>) |
-| خطة مجانية دائمة | نعم | نعم (<a href="https://www.evergreen-life.co.uk/" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a>) |
+| مواعيد مع تذكير | نعم | جزئيًا (<a href="https://www.evergreen-life.co.uk/" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a>) |
+| حفظ الأدوية والحالات الصحية والنتائج | نعم | نعم (<a href="https://www.evergreen-life.co.uk/" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a>) |
+| تطبيق Android | نعم | جزئيًا (<a href="https://www.evergreen-life.co.uk/" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a>) |
+| خطة مجانية تبقى مجانية | نعم | نعم (<a href="https://www.evergreen-life.co.uk/" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a>) |
 
-لم تذكر صفحة Evergreen Life الرئيسية سجلاً لكل شخص أو شجرة عائلة أو ذكريات أو إدخالاً صوتياً أو روابط مشاركة أو ملاحظات أو خطة للأسرة.
+لم تذكر صفحة Evergreen Life الرئيسية سجلًا لكل شخص، ولا شجرة عائلة، ولا ذكريات، ولا إدخالًا بالصوت، ولا روابط مشاركة، ولا ملاحظات، ولا تنزيل بياناتك، ولا خطة لأهل البيت.
 
 ## السعر \{#price}
 
 | الخطة | السعر | المصدر |
 |---|---|---|
-| Evergreen Life app | مجاني؛ تصفه الصفحة بأنه تطبيق Evergreen Life المجاني | <a href="https://www.evergreen-life.co.uk/" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
+| تطبيق Evergreen Life | مجاني (موصوف بأنه تطبيق Evergreen Life المجاني) | <a href="https://www.evergreen-life.co.uk/" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
 
-يمكنك بدء LifeWell مجاناً؛ تُشرح Pro وFamily في [صفحة الخطط](https://lifewellapp.com/plans).
+البدء في LifeWell مجاني. وشرح Pro وFamily في [صفحة الخطط](https://lifewellapp.com/plans).
 
-موقع Evergreen Life: <a href="https://www.evergreen-life.co.uk/" target="_blank" rel="noopener noreferrer nofollow">Evergreen Life</a>.
+وهذا <a href="https://www.evergreen-life.co.uk/" target="_blank" rel="noopener noreferrer nofollow">موقع Evergreen Life</a> نفسه.

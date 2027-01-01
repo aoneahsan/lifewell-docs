@@ -1,49 +1,49 @@
 ---
 sidebar_position: 18
 title: Notion से LifeWell पर आना
-description: "Notion से LifeWell पर कैसे आएँ, दोनों में क्या अंतर है और उनकी कीमत क्या है। जाँच की तारीख: 2026-12-20। Notion एक जगह है जिसे आप खुद बनाते हैं; LifeWell पहले से सजा हुआ आता है।"
+description: "Notion से LifeWell पर कैसे आएँ और किसकी कीमत कितनी है, जाँच 2026-12-31 को। Notion का ढाँचा खुद बनाना होता है, LifeWell बना-बनाया मिलता है।"
 topics: [comparison]
 last_update:
-  date: 2026-12-20
+  date: 2026-12-31
   author: LifeWell टीम
 ---
 
 # Notion से LifeWell पर आना
 
-Notion ऐसा कार्यक्षेत्र है जिसे आप खुद बनाते हैं — पृष्ठ, डेटाबेस, कैलेंडर — और काम में भी वही साधन इस्तेमाल कर सकते हैं। कुछ लोगों को उसमें अपने जीवन की व्यवस्था बनाना पसंद है।
+Notion ऐसा वर्कस्पेस है जिसे खुद बनाना होता है — पेज, डेटाबेस, कैलेंडर — और काम पर भी वही इस्तेमाल होता है। कुछ लोगों को उसमें अपने जीवन का हिसाब रखने का सिस्टम बनाना अच्छा लगता है।
 
-LifeWell पहले से तैयार है। लोग, यादें, वंशवृक्ष, स्वास्थ्य और मुलाक़ातें तय रूप में आपस में जुड़ी हैं; आपको उनका ढाँचा बनाने की ज़रूरत नहीं।
+LifeWell पहले से बना हुआ है। लोग, यादें, वृक्ष, स्वास्थ्य और मुलाक़ातें अपने-अपने रूप में हैं और आपस में जुड़ी हैं, कुछ भी बनाना नहीं पड़ता।
 
-पिछली जाँच 2026-12-20 को हुई थी। ऐप पर दोनों की तुलना देखें: [LifeWell और Notion](https://lifewellapp.com/compare/notion)।
+पिछली जाँच 2026-12-31 को हुई। Notion और LifeWell साथ-साथ, ऐप पर: [LifeWell और Notion](https://lifewellapp.com/compare/notion)।
 
-## Notion डेटाबेस से जानकारी लाना
+## Notion के डेटाबेस से बाहर \{#out-of-a-notion-database}
 
-1. Notion से कार्यक्षेत्र को CSV के रूप में निर्यात करें। HTML, Markdown और PDF के विकल्प भी हैं।
-2. [LifeWell में साइन इन करें](/getting-started/first-run) और [लोग](/domains/people) का आयात पृष्ठ खोलें। लोगों वाले डेटाबेस की CSV चुनें। पहला कॉलम नाम के रूप में पढ़ा जाता है, इसलिए नाम वहीं रखें।
-3. हर व्यक्ति का रिकॉर्ड भरें और परिवार के लोगों में रिश्ते जोड़ें ताकि [वंशवृक्ष](/domains/people) बने।
-4. तारीख वाली पंक्तियाँ [मुलाक़ातें](/features/calendar-and-appointments) बन सकती हैं; ज़रूरत पर [रिमाइंडर](/features/reminders) लगाएँ। स्वतंत्र लिखा हुआ पाठ [नोट्स](/domains/everyday) में रखें, जहाँ फ़ोल्डरों में समृद्ध पाठ लिखा जा सकता है।
-5. काम के लिए Notion जारी रखें। LifeWell में अपने हिसाब से पृष्ठ या डेटाबेस बनाने की सुविधा नहीं है।
+1. Notion से वर्कस्पेस को CSV में एक्सपोर्ट करें। वहाँ HTML, Markdown और PDF भी मिलते हैं।
+2. [LifeWell में साइन इन करें](/getting-started/first-run) और [लोग](/domains/people) का इंपोर्ट वाला पेज खोलें। अपने लोगों वाले डेटाबेस की CSV चुनें — पहला कॉलम नाम के रूप में पढ़ा जाता है, इसलिए नाम वहीं रखें।
+3. हर व्यक्ति की जानकारी भरें, और यह भी कि उनका आपसे क्या रिश्ता है, ताकि [वृक्ष](/domains/people) बन सके।
+4. तारीख़ वाली पंक्तियाँ [मुलाक़ातें](/features/calendar-and-appointments) बन जाती हैं, और जहाँ चाहिए वहाँ [रिमाइंडर](/features/reminders) के साथ। बाकी लिखा हुआ [नोट](/domains/everyday) बनता है। नोट सजावट के साथ लिखे जाते हैं और फ़ोल्डरों में रहते हैं।
+5. काम के लिए Notion रखें। LifeWell में ऐसे पेज या डेटाबेस नहीं हैं जिन्हें खुद ढाला जा सके।
 
-## Notion और LifeWell की तुलना
+## Notion और LifeWell \{#notion-and-lifewell}
 
 | सुविधा | LifeWell | Notion |
 |---|---|---|
-| रिमाइंडर के साथ मुलाक़ातें | हाँ | आंशिक रूप से (<a href="https://www.notion.com/pricing" target="_blank" rel="noopener noreferrer nofollow">उनका पृष्ठ</a>) |
-| नोट्स | हाँ | हाँ (<a href="https://www.notion.com/pricing" target="_blank" rel="noopener noreferrer nofollow">उनका पृष्ठ</a>) |
-| अपना डेटा डाउनलोड करना | हाँ | हाँ (<a href="https://www.notion.com/pricing" target="_blank" rel="noopener noreferrer nofollow">उनका पृष्ठ</a>) |
-| स्थायी मुफ़्त प्लान | हाँ | हाँ (<a href="https://www.notion.com/pricing" target="_blank" rel="noopener noreferrer nofollow">उनका पृष्ठ</a>) |
+| रिमाइंडर के साथ मुलाक़ातें | हाँ | कुछ हद तक (<a href="https://www.notion.com/pricing" target="_blank" rel="noopener noreferrer nofollow">उनका पेज</a>) |
+| नोट | हाँ | हाँ (<a href="https://www.notion.com/pricing" target="_blank" rel="noopener noreferrer nofollow">उनका पेज</a>) |
+| अपना डेटा डाउनलोड करना | हाँ | हाँ (<a href="https://www.notion.com/pricing" target="_blank" rel="noopener noreferrer nofollow">उनका पेज</a>) |
+| मुफ़्त प्लान, जो मुफ़्त ही रहे | हाँ | हाँ (<a href="https://www.notion.com/pricing" target="_blank" rel="noopener noreferrer nofollow">उनका पेज</a>) |
 
-Notion के कीमत वाले पृष्ठ पर हर व्यक्ति का अलग रिकॉर्ड, वंशवृक्ष, यादें, बोलकर दर्ज करना, साझा लिंक, स्वास्थ्य रिकॉर्ड, Android ऐप या पूरे परिवार का प्लान नहीं बताया गया था।
+Notion के कीमतों वाले पेज पर हर व्यक्ति के अलग रिकॉर्ड, परिवार वृक्ष, यादों, बोलकर दर्ज करने, साझा लिंक, स्वास्थ्य रिकॉर्ड, Android ऐप या पूरे घर के लिए एक प्लान के बारे में कुछ नहीं लिखा था।
 
 ## Notion के प्लान
 
 | प्लान | कीमत | स्रोत |
 |---|---|---|
-| Free | मुफ़्त | <a href="https://www.notion.com/pricing" target="_blank" rel="noopener noreferrer nofollow">उनका पृष्ठ</a> |
-| Plus | प्रति सदस्य $10 प्रति माह | <a href="https://www.notion.com/pricing" target="_blank" rel="noopener noreferrer nofollow">उनका पृष्ठ</a> |
-| Business | प्रति सदस्य $20 प्रति माह | <a href="https://www.notion.com/pricing" target="_blank" rel="noopener noreferrer nofollow">उनका पृष्ठ</a> |
-| Enterprise | दाम नहीं बताया गया; कोटेशन लेना पड़ता है | <a href="https://www.notion.com/pricing" target="_blank" rel="noopener noreferrer nofollow">उनका पृष्ठ</a> |
+| Free | मुफ़्त | <a href="https://www.notion.com/pricing" target="_blank" rel="noopener noreferrer nofollow">उनका पेज</a> |
+| Plus | $10 हर महीने (हर सीट) | <a href="https://www.notion.com/pricing" target="_blank" rel="noopener noreferrer nofollow">उनका पेज</a> |
+| Business | $20 हर महीने (हर सीट) | <a href="https://www.notion.com/pricing" target="_blank" rel="noopener noreferrer nofollow">उनका पेज</a> |
+| Enterprise | कीमत नहीं लिखी (केवल पूछने पर) | <a href="https://www.notion.com/pricing" target="_blank" rel="noopener noreferrer nofollow">उनका पेज</a> |
 
-LifeWell का दाम आपके चुने प्लान पर निर्भर करता है; [प्लान पृष्ठ](https://lifewellapp.com/plans) देखें।
+LifeWell पैसे लेता है या नहीं, और कितने, यह प्लान पर निर्भर है — [प्लान पेज](https://lifewellapp.com/plans) देखें।
 
-Notion की कीमतों का स्रोत: <a href="https://www.notion.com/" target="_blank" rel="noopener noreferrer nofollow">Notion वेबसाइट</a>।
+Notion की कीमतें: <a href="https://www.notion.com/" target="_blank" rel="noopener noreferrer nofollow">Notion की वेबसाइट</a>।

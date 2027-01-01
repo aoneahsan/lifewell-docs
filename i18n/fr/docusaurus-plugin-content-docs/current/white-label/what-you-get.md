@@ -1,7 +1,7 @@
 ---
 title: Ce qui est livré sur chaque plateforme
-description: "Ce que livre une licence LifeWell en marque blanche sur le web et sur Android : votre domaine, votre nom, votre logo et vos couleurs, l’hébergement et les mises à jour, et ce qu’il nous faut."
-keywords: [LifeWell Web marque blanche, LifeWell Android marque blanche, iOS marque blanche]
+description: "Ce que livre une licence LifeWell en marque blanche, sur le web et Android : votre domaine, votre nom, votre logo, l’hébergement, les mises à jour."
+keywords: [LifeWell web en marque blanche, LifeWell Android en marque blanche, iOS en marque blanche]
 topics: [white-label]
 sidebar_position: 2
 last_update:
@@ -11,26 +11,26 @@ last_update:
 
 # Ce qui est livré sur chaque plateforme
 
-Une licence couvre les plateformes achetées. LifeWell en distribue deux aujourd’hui, et seules ces deux sont proposées.
+Une licence couvre les plateformes que vous payez. LifeWell en compte deux aujourd’hui, et seules ces deux-là sont proposées.
 
-## Application Web \{#web-app}
+## Application web \{#web-app}
 
-- LifeWell est servi sur votre domaine, avec un certificat délivré et renouvelé par notre équipe.
-- Votre nom, votre logo et vos couleurs apparaissent sur chaque écran, dans l’onglet du navigateur, sur la page de connexion et dans les e-mails envoyés.
-- Hébergement, déploiement et toutes les mises à jour pendant la période prévue.
+- LifeWell servi depuis votre domaine, avec un certificat émis et renouvelé par nous.
+- Votre nom, votre logo et vos couleurs sur chaque écran, dans l’onglet du navigateur, sur la page de connexion et dans les e-mails envoyés.
+- L’hébergement, le déploiement et chaque mise à jour pendant la période de mises à jour.
 
-**Ce dont nous avons besoin :** votre domaine ou l’un de ses sous-domaines, le nom à afficher, un logo — de préférence en SVG — et vos couleurs.
+**Ce qu’il nous faut :** le domaine (ou l’un de vos sous-domaines), votre nom tel qu’il doit apparaître, un logo — de préférence en SVG — et vos couleurs.
 
-## Application Android et iOS \{#android--ios-app}
+## Applications Android et iOS \{#android--ios-app}
 
-- L’application Android porte votre nom et est publiée sur **votre propre** compte développeur Google Play.
-- La version iOS est construite lorsque vous fournissez ou financez un compte développeur Apple. Jusque-là, la licence mobile livre Android.
+- L’application Android, construite sous votre nom et publiée sur **votre propre** compte développeur Google Play.
+- La version iOS, construite quand vous fournissez ou financez un compte développeur Apple. Jusque-là, la licence mobile livre Android.
 
-**Ce dont nous avons besoin :** l’accès à votre compte développeur Google Play, puis au compte Apple si vous souhaitez iOS.
+**Ce qu’il nous faut :** un accès à votre compte développeur Google Play, et plus tard au compte Apple si vous voulez iOS.
 
-## Chaque copie sous licence \{#on-every-licensed-copy}
+## Sur chaque version sous licence \{#on-every-licensed-copy}
 
-- Une clé et un fichier de licence à `/.well-known/lifewell-white-label-license.json`, que chacun peut [vérifier](./verify-a-licence.md).
-- Six mois de mises à jour à compter de l’achat. Voir [Mises à jour et renouvellements](./updates-and-renewals.md).
+- Une clé de licence et un fichier de licence à `/.well-known/lifewell-white-label-license.json`, pour que chacun puisse [la vérifier](./verify-a-licence.md).
+- Six mois de mises à jour à compter du jour de l’achat ([mises à jour et renouvellements](./updates-and-renewals.md)).
 
-Prix par plateforme : [la page des prix](https://lifewellapp.com/white-label/pricing).
+Les prix par plateforme : [la page des tarifs](https://lifewellapp.com/white-label/pricing).

@@ -1,0 +1,29 @@
+{
+  "card": "Es la que abres cuando un niño quiere resolver algo corto y tú quieres leer después lo que practicó.",
+  "title": "LearnQuest para practicar en misiones cortas",
+  "intro": "LearnQuest tiene misiones cortas para niños de 1 a 15 años. Una clase entra con un solo código, y los padres leen cada semana lo que se practicó.",
+  "sections": [
+    {
+      "heading": "¿Para quién es LearnQuest?",
+      "body": "Para niños de 1 a 15 años, en casa o en una clase."
+    },
+    {
+      "heading": "¿Cómo entra un estudiante en una clase?",
+      "body": "Con un solo código de clase. No hace falta una dirección de correo."
+    },
+    {
+      "heading": "¿Qué leen los padres?",
+      "body": "Un diario semanal con lo que practicó cada niño."
+    },
+    {
+      "heading": "¿Cómo se relaciona LearnQuest con LifeWell?",
+      "body": "En LifeWell, tu hijo o hija puede tener su propia página, con fotos, notas y los recuerdos que quieras guardar. Las misiones, las pistas y el diario semanal están en LearnQuest."
+    }
+  ],
+  "facts": [
+    "learnquest-1",
+    "learnquest-2",
+    "learnquest-3",
+    "learnquest-4"
+  ]
+}

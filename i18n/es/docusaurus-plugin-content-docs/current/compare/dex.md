@@ -1,52 +1,52 @@
 ---
 sidebar_position: 15
 title: Pasar de Dex a LifeWell
-description: "Cómo pasar de Dex a LifeWell, sus diferencias y precios. Comprobado el 20 de diciembre de 2026. Dex sincroniza LinkedIn y el correo; LifeWell guarda a las personas que conoces bien."
+description: "Cómo pasar de Dex a LifeWell, con precios al 31 de diciembre de 2026. Dex sincroniza LinkedIn y el correo; LifeWell guarda a las personas que conoces bien."
 topics: [comparison]
 last_update:
-  date: 2026-12-20
+  date: 2026-12-31
   author: El equipo de LifeWell
 ---
 
 # Pasar de Dex a LifeWell \{#moving-from-dex-to-lifewell}
 
-Dex es una agenda digital. Sincroniza LinkedIn, correo y calendario en una lista de contactos, prepara resúmenes y te recuerda mantener el contacto.
+Dex es una agenda de contactos digital. Sincroniza LinkedIn, el correo y el calendario en una sola lista de contactos, prepara resúmenes y te recuerda mantener el contacto.
 
-LifeWell ofrece un registro gratuito de las personas importantes, con árbol familiar, salud y citas junto a cada nombre.
+LifeWell es un registro gratuito de las personas que te importan, con un árbol familiar y sus medicamentos y citas junto a cada nombre.
 
-Comprobado el 20 de diciembre de 2026. Comparación: [LifeWell y Dex](https://lifewellapp.com/compare/dex).
+Comprobado el 31 de diciembre de 2026. Dex y LifeWell en una página: [LifeWell y Dex](https://lifewellapp.com/compare/dex).
 
-## De una agenda a un registro personal \{#from-a-rolodex-to-a-record}
+## De una agenda a un registro \{#from-a-rolodex-to-a-record}
 
 1. [Inicia sesión en LifeWell](/getting-started/first-run).
-2. Si tienes un CSV o archivo .vcf de contactos, impórtalo desde [Personas](/domains/people). Solo se copian los nombres.
+2. Si tienes tus contactos en un archivo CSV o .vcf, la página para importar de [Personas](/domains/people) lee los nombres que contiene. Nada más de ese archivo se copia.
 3. Copia las notas de cada persona a su registro o a [Notas](/domains/everyday).
 4. Convierte las fechas para mantener el contacto en eventos del [calendario](/features/calendar-and-appointments) con [recordatorios](/features/reminders).
-5. Si utilizabas la voz en Dex, el dictado de LifeWell te permite añadir datos hablando. Léelos y confírmalos antes de guardarlos.
+5. Si usabas el modo de voz de Dex, en LifeWell se añade algo de viva voz con Cuéntalo. Lo relees y lo confirmas.
 6. Conserva Dex para sincronizar LinkedIn y el correo.
 
 ## Dex frente a LifeWell \{#dex-and-lifewell}
 
 | Función | LifeWell | Dex |
 |---|---|---|
-| Un registro por persona | Sí | Sí (<a href="https://getdex.com/pricing" target="_blank" rel="noopener noreferrer nofollow">su página</a>) |
-| Dictado y transcripción | Sí | Parcialmente (<a href="https://getdex.com/pricing" target="_blank" rel="noopener noreferrer nofollow">su página</a>) |
-| Citas con recordatorio | Sí | Parcialmente (<a href="https://getdex.com/pricing" target="_blank" rel="noopener noreferrer nofollow">su página</a>) |
+| Una ficha para cada persona de tu vida | Sí | Sí (<a href="https://getdex.com/pricing" target="_blank" rel="noopener noreferrer nofollow">su página</a>) |
+| Lo cuentas y queda escrito | Sí | En parte (<a href="https://getdex.com/pricing" target="_blank" rel="noopener noreferrer nofollow">su página</a>) |
+| Citas con recordatorio | Sí | En parte (<a href="https://getdex.com/pricing" target="_blank" rel="noopener noreferrer nofollow">su página</a>) |
 | Notas | Sí | Sí (<a href="https://getdex.com/pricing" target="_blank" rel="noopener noreferrer nofollow">su página</a>) |
-| Aplicación para Android | Sí | Parcialmente (<a href="https://getdex.com/pricing" target="_blank" rel="noopener noreferrer nofollow">su página</a>) |
+| Aplicación para Android | Sí | En parte (<a href="https://getdex.com/pricing" target="_blank" rel="noopener noreferrer nofollow">su página</a>) |
 
-La página de precios de Dex no mencionaba árbol familiar, recuerdos, enlaces compartidos, registros de salud, descarga de datos, plan gratuito ni un plan para el hogar.
+La página de precios de Dex no mencionaba árbol familiar, recuerdos, enlaces compartidos, registros de salud, descarga de datos, plan gratuito ni un plan para toda la familia.
 
-Cada grabación dictada permanece privada hasta que la eliminas. LifeWell no tiene aplicación para iPhone.
+Cada grabación de Cuéntalo es solo tuya y se guarda hasta que la elimines. LifeWell no tiene aplicación para iPhone.
 
 ## Planes de Dex \{#dexs-plans}
 
 | Plan | Precio | Fuente |
 |---|---|---|
-| Premium | $12 al mes con facturación anual; $16 con facturación trimestral y $20 con facturación mensual | <a href="https://getdex.com/pricing" target="_blank" rel="noopener noreferrer nofollow">su página</a> |
-| Professional | $20 al mes con facturación anual; $27 con facturación trimestral y $34 con facturación mensual | <a href="https://getdex.com/pricing" target="_blank" rel="noopener noreferrer nofollow">su página</a> |
-| Team | $39 al mes por plaza, con facturación anual ($468 al año); $49 con facturación mensual | <a href="https://getdex.com/pricing" target="_blank" rel="noopener noreferrer nofollow">su página</a> |
+| Premium | $12 al mes (con facturación anual; $16 al mes con facturación trimestral, $20 con facturación mensual) | <a href="https://getdex.com/pricing" target="_blank" rel="noopener noreferrer nofollow">su página</a> |
+| Professional | $20 al mes (con facturación anual; $27 al mes con facturación trimestral, $34 con facturación mensual) | <a href="https://getdex.com/pricing" target="_blank" rel="noopener noreferrer nofollow">su página</a> |
+| Team | $39 al mes (por plaza, con facturación anual de $468 al año; $49 por plaza con facturación mensual) | <a href="https://getdex.com/pricing" target="_blank" rel="noopener noreferrer nofollow">su página</a> |
 
-Precios de LifeWell: [página de planes](https://lifewellapp.com/plans).
+Los precios de LifeWell están en la [página de planes](https://lifewellapp.com/plans).
 
-Precios de Dex: <a href="https://getdex.com/" target="_blank" rel="noopener noreferrer nofollow">sitio de Dex</a>.
+La página de precios de Dex: <a href="https://getdex.com/" target="_blank" rel="noopener noreferrer nofollow">sitio web de Dex</a>.

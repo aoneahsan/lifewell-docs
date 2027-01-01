@@ -14,7 +14,11 @@ const JSON_CATALOGUES = [
 const MARKDOWN = /\.(?:md|mdx)$/;
 const PLACEHOLDER = /\{[a-zA-Z][\w.]*\}/g;
 const EMPTY_OR_DRAFT = /^(?:TODO|FIXME|TBD|TRANSLATE|PLACEHOLDER|coming soon|\[.*?translate.*?\])$/i;
-const UNCHANGED_TERMS = new Set(['LifeWell', 'Zaions', 'Ahsan Mahmood', 'GitHub', 'LinkedIn', 'Android', 'Google Play', 'RSS', 'Atom', 'Blog', 'Webhooks', 'CC BY 4.0', 'sitemap.xml', 'feed.xml', 'llms.txt']);
+const UNCHANGED_TERMS = new Set(['LifeWell', 'Zaions', 'Ahsan Mahmood', 'GitHub', 'LinkedIn', 'Android', 'Google Play', 'RSS', 'Atom', 'Blog', 'Webhooks', 'CC BY 4.0', 'sitemap.xml', 'feed.xml', 'llms.txt', 'Family', 'Chrome Web Store']);
+/** Words that are written the same in one language, and so are no English left over. */
+const SAME_WORD: Readonly<Record<string, ReadonlySet<string>>> = {
+  'pt-BR': new Set(['Tags:', 'Links', 'White-label']),
+};
 const issues: string[] = [];
 
 function file(relative: string): string { return path.join(ROOT, relative); }
@@ -80,7 +84,7 @@ function compareText(source: string, target: string, where: string, locale: stri
   } else if (placeholders(source).join(',') !== placeholders(target).join(',')) {
     issues.push(`${where}: placeholder mismatch`);
   }
-  if (locale !== 'en' && source.trim() === target.trim() && source.trim().length >= 5 && /[A-Za-z]/.test(source) && !UNCHANGED_TERMS.has(source.trim())) {
+  if (locale !== 'en' && source.trim() === target.trim() && source.trim().length >= 5 && /[A-Za-z]/.test(source) && !UNCHANGED_TERMS.has(source.trim()) && !SAME_WORD[locale]?.has(source.trim())) {
     issues.push(`${where}: English copy remains`);
   }
 }
@@ -118,7 +122,9 @@ function proseLines(markdown: string): Set<string> {
     if (/^\s*```/.test(line)) { fenced = !fenced; return []; }
     const text = line.trim();
     if (fenced || frontMatter || text.length < 35 || /^(?:\|| {4}|https?:\/\/|<|import )/.test(line)) return [];
-    return /[A-Za-z]{4}/.test(text) && text.split(/\s+/).length >= 6 ? [text] : [];
+    // Code is the same in every language: only the words around it are prose.
+    const words = text.replace(/`[^`]*`/g, ' ').trim();
+    return /[A-Za-z]{4}/.test(words) && text.split(/\s+/).length >= 6 ? [text] : [];
   }));
 }
 function compareContent(sourceDir: string, targetDir: string, locale: string, exclude: Set<string> = new Set()): void {

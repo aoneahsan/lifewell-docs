@@ -1,18 +1,18 @@
 ---
 sidebar_position: 1
 title: "الانتقال إلى LifeWell من تطبيق آخر"
-description: "أدلة خطوة بخطوة للانتقال إلى LifeWell من 32 منتجاً لشجرة العائلة والتنظيم والسجل الصحي، كل دليل مأخوذ من صفحات المنتج نفسه ومؤرَّخ."
+description: "أدلة خطوة بخطوة للانتقال إلى LifeWell من 32 منتجًا لشجرة العائلة والتنظيم والسجل الصحي، كل منها مأخوذ من صفحات المنتج نفسه ومعه تاريخه."
 topics: [comparison]
 last_update:
-  date: 2026-11-07
+  date: 2026-11-26
   author: فريق LifeWell
 ---
 
 # الانتقال إلى LifeWell من تطبيق آخر \{#moving-to-lifewell-from-another-app}
 
-**اختر التطبيق الذي تستخدمه الآن واتبع خطواته.** تأتي الحقائق في كل دليل من صفحات ذلك المنتج، مع تاريخ التحقق منها. ويمكنك رؤية المقارنة المباشرة في [مركز المقارنات](https://lifewellapp.com/compare).
+**يُختار التطبيق المستخدم الآن، ثم تُتبع خطواته.** الحقائق في كل دليل مأخوذة من صفحات ذلك المنتج نفسه، ومعها تاريخ تحققنا منها. أما المقارنة جنبًا إلى جنب ففي [مركز المقارنات](https://lifewellapp.com/compare).
 
-## ذكريات العائلة وشجرة العائلة \{#family-memories-and-family-tree}
+## ذكريات العائلة وشجرتها \{#family-memories-and-family-tree}
 
 - [FamilySearch](/compare/familysearch)
 - [Ancestry](/compare/ancestry)
@@ -26,7 +26,7 @@ last_update:
 - [Journey](/compare/journey)
 - [Tinybeans](/compare/tinybeans)
 
-## الأشخاص والأيام في حياتك، بصورة منظمة \{#the-people-and-days-of-your-life-organised}
+## تنظيم الأشخاص والأيام في حياتك \{#the-people-and-days-of-your-life-organised}
 
 - [Monica](/compare/monica)
 - [Mesh](/compare/mesh)
@@ -48,7 +48,7 @@ last_update:
 - [Bearable](/compare/bearable)
 - [Apple Health](/compare/apple-health)
 - [MyChart](/compare/mychart)
-- [Withings+](/compare/withings-plus)
+- [Withings+‎](/compare/withings-plus)
 - [Evergreen Life](/compare/evergreen-life)
 - [Elfie](/compare/elfie)
 - [One Medical](/compare/one-medical)

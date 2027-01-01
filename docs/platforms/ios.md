@@ -26,9 +26,9 @@ the end of it.
 **The web app.** [lifewellapp.com](https://lifewellapp.com) runs in Safari on an iPhone and an
 iPad, and it is the same application with the same record.
 
-Add it to your home screen and it gets an icon and a full-screen window. What you lose against a native build
-is the local reminder — those are scheduled by the operating system in the Android build, and Safari does not
-offer the equivalent.
+Add it to your home screen and it gets an icon and a full-screen window. What it lacks beside the Android app, a reminder
+that arrives with LifeWell closed among other things, is listed on
+[Web](./web.md#what-the-web-build-does-not-have).
 
 ## If it comes back
 

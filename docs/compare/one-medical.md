@@ -1,10 +1,10 @@
 ---
 sidebar_position: 33
 title: Moving from One Medical to LifeWell
-description: "How to move from One Medical to LifeWell, and what each one costs, checked 2026-12-20. One Medical is a US doctor's office; LifeWell is your own record."
+description: "How to move from One Medical to LifeWell, and what each one costs, checked 2026-12-31. One Medical is a US doctor's office; LifeWell is your own record."
 topics: [comparison]
 last_update:
-  date: 2026-12-20
+  date: 2026-12-31
   author: The LifeWell team
 ---
 
@@ -14,15 +14,15 @@ One Medical is the doctor's office itself: a US primary-care membership with in-
 
 LifeWell is not care. It is your own record of appointments and health across every clinic, free, kept with the people in your life.
 
-Last checked 2026-12-20. Both products, with sources: [LifeWell and One Medical](https://lifewellapp.com/compare/one-medical).
+Last checked 2026-12-31. Both products, with sources: [LifeWell and One Medical](https://lifewellapp.com/compare/one-medical).
 
 ## Keeping your own record of One Medical visits
 
 1. Keep the membership for care. LifeWell books nothing and does not connect to One Medical.
 2. [Sign in to LifeWell](/getting-started/first-run).
-3. After each visit, in the office or on video, add it as an [appointment](/features/calendar-and-appointments), with what you asked and what you were told in its checklist.
+3. After each visit, in the office or on video, add it as an [appointment](/features/calendar-and-appointments), with what you asked in its list and what you were told under *Write up afterwards*.
 4. Results and medicines from the visit go into [health](/domains/health).
-5. A child's medicines have a list of their own, kept apart from adult doses. LifeWell is not medical advice.
+5. For a child's medicine, choose them under *Who takes it*, and it is kept on their record, not yours. LifeWell is not medical advice.
 
 ## One Medical and LifeWell
 

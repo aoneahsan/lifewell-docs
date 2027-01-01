@@ -1,12 +1,12 @@
 ---
-title: "Verificar una licencia de marca blanca de LifeWell"
-description: "Comprueba que una copia de LifeWell tiene licencia con su clave o con el archivo de su sitio web. La respuesta viene de nuestro servicio de licencias, nunca de la propia copia."
-keywords: [comprobar licencia lifewell, verificar marca blanca, archivo de licencia]
+title: "Comprobar una licencia de marca blanca de LifeWell"
+description: "Comprueba si una copia de LifeWell tiene licencia, con su clave o con el archivo de su sitio. Responde nuestro servicio de licencias, nunca la copia."
+keywords: [verificar una licencia de lifewell, comprobar una licencia de marca blanca, archivo de licencia]
 topics: [white-label]
 sidebar_position: 5
 last_update:
-  date: 2026-11-13
-  author: El equipo LifeWell
+  date: 2026-12-26
+  author: El equipo de LifeWell
 sidebar_label: "Comprobar una licencia"
 ---
 
@@ -22,9 +22,9 @@ nuestro servicio de licencias, nunca de la copia que se comprueba.
 | Respuesta | Significado |
 |---|---|
 | Activa | La licencia es válida. La página muestra a quién se emitió, sus sitios, plataformas y fechas. |
-| En preparación | Está pagada, pero la copia aún no está publicada. |
+| En configuración | Está pagada; la copia aún no está disponible. |
 | Revocada | Una copia que use esta clave no tiene licencia. |
-| No hay licencia para esta clave | Compárala con el certificado. |
+| No existe una licencia con esa clave | Compárala con el certificado. |
 | No es una clave de LifeWell | Las claves comienzan con `LIFEWELL-`. |
 
 ## Por sitio web \{#by-website}
@@ -33,13 +33,15 @@ nuestro servicio de licencias, nunca de la copia que se comprueba.
 |---|---|
 | Con licencia | El archivo del sitio identifica una licencia activa que cubre esa dirección. |
 | No cubre este sitio | El archivo identifica una licencia de otro sitio. |
+| No identifica una licencia válida | Una copia que publica ese archivo no tiene licencia. |
 | No hay archivo de licencia | El sitio no publica un archivo de licencia de LifeWell. |
 | No se pudo acceder | Inténtalo de nuevo en unos minutos. |
+
+Si el propio servicio de licencias no responde, eso no dice nada sobre la licencia. Inténtalo de nuevo en un momento.
 
 La comprobación solo muestra campos públicos. Nunca aparece una dirección de correo ni un precio.
 
 ## Dentro de una copia con licencia \{#inside-a-licensed-copy}
 
-La copia comprueba su clave una vez al iniciarse y otra al volver a abrirse. Si la licencia está revocada o
-no cubre el sitio, muestra que no está activa. No borra nada de lo que una persona registró, y una caída de
-nuestro servicio no impide que la copia funcione.
+Una copia con licencia comprueba su propia clave una vez al iniciarse y otra vez cuando se vuelve a abrir. Si la licencia está revocada o no cubre el sitio, la copia
+muestra que la licencia no está activa. No se elimina nada de lo que alguien registró, y una caída de nuestro lado nunca impide que una copia funcione.

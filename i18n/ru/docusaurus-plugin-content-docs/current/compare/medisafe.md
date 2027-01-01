@@ -1,44 +1,46 @@
 ---
 sidebar_position: 24
 title: Переход с Medisafe на LifeWell
-description: "Как перейти с Medisafe на LifeWell, чем они различаются и сколько стоят. Проверено 20 декабря 2026 г. Medisafe построен вокруг приёма доз вовремя; LifeWell ведёт запись шире."
+description: "Как перейти с Medisafe на LifeWell и сколько стоят оба. Проверено 31 декабря 2026 г. Medisafe — о приёме лекарств вовремя; записи LifeWell шире."
 topics: [comparison]
 last_update:
-  date: 2026-12-20
+  date: 2026-12-31
   author: Команда LifeWell
 ---
 
 # Переход с Medisafe на LifeWell
 
-Medisafe создан вокруг своевременного приёма лекарств, включая уведомления для ухаживающего человека. Страница загрузки называет приложение бесплатным, но не указывает цену платного потребительского плана.
+Medisafe построен вокруг приёма лекарств вовремя, с уведомлениями для того, кто за вами ухаживает. В США скачать приложение и пользоваться им можно бесплатно. В других странах после 14 дней пробного периода нужна подписка.
 
-В LifeWell лекарства — одна страница большого журнала о людях, воспоминаниях и встречах вашей жизни. Цены LifeWell опубликованы.
+В LifeWell лекарства — одна страница в более широких записях о людях, воспоминаниях и встречах вашей жизни. И цены у него опубликованы.
 
-Последняя проверка: 20 декабря 2026 г. Оба продукта на одной странице: [LifeWell и Medisafe](https://lifewellapp.com/compare/medisafe).
+Последняя проверка: 31 декабря 2026 г. Оба на одной странице: [LifeWell и Medisafe](https://lifewellapp.com/compare/medisafe).
 
-## Перенос списка лекарств
+## Как перенести список лекарств
 
-1. Запишите, что хранит Medisafe: название каждого лекарства, дозу и время приёма.
-2. [Войдите в LifeWell](/getting-started/first-run) и внесите каждое лекарство с дозой и расписанием на странице лекарств в разделе [«Здоровье»](/domains/health).
-3. [Напоминания](/features/reminders) о лекарствах изначально включены. Отключите отдельное напоминание, если оно вам не нужно.
-4. Если вы заботитесь о ребёнке, его лекарства внесите в отдельный детский список, чтобы детская доза не оказалась рядом со взрослой.
-5. Визиты по поводу лекарства добавьте в [календарь](/features/calendar-and-appointments) со списком вопросов.
-6. Оставьте Medisafe, пока ухаживающему человеку нужны его уведомления. LifeWell не даёт медицинских советов и не подключается к системе вашего врача.
+1. Выпишите то, что хранит для вас Medisafe: каждое лекарство, его дозу и когда вы его принимаете.
+2. [Войдите в LifeWell](/getting-started/first-run) и внесите каждое на странице «Лекарства» в разделе [Здоровье](/domains/health), с дозой и расписанием.
+3. Отметьте *Напоминать об этом лекарстве* у каждого лекарства, о котором нужно сообщение: сначала это выключено. Сообщение ждёт во входящих LifeWell, и это [не будильник на телефоне](/features/reminders).
+4. Заботитесь о ребёнке, о маме или папе? Выберите этого человека в поле *Кто принимает*, и лекарство останется в его записях, а не в ваших. У лекарств детей есть и своя страница.
+5. Визиты к врачу, связанные с лекарством, поставьте в [календарь](/features/calendar-and-appointments), а вопросы, которые собираетесь задать, — в список к встрече.
+6. Оставьте Medisafe, пока вы или тот, кто за вами ухаживает, полагаетесь на его уведомления. LifeWell не даёт медицинских советов и не подключается к системе вашего врача.
 
-## Что удалось сравнить
+## Что нам удалось сравнить
 
 | Возможность | LifeWell | Medisafe |
 |---|---|---|
-| Хранение лекарств, состояний и результатов | Да | Частично (<a href="https://www.medisafe.com/" target="_blank" rel="noopener noreferrer nofollow">страница сервиса</a>) |
-| Приложение Android | Да | Да (<a href="https://medisafe.com/download-the-app" target="_blank" rel="noopener noreferrer nofollow">страница сервиса</a>) |
-| Бесплатный план без срока окончания | Да | Да (<a href="https://medisafe.com/download-the-app" target="_blank" rel="noopener noreferrer nofollow">страница сервиса</a>) |
+| Встречи с напоминанием | Да | Частично (<a href="https://play.google.com/store/apps/details?id=com.medisafe.android.client&hl=en_US&gl=US" target="_blank" rel="noopener noreferrer nofollow">страница продукта</a>) |
+| Лекарства, заболевания и результаты анализов | Да | Частично (<a href="https://medisafe.com/download-the-app" target="_blank" rel="noopener noreferrer nofollow">страница продукта</a>) |
+| Приложение для Android | Да | Да (<a href="https://medisafe.com/download-the-app" target="_blank" rel="noopener noreferrer nofollow">страница продукта</a>) |
+| Бесплатный план, который остаётся бесплатным | Да | Частично (<a href="https://play.google.com/store/apps/details?id=com.medisafe.android.client&hl=en_US&gl=US" target="_blank" rel="noopener noreferrer nofollow">страница продукта</a>) |
 
-На проверенных страницах не были заявлены семейное дерево, воспоминания, общие ссылки или семейный план. Страница загрузки называет приложение бесплатным, но не сообщает цену платного плана для пользователей.
+На проверенных страницах ничего не сказано о семейном дереве, воспоминаниях, ссылках для других и плане на всю семью. На сайте самого Medisafe цены нет, поэтому обе строки ниже взяты с его страницы в Google Play.
 
-## Стоимость Medisafe
+## Сколько стоит Medisafe
 
 | План | Цена | Источник |
 |---|---|
-| Приложение Medisafe | Бесплатно; цена платного потребительского плана не указана | <a href="https://medisafe.com/download-the-app" target="_blank" rel="noopener noreferrer nofollow">страница сервиса</a> |
+| Приложение Medisafe | В США бесплатно; в других странах после 14 дней пробного периода нужна подписка | <a href="https://play.google.com/store/apps/details?id=com.medisafe.android.client&hl=en_US&gl=US" target="_blank" rel="noopener noreferrer nofollow">страница продукта</a> |
+| Medisafe Premium | Цена не указана (подписка по желанию) | <a href="https://play.google.com/store/apps/details?id=com.medisafe.android.client&hl=en_US&gl=US" target="_blank" rel="noopener noreferrer nofollow">страница продукта</a> |
 
-Сайт Medisafe: <a href="https://www.medisafe.com/" target="_blank" rel="noopener noreferrer nofollow">medisafe.com</a>.
+Сайт самого Medisafe: <a href="https://www.medisafe.com/" target="_blank" rel="noopener noreferrer nofollow">medisafe.com</a>.

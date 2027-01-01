@@ -18,7 +18,7 @@ stores.
 
 | Object | What it is |
 |---|---|
-| `metric_definitions` | The registry of what a tracker is — unit, how a day collapses, sane bounds, which chart, which area, a default target. A row with no owner is a system tracker; a row with an owner is one you defined |
+| `metric_definitions` | The registry of what a tracker is — unit, how a day collapses, sane bounds, which chart, which area, a default target. A row with no owner is a system tracker; a row can belong to one person, but no screen makes one |
 | `metric_entries` | Every reading, in every area. The time series |
 | `user_metric_settings` | Your target, visibility and ordering per tracker. No row means the defaults apply |
 | `metric_daily` | A view: one row per person, tracker and day, collapsed by that tracker's own rule |
@@ -30,7 +30,7 @@ highest-value change in the rebuild.
 
 ### How a day collapses is not cosmetic
 
-A tracker either **adds up** (water, steps, calories) or takes the **latest** (weight, blood pressure, sleep,
+A tracker either **adds up** (water, steps, calories, walking) or takes the **latest** (weight, blood pressure, sleep,
 mood).
 
 That one field decides both how a day is totalled *and* whether a second entry on the same day is a new
@@ -40,26 +40,25 @@ bypass.
 ### The date comes from your device
 
 A daily tracker's *today* is the **person's** today. Somebody in UTC+5 logging water at two in the morning is
-on today; a date derived from a server clock files it under yesterday, and their day appears to reset at seven
-in the evening.
+on today; a date derived from a server clock files it under yesterday, and their day appears to reset at five
+in the morning.
 
 Only the device knows the offset, so the client says which day it is. There is no default.
 
 ### The unit is stored on every entry
 
-Switching from metric to imperial must not silently reinterpret twelve years of records. History keeps the
-unit it was written with, and conversion happens when it is read.
+Switching from metric to imperial must not silently reinterpret twelve years of records. Each number is stored in one
+canonical unit, with that unit beside it, and conversion happens when it is read.
 
 ## Everything else
 
 Around that core sit the tables for each area — conditions and episodes, medications and doses, meals and
-saved meals, cycle days, children and their logs, people and the edges between them, memories and albums,
+saved meals, cycle days, children and their logs, people and the edges between them, photos and memories,
 notes and folders, calendar events and their checklists, chats and messages, community posts, professional
 listings, blood donor listings, and the account's own rows.
 
 The full list, with what each one holds and how it exports, is [The export file
-format](../reference/export-format.md). That page is generated from the same registry the export itself
-reads, so it cannot describe a table the file does not contain.
+format](../reference/export-format.md). That page is checked against the registry the export itself reads.
 
 ## Standing rows and dated rows
 

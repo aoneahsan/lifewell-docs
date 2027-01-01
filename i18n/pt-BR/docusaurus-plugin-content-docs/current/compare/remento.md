@@ -1,49 +1,49 @@
 ---
 sidebar_position: 9
 title: Migrar do Remento para o LifeWell
-description: "Como migrar do Remento para o LifeWell, as diferenças e os preços de cada um. Conferido em 20/12/2026. O Remento transforma a voz de um pai ou mãe em livro; o LifeWell guarda memórias."
+description: "Como migrar do Remento para o LifeWell e os preços de cada um, conferidos em 31/12/2026. Ele faz da voz dos pais um livro; o LifeWell guarda memórias."
 topics: [comparison]
 last_update:
-  date: 2026-12-20
+  date: 2026-12-31
   author: Equipe LifeWell
 ---
 
 # Migrar do Remento para o LifeWell
 
-O Remento guarda a voz de um familiar. Envia perguntas para respostas faladas, sem aplicativo nem cadastro, transforma as gravações em capítulos escritos e imprime um livro de capa dura com código QR para ouvir cada voz.
+O Remento gira em torno da voz de um pai ou de uma mãe. Ele envia perguntas para responder falando, sem aplicativo nem login, transforma cada gravação em um capítulo escrito e imprime um livro de capa dura com um QR code que reproduz a voz.
 
-O LifeWell não cria livros. É um lugar gratuito para guardar pessoas, memórias, árvore e compromissos.
+O LifeWell não é um projeto de livro. É um só lugar, gratuito, para as pessoas, as memórias delas, a árvore e os compromissos.
 
-Última conferência: 20/12/2026. Os fatos também estão em [LifeWell e Remento](https://lifewellapp.com/compare/remento).
+Conferido pela última vez em 31/12/2026. Todos os fatos daqui também estão em [LifeWell e Remento](https://lifewellapp.com/compare/remento).
 
-## Depois de escrever os capítulos
+## Depois que os capítulos estão escritos
 
-1. Baixe as gravações e fotos do Remento. Ele permite retirá-las, e elas são os originais.
-2. [Entre no LifeWell](/getting-started/first-run) e cadastre em [Pessoas](/domains/people) o familiar que contou as histórias.
-3. Crie uma [memória](/domains/memories) para cada capítulo que deseja manter ao lado dele, com as fotos e a data.
-4. Para novas histórias, o Speak grava e transcreve o que foi dito. A gravação fica privada até você excluí-la.
-5. Continue usando o Remento para o livro impresso e o QR que reproduz a voz.
+1. Baixe as gravações e as fotos do Remento. Ele permite isso, e elas são os originais.
+2. [Entre no LifeWell](/getting-started/first-run) e adicione em [Pessoas](/domains/people) o pai ou a mãe que contou as histórias.
+3. Crie uma [memória](/domains/memories) para cada capítulo que você quer ao lado dessa pessoa, com as fotos e a data.
+4. Para histórias novas, o Fale e registre grava e escreve o que é dito. A gravação fica privada, só para você, até você excluí-la.
+5. Mantenha o Remento para o livro impresso e o QR code que reproduz a voz.
 
 ## Remento e LifeWell
 
 | Recurso | LifeWell | Remento |
 |---|---|---|
-| Memórias com foto, data e lugar | Sim | Parcialmente (<a href="https://www.remento.co/" target="_blank" rel="noopener noreferrer nofollow">página oficial</a>) |
-| Transcreve o que você fala | Sim | Sim (<a href="https://www.remento.co/" target="_blank" rel="noopener noreferrer nofollow">página oficial</a>) |
-| Download dos próprios dados | Sim | Sim (<a href="https://www.remento.co/" target="_blank" rel="noopener noreferrer nofollow">página oficial</a>) |
-| Aplicativo Android | Sim | Não (<a href="https://www.remento.co/" target="_blank" rel="noopener noreferrer nofollow">página oficial</a>) |
-| Um plano para a família | Sim | Parcialmente (<a href="https://www.remento.co/" target="_blank" rel="noopener noreferrer nofollow">página oficial</a>) |
+| Memórias com foto, data e lugar | Sim | Em parte (<a href="https://www.remento.co/" target="_blank" rel="noopener noreferrer nofollow">página do produto</a>) |
+| Você fala, e fica escrito | Sim | Sim (<a href="https://www.remento.co/" target="_blank" rel="noopener noreferrer nofollow">página do produto</a>) |
+| Permite baixar seus próprios dados | Sim | Sim (<a href="https://www.remento.co/" target="_blank" rel="noopener noreferrer nofollow">página do produto</a>) |
+| Aplicativo Android | Sim | Não (<a href="https://www.remento.co/" target="_blank" rel="noopener noreferrer nofollow">página do produto</a>) |
+| Um plano para a família | Sim | Em parte (<a href="https://www.remento.co/" target="_blank" rel="noopener noreferrer nofollow">página do produto</a>) |
 
-A página inicial do Remento não declarava registro por pessoa, árvore genealógica, links de compartilhamento, compromissos, dados de saúde, notas ou plano gratuito.
+A página inicial do Remento não informava um registro por pessoa, uma árvore genealógica, links de compartilhamento, compromissos, registros de saúde, notas ou um plano gratuito.
 
-O LifeWell não imprime livros nem árvores.
+O LifeWell não imprime livro nem árvore.
 
-## Preço do Remento
+## Quanto o Remento cobra
 
 | Plano | Preço | Fonte |
 |---|---|---|
-| Life Story Book | US$ 84 por ano na oferta de fim de ano atual (preço habitual: US$ 99); primeiro ano com um livro de capa dura, renovação a US$ 99 por ano ou US$ 12 por mês, livros extras a US$ 69 | <a href="https://www.remento.co/" target="_blank" rel="noopener noreferrer nofollow">página oficial</a> |
+| Life Story Book | US$ 99 por ano (primeiro ano com um livro de capa dura; renovação por US$ 99/ano ou US$ 12/mês) | <a href="https://www.remento.co/" target="_blank" rel="noopener noreferrer nofollow">página do produto</a> |
 
-O LifeWell tem plano Gratuito; os pagos estão na [página de planos](https://lifewellapp.com/plans).
+O LifeWell tem um plano gratuito; os pagos estão na [página de planos](https://lifewellapp.com/plans).
 
-Fonte: <a href="https://www.remento.co/" target="_blank" rel="noopener noreferrer nofollow">site do Remento</a>.
+A página do próprio Remento: <a href="https://www.remento.co/" target="_blank" rel="noopener noreferrer nofollow">site do Remento</a>.

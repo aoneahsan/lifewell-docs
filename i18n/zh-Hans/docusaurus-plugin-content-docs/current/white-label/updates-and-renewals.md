@@ -1,7 +1,7 @@
 ---
 title: 更新与续期
-description: "每份 LifeWell 授权和买断都包含自购买之日起六个月的更新：什么算更新，以及如何凭授权密钥续期。"
-keywords: [lifewell 许可证续期, 白标更新, 许可证密钥续期]
+description: "每份 LifeWell 授权和每次整体买断，从购买那天起都包含六个月的产品更新：什么算更新，怎样用授权密钥续期。"
+keywords: [lifewell 授权续期, 白标更新, 授权密钥续期]
 topics: [white-label]
 sidebar_position: 4
 last_update:
@@ -11,14 +11,14 @@ last_update:
 
 # 更新与续期
 
-每份授权和每次源码买断，从购买当天起都包含**六个月**的产品更新。
+每份授权和每次整体买断，从购买那天起，都包含**六个月**的产品更新。
 
-## 哪些内容算更新
+## 什么算更新
 
-LifeWell 自身收到的修复、改进和新功能，由我们应用到您的版本。只为您制作的变更不算产品更新，属于[定制工作](https://lifewellapp.com/white-label/custom-work)。
+LifeWell 自己得到的修复、改进和新功能，由我们用到您的专属版本上。只为您做的更改不算更新，而是[定制工作](https://lifewellapp.com/white-label/custom-work)。
 
 ## 六个月之后
 
-您的版本会继续以最后更新的版本运行。续期三个月、六个月或十二个月后，即可继续获得更新。若当前期限尚未结束，续期从期限结束时开始；若已结束，则从当天开始。
+您的专属版本会继续运行最后一个版本。续期三个月、六个月或十二个月，更新就会回来。续期从当前期限结束那天算起；如果已经结束，就从今天算起。
 
-在[更新页面](https://lifewellapp.com/white-label/updates)输入许可证密钥和获发许可证时使用的邮箱地址即可续期。续期价格也列在该页面。
+请在[更新页面](https://lifewellapp.com/white-label/updates)上续期，要用到您的授权密钥，和签发授权时所用的邮箱。续期的价格也列在那里。

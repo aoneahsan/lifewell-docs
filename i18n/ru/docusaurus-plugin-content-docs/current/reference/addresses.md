@@ -1,87 +1,89 @@
 ---
-title: Постоянные адреса
-description: "Все девяносто девять исходных публичных адресов LifeWell работают и после пересборки, а девятнадцать постоянных перенаправлений сохраняют рабочими перенесённые ссылки."
-keywords: [адреса LifeWell, постоянные ссылки, перенаправления, карта сайта, неизменные URL]
+title: Адреса, которые не меняются
+description: "Девяносто шесть общедоступных адресов LifeWell закрепили при перестройке, и они открываются. К ним добавилось сорок четыре, а старые ссылки работают."
+keywords: [адреса LifeWell, постоянные ссылки, перенаправления, карта сайта, неизменные адреса]
 topics: [reference, seo]
 sidebar_position: 2
 ---
 
-# Постоянные адреса
+# Адреса, которые не меняются
 
-При перестройке были закреплены девяносто шесть публичных адресов сайта [lifewellapp.com](https://lifewellapp.com). Все они открываются в версии 3.0.0 и не изменились. Позже добавили и так же закрепили ещё три: `/features/professionals`, `/changelog` и `/how-lifewell-works`. Итого девяносто девять.
+Девяносто шесть общедоступных адресов на [lifewellapp.com](https://lifewellapp.com) были закреплены при перестройке, и каждый по-прежнему отвечает: девяносто два — той же страницей, что и всегда, четыре старых калькулятора — постоянным перенаправлением. С тех пор добавилось ещё сорок четыре, закреплённых так же: `/features/professionals`, `/changelog`, `/how-lifewell-works`, `/apps`, `/verify-license`, `/compare` с тридцатью двумя сравнениями и `/white-label` с пятью страницами внутри.
 
-Адреса оставили постоянными, потому что они уже опубликованы: попали в поисковые системы, встроены в установленные приложения или используются в ссылках, которыми мы не управляем. **Перестройка меняет код, а не обязательства перед теми, кто сохранил ссылку.**
+Закрепили их потому, что они уже разошлись: попали в поисковые системы, вошли в установленные приложения или стоят в ссылках, которыми мы не управляем. **Перестройка меняет код, а не договорённости.**
 
-## Что входит в исходные девяносто шесть
+## Что входит в девяносто шесть
 
-| Группа | Число | Примеры |
+| Группа | Сколько | Примеры |
 |---|---|---|
-| Основные публичные страницы | 9 | `/` · `/features` · `/about` · `/contact` · `/get-involved` · `/support` · `/sitemap` · `/blog` · `/feed` |
+| Основные общедоступные страницы | 9 | `/` · `/features` · `/about` · `/contact` · `/get-involved` · `/support` · `/sitemap` · `/blog` · `/feed` |
 | Статьи блога | 47 | `/blog/<slug>` |
 | Страницы возможностей | 28 | `/features/<slug>` |
-| Инструменты | 5 | В исходной группе есть `/tools` и четыре адреса, которые теперь перенаправляют на ZTools. |
+| Инструменты | 5 | В исходную группу входят `/tools` и четыре адреса, которые теперь ведут на ZTools. |
 | Отдельные страницы | 3 | `/baby-names` · `/blood-donors` · `/health-tools` |
 | Юридические страницы | 4 | `/privacy` · `/terms` · `/delete-account` · `/permissions` |
 
-Сам каталог специалистов находится на экране `/professionals` после входа и не индексируется. Публичная страница `/features/professionals` опубликована и входит в девяносто девять адресов выше. См. [Специалисты](../features/professionals.md).
+Сам справочник специалистов — это экран `/professionals`, который открывается после входа; поисковые системы его не показывают. Общедоступная страница о нём, `/features/professionals`, — одна из сорока четырёх, добавленных позже. См. [Специалисты](../features/professionals.md).
 
-:::note[`/feed` — лента блога, а не сообщества]
-В прежней версии документации `/feed` ошибочно называли лентой сообщества. Это **публичная читаемая лента недавних статей блога**, соседняя с `/feed.xml`. У раздела `/community`, доступного после входа, есть своя лента публикаций групп; адрес `/feed` к ней не относится.
+:::note[`/feed` — это лента блога, а не лента сообщества]
+Это **общедоступная лента блога для чтения**, пара к `/feed.xml`, только для людей. В разделе `/community`, который открывается после входа, своя лента публикаций в группах, и адрес `/feed` к ней не относится.
 :::
 
-На четыре юридические страницы ссылаются описание в Google Play и форма Data Safety. Ошибка 404 на `/privacy` или `/delete-account` нарушила бы требования платформы, а не просто сломала необязательную ссылку. Поэтому эти адреса входят в обязательный список.
+На четыре юридических адреса ссылаются страница в Google Play и форма «Безопасность данных». Ошибка 404 на `/privacy` или `/delete-account` — это нарушение правил магазина, а не просто неработающая ссылка, поэтому они в этом списке, а не в списке желательного.
 
-## Страница возможности остаётся страницей возможности
+## Страница возможности по-прежнему о ней рассказывает
 
-При перестройке несколько повторяющихся экранов объединили. Их страницы возможностей по-прежнему открываются и описывают доступные действия, направляя человека к новому месту вместо старого.
+При перестройке несколько повторявшихся экранов объединили. Их страницы возможностей по-прежнему открываются и рассказывают, что можно сделать, только ведут они теперь на новое место, а не на старое.
 
 ## Перенаправления \{#redirects}
 
-Для исходных адресов есть девятнадцать постоянных перенаправлений. Четыре прежних адреса калькуляторов также перенаправляют посетителей под каждым из девяти языковых префиксов перевода.
+Двадцать один основной адрес, и все перенаправления постоянные. Четыре адреса убранных калькуляторов перенаправляют ещё и под каждым из девяти языковых префиксов.
 
-### На ZTools
+### Наружу, на ZTools
 
-| Инструмент | Старый адрес | Новый адрес |
-|---|---|---|
-| `child-growth` | `/tools/child-growth` | [ZTools](https://ztools.zaions.com/child-growth-percentile-calculator) |
-| `waist-hip-ratio` | `/tools/waist-hip-ratio` | [ZTools](https://ztools.zaions.com/waist-hip-ratio-calculator) |
-| `wellness-weight-gain` | `/tools/wellness-weight-gain` | [ZTools](https://ztools.zaions.com/pregnancy-weight-gain-calculator) |
-| `interval-timer` | `/tools/interval-timer` | [ZTools](https://ztools.zaions.com/workout-timer) |
-| ИМТ | `/tools/bmi-calculator` | `ztools.zaions.com/bmi-calculator` |
-| TDEE | `/tools/tdee-calculator` | `ztools.zaions.com/tdee-calculator-advanced` |
-| BMR | `/tools/bmr-calculator` | `ztools.zaions.com/bmr-calculator` |
-| Макронутриенты | `/tools/macro-calculator` | `ztools.zaions.com/macronutrient-calculator` |
-| Белок | `/tools/protein-calculator` | `ztools.zaions.com/protein-intake-calculator` |
-| Доля жира | `/tools/body-fat-calculator` | `ztools.zaions.com/body-fat-calculator` |
-| Идеальный вес | `/tools/ideal-weight-calculator` | `ztools.zaions.com/ideal-weight-calculator` |
-| Зоны пульса | `/tools/heart-rate-zones` | `ztools.zaions.com/heart-rate-zone-calculator` |
-| Возраст | `/tools/age-calculator` | `ztools.zaions.com/age-calculator` |
-| Таймер тренировки | `/tools/workout-timer` | `ztools.zaions.com/workout-timer` |
+| Откуда | Куда |
+|---|---|
+| `/tools/child-growth` | [ZTools](https://ztools.zaions.com/child-growth-percentile-calculator) |
+| `/tools/waist-hip-ratio` | [ZTools](https://ztools.zaions.com/waist-hip-ratio-calculator) |
+| `/tools/wellness-weight-gain` | [ZTools](https://ztools.zaions.com/pregnancy-weight-gain-calculator) |
+| `/tools/interval-timer` | [ZTools](https://ztools.zaions.com/workout-timer) |
+| `/tools/bmi-calculator` | `ztools.zaions.com/bmi-calculator` |
+| `/tools/tdee-calculator` | `ztools.zaions.com/tdee-calculator-advanced` |
+| `/tools/bmr-calculator` | `ztools.zaions.com/bmr-calculator` |
+| `/tools/macro-calculator` | `ztools.zaions.com/macronutrient-calculator` |
+| `/tools/protein-calculator` | `ztools.zaions.com/protein-intake-calculator` |
+| `/tools/body-fat-calculator` | `ztools.zaions.com/body-fat-calculator` |
+| `/tools/ideal-weight-calculator` | `ztools.zaions.com/ideal-weight-calculator` |
+| `/tools/heart-rate-zones` | `ztools.zaions.com/heart-rate-zone-calculator` |
+| `/tools/age-calculator` | `ztools.zaions.com/age-calculator` |
+| `/tools/workout-timer` | `ztools.zaions.com/workout-timer` |
+| `/features/tdee-calculator` | `ztools.zaions.com/tdee-calculator-advanced` |
 
-### Внутри LifeWell, на заменившие экраны
+### Внутрь, на экран, который их заменил
 
-| Назначение | Старый адрес | Новый адрес |
-|---|---|---|
-| Удаление данных | `/data-deletion` | `/delete-account` |
-| Калории | `/tools/calorie-counter` | `/health/calories` |
-| Голодание | `/tools/fasting-tracker` | `/health/fasting` |
-| Сон | `/tools/sleep-tracker` | `/health/sleep` |
-| Шаги | `/tools/step-counter` | `/health/steps` |
+| Откуда | Куда |
+|---|---|
+| `/data-deletion` | `/delete-account` |
+| `/tools/calorie-counter` | `/health/calories` |
+| `/tools/fasting-tracker` | `/health/fasting` |
+| `/tools/sleep-tracker` | `/health/sleep` |
+| `/tools/step-counter` | `/health/steps` |
+| `/features/health-tracking` | `/features/health-tracking-vitals` |
 
-Цель перенаправления может измениться, если экран переедет. Само перенаправление не удаляется.
+Если экран переедет, перенаправление может начать вести на новое место. Само оно никогда не удаляется.
 
 ## Файлы в корне сайта
 
-В корне находятся `sitemap.xml` · `feed.xml` · `robots.txt` · `llms.txt` · `ai.txt` · `pricing.txt` · `humans.txt`.
+`sitemap.xml` · `feed.xml` · `robots.txt` · `llms.txt` · `llms-full.txt` · `ai.txt` · `pricing.txt` · `humans.txt`
 
-Карта сайта и лента **создаются при сборке** из реестра маршрутов, а не поддерживаются вручную. Поэтому они не могут разойтись с тем, что сайт действительно показывает. В версии 2.x оба файла заполнялись вручную и уже расходились с сайтом.
+Карта сайта и лента **создаются при сборке** из реестра маршрутов, а не ведутся вручную, поэтому не могут разойтись с тем, что сайт действительно показывает. В приложении 2.x обе писались вручную и уже разошлись.
 
-`robots.txt` отдельно разрешает сканеры ИИ GPTBot, ChatGPT-User, ClaudeBot, anthropic-ai, PerplexityBot, Google-Extended, CCBot, Applebot и Bingbot. В каждом названном разделе повторяются правила для закрытых маршрутов: сканер следует своему разделу и игнорирует общий раздел для всех.
+`robots.txt` поимённо пускает роботов ИИ — GPTBot, ChatGPT-User, OAI-SearchBot, ClaudeBot, Claude-User, anthropic-ai, PerplexityBot, Perplexity-User, Google-Extended, Applebot, Amazonbot, CCBot и Bytespider — и повторяет для них правила о личных страницах: робот слушается своей группы правил и не смотрит на общую.
 
-## Почему адреса не совпадают с разделами
+## Почему адреса не совпадают с разделами \{#why-the-addresses-do-not-match-the-areas}
 
-`/health/mood-journal` относится к разделу «Самочувствие», а `/health/menopause` — к «Этапам жизни». Начало адреса отражает прежнюю организацию; его намеренно сохранили. См. [Семь разделов](../domains/overview.md#почему-адреса-не-совпадают-с-разделами).
+`/health/mood-journal` относится к разделу «Самочувствие», а `/health/menopause` — к «Этапам жизни». Начало адреса называет не тот раздел, и оставлено это намеренно. См. [Семь разделов](../domains/overview.md#why-the-addresses-do-not-match-the-areas).
 
 ## Чего нет в списке
 
-`/search` намеренно отсутствует в карте сайта и помечен `noindex`. Это экран поиска по личным записям после входа. Сканеру здесь нечего читать, а поисковая страница в поисковом индексе привлекала бы попытки проверить чужие данные.
+`/search` намеренно нет в карте сайта, и он помечен `noindex`. Это поиск по записям одного человека, и открывается он после входа: роботу там читать нечего, а страница поиска в поисковой выдаче — приглашение испытать её на прочность.

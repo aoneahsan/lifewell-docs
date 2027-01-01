@@ -1,39 +1,39 @@
 ---
 sidebar_position: 29
 title: "الانتقال من MyChart إلى LifeWell"
-description: "كيف تنتقل من MyChart إلى LifeWell، وأين يختلفان، وما تكلفة كل منهما. تم التحقق في 2026-12-22. يعرض MyChart سجل عيادة واحدة تعمل بنظام Epic، أما LifeWell فيحفظ سجلك أنت."
+description: "كيفية الانتقال من MyChart إلى LifeWell، وتكلفة كل منهما في 31 ديسمبر 2026. يعرض MyChart سجل عيادة واحدة تستخدم Epic، ويحفظ LifeWell سجلك أنت."
 topics: [comparison]
 last_update:
-  date: 2026-12-22
+  date: 2026-12-31
   author: فريق LifeWell
 ---
 
 # الانتقال من MyChart إلى LifeWell \{#moving-from-mychart-to-lifewell}
 
-MyChart بوابة المرضى التي قد يقدمها مستشفاك أو عيادتك إذا كانت تستخدم Epic. تصل إليها النتائج والأدوية والفواتير ورسائل تلك العيادة.
+MyChart هو بوابة المرضى التي يقدمها مستشفاك أو عيادتك عند استخدام Epic. وإليها تصل النتائج والأدوية والفواتير والرسائل من تلك العيادة.
 
-أما LifeWell فهو سجل تحتفظ به أنت، عبر عياداتك المختلفة، إلى جانب الأشخاص والذكريات في حياتك.
+LifeWell سجل في يدك أنت، عبر كل العيادات، وإلى جانبه أشخاص حياتك وذكرياتها.
 
-آخر تحقق: 2026-12-22. شاهد [LifeWell وMyChart](https://lifewellapp.com/compare/mychart) جنباً إلى جنب.
+آخر تحقق: 31 ديسمبر 2026. كلاهما في [LifeWell وMyChart](https://lifewellapp.com/compare/mychart).
 
-## الاحتفاظ بنسختك إلى جانب MyChart \{#keeping-your-own-copy-beside-mychart}
+## نسختك الخاصة إلى جانب MyChart \{#keeping-your-own-copy-beside-mychart}
 
-1. احتفظ بـMyChart؛ ما ترسله عيادتك يأتي منها، ولا يتصل LifeWell به.
-2. [سجّل الدخول إلى LifeWell](/getting-started/first-run).
-3. انسخ النتائج التي تريد الاحتفاظ بها إلى نتائج المختبر، والأدوية الحالية إلى صفحة الأدوية ضمن [الصحة](/domains/health).
-4. أضف كل زيارة [موعداً](/features/calendar-and-appointments)، وضع أسئلتك في قائمة التحقق الخاصة به.
-5. إذا كنت تدير رعاية طفل، فلأدويته قائمة مستقلة عن جرعات البالغين. LifeWell لا يقدم مشورة طبية.
+1. يُستحسن الإبقاء على MyChart. فما ترسله عيادتك يصل إليه، ولا يتصل LifeWell به.
+2. [تسجيل الدخول إلى LifeWell](/getting-started/first-run).
+3. تُنسخ النتائج المهمة لك إلى نتائج المختبر، والأدوية الحالية إلى الأدوية، في [الصحة](/domains/health).
+4. تُضاف كل زيارة [موعدًا](/features/calendar-and-appointments)، مع الأسئلة التي ستُطرح فيها في قائمة التحقق.
+5. لمن يتولى رعاية طفل: يُختار الطفل تحت «من يتناوله» في كل دواء، فيُحفظ في سجله هو، لا في سجلك. وLifeWell ليس مشورة طبية.
 
 ## MyChart وLifeWell \{#mychart-and-lifewell}
 
 | الميزة | LifeWell | MyChart |
 |---|---|---|
-| مشاركة صفحة مع شخص بلا حساب | نعم | جزئياً (<a href="https://www.mychart.org/l/en-us/" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a>) |
-| مواعيد مع تذكير | نعم | جزئياً (<a href="https://www.mychart.org/l/en-us/" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a>) |
-| حفظ الأدوية والحالات والنتائج | نعم | نعم (<a href="https://www.mychart.org/l/en-us/" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a>) |
-| تطبيق Android | نعم | جزئياً (<a href="https://www.mychart.org/l/en-us/" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a>) |
-| خطة واحدة للأسرة | نعم | جزئياً (<a href="https://www.mychart.org/l/en-us/" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a>) |
+| مشاركة صفحة مع شخص بلا حساب | نعم | جزئيًا (<a href="https://www.mychart.org/l/en-us/" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a>) |
+| مواعيد مع تذكير | نعم | جزئيًا (<a href="https://www.mychart.org/l/en-us/" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a>) |
+| حفظ الأدوية والحالات الصحية والنتائج | نعم | نعم (<a href="https://www.mychart.org/l/en-us/" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a>) |
+| تطبيق Android | نعم | جزئيًا (<a href="https://www.mychart.org/l/en-us/" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a>) |
+| خطة واحدة لأهل البيت | نعم | جزئيًا (<a href="https://www.mychart.org/l/en-us/" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a>) |
 
-لم تعرض صفحة MyChart سعراً، ولم تذكر سجلاً لكل شخص أو شجرة عائلة أو ذكريات أو إملاء الإدخالات أو ملاحظات أو تنزيل بياناتك أو خطة مجانية.
+لم تعرض صفحة MyChart سعرًا، ولم تذكر سجلًا لكل شخص، ولا شجرة عائلة، ولا ذكريات، ولا إدخالًا بالصوت، ولا ملاحظات، ولا تنزيل بياناتك، ولا خطة مجانية.
 
-موقع MyChart: <a href="https://www.mychart.org/l/en-us/" target="_blank" rel="noopener noreferrer nofollow">زيارة MyChart</a>.
+وهذا <a href="https://www.mychart.org/l/en-us/" target="_blank" rel="noopener noreferrer nofollow">موقع MyChart</a> نفسه.

@@ -1,6 +1,6 @@
 ---
 title: Addresses that do not move
-description: "The original ninety-nine public LifeWell addresses still resolve after the rebuild, and nineteen permanent redirects keep moved URLs working for links."
+description: "The ninety-six public LifeWell addresses frozen at the rebuild still answer, forty-four more have joined them, and permanent redirects keep old links working."
 keywords: [lifewell urls, permanent links, redirects, sitemap, frozen urls]
 topics: [reference, seo]
 sidebar_position: 2
@@ -8,9 +8,10 @@ sidebar_position: 2
 
 # Addresses that do not move
 
-Ninety-six public addresses on [lifewellapp.com](https://lifewellapp.com) were frozen at the
-rebuild. Every one of them resolves in 3.0.0, and none of them changed. Three have been added since and are frozen
-the same way: `/features/professionals`, `/changelog` and `/how-lifewell-works` — ninety-nine in all.
+Ninety-six public addresses on [lifewellapp.com](https://lifewellapp.com) were frozen at the rebuild, and every one of
+them still answers: ninety-two as the page they always were, four old calculators as a permanent redirect. Forty-four
+have been added since and are frozen the same way: `/features/professionals`, `/changelog`, `/how-lifewell-works`,
+`/apps`, `/verify-license`, `/compare` with its thirty-two comparisons, and `/white-label` with five pages under it.
 
 They are frozen because they are already public — indexed by search engines, shipped to installed apps, or
 linked from somewhere we do not control. **The rebuild changes code, not contracts.**
@@ -27,13 +28,12 @@ linked from somewhere we do not control. **The rebuild changes code, not contrac
 | Legal and compliance | 4 | `/privacy` · `/terms` · `/delete-account` · `/permissions` |
 
 The professionals directory itself is a signed-in screen at `/professionals`; it is not indexed. The public
-feature page at `/features/professionals` is published and included in the ninety-nine above — see
+feature page at `/features/professionals` is one of the forty-four added since — see
 [Professionals](../features/professionals.md).
 
 :::note[`/feed` is the blog feed, and never a social feed]
-An earlier version of this documentation described `/feed` as a social feed. It is not, and never was. It is
-the **public readable feed of recent blog content** — the human-readable companion to `/feed.xml`. The
-signed-in `/community` area has its own group-post feed; it does not use `/feed`.
+It is the **public readable feed of the blog** — the human-readable companion to `/feed.xml`. The signed-in `/community`
+area has its own group-post feed; it does not use `/feed`.
 :::
 
 The four legal addresses are referenced from the Google Play listing and the Data Safety form. A 404 on
@@ -47,7 +47,8 @@ what you can do — it points at the new location rather than at the old one.
 
 ## Redirects
 
-Nineteen base addresses, all permanent. The four retired calculator paths also redirect under each of the nine translated URL prefixes.
+Twenty-one base addresses, all permanent. The four retired calculator paths also redirect under each of the nine
+translated URL prefixes.
 
 ### Out, to ZTools
 
@@ -67,6 +68,7 @@ Nineteen base addresses, all permanent. The four retired calculator paths also r
 | `/tools/heart-rate-zones` | `ztools.zaions.com/heart-rate-zone-calculator` |
 | `/tools/age-calculator` | `ztools.zaions.com/age-calculator` |
 | `/tools/workout-timer` | `ztools.zaions.com/workout-timer` |
+| `/features/tdee-calculator` | `ztools.zaions.com/tdee-calculator-advanced` |
 
 ### In, to the screen that replaced them
 
@@ -77,20 +79,21 @@ Nineteen base addresses, all permanent. The four retired calculator paths also r
 | `/tools/fasting-tracker` | `/health/fasting` |
 | `/tools/sleep-tracker` | `/health/sleep` |
 | `/tools/step-counter` | `/health/steps` |
+| `/features/health-tracking` | `/features/health-tracking-vitals` |
 
 A redirect target may move if the screen behind it moves. The redirect itself is never deleted.
 
 ## Files at the root
 
-`sitemap.xml` · `feed.xml` · `robots.txt` · `llms.txt` · `ai.txt` · `pricing.txt` · `humans.txt`
+`sitemap.xml` · `feed.xml` · `robots.txt` · `llms.txt` · `llms-full.txt` · `ai.txt` · `pricing.txt` · `humans.txt`
 
 The sitemap and the feed are **generated at build time** from the route registry rather than maintained by
 hand, so they cannot drift from what the site actually serves. In the 2.x app both were hand-written, and they
 had drifted.
 
-`robots.txt` allows the AI crawlers by name — GPTBot, ChatGPT-User, ClaudeBot, anthropic-ai, PerplexityBot,
-Google-Extended, CCBot, Applebot and Bingbot — and repeats the private-route rules inside each named group,
-because a crawler obeys its own group and ignores the wildcard one.
+`robots.txt` allows the AI crawlers by name — GPTBot, ChatGPT-User, OAI-SearchBot, ClaudeBot, Claude-User, anthropic-ai,
+PerplexityBot, Perplexity-User, Google-Extended, Applebot, Amazonbot, CCBot and Bytespider — and gives them the
+private-route rules as well, because a crawler obeys its own group and ignores the wildcard one.
 
 ## Why the addresses do not match the areas
 

@@ -1,7 +1,7 @@
 ---
 title: Perguntas frequentes
-description: Respostas a perguntas antes de confiar sua vida a um aplicativo — preço, privacidade, exportação, uso offline e o que o LifeWell não faz.
-keywords: [perguntas LifeWell, LifeWell é gratuito, privacidade LifeWell, exportar dados, excluir conta, plano Família, contatos, favoritos]
+description: "Respostas ao que as pessoas perguntam antes de confiar a vida a um aplicativo: preço, privacidade, exportação, uso sem conexão e o que ele não faz."
+keywords: [perguntas LifeWell, LifeWell é gratuito, privacidade LifeWell, exportar dados, excluir conta, vagas do plano Family, permissão de contatos, favoritos]
 topics: [faq]
 sidebar_position: 10
 ---
@@ -10,84 +10,84 @@ sidebar_position: 10
 
 ## É um aplicativo de saúde?
 
-Não. O LifeWell reúne as pessoas e os momentos da sua vida. Você começa por si, adiciona quem importa e guarda o que sabe sobre essas pessoas e o que viveram juntos. O restante ajuda sua vida a correr bem. São [sete áreas](./domains/overview.md): pessoas, memórias, dia a dia e compartilhamento, com saúde, mente e fases da vida ao redor e **você** no centro. Saúde é uma delas, não a finalidade do aplicativo.
+Não. O LifeWell reúne as pessoas e os momentos da sua vida em um só lugar. Você começa por você, adiciona quem importa e guarda o que sabe sobre essas pessoas e os momentos que vocês compartilham. Todo o resto que o LifeWell guarda está ali para ajudar sua vida a ir bem. São [sete áreas](./domains/overview.md): pessoas, memórias, dia a dia e compartilhamento, com saúde, mente e fases da vida ao redor, e **você** no meio delas. Saúde é uma das sete. Não é o centro do aplicativo.
 
-Chamado de rastreador de saúde, o produto seria descrito de forma errada.
+Quem o apresenta como um aplicativo de saúde descreve outro produto.
 
 ## Quanto custa?
 
-Há um plano Gratuito e dois pagos, em dólares americanos. Pro custa US$ 9,99 por mês ou US$ 99,90 por ano. Família custa US$ 8,99 por vaga por mês ou US$ 89,90 por vaga por ano, a partir de três vagas. Pagamentos com cartão passam pela Polar, que recebe o valor como revendedora e envia as faturas. Quando as assinaturas estão disponíveis no aplicativo, o Google Play processa a compra na sua moeda. Veja a comparação em [Planos](./plans.md).
+Há um plano gratuito, o Free, e dois pagos, com preços em dólares americanos: o Pro custa US$ 9,99 por mês ou US$ 99,90 por ano, e o Family custa US$ 8,99 por vaga ao mês ou US$ 89,90 por vaga ao ano, a partir de três vagas. Os pagamentos com cartão passam pela Polar, que recebe como revendedora e envia suas faturas. Quando o aplicativo oferece assinaturas, o Google Play cuida da compra na sua moeda. A comparação completa está em [Planos](./plans.md).
 
-**Exportar está disponível em todos os planos, inclusive o Gratuito.** Seus registros não devem ficar presos por uma cobrança.
+**A exportação está em todos os planos, inclusive no Free.** Um produto que guarda a sua vida e cobra para entregar uma cópia dela é um produto com um refém nas mãos.
 
-## O que uma vaga do plano Família oferece?
+## O que uma vaga do plano Family dá a quem a ocupa?
 
-Os limites do plano Família, sem acesso aos dados de quem paga. A vaga não compartilha registros, pessoas ou arquivos em nenhuma direção. Quem paga vê apenas que você ocupa uma vaga e quando entrou. Ela só pode ser dada a alguém já conectado como familiar; qualquer lado pode encerrá-la. Se o plano terminar, todas as vagas terminam também. O que estiver acima dos limites do Gratuito fica somente para leitura. Veja [Vagas da família](./plans.md#vagas-da-família).
+Os limites do plano Family, e nada de quem paga. Uma vaga não compartilha registro, entrada, pessoa nem arquivo em nenhuma direção; quem paga vê apenas que você ocupa uma vaga e a data em que a aceitou. Uma vaga só pode ir para alguém que já tem uma conexão de família com quem paga. Qualquer um dos dois pode encerrá-la e, se o plano termina, todas as vagas terminam: o que estiver acima dos limites do Free fica somente leitura. Veja [Vagas do plano Family](./plans.md#family-seats).
 
-## Posso levar meus registros?
+## Posso levar meu registro embora?
 
-Sim. Escolha um intervalo de datas e baixe os dados em JSON ou CSV, ou um resumo em PDF. Cada tabela tem limite de 5.000 linhas por exportação. [A página do formato](./reference/export-format.md) descreve o conteúdo de cada arquivo.
+Sim. Escolha um intervalo de datas e baixe os dados do registro em JSON ou CSV, ou um resumo em PDF. Cada tabela tem o limite de 5.000 linhas por exportação. [A página do formato](./reference/export-format.md) diz o que cada arquivo contém.
 
-O navegador cria a exportação imediata após uma leitura autenticada da sua conta. Essa exportação manual não deixa outro arquivo armazenado no servidor.
+Uma cópia que você baixa é montada na página que está aberta, e nada dela fica do nosso lado. No Pro e no Family, você também pode pedir uma cópia programada. Quem cria essa é o próprio LifeWell, que a guarda por sete dias. Veja [Exportar uma cópia](./your-data/export.md#scheduled-exports).
 
 ## Posso excluir tudo?
 
-Você pode excluir a conta ativa em **Configurações → Seus dados**, após confirmar a ação. Backups manuais criptografados podem guardar dados anteriores até serem substituídos. Se não conseguir entrar, a página pública [`/delete-account`](https://lifewellapp.com/delete-account) explica como pedir ajuda. Veja [Excluir seus dados](./your-data/delete.md).
+Você pode excluir a conta ativa em **Configurações → Seus dados**, depois de confirmar a ação. Backups manuais criptografados podem guardar dados anteriores até serem substituídos. Se você não conseguir entrar, a página pública [`/delete-account`](https://lifewellapp.com/delete-account) explica como pedir ajuda. Veja [Excluir seu registro](./your-data/delete.md).
 
-Você também pode excluir uma área e manter as demais em **Configurações → Seus dados → Excluir uma área**. O aplicativo mostra a contagem do que foi excluído em cada tabela. Veja [Excluir uma área](./your-data/delete.md#delete-one-area).
+Você também pode excluir uma área e manter o resto, em **Configurações → Seus dados → Excluir uma área inteira**. O aplicativo diz quantos registros foram removidos. Veja [Excluir uma área](./your-data/delete.md#delete-one-area).
 
-## Funciona offline?
+## Funciona sem conexão?
 
-O LifeWell pausa quando a conexão cai. Se **Continuar trabalhando offline** estiver ativo, você pode escolher guardar no dispositivo algumas medições, mudanças no ciclo e episódios de sintomas até a conexão voltar. As páginas não ficam em cache para uso offline. Veja [Uso offline e sincronização](./concepts/offline-and-sync.md).
+O LifeWell faz uma pausa quando a conexão cai. Com **Continuar registrando sem conexão** ativado, você pode optar por seguir registrando neste dispositivo água, humor, passos, um dia do ciclo ou um episódio de uma condição, até a conexão voltar. As páginas não ficam guardadas para uso sem conexão. Veja [Uso sem conexão e sincronização](./concepts/offline-and-sync.md).
 
 ## Onde ficam minhas fotos?
 
-No **seu próprio Google Drive**, com permissão que alcança apenas os arquivos criados pelo LifeWell. Guardamos uma referência, não o arquivo. Veja [Onde seus dados ficam](./your-data/where-it-lives.md).
+No **seu próprio Google Drive**, com uma permissão que alcança só os arquivos criados pelo LifeWell. Guardamos uma referência ao arquivo, não o arquivo. Veja [Onde seu registro fica](./your-data/where-it-lives.md).
 
-## Os dados têm criptografia de ponta a ponta?
+## Tem criptografia de ponta a ponta?
 
-Não. Eles são criptografados em trânsito e em repouso pelo provedor do banco, mas o banco consegue lê-los. Nada dos seus dados é vendido, explorado comercialmente ou usado para direcionar anúncios.
+Não, e seria fácil dar a entender o contrário. Seu registro é criptografado em trânsito e em repouso pelo provedor do banco de dados, e esse banco de dados consegue lê-lo. Nada dele é vendido, e não há rede de publicidade no produto.
 
-## O aplicativo vai ficar me cobrando registros?
+## Ele vai me encher de avisos?
 
-Os avisos do horário das doses aparecem na caixa de entrada do LifeWell; eles não enviam notificações ao celular nem e-mail. Notificações do dispositivo para eventos compatíveis precisam da sua permissão. O registro de água no aplicativo não cria lembretes para beber. Confira o canal indicado em cada lembrete antes de depender dele.
+Só até onde você pedir. Um medicamento avisa na caixa de entrada do LifeWell depois que você marca o lembrete dele, e nunca por notificação do celular nem por e-mail. Um item do calendário com horário pode avisar uma hora antes, no Android, se você permitir notificações. As pausas no trabalho ficam desativadas até você ativá-las, e o acompanhamento de água não cria lembretes para beber. Veja [Lembretes](./features/reminders.md).
 
-Não há sequência, pontuação, classificação, medalha por começar nem relatório semanal julgando seu desempenho. Um registro com lacunas ainda é um registro.
+Não há sequência para manter, pontuação nem classificação. As **Conquistas** contam o que está no seu próprio registro, e um botão as esconde. O resumo semanal de domingo fica desativado até você ativá-lo e não diz como foi sua semana. Um registro com lacunas ainda é um registro.
 
 ## Existe aplicativo para iPhone?
 
-Não. [O iOS foi removido em 16 de julho de 2026](./platforms/ios.md) e poderá voltar quando houver uma conta de desenvolvedor Apple. A aplicação web funciona no Safari e é o mesmo produto.
+Não. [O iOS foi removido em 16 de julho de 2026](./platforms/ios.md) e volta quando houver uma conta de desenvolvedor da Apple. O aplicativo web funciona no Safari e é o mesmo aplicativo.
 
-## Existe extensão para navegador?
+## Existe extensão de navegador?
 
-Foi criada para Chrome e Firefox, mas [ainda não está disponível nas lojas](./platforms/browser-extension.md). A extensão guarda os registros de bem-estar no navegador; conectar a conta não os envia.
+Não. A extensão [nunca foi publicada em uma loja de navegador](./platforms/browser-extension.md), então não há nada para instalar. O aplicativo web abre em qualquer navegador atual.
 
 ## Por que o Android pede acesso aos meus contatos?
 
-Porque você tocou em **Contatos** ao lado de um telefone. O Android pede leitura e alteração como uma permissão só. O LifeWell lê apenas o contato escolhido — nome e números —, guarda só o número selecionado e nunca cria, altera ou remove contatos. Sua agenda não é enviada, pesquisada nem armazenada. Se recusar, digite o número. Veja [Privacidade e segurança](./concepts/privacy-and-security.md#permissões).
+Porque você tocou em **Contatos** ao lado de um número de telefone, e só nesse momento. O Android pede a leitura e a alteração dos contatos como uma permissão só. O LifeWell lê apenas o contato que você escolhe (o nome e os números), guarda só o número escolhido e nunca adiciona, altera nem remove um contato. Sua lista de contatos nunca é enviada, pesquisada nem armazenada. Se você recusar, é só digitar o número. Veja [Privacidade e segurança](./concepts/privacy-and-security.md#permissions).
 
-## Quem vê a foto do documento de identidade de outra pessoa?
+## Quem pode ver a foto do documento de identidade de outra pessoa?
 
-Somente administradores do LifeWell, para uma conferência; toda abertura é registrada. Você vê que a imagem foi guardada, seu tamanho e data, mas não a própria imagem. A pessoa a quem pertence, suas conexões e os links compartilhados nunca a veem. A foto fica criptografada no LifeWell, não no seu Google Drive, até ser removida por você, pela exclusão da pessoa ou pela exclusão da conta. Veja [Pessoas](./domains/people.md#fotos-de-documentos-de-identidade).
+Só administradores do LifeWell, para uma conferência, e cada abertura fica registrada. Você vê que a foto está guardada, o tamanho dela e a data, mas não a própria foto, e ela nunca é mostrada à pessoa, a nenhuma conexão nem em um link de compartilhamento. Ela fica com o LifeWell, criptografada, e não no seu Google Drive, até você removê-la, excluir a pessoa ou excluir sua conta. Veja [Pessoas](./domains/people.md#identity-card-pictures).
 
-## Como deixo as páginas que mais uso no alto do menu?
+## Como mantenho no topo do menu as páginas que uso?
 
-Toque na estrela da barra superior. A página aparece em **Favoritos**, no alto do menu. São até doze páginas, guardadas na sua conta; remover uma pede confirmação. **Todas as páginas**, no rodapé do menu, lista as demais. No fim de cada página há uma linha *Mais em…* com páginas relacionadas.
+Toque na estrela da barra superior. A página passa a aparecer em **Favoritos**, no topo do menu. Cabem até 12, guardadas na sua conta, e remover uma pede confirmação. **Todas as páginas**, no rodapé do menu, lista cada página com uma estrela ao lado.
 
-## Onde fica Sair?
+## Onde fica Sair da conta?
 
-Abaixo do seu nome no menu do celular, no rodapé da barra lateral no computador, no perfil e como primeira opção de Configurações → Segurança.
+Abaixo do seu nome no menu do celular, no rodapé da barra lateral no computador, no seu perfil e no início de Configurações → Segurança.
 
-## Quem pode ver o que registro?
+## Quem pode ver o que eu registro?
 
-Ninguém, a menos que você [compartilhe](./domains/sharing.md). Um link pode mostrar um acompanhamento, seus medicamentos ou uma árvore, e nada mais. Não existe permissão por link para diário, memórias, notas ou localização.
+Ninguém, a menos que você [tenha compartilhado](./domains/sharing.md). Um link pode levar um acompanhamento, seus medicamentos ou uma árvore, e nada mais: não existe opção para o diário, as memórias, as notas nem a localização. Quem tem uma conexão com você vê as partes para as quais você escolheu [um nível](./domains/sharing.md#a-level-for-a-connected-person), e nada além delas.
 
-Um administrador também não pode ler seus registros: a lista de contas retorna somente colunas permitidas, sem dados de saúde.
+Um administrador também não pode ler seu registro: a lista de contas devolve só um conjunto fixo de colunas permitidas, e nenhuma delas é de saúde.
 
-## Quem cria o LifeWell?
+## Quem desenvolve o LifeWell?
 
-A equipe LifeWell. Ela fala diretamente sobre as limitações do produto, como nesta página. Veja [Quem cria o LifeWell](./about/the-developer.md).
+A equipe LifeWell. Ela fala com clareza sobre o que o aplicativo não consegue fazer, e é disso que trata a maior parte desta página. Veja [Quem desenvolve o LifeWell](./about/the-developer.md).
 
-## Algo está errado
+## Algo não está certo
 
-Use [`/contact`](https://lifewellapp.com/contact) no aplicativo ou [`/support`](https://lifewellapp.com/support).
+[`/contact`](https://lifewellapp.com/contact), no aplicativo, ou [`/support`](https://lifewellapp.com/support).

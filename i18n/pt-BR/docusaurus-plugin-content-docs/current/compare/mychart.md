@@ -1,39 +1,39 @@
 ---
 sidebar_position: 29
 title: Migrar do MyChart para o LifeWell
-description: "Como migrar do MyChart para o LifeWell, as diferenças e os preços de cada um. Conferido em 26/11/2026. O MyChart mostra o prontuário de uma clínica com Epic; o LifeWell guarda o seu."
+description: "Como migrar do MyChart para o LifeWell e os preços de cada um, conferidos em 31/12/2026. Um mostra o prontuário de uma clínica com Epic; o outro é seu."
 topics: [comparison]
 last_update:
-  date: 2026-12-22
+  date: 2026-12-31
   author: Equipe LifeWell
 ---
 
 # Migrar do MyChart para o LifeWell
 
-O MyChart é o portal oferecido por hospitais e clínicas que usam Epic. Resultados, medicamentos, cobranças e mensagens daquela instituição chegam por ali.
+O MyChart é o portal do paciente que seu hospital ou sua clínica oferece quando usa o Epic. Os resultados, os medicamentos, as cobranças e as mensagens dessa clínica chegam por ali.
 
-O LifeWell é um registro que você mantém por conta própria, abrangendo várias clínicas, junto das pessoas e memórias da sua vida.
+O LifeWell é um registro que você mantém por conta própria, de todas as clínicas, com as pessoas e as memórias da sua vida ao lado.
 
-Última conferência: 26/11/2026. Veja [LifeWell e MyChart](https://lifewellapp.com/compare/mychart).
+Conferido pela última vez em 31/12/2026. Veja os dois em [LifeWell e MyChart](https://lifewellapp.com/compare/mychart).
 
-## Manter uma cópia sua ao lado do MyChart
+## Manter sua própria cópia ao lado do MyChart
 
-1. Continue usando o MyChart. As informações da clínica vêm dela; o LifeWell não se conecta ao portal.
+1. Mantenha o MyChart. O que sua clínica envia chega por ali, e o LifeWell não se conecta a ele.
 2. [Entre no LifeWell](/getting-started/first-run).
-3. Copie os resultados que queira guardar para a página de exames e os medicamentos atuais para a lista em [Saúde](/domains/health).
-4. Registre cada visita como um [compromisso](/features/calendar-and-appointments), com suas perguntas na lista correspondente.
-5. Se acompanha a saúde de uma criança, os medicamentos dela ficam em lista própria, separada das doses de adultos. O LifeWell não oferece aconselhamento médico.
+3. Copie os resultados que você quer guardar para os resultados de exames, e os medicamentos atuais para a página de medicamentos, em [Saúde](/domains/health).
+4. Cada consulta entra como um [compromisso](/features/calendar-and-appointments), com as perguntas que você quer fazer na lista de verificação dele.
+5. Se você cuida da saúde de uma criança, escolha-a em *Quem toma* em cada medicamento, e ele fica no registro dela, não no seu. O LifeWell não é aconselhamento médico.
 
 ## MyChart e LifeWell
 
 | Recurso | LifeWell | MyChart |
 |---|---|---|
-| Página compartilhada com alguém sem conta | Sim | Parcialmente (<a href="https://www.mychart.org/l/en-us/" target="_blank" rel="noopener noreferrer nofollow">página oficial</a>) |
-| Compromissos com lembrete | Sim | Parcialmente (<a href="https://www.mychart.org/l/en-us/" target="_blank" rel="noopener noreferrer nofollow">página oficial</a>) |
-| Medicamentos, condições e resultados guardados | Sim | Sim (<a href="https://www.mychart.org/l/en-us/" target="_blank" rel="noopener noreferrer nofollow">página oficial</a>) |
-| Aplicativo Android | Sim | Parcialmente (<a href="https://www.mychart.org/l/en-us/" target="_blank" rel="noopener noreferrer nofollow">página oficial</a>) |
-| Um plano para a família | Sim | Parcialmente (<a href="https://www.mychart.org/l/en-us/" target="_blank" rel="noopener noreferrer nofollow">página oficial</a>) |
+| Compartilha uma página com alguém sem conta | Sim | Em parte (<a href="https://www.mychart.org/l/en-us/" target="_blank" rel="noopener noreferrer nofollow">página do produto</a>) |
+| Compromissos com lembrete | Sim | Em parte (<a href="https://www.mychart.org/l/en-us/" target="_blank" rel="noopener noreferrer nofollow">página do produto</a>) |
+| Guarda medicamentos, condições e resultados | Sim | Sim (<a href="https://www.mychart.org/l/en-us/" target="_blank" rel="noopener noreferrer nofollow">página do produto</a>) |
+| Aplicativo Android | Sim | Em parte (<a href="https://www.mychart.org/l/en-us/" target="_blank" rel="noopener noreferrer nofollow">página do produto</a>) |
+| Um plano para a família | Sim | Em parte (<a href="https://www.mychart.org/l/en-us/" target="_blank" rel="noopener noreferrer nofollow">página do produto</a>) |
 
-A página do MyChart não mostrava preço nem declarava registro por pessoa, árvore genealógica, memórias, entrada por voz, notas, download dos seus dados ou plano gratuito.
+A página do MyChart não mostrava preço e não informava um registro por pessoa, uma árvore genealógica, memórias, registro por voz, notas, o download dos seus dados ou um plano gratuito.
 
-Fonte: <a href="https://www.mychart.org/l/en-us/" target="_blank" rel="noopener noreferrer nofollow">site do MyChart</a>.
+Na fonte: <a href="https://www.mychart.org/l/en-us/" target="_blank" rel="noopener noreferrer nofollow">site do MyChart</a>.

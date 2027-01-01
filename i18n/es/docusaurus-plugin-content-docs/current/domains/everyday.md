@@ -1,49 +1,54 @@
 ---
 title: "Día a día: calendario, notas y listas"
-description: "Calendario, citas, notas, lugares guardados, recordatorios y la lista de la compra: la semana normal que sostiene todo lo demás, y el área que más se abre."
-keywords: [calendario lifewell, citas, notas, recordatorios, lista de compras]
+description: "Calendario, citas, notas, lugares guardados, recordatorios y la lista de compras: la semana corriente, que mantiene unido todo lo demás."
+keywords: [calendario lifewell, citas, aplicación de notas, recordatorios, lista de compras]
 topics: [domains, everyday]
 sidebar_position: 4
-sidebar_label: "Lo cotidiano"
+sidebar_label: "Día a día"
 ---
 
-# Lo cotidiano \{#everyday}
+# Día a día \{#everyday}
 
-La semana corriente. No es el área más llamativa, pero suele ser la que más se abre.
+La semana corriente. No es el área más interesante, y es la que mantiene unido todo lo demás.
 
 ## Calendario y citas \{#calendar-and-appointments}
 
-`/calendar` muestra el mes; `/appointments`, la lista. Cada cita tiene una lista de preguntas que querías
-hacer y resultados que querías recoger. Es lo que suele terminar escrito detrás de un sobre y luego se pierde.
+`/calendar` es el mes y `/appointments` es la lista. Cada cita lleva dos listas, lo que querías preguntar y lo que debes
+llevar: justo lo que suele anotarse al dorso de un sobre y perderse.
 
 Consulta [Calendario y citas](../features/calendar-and-appointments.md).
 
-Para ver estas fechas en la aplicación de calendario que ya usas, crea un [feed de calendario de solo lectura](../developers/calendar-feeds.md).
+Para ver estas fechas en la aplicación de calendario que ya usas, crea un [calendario compartido de solo lectura](../developers/calendar-feeds.md).
 
 ## Notas \{#notes}
 
-`/notes` guarda notas escritas en carpetas. Conviene saber dos cosas:
+`/notes` guarda notas escritas, en carpetas de un solo nivel. Conviene saber dos cosas de ellas:
 
-- **Todas las notas tienen formato enriquecido.** LifeWell no usa un campo de texto sencillo para escribirlas.
-- **Borrar una carpeta nunca borra sus notas.** Salen de la carpeta y permanecen en tu registro. La base de
-  datos aplica esa regla, no solo la pantalla que te pregunta.
+- **La marca bajo una nota dice *Guardado* solo cuando el servidor ya la tiene.** Si no se pudo guardar, también lo dice, y
+  puedes copiar el texto.
+- **Eliminar una carpeta nunca elimina sus notas.** Salen de la carpeta y se quedan en tu registro. Esa promesa la cumple la
+  base de datos, no la pantalla que te pregunta.
 
-`/maps/notes` muestra en el mapa las que tienen un lugar asociado.
+**Verlas en el mapa** abre `/maps/notes`, donde cada nota aparece junto a la carpeta en la que está.
 
 ## Lugares guardados \{#saved-places}
 
-Un lugar que quieres recordar, con los detalles que te importan. Aparece en `/maps` y en la exportación.
+Un lugar es el nombre que le pones a un recuerdo o a una entrada del calendario. Los lugares aparecen en `/maps` y en la
+exportación.
 
 [Cómo funcionan los mapas y los lugares guardados](../features/maps.md) explica cada vista.
 
 ## Recordatorios \{#reminders}
 
-En `/profile/reminders` eliges qué categorías pueden interrumpirte en este dispositivo. Los avisos de medicamentos en la bandeja y los recordatorios de citas empiezan activados; las pausas para la vista, el movimiento y la postura empiezan desactivadas hasta que configures sus horarios. No se crea ningún aviso diario automático por falta de registros. Consulta [Recordatorios](../features/reminders.md).
+En **Ajustes → Recordatorios** eliges qué categorías de recordatorios pueden avisarte. Los de medicamentos y los de citas
+están activados ahí desde el principio, y cada medicamento tiene además su propio interruptor, que empieza desactivado. Los
+recordatorios para descansar la vista, moverte y revisar la postura están desactivados hasta que eliges sus horarios. No se
+crea ningún aviso automático para que registres el día. Consulta [Recordatorios](../features/reminders.md).
 
 ## La lista de compras \{#the-shopping-list}
 
-Se crea desde comidas y recetas, o se escribe a mano. Puedes compartirla como texto sencillo; quien haga
-las compras no necesita cuenta. Consulta [La lista de compras](../features/shopping-list.md).
+Se crea a partir de las comidas que planeaste para la semana, con lo que añadas a mano, y se puede compartir como texto sin
+formato, así que quien haga las compras no necesita una cuenta. Consulta [La lista de compras](../features/shopping-list.md).
 
 ## Dónde están las notas \{#where-notes-fit}
 

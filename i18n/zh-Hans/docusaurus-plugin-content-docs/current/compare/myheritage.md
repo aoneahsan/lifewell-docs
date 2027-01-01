@@ -1,53 +1,53 @@
 ---
 sidebar_position: 4
 title: 从 MyHeritage 转到 LifeWell
-description: "了解如何从 MyHeritage 转到 LifeWell、两者的区别和费用。核查日期：2026-12-20。MyHeritage 追溯好几代；LifeWell 保存在世的人。"
+description: "从 MyHeritage 转到 LifeWell 的步骤和价格，2026-12-31 核对。前者追溯好几代人；LifeWell 记下在世的这几代。"
 topics: [comparison]
 last_update:
-  date: 2026-12-20
+  date: 2026-12-31
   author: LifeWell 团队
 ---
 
 # 从 MyHeritage 转到 LifeWell
 
-MyHeritage 用于建立延伸到祖先的庞大家族树，250 人以内免费；按年收费的方案提供档案匹配、照片修复与上色、DNA 匹配。它适合向前追溯许多代。
+MyHeritage 建的是人数众多的祖辈家谱，250 人以内免费；档案匹配、照片修复和上色，还有 DNA 匹配，按年付费。它是为往前追溯一代又一代而做的。
 
-LifeWell 关注现在还在世的几代人，把他们的回忆、健康记录和预约放在家族树旁。
+LifeWell 是为如今在世的几代人而做的。他们的回忆、用药和预约，和家谱在同一份记录里。
 
-最后核查：2026-12-20。应用内的事实对比见 [LifeWell 与 MyHeritage](https://lifewellapp.com/compare/myheritage)。
+上次核对：2026-12-31。同样的内容，LifeWell 的网站上也有：[LifeWell 与 MyHeritage](https://lifewellapp.com/compare/myheritage)。
 
-## 转移您仍常联系的人
+## 把您还常说话的人搬过来
 
 1. [登录 LifeWell](/getting-started/first-run)。
-2. 浏览 MyHeritage 家族树，标出仍在世的人，再将他们加入[人物](/domains/people)。LifeWell 不能从 MyHeritage 导入数据，先从短清单开始更合适。
-3. 连起人物关系，[家族树](/domains/people)便会自动绘制。
-4. 把旧家庭照片连同日期和地点放进[回忆](/domains/memories)。文件本身保存在您自己的 Google Drive，而不是 LifeWell 的服务器上。
-5. 匹配结果、档案线索和 DNA 结果继续留在 MyHeritage。
+2. 把 MyHeritage 家谱看一遍，标出在世的人。要添加到[人物](/domains/people)里的，就是他们。没有从 MyHeritage 导入的功能，所以从一份短名单开始正合适。
+3. 写明每个人和您的关系，[家谱](/domains/people)就自己画出来了。
+4. 家里的老照片放进[回忆](/domains/memories)，写上日期和地点。文件本身存在您自己的 Google Drive，不在 LifeWell 的服务器上。
+5. 匹配结果、档案线索和 DNA 结果，都留在 MyHeritage。
 
-## 两者如何对应
+## 两者对照
 
 | 功能 | LifeWell | MyHeritage |
 |---|---|---|
-| 绘制家族树 | 有 | 有（<a href="https://www.myheritage.com/pricing" target="_blank" rel="noopener noreferrer nofollow">来源</a>） |
-| 带照片、日期和地点的回忆 | 有 | 部分支持（<a href="https://www.myheritage.com/pricing" target="_blank" rel="noopener noreferrer nofollow">来源</a>） |
-| Android 应用 | 有 | 部分支持（<a href="https://www.myheritage.com/pricing" target="_blank" rel="noopener noreferrer nofollow">来源</a>） |
-| 长期免费的方案 | 有 | 有（<a href="https://www.myheritage.com/pricing" target="_blank" rel="noopener noreferrer nofollow">来源</a>） |
+| 画出您的家谱 | 有 | 有（<a href="https://www.myheritage.com/pricing" target="_blank" rel="noopener noreferrer nofollow">对方页面</a>） |
+| 回忆带照片、日期和地点 | 有 | 有一部分（<a href="https://www.myheritage.com/pricing" target="_blank" rel="noopener noreferrer nofollow">对方页面</a>） |
+| Android 应用 | 有 | 有一部分（<a href="https://www.myheritage.com/pricing" target="_blank" rel="noopener noreferrer nofollow">对方页面</a>） |
+| 始终免费的方案 | 有 | 有（<a href="https://www.myheritage.com/pricing" target="_blank" rel="noopener noreferrer nofollow">对方页面</a>） |
 
-MyHeritage 定价页没有说明是否支持每人一份记录、语音写入、分享链接、预约、健康记录、笔记、下载数据或家庭方案。
+MyHeritage 的价格页面没有提到：每个人一份记录、说出来记一条、分享链接、预约、健康记录、笔记、下载自己的数据、全家共用的方案。
 
-LifeWell 只能在屏幕上展示家族树，不能打印。
+LifeWell 的家谱显示在屏幕上，不能打印。
 
-## MyHeritage 的年度方案
+## MyHeritage 的年付方案
 
 | 方案 | 价格 | 来源 |
 |---|---|---|
-| Free | 免费（家族树最多 250 人） | <a href="https://www.myheritage.com/pricing" target="_blank" rel="noopener noreferrer nofollow">来源</a> |
-| Premium | 每年 $129（首年 $89；家族树最多 2,500 人） | <a href="https://www.myheritage.com/pricing" target="_blank" rel="noopener noreferrer nofollow">来源</a> |
-| PremiumPlus | 每年 $209（首年 $149） | <a href="https://www.myheritage.com/pricing" target="_blank" rel="noopener noreferrer nofollow">来源</a> |
-| Data | 每年 $189（首年 $129） | <a href="https://www.myheritage.com/pricing" target="_blank" rel="noopener noreferrer nofollow">来源</a> |
-| Complete | 每年 $299（首年 $199） | <a href="https://www.myheritage.com/pricing" target="_blank" rel="noopener noreferrer nofollow">来源</a> |
-| Omni | 每年 $399（首年 $239） | <a href="https://www.myheritage.com/pricing" target="_blank" rel="noopener noreferrer nofollow">来源</a> |
+| Free | 免费（家谱最多 250 人） | <a href="https://www.myheritage.com/pricing" target="_blank" rel="noopener noreferrer nofollow">对方页面</a> |
+| Premium | 每年 $129（第一年 $89；家谱最多 2,500 人） | <a href="https://www.myheritage.com/pricing" target="_blank" rel="noopener noreferrer nofollow">对方页面</a> |
+| PremiumPlus | 每年 $209（第一年 $149） | <a href="https://www.myheritage.com/pricing" target="_blank" rel="noopener noreferrer nofollow">对方页面</a> |
+| Data | 每年 $189（第一年 $129） | <a href="https://www.myheritage.com/pricing" target="_blank" rel="noopener noreferrer nofollow">对方页面</a> |
+| Complete | 每年 $299（第一年 $199） | <a href="https://www.myheritage.com/pricing" target="_blank" rel="noopener noreferrer nofollow">对方页面</a> |
+| Omni | 每年 $399（第一年 $239） | <a href="https://www.myheritage.com/pricing" target="_blank" rel="noopener noreferrer nofollow">对方页面</a> |
 
-LifeWell 的费用见[方案页面](https://lifewellapp.com/plans)。
+LifeWell 的价格，见[方案页面](https://lifewellapp.com/plans)。
 
-首年价格是 MyHeritage 自己提供的优惠，请以来源为准：<a href="https://www.myheritage.com/" target="_blank" rel="noopener noreferrer nofollow">MyHeritage 网站</a>。
+第一年的价格是 MyHeritage 自己的优惠，请在这里核对：<a href="https://www.myheritage.com/" target="_blank" rel="noopener noreferrer nofollow">MyHeritage 网站</a>。

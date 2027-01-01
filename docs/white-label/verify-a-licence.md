@@ -5,7 +5,7 @@ keywords: [verify lifewell licence, check white-label licence, licence file]
 topics: [white-label]
 sidebar_position: 5
 last_update:
-  date: 2026-11-13
+  date: 2026-12-26
   author: The LifeWell team
 sidebar_label: "Verify a licence"
 ---
@@ -33,8 +33,11 @@ checked.
 |---|---|
 | Licensed | The site's licence file names an active licence that covers the site. |
 | Does not cover this website | The file names a licence for somewhere else. |
+| Names no valid licence | A copy serving that file is not licensed. |
 | No licence file | The site serves no LifeWell licence file. |
 | Could not be reached | Try again in a few minutes. |
+
+If the licensing service itself does not answer, that says nothing about the licence. Try again in a moment.
 
 A check shows only public fields. No email address or price is ever shown.
 

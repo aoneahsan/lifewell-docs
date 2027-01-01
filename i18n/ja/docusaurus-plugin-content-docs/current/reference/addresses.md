@@ -1,47 +1,47 @@
 ---
-title: 変わらないURL
-description: "LifeWell の元の公開アドレス 99 件は作り直しの後もすべて動き、19 件の恒久的なリダイレクトが移動したリンクを生かし続けています。"
-keywords: [LifeWell URL, 永続リンク, リダイレクト, サイトマップ, 固定URL]
+title: 変わらないアドレス
+description: "作り直しのときに固定した96の公開アドレスは、今もすべて応えます。あとから44が加わり、恒久的な転送が古いリンクを生かしています。"
+keywords: [lifewell urls, permanent links, redirects, sitemap, frozen urls, 変わらないアドレス]
 topics: [reference, seo]
 sidebar_position: 2
 ---
 
-# 変わらないURL
+# 変わらないアドレス
 
-再構築時に、[lifewellapp.com](https://lifewellapp.com)の公開URL96件を固定しました。どれも3.0.0で利用でき、変更されていません。その後、`/features/professionals`、`/changelog`、`/how-lifewell-works`の3件を追加し、同じく固定しました。合計99件です。
+[lifewellapp.com](https://lifewellapp.com)の公開アドレス96件は、作り直しのときに固定され、今もすべて応えます。92件は、前からのページとして。古い計算ツールの4件は、恒久的な転送としてです。そのあとに44件が加わり、同じように固定されました。`/features/professionals`、`/changelog`、`/how-lifewell-works`、`/apps`、`/verify-license`、32件の比較がある`/compare`、下に五つのページがある`/white-label`です。
 
-これらはすでに公開され、検索エンジンに登録されていたり、インストール済みアプリで使われていたり、管理できない場所からリンクされていたりします。**再構築で変えるのはコードであり、公開済みのURLではありません。**
+固定しているのは、もう公開されているからです。検索エンジンに登録され、インストールされたアプリに組み込まれ、私たちの手の届かないところからもリンクされています。**作り直しで変えるのはコードであって、約束ではありません**。
 
-## 当初の96件の内訳
+## 96件の内訳
 
 | 種類 | 件数 | 例 |
 |---|---|---|
 | 主な公開ページ | 9 | `/` · `/features` · `/about` · `/contact` · `/get-involved` · `/support` · `/sitemap` · `/blog` · `/feed` |
 | ブログ記事 | 47 | `/blog/<slug>` |
 | 機能ページ | 28 | `/features/<slug>` |
-| ツール | 5 | 元のツール群には`/tools`と、現在ZToolsへ転送される四つのURLが含まれます。 |
-| 独立したページ | 3 | `/baby-names` · `/blood-donors` · `/health-tools` |
-| 法的・規約関連 | 4 | `/privacy` · `/terms` · `/delete-account` · `/permissions` |
+| ツール | 5 | 初めのツールの組には、`/tools`と、今はZToolsに転送される四つのアドレスが入っています |
+| 単独のページ | 3 | `/baby-names` · `/blood-donors` · `/health-tools` |
+| 法律と規約 | 4 | `/privacy` · `/terms` · `/delete-account` · `/permissions` |
 
-専門家ディレクトリー自体はサインイン後の`/professionals`にあり、検索対象ではありません。公開機能ページの`/features/professionals`は公開済みで、上記99件に含まれます。[専門家](../features/professionals.md)をご覧ください。
+専門家の一覧そのものは、`/professionals`にある、ログインして使う画面で、検索エンジンには登録されません。公開している機能のページ`/features/professionals`は、あとから加わった44件の一つです。[専門家](../features/professionals.md)をご覧ください。
 
-:::note[`/feed`はブログのフィードで、交流機能のフィードではありません]
-以前の文書では`/feed`を交流機能のフィードと説明していましたが、誤りです。過去にもそうだったことはありません。`/feed`は**最近のブログ記事を読める公開フィード**で、`/feed.xml`を人が読める形にしたものです。サインイン後の`/community`にはグループ投稿用の別のフィードがあり、`/feed`は使いません。
+:::note[`/feed`はブログのフィードで、交流のフィードではありません]
+ここは、**ブログの、人が読める公開フィード**です。`/feed.xml`と対になっています。ログインして使う`/community`には、グループの投稿のための別のフィードがあり、`/feed`は使いません。
 :::
 
-法的・規約関連の4つのURLは、Google Playの掲載情報とデータセーフティフォームで参照されています。`/privacy`や`/delete-account`が404を返すと、単なるリンク切れではなくポリシー違反となるため、必ず維持する一覧に含めています。
+法律と規約の四つのアドレスは、Google Playの掲載と、データセーフティのフォームから参照されています。`/privacy`や`/delete-account`が404になれば、ただのリンク切れではなく、ポリシー違反です。だから、あればうれしいもののリストではなく、このリストに入っています。
 
-## 機能ページはその機能を説明し続けます
+## 機能のページは、機能を説明し続けます
 
-再構築では重複した画面をいくつか統合しました。その場合でも公開機能ページは引き続き開け、何ができるかを説明し、旧画面ではなく新しい場所を案内します。
+作り直しでは、重なっていた画面をいくつかまとめました。そのときも、機能のページは今までどおり開き、何ができるかを説明します。案内する先が、前の場所ではなく、新しい場所になっただけです。
 
-## リダイレクト \{#redirects}
+## 転送 \{#redirects}
 
-元のアドレスには恒久的なリダイレクトが19件あります。廃止した4つの計算ページも、翻訳された9言語それぞれのURLでリダイレクトされます。
+元のアドレスは21件で、どれも恒久的な転送です。役目を終えた四つの計算ツールのアドレスは、翻訳された九つの言語のアドレスでも、それぞれ転送されます。
 
-### 外部のZToolsへ
+### 外へ：ZToolsに
 
-| 元URL | 転送先 |
+| 元のアドレス | 転送先 |
 |---|---|
 | `/tools/child-growth` | [ZTools](https://ztools.zaions.com/child-growth-percentile-calculator) |
 | `/tools/waist-hip-ratio` | [ZTools](https://ztools.zaions.com/waist-hip-ratio-calculator) |
@@ -57,31 +57,33 @@ sidebar_position: 2
 | `/tools/heart-rate-zones` | `ztools.zaions.com/heart-rate-zone-calculator` |
 | `/tools/age-calculator` | `ztools.zaions.com/age-calculator` |
 | `/tools/workout-timer` | `ztools.zaions.com/workout-timer` |
+| `/features/tdee-calculator` | `ztools.zaions.com/tdee-calculator-advanced` |
 
-### 代わりの画面へ
+### 中で：代わりになった画面に
 
-| 元URL | 転送先 |
+| 元のアドレス | 転送先 |
 |---|---|
 | `/data-deletion` | `/delete-account` |
 | `/tools/calorie-counter` | `/health/calories` |
 | `/tools/fasting-tracker` | `/health/fasting` |
 | `/tools/sleep-tracker` | `/health/sleep` |
 | `/tools/step-counter` | `/health/steps` |
+| `/features/health-tracking` | `/features/health-tracking-vitals` |
 
-転送先の画面が移動すれば、転送先URLは変わる場合があります。元URLのリダイレクト自体は削除しません。
+転送先は、その先の画面が移れば、変わることがあります。転送そのものが削除されることは、決してありません。
 
 ## ルートにあるファイル
 
-ルートには`sitemap.xml`、`feed.xml`、`robots.txt`、`llms.txt`、`ai.txt`、`pricing.txt`、`humans.txt`があります。
+`sitemap.xml` · `feed.xml` · `robots.txt` · `llms.txt` · `llms-full.txt` · `ai.txt` · `pricing.txt` · `humans.txt`
 
-サイトマップとフィードは、手作業ではなくビルド時にルート一覧から生成します。そのため、実際に提供するページとのずれを防げます。2.xでは両方を手作業で管理しており、ずれが生じていました。
+サイトマップとフィードは、手で管理するのではなく、ルートの登録簿から、**ビルドのときに作ります**。そのため、サイトが実際に出しているものと食い違うことはありません。2.xのアプリでは、どちらも手で書いていて、実際に食い違っていました。
 
-`robots.txt`はGPTBot、ChatGPT-User、ClaudeBot、anthropic-ai、PerplexityBot、Google-Extended、CCBot、Applebot、Bingbotを名前で許可しています。各クローラーはワイルドカードではなく自分のグループの規則を読むため、非公開ルートの規則も各グループに記載しています。
+`robots.txt`は、AIのクローラーを名前で許可しています。GPTBot、ChatGPT-User、OAI-SearchBot、ClaudeBot、Claude-User、anthropic-ai、PerplexityBot、Perplexity-User、Google-Extended、Applebot、Amazonbot、CCBot、Bytespiderです。非公開のルートについての規則も、それぞれに書いています。クローラーは自分の組に従い、全体向けの組は見ないからです。
 
-## URLとエリア名が一致しない理由
+## アドレスと分野が一致しない理由 \{#why-the-addresses-do-not-match-the-areas}
 
-`/health/mood-journal`は「心」、`/health/menopause`は「ライフステージ」のエリアにあります。URLの接頭辞はエリアと一致していませんが、既存URLを守るため残しています。[7つのエリア](../domains/overview.md#why-the-addresses-do-not-match-the-areas)をご覧ください。
+`/health/mood-journal`は心の分野に、`/health/menopause`はライフステージの分野にあります。アドレスの頭の部分は、分野と合っていません。わざと、合わないままにしてあります。[七つの分野](../domains/overview.md#why-the-addresses-do-not-match-the-areas)をご覧ください。
 
-## 一覧に含めないURL
+## このリストにないもの
 
-`/search`は意図的にサイトマップから除外し、`noindex`を指定しています。サインインした本人の記録を検索する画面で、クローラーに見せる内容はありません。検索画面を検索結果に登録すると、不必要なアクセスを誘うことにもなります。
+`/search`は、わざとサイトマップに入れず、`noindex`を付けています。ログインした一人の、自分の記録を探すための画面だからです。クローラーが読むものは、そこに何もありません。検索の画面を検索エンジンに登録するのは、どうぞ探ってくださいと誘うようなものです。

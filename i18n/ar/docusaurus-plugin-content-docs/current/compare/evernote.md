@@ -1,51 +1,51 @@
 ---
 sidebar_position: 19
 title: "الانتقال من Evernote إلى LifeWell"
-description: "نقل ملاحظاتك من Evernote إلى LifeWell، والفروق والأسعار. روجعت في 2026-12-20. صُمّم Evernote للملاحظات وحدها، أما LifeWell فيحفظها إلى جانب الأشخاص."
+description: "كيفية الانتقال من Evernote إلى LifeWell، وتكلفة كل منهما في 31 ديسمبر 2026. صُمم Evernote للملاحظات وحدها، ويحفظها LifeWell إلى جانب الأشخاص."
 topics: [comparison]
 last_update:
-  date: 2026-12-20
+  date: 2026-12-31
   author: فريق LifeWell
 ---
 
 # الانتقال من Evernote إلى LifeWell
 
-يناسب Evernote من تكون الملاحظات عمله الأساسي: دفاتر واقتطاع محتوى ومسح مستندات والبحث فيها على أجهزته المختلفة.
+Evernote لمن تكون الملاحظات مهمته كلها: دفاتر، واقتطاع، ومسح المستندات ضوئيًا والبحث فيها، على كل جهاز لديك.
 
-في LifeWell الملاحظات جزء من سجل الأشخاص، وتبقى بجانب ذكرياتهم وصحتهم ومواعيدهم.
+في LifeWell، الملاحظات جزء واحد من سجل عن الأشخاص، وإلى جانبها الذكريات والصحة والمواعيد.
 
-آخر مراجعة في 2026-12-20. [مقارنة LifeWell وEvernote](https://lifewellapp.com/compare/evernote).
+آخر تحقق: 31 ديسمبر 2026. كلاهما جنبًا إلى جنب: [LifeWell وEvernote](https://lifewellapp.com/compare/evernote).
 
 ## من الدفاتر إلى الأشخاص \{#from-notebooks-to-people}
 
-1. صدّر دفاتر Evernote التي تريد الاحتفاظ بها بصيغة PDF كي تبقى لديك نسخة.
-2. [سجّل الدخول](/getting-started/first-run) وأضف الأشخاص الذين تتحدث عنهم الملاحظات في [الأشخاص](/domains/people).
-3. انقل النص إلى [الملاحظات](/domains/everyday). حذف مجلد هناك لا يحذف ما بداخله.
-4. حوّل الملاحظات المؤرخة ذات التذكير إلى [مواعيد](/features/calendar-and-appointments) مع [تذكير](/features/reminders).
-5. احتفظ بـEvernote لاقتطاع المحتوى ومسح المستندات.
+1. تُصدَّر من Evernote الدفاتر المهمة لك بصيغة PDF، لتكون لديك نسخة.
+2. [تسجيل الدخول](/getting-started/first-run)، ثم إضافة من تدور حولهم تلك الملاحظات في [الأشخاص](/domains/people).
+3. تُنسخ الملاحظات إلى [الملاحظات](/domains/everyday) في LifeWell. وحذف مجلد هناك لا يحذف الملاحظات التي فيه أبدًا.
+4. الملاحظات التي كان لها تاريخ وتذكير في Evernote تصبح [مواعيد](/features/calendar-and-appointments) مع [تذكير](/features/reminders).
+5. يبقى Evernote للاقتطاع ومسح المستندات ضوئيًا.
 
-## Evernote بجانب LifeWell \{#evernote-beside-lifewell}
+## Evernote إلى جانب LifeWell \{#evernote-beside-lifewell}
 
 | الميزة | LifeWell | Evernote |
 |---|---|---|
-| مواعيد مع تذكير | نعم | جزئياً (<a href="https://evernote.com/compare-plans" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a>) |
+| مواعيد مع تذكير | نعم | جزئيًا (<a href="https://evernote.com/compare-plans" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a>) |
 | ملاحظات | نعم | نعم (<a href="https://evernote.com/compare-plans" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a>) |
 | تنزيل بياناتك | نعم | نعم (<a href="https://evernote.com/compare-plans" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a>) |
 | تطبيق Android | نعم | نعم (<a href="https://evernote.com/compare-plans" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a>) |
-| خطة مجانية دائمة | نعم | نعم (<a href="https://evernote.com/compare-plans" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a>) |
+| خطة مجانية تبقى مجانية | نعم | نعم (<a href="https://evernote.com/compare-plans" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a>) |
 
-لم تذكر صفحة خطط Evernote سجلاً لكل شخص أو شجرة عائلة أو ذكريات أو إدخالاً صوتياً أو روابط مشاركة أو سجلات صحية أو خطة للأسرة.
+لم تذكر صفحة خطط Evernote سجلًا لكل شخص، ولا شجرة عائلة، ولا ذكريات، ولا إدخالًا بالصوت، ولا روابط مشاركة، ولا سجلات صحية، ولا خطة لأهل البيت.
 
 ## تكلفة Evernote \{#what-evernote-costs}
 
 | الخطة | السعر | المصدر |
 |---|---|---|
-| مجاني | مجاني، بحد 50 ملاحظة وجهاز واحد تتم مزامنته | <a href="https://evernote.com/compare-plans" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
-| Starter | ‎$99 سنوياً أو ‎$14.99 شهرياً؛ حتى 1,000 ملاحظة و3 أجهزة | <a href="https://evernote.com/compare-plans" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
-| Advanced | ‎$249.99 سنوياً أو ‎$24.99 شهرياً | <a href="https://evernote.com/compare-plans" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
+| Free | مجاني، مع 50 ملاحظة وجهاز واحد للمزامنة | <a href="https://evernote.com/compare-plans" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
+| Starter | ‎$99 سنويًا، أو ‎$14.99 شهريًا؛ حتى 1,000 ملاحظة وثلاثة أجهزة | <a href="https://help.evernote.com/hc/en-us/articles/46317642175763-Discontinuing-Evernote-Personal-Professional-Introducing-Starter-Advanced-FAQ" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
+| Advanced | ‎$249.99 سنويًا، أو ‎$24.99 شهريًا | <a href="https://help.evernote.com/hc/en-us/articles/46317642175763-Discontinuing-Evernote-Personal-Professional-Introducing-Starter-Advanced-FAQ" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
 
-لا تذكر صفحة الخطط التي راجعناها سعر Teams، لذلك لا ننسب إليه سعراً هنا.
+لا تذكر صفحة الخطط التي راجعناها سعرًا لخطة Teams، ولذلك لا تنسب إليها هذه المقارنة سعرًا.
 
-أسعار LifeWell في [صفحة الخطط](https://lifewellapp.com/plans).
+أسعار LifeWell: [صفحة الخطط](https://lifewellapp.com/plans).
 
-مصدر خطط Evernote: <a href="https://evernote.com/" target="_blank" rel="noopener noreferrer nofollow">موقع Evernote</a>.
+خطط Evernote من المصدر: <a href="https://evernote.com/" target="_blank" rel="noopener noreferrer nofollow">موقع Evernote</a>.

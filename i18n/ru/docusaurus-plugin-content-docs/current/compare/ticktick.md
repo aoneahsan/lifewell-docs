@@ -1,50 +1,50 @@
 ---
 sidebar_position: 21
 title: Переход с TickTick на LifeWell
-description: "Как перейти с TickTick на LifeWell, чем они различаются и сколько стоят. Проверено 20 декабря 2026 г. TickTick объединяет задачи, привычки и календарь; в LifeWell нет списка задач."
+description: "Как перейти с TickTick на LifeWell и сколько стоят оба. Проверено 31 декабря 2026 г. TickTick — дела, привычки и календарь; в LifeWell списка дел нет."
 topics: [comparison]
 last_update:
-  date: 2026-12-20
+  date: 2026-12-31
   author: Команда LifeWell
 ---
 
 # Переход с TickTick на LifeWell
 
-TickTick объединяет задачи, привычки и календарь на разных устройствах. Есть бесплатный план и годовой Premium. В LifeWell списка задач нет.
+TickTick собирает дела, привычки и календарь в одном приложении на всех платформах: бесплатно или по годовой подписке Premium. В LifeWell списка дел нет.
 
-Календарь LifeWell связан с людьми, а рядом с ними хранятся воспоминания, дерево и сведения о здоровье.
+Календарь LifeWell — для людей, которые в нём есть, а рядом с этими людьми — воспоминания, лекарства и место на дереве.
 
-Последняя проверка: 20 декабря 2026 г. Сравнение по пунктам: [LifeWell и TickTick](https://lifewellapp.com/compare/ticktick).
+Последняя проверка: 31 декабря 2026 г. Оба по пунктам: [LifeWell и TickTick](https://lifewellapp.com/compare/ticktick).
 
-## Как пользоваться TickTick вместе с LifeWell
+## Как пользоваться TickTick и LifeWell вместе
 
 1. [Войдите](/getting-started/first-run).
-2. Найдите в TickTick списки о семье — лекарства родителя, встречи ребёнка — и добавьте людей в раздел [«Люди»](/domains/people).
-3. Датированные пункты семейного списка перенесите в [календарь](/features/calendar-and-appointments) LifeWell. На странице месяца они будут рядом с другими событиями журнала.
-4. Если список состоял из чьих-то лекарств, внесите их в раздел [«Здоровье»](/domains/health) с дозой, расписанием и [напоминанием](/features/reminders).
-5. Привычки и задачи оставьте в TickTick.
+2. Найдите в TickTick списки, которые на самом деле о семье, — мамины лекарства, визиты ребёнка к врачу — и добавьте этих людей в разделе [Люди](/domains/people).
+3. Перенесите всё, у чего в семейном списке есть дата, в [календарь](/features/calendar-and-appointments) LifeWell. На виде за месяц это стоит рядом с днями рождения, днями цикла и лекарствами.
+4. Если список был чьими-то лекарствами, внесите их в раздел [Здоровье](/domains/health), с дозой, расписанием и [напоминанием](/features/reminders).
+5. Привычки и дела остаются в TickTick.
 
 ## TickTick рядом с LifeWell
 
 | Возможность | LifeWell | TickTick |
 |---|---|---|
-| Сказать вслух, чтобы сохранилась запись | Да | Частично (<a href="https://ticktick.com/about/upgrade" target="_blank" rel="noopener noreferrer nofollow">страница планов</a>) |
-| Встречи с напоминанием | Да | Частично (<a href="https://ticktick.com/about/upgrade" target="_blank" rel="noopener noreferrer nofollow">страница планов</a>) |
-| Заметки | Да | Частично (<a href="https://ticktick.com/about/upgrade" target="_blank" rel="noopener noreferrer nofollow">страница планов</a>) |
-| Приложение Android | Да | Частично (<a href="https://ticktick.com/about/upgrade" target="_blank" rel="noopener noreferrer nofollow">страница планов</a>) |
-| Бесплатный план без срока окончания | Да | Да (<a href="https://ticktick.com/about/upgrade" target="_blank" rel="noopener noreferrer nofollow">страница планов</a>) |
+| Скажите вслух, и это запишется | Да | Частично (<a href="https://ticktick.com/about/upgrade" target="_blank" rel="noopener noreferrer nofollow">страница продукта</a>) |
+| Встречи с напоминанием | Да | Частично (<a href="https://ticktick.com/about/upgrade" target="_blank" rel="noopener noreferrer nofollow">страница продукта</a>) |
+| Заметки | Да | Частично (<a href="https://ticktick.com/about/upgrade" target="_blank" rel="noopener noreferrer nofollow">страница продукта</a>) |
+| Приложение для Android | Да | Частично (<a href="https://ticktick.com/about/upgrade" target="_blank" rel="noopener noreferrer nofollow">страница продукта</a>) |
+| Бесплатный план, который остаётся бесплатным | Да | Да (<a href="https://ticktick.com/about/upgrade" target="_blank" rel="noopener noreferrer nofollow">страница продукта</a>) |
 
-На странице планов TickTick не были заявлены отдельный журнал для каждого человека, семейное дерево, воспоминания, общие ссылки, сведения о здоровье, скачивание данных или семейный план.
+На странице подписки TickTick ничего не сказано о записях о каждом человеке, семейном дереве, воспоминаниях, ссылках для других, записях о здоровье, скачивании своих данных и плане на всю семью.
 
-Записи, созданные через Speak it, остаются личными, пока вы их не удалите.
+Аудиозаписи, сделанные через «Сказать вслух», остаются только у вас, пока вы их не удалите.
 
 ## Цены TickTick
 
 | План | Цена | Источник |
 |---|---|---|
-| Free | Бесплатно, 9 списков и 99 задач в каждом | <a href="https://ticktick.com/about/upgrade" target="_blank" rel="noopener noreferrer nofollow">страница планов</a> |
-| Premium | $49.99 в год | <a href="https://ticktick.com/about/upgrade" target="_blank" rel="noopener noreferrer nofollow">страница планов</a> |
+| Free | Бесплатно (9 списков, по 99 дел в каждом) | <a href="https://ticktick.com/about/upgrade" target="_blank" rel="noopener noreferrer nofollow">страница продукта</a> |
+| Premium | 49,99 $ в год | <a href="https://ticktick.com/about/upgrade" target="_blank" rel="noopener noreferrer nofollow">страница продукта</a> |
 
 Цены LifeWell — на [странице планов](https://lifewellapp.com/plans).
 
-Страница TickTick: <a href="https://ticktick.com/" target="_blank" rel="noopener noreferrer nofollow">ticktick.com</a>.
+Страница подписки TickTick: <a href="https://ticktick.com/" target="_blank" rel="noopener noreferrer nofollow">ticktick.com</a>.

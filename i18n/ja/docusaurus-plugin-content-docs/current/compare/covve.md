@@ -1,48 +1,48 @@
 ---
 sidebar_position: 16
 title: CovveからLifeWellへ移る
-description: "CovveからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。Covve は名刺を読み取り、LifeWell は家族と友人を残します。"
+description: "CovveからLifeWellへ移る手順と料金。2026年12月31日確認。Covveは名刺を読み取り、LifeWellは家族と友人を残します。"
 topics: [comparison]
 last_update:
-  date: 2026-12-20
-  author: The LifeWell team
+  date: 2026-12-31
+  author: LifeWellチーム
 ---
 
 # CovveからLifeWellへ移る
 
-Covveは、イベントから名刺を何枚も持ち帰る人のためのアプリです。名刺の読み取り、タグ付け、エクスポートができ、座席ごとの月額・年額料金があります。
+Covveは、イベントから名刺の束を持って帰る人に向いています。名刺を読み取り、タグを付け、エクスポートします。料金は一席ごとで、月払いと年払いがあります。
 
-LifeWellで記録するのは見込み客ではない人たちです。家族や友人の思い出、家系図、健康を無料の記録にまとめます。
+LifeWellに残すのは、見込み客ではない人たちです。家族と友人を、その思い出、家系図、薬と一緒に、一つの無料の記録に残します。
 
-最終確認日：2026-12-20。詳しい比較は[LifeWellとCovve](https://lifewellapp.com/compare/covve)をご覧ください。
+最終確認：2026年12月31日。詳しい比較は[LifeWellとCovve](https://lifewellapp.com/compare/covve)にあります。
 
-## Covveから私的な連絡先を移す
+## Covveから、個人の連絡先を移す
 
-1. Covveからスマートフォンの連絡先かExcelにエクスポートします。どちらも価格ページに記載されています。その後[LifeWellにサインイン](/getting-started/first-run)します。
-2. 表計算ファイルをCSVとして保存し、[人](/domains/people)のインポートページで選びます。取り込まれるのは名前だけで、保存前に一覧を確認できます。見込み客は含めないでください。
-3. Androidでは、電話番号欄の横の「連絡先」ボタンで端末の番号を入力できます。LifeWellが読むのは選んだ連絡先だけです。
-4. Covveのメモは各人物の記録か[メモ](/domains/everyday)に書き写します。
-5. 友人との予定は[カレンダー](/features/calendar-and-appointments)に入れ、必要なら[リマインダー](/features/reminders)を付けます。
-6. 名刺の読み取りにはCovveを使い続けてください。
+1. Covveから、スマートフォンの連絡先かExcelにエクスポートします。どちらも料金ページに載っている機能です。それから[LifeWellにログイン](/getting-started/first-run)します。
+2. 表をCSVで保存し、[人物](/domains/people)の取り込みのページで選びます。残すのは名前だけで、保存する前に一覧が出ます。見込み客は外してください。
+3. Androidでは、電話番号の欄の横にある「連絡先」のボタンで、スマートフォンから番号を入れられます。LifeWellが読み取るのは、選んだ連絡先だけです。
+4. Covveのメモは、それぞれの人の記録か[メモ](/domains/everyday)に書きます。
+5. 友人との約束は[カレンダー](/features/calendar-and-appointments)に入れます。必要なら[リマインダー](/features/reminders)も付けられます。
+6. 名刺の読み取りには、Covveを使い続けてください。
 
-## CovveとLifeWellの比較
+## CovveとLifeWell
 
 | 機能 | LifeWell | Covve |
 |---|---|---|
-| 生活に関わる人物ごとの記録 | あり | あり（<a href="https://www.covve.com/pricing" target="_blank" rel="noopener noreferrer nofollow">出典</a>） |
-| メモ | あり | あり（<a href="https://www.covve.com/pricing" target="_blank" rel="noopener noreferrer nofollow">出典</a>） |
-| 自分のデータをダウンロード | あり | あり（<a href="https://www.covve.com/pricing" target="_blank" rel="noopener noreferrer nofollow">出典</a>） |
+| 大切な人ごとの記録 | あり | あり（<a href="https://www.covve.com/pricing" target="_blank" rel="noopener noreferrer nofollow">相手のページ</a>） |
+| メモ | あり | あり（<a href="https://www.covve.com/pricing" target="_blank" rel="noopener noreferrer nofollow">相手のページ</a>） |
+| 自分のデータをダウンロードできる | あり | あり（<a href="https://www.covve.com/pricing" target="_blank" rel="noopener noreferrer nofollow">相手のページ</a>） |
 
-Covveの価格ページには、家系図、思い出、声での入力、共有リンク、予定、健康記録、Androidアプリ、無料プラン、家族向けプランへの記載がありませんでした。
+Covveの料金ページには、家系図、思い出、声での記録、共有リンク、予定、健康の記録、Androidアプリ、無料プラン、家族向けのプランの記載がありませんでした。
 
 ## Covveの料金
 
-| プラン | 価格 | 出典 |
+| プラン | 料金 | 出典 |
 |---|---|---|
-| Essential | 1座席あたり月額$9.92（年払い）、または月額$12（月払い） | <a href="https://www.covve.com/pricing" target="_blank" rel="noopener noreferrer nofollow">出典</a> |
-| Pro | 1座席あたり月額$16.59（年払い）、または月額$20（月払い） | <a href="https://www.covve.com/pricing" target="_blank" rel="noopener noreferrer nofollow">出典</a> |
-| Enterprise | 金額の記載なし（見積もりのみ） | <a href="https://www.covve.com/pricing" target="_blank" rel="noopener noreferrer nofollow">出典</a> |
+| Essential | 一席あたり月$9.92（年払い）、または一席あたり月$12（毎月払い） | <a href="https://www.covve.com/pricing" target="_blank" rel="noopener noreferrer nofollow">相手のページ</a> |
+| Pro | 一席あたり月$16.59（年払い）、または一席あたり月$20（毎月払い） | <a href="https://www.covve.com/pricing" target="_blank" rel="noopener noreferrer nofollow">相手のページ</a> |
+| Enterprise | 料金の記載なし（見積もりのみ） | <a href="https://www.covve.com/pricing" target="_blank" rel="noopener noreferrer nofollow">相手のページ</a> |
 
-無料プランを含むLifeWellの料金は[プランページ](https://lifewellapp.com/plans)にあります。
+LifeWellの料金は、Freeプランも含めて：[プランのページ](https://lifewellapp.com/plans)。
 
-Covveの価格情報：<a href="https://www.covve.com/" target="_blank" rel="noopener noreferrer nofollow">CovveのWebサイト</a>。
+Covve自身の料金ページ：<a href="https://www.covve.com/" target="_blank" rel="noopener noreferrer nofollow">Covveのサイト</a>。

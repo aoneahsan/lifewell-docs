@@ -5,16 +5,16 @@ keywords: [lifewell api, lifewell rest api, openapi, api pagination, next_cursor
 topics: [developers, api, reference]
 sidebar_position: 3
 last_update:
-  date: 2026-11-19
+  date: 2026-12-26
   author: The LifeWell team
 sidebar_label: "The LifeWell API"
 ---
 
 # The LifeWell API
 
-The LifeWell API is a REST API at one base address. Every route, field and error it has is described in a
+The LifeWell API is a REST API at one base address. Every route and field it has is described in a
 machine-readable OpenAPI file, and that file — not this page — is the reference. This page tells you where
-it is, how to read it, and the two rules every list follows.
+it is, how to read it, and the rules every route follows.
 
 ## What is the base address?
 
@@ -22,35 +22,37 @@ it is, how to read it, and the two rules every list follows.
 https://mednqghfhaazsikbmtiz.supabase.co/functions/v1/api/v1
 ```
 
-The `v1` at the end is the API's version. Every request needs a token or an app connection — see
-[Authentication](./authentication.md).
+The `v1` at the end is the API's version. Every request needs an access key or an app connection — see
+[Authentication](./authentication.md). Call it from a script or a server: a request from a page on another website
+is refused.
 
 ```bash
-curl -H "Authorization: Bearer $LIFEWELL_TOKEN" \
-  https://mednqghfhaazsikbmtiz.supabase.co/functions/v1/api/v1/openapi.json
+curl -H "Authorization: Bearer $LIFEWELL_KEY" \
+  https://mednqghfhaazsikbmtiz.supabase.co/functions/v1/api/v1/token
 ```
+
+`/v1/token` is a good first request: it says which scopes the key has, and any key may ask it. With the scope
+`account:read`, `/v1/account` answers with your name, your plan and your language.
 
 ## Where is the full reference?
 
 | File | Address | Read it with |
 |---|---|---|
 | OpenAPI 3.1, JSON | [`/v1/openapi.json`](https://mednqghfhaazsikbmtiz.supabase.co/functions/v1/api/v1/openapi.json) | Any OpenAPI tool: Swagger UI, Redocly, Postman, Insomnia, or a client generator |
-| The same, as Markdown | [`/v1/openapi.md`](https://mednqghfhaazsikbmtiz.supabase.co/functions/v1/api/v1/openapi.md) | A browser, a text editor, or an AI assistant you paste it into |
+| The same, as Markdown, with the webhook events of each part | [`/v1/openapi.md`](https://mednqghfhaazsikbmtiz.supabase.co/functions/v1/api/v1/openapi.md) | A browser, a text editor, or an AI assistant you paste it into |
 
-Both are built from the same source as the API itself, so they cannot describe a route that does not exist
-or miss one that does. A page per resource on this site will be generated from the same file; until then,
-the file is where the detail lives.
+Neither needs a key. Both are built from the same source as the API itself, so they cannot describe a route that
+does not exist or miss one that does. There is no page per resource on this site; the file is where the detail
+lives.
 
 ## How do I read the OpenAPI file?
 
-Four parts of it answer most questions:
+Three parts of it answer most questions:
 
-- **`paths`** — every route, its method, and which scope it needs.
+- **`paths`** — every route, its method, which scope it needs, and the filters and orders a list takes.
 - **`components.schemas`** — every field a response can carry, with its type. A field that is not listed
   there is never sent.
-- **`components.securitySchemes`** — the two ways in: a bearer access token, and OAuth.
-- **The error responses** — every `code` the [error envelope](./authentication.md#what-does-an-error-look-like)
-  can carry, route by route.
+- **`components.securitySchemes`** — the two ways in: an access key, and OAuth.
 
 The parts of your record the API reaches, and which fields of each, are exactly the ones the file lists.
 Anything absent from it is not reachable, by design.
@@ -59,12 +61,19 @@ Anything absent from it is not reachable, by design.
 
 Every list is cut into pages:
 
-- **20 rows a page** by default, and **50 at most**.
-- A page that has more after it carries a `next_cursor`. Send that value back to get the next page.
-- A page with no `next_cursor` is the last one.
+- **20 rows a page** by default, and **50 at most**. `limit` sets the number.
+- A page that has more after it carries a `next_cursor`, under `meta`. Send that value back as `cursor` to get the
+  next page.
+- On the last page `next_cursor` is `null`.
 
 A cursor is a bookmark, not a page number, so a row added while you are reading does not shift everything
-by one. The parameter names for the page size and the cursor are in the OpenAPI file, on each list route.
+by one.
+
+## How do I retry without adding something twice?
+
+Send an `Idempotency-Key` header, any unique string of up to 128 characters, with a request that adds something. If
+the answer never reached you, send the same request with the same key again within 24 hours: you get the first
+record back, and nothing is added twice. The same key with a different body is refused with `409`.
 
 ## What about rate limits and errors?
 

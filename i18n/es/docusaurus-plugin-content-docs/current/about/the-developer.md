@@ -8,14 +8,14 @@ sidebar_position: 1
 
 # Quién crea LifeWell \{#who-builds-lifewell}
 
-**El equipo LifeWell** crea y mantiene LifeWell y esta documentación.
+**El equipo de LifeWell** crea y mantiene LifeWell y esta documentación.
 
 El equipo habla con claridad sobre los límites del producto:
 
-- **Las preguntas llegan a una sola bandeja**, donde el equipo LifeWell lee todos los mensajes.
-- **No todo está construido.** Varias páginas de esta documentación lo dicen sin rodeos. Es mejor que describir
-  algo que no existe.
-- **No hay un calendario prometido.** Cuando algo está previsto, la documentación dice «previsto» en vez de «pronto».
+- **Las preguntas llegan a una sola bandeja de entrada**, y el equipo de LifeWell lee todo lo que se envía allí.
+- **No todo está construido.** Varias cosas de esta documentación dicen claramente que no lo están, y eso es mejor que una página que describe algo que no
+  existe.
+- **No hay fechas previstas.** Donde algo no está construido, esta documentación dice *no está construido* y no *pronto*.
 
 ## Contacto \{#contact}
 

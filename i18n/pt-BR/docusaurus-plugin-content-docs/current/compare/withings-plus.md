@@ -1,47 +1,47 @@
 ---
 sidebar_position: 30
 title: Migrar do Withings+ para o LifeWell
-description: "Como migrar do Withings+ para o LifeWell, as diferenças entre eles e quanto custam. Verificado em 2026-12-20. O Withings+ transforma leituras de balanças e relógios Withings em notas diárias."
+description: "Como migrar do Withings+ para o LifeWell e os preços de cada um, conferidos em 31/12/2026. Ele transforma as medições em pontuações diárias."
 topics: [comparison]
 last_update:
-  date: 2026-12-20
+  date: 2026-12-31
   author: Equipe LifeWell
 ---
 
 # Migrar do Withings+ para o LifeWell
 
-O Withings+ complementa as balanças e os relógios da Withings. Ele transforma as medições desses dispositivos em pontuações diárias, oferece um assistente de saúde e gera um PDF para uma teleconsulta.
+O Withings+ funciona sobre as balanças e os relógios da Withings. Ele transforma as medições deles em pontuações diárias, acrescenta um assistente de saúde e gera um PDF para uma teleconsulta.
 
-O LifeWell é para quem registra as informações manualmente e não precisa desses aparelhos. Os registros de saúde ficam junto das pessoas e das memórias da sua vida.
+O LifeWell é para quem registra à mão e não tem nenhum desses dispositivos, com a saúde guardada ao lado das pessoas e das memórias da sua vida.
 
-Última verificação: 2026-12-20. Compare em [LifeWell e Withings+](https://lifewellapp.com/compare/withings-plus).
+Conferido pela última vez em 31/12/2026. Compare os dois em [LifeWell e Withings+](https://lifewellapp.com/compare/withings-plus).
 
-## Se você vai deixar de usar os aparelhos
+## Se você vai deixar os dispositivos
 
-1. Primeiro, baixe o relatório de saúde em PDF do Withings para guardar suas medições.
-2. [Entre no LifeWell](/getting-started/first-run).
-3. Registre manualmente as medições importantes para você. Peso, pressão arterial e frequência cardíaca têm registros próprios em [Saúde](/domains/health). O LifeWell não recebe dados de balanças ou relógios.
-4. Coloque a teleconsulta no [calendário](/features/calendar-and-appointments), como qualquer outro compromisso.
-5. Ainda usa os aparelhos? Continue com o aplicativo gratuito da Withings. O LifeWell não oferece aconselhamento médico.
+1. Primeiro, baixe da Withings o relatório de saúde em PDF, para que suas medições fiquem guardadas.
+2. [Entre na sua conta](/getting-started/first-run).
+3. Digite à mão as medições que importam para você. Peso, pressão arterial e frequência cardíaca têm, cada um, um acompanhamento em [Saúde](/domains/health), e o LifeWell não lê nada de uma balança nem de um relógio.
+4. Uma teleconsulta vai para o [calendário](/features/calendar-and-appointments) como qualquer outro compromisso.
+5. Ainda usa os dispositivos? Mantenha o aplicativo gratuito da Withings. O LifeWell não é aconselhamento médico.
 
-## Withings+ e LifeWell lado a lado
+## Withings+ ao lado do LifeWell
 
 | Recurso | LifeWell | Withings+ |
 |---|---|---|
-| Registrar medicamentos, condições e resultados | Sim | Parcialmente (<a href="https://www.withings.com/us/en/withings-plus" target="_blank" rel="noopener noreferrer nofollow">página deles</a>) |
-| Baixar seus próprios dados | Sim | Parcialmente (<a href="https://www.withings.com/us/en/withings-plus" target="_blank" rel="noopener noreferrer nofollow">página deles</a>) |
-| Plano gratuito permanente | Sim | Sim (<a href="https://www.withings.com/us/en/withings-plus" target="_blank" rel="noopener noreferrer nofollow">página deles</a>) |
-| Um plano para a família | Sim | Parcialmente (<a href="https://www.withings.com/us/en/withings-plus" target="_blank" rel="noopener noreferrer nofollow">página deles</a>) |
+| Guarda medicamentos, condições e resultados | Sim | Em parte (<a href="https://www.withings.com/us/en/withings-plus" target="_blank" rel="noopener noreferrer nofollow">página do produto</a>) |
+| Permite baixar seus próprios dados | Sim | Em parte (<a href="https://www.withings.com/us/en/withings-plus" target="_blank" rel="noopener noreferrer nofollow">página do produto</a>) |
+| Um plano grátis que continua grátis | Sim | Sim (<a href="https://www.withings.com/us/en/withings-plus" target="_blank" rel="noopener noreferrer nofollow">página do produto</a>) |
+| Um plano para a família | Sim | Sim (<a href="https://www.withings.com/us/en/withings-plus" target="_blank" rel="noopener noreferrer nofollow">página do produto</a>) |
 
-A página do Withings+ não mencionava registro por pessoa, árvore genealógica, memórias, ditado, links de compartilhamento, compromissos, notas ou aplicativo para Android.
+A página do Withings+ não mencionava um registro por pessoa, uma árvore genealógica, memórias, registro por voz, links de compartilhamento, compromissos, notas ou um aplicativo Android.
 
 ## Quanto a Withings cobra
 
 | Plano | Preço | Fonte |
 |---|---|---|
-| Aplicativo Withings | Gratuito (versão gratuita indicada na tabela comparativa) | <a href="https://www.withings.com/us/en/withings-plus" target="_blank" rel="noopener noreferrer nofollow">página deles</a> |
-| Withings+ | US$ 9,95 por mês (ou US$ 99,50 por ano; primeiro mês gratuito para novos assinantes) | <a href="https://www.withings.com/us/en/withings-plus" target="_blank" rel="noopener noreferrer nofollow">página deles</a> |
+| Aplicativo Withings | Grátis (plano grátis mostrado na tabela comparativa) | <a href="https://www.withings.com/us/en/withings-plus" target="_blank" rel="noopener noreferrer nofollow">página do produto</a> |
+| Withings+ | US$ 9,95 por mês (ou US$ 99,50/ano; primeiro mês grátis para novos assinantes) | <a href="https://www.withings.com/us/en/withings-plus" target="_blank" rel="noopener noreferrer nofollow">página do produto</a> |
 
-Você não precisa comprar nenhum aparelho para usar o LifeWell. Consulte a [página de planos](https://lifewellapp.com/plans).
+Para usar o LifeWell, não é preciso comprar nenhum dispositivo. Os planos dele: a [página de planos](https://lifewellapp.com/plans).
 
-Página do Withings+: <a href="https://www.withings.com/us/en/withings-plus" target="_blank" rel="noopener noreferrer nofollow">site do Withings+</a>.
+A página do Withings+: <a href="https://www.withings.com/us/en/withings-plus" target="_blank" rel="noopener noreferrer nofollow">site do Withings+</a>.

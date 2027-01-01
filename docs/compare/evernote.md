@@ -1,10 +1,10 @@
 ---
 sidebar_position: 19
 title: Moving from Evernote to LifeWell
-description: "How to move from Evernote to LifeWell, and what each one costs, checked 2026-12-20. Evernote is built for notes alone; LifeWell keeps them beside people."
+description: "How to move from Evernote to LifeWell, and what each one costs, checked 2026-12-31. Evernote is built for notes alone; LifeWell keeps them beside people."
 topics: [comparison]
 last_update:
-  date: 2026-12-20
+  date: 2026-12-31
   author: The LifeWell team
 ---
 
@@ -14,7 +14,7 @@ Evernote is for when notes are the whole job: notebooks, clipping, scanning and 
 
 In LifeWell, notes are one part of a record about people. Memories, health and appointments are kept beside them.
 
-Last checked 2026-12-20. Both side by side: [LifeWell and Evernote](https://lifewellapp.com/compare/evernote).
+Last checked 2026-12-31. Both side by side: [LifeWell and Evernote](https://lifewellapp.com/compare/evernote).
 
 ## From notebooks to people
 
@@ -41,8 +41,8 @@ Evernote's plans page did not mention a record per person, a family tree, memori
 | Plan | Price | Source |
 |---|---|---|
 | Free | Free, with 50 notes and one synced device | <a href="https://evernote.com/compare-plans" target="_blank" rel="noopener noreferrer nofollow">their page</a> |
-| Starter | $99 a year, or $14.99 a month; up to 1,000 notes and three devices | <a href="https://evernote.com/compare-plans" target="_blank" rel="noopener noreferrer nofollow">their page</a> |
-| Advanced | $249.99 a year, or $24.99 a month | <a href="https://evernote.com/compare-plans" target="_blank" rel="noopener noreferrer nofollow">their page</a> |
+| Starter | $99 a year, or $14.99 a month; up to 1,000 notes and three devices | <a href="https://help.evernote.com/hc/en-us/articles/46317642175763-Discontinuing-Evernote-Personal-Professional-Introducing-Starter-Advanced-FAQ" target="_blank" rel="noopener noreferrer nofollow">their page</a> |
+| Advanced | $249.99 a year, or $24.99 a month | <a href="https://help.evernote.com/hc/en-us/articles/46317642175763-Discontinuing-Evernote-Personal-Professional-Introducing-Starter-Advanced-FAQ" target="_blank" rel="noopener noreferrer nofollow">their page</a> |
 
 The checked plan page does not state a Teams price, so this comparison does not assign one.
 

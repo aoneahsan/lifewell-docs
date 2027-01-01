@@ -1,47 +1,47 @@
 ---
 sidebar_position: 25
 title: Migrar do MyTherapy para o LifeWell
-description: "Como migrar do MyTherapy para o LifeWell, as diferenças e os preços de cada um. Conferido em 20/12/2026. O MyTherapy lembra suas doses; o LifeWell guarda pessoas e momentos também."
+description: "Como migrar do MyTherapy para o LifeWell e os preços de cada um, conferidos em 31/12/2026. Um lembra das doses; o outro guarda também pessoas e momentos."
 topics: [comparison]
 last_update:
-  date: 2026-12-20
+  date: 2026-12-31
   author: Equipe LifeWell
 ---
 
 # Migrar do MyTherapy para o LifeWell
 
-O MyTherapy oferece gratuitamente lembretes de medicamentos e um diário de doses, financiados por parceiros como empresas farmacêuticas. Também cria relatório de saúde e plano de medicamentos para o médico.
+O MyTherapy oferece de graça lembretes de medicamentos e um diário das doses tomadas, pagos por parceiros como empresas farmacêuticas, com um relatório de saúde e um plano de medicamentos para o seu médico.
 
-O LifeWell mantém os medicamentos junto dos registros da pessoa: memórias, árvore familiar e o restante da vida.
+O LifeWell mantém o registro de medicamentos junto da pessoa: as memórias dela, a árvore genealógica e tudo o mais que você guarda sobre a sua vida.
 
-Última conferência: 20/12/2026. Veja [LifeWell e MyTherapy](https://lifewellapp.com/compare/mytherapy) com fontes.
+Conferido pela última vez em 31/12/2026. Os dois, com as fontes: [LifeWell e MyTherapy](https://lifewellapp.com/compare/mytherapy).
 
 ## Do plano do MyTherapy para o LifeWell
 
-1. Crie o relatório de saúde e o plano de medicamentos no MyTherapy. Eles servirão de referência.
-2. [Entre no LifeWell](/getting-started/first-run) e cadastre cada medicamento em [Saúde](/domains/health), com dose e horários. As doses realmente tomadas também são registradas ali.
-3. Coloque as consultas no [calendário](/features/calendar-and-appointments), cada uma com perguntas a fazer.
-4. Pressão arterial, glicemia e peso, que o MyTherapy ajudava a lembrar, têm acompanhamentos próprios em [Saúde](/domains/health).
-5. Guarde o código de uso único do MyTherapy se seu médico consulta o plano por ele. O LifeWell não envia nada ao sistema do médico nem oferece aconselhamento médico.
+1. Gere no MyTherapy o relatório de saúde e o plano de medicamentos. É dessa lista que você vai copiar.
+2. [Entre na sua conta](/getting-started/first-run) e adicione cada medicamento, com a dose e os horários, em [Saúde](/domains/health). As doses que você toma de fato também ficam registradas ali. O LifeWell não toca alarme para uma dose: um medicamento que você marca avisa [na caixa de entrada do LifeWell](/features/reminders).
+3. As consultas médicas vão para o [calendário](/features/calendar-and-appointments), cada uma com uma lista de verificação das perguntas que você quer fazer.
+4. As medições de que o MyTherapy lembrava você (pressão arterial, glicemia, peso) têm, cada uma, um acompanhamento próprio em [Saúde](/domains/health).
+5. Mantenha o código de uso único do MyTherapy se é assim que seu médico lê o seu plano. O LifeWell não envia nada ao sistema do seu médico e não é aconselhamento médico.
 
 ## MyTherapy e LifeWell
 
 | Recurso | LifeWell | MyTherapy |
 |---|---|---|
-| Página compartilhada com alguém sem conta | Sim | Parcialmente (<a href="https://www.mytherapyapp.com/" target="_blank" rel="noopener noreferrer nofollow">página oficial</a>) |
-| Compromissos com lembrete | Sim | Sim (<a href="https://www.mytherapyapp.com/" target="_blank" rel="noopener noreferrer nofollow">página oficial</a>) |
-| Medicamentos, condições e resultados guardados | Sim | Sim (<a href="https://www.mytherapyapp.com/" target="_blank" rel="noopener noreferrer nofollow">página oficial</a>) |
-| Download dos próprios dados | Sim | Parcialmente (<a href="https://www.mytherapyapp.com/" target="_blank" rel="noopener noreferrer nofollow">página oficial</a>) |
-| Plano gratuito permanente | Sim | Sim (<a href="https://www.mytherapyapp.com/" target="_blank" rel="noopener noreferrer nofollow">página oficial</a>) |
+| Compartilha uma página com alguém sem conta | Sim | Em parte (<a href="https://www.mytherapyapp.com/" target="_blank" rel="noopener noreferrer nofollow">página do produto</a>) |
+| Compromissos com lembrete | Sim | Sim (<a href="https://www.mytherapyapp.com/" target="_blank" rel="noopener noreferrer nofollow">página do produto</a>) |
+| Guarda medicamentos, condições e resultados | Sim | Sim (<a href="https://www.mytherapyapp.com/" target="_blank" rel="noopener noreferrer nofollow">página do produto</a>) |
+| Permite baixar seus próprios dados | Sim | Em parte (<a href="https://www.mytherapyapp.com/" target="_blank" rel="noopener noreferrer nofollow">página do produto</a>) |
+| Um plano grátis que continua grátis | Sim | Sim (<a href="https://www.mytherapyapp.com/" target="_blank" rel="noopener noreferrer nofollow">página do produto</a>) |
 
-A página inicial do MyTherapy não mencionava registro por pessoa, árvore de família, memórias, entrada por voz, notas, aplicativo Android ou plano familiar.
+A página inicial do MyTherapy não mencionava um registro por pessoa, uma árvore genealógica, memórias, registro por voz, notas, um aplicativo Android ou um plano para a família.
 
 ## Preço
 
 | Plano | Preço | Fonte |
 |---|---|---|
-| MyTherapy | Gratuito para sempre, financiado por parceiros como empresas farmacêuticas | <a href="https://www.mytherapyapp.com/" target="_blank" rel="noopener noreferrer nofollow">página oficial</a> |
+| MyTherapy | Sempre grátis; financiado por parceiros como empresas farmacêuticas | <a href="https://www.mytherapyapp.com/" target="_blank" rel="noopener noreferrer nofollow">página do produto</a> |
 
-O LifeWell também tem plano gratuito; veja os demais na [página de planos](https://lifewellapp.com/plans).
+O LifeWell também tem um plano gratuito; os outros estão na [página de planos](https://lifewellapp.com/plans).
 
-Fonte: <a href="https://www.mytherapyapp.com/" target="_blank" rel="noopener noreferrer nofollow">site do MyTherapy</a>.
+Na fonte: <a href="https://www.mytherapyapp.com/" target="_blank" rel="noopener noreferrer nofollow">site do MyTherapy</a>.

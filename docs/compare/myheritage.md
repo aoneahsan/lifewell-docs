@@ -1,10 +1,10 @@
 ---
 sidebar_position: 4
 title: Moving from MyHeritage to LifeWell
-description: "How to move from MyHeritage to LifeWell, and what each one costs, checked 2026-12-20. MyHeritage goes back generations; LifeWell keeps the living ones."
+description: "How to move from MyHeritage to LifeWell, and what each one costs, checked 2026-12-31. MyHeritage goes back generations; LifeWell keeps the living ones."
 topics: [comparison]
 last_update:
-  date: 2026-12-20
+  date: 2026-12-31
   author: The LifeWell team
 ---
 
@@ -12,15 +12,15 @@ last_update:
 
 MyHeritage builds a large ancestral tree — free up to 250 people — and sells record matches, photo repair and colourising, and DNA matching on yearly plans. It is made for going back generations.
 
-LifeWell is made for the generations who are alive now. Their memories, health and appointments sit in the same record as the tree.
+LifeWell is made for the generations who are alive now. Their memories, medicines and appointments sit in the same record as the tree.
 
-Last checked 2026-12-20. The same facts, laid out on the app: [LifeWell and MyHeritage](https://lifewellapp.com/compare/myheritage).
+Last checked 2026-12-31. The same facts, laid out on the app: [LifeWell and MyHeritage](https://lifewellapp.com/compare/myheritage).
 
 ## Moving the people you still talk to
 
 1. [Sign in to LifeWell](/getting-started/first-run).
 2. Go through your MyHeritage tree and mark who is living. Those are the people to add in [People](/domains/people). Nothing imports from MyHeritage, so a short list is the right start.
-3. Connect each one to the others, and the [tree](/domains/people) draws itself.
+3. Say how each one is related to you, and the [tree](/domains/people) draws itself.
 4. Old family photographs go into [Memories](/domains/memories) with a date and a place. The file itself is kept in your own Google Drive, not on LifeWell's servers.
 5. Matches, record hints and DNA results stay with MyHeritage.
 

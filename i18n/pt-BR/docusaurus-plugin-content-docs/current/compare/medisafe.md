@@ -1,44 +1,46 @@
 ---
 sidebar_position: 24
 title: Migrar do Medisafe para o LifeWell
-description: "Como migrar do Medisafe para o LifeWell, as diferenças e os preços de cada um. Conferido em 20/12/2026. O Medisafe gira em torno de tomar doses na hora; o LifeWell guarda um registro maior."
+description: "Como migrar do Medisafe para o LifeWell e os preços de cada um, conferidos em 31/12/2026. Lá, a dose na hora certa; aqui, um registro mais amplo."
 topics: [comparison]
 last_update:
-  date: 2026-12-20
+  date: 2026-12-31
   author: Equipe LifeWell
 ---
 
 # Migrar do Medisafe para o LifeWell
 
-O Medisafe foi criado para ajudar a tomar medicamentos no horário, com notificações para um cuidador. A página de download descreve um aplicativo gratuito, sem informar preço de plano pago para consumidores.
+O Medisafe foi feito para que os medicamentos sejam tomados na hora certa, com notificações para quem cuida da pessoa. Nos Estados Unidos, o aplicativo é gratuito para baixar e usar. Em outros países, é preciso ter uma assinatura depois de 14 dias de teste.
 
-No LifeWell, medicamentos são uma página dentro de registros mais amplos sobre pessoas, memórias e compromissos da sua vida. Os preços são públicos.
+O LifeWell mantém os medicamentos em uma página de um registro mais amplo das pessoas, das memórias e dos compromissos da sua vida, e os preços dele são públicos.
 
-Última conferência: 20/12/2026. Veja [Medisafe e LifeWell lado a lado](https://lifewellapp.com/compare/medisafe).
+Conferido pela última vez em 31/12/2026. Medisafe e LifeWell em uma só página: [LifeWell e Medisafe](https://lifewellapp.com/compare/medisafe).
 
-## Transferir uma lista de medicamentos
+## Levar uma lista de medicamentos
 
-1. Anote tudo o que o Medisafe guarda: medicamento, dose e horários.
-2. [Entre no LifeWell](/getting-started/first-run) e cadastre cada item na página de medicamentos em [Saúde](/domains/health), com dose e programação.
-3. Os [lembretes](/features/reminders) de medicamentos começam ativos. Desligue individualmente aqueles de que não precisa.
-4. Cuida de uma criança? Os medicamentos dela ficam numa lista separada, para que doses pediátricas não se misturem às dos adultos.
-5. Coloque no [calendário](/features/calendar-and-appointments) as consultas sobre medicamentos e as perguntas que quer fazer.
-6. Continue usando o Medisafe enquanto o cuidador depender das notificações dele. O LifeWell não oferece aconselhamento médico nem se conecta ao sistema do seu médico.
+1. Anote o que o Medisafe guarda para você: cada medicamento, a dose e quando você toma.
+2. [Entre no LifeWell](/getting-started/first-run) e registre cada um na página de medicamentos em [Saúde](/domains/health), com a dose e os horários.
+3. Marque *Quero lembretes deste medicamento* em cada medicamento para o qual você quer um aviso; a opção começa desativada. O aviso espera na caixa de entrada do LifeWell e [não é um alarme no seu celular](/features/reminders).
+4. Você cuida de uma criança, do seu pai ou da sua mãe? Escolha a pessoa em *Quem toma*, e o medicamento fica no registro dela, não no seu. Os medicamentos das crianças também têm uma página própria.
+5. As consultas sobre um medicamento vão para o [calendário](/features/calendar-and-appointments), com as perguntas que você quer fazer na lista de verificação.
+6. Mantenha o Medisafe enquanto você ou quem cuida de você depender das notificações dele. O LifeWell não é aconselhamento médico e não se conecta ao sistema do seu médico.
 
-## O que foi possível comparar
+## O que pudemos comparar
 
 | Recurso | LifeWell | Medisafe |
 |---|---|---|
-| Medicamentos, condições e resultados guardados | Sim | Parcialmente (<a href="https://www.medisafe.com/" target="_blank" rel="noopener noreferrer nofollow">página oficial</a>) |
-| Aplicativo Android | Sim | Sim (<a href="https://medisafe.com/download-the-app" target="_blank" rel="noopener noreferrer nofollow">página oficial</a>) |
-| Plano gratuito permanente | Sim | Sim (<a href="https://medisafe.com/download-the-app" target="_blank" rel="noopener noreferrer nofollow">página oficial</a>) |
+| Compromissos com lembrete | Sim | Em parte (<a href="https://play.google.com/store/apps/details?id=com.medisafe.android.client&hl=en_US&gl=US" target="_blank" rel="noopener noreferrer nofollow">página do produto</a>) |
+| Guarda medicamentos, condições e resultados | Sim | Em parte (<a href="https://medisafe.com/download-the-app" target="_blank" rel="noopener noreferrer nofollow">página do produto</a>) |
+| Aplicativo Android | Sim | Sim (<a href="https://medisafe.com/download-the-app" target="_blank" rel="noopener noreferrer nofollow">página do produto</a>) |
+| Um plano grátis que continua grátis | Sim | Em parte (<a href="https://play.google.com/store/apps/details?id=com.medisafe.android.client&hl=en_US&gl=US" target="_blank" rel="noopener noreferrer nofollow">página do produto</a>) |
 
-As páginas conferidas não declaravam árvore genealógica, memórias, links de compartilhamento ou plano familiar. A página de download chama o aplicativo de gratuito, mas não informa preço de um plano pago para consumidores.
+As páginas conferidas não informavam uma árvore genealógica, memórias, links de compartilhamento ou um plano para a família. O site do próprio Medisafe não cita nenhum preço, então as duas linhas abaixo vêm da página dele no Google Play.
 
-## Preços do Medisafe
+## Quanto o Medisafe custa
 
 | Plano | Preço | Fonte |
 |---|---|---|
-| Aplicativo Medisafe | Gratuito; preço de plano pago para consumidores não informado | <a href="https://medisafe.com/download-the-app" target="_blank" rel="noopener noreferrer nofollow">página oficial</a> |
+| Aplicativo Medisafe | Grátis nos Estados Unidos; em outros países, é preciso assinar depois de 14 dias de teste | <a href="https://play.google.com/store/apps/details?id=com.medisafe.android.client&hl=en_US&gl=US" target="_blank" rel="noopener noreferrer nofollow">página do produto</a> |
+| Medisafe Premium | Preço não informado (assinatura opcional) | <a href="https://play.google.com/store/apps/details?id=com.medisafe.android.client&hl=en_US&gl=US" target="_blank" rel="noopener noreferrer nofollow">página do produto</a> |
 
-Fonte: <a href="https://www.medisafe.com/" target="_blank" rel="noopener noreferrer nofollow">site do Medisafe</a>.
+Na fonte: <a href="https://www.medisafe.com/" target="_blank" rel="noopener noreferrer nofollow">site do Medisafe</a>.

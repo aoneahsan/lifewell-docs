@@ -1,51 +1,51 @@
 ---
 sidebar_position: 6
-title: Gramps Web سے LifeWell پر آنا
-description: "Gramps Web سے LifeWell پر ریکارڈ کیسے لائیں، دونوں میں کیا فرق ہے اور قیمت کیا ہے۔ 2026-12-20 کو جانچا گیا۔ Gramps Web خود ہوسٹ کیا جانے والا شجرہ نسب ہے؛ LifeWell زندہ خاندان کو رکھتا ہے۔"
+title: "‏Gramps Web سے LifeWell پر آنا"
+description: "Gramps Web سے LifeWell پر آنے کا طریقہ اور دونوں کی قیمت، 31 دسمبر 2026 کو جانچی ہوئی۔ Gramps Web اپنے سرور پر نسب نامہ ہے؛ LifeWell زندہ خاندان کا ہے۔"
 topics: [comparison]
 last_update:
-  date: 2026-12-20
-  author: LifeWell ٹیم
+  date: 2026-12-31
+  author: LifeWell کی ٹیم
 ---
 
 # Gramps Web سے LifeWell پر آنا
 
-Gramps Web خاندانی تاریخ کا مفت، کھلے ماخذ کا نظام ہے جسے آپ اپنے سرور پر چلاتے ہیں۔ یہ GEDCOM پڑھتا اور لکھتا ہے، انٹرایکٹو نقشے بناتا ہے، اور شجرے کی PDF کتابی رپورٹیں تیار کرتا ہے۔
+Gramps Web نسب نامے کا مفت، اوپن سورس نظام ہے جو آپ کے اپنے سرور پر چلتا ہے۔ یہ GEDCOM فائلیں پڑھتا اور لکھتا ہے، انٹرایکٹو چارٹ بناتا ہے، اور شجرے کی کتاب جیسی PDF رپورٹیں تیار کرتا ہے۔
 
-LifeWell اس شخص کے لیے ہے جو سرور کی دیکھ بھال نہیں کرنا چاہتا۔ یہ ہوسٹڈ ہے، Android ایپ رکھتا ہے، اور انہی لوگوں کے ساتھ یادیں، ملاقاتیں اور صحت کا ریکارڈ بھی رکھتا ہے۔
+LifeWell اُس کے لیے ہے جو سرور سنبھالنا نہ چاہے۔ یہ پہلے سے آن لائن چل رہا ہے، اس کی Android ایپ ہے، اور شجرے کے انہی لوگوں کے ساتھ ان کی یادیں، ملاقاتیں اور دوائیں رہتی ہیں۔
 
-آخری جانچ 2026-12-20 کو ہوئی۔ ماخذ کے ساتھ موازنہ: [LifeWell اور Gramps Web](https://lifewellapp.com/compare/gramps-web)۔
+آخری جانچ: 31 دسمبر 2026۔ موازنہ، ماخذ کے ساتھ: [LifeWell اور Gramps Web](https://lifewellapp.com/compare/gramps-web)۔
 
-## اپنے زیرِ انتظام سرور سے آنا {/* #leaving-a-server-you-look-after */}
+## اپنا سرور چھوڑ کر آنا \{#leaving-a-server-you-look-after}
 
-1. Gramps Web کے پورے ڈیٹا کی ایک نقل ڈاؤن لوڈ کر کے رکھیں۔ LifeWell GEDCOM نہیں پڑھتا، اس لیے وہ فائل آپ کی مکمل تحقیقی نقل رہے گی۔
+1. Gramps Web کا اپنا پورا ڈیٹا ڈاؤن لوڈ کر کے رکھیں۔ GEDCOM فائل LifeWell نہیں پڑھتا، اس لیے آپ کی تحقیق کی مکمل نقل وہی فائل رہتی ہے۔
 2. [LifeWell میں سائن اِن کریں](/getting-started/first-run)۔
-3. نام موجود ہوں تو انہیں [لوگوں](/domains/people) کے درآمد والے صفحے میں ایک نام فی سطر چسپاں کریں۔ کچھ محفوظ ہونے سے پہلے یہ ہر ملنے والے شخص کو دکھاتا ہے۔ صرف نام آتے ہیں؛ تاریخیں اور رشتے آپ کو شامل کرنا ہوتے ہیں۔
-4. لوگوں کے باہمی رشتے جوڑیں۔ [شجرہ](/domains/people) انہی روابط سے بنتا ہے۔
-5. جن تصویروں کو رکھنا چاہتے ہیں انہیں [یادوں](/domains/memories) میں شامل کریں اور ہر تصویر میں موجود لوگ نشان زد کریں، جیسے Gramps Web میں افراد کو ٹیگ کرتے تھے۔
-6. PDF کتابی رپورٹیں یا مکمل تحقیقی ڈیٹابیس چاہیے تو Gramps سرور بھی رکھیں۔
+3. نام سامنے ہوں تو انہیں [لوگ](/domains/people) کے درآمد والے صفحے پر چسپاں کریں، ہر سطر میں ایک۔ محفوظ ہونے سے پہلے سب ملے ہوئے نام دکھائے جاتے ہیں۔ صرف نام آتے ہیں — تاریخیں اور رشتے آپ کو خود شامل کرنے ہیں۔
+4. بتائیں کہ ہر شخص آپ کا کیا لگتا ہے۔ [شجرہ](/domains/people) اسی سے بنتا ہے؛ ان میں سے دو کو آپس میں جوڑنے کی کوئی اسکرین نہیں بنی۔
+5. جو تصویریں آپ کو عزیز ہیں، انہیں [یادیں](/domains/memories) بنا کر شامل کریں اور بتائیں کہ ہر ایک میں کون کون ہے — وہی کام جو Gramps Web میں لوگوں کو ٹیگ کرنا تھا۔
+6. کتاب جیسی PDF رپورٹیں یا تحقیق کا پورا ڈیٹابیس چاہیے ہو تو Gramps کا سرور رہنے دیں۔
 
-## Gramps Web اور LifeWell {/* #gramps-web-beside-lifewell */}
+## Gramps Web اور LifeWell \{#gramps-web-beside-lifewell}
 
-| خصوصیت | LifeWell | Gramps Web |
+| سہولت | LifeWell | Gramps Web |
 |---|---|---|
-| زندگی کے ہر شخص کا الگ ریکارڈ | ہاں | ہاں (<a href="https://www.grampsweb.org/features/" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a>) |
-| اپنا خاندانی شجرہ دکھانا | ہاں | ہاں (<a href="https://www.grampsweb.org/features/" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a>) |
-| تصویر، تاریخ اور جگہ والی یادیں | ہاں | جزوی طور پر (<a href="https://www.grampsweb.org/features/" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a>) |
-| بغیر اکاؤنٹ والے شخص سے صفحہ شیئر کرنا | ہاں | جزوی طور پر (<a href="https://www.grampsweb.org/features/" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a>) |
-| اپنا ڈیٹا ڈاؤن لوڈ کرنا | ہاں | ہاں (<a href="https://www.grampsweb.org/features/" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a>) |
-| ہمیشہ مفت رہنے والا پلان | ہاں | ہاں (<a href="https://www.grampsweb.org/" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a>) |
+| آپ کی زندگی کے ہر شخص کا اپنا ریکارڈ | ہاں | ہاں (<a href="https://www.grampsweb.org/features/" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a>) |
+| آپ کا خاندانی شجرہ بناتا ہے | ہاں | ہاں (<a href="https://www.grampsweb.org/features/" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a>) |
+| تصویر، تاریخ اور جگہ کے ساتھ یادیں | ہاں | کسی حد تک (<a href="https://www.grampsweb.org/features/" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a>) |
+| ایسے شخص کے ساتھ صفحہ شیئر کریں جس کا اکاؤنٹ نہیں | ہاں | کسی حد تک (<a href="https://www.grampsweb.org/features/" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a>) |
+| اپنا ڈیٹا ڈاؤن لوڈ کریں | ہاں | ہاں (<a href="https://www.grampsweb.org/features/" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a>) |
+| مفت پلان، جو مفت ہی رہتا ہے | ہاں | ہاں (<a href="https://www.grampsweb.org/" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a>) |
 
-Gramps Web کے صفحات پر بول کر اندراج، ملاقاتیں، صحت کا ریکارڈ، نوٹس، Android ایپ یا گھرانے کا پلان درج نہیں تھا۔
+Gramps Web کے صفحوں پر ان باتوں کا ذکر نہیں تھا: بول کر اندراج، ملاقاتیں، صحت کا ریکارڈ، نوٹس، Android ایپ، اور پورے گھر کا پلان۔
 
-LifeWell اپنا شجرہ چھاپ نہیں سکتا اور کتابی رپورٹ نہیں بناتا۔
+LifeWell اپنا شجرہ چھاپ نہیں سکتا، اور کتاب جیسی کوئی رپورٹ بھی نہیں بناتا۔
 
-## قیمت {/* #price */}
+## قیمت \{#price}
 
 | پلان | قیمت | ماخذ |
 |---|---|---|
-| اپنے سرور پر | مفت (مفت اور کھلا ماخذ؛ سرور آپ مہیا کرتے ہیں) | <a href="https://www.grampsweb.org/" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
+| اپنے سرور پر | مفت (اوپن سورس بھی ہے؛ سرور آپ کا اپنا) | <a href="https://www.grampsweb.org/" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
 
-LifeWell ہوسٹڈ ہے اور اس کے مفت و ادا شدہ پلان [پلانز کے صفحے](https://lifewellapp.com/plans) پر ہیں۔
+LifeWell کے لیے سرور نہیں چاہیے۔ اس کا ایک پلان مفت ہے؛ مفت اور بامعاوضہ، سب [پلانز کے صفحے](https://lifewellapp.com/plans) پر ہیں۔
 
-Gramps Web کی ویب سائٹ: <a href="https://www.grampsweb.org/" target="_blank" rel="noopener noreferrer nofollow">Gramps Web</a>۔
+Gramps Web کا پروجیکٹ: <a href="https://www.grampsweb.org/" target="_blank" rel="noopener noreferrer nofollow">Gramps Web کی ویب سائٹ</a>۔

@@ -1,7 +1,7 @@
 ---
 title: Questions fréquentes
-description: 'Réponses aux questions posées avant de confier une partie de sa vie à une application : prix, confidentialité, exportation, usage hors ligne et limites de LifeWell.'
-keywords: [questions LifeWell, LifeWell gratuit, confidentialité LifeWell, exporter mes données, supprimer un compte, places Family, contacts]
+description: 'Ce que l’on demande avant de confier sa vie à une application : prix, confidentialité, export, usage hors connexion et ce que LifeWell refuse de faire.'
+keywords: [questions LifeWell, LifeWell gratuit, confidentialité LifeWell, exporter mes données, supprimer un compte, places Family, autorisation contacts, favoris]
 topics: [faq]
 sidebar_position: 10
 ---
@@ -10,33 +10,35 @@ sidebar_position: 10
 
 ## Est-ce une application de santé ? \{#is-it-a-health-app}
 
-Non. LifeWell réunit les personnes et les moments de votre vie. Vous commencez par vous, ajoutez les proches qui comptent, puis gardez ce que vous savez d’eux et les moments partagés. Le reste accompagne votre vie. L’application compte [sept espaces](./domains/overview.md) — proches, souvenirs, quotidien et partage, puis santé, esprit et étapes de la vie autour — avec **vous** au centre. La santé n’en est qu’un espace, pas l’objectif.
+Non. LifeWell garde les personnes et les moments de votre vie au même endroit. Vous commencez par vous, vous ajoutez les personnes qui comptent, puis vous gardez ce que vous savez d’elles et les moments que vous partagez. Tout le reste est là pour vous aider à bien vivre. LifeWell compte [sept domaines](./domains/overview.md) — personnes, souvenirs, quotidien et partage, puis santé, esprit et étapes de la vie autour — avec **vous** au centre. La santé est l’un d’eux. Elle n’est pas la raison d’être de l’application.
 
-Présenter LifeWell comme un suivi de santé serait inexact.
+Présenter LifeWell comme une application de suivi de santé, c’est se tromper de produit.
 
 ## Quel est son prix ? \{#what-does-it-cost}
 
-Il existe une offre Free et deux offres payantes en dollars américains : Pro à 9,99 $ par mois ou 99,90 $ par an, Family à 8,99 $ par place et par mois ou 89,90 $ par place et par an, à partir de trois places. Les paiements par carte passent par Polar, qui encaisse en tant que revendeur et vous envoie les factures. Lorsque l’abonnement est disponible dans l’application, Google Play gère l’achat dans votre devise. Voir [Offres](./plans.md).
+Il existe une offre Free et deux offres payantes en dollars américains : Pro à 9,99 $ par mois ou 99,90 $ par an, Family à 8,99 $ par place et par mois ou 89,90 $ par place et par an, à partir de trois places. Les paiements par carte passent par Polar, qui encaisse en tant que revendeur et vous envoie les factures. Lorsque l’abonnement est disponible dans l’application, Google Play gère l’achat dans votre devise. La comparaison complète se trouve sur la page [Offres](./plans.md).
 
-**L’exportation est disponible avec toutes les offres, Free compris.** Une application qui conserve votre vie ne doit pas vous faire payer pour en récupérer une copie.
+**L’export est compris dans toutes les offres, y compris Free.** Un produit qui garde votre vie et vous fait payer pour en obtenir une copie est un produit qui tient un otage.
 
-## Que donne une place Family ? \{#what-does-a-family-seat-give-the-person-who-holds-it}
+## Que donne une place Family à la personne qui l’occupe ? \{#what-does-a-family-seat-give-the-person-who-holds-it}
 
-Les limites de l’offre Family, et rien de votre dossier. Une place ne partage ni dossier, ni entrée, ni personne, ni fichier dans aucun sens. La personne qui paie voit seulement que vous occupez une place et depuis quand. Elle ne peut l’attribuer qu’à un proche déjà relié à elle. Chacun peut y mettre fin. Si l’offre se termine, toutes les places se terminent et ce qui dépasse les limites Free passe en lecture seule. Voir [Places Family](./plans.md#family-seats).
+Les limites de l’offre Family, et rien du dossier de la personne qui paie. Une place ne partage ni dossier, ni entrée, ni personne, ni fichier, dans un sens comme dans l’autre ; la personne qui paie voit seulement que vous occupez une place et depuis quelle date. Une place ne peut aller qu’à une personne déjà en relation avec elle comme membre de la famille, chacun de vous deux peut y mettre fin, et si l’offre prend fin, toutes les places prennent fin — ce qui dépasse les limites de Free passe alors en lecture seule. Voir [Places Family](./plans.md#family-seats).
 
 ## Puis-je récupérer mon dossier ? \{#can-i-get-my-record-out}
 
 Oui. Choisissez une période et téléchargez les données du dossier en JSON ou en CSV, ou un résumé PDF. Chaque table est limitée à 5 000 lignes par export. [La page du format](./reference/export-format.md) précise le contenu de chaque fichier.
 
-Le navigateur crée le fichier à partir d’une lecture authentifiée de votre compte. L’export manuel ne laisse pas de fichier supplémentaire stocké sur le serveur.
+Une copie que vous téléchargez est créée dans la page que vous avez ouverte, et nous n’en gardons rien. Avec Pro et Family, vous pouvez aussi en demander une à intervalles réguliers. Celle-là, LifeWell la crée lui-même et la garde sept jours. Voir [Exporter une copie](./your-data/export.md#scheduled-exports).
 
 ## Puis-je tout supprimer ? \{#can-i-delete-everything}
 
-Vous pouvez supprimer le compte actif depuis **Réglages → Vos données**, après avoir confirmé l’action. Des sauvegardes manuelles chiffrées peuvent conserver des données antérieures jusqu’à leur rotation. Si vous ne pouvez pas vous connecter, la page publique [`/delete-account`](https://lifewellapp.com/delete-account) explique comment demander de l’aide. Voir [Supprimer votre dossier](./your-data/delete.md).
+Vous pouvez supprimer le compte actif depuis **Paramètres → Vos données**, après avoir confirmé l’action. Des sauvegardes manuelles chiffrées peuvent conserver des données antérieures jusqu’à leur remplacement. Si vous ne pouvez pas vous connecter, la page publique [`/delete-account`](https://lifewellapp.com/delete-account) explique comment demander de l’aide. Voir [Supprimer votre dossier](./your-data/delete.md).
 
-## Fonctionne-t-il hors ligne ? \{#does-it-work-offline}
+Vous pouvez aussi supprimer un domaine et garder le reste, depuis **Paramètres → Vos données → Supprimer un seul domaine**. L’application indique combien d’entrées elle a supprimées. Voir [Supprimer un domaine](./your-data/delete.md#delete-one-area).
 
-LifeWell met l’application en pause si la connexion tombe. Si **Continuer à travailler hors ligne** est activé, vous pouvez garder en attente sur cet appareil certaines mesures, modifications du cycle et épisodes de symptômes jusqu’au retour du réseau. Les pages ne sont pas mises en cache. Voir [Hors ligne et synchronisation](./concepts/offline-and-sync.md).
+## LifeWell fonctionne-t-il hors connexion ? \{#does-it-work-offline}
+
+LifeWell met l’application en pause quand la connexion est coupée. Tant que **Continuer hors connexion** est activé, vous pouvez continuer à noter l’eau, l’humeur, les pas, un jour du cycle ou un épisode d’une maladie sur cet appareil jusqu’au retour de la connexion. Les pages ne sont pas gardées en cache pour servir hors connexion. Voir [Hors connexion et synchronisation](./concepts/offline-and-sync.md).
 
 ## Où sont mes photos ? \{#where-are-my-photos}
 
@@ -44,48 +46,48 @@ Dans **votre propre Google Drive**, avec une autorisation limitée aux fichiers 
 
 ## Le chiffrement est-il de bout en bout ? \{#is-it-end-to-end-encrypted}
 
-Non. Il serait facile de le laisser croire à tort. Le fournisseur de base de données chiffre le dossier en transit et au repos, et cette base peut le lire. Rien n’est vendu, exploité pour extraire des informations ou ciblé par une publicité tierce.
+Non, et il serait facile de laisser croire le contraire. Votre dossier est chiffré pendant son transport et au repos par le fournisseur de la base de données, et cette base peut le lire. Rien n’en est vendu, et le produit ne contient aucune régie publicitaire.
 
-## Vais-je être relancé sans cesse ? \{#will-it-nag-me}
+## LifeWell va-t-il me relancer sans cesse ? \{#will-it-nag-me}
 
-Les rappels de prise de médicament apparaissent dans la boîte de réception LifeWell ; ils n’envoient ni notification sur le téléphone ni e-mail. Les notifications sur l’appareil pour les rappels d’événements compatibles nécessitent votre autorisation. Le suivi de l’eau dans l’application ne programme pas de rappels pour boire. Vérifiez le canal indiqué pour chaque rappel avant de compter dessus.
+Seulement dans la mesure où vous le demandez. Un médicament se rappelle à vous dans la boîte de réception LifeWell une fois son rappel coché, jamais par une notification du téléphone ni par e-mail. Un événement du calendrier qui a une heure peut vous prévenir une heure avant, sur Android, si vous autorisez les notifications. Les pauses au bureau sont désactivées tant que vous ne les activez pas, et le suivi de l’eau ne programme aucun rappel pour boire. Voir [Rappels](./features/reminders.md).
 
-Il n’y a ni série, ni score, ni classement, ni badge de départ, ni bilan hebdomadaire qui vous évalue. Un dossier incomplet reste un dossier.
+Il n’y a ni série, ni score, ni classement. Les **Distinctions** comptent ce qui se trouve dans votre propre dossier, et un interrupteur les masque. Le résumé de la semaine, le dimanche, est désactivé tant que vous ne l’activez pas, et il ne dit pas si la semaine s’est bien passée. Un dossier avec des trous reste un dossier.
 
 ## Existe-t-il une application iPhone ? \{#is-there-an-iphone-app}
 
-Non. [iOS a été retiré le 16 juillet 2026](./platforms/ios.md). Il ne reviendra que si un compte Apple Developer existe. L’application Web fonctionne dans Safari et donne accès au même dossier.
+Non. [iOS a été retiré le 16 juillet 2026](./platforms/ios.md). La version iOS reviendra quand un compte Apple Developer existera. L’application web fonctionne dans Safari : c’est la même application.
 
 ## Existe-t-il une extension de navigateur ? \{#is-there-a-browser-extension}
 
-Elle est construite pour Chrome et Firefox, mais [pas encore disponible dans leurs boutiques](./platforms/browser-extension.md). Ses notes de bien-être restent dans le navigateur ; connecter votre compte ne les téléverse pas.
+Non. L’extension n’a [jamais été publiée dans la boutique d’un navigateur](./platforms/browser-extension.md) : il n’y a donc rien à installer. L’application web s’ouvre dans tout navigateur récent.
 
-## Pourquoi Android demande-t-il mes contacts ? \{#why-does-android-ask-about-my-contacts}
+## Pourquoi Android demande-t-il l’accès à mes contacts ? \{#why-does-android-ask-about-my-contacts}
 
-Parce que vous avez appuyé sur **Contacts** près d’un numéro, et seulement à ce moment. Android réunit lecture et modification des contacts dans une seule autorisation. LifeWell lit uniquement le nom et les numéros du contact choisi, ne garde que le numéro sélectionné et ne modifie jamais votre carnet. Il n’est ni téléversé, ni parcouru, ni conservé. Si vous refusez, saisissez le numéro vous-même. Voir [Confidentialité et sécurité](./concepts/privacy-and-security.md#permissions).
+Parce que vous avez appuyé sur **Contacts** à côté d’un numéro de téléphone, et seulement à ce moment-là. Android réunit la lecture et la modification des contacts dans une seule autorisation ; LifeWell lit uniquement le contact que vous choisissez — son nom et ses numéros —, ne garde que le numéro retenu et n’ajoute, ne modifie ni ne supprime jamais aucun contact. Votre carnet d’adresses n’est jamais envoyé, parcouru ni conservé. Si vous refusez, vous saisissez le numéro à la main. Voir [Confidentialité et sécurité](./concepts/privacy-and-security.md#permissions).
 
-## Qui peut voir la photo d’une pièce d’identité ? \{#who-can-see-a-picture-of-somebody-elses-identity-card}
+## Qui peut voir la photo de la carte d’identité d’une autre personne ? \{#who-can-see-a-picture-of-somebody-elses-identity-card}
 
-Seuls les administrateurs LifeWell, pour une vérification ; chaque ouverture est enregistrée. Vous pouvez voir qu’une photo est conservée, sa taille et sa date, mais pas l’image. Elle n’est montrée ni à la personne concernée, ni à vos relations, ni par un lien partagé. Elle reste chiffrée chez LifeWell, pas dans votre Drive, jusqu’à ce que vous la retiriez, supprimiez la personne ou supprimiez votre compte. Voir [Proches](./domains/people.md#identity-card-pictures).
+Seuls les administrateurs de LifeWell, pour un contrôle, et chaque ouverture est enregistrée. Vous pouvez voir que la photo est conservée, sa taille et sa date, mais pas la photo elle-même ; elle n’est jamais montrée à la personne concernée, à une relation ou par un lien partagé. LifeWell la conserve, chiffrée — pas dans votre Google Drive —, jusqu’à ce que vous la retiriez, que vous supprimiez la personne ou que vous supprimiez votre compte. Voir [Personnes](./domains/people.md#identity-card-pictures).
 
-## Comment placer mes pages habituelles en haut du menu ? \{#how-do-i-keep-the-pages-i-use-at-the-top-of-the-menu}
+## Comment garder en haut du menu les pages que j’utilise ? \{#how-do-i-keep-the-pages-i-use-at-the-top-of-the-menu}
 
-Appuyez sur l’étoile dans la barre supérieure d’une page. Elle apparaît sous **Favoris** en haut du menu. Vous pouvez en garder jusqu’à 12 dans votre compte ; une confirmation est demandée avant d’en retirer un. **Toutes les pages**, au bas du menu, les répertorie. Une ligne *À voir aussi dans…* clôt chaque page avec des liens associés.
+Appuyez sur l’étoile dans la barre du haut. La page se trouve alors sous **Favoris**, en haut du menu — jusqu’à 12, gardées dans votre compte, et une confirmation est demandée avant d’en retirer une. **Toutes les pages**, au bas du menu, les présente toutes, chacune avec une étoile à côté.
 
-## Où se trouve la déconnexion ? \{#where-is-sign-out}
+## Où se trouve « Se déconnecter » ? \{#where-is-sign-out}
 
 Sous votre nom dans le menu du téléphone, au bas de la barre latérale sur ordinateur, sur votre profil et en premier sous Paramètres → Sécurité.
 
 ## Qui peut voir ce que je note ? \{#who-can-see-what-i-record}
 
-Personne, sauf si vous [l’avez partagé](./domains/sharing.md). Un lien peut porter un suivi, vos médicaments ou un arbre, rien d’autre : journal, souvenirs, notes et position ne peuvent pas être partagés ainsi.
+Personne, sauf si vous [l’avez partagé](./domains/sharing.md). Un lien peut contenir un suivi, vos médicaments ou un arbre, et rien d’autre — il n’en existe aucun pour votre journal, vos souvenirs, vos notes ou votre position. Une personne en relation avec vous voit les parties pour lesquelles vous lui avez donné [un niveau](./domains/sharing.md#a-level-for-a-connected-person), et rien à côté.
 
-Un administrateur ne peut pas non plus lire votre dossier : la liste des comptes ne renvoie qu’un ensemble limité de colonnes, sans colonne de santé.
+Un administrateur ne peut pas non plus lire votre dossier : la liste des comptes ne renvoie que des colonnes autorisées d’avance, et aucune colonne de santé n’en fait partie.
 
 ## Qui crée LifeWell ? \{#who-builds-it}
 
-L’équipe LifeWell. Elle dit clairement ce que l’application ne peut pas faire, comme une bonne partie de cette page. Voir [Qui crée LifeWell](./about/the-developer.md).
+L’équipe LifeWell. Elle dit sans détour ce que LifeWell ne sait pas faire, et c’est l’essentiel de cette page. Voir [Qui crée LifeWell](./about/the-developer.md).
 
-## Quelque chose ne fonctionne pas \{#something-is-wrong}
+## Quelque chose ne va pas \{#something-is-wrong}
 
 Utilisez [`/contact`](https://lifewellapp.com/contact) dans l’application ou [`/support`](https://lifewellapp.com/support).

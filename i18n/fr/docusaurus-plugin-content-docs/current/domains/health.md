@@ -1,6 +1,6 @@
 ---
-title: "Santé : suivis, médicaments et repas"
-description: Mesures, médicaments, alimentation, activité et affections — un espace autour de vos proches, disponible si vous le souhaitez, sans être le centre de LifeWell.
+title: "Santé : suivis, médicaments et repas"
+description: "Suivis, médicaments, repas, exercice et maladies : un domaine autour des personnes de votre vie, là si vous le voulez, et pas la raison d’être de LifeWell."
 keywords: [santé LifeWell, suivi de santé, suivi des médicaments, suivi des symptômes, constantes]
 topics: [domains, health]
 sidebar_position: 6
@@ -9,54 +9,53 @@ sidebar_label: "Santé"
 
 # Santé
 
-Un espace autour des personnes qui font partie de votre vie, disponible si vous le souhaitez. LifeWell réunit les personnes et les moments de votre vie ; la santé peut les accompagner, mais elle n’est pas le centre de l’application.
+Un domaine autour des personnes de votre vie, là si vous le voulez. LifeWell garde les personnes et les moments de votre vie au même endroit ; la santé est l’une des choses qui les entourent et vous aident à bien vivre, pas la raison d’être de l’application.
 
 ## Suivis \{#trackers}
 
-`/health/water` et les écrans voisins montrent **les mêmes données**. Un verre d’eau noté depuis l’action rapide du tableau de bord, `/health/water` ou `/tracking` représente la même ligne : aucune deuxième copie ne risque de diverger.
+`/health/water` et tous les écrans voisins sont des vues sur **un seul** ensemble de données. Un verre noté depuis l’action rapide du tableau de bord, depuis `/health/water` ou depuis `/tracking` est la même ligne : il n’y a pas de seconde copie qui pourrait s’en écarter.
 
-Chaque suivi possède une unité, une façon de résumer la journée et des limites raisonnables. Deux comportements sont voulus :
+Chaque suivi a une unité, une façon de résumer une journée et des limites raisonnables. Il existe deux façons de la résumer, et la différence est voulue :
 
-- **Addition** — eau, pas, calories. Une deuxième entrée dans la journée ajoute une mesure.
-- **Dernière mesure retenue** — poids, tension, sommeil, humeur. Une deuxième entrée corrige la première.
+- **Addition** — eau, pas, calories, marche. Une deuxième entrée dans la journée est une mesure de plus.
+- **La dernière compte** — poids, tension artérielle, sommeil, humeur. Une deuxième entrée dans la journée est une correction.
 
-La base de données applique cette différence, quel que soit l’écran par lequel la ligne arrive.
+C’est la base de données qui applique cette différence, pas un écran : elle vaut donc quel que soit le chemin par lequel la ligne arrive.
 
-Les écrans datés comprennent l’eau, les pas, le poids, l’IMC, la tension artérielle, la glycémie, le cholestérol, la fréquence cardiaque, le sommeil, les siestes, la marche et les vitamines quotidiennes.
+Les écrans datés sont l’eau, les pas, les calories, le poids et l’IMC, la tension artérielle, la glycémie, le cholestérol, la fréquence cardiaque, le sommeil et la marche. LifeWell ne lit aucun podomètre ni autre application de santé : seules vos propres saisies figurent ici.
 
-**Votre journée vous appartient.** La date d’une entrée vient de votre appareil, pas de l’horloge du serveur. Une personne en UTC+5 qui note un verre d’eau à deux heures du matin reste sur la journée en cours ; son jour ne recommence pas à 19 h.
+**Votre journée est votre journée.** La date d’une entrée vient de votre appareil, pas de l’horloge d’un serveur : pour une personne en UTC+5 qui note un verre d’eau à deux heures du matin, c’est déjà aujourd’hui, et sa journée ne repart pas à zéro à l’heure du serveur.
 
 ## Médicaments \{#medications}
 
-`/health/medications` garde le nom du médicament, la dose, le programme et les prises réellement effectuées. `/health/child-medication` fait de même pour un enfant, dans une liste séparée afin qu’une dose pédiatrique ne se retrouve pas parmi celles d’un adulte.
+`/health/medications` garde ce que vous prenez : le médicament, la dose, le programme et les doses réellement prises. `/health/child-medication` est la même liste, filtrée pour les enfants de votre dossier. Leurs médicaments sont conservés dans leur dossier, pas dans le vôtre.
 
-Les médicaments peuvent déclencher des [rappels](../features/reminders.md).
+LifeWell ne suggère aucune dose, ne vérifie pas les interactions, et rien de ce que vous y saisissez n’est comparé à une base de données médicale. Un médicament peut donner lieu à un [rappel](../features/reminders.md) une fois la case *Me rappeler ce médicament* cochée ; elle ne l’est pas au départ.
 
 ## Alimentation et repas \{#food-and-meals}
 
-Vous y accédez par `/diet-plan`. Cet espace réunit :
+`/diet-plan` est la porte d’entrée. On y trouve :
 
-- les **repas** — ce que vous avez mangé et quand ;
-- les **repas enregistrés** — ceux que vous reprenez souvent, accessibles en un geste ;
-- les **recettes** et le **planificateur de repas** ;
-- une **période de jeûne**, pour les personnes qui en notent une ;
-- les **portions** et un **analyseur nutritionnel** ;
-- la **[liste de courses](../features/shopping-list.md)**, que le planificateur peut remplir.
+- **Repas** — ce que vous avez mangé, et quand.
+- **Repas enregistrés** — ce que vous mangez souvent, à noter de nouveau d’un seul geste. Ce n’est pas un livre de recettes.
+- **Le planificateur de repas**, et **[la liste de courses](../features/shopping-list.md)** qu’il peut remplir.
+- **Une plage de repas**, pour les personnes qui en suivent une.
+- **Portions**, et **Bilan alimentaire**, où chaque valeur énergétique est une estimation. Il n’y a pas d’objectif.
 
-## Activité physique \{#exercise}
+## Exercice \{#exercise}
 
-`/exercise` conserve vos séances : activité, durée et intensité. `/health/workout-timer`, `/health/stretching`, `/health/yoga` et `/health/kegel` sont des parcours guidés.
+`/exercise` garde vos séances — ce que vous avez fait, combien de temps, à quelle intensité. `/health/stretching`, `/health/yoga` et `/health/kegel` ont un minuteur qui compte les mouvements pour vous. `/health/workout-timer`, qui a pour titre **Séances d’exercice**, sert à noter la séance après coup.
 
-## Affections \{#conditions}
+## Maladies \{#conditions}
 
-`/health/symptoms` est le point d’entrée. Une affection est un dossier de fond — ce qu’elle est et depuis quand — tandis qu’un épisode est un événement daté qui lui est rattaché. À côté se trouvent allergies, asthme, arthrite, migraine, vaccinations, résultats d’analyse et antécédents médicaux.
+`/health/symptoms` est la porte d’entrée. Une maladie est un dossier qui reste — ce qu’elle est, depuis quand — et un épisode est une entrée datée à l’intérieur. Autour se trouvent les allergies, l’asthme, l’arthrite, la migraine, les vaccinations, les résultats d’analyses et les antécédents médicaux.
 
-Cette séparation aide à relire le dossier plus tard : une liste d’épisodes sans affection associée dit peu de choses.
+Cette séparation sert à relire plus tard : une liste d’épisodes sans maladie à laquelle les rattacher n’apprend presque rien.
 
-## Ce que cet espace ne fait pas \{#what-this-area-is-not}
+## Ce que ce domaine n’est pas \{#what-this-area-is-not}
 
-Il ne vous attribue ni note, ni classement, ni série à maintenir. Aucun chiffre sur dix et aucun badge de départ. Un trou dans le dossier reste un trou dans le dossier — *un dossier incomplet reste un dossier*.
+Il ne vous donne pas de score, ne vous classe pas et ne tient pas de série. Les seules évaluations sont les vôtres, comme l’intensité que vous avez ressentie pendant un épisode. Un trou dans le dossier reste un trou dans le dossier — *un dossier avec des trous reste un dossier*.
 
-## Emporter vos informations \{#taking-it-out}
+## En emporter une copie \{#taking-it-out}
 
-Vous pouvez inclure les dossiers de santé d’une période choisie dans [un export](../your-data/export.md). Le JSON et le CSV contiennent les champs des tables prises en charge, dans la limite de 5 000 lignes par table. Le PDF est un résumé plus court à emporter à un rendez-vous ; il laisse de côté certains champs privés et les lignes trop nombreuses.
+Vous pouvez inclure les données de santé d’une période choisie dans [un export](../your-data/export.md). Le JSON et le CSV contiennent les champs pris en charge de chaque table, dans la limite de 5 000 lignes par table. Le PDF est un résumé plus court, pour un rendez-vous ; il laisse de côté certains champs privés et les données qui comptent un très grand nombre de lignes.

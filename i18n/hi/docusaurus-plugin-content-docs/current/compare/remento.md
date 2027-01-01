@@ -1,49 +1,49 @@
 ---
 sidebar_position: 9
 title: Remento से LifeWell पर आना
-description: "Remento से LifeWell पर कैसे आएँ, दोनों में क्या अंतर है और उनकी कीमत क्या है। जाँच की तारीख: 2026-12-20। Remento माता या पिता की आवाज़ को किताब बनाता है; LifeWell यादें रखता है।"
+description: "Remento से LifeWell पर कैसे आएँ और किसकी कीमत कितनी है, जाँच 2026-12-31 को। Remento माँ या पिता की आवाज़ से किताब बनाता है, LifeWell यादें रखता है।"
 topics: [comparison]
 last_update:
-  date: 2026-12-20
+  date: 2026-12-31
   author: LifeWell टीम
 ---
 
 # Remento से LifeWell पर आना
 
-Remento माता-पिता की आवाज़ में उनकी कहानी सँभालने के लिए है। यह बिना ऐप या लॉगिन के बोलकर जवाब देने के लिए सवाल भेजता है, हर रिकॉर्डिंग को लिखे हुए अध्याय में बदलता है और QR कोड वाली हार्डकवर किताब छापता है। QR कोड से आवाज़ फिर सुनी जा सकती है।
+Remento में असली बात माँ या पिता की आवाज़ है। वह बिना ऐप और बिना साइन इन के ऐसे सवाल भेजता है जिनका जवाब बोलकर दिया जाता है, हर रिकॉर्डिंग से एक लिखा हुआ अध्याय बनाता है, और पक्की जिल्द वाली किताब छापता है जिसका QR कोड वही आवाज़ फिर सुनाता है।
 
-LifeWell किताब बनाने की परियोजना नहीं है। यह लोगों, उनकी यादों, वंशवृक्ष और मुलाक़ातों के लिए एक मुफ़्त जगह है।
+LifeWell किताब बनाने के लिए नहीं है। वह लोगों, उनकी यादों, वृक्ष और मुलाक़ातों के लिए एक ही मुफ़्त जगह है।
 
-पिछली जाँच 2026-12-20 को हुई थी। यही तथ्य [LifeWell और Remento](https://lifewellapp.com/compare/remento) पर भी हैं।
+पिछली जाँच 2026-12-31 को हुई। यहाँ की हर बात [LifeWell और Remento](https://lifewellapp.com/compare/remento) पर भी है।
 
 ## अध्याय लिखे जाने के बाद
 
-1. Remento से रिकॉर्डिंग और तस्वीरें डाउनलोड करें। इन्हें बाहर निकाला जा सकता है और यही आपकी मूल फ़ाइलें हैं।
-2. [LifeWell में साइन इन करें](/getting-started/first-run) और कहानी सुनाने वाले माता या पिता को [लोग](/domains/people) में जोड़ें।
-3. जिन अध्यायों को उनके रिकॉर्ड के साथ रखना चाहते हैं, उनकी तस्वीरों और तारीख के साथ अलग [याद](/domains/memories) बनाएँ।
-4. नई कहानियों के लिए Speak it आपकी बात रिकॉर्ड करके लिखता है। रिकॉर्डिंग आपके मिटाने तक आपके लिए निजी रहती है।
-5. छपी किताब और आवाज़ सुनाने वाले QR कोड के लिए Remento जारी रखें।
+1. Remento से रिकॉर्डिंग और फ़ोटो डाउनलोड करें। उन्हें वहाँ से निकाला जा सकता है, और असली फ़ाइलें वही हैं।
+2. [LifeWell में साइन इन करें](/getting-started/first-run) और कहानियाँ सुनाने वाली माँ या पिता को [लोग](/domains/people) में जोड़ें।
+3. जो अध्याय उनके साथ रखने हैं, उनमें से हर एक की एक [याद](/domains/memories) बनाएँ, फ़ोटो और तारीख़ के साथ।
+4. नई कहानियों के लिए “बोलकर दर्ज करें” है, जो कही हुई बात रिकॉर्ड करता है और लिख लेता है। रिकॉर्डिंग आपके मिटाने तक केवल आपके लिए रहती है।
+5. छपी हुई किताब और आवाज़ सुनाने वाले QR कोड के लिए Remento रखें।
 
-## Remento और LifeWell की तुलना
+## Remento और LifeWell \{#remento-and-lifewell}
 
 | सुविधा | LifeWell | Remento |
 |---|---|---|
-| तस्वीर, तारीख और जगह वाली यादें | हाँ | आंशिक रूप से (<a href="https://www.remento.co/" target="_blank" rel="noopener noreferrer nofollow">उनका पृष्ठ</a>) |
-| Speak it में बोलकर लिखवाना | हाँ | हाँ (<a href="https://www.remento.co/" target="_blank" rel="noopener noreferrer nofollow">उनका पृष्ठ</a>) |
-| अपना डेटा डाउनलोड करना | हाँ | हाँ (<a href="https://www.remento.co/" target="_blank" rel="noopener noreferrer nofollow">उनका पृष्ठ</a>) |
-| Android ऐप | हाँ | नहीं (<a href="https://www.remento.co/" target="_blank" rel="noopener noreferrer nofollow">उनका पृष्ठ</a>) |
-| पूरे परिवार के लिए एक प्लान | हाँ | आंशिक रूप से (<a href="https://www.remento.co/" target="_blank" rel="noopener noreferrer nofollow">उनका पृष्ठ</a>) |
+| फ़ोटो, तारीख़ और जगह वाली यादें | हाँ | कुछ हद तक (<a href="https://www.remento.co/" target="_blank" rel="noopener noreferrer nofollow">उनका पेज</a>) |
+| बोलें, और वह लिख लिया जाए | हाँ | हाँ (<a href="https://www.remento.co/" target="_blank" rel="noopener noreferrer nofollow">उनका पेज</a>) |
+| अपना डेटा डाउनलोड करना | हाँ | हाँ (<a href="https://www.remento.co/" target="_blank" rel="noopener noreferrer nofollow">उनका पेज</a>) |
+| Android ऐप | हाँ | नहीं (<a href="https://www.remento.co/" target="_blank" rel="noopener noreferrer nofollow">उनका पेज</a>) |
+| पूरे घर के लिए एक प्लान | हाँ | कुछ हद तक (<a href="https://www.remento.co/" target="_blank" rel="noopener noreferrer nofollow">उनका पेज</a>) |
 
-Remento के मुखपृष्ठ पर हर व्यक्ति का अलग रिकॉर्ड, वंशवृक्ष, साझा लिंक, मुलाक़ातें, स्वास्थ्य रिकॉर्ड, नोट्स या मुफ़्त प्लान नहीं बताया गया था।
+Remento के होम पेज पर हर व्यक्ति के अलग रिकॉर्ड, परिवार वृक्ष, साझा लिंक, मुलाक़ातों, स्वास्थ्य रिकॉर्ड, नोट या मुफ़्त प्लान के बारे में कुछ नहीं लिखा था।
 
-LifeWell किताब या वंशवृक्ष प्रिंट नहीं करता।
+LifeWell न किताब छापता है, न वृक्ष।
 
-## Remento की कीमत
+## Remento कितने पैसे लेता है \{#what-remento-charges}
 
 | प्लान | कीमत | स्रोत |
 |---|---|---|
-| Life Story Book | अभी के छुट्टी ऑफ़र में $84 (सामान्य $99), पहले साल एक हार्डकवर किताब सहित; नवीनीकरण $99 सालाना या $12 प्रति माह; अतिरिक्त किताबें $69 | <a href="https://www.remento.co/" target="_blank" rel="noopener noreferrer nofollow">उनका पृष्ठ</a> |
+| Life Story Book | $99 हर साल (पहले साल पक्की जिल्द वाली एक किताब। आगे $99 हर साल या $12 हर महीने) | <a href="https://www.remento.co/" target="_blank" rel="noopener noreferrer nofollow">उनका पेज</a> |
 
-LifeWell में मुफ़्त प्लान है। सशुल्क प्लान [प्लान पृष्ठ](https://lifewellapp.com/plans) पर हैं।
+LifeWell का एक मुफ़्त प्लान है। भुगतान वाले प्लान [प्लान पेज](https://lifewellapp.com/plans) पर हैं।
 
-Remento का अपना पृष्ठ: <a href="https://www.remento.co/" target="_blank" rel="noopener noreferrer nofollow">Remento वेबसाइट</a>।
+Remento का अपना पेज: <a href="https://www.remento.co/" target="_blank" rel="noopener noreferrer nofollow">Remento की वेबसाइट</a>।

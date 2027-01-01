@@ -1,10 +1,10 @@
 ---
 sidebar_position: 22
 title: Moving from Any.do to LifeWell
-description: "How to move from Any.do to LifeWell, and what each one costs, checked 2026-12-20. Any.do shares chores and groceries; LifeWell has no task list."
+description: "How to move from Any.do to LifeWell, and what each one costs, checked 2026-12-31. Any.do shares chores and groceries; LifeWell has no task list."
 topics: [comparison]
 last_update:
-  date: 2026-12-20
+  date: 2026-12-31
   author: The LifeWell team
 ---
 
@@ -12,9 +12,9 @@ last_update:
 
 Any.do gives a household one shared space for chores, groceries and reminders, free, with a Family plan for four. LifeWell has no task list.
 
-Where LifeWell differs is what a family record holds: the tree, the memories, the health notes and the appointments of each person.
+Where LifeWell differs is what a family record holds: the tree, the memories, the medicines and the appointments of each person.
 
-Last checked 2026-12-20. The two on one page: [LifeWell and Any.do](https://lifewellapp.com/compare/any-do).
+Last checked 2026-12-31. The two on one page: [LifeWell and Any.do](https://lifewellapp.com/compare/any-do).
 
 ## Splitting the family space
 
@@ -28,10 +28,11 @@ Last checked 2026-12-20. The two on one page: [LifeWell and Any.do](https://life
 | Feature | LifeWell | Any.do |
 |---|---|---|
 | Appointments with a reminder | Yes | Yes (<a href="https://www.any.do/pricing" target="_blank" rel="noopener noreferrer nofollow">their page</a>) |
+| Android app | Yes | Yes (<a href="https://www.any.do/pricing" target="_blank" rel="noopener noreferrer nofollow">their page</a>) |
 | A free plan that stays free | Yes | Yes (<a href="https://www.any.do/pricing" target="_blank" rel="noopener noreferrer nofollow">their page</a>) |
 | One plan for a household | Yes | Yes (<a href="https://www.any.do/pricing" target="_blank" rel="noopener noreferrer nofollow">their page</a>) |
 
-Any.do's pricing page did not state a record per person, a family tree, memories, speaking an entry, share links, health records, notes, downloading your data or an Android app.
+Any.do's pricing page did not state a record per person, a family tree, memories, speaking an entry, share links, health records, notes or downloading your data.
 
 ## Any.do's plans
 

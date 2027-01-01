@@ -1,49 +1,51 @@
 ---
 sidebar_position: 11
-title: Journey سے LifeWell پر آنا
-description: "Journey سے LifeWell پر اندراجات کیسے لائیں، دونوں میں کیا فرق ہے اور قیمت کیا ہے۔ 2026-12-20 کو جانچا گیا۔ Journey ایک خفیہ کردہ ڈائری ہے؛ LifeWell لوگوں اور منصوبوں کو بھی رکھتا ہے۔"
+title: "‏Journey سے LifeWell پر آنا"
+description: "Journey سے LifeWell پر آنے کا طریقہ اور دونوں کی قیمت، 31 دسمبر 2026 کو جانچی ہوئی۔ Journey خفیہ کردہ ڈائری ہے؛ LifeWell میں لوگ اور ملاقاتیں بھی ہیں۔"
 topics: [comparison]
 last_update:
-  date: 2026-12-20
-  author: LifeWell ٹیم
+  date: 2026-12-31
+  author: LifeWell کی ٹیم
 ---
 
 # Journey سے LifeWell پر آنا
 
-Journey ایک ڈائری ہے: اس کا مفت نسخہ غیر معینہ مدت تک استعمال ہو سکتا ہے، اور رکنیت میں سرے سے سرے تک خفیہ کاری، مشترکہ جرائد اور ePub و DOCX میں ایکسپورٹ شامل ہیں۔
+Journey ایک ڈائری ہے: اس کا مفت ورژن جب تک چاہیں استعمال ہو سکتا ہے، اور ممبرشپ سے اینڈ ٹو اینڈ انکرپشن، مشترکہ ڈائریاں، اور ePub اور DOCX میں برآمد ملتی ہے۔
 
-LifeWell دنوں کے ساتھ لوگوں کے بارے میں بھی ہے۔ ایک یاد اس میں موجود افراد کے تحت رکھی جاتی ہے، ان کے خاندانی شجرے، صحت اور ملاقاتوں کے پاس۔
+LifeWell جتنا دنوں کا ہے، اتنا ہی لوگوں کا بھی ہے۔ ہر یاد اُن لوگوں سے جڑی ہوتی ہے جو اس کی تصویروں میں ہیں، اور ساتھ خاندانی شجرہ اور ان کی دوائیں اور ملاقاتیں رہتی ہیں۔
 
-آخری جانچ 2026-12-20 کو ہوئی۔ ایپ میں دونوں کا موازنہ: [LifeWell اور Journey](https://lifewellapp.com/compare/journey)۔
+آخری جانچ: 31 دسمبر 2026۔ ایپ پر دونوں کا موازنہ: [LifeWell اور Journey](https://lifewellapp.com/compare/journey)۔
 
-## ڈائری کے اندراجات سے لوگوں تک {/* #from-diary-entries-to-people */}
+## ڈائری کے اندراجات سے لوگوں تک \{#from-diary-entries-to-people}
 
-1. Journey کی رکنیت سے اپنا جریدہ DOCX یا ePub میں ایکسپورٹ کریں، تاکہ مکمل متن آپ کی اپنی فائل میں رہے۔
+1. Journey کی ممبرشپ سے اپنی ڈائری DOCX یا ePub میں برآمد کریں، تاکہ پورا متن ایک فائل میں آپ کے پاس رہے۔
 2. [LifeWell میں سائن اِن کریں](/getting-started/first-run)۔
-3. جن لوگوں کے بارے میں اندراجات ہیں، انہیں [لوگوں](/domains/people) میں شامل کریں۔
-4. جو اندراجات رکھنا چاہتے ہیں، انہیں تصاویر، تاریخ اور جگہ کے ساتھ [یادوں](/domains/memories) میں درج کریں۔
-5. روزانہ کی نجی ڈائری کے لیے Journey جاری رکھیں۔
+3. آپ کے اندراجات جن لوگوں کے بارے میں ہیں، انہیں [لوگ](/domains/people) میں شامل کریں۔
+4. جو اندراجات چاہییں، انہیں [یادیں](/domains/memories) بنا کر نقل کریں، تصویروں، تاریخ اور جگہ کے ساتھ۔
+5. روز کی نجی ڈائری کے لیے Journey رہنے دیں۔
 
-## Journey اور LifeWell {/* #journey-and-lifewell */}
+## Journey اور LifeWell \{#journey-and-lifewell}
 
-| خصوصیت | LifeWell | Journey |
+| سہولت | LifeWell | Journey |
 |---|---|---|
-| تصویر، تاریخ اور جگہ والی یادیں | ہاں | ہاں (<a href="https://journey.cloud/membership" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a>) |
-| بغیر اکاؤنٹ والے شخص سے صفحہ شیئر کرنا | ہاں | ہاں (<a href="https://journey.cloud/membership" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a>) |
-| اپنا ڈیٹا ڈاؤن لوڈ کرنا | ہاں | ہاں (<a href="https://journey.cloud/membership" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a>) |
-| ہمیشہ مفت رہنے والا پلان | ہاں | ہاں (<a href="https://journey.cloud/membership" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a>) |
+| تصویر، تاریخ اور جگہ کے ساتھ یادیں | ہاں | ہاں (<a href="https://journey.cloud/membership" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a>) |
+| ایسے شخص کے ساتھ صفحہ شیئر کریں جس کا اکاؤنٹ نہیں | ہاں | ہاں (<a href="https://journey.cloud/membership" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a>) |
+| اپنا ڈیٹا ڈاؤن لوڈ کریں | ہاں | ہاں (<a href="https://journey.cloud/membership" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a>) |
+| Android ایپ | ہاں | ہاں (<a href="https://journey.cloud/" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a>) |
+| مفت پلان، جو مفت ہی رہتا ہے | ہاں | ہاں (<a href="https://journey.cloud/membership" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a>) |
 
-Journey کے رکنیت والے صفحے پر ہر شخص کا الگ ریکارڈ، خاندانی شجرہ، بول کر اندراج، ملاقاتیں، صحت کا ریکارڈ، نوٹس، Android ایپ یا گھرانے کا پلان درج نہیں تھا۔
+Journey کے صفحوں پر یہ باتیں درج نہیں تھیں: ہر شخص کا اپنا ریکارڈ، خاندانی شجرہ، بول کر اندراج، ملاقاتیں، صحت کا ریکارڈ، نوٹس، اور پورے گھر کا پلان۔
 
-Journey کا ویب لنک ڈائری کا اندراج دکھاتا ہے۔ LifeWell کا لنک اس کے بجائے شجرہ، ٹریکر یا دوائیں دکھاتا ہے ([شیئرنگ](/domains/sharing))۔
+Journey کا ویب لنک ڈائری کا ایک اندراج دکھاتا ہے۔ LifeWell کا لنک اس کے بجائے شجرہ، ٹریکر یا دوائیں دکھاتا ہے ([شیئرنگ](/domains/sharing))۔
 
-## Journey کی قیمتیں {/* #journeys-prices */}
+## Journey کی قیمتیں \{#journeys-prices}
 
 | پلان | قیمت | ماخذ |
 |---|---|---|
-| مفت نسخہ | مفت (غیر معینہ مدت تک استعمال ہو سکتا ہے) | <a href="https://journey.cloud/membership" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
-| Journey Membership | ‎$4.17 ماہانہ (سالانہ بل) | <a href="https://journey.cloud/membership" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
+| مفت ورژن | مفت (جب تک چاہیں، استعمال ہو سکتا ہے) | <a href="https://journey.cloud/membership" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
+| Journey Membership | ‎$4.17 ماہانہ (بل سال میں ایک بار) | <a href="https://journey.cloud/membership" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
+| عمر بھر کے لیے | ‎$199.99، ایک ہی بار کی ادائیگی | <a href="https://journey.cloud/membership" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
 
-LifeWell کے پلان [پلانز کے صفحے](https://lifewellapp.com/plans) پر ہیں۔
+LifeWell کی قیمتیں [پلانز کے صفحے](https://lifewellapp.com/plans) پر ہیں۔
 
-Journey کی ویب سائٹ: <a href="https://journey.cloud/" target="_blank" rel="noopener noreferrer nofollow">Journey</a>۔
+Journey کا ممبرشپ والا صفحہ: <a href="https://journey.cloud/" target="_blank" rel="noopener noreferrer nofollow">Journey کی ویب سائٹ</a>۔

@@ -1,10 +1,10 @@
 ---
 sidebar_position: 13
 title: Moving from Monica to LifeWell
-description: "How to move from Monica to LifeWell, and what each one costs, checked 2026-12-20. Monica is a self-hosted personal CRM; LifeWell adds memories and health."
+description: "How to move from Monica to LifeWell, and what each one costs, checked 2026-12-31. Monica is a self-hosted personal CRM; LifeWell adds memories and health."
 topics: [comparison]
 last_update:
-  date: 2026-12-20
+  date: 2026-12-31
   author: The LifeWell team
 ---
 
@@ -12,9 +12,9 @@ last_update:
 
 Monica is an open-source personal CRM, free to run on your own server, with a hosted version as well. It is a plain record of people, relationships, conversations and reminders like "call your mother".
 
-LifeWell is a hosted app you can use today, on Android or the web. It puts memories, a family tree and health records on those same people.
+LifeWell is a hosted app you can use today, on Android or the web. It puts memories, a family tree, medicines and appointments on those same people.
 
-Last checked 2026-12-20. Both, with sources, on [LifeWell and Monica](https://lifewellapp.com/compare/monica).
+Last checked 2026-12-31. Both, with sources, on [LifeWell and Monica](https://lifewellapp.com/compare/monica).
 
 ## Moving your people out of Monica
 
@@ -33,8 +33,8 @@ Last checked 2026-12-20. Both, with sources, on [LifeWell and Monica](https://li
 | Draws your family tree | Yes | Partly (<a href="https://www.monicahq.com/" target="_blank" rel="noopener noreferrer nofollow">their page</a>) |
 | Appointments with a reminder | Yes | Partly (<a href="https://www.monicahq.com/" target="_blank" rel="noopener noreferrer nofollow">their page</a>) |
 | Notes | Yes | Yes (<a href="https://www.monicahq.com/" target="_blank" rel="noopener noreferrer nofollow">their page</a>) |
-| Download your own data | Yes | Yes (<a href="https://www.monicahq.com/" target="_blank" rel="noopener noreferrer nofollow">their page</a>) |
-| A free plan that stays free | Yes | Yes (<a href="https://www.monicahq.com/" target="_blank" rel="noopener noreferrer nofollow">their page</a>) |
+| Download your own data | Yes | Yes (<a href="https://www.monicahq.com/en/pricing/" target="_blank" rel="noopener noreferrer nofollow">their page</a>) |
+| A free plan that stays free | Yes | Yes (<a href="https://www.monicahq.com/en/pricing/" target="_blank" rel="noopener noreferrer nofollow">their page</a>) |
 
 Monica's pages did not state memories, speaking an entry, share links, health records, an Android app or a household plan.
 
@@ -44,7 +44,7 @@ There is no LifeWell iPhone app.
 
 | Plan | Price | Source |
 |---|---|---|
-| Self-hosted | Free; you provide the server | <a href="https://www.monicahq.com/" target="_blank" rel="noopener noreferrer nofollow">their page</a> |
+| Self-hosted | Free; you provide the server | <a href="https://www.monicahq.com/en/pricing/" target="_blank" rel="noopener noreferrer nofollow">their page</a> |
 | Hosted | $9 a month or $90 a year, for unlimited contacts and reminders | <a href="https://www.monicahq.com/en/pricing/" target="_blank" rel="noopener noreferrer nofollow">their page</a> |
 | Lifetime | $250 once for hosted access | <a href="https://www.monicahq.com/en/pricing/" target="_blank" rel="noopener noreferrer nofollow">their page</a> |
 

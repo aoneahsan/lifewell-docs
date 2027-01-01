@@ -1,6 +1,6 @@
 ---
-title: "Étapes de la vie : cycle, grossesse et premières années"
-description: Cycle, conception, ovulation, SOPK, ménopause, grossesse et premières années d’un enfant — six écrans dont la présence dépend d’une réponse dans votre profil.
+title: "Étapes de la vie : cycle, bébé et premières années"
+description: "Cycle, projet de grossesse, ovulation, SOPK, ménopause et allaitement, six écrans liés à une réponse du profil, et les repas et la croissance d’un enfant."
 keywords: [suivi du cycle LifeWell, suivi des règles, fertilité, ménopause, suivi du bébé, courbe de croissance]
 topics: [domains, stages]
 sidebar_position: 8
@@ -9,45 +9,45 @@ sidebar_label: "Étapes de la vie"
 
 # Étapes de la vie
 
-Cet espace réunit les périodes d’une vie qui ne se ressemblent pas d’une année à l’autre.
+Le domaine des périodes d’une vie qui ne se ressemblent pas d’une année à l’autre. La grossesse n’a pas d’écran à elle.
 
-## Les six écrans qui dépendent de votre profil \{#the-six-that-depend-on-who-you-are}
+## Les six écrans qui dépendent de qui vous êtes \{#the-six-that-depend-on-who-you-are}
 
-Une réponse dans votre profil détermine si ces écrans figurent au menu :
+Une réponse de votre profil décide si ces écrans figurent au menu :
 
-| Écran | Ce qu’il conserve |
+| Écran | Ce qu’il contient |
 |---|---|
-| Cycle | Des prévisions ajustées à votre historique, pas à la moyenne des autres |
-| Conception | Fenêtres, tests et notes réunis au lieu de trois applications et un carnet |
-| Ovulation | Jours probablement fertiles, avec un rappel que les cycles varient |
-| SOPK | Un dossier d’affection comme les autres : symptômes, rendez-vous et propos du cabinet médical |
-| Ménopause | Symptômes et évolution au fil des mois, sous une forme que vous pouvez relire |
-| Allaitement | Tétées et horaires dans le dossier propre à chaque bébé |
+| Cycle | Des prévisions qui s’ajustent à vous plutôt qu’à une moyenne des autres |
+| Projet de grossesse | Périodes fertiles, tests et notes au même endroit, au lieu de trois applications et d’un carnet |
+| Ovulation | Les jours probablement fertiles du cycle, avec le rappel que les cycles varient |
+| SOPK | Un dossier de maladie comme un autre : symptômes, rendez-vous, et ce qu’on vous a dit en consultation |
+| Ménopause | Les symptômes et leur évolution sur plusieurs mois, conservés pour que vous puissiez les relire |
+| Allaitement | Les tétées et leurs heures, dans le dossier du bébé |
 
-Le choix **Homme** masque ces écrans. Toute autre réponse les garde visibles. Rien n’est supprimé dans les deux cas.
+Choisir **Homme** écarte ces parties. Toute autre réponse les laisse toutes à leur place, et rien n’est supprimé dans un cas comme dans l’autre.
 
-Masqué ne veut pas dire disparu : les écrans sortent du menu, vos notes restent conservées et chaque page s’ouvre directement par son adresse.
+Écarté ne veut pas dire supprimé : le menu ne les affiche plus, vos entrées restent en place et un lien direct ouvre toujours chacune de ces pages.
 
 ## Cycle
 
-`/period` enregistre les jours et prévoit le suivant à partir de **votre** historique, pas d’un cycle supposé de 28 jours. La page explique la limite de sa prévision : un cycle variable donne une date variable. Elle ne présente pas cette date comme une certitude.
+`/period` note les jours et, une fois que vous avez enregistré trois périodes de règles, estime la suivante à partir de **votre** historique plutôt que d’un cycle supposé de 28 jours. `/fertility` et `/health/ovulation` lisent les mêmes données. Chaque estimation porte sa propre mise en garde sur la page : un cycle qui varie donne une estimation qui varie, et l’application le dit au lieu de présenter une date comme un fait. Ce n’est pas une méthode contraceptive et cette estimation ne doit pas être utilisée comme telle.
 
 ## Bébé \{#baby}
 
-`/baby` conserve les premières années d’un enfant, dans un dossier par enfant plutôt que dans une liste commune :
+`/baby` garde les débuts d’un enfant, avec un dossier par enfant plutôt qu’une seule liste pour tous :
 
-- **Repas** — `/baby/feeding`
+- **Repas** — `/baby/feeding`, et `/health/breastfeeding` pour le côté et l’heure
 - **Sommeil** — `/baby/sleep`
 - **Couches** — `/baby/diapers`
-- **Croissance** — `/baby/growth`, montrée sur une courbe
-- **Étapes du développement** — `/baby/milestones`
+- **Croissance** — `/baby/growth`, en graphique, avec les chiffres du graphique dans un tableau
+- **Premières fois** — `/baby/milestones`, à noter quand elles arrivent ; ce n’est pas une liste à cocher
 
-La courbe de croissance enregistrée utilise la table de référence de l’OMS dans LifeWell. L’ancienne adresse publique `/tools/child-growth` redirige maintenant vers le [calculateur de croissance de ZTools](https://ztools.zaions.com/child-growth-percentile-calculator).
+Le graphique de croissance compare le poids et la taille aux Normes de croissance de l’enfant de l’OMS, qui vont de la naissance à cinq ans. Le périmètre crânien est tracé sans courbe de référence. LifeWell trace ce que vous avez mesuré et ne l’interprète pas. L’ancienne adresse publique `/tools/child-growth` redirige vers le [calculateur de croissance de l’enfant de ZTools](https://ztools.zaions.com/child-growth-percentile-calculator).
 
 ## Prénoms \{#baby-names}
 
-[`/baby-names`](https://lifewellapp.com/baby-names) est une page publique. Elle ne nécessite aucun compte et n’enregistre rien à votre sujet.
+[`/baby-names`](https://lifewellapp.com/baby-names) est une page publique : des prénoms issus de dix-huit traditions, chacun avec son origine et son sens littéral lorsqu’il est connu, et sans classement. Elle ne demande aucun compte et ne garde rien à votre sujet.
 
-## Partager une étape de vie \{#sharing-a-stage-with-someone}
+## Partager une étape avec quelqu’un \{#sharing-a-stage-with-someone}
 
-Vous pouvez autoriser un partenaire ou un membre de la famille à lire une partie de cet espace, sans ouvrir tout le reste. C’est un choix de partage plutôt qu’un réglage propre aux étapes de la vie. Voir [Partage](./sharing.md).
+Un partenaire ou un membre de la famille en relation avec vous peut recevoir un niveau pour une partie de ce domaine plutôt que pour tout : le cycle, la température basale, le suivi d’un bébé ou les courbes de croissance. Cette personne l’ouvre sur la page de votre relation, et une note sur un jour de votre cycle n’y figure jamais. C’est une décision de partage plutôt qu’une question d’étape de la vie — voir [Partage](./sharing.md#a-level-for-a-connected-person).

@@ -1,10 +1,10 @@
 ---
 sidebar_position: 20
 title: Moving from Todoist to LifeWell
-description: "How to move from Todoist to LifeWell, and what each one costs, checked 2026-12-20. Todoist is a to-do list for today; LifeWell has no task list at all."
+description: "How to move from Todoist to LifeWell, and what each one costs, checked 2026-12-31. Todoist is a to-do list for today; LifeWell has no task list at all."
 topics: [comparison]
 last_update:
-  date: 2026-12-20
+  date: 2026-12-31
   author: The LifeWell team
 ---
 
@@ -12,9 +12,9 @@ last_update:
 
 Todoist is a to-do list: today's tasks, projects and reminders, with a free plan. LifeWell has no task list, so if a list for today is what you need, stay with Todoist.
 
-LifeWell is for appointments that belong to people, and people who carry memories, a tree and health records.
+LifeWell is for appointments that belong to people, and people who carry memories, medicines and a place in the tree.
 
-Last checked 2026-12-20. The comparison with sources: [LifeWell and Todoist](https://lifewellapp.com/compare/todoist).
+Last checked 2026-12-31. The comparison with sources: [LifeWell and Todoist](https://lifewellapp.com/compare/todoist).
 
 ## Running both
 

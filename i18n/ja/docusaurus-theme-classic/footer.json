@@ -36,15 +36,15 @@
     "description": "The label of footer link with label=Get started linking to /intro"
   },
   "link.item.label.The seven areas": {
-    "message": "7つの領域",
+    "message": "七つの分野",
     "description": "The label of footer link with label=The seven areas linking to /domains/overview"
   },
   "link.item.label.People": {
-    "message": "人",
+    "message": "人物",
     "description": "The label of footer link with label=People linking to /domains/people"
   },
   "link.item.label.Export your record": {
-    "message": "記録をエクスポート",
+    "message": "記録をエクスポートする",
     "description": "The label of footer link with label=Export your record linking to /your-data/export"
   },
   "link.item.label.Privacy and security": {
@@ -64,7 +64,7 @@
     "description": "The label of footer link with label=About the developer linking to /about-developer"
   },
   "link.item.label.The LifeWell project page": {
-    "message": "LifeWell のプロジェクトページ",
+    "message": "LifeWellのプロジェクトページ",
     "description": "The label of footer link with label=The LifeWell project page linking to https://aoneahsan.com/projects/com.aoneahsan.lifewell"
   },
   "link.item.label.Changelog": {
@@ -80,11 +80,11 @@
     "description": "The label of footer link with label=Who builds LifeWell linking to /about/the-developer"
   },
   "link.item.label.Contact the team": {
-    "message": "チームに連絡",
+    "message": "チームに問い合わせる",
     "description": "The label of footer link with label=Contact the team linking to https://lifewellapp.com/contact"
   },
   "link.item.label.Tours and the walkthrough": {
-    "message": "ツアーと操作ガイド",
+    "message": "ページの案内と「LifeWellの使い方」",
     "description": "The label of footer link with label=Tours and the walkthrough linking to /getting-started/tours-and-walkthrough"
   },
   "link.item.label.Sitemap": {
@@ -96,11 +96,11 @@
     "description": "The label of footer link with label=Feed linking to /feed"
   },
   "link.item.label.Blog archive": {
-    "message": "ブログのアーカイブ",
+    "message": "ブログの記事一覧",
     "description": "The label of footer link with label=Blog archive linking to /blog/archive"
   },
   "copyright": {
-    "message": "© 2026 LifeWell · LifeWell — <a href=\"https://zaions.com\" target=\"_blank\" rel=\"noopener\">Zaionsチーム</a>が心を込めて開発。ドキュメントはCC BY 4.0で提供しています。",
+    "message": "© {year} LifeWell · LifeWellは、<a href=\"https://zaions.com\" target=\"_blank\" rel=\"noopener\">Zaionsのチーム</a>が心を込めて作りました。ドキュメントは、CC BY 4.0で公開しています。",
     "description": "The footer copyright"
   },
   "logo.alt": {

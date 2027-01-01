@@ -20,7 +20,7 @@
     "description": "Navbar item with label About"
   },
   "item.label.Get LifeWell": {
-    "message": "Acessar o LifeWell",
+    "message": "Obter o LifeWell",
     "description": "Navbar item with label Get LifeWell"
   },
   "item.label.GitHub": {
@@ -28,7 +28,7 @@
     "description": "Navbar item with label GitHub"
   },
   "item.label.LifeWell web app": {
-    "message": "LifeWell na web",
+    "message": "Aplicativo web do LifeWell",
     "description": "Navbar item with label LifeWell web app"
   },
   "item.label.Google Play": {

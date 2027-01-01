@@ -1,49 +1,49 @@
 ---
 sidebar_position: 18
-title: Notion سے LifeWell کی طرف
-description: "Notion سے LifeWell پر آنے کا طریقہ، فرق اور قیمتیں۔ 2026-12-20 کو جانچ کی گئی۔ Notion ایک جگہ ہے جو آپ خود بناتے ہیں؛ LifeWell پہلے سے ترتیب میں آتا ہے۔"
+title: "‏Notion سے LifeWell پر آنا"
+description: "Notion سے LifeWell پر آنے کا طریقہ اور دونوں کی قیمت، 31 دسمبر 2026 کو جانچی ہوئی۔ Notion آپ کو خود بنانا پڑتا ہے؛ LifeWell پہلے سے ترتیب میں ہے۔"
 topics: [comparison]
 last_update:
-  date: 2026-12-20
+  date: 2026-12-31
   author: LifeWell کی ٹیم
 ---
 
-# Notion سے LifeWell کی طرف
+# Notion سے LifeWell پر آنا
 
-Notion ایک ایسی کام کرنے کی جگہ ہے جسے آپ خود بناتے ہیں: صفحات، ڈیٹابیس اور کیلنڈر۔ یہی اوزار کام کے لیے بھی استعمال ہوتا ہے۔ بعض لوگ اس میں زندگی کا انتظام خود ترتیب دینا پسند کرتے ہیں۔
+Notion ایک ورک اسپیس ہے جو آپ کو خود بنانی ہوتی ہے — صفحے، ڈیٹابیس، کیلنڈر — اور کام کے لیے بھی یہی ٹول چلتا ہے۔ کچھ لوگوں کو اس میں زندگی سنبھالنے کا اپنا نظام بنانا اچھا لگتا ہے۔
 
-LifeWell پہلے سے ترتیب دیا گیا ہے۔ لوگ، یادداشتیں، شجرہ، صحت اور ملاقاتیں ایک دوسرے سے جڑی صورت میں ملتی ہیں؛ کچھ ڈیزائن نہیں کرنا پڑتا۔
+LifeWell پہلے سے بنا ہوا ہے۔ لوگ، یادیں، شجرہ، صحت اور ملاقاتیں اپنی اپنی شکل میں موجود اور آپس میں جڑی ہوئی ہیں، اور کچھ بنانا نہیں پڑتا۔
 
-آخری جانچ 2026-12-20 کو ہوئی۔ موازنہ: [LifeWell اور Notion](https://lifewellapp.com/compare/notion)۔
+آخری جانچ: 31 دسمبر 2026۔ ایپ پر دونوں ساتھ ساتھ: [LifeWell اور Notion](https://lifewellapp.com/compare/notion)۔
 
-## Notion کے ڈیٹابیس سے نکلنا
+## Notion کے ڈیٹابیس سے باہر \{#out-of-a-notion-database}
 
-1. Notion سے اپنی کام کرنے کی جگہ CSV میں برآمد کریں۔ HTML، Markdown اور PDF بھی دستیاب ہیں۔
-2. [LifeWell میں سائن اِن کریں](/getting-started/first-run) اور [لوگ](/domains/people) میں درآمد کا صفحہ کھولیں۔ افراد کے ڈیٹابیس کی CSV چنیں؛ پہلا کالم نام سمجھا جاتا ہے، اس لیے نام وہیں رکھیں۔
-3. ہر شخص کی تفصیل بھریں اور خاندان کے رشتے جوڑیں، تاکہ [شجرہ](/domains/people) بن سکے۔
-4. تاریخ والے اندراجات [کیلنڈر کی ملاقاتیں](/features/calendar-and-appointments) بنائیں، جہاں چاہیں [یاد دہانی](/features/reminders) لگائیں۔ عام متن [نوٹس](/domains/everyday) میں رکھیں؛ یہ فولڈروں میں منظم مفصل متن ہوتا ہے۔
-5. کام کے لیے Notion رکھیں۔ LifeWell میں اپنی مرضی کے صفحات یا ڈیٹابیس بنانے کی سہولت نہیں۔
+1. Notion سے اپنی ورک اسپیس CSV میں برآمد کریں۔ وہاں HTML،‏ Markdown اور PDF بھی ملتے ہیں۔
+2. [LifeWell میں سائن اِن کریں](/getting-started/first-run) اور [لوگ](/domains/people) کا درآمد والا صفحہ کھولیں۔ اپنے لوگوں والے ڈیٹابیس کی CSV چنیں — پہلا کالم نام سمجھا جاتا ہے، اس لیے نام اسی میں رکھیں۔
+3. ہر شخص کی تفصیل لکھیں، اور یہ بھی کہ وہ آپ کا کیا لگتا ہے، تاکہ [شجرہ](/domains/people) بن سکے۔
+4. جن قطاروں میں تاریخ ہے، وہ [ملاقاتیں](/features/calendar-and-appointments) بن جاتی ہیں، اور جہاں چاہیں [یاد دہانی](/features/reminders) کے ساتھ۔ باقی متن [نوٹس](/domains/everyday) بن جاتا ہے، جن میں فارمیٹنگ ہو سکتی ہے اور جو فولڈرز میں رہتے ہیں۔
+5. کام کے لیے Notion رہنے دیں۔ LifeWell میں ایسے صفحے یا ڈیٹابیس نہیں جنہیں آپ خود شکل دیں۔
 
-## Notion اور LifeWell
+## Notion اور LifeWell \{#notion-and-lifewell}
 
 | سہولت | LifeWell | Notion |
 |---|---|---|
-| یاد دہانی کے ساتھ ملاقاتیں | ہاں | جزوی طور پر (<a href="https://www.notion.com/pricing" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a>) |
+| ملاقاتیں، یاد دہانی کے ساتھ | ہاں | کسی حد تک (<a href="https://www.notion.com/pricing" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a>) |
 | نوٹس | ہاں | ہاں (<a href="https://www.notion.com/pricing" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a>) |
-| اپنا ڈیٹا ڈاؤن لوڈ کرنا | ہاں | ہاں (<a href="https://www.notion.com/pricing" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a>) |
-| ہمیشہ مفت رہنے والا منصوبہ | ہاں | ہاں (<a href="https://www.notion.com/pricing" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a>) |
+| اپنا ڈیٹا ڈاؤن لوڈ کریں | ہاں | ہاں (<a href="https://www.notion.com/pricing" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a>) |
+| مفت پلان، جو مفت ہی رہتا ہے | ہاں | ہاں (<a href="https://www.notion.com/pricing" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a>) |
 
-Notion کے قیمتوں والے صفحے میں ہر شخص کا ریکارڈ، خاندانی شجرہ، یادداشتیں، بول کر اندراج، مشترک لنک، صحت کے ریکارڈ، اینڈرائیڈ ایپ یا گھر والوں کے منصوبے کا ذکر نہیں تھا۔
+Notion کے قیمتوں والے صفحے پر یہ باتیں درج نہیں تھیں: ہر شخص کا اپنا ریکارڈ، خاندانی شجرہ، یادیں، بول کر اندراج، شیئر کرنے کے لنکس، صحت کا ریکارڈ، Android ایپ، اور پورے گھر کا پلان۔
 
-## Notion کے منصوبے
+## Notion کے پلانز \{#notions-plans}
 
-| منصوبہ | قیمت | ماخذ |
+| پلان | قیمت | ماخذ |
 |---|---|---|
 | Free | مفت | <a href="https://www.notion.com/pricing" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
-| Plus | ‎$10 ماہانہ فی رکن | <a href="https://www.notion.com/pricing" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
-| Business | ‎$20 ماہانہ فی رکن | <a href="https://www.notion.com/pricing" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
-| Enterprise | قیمت درج نہیں؛ رابطے پر بتائی جاتی ہے | <a href="https://www.notion.com/pricing" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
+| Plus | ‎$10 ماہانہ (فی نشست) | <a href="https://www.notion.com/pricing" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
+| Business | ‎$20 ماہانہ (فی نشست) | <a href="https://www.notion.com/pricing" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
+| Enterprise | قیمت درج نہیں (پوچھنے پر بتائی جاتی ہے) | <a href="https://www.notion.com/pricing" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
 
-LifeWell میں ادائیگی اور اس کی رقم منتخب منصوبے پر منحصر ہے۔ [منصوبے](https://lifewellapp.com/plans) دیکھیں۔
+LifeWell پر کتنا خرچ آتا ہے، یا آتا بھی ہے یا نہیں، یہ پلان پر منحصر ہے — [پلانز کا صفحہ](https://lifewellapp.com/plans) دیکھیں۔
 
-Notion کی اپنی ویب سائٹ: <a href="https://www.notion.com/" target="_blank" rel="noopener noreferrer nofollow">Notion</a>۔
+Notion کا قیمتوں والا صفحہ: <a href="https://www.notion.com/" target="_blank" rel="noopener noreferrer nofollow">Notion کی ویب سائٹ</a>۔

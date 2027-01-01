@@ -1,24 +1,24 @@
 announcement:
   label: اعلان
   permalink: /announcement
-  description: "پروجیکٹ کے اعلانات اور اجرا۔"
+  description: "پروجیکٹ کے اعلانات، اور جو کچھ نیا جاری ہوا۔"
 
 lifewell:
   label: LifeWell
   permalink: /lifewell
-  description: "LifeWell ایپ کی خصوصیات، ریلیز اور ڈیزائن سے متعلق تحریریں۔"
+  description: "LifeWell ایپ کے بارے میں تحریریں: سہولتیں، نئے ورژنز اور ڈیزائن کی باتیں۔"
 
 docs:
   label: دستاویزات
   permalink: /docs-tag
-  description: "خود دستاویزات کے بارے میں تحریریں: کیا شائع ہوا اور آگے کیا ہے۔"
+  description: "خود ان دستاویزات کے بارے میں تحریریں: کیا شائع ہوا، اور آگے کیا ہے۔"
 
 release:
   label: ریلیز
   permalink: /release
-  description: "LifeWell کے ویب، Android اور براؤزر ایکسٹینشن کے نئے ورژن۔"
+  description: "ویب اور Android پر LifeWell کے نئے ورژنز۔"
 
 privacy:
   label: رازداری
   permalink: /privacy
-  description: "رازداری، معلومات کے استعمال، اور LifeWell آپ کے ڈیٹا کے ساتھ کیا کرتا ہے یا نہیں کرتا۔"
+  description: "رازداری، آپ کا ریکارڈ کیسے سنبھالا جاتا ہے، اور LifeWell اس کے ساتھ کیا کرتا ہے اور کیا نہیں کرتا۔"

@@ -1,7 +1,7 @@
 ---
-title: "O modelo de dados de um registro LifeWell"
-description: "Como o LifeWell guarda uma vida no Postgres: uma tabela por ideia, um único armazenamento por trás de cada acompanhamento e as três decisões que moldam tudo o que vem acima."
-keywords: [modelo de dados LifeWell, esquema Postgres, medições, dados de acompanhamento, projeto do banco de dados]
+title: "O modelo de dados por trás de um registro LifeWell"
+description: "Como o LifeWell guarda uma vida no Postgres: uma tabela por ideia, uma só fonte para todos os acompanhamentos e as três decisões que moldam o resto."
+keywords: [modelo de dados LifeWell, esquema Postgres, medições, dados dos acompanhamentos, projeto de banco de dados]
 topics: [concepts, architecture]
 sidebar_position: 2
 sidebar_label: "O modelo de dados"
@@ -9,56 +9,56 @@ sidebar_label: "O modelo de dados"
 
 # O modelo de dados
 
-Postgres. Uma tabela por conceito, não por tela.
+Postgres. Uma tabela por ideia, não uma por tela.
 
-## Uma fonte para todos os acompanhamentos
+## Uma só fonte para todos os acompanhamentos
 
-`/tracking`, `/health/water` e o atalho do painel são **três maneiras de ver os mesmos dados**, não três lugares onde eles ficam guardados.
+`/tracking`, `/health/water` e a ação rápida do painel são **três formas de ver uma única fonte**, não três fontes.
 
-| Objeto | O que representa |
+| Objeto | O que é |
 |---|---|
-| `metric_definitions` | O catálogo dos acompanhamentos: unidade, regra para resumir um dia, limites razoáveis, gráfico, área e meta padrão. Uma linha sem titular é do sistema; com titular, foi definida por você |
-| `metric_entries` | Cada medição de cada área. A série ao longo do tempo |
-| `user_metric_settings` | Sua meta, visibilidade e ordem para cada acompanhamento. Sem uma linha própria, valem as opções padrão |
-| `metric_daily` | Uma visualização com uma linha por pessoa, acompanhamento e dia, resumida pela regra daquele acompanhamento |
+| `metric_definitions` | O cadastro do que é um acompanhamento: unidade, como um dia é resumido, limites razoáveis, qual gráfico, qual área, uma meta padrão. Uma linha sem proprietário é um acompanhamento do sistema; uma linha pode pertencer a uma pessoa, mas nenhuma tela cria uma |
+| `metric_entries` | Todas as medições, de todas as áreas. A série ao longo do tempo |
+| `user_metric_settings` | Sua meta, a visibilidade e a ordem de cada acompanhamento. Sem uma linha aqui, valem os padrões |
+| `metric_daily` | Uma visão (view): uma linha por pessoa, acompanhamento e dia, resumida pela regra do próprio acompanhamento |
 
-A versão 2.x gravava o mesmo número em vários lugares e deixava as cópias divergirem. Corrigir isso foi a mudança de maior valor na reconstrução.
+O aplicativo 2.x gravava o mesmo número em vários lugares e deixava as cópias se afastarem. Corrigir isso foi a mudança mais valiosa da reconstrução.
 
-## Três decisões importantes
+## Três decisões que vale conhecer antes de ler o resto
 
-### Resumir um dia muda o significado dos dados
+### A forma de resumir um dia não é um detalhe visual
 
-Um acompanhamento **soma** os valores do dia (água, passos, calorias) ou usa o **mais recente** (peso, pressão arterial, sono, humor).
+Um acompanhamento **soma** (água, passos, calorias, caminhada) ou fica com o valor **mais recente** (peso, pressão arterial, sono, humor).
 
-Esse campo determina tanto o total diário quanto o tratamento de uma segunda entrada no mesmo dia: nova medição ou correção. Um índice do banco aplica a regra; um serviço externo não pode ignorá-la.
+Esse único campo decide como o dia é totalizado *e* se uma segunda entrada no mesmo dia é uma medição nova ou uma correção. Quem garante a regra é um índice no banco de dados, e não um serviço que alguém poderia contornar.
 
-### A data vem do seu dispositivo
+### A data vem do seu dispositivo \{#the-date-comes-from-your-device}
 
-O *hoje* de um acompanhamento diário é o **hoje da pessoa**. Quem registra água às duas da manhã no fuso UTC+5 está no dia atual. Se a data vier do relógio do servidor, a medição cai em ontem, e o dia parece reiniciar às sete da noite.
+O *hoje* de um acompanhamento diário é o hoje da **pessoa**. Quem está em UTC+5 e registra água às duas da manhã está no dia de hoje; uma data tirada do relógio de um servidor colocaria a entrada em ontem, e o dia dessa pessoa pareceria recomeçar às cinco da manhã.
 
-Só o dispositivo conhece o deslocamento correto, então o cliente informa o dia. Não há um valor presumido.
+Só o dispositivo conhece a diferença de fuso, então é o cliente que diz qual é o dia. Não há valor padrão.
 
-### Cada entrada guarda sua unidade
+### A unidade é guardada em cada entrada
 
-Trocar o sistema métrico pelo imperial não pode reinterpretar silenciosamente anos de registros. O histórico mantém a unidade original; a conversão acontece na leitura.
+Mudar do sistema métrico para o imperial não pode reinterpretar em silêncio doze anos de registros. Cada número é guardado em uma unidade canônica, com essa unidade ao lado, e a conversão acontece na leitura.
 
-## O restante do modelo
+## Todo o resto
 
-Ao redor dessa base ficam as tabelas de cada área: condições e episódios, medicamentos e doses, refeições e receitas salvas, dias do ciclo, crianças e seus registros, pessoas e suas relações, memórias e álbuns, notas e pastas, eventos do calendário e listas, conversas e mensagens, publicações na comunidade, perfis profissionais, doadores de sangue e dados da conta.
+Ao redor desse núcleo ficam as tabelas de cada área: condições e episódios, medicamentos e doses, refeições e refeições guardadas, dias do ciclo, crianças e seus registros, pessoas e as ligações entre elas, fotos e memórias, notas e pastas, itens do calendário e suas listas, conversas e mensagens, publicações na comunidade, listagens de profissionais, listagens de doadores de sangue e as linhas da própria conta.
 
-A lista completa, com o conteúdo e a exportação de cada tabela, está em [O formato do arquivo exportado](../reference/export-format.md). Essa página é gerada a partir do mesmo catálogo usado pela exportação; assim, não pode descrever uma tabela ausente do arquivo.
+A lista completa, com o que cada uma guarda e como é exportada, está em [O formato do arquivo exportado](../reference/export-format.md). Essa página é conferida com o mesmo catálogo que a exportação lê.
 
 ## Linhas permanentes e linhas com data
 
-Toda tabela pertence a um dos grupos:
+Toda tabela é de um tipo ou do outro, e essa distinção atravessa o produto inteiro:
 
-- Uma linha **com data** pertence a um dia: medição, dose, refeição ou compromisso.
-- Uma linha **permanente** dá significado às linhas com data: medicamento, condição, refeição salva ou meta.
+- Uma linha **com data** pertence a um dia: uma medição, uma dose, uma refeição, um compromisso.
+- Uma linha **permanente** é o que as linhas com data *querem dizer*: um medicamento, uma condição, uma refeição guardada, uma meta.
 
-Os filtros de data se aplicam ao primeiro grupo, nunca ao segundo. Uma lista de doses sem os medicamentos correspondentes não é uma exportação menor; é uma exportação quebrada.
+Os filtros de data valem para o primeiro tipo e nunca para o segundo, porque uma lista de doses sem nenhum medicamento ligado a elas não é uma exportação menor, é uma exportação quebrada.
 
-## O que não faz parte do modelo
+## O que não é modelado, de propósito
 
-- **Sem pontuações de saúde, sequências, classificações ou níveis.** Os registros do dia a dia e da saúde são observações, não uma medida do seu valor. O [programa de indicações](../features/referrals.md), separado, pode conceder pontos e distintivos por convites confirmados; essas recompensas não avaliam sua saúde nem sua atividade diária.
-- **Sem coluna de e-mail.** O provedor de identidade guarda seu endereço. Uma segunda cópia teria dois responsáveis pela escrita e ficaria desatualizada na primeira mudança.
-- **Sem permissão de compartilhamento de localização.** O conjunto de dados que podem ser compartilhados contém três tipos — acompanhamentos, medicamentos e árvores — e nenhum deles é localização.
+- **Sem pontuações de saúde, sequências, rankings nem níveis.** Os registros do dia a dia e da saúde são observações, não uma medida do seu valor. O [programa de indicações](../features/referrals.md), separado, pode dar pontos e conquistas por convites confirmados; essas recompensas não avaliam sua saúde nem sua atividade diária.
+- **Sem coluna de e-mail.** O provedor de identidade é quem guarda seu endereço de e-mail; uma segunda cópia teria duas origens de gravação e ficaria desatualizada na primeira mudança.
+- **Sem permissão para compartilhar a localização.** O enum que define o que um compartilhamento pode levar tem três membros (acompanhamentos, medicamentos e árvores), e nenhum deles é a localização.

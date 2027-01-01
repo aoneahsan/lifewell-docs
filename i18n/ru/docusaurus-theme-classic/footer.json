@@ -1,6 +1,6 @@
 {
   "link.title.Get LifeWell": {
-    "message": "Получить LifeWell",
+    "message": "Приложения LifeWell",
     "description": "The title of the footer links column with title=Get LifeWell in the footer"
   },
   "link.title.Documentation": {
@@ -20,7 +20,7 @@
     "description": "The title of the footer links column with title=Find everything in the footer"
   },
   "link.item.label.LifeWell web app": {
-    "message": "Веб-приложение LifeWell",
+    "message": "Веб-версия LifeWell",
     "description": "The label of footer link with label=LifeWell web app linking to https://lifewellapp.com"
   },
   "link.item.label.Google Play": {
@@ -28,7 +28,7 @@
     "description": "The label of footer link with label=Google Play linking to https://play.google.com/store/apps/details?id=com.aoneahsan.lifewell"
   },
   "link.item.label.All apps": {
-    "message": "Все версии",
+    "message": "Все приложения",
     "description": "The label of footer link with label=All apps linking to /apps"
   },
   "link.item.label.Get started": {
@@ -44,7 +44,7 @@
     "description": "The label of footer link with label=People linking to /domains/people"
   },
   "link.item.label.Export your record": {
-    "message": "Экспортировать записи",
+    "message": "Экспорт записей",
     "description": "The label of footer link with label=Export your record linking to /your-data/export"
   },
   "link.item.label.Privacy and security": {
@@ -76,15 +76,15 @@
     "description": "The label of footer link with label=GitHub linking to https://github.com/aoneahsan/lifewell-docs"
   },
   "link.item.label.Who builds LifeWell": {
-    "message": "Кто создаёт LifeWell",
+    "message": "Кто делает LifeWell",
     "description": "The label of footer link with label=Who builds LifeWell linking to /about/the-developer"
   },
   "link.item.label.Contact the team": {
-    "message": "Связаться с командой",
+    "message": "Написать команде",
     "description": "The label of footer link with label=Contact the team linking to https://lifewellapp.com/contact"
   },
   "link.item.label.Tours and the walkthrough": {
-    "message": "Экскурсии и знакомство с приложением",
+    "message": "Обзор страницы и «Как работает LifeWell»",
     "description": "The label of footer link with label=Tours and the walkthrough linking to /getting-started/tours-and-walkthrough"
   },
   "link.item.label.Sitemap": {
@@ -100,7 +100,7 @@
     "description": "The label of footer link with label=Blog archive linking to /blog/archive"
   },
   "copyright": {
-    "message": "© 2026 LifeWell · LifeWell — создано с любовью командой <a href=\"https://zaions.com\" target=\"_blank\" rel=\"noopener\">Zaions</a>. Документация распространяется по лицензии CC BY 4.0.",
+    "message": "© {year} LifeWell · LifeWell — сделано с любовью <a href=\"https://zaions.com\" target=\"_blank\" rel=\"noopener\">командой Zaions</a>. Документация распространяется по лицензии CC BY 4.0.",
     "description": "The footer copyright"
   },
   "logo.alt": {

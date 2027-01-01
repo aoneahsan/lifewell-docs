@@ -13,22 +13,16 @@ not.
 
 ## Correcting a page
 
-Every page has an **Edit this page** link at the bottom. It opens the file on GitHub, where a change can be
-proposed without cloning anything.
+Every guide and every post has an **Edit this page** link at the bottom. It opens the file on GitHub, where a
+change can be proposed without cloning anything. On a translated page it opens the English file; the
+translations are in the `i18n` folder, one folder for each language.
 
 Small corrections — a wrong address, a stale version number, a sentence that stopped being true — are the most
 useful contributions and need no discussion first.
 
 ## The one rule
 
-**A page may only describe what the product actually does.**
-
-That sounds obvious and it is the reason this documentation was rewritten from scratch for 3.0.0. The previous
-version described an iOS app that had been removed, a browser extension that was not shipping, a database the
-app no longer uses, and an analytics stack that was the opposite of the real one. Every one of those was
-written in good faith and none of them was true.
-
-So:
+**A page may only describe what the product actually does.** So:
 
 - If something is not built, the page says **not built**, not *coming soon*.
 - If something is built but not switched on, the page says which.
@@ -54,6 +48,9 @@ yarn install
 yarn build
 yarn serve
 ```
+
+`yarn build` makes all ten languages. `yarn build:en` makes the English pages alone, which is enough to check a
+correction to one of them.
 
 The build is also the link checker — a broken internal link fails it rather than shipping.
 

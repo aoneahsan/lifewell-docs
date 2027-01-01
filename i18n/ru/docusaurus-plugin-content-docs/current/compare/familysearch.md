@@ -1,48 +1,49 @@
 ---
 sidebar_position: 2
 title: Переход с FamilySearch на LifeWell
-description: "Как перейти с FamilySearch на LifeWell, чем они различаются и сколько стоят. Проверено 20 декабря 2026 г. FamilySearch это общее мировое древо; LifeWell хранит именно ваших близких."
+description: "Как перейти с FamilySearch на LifeWell и сколько стоят оба. Проверено 31 декабря 2026 г. FamilySearch — одно дерево на весь мир; LifeWell — ваши близкие."
 topics: [comparison]
 last_update:
-  date: 2026-12-20
+  date: 2026-12-31
   author: Команда LifeWell
 ---
 
 # Переход с FamilySearch на LifeWell
 
-FamilySearch — бесплатный некоммерческий сайт истории семьи с общим мировым деревом и миллиардами архивных записей. Здесь ищут прабабушку в церковной книге; в местных центрах можно получить помощь лично.
+FamilySearch — бесплатный некоммерческий сайт об истории семьи: одно общее дерево на весь мир и миллиарды исторических документов. Здесь ищут прабабушку в церковной книге, а в местных центрах помогают лично.
 
-LifeWell — для родственников, которым вы ещё можете позвонить. Дерево остаётся личным, а рядом с людьми хранятся воспоминания, встречи и сведения о здоровье.
+LifeWell — для семьи, которой ещё можно позвонить. Дерево ведёте вы, и видите его только вы, а рядом с теми же людьми хранятся воспоминания о них, встречи и лекарства.
 
-Последняя проверка: 20 декабря 2026 г. Сравнение с источниками: [LifeWell и FamilySearch](https://lifewellapp.com/compare/familysearch).
+Последняя проверка: 31 декабря 2026 г. Оба рядом, со всеми источниками: [LifeWell и FamilySearch](https://lifewellapp.com/compare/familysearch).
 
-## Перенос своей ветви
+## Как перенести свою ветвь
 
-1. [Войдите в LifeWell](/getting-started/first-run) и сначала добавьте себя: от вас отсчитываются связи.
-2. Откройте FamilySearch рядом и перенесите живых родственников своей ветви: родителей, бабушек и дедушек, братьев, сестёр и детей. LifeWell не читает дерево FamilySearch, поэтому каждого нужно добавить вручную в разделе [«Люди»](/domains/people).
-3. Укажите родство. [Семейное дерево](/domains/people) строится из этих связей, по полосе на поколение.
-4. Сохраните известные истории в разделе [«Воспоминания»](/domains/memories): снимок, дата, место и люди на нём.
-5. Предков, архивные документы и общее мировое дерево оставьте в FamilySearch. Исследование там остаётся бесплатным.
+1. [Войдите в LifeWell](/getting-started/first-run). Вы на дереве с самого начала, и все связи идут от вас.
+2. Откройте рядом FamilySearch и перепишите живую часть своей ветви: родителей, бабушек и дедушек, братьев и сестёр, детей. Дерево FamilySearch LifeWell не читает, поэтому каждый человек вводится вручную в разделе [Люди](/domains/people).
+3. Укажите, кем вам приходится каждый. По этому и рисуется [семейное дерево](/domains/people): каждый стоит в своём поколении.
+4. Истории, которые вы уже знаете, сохраните в [Воспоминаниях](/domains/memories): фото, дата, место, кто на нём.
+5. Предков, исторические документы и общее мировое дерево оставьте в FamilySearch. Искать там по-прежнему бесплатно.
 
 ## FamilySearch и LifeWell по пунктам
 
 | Возможность | LifeWell | FamilySearch |
 |---|---|---|
-| Показывает семейное дерево | Да | Да (<a href="https://www.familysearch.org/en/" target="_blank" rel="noopener noreferrer nofollow">страница сервиса</a>) |
-| Воспоминания с фотографией, датой и местом | Да | Да (<a href="https://www.familysearch.org/en/home/about" target="_blank" rel="noopener noreferrer nofollow">страница сервиса</a>) |
-| Приложение Android | Да | Частично (<a href="https://www.familysearch.org/en/home/about" target="_blank" rel="noopener noreferrer nofollow">страница сервиса</a>) |
-| Бесплатный план без срока окончания | Да | Да (<a href="https://www.familysearch.org/en/home/about" target="_blank" rel="noopener noreferrer nofollow">страница сервиса</a>) |
+| Рисует ваше семейное дерево | Да | Да (<a href="https://www.familysearch.org/en/" target="_blank" rel="noopener noreferrer nofollow">страница продукта</a>) |
+| Воспоминания с фото, датой и местом | Да | Да (<a href="https://www.familysearch.org/en/memories/" target="_blank" rel="noopener noreferrer nofollow">страница продукта</a>) |
+| Скажите вслух, и это запишется | Да | Частично (<a href="https://www.familysearch.org/en/memories/" target="_blank" rel="noopener noreferrer nofollow">страница продукта</a>) |
+| Приложение для Android | Да | Да (<a href="https://www.familysearch.org/en/memories/" target="_blank" rel="noopener noreferrer nofollow">страница продукта</a>) |
+| Бесплатный план, который остаётся бесплатным | Да | Да (<a href="https://www.familysearch.org/en/" target="_blank" rel="noopener noreferrer nofollow">страница продукта</a>) |
 
-На прочитанных страницах FamilySearch не были заявлены отдельная запись о каждом человеке, запись голосом, общие ссылки, встречи, сведения о здоровье, заметки, скачивание данных или семейный план; поэтому их нет в таблице.
+На страницах FamilySearch, которые мы прочитали, ничего не сказано о записях о каждом человеке, ссылках для других, встречах, записях о здоровье, заметках, скачивании своих данных и плане на всю семью, поэтому этих строк нет. В его воспоминаниях могут быть аудиозаписи, но нигде там не сказано, что речь с них запишут за вас текстом.
 
-LifeWell показывает дерево только на экране. Распечатать его на стену приложение не умеет.
+LifeWell рисует дерево только на экране. Напечатать его, чтобы повесить на стену, он не может.
 
 ## Цена
 
 | План | Цена | Источник |
 |---|---|---|
-| FamilySearch | Бесплатно для всех; расходы покрывает церковь | <a href="https://www.familysearch.org/en/home/about" target="_blank" rel="noopener noreferrer nofollow">страница сервиса</a> |
+| FamilySearch | Бесплатно (для всех, на средства церкви) | <a href="https://www.familysearch.org/en/" target="_blank" rel="noopener noreferrer nofollow">страница продукта</a> |
 
-FamilySearch бесплатен, и у LifeWell тоже есть бесплатный план. Pro и Family описаны на [странице планов](https://lifewellapp.com/plans).
+FamilySearch ничего не стоит, и у LifeWell тоже есть бесплатный план. Pro и Family — на [странице планов](https://lifewellapp.com/plans).
 
-Сайт FamilySearch: <a href="https://www.familysearch.org/" target="_blank" rel="noopener noreferrer nofollow">familysearch.org</a>.
+Страницы самого FamilySearch: <a href="https://www.familysearch.org/" target="_blank" rel="noopener noreferrer nofollow">familysearch.org</a>.

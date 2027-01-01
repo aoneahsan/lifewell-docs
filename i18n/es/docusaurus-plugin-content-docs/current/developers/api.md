@@ -1,18 +1,19 @@
 ---
 title: "La API de LifeWell: REST y OpenAPI"
-description: "La API REST de LifeWell: una dirección base, paginación por cursor de 20 filas por defecto y 50 como máximo, y el archivo OpenAPI que describe cada ruta."
-keywords: [api de lifewell, api rest de lifewell, openapi, paginación api, next_cursor]
+description: "La API REST de LifeWell: una dirección base, listas por cursor de 20 filas por página y 50 como máximo, y el archivo OpenAPI que describe cada ruta."
+keywords: [api de lifewell, api rest de lifewell, openapi, paginación de api, next_cursor]
 topics: [developers, api, reference]
 sidebar_position: 3
 last_update:
-  date: 2026-11-19
+  date: 2026-12-26
   author: El equipo de LifeWell
 sidebar_label: "La API de LifeWell"
 ---
 
 # La API de LifeWell \{#the-lifewell-api}
 
-LifeWell ofrece una API REST con una dirección base. Un archivo OpenAPI legible por programas describe todas sus rutas, campos y errores. Ese archivo es la referencia completa. Aquí encontrarás la dirección, cómo consultarlo y las dos reglas de todas las listas.
+La API de LifeWell es una API REST con una sola dirección base. Todas sus rutas y todos sus campos se describen en un archivo OpenAPI legible por
+programas, y la referencia es ese archivo, no esta página. Aquí encuentras dónde está, cómo leerlo y las reglas que siguen todas las rutas.
 
 ## ¿Cuál es la dirección base? \{#what-is-the-base-address}
 
@@ -20,43 +21,53 @@ LifeWell ofrece una API REST con una dirección base. Un archivo OpenAPI legible
 https://mednqghfhaazsikbmtiz.supabase.co/functions/v1/api/v1
 ```
 
-El `v1` final identifica la versión de la API. Cada solicitud requiere un token o una conexión de aplicación; consulta [Autenticación](./authentication.md).
+El `v1` del final es la versión de la API. Cada solicitud necesita una clave de acceso o una conexión de aplicación; consulta
+[Autenticación](./authentication.md). Llámala desde un script o un servidor: una solicitud que viene de una página de otro sitio web se rechaza.
 
 ```bash
-curl -H "Authorization: Bearer $LIFEWELL_TOKEN" \
-  https://mednqghfhaazsikbmtiz.supabase.co/functions/v1/api/v1/openapi.json
+curl -H "Authorization: Bearer $LIFEWELL_KEY" \
+  https://mednqghfhaazsikbmtiz.supabase.co/functions/v1/api/v1/token
 ```
+
+`/v1/token` es una buena primera solicitud: dice qué permisos tiene la clave, y cualquier clave puede hacerla. Con el permiso `account:read`,
+`/v1/account` responde con tu nombre, tu plan y tu idioma.
 
 ## ¿Dónde está la referencia completa? \{#where-is-the-full-reference}
 
 | Archivo | Dirección | Cómo leerlo |
 |---|---|---|
 | OpenAPI 3.1 en JSON | [`/v1/openapi.json`](https://mednqghfhaazsikbmtiz.supabase.co/functions/v1/api/v1/openapi.json) | Swagger UI, Redocly, Postman, Insomnia u otro lector o generador de clientes OpenAPI |
-| El mismo contenido en Markdown | [`/v1/openapi.md`](https://mednqghfhaazsikbmtiz.supabase.co/functions/v1/api/v1/openapi.md) | Navegador, editor de texto o asistente de IA al que se lo proporciones |
+| Lo mismo en Markdown, con los eventos de webhook de cada parte | [`/v1/openapi.md`](https://mednqghfhaazsikbmtiz.supabase.co/functions/v1/api/v1/openapi.md) | Un navegador, un editor de texto o un asistente de IA donde lo pegues |
 
-Ambos se generan desde la misma fuente que la API. Por eso no pueden describir una ruta inexistente ni omitir una publicada. Las futuras páginas por recurso de este sitio se generarán desde el mismo archivo. Por ahora, todos los detalles están allí.
+Ninguno de los dos necesita una clave. Ambos se generan de la misma fuente que la propia API, así que no pueden describir una ruta que no existe ni
+omitir una que sí existe. En este sitio no hay una página por recurso; el detalle está en el archivo.
 
 ## ¿Cómo leo el archivo OpenAPI? \{#how-do-i-read-the-openapi-file}
 
-Cuatro apartados responden la mayoría de las preguntas:
+Tres partes del archivo responden la mayoría de las preguntas:
 
-- **`paths`:** rutas, métodos y permisos necesarios.
-- **`components.schemas`:** campos y tipos de las respuestas. No se envía ningún campo que no esté declarado.
-- **`components.securitySchemes`:** las dos vías de acceso: token de acceso bearer y OAuth.
-- **Respuestas de error:** posibles valores de `code` en el [formato de error](./authentication.md#what-does-an-error-look-like) de cada ruta.
+- **`paths`:** cada ruta, su método, el permiso que necesita y los filtros y órdenes que admite una lista.
+- **`components.schemas`:** todos los campos que puede llevar una respuesta, con su tipo. Un campo que no aparece ahí nunca se envía.
+- **`components.securitySchemes`:** las dos formas de entrar, una clave de acceso y OAuth.
 
-La API solo puede acceder a las partes y campos de tus datos enumerados allí. La ausencia de un campo es deliberada.
+Las partes de tu registro a las que llega la API, y los campos de cada una, son exactamente los que enumera el archivo. A lo que no está en él no se puede
+llegar, y es así a propósito.
 
 ## ¿Cómo funciona la paginación? \{#how-does-pagination-work}
 
 Todas las listas se dividen en páginas:
 
-- **20 filas por página** inicialmente, con un **máximo de 50**.
-- Si quedan resultados, la respuesta incluye `next_cursor`. Envía ese valor para obtener la página siguiente.
-- Si no aparece `next_cursor`, llegaste a la última página.
+- **20 filas por página** si no pides otra cosa, y **50 como máximo**. El número lo fija `limit`.
+- Una página que tiene más detrás lleva un `next_cursor`, dentro de `meta`. Envía ese valor como `cursor` para obtener la página siguiente.
+- En la última página, `next_cursor` es `null`.
 
-El cursor señala una posición, no un número de página. Una fila añadida mientras navegas no desplaza todas las siguientes. Cada ruta de lista indica en OpenAPI los nombres de los parámetros de tamaño y cursor.
+Un cursor es un marcador, no un número de página, así que una fila que se añade mientras lees no desplaza todo lo demás.
 
-## ¿Y los límites de uso y errores? \{#what-about-rate-limits-and-errors}
+## ¿Cómo reintento sin añadir algo dos veces? \{#how-do-i-retry-without-adding-something-twice}
+
+Envía un encabezado `Idempotency-Key`, con cualquier cadena única de hasta 128 caracteres, en una solicitud que añada algo. Si la respuesta nunca te llegó, repite la misma solicitud con la misma cadena antes de 24 horas: recibes el primer registro y nada se añade dos veces. La misma cadena con otro
+cuerpo se rechaza con `409`.
+
+## ¿Y los límites de solicitudes y los errores? \{#what-about-rate-limits-and-errors}
 
 Son iguales para todas las rutas. Se explican en [Autenticación](./authentication.md#what-are-the-rate-limits).

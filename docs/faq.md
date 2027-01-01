@@ -30,7 +30,7 @@ it is a product with a hostage.
 
 ## What does a Family seat give the person who holds it?
 
-The Family plan's limits, and nothing of yours. A seat shares no record, entry, person or file in either
+The Family plan's limits, and nothing of the payer's. A seat shares no record, entry, person or file in either
 direction; the payer sees only that you hold a seat and the date you took it. A seat can only go to somebody
 already connected to the payer as family, either of you can end it, and if the plan ends every seat ends —
 anything above Free's limits then becomes read-only. See [Family seats](./plans.md#family-seats).
@@ -40,8 +40,9 @@ anything above Free's limits then becomes read-only. See [Family seats](./plans.
 Yes. Choose a date range and download record data as JSON or CSV, or a PDF summary. Each table is capped at
 5,000 rows per export. [The format page](./reference/export-format.md) says what each file contains.
 
-The browser builds the file from an authenticated read of your account. The export job does not leave an
-additional stored file on the server.
+A copy you download is built in the page you have open, and none of it is kept on our side. On Pro and Family you can
+also ask for one on a schedule. LifeWell makes that one itself and keeps it for seven days. See
+[Export a copy](./your-data/export.md#scheduled-exports).
 
 ## Can I delete everything?
 
@@ -50,13 +51,14 @@ backups may retain earlier data until rotation. If you cannot sign in, the publi
 [`/delete-account`](https://lifewellapp.com/delete-account) page explains the help route. See
 [Delete your record](./your-data/delete.md).
 
-You can also delete one area and keep the rest from **Settings → Your data → Delete a single domain**. The app shows what was removed, table by table. See [Delete one area](./your-data/delete.md#delete-one-area).
+You can also delete one area and keep the rest, from **Settings → Your data → Delete a single domain**. The app says how
+many records it removed. See [Delete one area](./your-data/delete.md#delete-one-area).
 
 ## Does it work offline?
 
-LifeWell pauses the app when the connection drops. If **Keep working offline** is on, you can choose to keep
-logging supported readings, cycle changes and symptom episodes on this device until the connection returns.
-Pages are not cached for offline use. See [Offline and sync](./concepts/offline-and-sync.md).
+LifeWell pauses the app when the connection drops. While **Keep working offline** is on, you can choose to keep logging
+water, mood, steps, a cycle day or an episode of a condition on this device until the connection returns. Pages are not
+cached for offline use. See [Offline and sync](./concepts/offline-and-sync.md).
 
 ## Where are my photos?
 
@@ -66,14 +68,19 @@ reference to the file, not the file itself. See [Where your record lives](./your
 ## Is it end-to-end encrypted?
 
 No, and it would be easy to imply otherwise. Your record is encrypted in transit and at rest by the database
-provider, and it is readable by that database. Nothing else about it is sold, mined or advertised against.
+provider, and it is readable by that database. Nothing about it is sold, and there is no advertising network in the
+product.
 
 ## Will it nag me?
 
-Medicine due-dose reminders appear in the LifeWell inbox; they do not send a phone notification or email. Device notifications for supported event reminders need your permission. The app water tracker does not set drink reminders. Check the channel shown for each reminder before relying on it.
+Only as far as you ask it to. A medicine prompts you in the LifeWell inbox once you tick its reminder, and never by phone
+notification or email. A calendar entry with a time can alert you an hour before, on Android, when you allow
+notifications. The desk breaks are off until you turn them on, and the water tracker sets no drink reminders. See
+[Reminders](./features/reminders.md).
 
-There is no streak, no score, no rank, no badge for starting and no weekly report telling you how you did. A
-record with gaps in it is still a record.
+There is no streak, no score and no rank. **Achievements** count what is in your own record, and a switch hides them. The
+weekly summary on Sunday is off until you turn it on, and it does not say how the week went. A record with gaps in it is
+still a record.
 
 ## Is there an iPhone app?
 
@@ -82,8 +89,8 @@ exists. The web app runs in Safari and is the same application.
 
 ## Is there a browser extension?
 
-It has been built for Chrome and Firefox, but it is [not yet available in either store](./platforms/browser-extension.md).
-The extension keeps its wellness entries in the browser; connecting your account does not upload them.
+No. The extension was [never published to a browser store](./platforms/browser-extension.md), so there is nothing to
+install. The web app opens in any current browser.
 
 ## Why does Android ask about my contacts?
 
@@ -102,9 +109,8 @@ person or delete your account. See [People](./domains/people.md#identity-card-pi
 
 ## How do I keep the pages I use at the top of the menu?
 
-Press the star in the top bar on any page. It appears under **Favourites** at the top of the menu — up to 12,
-kept on your account, and removing one asks first. **All pages** at the foot of the menu lists every page,
-and each page ends with a *More in …* row of related pages.
+Press the star in the top bar. The page then stands under **Favourites** at the top of the menu — up to 12, kept on your
+account, and removing one asks first. **All pages**, at the foot of the menu, lists every page with a star beside it.
 
 ## Where is Sign out?
 
@@ -113,8 +119,9 @@ Settings → Security.
 
 ## Who can see what I record?
 
-Nobody, unless you [shared it](./domains/sharing.md). A link can carry a tracker, your medications or a tree,
-and nothing else — there is no scope for your journal, your memories, your notes or your location.
+Nobody, unless you [shared it](./domains/sharing.md). A link can carry a tracker, your medications or a tree, and nothing
+else — there is no scope for your journal, your memories, your notes or your location. Somebody connected to you sees the
+parts you gave them [a level](./domains/sharing.md#a-level-for-a-connected-person) for, and nothing beside them.
 
 An administrator cannot read your record either: the account list returns an allowlist of columns and no
 health column is in it.

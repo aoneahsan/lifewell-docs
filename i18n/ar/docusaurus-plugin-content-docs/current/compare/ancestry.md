@@ -1,53 +1,53 @@
 ---
 sidebar_position: 3
 title: "الانتقال من Ancestry إلى LifeWell"
-description: "كيف تنقل ما يخص عائلتك من Ancestry إلى LifeWell، وأوجه الاختلاف والتكلفة. روجعت في 2026-12-20. يبحث Ancestry في السجلات التاريخية، أما LifeWell فيحفظ الأشخاص الذين تعرفهم."
+description: "كيفية الانتقال من Ancestry إلى LifeWell، وتكلفة كل منهما في 20 ديسمبر 2026. يبحث Ancestry في السجلات التاريخية، ويحفظ LifeWell من في حياتك."
 topics: [comparison]
 last_update:
-  date: 2026-12-20
+  date: 2026-12-26
   author: فريق LifeWell
 ---
 
 # الانتقال من Ancestry إلى LifeWell
 
-Ancestry خدمة بحث مدفوعة، قوتها أرشيف سجلات من أكثر من 80 بلداً واقتراحات السجلات ومطابقات DNA، باشتراك شهري. إن كنت تبحث عن أسلاف عائلتك، فهذا مجالها.
+Ancestry خدمة بحث مدفوعة. قوتها في الأرشيف: تلميحات السجلات ومطابقات الحمض النووي وسجلات من أكثر من 80 بلدًا، باشتراك شهري. وللبحث عن أصول عائلتك، هذه هي الأداة المناسبة.
 
-لا يبحث LifeWell في التاريخ. يحتفظ بالأشخاص الذين تعرفهم، مجاناً، مع ذكرياتهم ومواعيدهم.
+لا يجري LifeWell أي بحث تاريخي. إنه يحفظ من في حياتك فعلًا، مجانًا، ومعهم ذكرياتهم ومواعيدهم.
 
-آخر مراجعة في 2026-12-20. لكل صف أدناه رابط إلى مصدره، وتجد المقارنة الكاملة في [LifeWell وAncestry](https://lifewellapp.com/compare/ancestry).
+آخر تحقق: 20 ديسمبر 2026. في كل صف أدناه رابط إلى الصفحة التي جاء منها، والمقارنة الكاملة في صفحة [LifeWell وAncestry](https://lifewellapp.com/compare/ancestry).
 
-## من شجرة Ancestry إلى سجل LifeWell \{#from-an-ancestry-tree-to-a-lifewell-record}
+## من شجرة في Ancestry إلى سجل في LifeWell \{#from-an-ancestry-tree-to-a-lifewell-record}
 
-1. [سجّل الدخول](/getting-started/first-run) وابدأ بنفسك.
-2. اختر الأحياء من شجرة Ancestry أولاً، الذين تتذكر أعياد ميلادهم. أضف كل واحد في [الأشخاص](/domains/people). لا يوجد استيراد مباشر من Ancestry.
-3. اربط كل شخص بالآخر. تعرض [شجرة العائلة](/domains/people) في LifeWell من أدخلتهم فقط، فتظل بحجم العائلة التي تعرفها. ضع صورهم في [الذكريات](/domains/memories) مع التاريخ والمكان.
-4. إن استخدمت مذكرات الصوت في Ancestry، يتيح لك Speak سرد القصة صوتياً؛ يحوّلها إلى نص ويطلب تأكيدك قبل حفظها.
-5. احتفظ باشتراك Ancestry ما دمت تبحث. تبقى اقتراحات السجلات ومجموعاتها ومطابقات DNA فيه، ولا يحل LifeWell محلها.
+1. [تسجيل الدخول](/getting-started/first-run)، والبداية بك أنت.
+2. أولًا الأحياء من شجرتك في Ancestry، أي من أعياد ميلادهم حاضرة في ذهنك. يُضاف كل واحد منهم في [الأشخاص](/domains/people). ولا يوجد استيراد من Ancestry.
+3. عند تحديد صلة كل واحد بك، يظهر في [شجرة العائلة](/domains/people). وهي لا تعرض إلا الأشخاص الذين أدخلتهم، فتبقى بحجم العائلة التي في حياتك. وتُحفظ صورهم في [الذكريات](/domains/memories)، مع تاريخ ومكان.
+4. إذا سبق لك استخدام المذكرات الصوتية في تطبيق Ancestry، فالحكاية تُروى بالصوت في LifeWell عبر «إدخال بالصوت»: تُقال، فتُكتب، ولا يُحفظ شيء قبل تأكيدك.
+5. يُستحسن الاحتفاظ بالاشتراك ما دام البحث جاريًا. فالتلميحات ومجموعات السجلات ومطابقات الحمض النووي تبقى في Ancestry، ولا يحل LifeWell محل أي منها.
 
-## مقارنة مباشرة \{#side-by-side}
+## جنبًا إلى جنب \{#side-by-side}
 
 | الميزة | LifeWell | Ancestry |
 |---|---|---|
 | رسم شجرة عائلتك | نعم | نعم (<a href="https://www.ancestry.com/offers/subscribe" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a>) |
-| تتحدث فيُكتب كلامك | نعم | جزئياً (<a href="https://www.ancestry.com/offers/subscribe" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a>) |
-| مشاركة صفحة مع شخص بلا حساب | نعم | جزئياً (<a href="https://www.ancestry.com/offers/subscribe" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a>) |
-| ملاحظات | نعم | جزئياً (<a href="https://www.ancestry.com/offers/subscribe" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a>) |
-| تطبيق Android | نعم | جزئياً (<a href="https://www.ancestry.com/offers/subscribe" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a>) |
-| خطة مجانية دائمة | نعم | جزئياً (<a href="https://www.ancestry.com/offers/subscribe" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a>) |
-| خطة واحدة للأسرة | نعم | نعم (<a href="https://www.ancestry.com/offers/subscribe" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a>) |
+| كلام بصوتك يُكتب لك | نعم | جزئيًا (<a href="https://www.ancestry.com/offers/subscribe" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a>) |
+| مشاركة صفحة مع شخص بلا حساب | نعم | جزئيًا (<a href="https://www.ancestry.com/offers/subscribe" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a>) |
+| ملاحظات | نعم | جزئيًا (<a href="https://www.ancestry.com/offers/subscribe" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a>) |
+| تطبيق Android | نعم | جزئيًا (<a href="https://www.ancestry.com/offers/subscribe" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a>) |
+| خطة مجانية تبقى مجانية | نعم | جزئيًا (<a href="https://www.ancestry.com/offers/subscribe" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a>) |
+| خطة واحدة لأهل البيت | نعم | نعم (<a href="https://www.ancestry.com/offers/subscribe" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a>) |
 
-لم تذكر صفحة الاشتراك في Ancestry سجلاً لكل شخص أو ذكريات بتاريخ ومكان أو مواعيد أو سجلات صحية أو تنزيل بياناتك؛ لذلك لا نعرض صفوفاً لها.
+لم تذكر صفحة الاشتراك في Ancestry سجلًا لكل شخص، ولا ذكريات بتاريخ ومكان، ولا مواعيد، ولا سجلات صحية، ولا تنزيل بياناتك، ولذلك لا تظهر هذه الصفوف.
 
-يبقى تسجيل Speak خاصاً بك حتى تحذفه. ولا يمكنه طباعة الشجرة، ولا يوجد تطبيق iPhone.
+يُحفظ تسجيل «إدخال بالصوت» لك وحدك، ويزول عند حذفه. ولا يتيح LifeWell طباعة الشجرة، ولا يوجد له تطبيق iPhone.
 
-## رسوم Ancestry \{#what-ancestry-charges}
+## تكلفة Ancestry \{#what-ancestry-charges}
 
 | الخطة | السعر | المصدر |
 |---|---|---|
-| U.S. Discovery | ‎$24.99 شهرياً؛ خيار الستة أشهر بسعر ‎$21.99 شهرياً، يُفوتر كل شهر مع التزام لستة أشهر | <a href="https://www.ancestry.com/offers/subscribe" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
-| World Explorer | ‎$39.99 شهرياً؛ عرض الستة أشهر بسعر ‎$24.83 شهرياً بدلاً من ‎$32.99 المعتادة، يُفوتر كل شهر مع التزام لستة أشهر | <a href="https://www.ancestry.com/offers/subscribe" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
-| All Access | العرض الشهري الحالي ‎$54.99 بدلاً من ‎$59.99؛ وعرض الستة أشهر ‎$39.83 شهرياً بدلاً من ‎$49.99، يُفوتر كل شهر مع التزام لستة أشهر | <a href="https://www.ancestry.com/offers/subscribe" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
+| U.S.‏ Discovery | ‎$24.99 شهريًا؛ خيار الستة أشهر ‎$21.99 شهريًا، يُحصّل كل شهر مع التزام بستة أشهر | <a href="https://www.ancestry.com/offers/subscribe" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
+| World Explorer | ‎$39.99 شهريًا؛ عرض الستة أشهر ‎$24.83 شهريًا، يُحصّل كل شهر مع التزام بستة أشهر (المعتاد ‎$32.99) | <a href="https://www.ancestry.com/offers/subscribe" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
+| All Access | العرض الشهري الحالي ‎$54.99 (المعتاد ‎$59.99)؛ عرض الستة أشهر ‎$39.83 شهريًا (المعتاد ‎$49.99)، يُحصّل كل شهر مع التزام بستة أشهر | <a href="https://www.ancestry.com/offers/subscribe" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
 
-أسعار LifeWell، بما فيها الخطة المجانية، في [صفحة الخطط](https://lifewellapp.com/plans).
+أسعار LifeWell نفسه، ومنها الخطة المجانية، في [صفحة الخطط](https://lifewellapp.com/plans).
 
-تغيّر Ancestry عروضها كثيراً؛ راجع <a href="https://www.ancestry.com/" target="_blank" rel="noopener noreferrer nofollow">موقع Ancestry</a> لمعرفة السعر الحالي.
+يغيّر Ancestry عروضه كثيرًا. والأفضل قراءتها من المصدر: <a href="https://www.ancestry.com/" target="_blank" rel="noopener noreferrer nofollow">موقع Ancestry</a>.

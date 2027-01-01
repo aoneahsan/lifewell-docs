@@ -13,8 +13,9 @@ the whole app in six screens.
 
 ## The page tour
 
-Every important page has a **signpost button** in the top bar, beside the star. Press it and a short tour
-walks you through that page, one step at a time.
+Eleven pages have a **signpost button** in the top bar: the home page, Today, Speak it, People, Photos and memories, the
+calendar, the water tracker, Notifications, Settings, the plans and **Get LifeWell**. Press it and a short tour walks you
+through that page, one step at a time.
 
 - **It tells you once.** The first time you open a page, a short note points at the signpost. After that it
   never appears again on that page, on any of your devices.
@@ -38,5 +39,6 @@ You reach it from the footer of the menu — the sidebar on a desktop, the **Mor
 ## Jobs
 
 Some tasks take longer than a tap: an export, or a recording Speak is reading. Long tasks are listed under
-**Jobs** in the footer of the menu, each with its state — *Waiting*, *Working*, *Ready* or *Did not finish*.
-You can get on with your day while they run, and you are told when each one is ready.
+**Jobs** in the footer of the menu, each with its state — *Working*, *Ready* or *Did not finish*. You can get on with your
+day while they run, and a notification tells you when an export is ready. More in
+[Export a copy](../your-data/export.md#jobs).

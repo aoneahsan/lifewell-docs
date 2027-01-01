@@ -1,50 +1,53 @@
 ---
 sidebar_position: 21
 title: Pasar de TickTick a LifeWell
-description: "Cómo pasar de TickTick a LifeWell, sus diferencias y precios. Comprobado el 20 de diciembre de 2026. TickTick reúne tareas, hábitos y calendario; LifeWell no tiene lista de tareas."
+description: "Cómo pasar de TickTick a LifeWell, con precios al 31 de diciembre de 2026. TickTick reúne tareas, hábitos y calendario; LifeWell no tiene lista de tareas."
 topics: [comparison]
 last_update:
-  date: 2026-12-20
+  date: 2026-12-31
   author: El equipo de LifeWell
 ---
 
 # Pasar de TickTick a LifeWell \{#moving-from-ticktick-to-lifewell}
 
-TickTick reúne tareas, hábitos y calendario en varias plataformas. Tiene una versión gratuita y un plan Premium anual. LifeWell no incluye una lista de tareas.
+TickTick reúne tareas, hábitos y un calendario en una sola aplicación para todas las plataformas, gratis, con un Premium anual. LifeWell no tiene lista de tareas.
 
-El calendario de LifeWell está relacionado con personas, cuyos registros también contienen recuerdos, árbol familiar y datos de salud.
+El calendario de LifeWell es para las personas que hay en él, y esas personas llevan consigo recuerdos, medicamentos y un lugar en el árbol.
 
-Comprobado el 20 de diciembre de 2026. Comparación: [LifeWell y TickTick](https://lifewellapp.com/compare/ticktick).
+Comprobado el 31 de diciembre de 2026. Los dos, fila por fila: [LifeWell y TickTick](https://lifewellapp.com/compare/ticktick).
 
-## Utilizar TickTick y LifeWell juntos \{#using-ticktick-and-lifewell-together}
+## Usar TickTick y LifeWell juntos \{#using-ticktick-and-lifewell-together}
 
 1. [Inicia sesión](/getting-started/first-run).
-2. Identifica en TickTick las listas sobre familiares, como los medicamentos de un padre o las citas de un niño. Añade a esas personas en [Personas](/domains/people).
-3. Pasa los elementos con fecha al [calendario](/features/calendar-and-appointments) de LifeWell. La vista mensual los muestra junto a los demás eventos fechados.
-4. Si una lista contiene medicamentos de alguien, añádelos a [Salud](/domains/health) con dosis, horario y [recordatorio](/features/reminders).
-5. Conserva los hábitos y tareas en TickTick.
+2. Busca las listas de TickTick que en realidad son de la familia (los medicamentos de tu madre, las citas de tu hijo) y añade a esas personas en
+   [Personas](/domains/people).
+3. Pasa lo que tenga fecha en una lista familiar al [calendario](/features/calendar-and-appointments) de LifeWell. La vista del mes lo muestra junto a los cumpleaños, los días
+   del ciclo y los medicamentos.
+4. Si una lista era de los medicamentos de alguien, llévalos mejor a [Salud](/domains/health), con la dosis, el horario y un [recordatorio](/features/reminders).
+5. Los hábitos y las tareas se quedan en TickTick.
 
 ## TickTick frente a LifeWell \{#ticktick-beside-lifewell}
 
 | Función | LifeWell | TickTick |
 |---|---|---|
-| Dictado y transcripción | Sí | Parcialmente (<a href="https://ticktick.com/about/upgrade" target="_blank" rel="noopener noreferrer nofollow">su página</a>) |
-| Citas con recordatorio | Sí | Parcialmente (<a href="https://ticktick.com/about/upgrade" target="_blank" rel="noopener noreferrer nofollow">su página</a>) |
-| Notas | Sí | Parcialmente (<a href="https://ticktick.com/about/upgrade" target="_blank" rel="noopener noreferrer nofollow">su página</a>) |
-| Aplicación para Android | Sí | Parcialmente (<a href="https://ticktick.com/about/upgrade" target="_blank" rel="noopener noreferrer nofollow">su página</a>) |
-| Plan gratuito permanente | Sí | Sí (<a href="https://ticktick.com/about/upgrade" target="_blank" rel="noopener noreferrer nofollow">su página</a>) |
+| Lo cuentas y queda escrito | Sí | En parte (<a href="https://ticktick.com/about/upgrade" target="_blank" rel="noopener noreferrer nofollow">su página</a>) |
+| Citas con recordatorio | Sí | En parte (<a href="https://ticktick.com/about/upgrade" target="_blank" rel="noopener noreferrer nofollow">su página</a>) |
+| Notas | Sí | En parte (<a href="https://ticktick.com/about/upgrade" target="_blank" rel="noopener noreferrer nofollow">su página</a>) |
+| Aplicación para Android | Sí | En parte (<a href="https://ticktick.com/about/upgrade" target="_blank" rel="noopener noreferrer nofollow">su página</a>) |
+| Un plan gratuito que sigue siendo gratuito | Sí | Sí (<a href="https://ticktick.com/about/upgrade" target="_blank" rel="noopener noreferrer nofollow">su página</a>) |
 
-La página de actualización de TickTick no mencionaba registros por persona, árbol familiar, recuerdos, enlaces compartidos, registros de salud, descarga de datos ni un plan para el hogar.
+La página de TickTick para pasar a Premium no mencionaba registros por persona, árbol familiar, recuerdos, enlaces compartidos, registros de salud, descarga de datos ni un
+plan para el hogar.
 
-Las grabaciones de dictado permanecen privadas hasta que las eliminas.
+Las grabaciones que haces con Cuéntalo son solo tuyas hasta que las elimines.
 
 ## Precios de TickTick \{#tickticks-prices}
 
 | Plan | Precio | Fuente |
 |---|---|---|
-| Free | Gratis, con nueve listas y 99 tareas por lista | <a href="https://ticktick.com/about/upgrade" target="_blank" rel="noopener noreferrer nofollow">su página</a> |
+| Free | Gratis (9 listas, 99 tareas por lista) | <a href="https://ticktick.com/about/upgrade" target="_blank" rel="noopener noreferrer nofollow">su página</a> |
 | Premium | $49.99 al año | <a href="https://ticktick.com/about/upgrade" target="_blank" rel="noopener noreferrer nofollow">su página</a> |
 
-Precios de LifeWell: [página de planes](https://lifewellapp.com/plans).
+Los precios de LifeWell: la [página de planes](https://lifewellapp.com/plans).
 
-Página de TickTick: <a href="https://ticktick.com/" target="_blank" rel="noopener noreferrer nofollow">sitio de TickTick</a>.
+La página de TickTick para pasar a Premium: <a href="https://ticktick.com/" target="_blank" rel="noopener noreferrer nofollow">sitio web de TickTick</a>.

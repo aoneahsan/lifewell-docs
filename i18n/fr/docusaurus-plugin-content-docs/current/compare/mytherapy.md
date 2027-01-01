@@ -1,10 +1,10 @@
 ---
 sidebar_position: 25
 title: Passer de MyTherapy à LifeWell
-description: "Comment passer de MyTherapy à LifeWell, ce qui les distingue et ce qu'ils coûtent. Vérifié le 20 décembre 2026. MyTherapy rappelle vos prises ; LifeWell garde aussi les personnes et les moments."
+description: "Passer de MyTherapy à LifeWell, et ce que chacun coûte au 31 décembre 2026. MyTherapy rappelle vos prises ; LifeWell garde aussi personnes et moments."
 topics: [comparison]
 last_update:
-  date: 2026-12-20
+  date: 2026-12-31
   author: L’équipe LifeWell
 ---
 
@@ -12,15 +12,15 @@ last_update:
 
 MyTherapy propose gratuitement des rappels de médicaments et un journal des prises. Des partenaires, notamment des entreprises pharmaceutiques, financent ce service, qui fournit aussi un rapport de santé et un plan de traitement pour votre médecin.
 
-LifeWell conserve les médicaments avec la personne concernée — ses souvenirs, l’arbre familial et ce que vous souhaitez garder du reste de votre vie.
+LifeWell garde les médicaments avec la personne : ses souvenirs, l’arbre familial et tout ce que vous conservez du reste de votre vie.
 
-Dernière vérification le 20 décembre 2026. Les deux produits et leurs sources : [LifeWell et MyTherapy](https://lifewellapp.com/compare/mytherapy).
+Dernière vérification le 31 décembre 2026. Les deux produits et leurs sources : [LifeWell et MyTherapy](https://lifewellapp.com/compare/mytherapy).
 
 ## Du plan MyTherapy à LifeWell \{#from-mytherapys-plan-to-lifewell}
 
 1. Créez le rapport de santé et le plan de traitement dans MyTherapy. Vous pourrez recopier leur liste.
-2. [Connectez-vous](/getting-started/first-run), puis ajoutez chaque médicament avec sa dose et son horaire dans [Santé](/domains/health). Vous pouvez aussi y consigner les doses effectivement prises.
-3. Les rendez-vous chez le médecin vont dans le [calendrier](/features/calendar-and-appointments), chacun avec une liste des questions que vous souhaitez poser.
+2. [Connectez-vous](/getting-started/first-run), puis ajoutez chaque médicament, avec sa dose et son horaire, dans [Santé](/domains/health). Les doses que vous prenez réellement y sont notées aussi. LifeWell ne fait sonner aucune alarme pour une dose : pour un médicament que vous cochez, un rappel arrive [dans la boîte de réception LifeWell](/features/reminders).
+3. Les rendez-vous chez le médecin vont dans le [calendrier](/features/calendar-and-appointments), chacun avec une liste de préparation pour les questions que vous comptez poser.
 4. Les mesures dont MyTherapy vous rappelait la prise — tension artérielle, glycémie et poids — ont chacune leur suivi dans [Santé](/domains/health).
 5. Gardez le code à usage unique de MyTherapy si votre médecin consulte votre plan de cette manière. LifeWell n’envoie rien au système de votre médecin et ne donne aucun avis médical.
 
@@ -28,20 +28,20 @@ Dernière vérification le 20 décembre 2026. Les deux produits et leurs sources
 
 | Fonction | LifeWell | MyTherapy |
 |---|---|---|
-| Partage d’une page avec une personne sans compte | Oui | En partie (<a href="https://www.mytherapyapp.com/" target="_blank" rel="noopener noreferrer nofollow">leur page</a>) |
-| Rendez-vous avec rappel | Oui | Oui (<a href="https://www.mytherapyapp.com/" target="_blank" rel="noopener noreferrer nofollow">leur page</a>) |
-| Médicaments, affections et résultats conservés | Oui | Oui (<a href="https://www.mytherapyapp.com/" target="_blank" rel="noopener noreferrer nofollow">leur page</a>) |
-| Télécharger ses propres données | Oui | En partie (<a href="https://www.mytherapyapp.com/" target="_blank" rel="noopener noreferrer nofollow">leur page</a>) |
-| Une formule gratuite qui le reste | Oui | Oui (<a href="https://www.mytherapyapp.com/" target="_blank" rel="noopener noreferrer nofollow">leur page</a>) |
+| Partage d’une page avec une personne sans compte | Oui | En partie (<a href="https://www.mytherapyapp.com/" target="_blank" rel="noopener noreferrer nofollow">page du produit</a>) |
+| Rendez-vous avec rappel | Oui | Oui (<a href="https://www.mytherapyapp.com/" target="_blank" rel="noopener noreferrer nofollow">page du produit</a>) |
+| Médicaments, maladies et résultats conservés | Oui | Oui (<a href="https://www.mytherapyapp.com/" target="_blank" rel="noopener noreferrer nofollow">page du produit</a>) |
+| Téléchargement de vos propres données | Oui | En partie (<a href="https://www.mytherapyapp.com/" target="_blank" rel="noopener noreferrer nofollow">page du produit</a>) |
+| Une offre gratuite qui le reste | Oui | Oui (<a href="https://www.mytherapyapp.com/" target="_blank" rel="noopener noreferrer nofollow">page du produit</a>) |
 
-La page d’accueil de MyTherapy ne mentionnait ni dossier par personne, ni arbre familial, souvenirs, entrée dictée, notes, application Android ou forfait familial.
+La page d’accueil de MyTherapy ne mentionnait pas de dossier par personne, d’arbre familial, de souvenirs, de dictée d’une entrée, de notes, d’application Android ni d’offre pour le foyer.
 
 ## Tarif \{#price}
 
-| Formule | Prix | Source |
+| Offre | Prix | Source |
 |---|---|---|
-| MyTherapy | Gratuit (service toujours gratuit, financé par des partenaires, dont des entreprises pharmaceutiques) | <a href="https://www.mytherapyapp.com/" target="_blank" rel="noopener noreferrer nofollow">leur page</a> |
+| MyTherapy | Gratuit (toujours gratuit ; financé par des partenaires tels que des entreprises pharmaceutiques) | <a href="https://www.mytherapyapp.com/" target="_blank" rel="noopener noreferrer nofollow">page du produit</a> |
 
-LifeWell possède également une formule gratuite ; les autres figurent sur la [page des tarifs](https://lifewellapp.com/plans).
+LifeWell a aussi une offre gratuite ; les autres figurent sur la [page des offres](https://lifewellapp.com/plans).
 
-Site de MyTherapy : <a href="https://www.mytherapyapp.com/" target="_blank" rel="noopener noreferrer nofollow">site de MyTherapy</a>.
+Le site de MyTherapy : <a href="https://www.mytherapyapp.com/" target="_blank" rel="noopener noreferrer nofollow">site de MyTherapy</a>.

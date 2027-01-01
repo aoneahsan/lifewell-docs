@@ -1,20 +1,19 @@
 ---
 sidebar_position: 1
 title: Pasar a LifeWell desde otra aplicación
-description: "Guías paso a paso para pasar a LifeWell desde 32 productos de árbol familiar, organización o historial de salud, cada una hecha a partir de las páginas del producto y fechada."
+description: "Guías paso a paso para pasar a LifeWell desde 32 productos de árbol familiar, organización o salud, hechas con las páginas de cada producto y con fecha."
 topics: [comparison]
 last_update:
-  date: 2026-11-07
-  author: El equipo LifeWell
+  date: 2026-11-26
+  author: El equipo de LifeWell
 ---
 
 # Pasar a LifeWell desde otra aplicación \{#moving-to-lifewell-from-another-app}
 
-**Elige la aplicación que usas ahora y sigue los pasos.** Los datos de cada guía proceden de las páginas
-del propio producto e incluyen la fecha de nuestra revisión. La comparación lado a lado está en el
-[centro de comparaciones](https://lifewellapp.com/compare).
+**Elige la aplicación que usas ahora y sigue sus pasos.** Los datos de cada guía salen de las páginas del propio producto y llevan la fecha en que los comprobamos. La versión
+lado a lado está en el [centro de comparaciones](https://lifewellapp.com/compare).
 
-## Recuerdos familiares y árboles genealógicos \{#family-memories-and-family-tree}
+## Recuerdos y árbol familiar \{#family-memories-and-family-tree}
 
 - [FamilySearch](/compare/familysearch)
 - [Ancestry](/compare/ancestry)
@@ -28,7 +27,7 @@ del propio producto e incluyen la fecha de nuestra revisión. La comparación la
 - [Journey](/compare/journey)
 - [Tinybeans](/compare/tinybeans)
 
-## Las personas y los días de tu vida, organizados \{#the-people-and-days-of-your-life-organised}
+## Las personas y los días de tu vida, en orden \{#the-people-and-days-of-your-life-organised}
 
 - [Monica](/compare/monica)
 - [Mesh](/compare/mesh)

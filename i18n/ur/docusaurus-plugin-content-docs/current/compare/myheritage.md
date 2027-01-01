@@ -1,53 +1,53 @@
 ---
 sidebar_position: 4
-title: MyHeritage سے LifeWell پر آنا
-description: "MyHeritage سے LifeWell پر خاندانی شجرہ کیسے لائیں، دونوں میں کیا فرق ہے اور قیمت کیا ہے۔ 2026-12-20 کو جانچا گیا۔ MyHeritage نسلوں پیچھے جاتا ہے؛ LifeWell زندہ لوگوں کو رکھتا ہے۔"
+title: "‏MyHeritage سے LifeWell پر آنا"
+description: "MyHeritage سے LifeWell پر آنے کا طریقہ اور دونوں کی قیمت، 31 دسمبر 2026 کو جانچی ہوئی۔ MyHeritage پچھلی نسلوں کا ہے؛ LifeWell اُن کا جو آج زندہ ہیں۔"
 topics: [comparison]
 last_update:
-  date: 2026-12-20
-  author: LifeWell ٹیم
+  date: 2026-12-31
+  author: LifeWell کی ٹیم
 ---
 
 # MyHeritage سے LifeWell پر آنا
 
-MyHeritage پرانا خاندانی شجرہ بناتا ہے، جو 250 لوگوں تک مفت ہے، اور سالانہ پلان میں تاریخی ریکارڈوں سے مماثلتیں، تصویروں کی مرمت اور رنگ بھرنا، اور DNA مماثلت فروخت کرتا ہے۔ یہ کئی نسلیں پیچھے جانے کے لیے بنایا گیا ہے۔
+MyHeritage آباؤ اجداد کا بڑا شجرہ بناتا ہے — 250 لوگوں تک مفت — اور ریکارڈ کے ملان، پرانی تصویروں کی مرمت اور رنگ بھرنا، اور DNA کا ملان سالانہ پلانز پر بیچتا ہے۔ یہ پچھلی نسلوں تک جانے کے لیے بنا ہے۔
 
-LifeWell ان نسلوں کے لیے ہے جو آج زندہ ہیں۔ ان کی یادیں، صحت اور ملاقاتیں شجرے کے ساتھ ایک ہی ریکارڈ میں رہتی ہیں۔
+LifeWell اُن نسلوں کے لیے بنا ہے جو آج زندہ ہیں۔ ان کی یادیں، دوائیں اور ملاقاتیں اسی ریکارڈ میں ہیں جس میں شجرہ ہے۔
 
-آخری جانچ 2026-12-20 کو ہوئی۔ یہی حقائق ایپ پر: [LifeWell اور MyHeritage](https://lifewellapp.com/compare/myheritage)۔
+آخری جانچ: 31 دسمبر 2026۔ یہی باتیں، ایپ پر ترتیب سے: [LifeWell اور MyHeritage](https://lifewellapp.com/compare/myheritage)۔
 
-## جن لوگوں سے اب بھی بات ہوتی ہے انہیں لانا {/* #moving-the-people-you-still-talk-to */}
+## اُن لوگوں کو لانا جن سے آج بھی بات ہوتی ہے \{#moving-the-people-you-still-talk-to}
 
 1. [LifeWell میں سائن اِن کریں](/getting-started/first-run)۔
-2. MyHeritage کے شجرے میں زندہ افراد نشان زد کریں۔ یہی لوگ [لوگوں](/domains/people) میں شامل کرنے ہیں۔ MyHeritage سے خودکار درآمد نہیں، اس لیے مختصر فہرست سے شروع کریں۔
-3. ہر شخص کا دوسرے سے رشتہ جوڑیں تو [شجرہ](/domains/people) خود بن جائے گا۔
-4. پرانی خاندانی تصاویر تاریخ اور جگہ کے ساتھ [یادوں](/domains/memories) میں رکھیں۔ اصل فائل آپ کے Google Drive میں رہتی ہے، LifeWell کے سرور پر نہیں۔
-5. تاریخی مماثلتیں، ریکارڈوں کے اشارے اور DNA نتائج MyHeritage پر رہیں گے۔
+2. MyHeritage والا شجرہ دیکھتے جائیں اور جو لوگ زندہ ہیں، ان پر نشان لگائیں۔ [لوگ](/domains/people) میں انہی کو شامل کرنا ہے۔ MyHeritage سے کچھ درآمد نہیں ہوتا، اس لیے چھوٹی فہرست سے شروع کرنا ہی ٹھیک ہے۔
+3. بتائیں کہ ہر شخص آپ کا کیا لگتا ہے، اور [شجرہ](/domains/people) خود بن جاتا ہے۔
+4. خاندان کی پرانی تصویریں تاریخ اور جگہ کے ساتھ [یادیں](/domains/memories) میں جاتی ہیں۔ خود فائل آپ کی اپنی Google Drive میں رہتی ہے، LifeWell کے سرورز پر نہیں۔
+5. ملان، ریکارڈ کے اشارے اور DNA کے نتائج MyHeritage ہی کے پاس رہتے ہیں۔
 
-## دونوں کا موازنہ {/* #how-the-two-line-up */}
+## دونوں کو ساتھ رکھ کر \{#how-the-two-line-up}
 
-| خصوصیت | LifeWell | MyHeritage |
+| سہولت | LifeWell | MyHeritage |
 |---|---|---|
-| اپنا خاندانی شجرہ دکھانا | ہاں | ہاں (<a href="https://www.myheritage.com/pricing" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a>) |
-| تصویر، تاریخ اور جگہ والی یادیں | ہاں | جزوی طور پر (<a href="https://www.myheritage.com/pricing" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a>) |
-| Android ایپ | ہاں | جزوی طور پر (<a href="https://www.myheritage.com/pricing" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a>) |
-| ہمیشہ مفت رہنے والا پلان | ہاں | ہاں (<a href="https://www.myheritage.com/pricing" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a>) |
+| آپ کا خاندانی شجرہ بناتا ہے | ہاں | ہاں (<a href="https://www.myheritage.com/pricing" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a>) |
+| تصویر، تاریخ اور جگہ کے ساتھ یادیں | ہاں | کسی حد تک (<a href="https://www.myheritage.com/pricing" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a>) |
+| Android ایپ | ہاں | کسی حد تک (<a href="https://www.myheritage.com/pricing" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a>) |
+| مفت پلان، جو مفت ہی رہتا ہے | ہاں | ہاں (<a href="https://www.myheritage.com/pricing" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a>) |
 
-MyHeritage کے قیمت والے صفحے پر ہر شخص کا الگ ریکارڈ، بول کر اندراج، شیئر لنکس، ملاقاتیں، صحت کا ریکارڈ، نوٹس، اپنا ڈیٹا ڈاؤن لوڈ کرنا یا گھرانے کا پلان درج نہیں تھا۔
+MyHeritage کے قیمتوں والے صفحے پر ان باتوں کے بارے میں کچھ نہیں تھا: ہر شخص کا اپنا ریکارڈ، بول کر اندراج، شیئر کرنے کے لنکس، ملاقاتیں، صحت کا ریکارڈ، نوٹس، اپنا ڈیٹا ڈاؤن لوڈ کرنا، اور پورے گھر کا پلان۔
 
 LifeWell اپنا شجرہ اسکرین پر دکھاتا ہے، چھاپ نہیں سکتا۔
 
-## MyHeritage کے سالانہ پلان {/* #myheritages-yearly-plans */}
+## MyHeritage کے سالانہ پلانز \{#myheritages-yearly-plans}
 
 | پلان | قیمت | ماخذ |
 |---|---|---|
-| Free | مفت (250 لوگوں تک خاندانی شجرہ) | <a href="https://www.myheritage.com/pricing" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
-| Premium | ‎$129 سالانہ (پہلا سال ‎$89؛ شجرہ 2,500 لوگوں تک) | <a href="https://www.myheritage.com/pricing" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
-| PremiumPlus | ‎$209 سالانہ (پہلا سال ‎$149) | <a href="https://www.myheritage.com/pricing" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
-| Data | ‎$189 سالانہ (پہلا سال ‎$129) | <a href="https://www.myheritage.com/pricing" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
-| Complete | ‎$299 سالانہ (پہلا سال ‎$199) | <a href="https://www.myheritage.com/pricing" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
-| Omni | ‎$399 سالانہ (پہلا سال ‎$239) | <a href="https://www.myheritage.com/pricing" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
+| Free | مفت (250 لوگوں تک کا خاندانی شجرہ) | <a href="https://www.myheritage.com/pricing" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
+| Premium | ‎$129 سالانہ (پہلے سال ‎$89؛ 2,500 لوگوں تک کا شجرہ) | <a href="https://www.myheritage.com/pricing" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
+| PremiumPlus | ‎$209 سالانہ (پہلے سال ‎$149) | <a href="https://www.myheritage.com/pricing" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
+| Data | ‎$189 سالانہ (پہلے سال ‎$129) | <a href="https://www.myheritage.com/pricing" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
+| Complete | ‎$299 سالانہ (پہلے سال ‎$199) | <a href="https://www.myheritage.com/pricing" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
+| Omni | ‎$399 سالانہ (پہلے سال ‎$239) | <a href="https://www.myheritage.com/pricing" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
 
 LifeWell کے لیے [پلانز کا صفحہ](https://lifewellapp.com/plans) دیکھیں۔
 
-پہلے سال کی قیمتیں MyHeritage کی اپنی پیشکش ہیں؛ انہیں یہاں دوبارہ جانچیں: <a href="https://www.myheritage.com/" target="_blank" rel="noopener noreferrer nofollow">MyHeritage</a>۔
+پہلے سال کی قیمتیں MyHeritage کی اپنی پیشکش ہیں — انہیں یہاں دیکھ لیں: <a href="https://www.myheritage.com/" target="_blank" rel="noopener noreferrer nofollow">MyHeritage کی ویب سائٹ</a>۔

@@ -16,7 +16,7 @@
     "description": "The generated-index page title for category 'Get started' in sidebar 'docsSidebar'"
   },
   "sidebar.docsSidebar.category.Get started.link.generated-index.description": {
-    "message": "Open LifeWell, sign in with Google, and know what the first five screens are asking, on the web or Android, plus a short tour and the page walkthrough.",
+    "message": "Open LifeWell, sign in with Google, and know what the first six screens are asking, on the web or Android, plus a short tour and the page walkthrough.",
     "description": "The generated-index page description for category Get started in sidebar docsSidebar"
   },
   "sidebar.docsSidebar.category.The seven areas": {
@@ -72,7 +72,7 @@
     "description": "The generated-index page title for category Platforms in sidebar docsSidebar"
   },
   "sidebar.docsSidebar.category.Platforms.link.generated-index.description": {
-    "message": "Where LifeWell runs: the web app in current browsers, Android from Google Play, the built but unpublished browser extension, and why the iOS app was removed.",
+    "message": "Where LifeWell runs: the web app in current browsers, Android from Google Play, the browser extension that was never published, and why the iOS app was removed.",
     "description": "The generated-index page description for category Platforms in sidebar docsSidebar"
   },
   "sidebar.docsSidebar.category.Reference": {
@@ -84,7 +84,7 @@
     "description": "The generated-index page title for category Reference in sidebar docsSidebar"
   },
   "sidebar.docsSidebar.category.Reference.link.generated-index.description": {
-    "message": "Reference for LifeWell: the export file format, the ninety-nine frozen public addresses and their redirects, and every outside service the app talks to.",
+    "message": "Reference for LifeWell: the export file format, the public addresses that do not move and their redirects, and every outside service the app talks to.",
     "description": "The generated-index page description for category Reference in sidebar docsSidebar"
   },
   "sidebar.docsSidebar.category.Developers": {

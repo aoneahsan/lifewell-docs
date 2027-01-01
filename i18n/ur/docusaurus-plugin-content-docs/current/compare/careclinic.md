@@ -1,47 +1,47 @@
 ---
 sidebar_position: 26
-title: CareClinic سے LifeWell کی طرف
-description: "CareClinic سے LifeWell پر آنے کا طریقہ، فرق اور قیمت۔ 2026-12-20 کو جانچ کی گئی۔ CareClinic ایک دائمی بیماری سنبھالتا ہے؛ LifeWell پوری زندگی رکھتا ہے۔"
+title: "‏CareClinic سے LifeWell پر آنا"
+description: "CareClinic سے LifeWell پر آنے کا طریقہ اور دونوں کی قیمت، 31 دسمبر 2026 کو جانچی ہوئی۔ CareClinic ایک لمبی بیماری سنبھالتا ہے؛ LifeWell پوری زندگی۔"
 topics: [comparison]
 last_update:
-  date: 2026-12-20
+  date: 2026-12-31
   author: LifeWell کی ٹیم
 ---
 
-# CareClinic سے LifeWell کی طرف
+# CareClinic سے LifeWell پر آنا
 
-CareClinic دیرپا طبی حالت کا انتظام کرنے کے لیے ہے۔ اس میں علامات، دوائیں، لیب نتائج، ویکسین اور تصاویر ایک قابلِ تلاش جگہ پر آتی ہیں؛ تصدیق شدہ جائزے، دیکھ بھال کے منصوبے اور معالج کے لیے 30 دن کی رپورٹ بھی ہے۔
+CareClinic لمبے عرصے کی بیماری سنبھالنے کے لیے ہے: علامات، دوائیں، لیب کے نتائج، حفاظتی ٹیکے اور اسکین، سب ایک ہی جگہ جہاں تلاش بھی ہو سکتی ہے، مستند جائزوں، دیکھ بھال کے منصوبوں اور معالج کو دکھانے کی رپورٹوں کے ساتھ۔
 
-LifeWell مفت منصوبے میں دواؤں، نتائج اور ملاقاتوں کا نسبتاً سادہ ریکارڈ، زندگی کے اہم لوگوں کے ساتھ رکھتا ہے۔
+LifeWell دواؤں، نتائج اور ملاقاتوں کا زیادہ سادہ ریکارڈ رکھتا ہے، مفت پلان پر، آپ کی زندگی کے لوگوں کے ساتھ۔
 
-آخری جانچ 2026-12-20 کو ہوئی۔ ساتھ رکھ کر موازنہ [LifeWell اور CareClinic](https://lifewellapp.com/compare/careclinic) پر ہے۔
+آخری جانچ: 31 دسمبر 2026۔ دونوں آمنے سامنے: [LifeWell اور CareClinic](https://lifewellapp.com/compare/careclinic)۔
 
-## CareClinic سے ریکارڈ منتقل کرنا
+## CareClinic سے ریکارڈ نکالنا \{#moving-records-out-of-careclinic}
 
-1. نقل کرنے کے لیے CareClinic میں 30 دن کی رپورٹ بنائیں۔
+1. CareClinic سے ایک رپورٹ PDF یا CSV میں برآمد کریں، جس سے آگے نقل کیا جائے۔
 2. [LifeWell میں سائن اِن کریں](/getting-started/first-run)۔
-3. لیب نتائج اور ویکسین کو [صحت](/domains/health) کے متعلقہ صفحات میں درج کریں۔ طبی حالت مستقل اندراج ہے اور اس کا ہر دوبارہ ابھرنا اس کے تحت ایک الگ دور ہے۔
-4. ملاقاتوں کے خلاصے [کیلنڈر کی ملاقاتیں](/features/calendar-and-appointments) بن جاتے ہیں؛ کاموں کی فہرست سے ہر جواب متعلقہ سوال کے ساتھ رہتا ہے۔
-5. معالج کو دکھانا ہو تو LifeWell کی PDF برآمد اسی کام کے لیے ہے ([برآمد](/your-data/export))۔ یہ کچھ چیزیں جان بوجھ کر چھوڑتی ہے۔
-6. اگر آپ کا علاج کا منصوبہ CareClinic میں ہے تو اسے برقرار رکھیں۔ LifeWell طبی مشورہ نہیں دیتا۔
+3. لیب کے نتائج اور حفاظتی ٹیکے [صحت](/domains/health) میں اپنے اپنے صفحے پر درج کریں۔ بیماری ایک مستقل ریکارڈ ہے، اور وہ جب بھی بڑھے، اُس بار کا اندراج اسی کے نیچے آتا ہے۔
+4. ملاقاتوں کے خلاصے [ملاقاتیں](/features/calendar-and-appointments) بن جاتے ہیں۔ جو پوچھنا تھا، وہ ملاقات پر ایک فہرست ہے، اور جو طے پایا، وہ ’بعد میں احوال لکھیں‘ کے نیچے جاتا ہے۔
+5. معالج اسے دیکھنا چاہے تو LifeWell کی PDF برآمد اسی کے لیے بنی ہے ([ایک نقل برآمد کریں](/your-data/export))۔ کچھ باتیں اس میں جان بوجھ کر شامل نہیں ہوتیں۔
+6. آپ کا دیکھ بھال کا منصوبہ وہیں ہو تو CareClinic رہنے دیں۔ LifeWell طبی مشورہ نہیں ہے۔
 
-## CareClinic اور LifeWell
+## CareClinic اور LifeWell \{#careclinic-beside-lifewell}
 
 | سہولت | LifeWell | CareClinic |
 |---|---|---|
-| اکاؤنٹ کے بغیر کسی کو صفحہ دکھانے کا لنک | ہاں | جزوی طور پر (<a href="https://careclinic.io/" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a>) |
-| یاد دہانی کے ساتھ ملاقاتیں | ہاں | جزوی طور پر (<a href="https://careclinic.io/" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a>) |
-| دواؤں، طبی حالتوں اور نتائج کا ریکارڈ | ہاں | ہاں (<a href="https://careclinic.io/" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a>) |
-| اپنا ڈیٹا ڈاؤن لوڈ کرنا | ہاں | جزوی طور پر (<a href="https://careclinic.io/" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a>) |
-| اینڈرائیڈ ایپ | ہاں | ہاں (<a href="https://careclinic.io/getting-started/" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a>) |
-| ہمیشہ مفت رہنے والا منصوبہ | ہاں | ہاں (<a href="https://careclinic.io/getting-started/" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a>) |
+| ایسے شخص کے ساتھ صفحہ شیئر کریں جس کا اکاؤنٹ نہیں | ہاں | کسی حد تک (<a href="https://careclinic.io/" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a>) |
+| ملاقاتیں، یاد دہانی کے ساتھ | ہاں | کسی حد تک (<a href="https://careclinic.io/" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a>) |
+| دواؤں، بیماریوں اور نتائج کا ریکارڈ | ہاں | ہاں (<a href="https://careclinic.io/" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a>) |
+| اپنا ڈیٹا ڈاؤن لوڈ کریں | ہاں | کسی حد تک (<a href="https://careclinic.io/getting-started/" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a>) |
+| Android ایپ | ہاں | ہاں (<a href="https://careclinic.io/getting-started/" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a>) |
+| مفت پلان، جو مفت ہی رہتا ہے | ہاں | ہاں (<a href="https://careclinic.io/getting-started/" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a>) |
 
-CareClinic کے ابتدائی رہنما کے مطابق زیادہ تر سہولتیں مفت ہیں، مگر جانچے گئے صفحات پر Premium کی قیمت نہیں دی گئی۔ ان میں ہر شخص کا الگ ریکارڈ، خاندانی شجرہ، یادداشتیں، بول کر اندراج، نوٹس یا گھر والوں کے منصوبے کا ذکر بھی نہیں تھا۔
+CareClinic کے شروع کرنے والے صفحے پر لکھا ہے کہ زیادہ تر سہولتیں مفت ہیں، مگر جو صفحے ہم نے دیکھے، ان پر Premium کی قیمت درج نہیں۔ ان باتوں کا ذکر بھی نہیں تھا: ہر شخص کا اپنا ریکارڈ، خاندانی شجرہ، یادیں، بول کر اندراج، نوٹس، اور پورے گھر کا پلان۔
 
-## CareClinic کی قیمت
+## CareClinic کی قیمت \{#what-careclinic-costs}
 
-| منصوبہ | قیمت | ماخذ |
+| پلان | قیمت | ماخذ |
 |---|---|---|
 | مفت ورژن | زیادہ تر سہولتیں مفت؛ Premium کی رقم درج نہیں | <a href="https://careclinic.io/getting-started/" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
 
-CareClinic کی اپنی ویب سائٹ: <a href="https://careclinic.io/" target="_blank" rel="noopener noreferrer nofollow">CareClinic</a>۔
+CareClinic کی اپنی سائٹ: <a href="https://careclinic.io/" target="_blank" rel="noopener noreferrer nofollow">CareClinic کی ویب سائٹ</a>۔

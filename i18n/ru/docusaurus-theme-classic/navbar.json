@@ -16,11 +16,11 @@
     "description": "Navbar item with label Blog"
   },
   "item.label.About": {
-    "message": "О проекте",
+    "message": "О LifeWell",
     "description": "Navbar item with label About"
   },
   "item.label.Get LifeWell": {
-    "message": "Получить LifeWell",
+    "message": "Приложения LifeWell",
     "description": "Navbar item with label Get LifeWell"
   },
   "item.label.GitHub": {
@@ -28,7 +28,7 @@
     "description": "Navbar item with label GitHub"
   },
   "item.label.LifeWell web app": {
-    "message": "Веб-приложение LifeWell",
+    "message": "Веб-версия LifeWell",
     "description": "Navbar item with label LifeWell web app"
   },
   "item.label.Google Play": {
@@ -36,7 +36,7 @@
     "description": "Navbar item with label Google Play"
   },
   "item.label.All apps": {
-    "message": "Все версии",
+    "message": "Все приложения",
     "description": "Navbar item with label All apps"
   }
 }

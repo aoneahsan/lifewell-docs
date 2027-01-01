@@ -1,47 +1,47 @@
 ---
 sidebar_position: 26
 title: Переход с CareClinic на LifeWell
-description: "Как перейти с CareClinic на LifeWell, чем они различаются и сколько стоят. Проверено 20 декабря 2026 г. CareClinic помогает с хроническим заболеванием; LifeWell хранит всю жизнь."
+description: "Как перейти с CareClinic на LifeWell и сколько стоят оба. Проверено 31 декабря 2026 г. CareClinic — о хроническом заболевании; LifeWell — о жизни целиком."
 topics: [comparison]
 last_update:
-  date: 2026-12-20
+  date: 2026-12-31
   author: Команда LifeWell
 ---
 
 # Переход с CareClinic на LifeWell
 
-CareClinic помогает вести записи о хроническом состоянии: симптомах, лекарствах, анализах, прививках и снимках в одном месте с поиском. Там также есть проверенные опросники, планы ухода и отчёт за 30 дней для специалиста.
+CareClinic помогает жить с хроническим заболеванием: симптомы, лекарства, анализы, прививки и снимки в одном месте с поиском, а ещё проверенные опросники, планы ухода и отчёты, которые можно показать врачу.
 
-LifeWell хранит более простой журнал лекарств, результатов и встреч на бесплатном плане рядом со сведениями о людях вашей жизни.
+LifeWell ведёт более простые записи о лекарствах, результатах анализов и встречах, на бесплатном плане и рядом с людьми вашей жизни.
 
-Последняя проверка: 20 декабря 2026 г. Сравнение: [LifeWell и CareClinic](https://lifewellapp.com/compare/careclinic).
+Последняя проверка: 31 декабря 2026 г. Сравнение по пунктам: [LifeWell и CareClinic](https://lifewellapp.com/compare/careclinic).
 
-## Перенос записей из CareClinic
+## Как перенести записи из CareClinic
 
-1. Создайте в CareClinic отчёт за 30 дней, чтобы переносить сведения по нему.
+1. Экспортируйте из CareClinic отчёт в PDF или CSV, чтобы переписывать с него.
 2. [Войдите в LifeWell](/getting-started/first-run).
-3. Внесите результаты анализов и прививки на соответствующих страницах раздела [«Здоровье»](/domains/health). Состояние здоровья хранится как постоянная запись, а каждое обострение — как эпизод под ней.
-4. Итоги приёмов добавьте как [встречи](/features/calendar-and-appointments) со списками вопросов и ответов.
-5. Если специалисту нужна копия, для этого подходит PDF-сводка LifeWell ([экспорт](/your-data/export)). Часть сведений намеренно исключена.
-6. Сохраните CareClinic, если ваш план ухода находится там. LifeWell не даёт медицинских советов.
+3. Результаты анализов и прививки внесите на их страницах в разделе [Здоровье](/domains/health). Заболевание — это постоянная запись, а каждое обострение — эпизод под ним.
+4. Сводки о приёмах становятся [встречами](/features/calendar-and-appointments). То, что вы собирались спросить, — это список во встрече, а чем всё кончилось, записывается через *Записать, как всё прошло*.
+5. Если посмотреть хочет врач, для этого и сделан экспорт LifeWell в PDF ([экспорт](/your-data/export)). Кое-что в него намеренно не попадает.
+6. Оставьте CareClinic, если ваш план ухода хранится там. LifeWell не даёт медицинских советов.
 
 ## CareClinic рядом с LifeWell
 
 | Возможность | LifeWell | CareClinic |
 |---|---|---|
-| Доступ к странице человеку без учётной записи | Да | Частично (<a href="https://careclinic.io/" target="_blank" rel="noopener noreferrer nofollow">страница сервиса</a>) |
-| Встречи с напоминанием | Да | Частично (<a href="https://careclinic.io/" target="_blank" rel="noopener noreferrer nofollow">страница сервиса</a>) |
-| Хранение лекарств, состояний и результатов | Да | Да (<a href="https://careclinic.io/" target="_blank" rel="noopener noreferrer nofollow">страница сервиса</a>) |
-| Скачивание своих данных | Да | Частично (<a href="https://careclinic.io/" target="_blank" rel="noopener noreferrer nofollow">страница сервиса</a>) |
-| Приложение Android | Да | Да (<a href="https://careclinic.io/getting-started/" target="_blank" rel="noopener noreferrer nofollow">страница сервиса</a>) |
-| Бесплатный план без срока окончания | Да | Да (<a href="https://careclinic.io/getting-started/" target="_blank" rel="noopener noreferrer nofollow">страница сервиса</a>) |
+| Поделиться страницей с тем, у кого нет аккаунта | Да | Частично (<a href="https://careclinic.io/" target="_blank" rel="noopener noreferrer nofollow">страница продукта</a>) |
+| Встречи с напоминанием | Да | Частично (<a href="https://careclinic.io/" target="_blank" rel="noopener noreferrer nofollow">страница продукта</a>) |
+| Лекарства, заболевания и результаты анализов | Да | Да (<a href="https://careclinic.io/" target="_blank" rel="noopener noreferrer nofollow">страница продукта</a>) |
+| Скачать свои данные | Да | Частично (<a href="https://careclinic.io/getting-started/" target="_blank" rel="noopener noreferrer nofollow">страница продукта</a>) |
+| Приложение для Android | Да | Да (<a href="https://careclinic.io/getting-started/" target="_blank" rel="noopener noreferrer nofollow">страница продукта</a>) |
+| Бесплатный план, который остаётся бесплатным | Да | Да (<a href="https://careclinic.io/getting-started/" target="_blank" rel="noopener noreferrer nofollow">страница продукта</a>) |
 
-На странице начала работы CareClinic сказано, что большинство возможностей бесплатны, но проверенные страницы не называют цену премиума. Там не упоминались отдельный журнал для каждого человека, семейное дерево, воспоминания, запись голосом, заметки или семейный план.
+На странице CareClinic о начале работы сказано, что большинство функций бесплатны, но цены платной версии на проверенных страницах нет. Там ничего не сказано и о записях о каждом человеке, семейном дереве, воспоминаниях, вводе голосом, заметках и плане на всю семью.
 
-## Стоимость CareClinic
+## Сколько стоит CareClinic
 
 | План | Цена | Источник |
 |---|---|---|
-| Бесплатная версия | Большинство возможностей бесплатны; стоимость премиума не указана | <a href="https://careclinic.io/getting-started/" target="_blank" rel="noopener noreferrer nofollow">страница сервиса</a> |
+| Бесплатная версия | Большинство функций бесплатны; цены платной версии не указаны | <a href="https://careclinic.io/getting-started/" target="_blank" rel="noopener noreferrer nofollow">страница продукта</a> |
 
-Сайт CareClinic: <a href="https://careclinic.io/" target="_blank" rel="noopener noreferrer nofollow">careclinic.io</a>.
+Сайт самого CareClinic: <a href="https://careclinic.io/" target="_blank" rel="noopener noreferrer nofollow">careclinic.io</a>.

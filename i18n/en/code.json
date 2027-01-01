@@ -84,7 +84,11 @@
     "message": "llms.txt"
   },
   "docs.sitemap.file.llms.hint": {
-    "message": "A plain-text summary of the docs, with a link to every page."
+    "message": "A plain-text summary of the docs, with links to the main guides."
+  },
+  "docs.machine.openapi": {
+    "message": "Every route of the API, for tools that read it",
+    "description": "In llms.txt, beside the link to the file that describes the API"
   },
   "docs.sitemap.search.label": {
     "message": "Search pages"
@@ -553,7 +557,7 @@
     "message": "How is it built?"
   },
   "about.build.body": {
-    "message": "LifeWell is a React and TypeScript app on the web and Android. If you enable offline logging, a small set of quick entries can wait on your device until the connection returns. Sharing is a choice you make for each item, and the record remains yours to export."
+    "message": "LifeWell is a React and TypeScript app on the web and Android. While offline logging is on, a small set of quick entries can wait on your device until the connection returns. Sharing is a choice you make for each item, and the record remains yours to export."
   },
   "about.other.heading": {
     "message": "Where can you find the other work?"
@@ -564,11 +568,14 @@
   "about.other.projects": {
     "message": "Ahsan's projects"
   },
+  "about.other.sentence": {
+    "message": "{products}, {projects}, or {github}, or {linkedin}."
+  },
   "about.contact.heading": {
     "message": "How can you contact the team?"
   },
-  "about.contact.prefix": {
-    "message": "Use"
+  "about.contact.sentence": {
+    "message": "Use {link}."
   },
   "about.contact.link": {
     "message": "LifeWell's contact page"
@@ -633,8 +640,8 @@
   "home.all_apps": {
     "message": "All apps →"
   },
-  "home.built_by": {
-    "message": "Built and maintained by"
+  "home.built_by_sentence": {
+    "message": "Built and maintained by {team}."
   },
   "home.team": {
     "message": "the LifeWell team"
@@ -670,7 +677,7 @@
     "message": "The first run"
   },
   "home.start.firstRun.line": {
-    "message": "five short steps, most of them skippable."
+    "message": "six short steps, none of them required."
   },
   "home.popular.people.label": {
     "message": "People"
@@ -682,7 +689,7 @@
     "message": "Memories"
   },
   "home.popular.memories.line": {
-    "message": "photos, albums and captions, with the files in your own Google Drive."
+    "message": "photos, captions and scrapbook pages, with the files in your own Google Drive."
   },
   "home.popular.everyday.label": {
     "message": "Everyday"
@@ -712,7 +719,7 @@
     "message": "Where your record lives"
   },
   "home.popular.where.line": {
-    "message": "the database, your Google Drive and the device, named plainly."
+    "message": "the database, your Google Drive, our own storage and the device, named plainly."
   },
   "home.popular.privacy.label": {
     "message": "Privacy and security"
@@ -979,10 +986,10 @@
     "message": "Open the app in a current browser or install it from Google Play. Google is the only way in, so there is no password to choose and none for LifeWell to keep."
   },
   "home.guide.first-hour.setup.label": {
-    "message": "Answer the five setup steps"
+    "message": "Answer the six setup steps"
   },
   "home.guide.first-hour.setup.body": {
-    "message": "A welcome, a few words about you, the areas you want, the reminders you might allow, and done. Most steps can be skipped and every answer changed later."
+    "message": "A welcome, a few words about you, your phone number, the areas you want, the reminders you might allow, and done. None of them is required, and every answer can be changed later."
   },
   "home.guide.first-hour.person.label": {
     "message": "Add one person"
@@ -994,7 +1001,7 @@
     "message": "Keep one memory"
   },
   "home.guide.first-hour.memory.body": {
-    "message": "Write what happened, with the date and the people in it. Connect Google Drive before you attach a photo, because the file goes to your own Drive."
+    "message": "Write what happened, with the date and the place. Connect Google Drive before you attach a photo, because the file goes to your own Drive."
   },
   "home.guide.first-hour.tour.label": {
     "message": "Take the tour, if you like"
@@ -1078,7 +1085,7 @@
     "message": "Memories"
   },
   "home.guide.areas.memories.body": {
-    "message": "Dated entries with your words, the people and the place. Photos and videos live in your Google Drive under a scope that reaches only the files LifeWell created."
+    "message": "Dated entries with your words, the place, and the people you tag in a photo. Photos and videos live in your Google Drive under a scope that reaches only the files LifeWell created."
   },
   "home.guide.areas.everyday.label": {
     "message": "Everyday"
@@ -1090,13 +1097,13 @@
     "message": "Sharing"
   },
   "home.guide.areas.sharing.body": {
-    "message": "A connection between two accounts carries nothing until you choose an item. A link can carry a tracker, your medications or a tree, and every share has its own Revoke."
+    "message": "A connection between two accounts carries nothing until you choose an item. A link can carry a tracker, your medications or a tree, and every link has its own Revoke."
   },
   "home.guide.areas.health.label": {
     "message": "Health"
   },
   "home.guide.areas.health.body": {
-    "message": "Readings you enter, medicines with inbox prompts, water and food. A reference range you set can sit beside a reading; the app never decides whether a result is safe."
+    "message": "Readings you enter, medicines with inbox prompts, water and food. A goal you set can sit beside a tracker; the app never decides whether a result is safe."
   },
   "home.guide.areas.mind.label": {
     "message": "Mind"
@@ -1108,7 +1115,7 @@
     "message": "Life stages"
   },
   "home.guide.areas.stages.body": {
-    "message": "Cycle dates with an estimate that can be wrong when cycles vary, pregnancy week by week, and a baby's feeds, sleep, nappies and growth beside WHO reference curves."
+    "message": "Cycle dates with an estimate that can be wrong when cycles vary, and a baby's feeds, sleep, nappies and growth beside WHO reference curves."
   },
   "home.guide.platforms.title": {
     "message": "The web app and the Android app"
@@ -1120,7 +1127,7 @@
     "message": "On the web"
   },
   "home.guide.platforms.web.body": {
-    "message": "Current versions of Chrome, Edge, Firefox and Safari. A browser too old to run the app says so at the start screen rather than showing something broken."
+    "message": "Current versions of Chrome, Edge, Firefox and Safari. The app needs JavaScript; its public pages can be read without it."
   },
   "home.guide.platforms.android.label": {
     "message": "On Android"
@@ -1132,25 +1139,25 @@
     "message": "Reminders with the app closed"
   },
   "home.guide.platforms.reminders.body": {
-    "message": "Android can deliver a reminder you set even when the app is closed and the phone is offline. A closed browser tab cannot, so on the web medicine prompts wait in the inbox."
+    "message": "Android can deliver a calendar or desk reminder even when the app is closed and the phone is offline. A closed browser tab cannot. Medicine prompts wait in the LifeWell inbox on both."
   },
   "home.guide.platforms.permissions.label": {
     "message": "Permissions on Android"
   },
   "home.guide.platforms.permissions.body": {
-    "message": "Each one is asked for when you first use what needs it, never at start. Refuse the microphone and you can still type; refuse the camera and you can still pick a photo."
+    "message": "Android asks for one when you first use what needs it, never at start. Refuse the microphone and you can still type; refuse the camera and you can still pick a photo."
   },
   "home.guide.record.title": {
     "message": "Where your record lives"
   },
   "home.guide.record.lede": {
-    "message": "Three places hold parts of it. The guides below name each one, and say what LifeWell does not claim."
+    "message": "Four places hold parts of it. The guides below name each one, and say what LifeWell does not claim."
   },
   "home.guide.record.where.label": {
-    "message": "The database, your Drive and the device"
+    "message": "The database, your Drive, our storage and the device"
   },
   "home.guide.record.where.body": {
-    "message": "Entries live in the database, encrypted in transit and at rest by its provider and read as you. Photos live in your own Drive. App lock and a few quick logs stay on the device. None of it is end-to-end encrypted."
+    "message": "Entries live in the database, encrypted in transit and at rest by its provider and read as you. Photos live in your own Drive, and a Speak it recording in our own storage. App lock and the quick logs that wait for a connection stay on the device. None of it is end-to-end encrypted."
   },
   "home.guide.record.privacy.label": {
     "message": "Privacy and security"
@@ -1162,13 +1169,13 @@
     "message": "Offline"
   },
   "home.guide.record.offline.body": {
-    "message": "When the connection drops, a full-screen message holds the page. With offline logging on, some readings, cycle days and symptoms wait on the device and are sent when it returns; everything else needs the service."
+    "message": "When the connection drops, a full-screen message holds the page. With Keep working offline on, water, mood, steps, a cycle day and an episode of a condition can wait on the device and are sent when the connection returns; everything else needs the service."
   },
   "home.guide.record.export.label": {
     "message": "Export"
   },
   "home.guide.record.export.body": {
-    "message": "A chosen date range as JSON or CSV, or a PDF summary. Each table is capped at 5,000 rows an export, and the file says so when a table reaches it."
+    "message": "A chosen date range as JSON or CSV, or a PDF summary. Each table is capped at 5,000 rows an export, and a JSON file names every table that reached it."
   },
   "home.guide.record.delete.label": {
     "message": "Delete"
@@ -1198,7 +1205,7 @@
     "message": "A shared link stopped opening"
   },
   "home.guide.problems.link.body": {
-    "message": "A link works until it is ended. Look for it in the sharing controls, where every person and every item sits in one list with a Revoke beside it."
+    "message": "A link stops on the last day you gave it, or when you revoke it. Open Links, under Sharing: one that has ended is listed there with the date it stopped."
   },
   "home.guide.problems.offline.label": {
     "message": "The app says it is offline"
@@ -1210,7 +1217,7 @@
     "message": "The language or units are wrong"
   },
   "home.guide.problems.language.body": {
-    "message": "Language and units are separate settings. Change the language from the menu at the top of any page, and units on your profile."
+    "message": "Language and units are separate settings. Change the language from the menu at the top of any page, and units in Settings, under Preferences."
   },
   "home.guide.problems.export.label": {
     "message": "An export looks short"
@@ -1240,7 +1247,7 @@
     "message": "Pro"
   },
   "home.guide.plans.pro.body": {
-    "message": "$9.99 a month or $99.90 a year for one person: unlimited people, 50 GB, and a copy of your record emailed to you every week."
+    "message": "$9.99 a month or $99.90 a year for one person: unlimited people, 50 GB, and a copy of your record made for you every week, with the link in an email."
   },
   "home.guide.plans.family.label": {
     "message": "Family"
@@ -1282,7 +1289,7 @@
     "message": "Units"
   },
   "home.guide.languages.units.body": {
-    "message": "Metric or imperial is a choice on your profile, kept apart from the language, so reading in English never decides how you weigh yourself."
+    "message": "Metric or imperial is a choice in Settings, under Preferences, kept apart from the language, so reading in English never decides how you weigh yourself."
   },
   "home.guide.limits.title": {
     "message": "What LifeWell does not do"
@@ -1324,7 +1331,7 @@
     "message": "No offline app"
   },
   "home.guide.limits.cache.body": {
-    "message": "Pages are not saved on the device. A page you have not opened needs a connection, and so does a first start."
+    "message": "Pages are not saved on the device. On the web a closed tab needs a connection to open again; the Android app opens without one and says that it is offline."
   },
   "home.guide.tasks.title": {
     "message": "Common tasks, and where they live in the app"
@@ -1336,19 +1343,19 @@
     "message": "Put your dates in another calendar"
   },
   "home.guide.tasks.feed.body": {
-    "message": "Open Settings, then Other apps, then Calendar feeds, and choose New feed. Copy the address and subscribe to it from Google Calendar, Apple Calendar or Outlook."
+    "message": "Open Settings, then Other apps, then Calendar feeds, and choose Make a feed. Copy the address and subscribe to it from Google Calendar, Apple Calendar or Outlook."
   },
   "home.guide.tasks.medications.label": {
     "message": "Show your medications to a doctor"
   },
   "home.guide.tasks.medications.body": {
-    "message": "Start a link from the medications page itself, or from the share links page in People. The doctor opens a read-only page, and you end the link when the visit is over."
+    "message": "Start a link from the medications page itself, or from Links, under Sharing. The doctor opens a read-only page, and you end the link when the visit is over."
   },
   "home.guide.tasks.revoke.label": {
     "message": "See everything you have shared"
   },
   "home.guide.tasks.revoke.body": {
-    "message": "The sharing controls page in People lists every person and every item in one place, with a Revoke beside each."
+    "message": "Open Sharing. Its first page lists every connected person and every open link in one place, and Sharing controls has a Revoke beside each link."
   },
   "home.guide.tasks.twoStep.label": {
     "message": "Turn on two-step sign-in"
@@ -1360,7 +1367,7 @@
     "message": "Connect Claude or ChatGPT"
   },
   "home.guide.tasks.assistant.body": {
-    "message": "Open Settings, then Other apps, then Connect an AI assistant. The address has a copy button, and you choose which parts of your record the assistant may read."
+    "message": "Open Settings, then Other apps, then AI assistants. The address has a copy button, and you choose which parts of your record the assistant may read or change."
   },
   "home.guide.tasks.deleteArea.label": {
     "message": "Remove one area"
@@ -1408,13 +1415,13 @@
     "message": "Share link"
   },
   "home.guide.words.shareLink.body": {
-    "message": "A long, unguessable address for a tracker, your medications or a tree. Anyone holding it can open it until you end it."
+    "message": "A long, unguessable address for a tracker, your medications or a tree. Anyone holding it can open it until it runs out or you end it."
   },
   "home.guide.words.speakIt.term": {
     "message": "Speak it"
   },
   "home.guide.words.speakIt.body": {
-    "message": "Saying something out loud so LifeWell can propose records from it. Nothing is saved until you read the proposals and press Save."
+    "message": "Saying something out loud so LifeWell can propose records from it. Nothing joins your record until you have read the proposals and pressed Save what I kept."
   },
   "home.guide.words.seat.term": {
     "message": "Seat"
@@ -1426,7 +1433,7 @@
     "message": "Scope"
   },
   "home.guide.words.scope.body": {
-    "message": "The part of your record an access key, an assistant or a feed may read. You choose it when you make one, and you can stop each on its own."
+    "message": "The part of your record an access key, an assistant or a feed may read, and whether a key or an assistant may also change something there. You choose it when you make one, and you can stop each on its own."
   },
   "home.guide.developers.title": {
     "message": "For developers"
@@ -1438,7 +1445,7 @@
     "message": "The API"
   },
   "home.guide.developers.api.body": {
-    "message": "Read and write your own record over HTTPS with an access key. The guide lists every endpoint, the response shape and the daily request limits."
+    "message": "Read and write your own record over HTTPS with an access key. The guide covers the address, the paging and the daily request limits, and an OpenAPI file lists every route."
   },
   "home.guide.developers.auth.label": {
     "message": "Access keys"
@@ -1492,7 +1499,7 @@
     "message": "For AI assistants"
   },
   "home.guide.reading.llms.body": {
-    "message": "Some AI assistants read the plain-text files llms.txt and llms-full.txt, which list these guides with a line on each. They make no difference to Google search and change nothing in the app."
+    "message": "Some AI assistants read two plain-text files: llms.txt is a short list of these guides, and llms-full.txt holds their full text. They make no difference to Google search and change nothing in the app."
   },
   "home.guide.keeping.title": {
     "message": "How these guides are kept"

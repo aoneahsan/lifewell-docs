@@ -4,11 +4,11 @@
     "description": "The title for the blog used in SEO"
   },
   "description": {
-    "message": "Новости и заметки о выпусках от команды LifeWell: что изменилось в приложении и в этой документации, почему это изменилось и что это значит для вашей записи.",
+    "message": "Новости и заметки о выпусках от команды LifeWell: что изменилось в приложении и в этой документации, почему и что это значит для ваших записей.",
     "description": "The description for the blog used in SEO"
   },
   "sidebar.title": {
-    "message": "Недавние записи",
+    "message": "Недавние статьи",
     "description": "The label for the left sidebar"
   }
 }

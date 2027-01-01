@@ -1,16 +1,16 @@
 ---
 slug: documentation-rewritten-for-3-0-0
-title: La documentation était inexacte. Nous l’avons réécrite.
+title: La documentation était fausse. Nous l’avons réécrite.
 authors:
   - name: "L’équipe LifeWell"
     title: "Les personnes qui créent et entretiennent LifeWell"
     url: https://lifewellapp.com
-    image_url: /img/logo.svg
+    image_url: /img/icon-robin.svg
 topics: [announcement, lifewell, docs, release]
-description: "LifeWell 3.0.0 est une reconstruction sur une nouvelle infrastructure, et l’ancienne documentation décrivait un produit qui n’existe plus : chaque page a été réécrite à partir du code."
+description: "LifeWell 3.0.0 repose sur une nouvelle infrastructure. L’ancienne documentation décrivait un produit disparu : tout a été réécrit d’après le code."
 ---
 
-La version précédente de ce site décrivait une application iOS supprimée, une extension de navigateur qui n’était pas encore distribuée, une base de données que l’application n’utilise plus et des outils de mesure presque à l’opposé de ceux réellement employés.
+La version précédente de ce site décrivait une application iOS qui avait été retirée, une extension de navigateur qui n’a jamais été publiée, une base de données que l’application n’utilise plus et des outils de mesure presque à l’opposé de ceux réellement employés.
 
 Ces pages avaient été écrites de bonne foi. Puis le produit a changé, sans que personne ne revienne les corriger.
 
@@ -26,13 +26,13 @@ Trois affirmations méritent d’être reprises, car des personnes les avaient l
 
 **Les mises à jour à distance étaient décrites comme « pas encore intégrées ».** C’était exact lors de la réécriture pour la version 3.0.0. LifeWell intègre désormais des paquets Native Update signés sur les installations Android compatibles. La [page Android](/platforms/android#over-the-air-updates) actuelle explique ce que l’application vérifie et ce qui nécessite encore une version native.
 
-Par ailleurs, soixante-cinq pages décrivaient un modèle de documents remplacé par Postgres, trente-cinq citaient une plateforme iOS supprimée le 16 juillet 2026, et toute une section expliquait comment installer et utiliser une extension qui n’existait pas encore.
+En plus de cela, soixante-cinq pages décrivaient un modèle de données en documents que la reconstruction a remplacé par Postgres, trente-cinq mentionnaient une plateforme iOS retirée le 16 juillet 2026, et toute une section expliquait comment installer et utiliser une extension que personne ne pouvait installer.
 
 ## Ce que nous avons changé
 
-Toutes les pages ont été supprimées. Leurs remplaçantes ont été écrites à partir du code source : le format d’exportation provient du registre des tables utilisé par l’exportateur lui-même, les limites des offres de leur registre, la version minimale d’Android du fichier de compilation et les fonctions d’administration de l’interface correspondante.
+Toutes les pages ont été supprimées. Leurs remplaçantes ont été écrites à partir du code source : le format d’export d’après le registre des tables que l’export lit lui-même, les limites des offres d’après leur registre, la version minimale d’Android d’après le fichier de compilation, et les fonctions d’administration d’après l’interface correspondante.
 
-Lorsqu’une fonction n’est construite qu’en partie, la page précise laquelle. Elles sont sept, réunies dans [Ce qui a changé dans la version 3.0.0](/about/changelog).
+Quand une chose n’est construite qu’à moitié, la page dit quelle moitié. Ces cas sont réunis en un seul endroit, dans [Pas construit, ou pas activé](/about/changelog#not-built-yet).
 
 Nous avons vérifié les chiffres vérifiables. L’ancienne documentation indiquait Android 7.0 comme minimum ; le fichier de compilation indique le niveau 28, soit Android 9.
 
@@ -40,12 +40,12 @@ Nous avons vérifié les chiffres vérifiables. L’ancienne documentation indiq
 
 **Une page ne décrit que ce que le produit fait réellement.**
 
-Ni ce qu’il s’apprête à faire, ni ce que prévoit sa feuille de route, ni ce qui sonnerait mieux. Si une fonction n’est pas construite, la page le dit clairement. Si une commande fait moins que son apparence ne le laisse penser, la limite est expliquée à côté de cette commande.
+Ni ce qu’il s’apprête à faire, ni ce que dit la feuille de route, ni ce qui se lirait mieux. Si une chose n’est pas construite, la page dit qu’elle n’est pas construite, et non *bientôt disponible*. Si une commande fait moins qu’elle n’en a l’air, la page le dit à côté de la commande, et non trois sections plus loin.
 
-Cette règle demande plus de vigilance qu’il n’y paraît. Le risque n’est pas seulement de dire quelque chose de faux : c’est de laisser en place une phrase juste après que le produit a changé. Les pages qui décrivent un comportement indiquent désormais où il se trouve dans le code. La page du format d’exportation repose sur le même registre que l’exportateur, pour ne pas décrire un fichier que le produit ne crée pas.
+Cette règle est plus difficile à tenir qu’elle n’en a l’air, car l’erreur ne consiste pas à mentir : elle consiste à écrire quelque chose de vrai, puis à ne pas y revenir. Les pages qui affirment quelque chose sur un comportement disent donc maintenant où ce comportement se trouve, et la page du format d’export est écrite d’après le registre que l’export lit lui-même.
 
 ## Où mènent les anciennes adresses
 
-Toutes les adresses sous `/docs/**` redirigent maintenant. La documentation se trouve à la racine du site ; `/reference/export-format`, l’adresse ouverte depuis l’écran d’exportation de l’application, fonctionne donc.
+Toutes les adresses sous `/docs/**` redirigent maintenant. La documentation se trouve à la racine du site ; `/reference/export-format`, l’adresse ouverte depuis l’écran d’export de l’application, fonctionne donc.
 
-Une page consacrée à une fonction disparue redirige vers celle qui explique la situation actuelle. Les anciens guides de l’extension mènent à [Extension de navigateur](/platforms/browser-extension), qui décrit le compagnon Chrome et Firefox déjà construit et son état de publication. Les pages iOS mènent à [iOS](/platforms/ios), où figurent la date de retrait et la condition d’un éventuel retour.
+Une page dont le sujet n’existe plus redirige vers celle qui dit la vérité à son sujet. Les guides de l’extension mènent à [Extension de navigateur](/platforms/browser-extension), qui dit qu’elle n’a jamais été publiée. Les pages iOS mènent à [iOS](/platforms/ios), qui donne la date du retrait et la condition d’un éventuel retour.

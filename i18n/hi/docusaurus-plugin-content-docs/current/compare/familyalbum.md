@@ -1,49 +1,49 @@
 ---
 sidebar_position: 10
 title: FamilyAlbum से LifeWell पर आना
-description: "FamilyAlbum से LifeWell पर कैसे आएँ, दोनों में क्या अंतर है और उनकी कीमत क्या है। जाँच की तारीख: 2026-12-20। FamilyAlbum एक बच्चे की फ़ोटो शेयर करता है; LifeWell उन्हें एक रिकॉर्ड में रखता है।"
+description: "FamilyAlbum से LifeWell पर कैसे आएँ और किसकी कीमत कितनी है, जाँच 2026-12-31 को। वह बच्चे की फ़ोटो साझा करता है, LifeWell उन्हें रिकॉर्ड में रखता है।"
 topics: [comparison]
 last_update:
-  date: 2026-12-20
+  date: 2026-12-31
   author: LifeWell टीम
 ---
 
 # FamilyAlbum से LifeWell पर आना
 
-FamilyAlbum बच्चों की तस्वीरों और वीडियो का मुफ़्त, असीमित एल्बम है। सामग्री महीने के हिसाब से सजती है और रिश्तेदारों से साझा होती है। प्रिंट और फ़ोटोबुक अलग से खरीदे जा सकते हैं।
+FamilyAlbum बच्चे की फ़ोटो और वीडियो का मुफ़्त एल्बम है, बिना किसी सीमा के, महीनों के हिसाब से लगा हुआ और रिश्तेदारों के साथ साझा। प्रिंट और फ़ोटो की किताबें खरीदी भी जा सकती हैं।
 
-LifeWell एल्बम को पूरे परिवार के रिकॉर्ड में जगह देता है। तस्वीरों के साथ वंशवृक्ष, स्वास्थ्य नोट्स और मुलाक़ातें रहती हैं।
+LifeWell फ़ोटो को पूरे परिवार के रिकॉर्ड के अंदर रखता है। वृक्ष, स्वास्थ्य के नोट और मुलाक़ातें उनके साथ रहती हैं।
 
-पिछली जाँच 2026-12-20 को हुई थी। पूरी तुलना देखें: [LifeWell और FamilyAlbum](https://lifewellapp.com/compare/familyalbum)।
+पिछली जाँच 2026-12-31 को हुई। पूरी तुलना: [LifeWell और FamilyAlbum](https://lifewellapp.com/compare/familyalbum)।
 
-## बच्चे के एल्बम से यादें लाना
+## बच्चे का एल्बम लाना \{#bringing-a-childs-album-across}
 
-1. [साइन इन करें](/getting-started/first-run) और [लोग](/domains/people) में बच्चे, खुद को तथा एल्बम देखने वाले रिश्तेदारों को जोड़ें।
-2. वे तस्वीरें चुनें जो कहानी कहती हैं — पहला दिन, पहली छुट्टी — और उन्हें तारीख व जगह सहित [यादों](/domains/memories) में जोड़ें। हर फ़ाइल आपके अपने Google Drive में जाती है।
-3. हर तस्वीर में कौन है, यह दर्ज करें ताकि याद उस व्यक्ति के रिकॉर्ड पर भी दिखे।
-4. जो जानकारी एल्बम में नहीं थी, उसे जोड़ें: बच्चे के टीके और दवाएँ [स्वास्थ्य](/domains/health) में, तथा मुलाक़ातें [कैलेंडर](/features/calendar-and-appointments) में।
-5. रिश्तेदारों से तस्वीरें बाँटने के लिए FamilyAlbum जारी रखें। LifeWell का लिंक वंशवृक्ष, ट्रैकर या दवाओं की जानकारी साझा कर सकता है, एल्बम नहीं ([साझा करना](/domains/sharing))।
+1. [साइन इन करें](/getting-started/first-run), और अपने बच्चे को और एल्बम देखने वाले रिश्तेदारों को [लोग](/domains/people) में जोड़ें। आप वृक्ष में शुरू से ही हैं।
+2. वे फ़ोटो चुनें जो कहानी कहती हैं — पहला दिन, पहली छुट्टियाँ — और उन्हें तारीख़ और जगह के साथ [यादों](/domains/memories) के रूप में जोड़ें। हर फ़ाइल आपके अपने Google Drive में जाती है।
+3. हर फ़ोटो में बताएँ कि उसमें कौन है, ताकि वह याद उस व्यक्ति के रिकॉर्ड पर दिखे।
+4. वह भी जोड़ें जो एल्बम में कभी था ही नहीं: बच्चे की दवाएँ [स्वास्थ्य](/domains/health) में, उसकी बढ़त और विकास के पड़ाव [जीवन के पड़ाव](/domains/stages) में, और उसकी मुलाक़ातें [कैलेंडर](/features/calendar-and-appointments) में।
+5. रिश्तेदारों के साथ फ़ोटो साझा करने के लिए FamilyAlbum रखें। LifeWell के लिंक में वृक्ष, ट्रैकर या दवाएँ हो सकती हैं, एल्बम नहीं ([साझा करना](/domains/sharing))।
 
-## FamilyAlbum और LifeWell की तुलना
+## FamilyAlbum और LifeWell साथ-साथ \{#familyalbum-beside-lifewell}
 
 | सुविधा | LifeWell | FamilyAlbum |
 |---|---|---|
-| तस्वीर, तारीख और जगह वाली यादें | हाँ | हाँ (<a href="https://family-album.com/" target="_blank" rel="noopener noreferrer nofollow">उनका पृष्ठ</a>) |
-| नोट्स | हाँ | आंशिक रूप से (<a href="https://family-album.com/premium" target="_blank" rel="noopener noreferrer nofollow">उनका पृष्ठ</a>) |
-| स्थायी मुफ़्त प्लान | हाँ | हाँ (<a href="https://family-album.com/" target="_blank" rel="noopener noreferrer nofollow">उनका पृष्ठ</a>) |
-| पूरे परिवार के लिए एक प्लान | हाँ | हाँ (<a href="https://family-album.com/premium" target="_blank" rel="noopener noreferrer nofollow">उनका पृष्ठ</a>) |
+| फ़ोटो, तारीख़ और जगह वाली यादें | हाँ | हाँ (<a href="https://family-album.com/" target="_blank" rel="noopener noreferrer nofollow">उनका पेज</a>) |
+| नोट | हाँ | कुछ हद तक (<a href="https://family-album.com/premium" target="_blank" rel="noopener noreferrer nofollow">उनका पेज</a>) |
+| मुफ़्त प्लान, जो मुफ़्त ही रहे | हाँ | हाँ (<a href="https://family-album.com/" target="_blank" rel="noopener noreferrer nofollow">उनका पेज</a>) |
+| पूरे घर के लिए एक प्लान | हाँ | हाँ (<a href="https://family-album.com/premium" target="_blank" rel="noopener noreferrer nofollow">उनका पेज</a>) |
 
-FamilyAlbum के पृष्ठों पर हर व्यक्ति का अलग रिकॉर्ड, वंशवृक्ष, बोलकर दर्ज करना, साझा लिंक, मुलाक़ातें, स्वास्थ्य रिकॉर्ड, अपना डेटा डाउनलोड करना या Android ऐप नहीं बताया गया था।
+FamilyAlbum के पेजों पर हर व्यक्ति के अलग रिकॉर्ड, परिवार वृक्ष, बोलकर दर्ज करने, साझा लिंक, मुलाक़ातों, स्वास्थ्य रिकॉर्ड, अपना डेटा डाउनलोड करने या Android ऐप का ज़िक्र नहीं था।
 
 ## FamilyAlbum के प्लान
 
 | प्लान | कीमत | स्रोत |
 |---|---|---|
-| Free | मुफ़्त; असीमित स्टोरेज | <a href="https://family-album.com/" target="_blank" rel="noopener noreferrer nofollow">उनका पृष्ठ</a> |
-| Premium One | $2.99 प्रति माह; केवल सदस्यता लेने वाले व्यक्ति के लिए | <a href="https://family-album.com/premium" target="_blank" rel="noopener noreferrer nofollow">उनका पृष्ठ</a> |
-| Premium Family | $5.99 प्रति माह या $59 सालाना | <a href="https://family-album.com/premium" target="_blank" rel="noopener noreferrer nofollow">उनका पृष्ठ</a> |
-| Premium Family Pro | $10.99 प्रति माह या $109 सालाना | <a href="https://family-album.com/premium" target="_blank" rel="noopener noreferrer nofollow">उनका पृष्ठ</a> |
+| Free | मुफ़्त (जगह की कोई सीमा नहीं) | <a href="https://family-album.com/" target="_blank" rel="noopener noreferrer nofollow">उनका पेज</a> |
+| Premium One | $2.99 हर महीने (केवल सदस्यता लेने वाले के लिए) | <a href="https://family-album.com/premium" target="_blank" rel="noopener noreferrer nofollow">उनका पेज</a> |
+| Premium Family | $5.99 हर महीने (या $59 हर साल) | <a href="https://family-album.com/premium" target="_blank" rel="noopener noreferrer nofollow">उनका पेज</a> |
+| Premium Family Pro | $10.99 हर महीने (या $109 हर साल) | <a href="https://family-album.com/premium" target="_blank" rel="noopener noreferrer nofollow">उनका पेज</a> |
 
-LifeWell के Free, Pro और Family प्लान में क्या मिलता है, यह [प्लान पृष्ठ](https://lifewellapp.com/plans) पर देखें।
+Free, Pro और Family, और हर एक में क्या मिलता है: LifeWell का [प्लान पेज](https://lifewellapp.com/plans)।
 
-FamilyAlbum की साइट: <a href="https://family-album.com/" target="_blank" rel="noopener noreferrer nofollow">FamilyAlbum वेबसाइट</a>।
+FamilyAlbum की साइट: <a href="https://family-album.com/" target="_blank" rel="noopener noreferrer nofollow">FamilyAlbum की वेबसाइट</a>।

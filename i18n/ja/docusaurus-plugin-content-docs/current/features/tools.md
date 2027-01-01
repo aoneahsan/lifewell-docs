@@ -1,44 +1,42 @@
 ---
-title: ツールと計算機
-description: "LifeWell は健康と家族の記録を保ち、単発の計算ツールは別に保守されているサイト ZTools に案内します。以前の計算ツールのアドレスはそちらへ転送されます。"
+title: ツールの一覧と計算ツール
+description: "LifeWellは健康と家族の記録を残し、一度きりの計算は、別のサイトZToolsの計算ツールに案内します。以前のアドレスも、そこに移ります。"
 keywords: [lifewell tools, health calculators, bmi calculator, interval timer, child growth, 計算ツール]
 topics: [features, tools]
 sidebar_position: 11
 ---
 
-# ツールと計算機
+# ツールの一覧と計算ツール
 
-[ツール一覧](https://lifewellapp.com/tools)にある多くの計算機は、別サイトの[ZTools](https://ztools.zaions.com)で動きます。カードからそのページへ進めます。
+[`/tools`](https://lifewellapp.com/tools)は、ツールの一覧です。カードのほとんどは、LifeWellの中の記録を開きます。「ZToolsにあります」と付いたカードは、別のサイトである[ZTools](https://ztools.zaions.com)の計算ツールで、開くとそちらに移ります。カードの下のリンクからは、そのサイトの計算ツールをすべて見られます。
 
-意図してそうしています。すでに保守されている計算機を、ここで重ねて作りません。
+わざとそうしています。よく手入れされた計算ツールがもうどこかにあるなら、ここで二つ目は作りません。
 
-## LifeWell内で動くもの
+## LifeWellの中で動くもの
 
-LifeWellには、あなたが保存を選んだ健康と家族の記録が残ります。子どもの成長グラフは、保存した子どもの記録の中でWHOの参照データを使います。公開の名前一覧もここに残ります。
+LifeWellに残るのは、自分で保存すると決めた、健康と家族の記録です。子どもの成長グラフは、保存した子どもの記録の中で、WHOの基準のデータを使います。誰でも見られる赤ちゃんの名前のページも、ここに残っています。
 
-## 外へ移ったもの
+## 外に移したもの
 
-以前のLifeWellの四つの計算ツールURLは、現在ZToolsへ恒久的に転送されます。
+以前LifeWellにあった四つの計算ツールのアドレスは、今はずっと、ZToolsに転送されます。
 
-| ZTools | URL |
+| ツール | URL |
 |---|---|
-| [ウエストとヒップの比率](https://ztools.zaions.com/waist-hip-ratio-calculator) | `waist-hip-ratio-calculator` |
+| [ウエスト・ヒップ比](https://ztools.zaions.com/waist-hip-ratio-calculator) | `waist-hip-ratio-calculator` |
 | [子どもの成長](https://ztools.zaions.com/child-growth-percentile-calculator) | `child-growth-percentile-calculator` |
-| [体重の増加](https://ztools.zaions.com/pregnancy-weight-gain-calculator) | `pregnancy-weight-gain-calculator` |
+| [妊娠中の体重増加](https://ztools.zaions.com/pregnancy-weight-gain-calculator) | `pregnancy-weight-gain-calculator` |
 | [インターバルタイマー](https://ztools.zaions.com/workout-timer) | `workout-timer` |
 
-ほかの旧計算ツールURLもZToolsへ転送されます。四つの旧記録ツールURLはLifeWell内の保存先へ移ります：`/tools/calorie-counter` → `/health/calories`、`/tools/fasting-tracker` → `/health/fasting`、`/tools/sleep-tracker` → `/health/sleep`、`/tools/step-counter` → `/health/steps`。
+それより古い計算ツールのURLも、今もZToolsに転送されます。古い記録ツールの四つのURLは、LifeWellに保存した記録に転送されます。`/tools/calorie-counter` → `/health/calories`、`/tools/fasting-tracker` → `/health/fasting`、`/tools/sleep-tracker` → `/health/sleep`、`/tools/step-counter` → `/health/steps`です。
 
-全ての対応は[変わらないURL](../reference/addresses.md#redirects)をご覧ください。
+すべての一覧は、[変わらないアドレス](../reference/addresses.md#redirects)にあります。
 
 ## `/health-tools`
 
-[健康関連ツール](https://lifewellapp.com/health-tools)は、健康に関する計算機の一覧です。
+[`/health-tools`](https://lifewellapp.com/health-tools)は、LifeWellに残せる健康の記録の一覧です。
 
-:::note[人気度の数字は削除しました]
-2.x版は、各ツールの横に*3.2M*のような出典のない検索数を表示し、その数字で並べていました。数字は作られたものでした。3.0.0には含めず、実際に確認できる基準で並べています。
-:::
+## アプリの中のタイマー
 
-## アプリ内のタイマー
+ストレッチ、ヨガ、骨盤底筋には、動きを代わりに数えるタイマーが付いています。この三つと、[心](../domains/mind.md#guided-sessions)の分野にあるガイド付きセッションは、ツールの一覧ではなく、アプリの中にあります。記録に書き込めるからです。計算ツールは、記録に書き込みません。
 
-`/health/workout-timer`と[心の領域](../domains/mind.md#guided-sessions)のガイド付きセッションは、ツール一覧ではなくアプリの一部です。これらは記録に書き込み、一覧にあるツールは書き込まないためです。
+`/health/workout-timer`の見出しは**運動の記録**で、終わったあとに、何をして、どのくらいかかったかを残すページです。運動しながらセットや休憩の時間を計るときは、ZToolsのインターバルタイマーを使ってください。

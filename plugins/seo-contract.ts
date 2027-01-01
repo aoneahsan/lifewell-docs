@@ -25,7 +25,7 @@ function ownershipTest(siteDir: string): (href: string) => boolean {
   const read = (file: string): Record<string, unknown> => JSON.parse(readFileSync(path.join(siteDir, 'src/data', file), 'utf8')) as Record<string, unknown>;
   const owner = read('owner-profile.json') as {person: {url: string; sameAs: string[]}; organization: {url: string}; ownedHosts: string[]};
   const roster = read('ecosystem.json') as {products: {liveUrl: string; docsUrl?: string; platforms: Record<string, string>}[]};
-  const hosts = [owner.person.url, owner.organization.url, ...owner.ownedHosts.filter((host) => !/\s/.test(host)).map((host) => `https://${host.replace(/^\*\./, '')}`)].map((url) => new URL(url).hostname.replace(/^www\./, ''));
+  const hosts = [owner.person.url, owner.organization.url, ...owner.ownedHosts.filter((host) => /^[a-z*.-]+$/.test(host)).map((host) => `https://${host.replace(/^\*\./, '')}`)].map((url) => new URL(url).hostname.replace(/^www\./, ''));
   const owned = roster.products.flatMap((product) => [product.liveUrl, product.docsUrl, ...Object.values(product.platforms)]).filter((url): url is string => typeof url === 'string');
   return (href) => {
     const url = new URL(href);
@@ -35,7 +35,13 @@ function ownershipTest(siteDir: string): (href: string) => boolean {
     if (host === 'github.com' && /^\/aoneahsan(\/|$)/.test(url.pathname)) return true;
     if (host === 'play.google.com' && url.searchParams.get('id')?.startsWith('com.aoneahsan.') === true) return true;
     if (host === 'mednqghfhaazsikbmtiz.supabase.co' && url.pathname.startsWith('/functions/v1/')) return true;
-    return owned.some((value) => new URL(value).origin === url.origin);
+    return owned.some((value) => {
+      const ours = new URL(value);
+      /* On Google Play every app has the same path: only its `id` says whose page it is. */
+      const app = ours.searchParams.get('id');
+      return ours.origin === url.origin && (app === null || app === url.searchParams.get('id')) &&
+        (ours.pathname === '/' || url.pathname === ours.pathname || url.pathname.startsWith(`${ours.pathname.replace(/\/$/, '')}/`));
+    });
   };
 }
 let isOwn: (href: string) => boolean = () => true;

@@ -1,51 +1,51 @@
 ---
 sidebar_position: 19
-title: Evernote سے LifeWell کی طرف
-description: "Evernote سے LifeWell پر آنے کا طریقہ، فرق اور قیمتیں۔ 2026-12-20 کو جانچ کی گئی۔ Evernote صرف نوٹس کے لیے بنا ہے؛ LifeWell انہیں لوگوں کے ساتھ رکھتا ہے۔"
+title: "‏Evernote سے LifeWell پر آنا"
+description: "Evernote سے LifeWell پر آنے کا طریقہ اور دونوں کی قیمت، 31 دسمبر 2026 کو جانچی ہوئی۔ Evernote صرف نوٹس کا ہے؛ LifeWell انہیں لوگوں کے ساتھ رکھتا ہے۔"
 topics: [comparison]
 last_update:
-  date: 2026-12-20
+  date: 2026-12-31
   author: LifeWell کی ٹیم
 ---
 
-# Evernote سے LifeWell کی طرف
+# Evernote سے LifeWell پر آنا
 
-Evernote وہاں کام آتا ہے جہاں اصل کام نوٹس ہی ہوں: نوٹ بکس، ویب سے مواد محفوظ کرنا، دستاویزیں اسکین کرنا اور اپنے ہر آلے پر تلاش کرنا۔
+Evernote تب کے لیے ہے جب سارا کام نوٹس ہی کا ہو: نوٹ بکس، ویب سے چیزیں سنبھالنا، دستاویزیں اسکین کرنا اور ان میں تلاش، اپنی ہر ڈیوائس پر۔
 
-LifeWell میں نوٹس لوگوں کے بارے میں بنے ریکارڈ کا ایک حصہ ہیں۔ یادداشتیں، صحت اور ملاقاتیں بھی ساتھ رہتی ہیں۔
+LifeWell میں نوٹس لوگوں کے ایک ریکارڈ کا صرف ایک حصہ ہیں۔ یادیں، صحت اور ملاقاتیں انہی کے ساتھ رہتی ہیں۔
 
-آخری جانچ 2026-12-20 کو ہوئی۔ موازنہ: [LifeWell اور Evernote](https://lifewellapp.com/compare/evernote)۔
+آخری جانچ: 31 دسمبر 2026۔ دونوں آمنے سامنے: [LifeWell اور Evernote](https://lifewellapp.com/compare/evernote)۔
 
-## نوٹ بکس سے لوگوں تک
+## نوٹ بکس سے لوگوں تک \{#from-notebooks-to-people}
 
-1. Evernote سے مطلوبہ نوٹ بکس PDF میں برآمد کریں، تاکہ ایک نقل آپ کے پاس رہے۔
-2. [سائن اِن کریں](/getting-started/first-run) اور جن لوگوں کے بارے میں نوٹس ہیں، انہیں [لوگ](/domains/people) میں شامل کریں۔
-3. نوٹس کو [LifeWell کے نوٹس](/domains/everyday) میں نقل کریں۔ یہاں فولڈر حذف کرنے سے اس کے اندر کے نوٹس حذف نہیں ہوتے۔
-4. Evernote کے تاریخ اور یاد دہانی والے نوٹس کو [کیلنڈر کی ملاقاتیں](/features/calendar-and-appointments) بنائیں، [یاد دہانی](/features/reminders) سمیت۔
-5. ویب سے مواد محفوظ کرنے اور دستاویزیں اسکین کرنے کے لیے Evernote رکھیں۔
+1. جو نوٹ بکس رکھنی ہوں، انہیں Evernote سے PDF میں برآمد کریں، تاکہ ایک نقل آپ کے پاس رہے۔
+2. [سائن اِن کریں](/getting-started/first-run)، اور وہ نوٹس جن لوگوں کے بارے میں ہیں، انہیں [لوگ](/domains/people) میں شامل کریں۔
+3. پھر ان کا متن LifeWell کے [نوٹس](/domains/everyday) میں نقل کریں۔ وہاں فولڈر حذف کرنے سے اس کے اندر کے نوٹس کبھی حذف نہیں ہوتے۔
+4. Evernote کے جن نوٹس پر تاریخ اور یاد دہانی لگی تھی، وہ یہاں [ملاقاتیں](/features/calendar-and-appointments) بن جاتے ہیں، [یاد دہانی](/features/reminders) کے ساتھ۔
+5. ویب سے چیزیں سنبھالنے اور دستاویزیں اسکین کرنے کے لیے Evernote رہنے دیں۔
 
-## Evernote اور LifeWell
+## Evernote اور LifeWell \{#evernote-beside-lifewell}
 
 | سہولت | LifeWell | Evernote |
 |---|---|---|
-| یاد دہانی کے ساتھ ملاقاتیں | ہاں | جزوی طور پر (<a href="https://evernote.com/compare-plans" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a>) |
+| ملاقاتیں، یاد دہانی کے ساتھ | ہاں | کسی حد تک (<a href="https://evernote.com/compare-plans" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a>) |
 | نوٹس | ہاں | ہاں (<a href="https://evernote.com/compare-plans" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a>) |
-| اپنا ڈیٹا ڈاؤن لوڈ کرنا | ہاں | ہاں (<a href="https://evernote.com/compare-plans" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a>) |
-| اینڈرائیڈ ایپ | ہاں | ہاں (<a href="https://evernote.com/compare-plans" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a>) |
-| ہمیشہ مفت رہنے والا منصوبہ | ہاں | ہاں (<a href="https://evernote.com/compare-plans" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a>) |
+| اپنا ڈیٹا ڈاؤن لوڈ کریں | ہاں | ہاں (<a href="https://evernote.com/compare-plans" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a>) |
+| Android ایپ | ہاں | ہاں (<a href="https://evernote.com/compare-plans" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a>) |
+| مفت پلان، جو مفت ہی رہتا ہے | ہاں | ہاں (<a href="https://evernote.com/compare-plans" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a>) |
 
-Evernote کے منصوبوں والے صفحے پر ہر شخص کا ریکارڈ، خاندانی شجرہ، یادداشتیں، بول کر اندراج، مشترک لنک، صحت کے ریکارڈ یا گھر والوں کے منصوبے کا ذکر نہیں تھا۔
+Evernote کے پلانز والے صفحے پر ان باتوں کا ذکر نہیں تھا: ہر شخص کا اپنا ریکارڈ، خاندانی شجرہ، یادیں، بول کر اندراج، شیئر کرنے کے لنکس، صحت کا ریکارڈ، اور پورے گھر کا پلان۔
 
-## Evernote کی قیمت
+## Evernote کی قیمت \{#what-evernote-costs}
 
-| منصوبہ | قیمت | ماخذ |
+| پلان | قیمت | ماخذ |
 |---|---|---|
-| Free | مفت، 50 نوٹس اور ہم آہنگ ہونے والا ایک آلہ | <a href="https://evernote.com/compare-plans" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
-| Starter | ‎$99 سالانہ یا ‎$14.99 ماہانہ؛ زیادہ سے زیادہ 1,000 نوٹس اور تین آلات | <a href="https://evernote.com/compare-plans" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
-| Advanced | ‎$249.99 سالانہ یا ‎$24.99 ماہانہ | <a href="https://evernote.com/compare-plans" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
+| Free | مفت، 50 نوٹس اور سنک کے لیے ایک ڈیوائس کے ساتھ | <a href="https://evernote.com/compare-plans" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
+| Starter | ‎$99 سالانہ، یا ‎$14.99 ماہانہ؛ 1,000 نوٹس اور تین ڈیوائسز تک | <a href="https://help.evernote.com/hc/en-us/articles/46317642175763-Discontinuing-Evernote-Personal-Professional-Introducing-Starter-Advanced-FAQ" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
+| Advanced | ‎$249.99 سالانہ، یا ‎$24.99 ماہانہ | <a href="https://help.evernote.com/hc/en-us/articles/46317642175763-Discontinuing-Evernote-Personal-Professional-Introducing-Starter-Advanced-FAQ" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
 
-جانچے گئے صفحے پر Teams کی قیمت نہیں دی گئی، اس لیے یہاں بھی کوئی قیمت منسوب نہیں کی گئی۔
+پلانز کا جو صفحہ ہم نے جانچا، اس پر Teams کی قیمت درج نہیں، اس لیے یہ موازنہ بھی اس کی کوئی قیمت نہیں لکھتا۔
 
-LifeWell کی قیمتیں [منصوبوں کے صفحے](https://lifewellapp.com/plans) پر ہیں۔
+LifeWell کی قیمتیں: [پلانز کا صفحہ](https://lifewellapp.com/plans)۔
 
-Evernote کی اپنی ویب سائٹ: <a href="https://evernote.com/" target="_blank" rel="noopener noreferrer nofollow">Evernote</a>۔
+Evernote کے پلانز، اس کے اپنے صفحے پر: <a href="https://evernote.com/" target="_blank" rel="noopener noreferrer nofollow">Evernote کی ویب سائٹ</a>۔

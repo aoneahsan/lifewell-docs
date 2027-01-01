@@ -1,7 +1,7 @@
 ---
 id: intro
-title: "LifeWell：把人和时刻留在一起"
-description: "LifeWell 把您生活中的人和时刻留在同一个地方：家人和朋友、您对他们的了解、您的回忆和计划。支持网页和 Android。"
+title: "LifeWell：生活中的人和时刻，都在一处"
+description: "LifeWell 把您生活中的人和时刻，收在一处：家人和朋友、您了解的他们、回忆和计划。网页和 Android 都能用。"
 keywords: [lifewell, 生活记录, 家谱, 人物, 回忆, 家人和朋友, android 应用]
 topics: [overview, getting-started]
 slug: /intro
@@ -11,55 +11,55 @@ sidebar_label: "LifeWell"
 
 # LifeWell
 
-**把您生活中的人和时刻留在同一个地方，连同围绕他们的一切。**
+**把您生活中的人和时刻收在一处，也收下围绕着他们的一切。**
 
-LifeWell 把您生活中的人和时刻留在同一个地方。从您自己开始，加入重要的人，记下您对他们的了解和您与他们共度的时刻。LifeWell 保存的其他内容，都是为了让生活过得更好。
+LifeWell 把您生活中的人和时刻，收在一处。从您自己开始，加上对您重要的人，记下您了解的他们，还有一起度过的时刻。LifeWell 里的其他一切，都是为了帮您把日子过好。
 
-LifeWell 不是健康追踪工具。健康只是围绕生活中那些人的一个领域，不是产品的中心。
+LifeWell 不是健康记录工具。健康只是围在您生活中这些人身边的一个领域，不是这款应用的重点。
 
-## 七个领域，围绕着您
+## 七个领域，您在中间
 
-| 领域 | 保存的内容 |
+| 领域 | 里面有什么 |
 |---|---|
-| [人物](./domains/people.md) | 家人与工作关系、家谱、您联系的人、群组和聊天 |
-| [回忆](./domains/memories.md) | 照片、相册、剪贴簿，以及让回忆更容易理解的说明 |
-| [日常](./domains/everyday.md) | 日历、笔记、收藏地点、提醒和购物清单 |
-| [分享](./domains/sharing.md) | 您允许别人查看的内容——链接、伴侣分享和收到的回复 |
-| [健康](./domains/health.md) | 生命体征、用药、饮食、运动、睡眠、健康状况和化验结果 |
-| [心灵](./domains/mind.md) | 日记、引导练习、心情、感恩记录和呼吸练习 |
-| [人生阶段](./domains/stages.md) | 生理周期、生育、孕期、更年期和孩子的早年成长 |
+| [人物](./domains/people.md) | 家庭与工作、家谱、与您建立连接的人、群组和聊天 |
+| [回忆](./domains/memories.md) | 照片和视频、让它们看得懂的说明文字、回忆、剪贴簿 |
+| [日常](./domains/everyday.md) | 日历、预约、笔记、保存的地点、提醒、购物清单 |
+| [分享](./domains/sharing.md) | 您让别人看到了什么：链接、亲友分享，还有收到的回复 |
+| [健康](./domains/health.md) | 生命体征、用药、饮食、运动、睡眠、健康状况、化验结果 |
+| [身心](./domains/mind.md) | 日记、跟着做的练习、心情、感恩记录、呼吸练习 |
+| [人生阶段](./domains/stages.md) | 生理周期、易孕期、更年期、孩子的头几年 |
 
-**您自己**不属于这七个领域。您的账号包含个人资料、方案、设置，以及管理上述一切的控制项。
+**关于您**不在这七个领域里。它是您的账户：个人资料、方案、设置，还有管理上面这一切的地方。
 
-七个领域中有六个可以[关闭](./domains/overview.md#switching-an-area-off)。关闭意味着安静下来：菜单不再显示该领域；您记下的内容会保留；如果直接打开页面，页面仍可访问。分享没有关闭开关，因为您允许他人查看了什么，必须始终对您可见。
+七个领域里，有六个可以[关闭](./domains/overview.md#switching-an-area-off)。关闭，就是安静下来：菜单不再列出它，您记下的都留着，直接去哪个页面也照样打得开。分享没有开关，因为您让别人看到了什么，必须一直让您自己看得见。
 
-## 可在哪些平台使用
+## 在哪里能用
 
 | 平台 | 说明 |
 |---|---|
-| 网页 | 在 [lifewellapp.com](https://lifewellapp.com) 使用任意当前版本的浏览器 |
-| Android | 同一应用的 Capacitor 构建版本——参阅 [Android](./platforms/android.md) |
-| iOS | 已于 [2026年7月16日移除](./platforms/ios.md)。项目没有对应的 Apple Developer 账号 |
-| 浏览器扩展程序 | [Chrome 和 Firefox 版已建成](./platforms/browser-extension.md)，尚未在应用商店上架 |
+| 网页 | 用任何较新的浏览器打开 [lifewellapp.com](https://lifewellapp.com) |
+| Android | 同一个应用，用 Capacitor 打包，见 [Android](./platforms/android.md) |
+| iOS | [2026年7月16日已移除](./platforms/ios.md)。背后没有 Apple 开发者账户 |
+| 浏览器扩展 | [没有发布](./platforms/browser-extension.md)。没有可以安装的东西 |
 
-## 关于您的记录
+## 关于您的记录，实情是这样
 
-- **少量快捷记录可以暂存在您的设备上。** 如果启用离线记录，受支持的测量值、经期变化和症状发作会在网络恢复后发送。其他页面在离线时会暂停。
-- **照片和文件保存在您自己的 Google Drive 中**，授予的权限只能访问 LifeWell 创建的文件。参阅[记录保存在哪里](./your-data/where-it-lives.md)。
-- **您可以导出所选日期范围的副本**——在应用内导出 JSON 或 CSV 记录数据，或 PDF 摘要。每张表每次最多导出 5,000 行。[导出文件格式](./reference/export-format.md)逐字段说明。
-- **您可以删除在线账号，也可以只删除一个领域的内容**；应用会说明删除了哪些记录。加密的手动备份可能保留较早的副本，直到备份轮换结束；详情见隐私页面。
+- **几种快速记录可以先在您的设备上等着**。**离线时继续记录**开着的时候，饮水、心情、步数、生理周期的一天和健康状况的一次发作，会在恢复联网后发送。其他页面离线时会暂停。
+- **照片和文件存到您自己的 Google Drive**，所用权限只能访问 LifeWell 创建的文件。见[您的记录存在哪里](./your-data/where-it-lives.md)。
+- **您可以导出选定的日期范围**：在应用里导出 JSON 或 CSV 格式的记录，或 PDF 摘要。每次导出，每张表最多 5,000 行。文件的格式，[逐个字段都有说明](./reference/export-format.md)。
+- **您可以删除现有账户，也可以只删除其中一个领域**，应用会说明那个领域里有多少条记录。加密的手动备份可能还留有更早的副本，直到备份轮换掉，隐私页面里有说明。
 
 ## 版本
 
-本文档介绍 **LifeWell 3.x**：它由已发布的 2.x 版本重建，并改用新的后端。
+这份文档讲的是 **LifeWell 3.x** 应用。它由发布过的 2.x 版本重做而成，用的是新的后端。
 
-:::warning[从 2.x 升级到 3.0.0 时，旧记录曾被重置]
-后端已更换，且没有迁移路径。直接从 2.x 升级到 3.0.0 时，旧记录没有随之迁移。这项决定是在应用还没有真实用户时作出的，仍在这里说明，因为对打开应用的人来说，有意重置与严重故障可能看起来一样。
+:::warning[从 2.x 升级到 3.0.0，记录重置过]
+后端整个换掉了，没有迁移路径。从 2.x 直接升级到 3.0.0，旧的记录没有跟过来。做这个决定时，应用还没有真正的用户；它一直写在这里，因为对打开应用的人来说，有意的重置和严重的故障，看起来可能是一样的。
 :::
 
-## 接下来可以看什么
+## 接下来看哪里
 
-- 安装：[网页版](./getting-started/install-web.md) · [Android 版](./getting-started/install-android.md)
-- 然后阅读：[首次使用](./getting-started/first-run.md)、[简短介绍](./getting-started/tour.md)，以及[页面导览和操作演示](./getting-started/tours-and-walkthrough.md)
-- 如果您要了解自己的记录：[导出](./your-data/export.md) · [删除](./your-data/delete.md) · [导出文件格式](./reference/export-format.md)
-- 如果您要将 LifeWell 连接到日历应用、脚本或 AI 助手：参阅[开发者文档](./developers/index.md)
+- 安装：[网页](./getting-started/install-web.md) · [Android](./getting-started/install-android.md)
+- 然后：[首次使用](./getting-started/first-run.md)、[简短导览](./getting-started/tour.md)，还有[页面导览和“LifeWell 怎么用”](./getting-started/tours-and-walkthrough.md)
+- 如果您是为自己的记录而来：[导出](./your-data/export.md) · [删除](./your-data/delete.md) · [导出文件的格式](./reference/export-format.md)
+- 想把 LifeWell 连到日历应用、脚本或 AI 助手：[开发者](./developers/index.md)

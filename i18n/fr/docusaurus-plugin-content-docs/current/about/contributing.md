@@ -8,34 +8,30 @@ sidebar_position: 3
 
 # Contribuer à cette documentation
 
-Cette documentation se trouve dans un [dépôt public](https://github.com/aoneahsan/lifewell-docs). L’application, elle, n’a pas de code source public.
+Cette documentation est un [dépôt public](https://github.com/aoneahsan/lifewell-docs). L’application ne l’est pas.
 
 ## Corriger une page \{#correcting-a-page}
 
-Chaque page possède un lien **Modifier cette page** au bas de l’écran. Il ouvre le fichier sur GitHub, où vous pouvez proposer une correction sans rien installer.
+Chaque guide et chaque article a, tout en bas, un lien **Modifier cette page**. Il ouvre le fichier sur GitHub, où l’on peut proposer une modification sans rien cloner. Sur une page traduite, il ouvre le fichier anglais ; les traductions se trouvent dans le dossier `i18n`, avec un dossier par langue.
 
-Les petites corrections — mauvaise adresse, numéro de version périmé ou phrase devenue inexacte — sont particulièrement utiles. Elles ne nécessitent pas de discussion préalable.
+Les petites corrections — une adresse fausse, un numéro de version périmé, une phrase qui n’est plus vraie — sont les contributions les plus utiles et ne demandent aucune discussion préalable.
 
-## La règle essentielle \{#the-one-rule}
+## La seule règle \{#the-one-rule}
 
-**Une page ne décrit que ce que le produit fait réellement.**
+**Une page ne peut décrire que ce que le produit fait réellement.** Donc :
 
-Cela peut sembler évident. Pourtant, c’est la raison de la réécriture complète de cette documentation pour la version 3.0.0. L’ancienne version décrivait une application iOS retirée, une extension de navigateur non distribuée, une base de données que l’application n’utilise plus et des outils de mesure opposés à ceux réellement employés. Chaque phrase avait été écrite de bonne foi. Aucune n’était encore vraie.
-
-Par conséquent :
-
-- Si une fonction n’est pas construite, la page dit **non construite**, pas *bientôt disponible*.
-- Si elle est construite mais désactivée, la page précise quelle partie.
-- Un chiffre vérifiable vient du code, pas d’un souvenir.
-- Toute limite figure dans le paragraphe de l’affirmation concernée. Trois sections plus loin, personne ne la lira.
+- Si quelque chose n’est pas construit, la page dit **pas construit**, et non *bientôt disponible*.
+- Si quelque chose est construit sans être activé, la page dit dans quel cas on se trouve.
+- Si un nombre peut être vérifié, il vient du code et non d’un souvenir.
+- Une limite est énoncée à côté de l’affirmation qu’elle limite, dans le même paragraphe. Une réserve placée trois sections plus loin est une réserve que personne ne lit.
 
 ## La voix \{#voice}
 
-Adressez-vous à la personne qui lit. En anglais, écrivez les formes complètes *it is* et *does not*, sans contractions. Aucun point d’exclamation. Anglais britannique. Titres en casse de phrase.
+Deuxième personne. **Pas de contractions** — en anglais, écrivez *it is* et *does not* en entier. Pas de point d’exclamation. Anglais britannique. Dans les titres, une majuscule au premier mot seulement.
 
-Commencez par une déclaration courte, puis ajoutez une phrase plus longue qui la nuance ou laisse un choix. C’est la cadence de ces pages ; elle compte davantage qu’un guide de style formel.
+Une courte phrase affirmative, puis une phrase plus longue qui la nuance ou qui laisse le choix. La plupart de ces pages ont cette forme, et s’y accorder est plus utile que de suivre un guide de style.
 
-Évitez *empower*, *journey*, *seamless*, *unlock* et *effortless*, ainsi que toute formule qui traite un trou dans le dossier de quelqu’un comme un échec.
+Jamais *empower*, *journey*, *seamless*, *unlock*, *effortless*, ni aucune tournure qui traite un trou dans le dossier de quelqu’un comme un échec.
 
 ## Exécuter le site en local \{#running-it-locally}
 
@@ -45,10 +41,12 @@ yarn build
 yarn serve
 ```
 
-La compilation vérifie aussi les liens. Un lien interne cassé l’arrête au lieu d’être publié.
+`yarn build` construit les dix langues. `yarn build:en` construit seulement les pages anglaises, ce qui suffit pour vérifier une correction sur l’une d’elles.
+
+La compilation vérifie aussi les liens — un lien interne cassé la fait échouer au lieu d’être publié.
 
 ## Ce qui n’a pas sa place ici \{#what-does-not-belong-here}
 
-- Tout élément permettant d’identifier une personne : compte réel, adresse e-mail réelle ou capture montrant son dossier.
-- Tout identifiant secret. Ce dépôt est public.
-- Les plans internes, feuilles de route et files de tâches.
+- Tout ce qui pourrait identifier une personne, y compris un compte réel, une adresse e-mail réelle ou une capture d’écran où l’on voit le dossier de quelqu’un.
+- Les clés, mots de passe et autres identifiants, quels qu’ils soient. Ce dépôt est public.
+- La planification interne, les feuilles de route et les files de tâches.

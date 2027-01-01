@@ -1,53 +1,53 @@
 ---
 sidebar_position: 13
-title: Monica سے LifeWell کی طرف
-description: "Monica سے LifeWell پر آنے کا طریقہ، فرق اور قیمتیں۔ 2026-12-20 کو جانچ کی گئی۔ Monica خود ہوسٹ کیا جانے والا ذاتی CRM ہے؛ LifeWell یادیں اور صحت شامل کرتا ہے۔"
+title: "‏Monica سے LifeWell پر آنا"
+description: "Monica سے LifeWell پر آنے کا طریقہ اور دونوں کی قیمت، 31 دسمبر 2026 کو جانچی ہوئی۔ Monica اپنے سرور پر چلتا ہے؛ LifeWell میں یادیں اور صحت بھی ہے۔"
 topics: [comparison]
 last_update:
-  date: 2026-12-20
+  date: 2026-12-31
   author: LifeWell کی ٹیم
 ---
 
-# Monica سے LifeWell کی طرف
+# Monica سے LifeWell پر آنا
 
-Monica کھلے ماخذ کا ذاتی رابطہ نظام ہے۔ اپنے سرور پر مفت چلتا ہے اور کمپنی کے سرور پر چلنے والا ورژن بھی ہے۔ یہ افراد، رشتوں، گفتگو اور *امی کو فون کرنا ہے* جیسی یاد دہانیوں کا سادہ ریکارڈ رکھتا ہے۔
+Monica اوپن سورس ذاتی CRM ہے، اپنے سرور پر چلائیں تو مفت، اور انہی کے سرور پر چلنے والا ورژن بھی ملتا ہے۔ یہ لوگوں، رشتوں، باتوں اور ’امی کو فون کریں‘ جیسی یاد دہانیوں کا سادہ ریکارڈ ہے۔
 
-LifeWell ایسی تیار ایپ ہے جسے آج اینڈرائیڈ یا ویب پر استعمال کر سکتے ہیں۔ انہی لوگوں کے ساتھ یادداشتیں، خاندانی شجرہ اور صحت کا ریکارڈ بھی رکھتی ہے۔
+LifeWell آج ہی استعمال ہو سکتا ہے، سرور سنبھالے بغیر، Android پر یا ویب پر۔ یہ انہی لوگوں کے ساتھ ان کی یادیں، خاندانی شجرہ، دوائیں اور ملاقاتیں رکھتا ہے۔
 
-آخری جانچ 2026-12-20 کو ہوئی۔ ماخذوں سمیت موازنہ: [LifeWell اور Monica](https://lifewellapp.com/compare/monica)۔
+آخری جانچ: 31 دسمبر 2026۔ دونوں، ماخذ کے ساتھ: [LifeWell اور Monica](https://lifewellapp.com/compare/monica)۔
 
-## Monica سے اپنے لوگوں کا ریکارڈ نکالنا
+## اپنے لوگ Monica سے لانا \{#moving-your-people-out-of-monica}
 
 1. [LifeWell میں سائن اِن کریں](/getting-started/first-run)۔
-2. ناموں کی فہرست یا رابطوں کی `.vcf` فائل ہو تو [لوگ](/domains/people) کے درآمدی صفحے پر چسپاں یا منتخب کریں۔ صرف نام پڑھے جاتے ہیں اور محفوظ ہونے سے پہلے ملنے والے تمام افراد دکھتے ہیں۔
-3. ہر شخص کے بارے میں خود لکھیں: وہ آپ کے کون ہیں اور Monica میں ان کی کیا تفصیل تھی۔
-4. Monica کی یاد دہانیوں کو [کیلنڈر کی ملاقاتیں](/features/calendar-and-appointments) بنائیں اور ہر ایک کے لیے [یاد دہانی](/features/reminders) لگائیں۔
-5. کسی شخص کے بارے میں لکھا ہوا متن [نوٹس](/domains/everyday) کے فولڈروں میں رکھیں۔
-6. ضروری معلومات پوری منتقل ہونے تک اپنا Monica سرور چلتا رہنے دیں۔
+2. نام کسی فہرست میں ہوں تو انہیں [لوگ](/domains/people) کے درآمد والے صفحے پر چسپاں کریں، رابطوں کی فائل (‎.vcf) میں ہوں تو فائل چنیں۔ وہاں صرف نام پڑھے جاتے ہیں، اور محفوظ ہونے سے پہلے سب ملے ہوئے نام دکھائے جاتے ہیں۔
+3. ہر شخص کی تفصیل ہاتھ سے لکھیں: وہ آپ کا کیا لگتا ہے، اور وہ باتیں جو Monica میں رکھی تھیں۔
+4. Monica کی یاد دہانیاں [ملاقاتیں](/features/calendar-and-appointments) بن جاتی ہیں، ہر ایک پر [یاد دہانی](/features/reminders) لگی ہوئی۔
+5. کسی شخص کے بارے میں آپ کا لکھا ہوا [نوٹس](/domains/everyday) میں جاتا ہے، فولڈرز میں۔
+6. جب تک ضرورت کی ہر چیز یہاں نہ آ جائے، Monica کا سرور چلتا رہنے دیں۔
 
-## Monica اور LifeWell
+## Monica اور LifeWell \{#monica-and-lifewell}
 
 | سہولت | LifeWell | Monica |
 |---|---|---|
-| زندگی کے ہر شخص کا ریکارڈ | ہاں | ہاں (<a href="https://www.monicahq.com/" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a>) |
-| خاندانی شجرہ | ہاں | جزوی طور پر (<a href="https://www.monicahq.com/" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a>) |
-| یاد دہانی کے ساتھ ملاقاتیں | ہاں | جزوی طور پر (<a href="https://www.monicahq.com/" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a>) |
+| آپ کی زندگی کے ہر شخص کا اپنا ریکارڈ | ہاں | ہاں (<a href="https://www.monicahq.com/" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a>) |
+| آپ کا خاندانی شجرہ بناتا ہے | ہاں | کسی حد تک (<a href="https://www.monicahq.com/" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a>) |
+| ملاقاتیں، یاد دہانی کے ساتھ | ہاں | کسی حد تک (<a href="https://www.monicahq.com/" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a>) |
 | نوٹس | ہاں | ہاں (<a href="https://www.monicahq.com/" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a>) |
-| اپنا ڈیٹا ڈاؤن لوڈ کرنا | ہاں | ہاں (<a href="https://www.monicahq.com/" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a>) |
-| ہمیشہ مفت رہنے والا منصوبہ | ہاں | ہاں (<a href="https://www.monicahq.com/" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a>) |
+| اپنا ڈیٹا ڈاؤن لوڈ کریں | ہاں | ہاں (<a href="https://www.monicahq.com/en/pricing/" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a>) |
+| مفت پلان، جو مفت ہی رہتا ہے | ہاں | ہاں (<a href="https://www.monicahq.com/en/pricing/" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a>) |
 
-Monica کے صفحات میں یادداشتیں، بول کر اندراج، مشترک لنک، صحت کے ریکارڈ، اینڈرائیڈ ایپ یا گھر والوں کے منصوبے کا ذکر نہیں تھا۔
+Monica کے صفحوں پر یہ باتیں درج نہیں تھیں: یادیں، بول کر اندراج، شیئر کرنے کے لنکس، صحت کا ریکارڈ، Android ایپ، اور پورے گھر کا پلان۔
 
-LifeWell کی iPhone ایپ نہیں۔
+LifeWell کی کوئی iPhone ایپ نہیں ہے۔
 
-## Monica کی قیمت
+## Monica کی قیمت \{#monicas-price}
 
-| منصوبہ | قیمت | ماخذ |
+| پلان | قیمت | ماخذ |
 |---|---|---|
-| اپنے سرور پر | مفت؛ سرور آپ فراہم کرتے ہیں | <a href="https://www.monicahq.com/" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
-| کمپنی کے سرور پر | ‎$9 ماہانہ یا ‎$90 سالانہ، لامحدود رابطوں اور یاد دہانیوں کے لیے | <a href="https://www.monicahq.com/en/pricing/" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
-| تاحیات | کمپنی کے سرور پر رسائی کے لیے ایک بار ‎$250 | <a href="https://www.monicahq.com/en/pricing/" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
+| اپنے سرور پر | مفت؛ سرور آپ کا اپنا | <a href="https://www.monicahq.com/en/pricing/" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
+| ان کے سرور پر | ‎$9 ماہانہ یا ‎$90 سالانہ، لامحدود رابطوں اور یاد دہانیوں کے لیے | <a href="https://www.monicahq.com/en/pricing/" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
+| عمر بھر کے لیے | ‎$250، ایک ہی بار، ان کے سرور پر استعمال کے لیے | <a href="https://www.monicahq.com/en/pricing/" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
 
-LifeWell کے منصوبے [یہاں](https://lifewellapp.com/plans) ہیں۔
+LifeWell کے پلانز: [پلانز کا صفحہ](https://lifewellapp.com/plans)۔
 
-Monica کی اپنی ویب سائٹ: <a href="https://www.monicahq.com/" target="_blank" rel="noopener noreferrer nofollow">Monica</a>۔
+Monica کی اپنی سائٹ: <a href="https://www.monicahq.com/" target="_blank" rel="noopener noreferrer nofollow">Monica کی ویب سائٹ</a>۔

@@ -1,53 +1,53 @@
 ---
 sidebar_position: 7
 title: Day One से LifeWell पर आना
-description: "Day One से LifeWell पर कैसे आएँ, दोनों में क्या अंतर है और उनकी कीमत क्या है। जाँच की तारीख: 2026-12-20। Day One रोज़ की डायरी है; LifeWell उसके आसपास के लोगों को रखता है।"
+description: "Day One से LifeWell पर कैसे आएँ और किसकी कीमत कितनी है, जाँच 2026-12-31 को। Day One रोज़ की डायरी है, LifeWell उसके आसपास के लोगों को रखता है।"
 topics: [comparison]
 last_update:
-  date: 2026-12-20
+  date: 2026-12-31
   author: LifeWell टीम
 ---
 
 # Day One से LifeWell पर आना
 
-Day One रोज़ लिखी जाने वाली डायरी है। इसमें शुरू से अंत तक एन्क्रिप्शन, लिखने के संकेत, ऑडियो, जगह और अपनी प्रविष्टियों से छपी किताब बनाने की सुविधा है। अगर आप हर दिन लिखते हैं, तो यह उसी के लिए बना है।
+Day One रोज़ की डायरी है — एंड-टू-एंड एन्क्रिप्टेड, लिखने के लिए सवालों, आवाज़, जगह और आपकी प्रविष्टियों की छपी हुई किताबों के साथ। अगर लिखना आपका रोज़ का काम है, तो यह उसी के लिए बना है।
 
-LifeWell याद को उससे जुड़े लोगों के साथ रखता है। इसका मुफ़्त प्लान हर प्रविष्टि पर सिर्फ़ एक तस्वीर तक सीमित नहीं है।
+LifeWell याद को उसकी फ़ोटो के लोगों से जोड़ता है, और उसका मुफ़्त प्लान एक फ़ोटो पर नहीं रुकता।
 
-पिछली जाँच 2026-12-20 को हुई थी। दोनों का मिलान एक पृष्ठ पर देखें: [LifeWell और Day One](https://lifewellapp.com/compare/day-one)।
+पिछली जाँच 2026-12-31 को हुई। दोनों को एक ही पेज पर देखें: [LifeWell और Day One](https://lifewellapp.com/compare/day-one)।
 
-## डायरी की प्रविष्टियों को यादों में बदलना
+## डायरी की प्रविष्टियों से यादें बनाना \{#turning-journal-entries-into-memories}
 
-1. पहले Day One से अपनी डायरी निर्यात करें। इसका CSV और JSON निर्यात स्थानांतरण के दौरान पूरा लिखा हुआ पाठ सुरक्षित रखता है। LifeWell उसे सीधे आयात नहीं करता।
+1. पहले Day One से अपनी डायरी एक्सपोर्ट करें। CSV और JSON में उसका एक्सपोर्ट इस बदलाव के दौरान आपका पूरा लिखा हुआ सुरक्षित रखता है, और LifeWell उसे इंपोर्ट नहीं करता।
 2. [LifeWell में साइन इन करें](/getting-started/first-run)।
-3. जिन लोगों का ज़िक्र आपकी प्रविष्टियों में बार-बार आता है, उन्हें [लोग](/domains/people) में जोड़ें।
-4. जो प्रविष्टियाँ सँभालकर रखना चाहते हैं, उन्हें एक-एक करके [यादों](/domains/memories) में दर्ज करें — तस्वीर, तारीख, जगह और वहाँ मौजूद लोग जोड़ें।
-5. जिन दिनों लिखने से ज़्यादा बोलना सहज लगे, Speak it आपकी कही बात लिखता है और पुष्टि के लिए दिखाता है।
-6. रोज़ लिखने और छपी किताब के लिए Day One जारी रखें।
+3. जिन लोगों का नाम आपकी प्रविष्टियों में बार-बार आता है, उन्हें [लोग](/domains/people) में जोड़ें।
+4. जो प्रविष्टियाँ रखने लायक हों, उन्हें एक-एक करके [यादों](/domains/memories) के रूप में लाएँ: फ़ोटो, तारीख़, जगह, और उसमें कौन है।
+5. जिन दिनों टाइप करने से बोलना आसान लगे, उनके लिए “बोलकर दर्ज करें” है: आपकी कही बात लिख ली जाती है और आपसे पुष्टि माँगी जाती है।
+6. रोज़ लिखने और छपी हुई किताब के लिए Day One रखें।
 
-## Day One और LifeWell की तुलना
+## Day One और LifeWell \{#day-one-and-lifewell}
 
 | सुविधा | LifeWell | Day One |
 |---|---|---|
-| तस्वीर, तारीख और जगह वाली यादें | हाँ | हाँ (<a href="https://dayoneapp.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">उनका पृष्ठ</a>) |
-| Speak it में बोलकर लिखवाना | हाँ | हाँ (<a href="https://dayoneapp.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">उनका पृष्ठ</a>) |
-| बिना खाते वाले व्यक्ति से पृष्ठ साझा करना | हाँ | आंशिक रूप से (<a href="https://dayoneapp.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">उनका पृष्ठ</a>) |
-| अपना डेटा डाउनलोड करना | हाँ | हाँ (<a href="https://dayoneapp.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">उनका पृष्ठ</a>) |
-| Android ऐप | हाँ | हाँ (<a href="https://dayoneapp.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">उनका पृष्ठ</a>) |
-| स्थायी मुफ़्त प्लान | हाँ | हाँ (<a href="https://dayoneapp.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">उनका पृष्ठ</a>) |
+| फ़ोटो, तारीख़ और जगह वाली यादें | हाँ | हाँ (<a href="https://dayoneapp.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">उनका पेज</a>) |
+| बोलें, और वह लिख लिया जाए | हाँ | हाँ (<a href="https://dayoneapp.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">उनका पेज</a>) |
+| बिना खाते वाले व्यक्ति के साथ पेज साझा करना | हाँ | कुछ हद तक (<a href="https://dayoneapp.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">उनका पेज</a>) |
+| अपना डेटा डाउनलोड करना | हाँ | हाँ (<a href="https://dayoneapp.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">उनका पेज</a>) |
+| Android ऐप | हाँ | हाँ (<a href="https://dayoneapp.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">उनका पेज</a>) |
+| मुफ़्त प्लान, जो मुफ़्त ही रहे | हाँ | हाँ (<a href="https://dayoneapp.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">उनका पेज</a>) |
 
-Day One के कीमत वाले पृष्ठ पर हर व्यक्ति का अलग रिकॉर्ड, वंशवृक्ष, मुलाक़ातें, स्वास्थ्य रिकॉर्ड, नोट्स या पूरे परिवार का प्लान नहीं बताया गया था।
+Day One के कीमतों वाले पेज पर हर व्यक्ति के अलग रिकॉर्ड, परिवार वृक्ष, मुलाक़ातों, स्वास्थ्य रिकॉर्ड, नोट या पूरे घर के लिए एक प्लान के बारे में कुछ नहीं लिखा था।
 
-Speak it को दिया गया ऑडियो आपके मिटाने तक आपके लिए निजी रहता है। iPhone ऐप उपलब्ध नहीं है; iPhone पर LifeWell Safari में चलता है ([iOS](/platforms/ios))।
+“बोलकर दर्ज करें” में बोली गई आवाज़ तब तक निजी रूप से आपके लिए रहती है जब तक आप उसे मिटा न दें। iPhone ऐप नहीं है — iPhone पर LifeWell Safari में चलता है ([iOS](/platforms/ios))।
 
 ## Day One के प्लान
 
 | प्लान | कीमत | स्रोत |
 |---|---|---|
-| Basic | मुफ़्त; हर प्रविष्टि में एक तस्वीर | <a href="https://dayoneapp.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">उनका पृष्ठ</a> |
-| Silver | $49.99 सालाना | <a href="https://dayoneapp.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">उनका पृष्ठ</a> |
-| Gold | $74.99 सालाना | <a href="https://dayoneapp.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">उनका पृष्ठ</a> |
+| Basic | मुफ़्त (हर प्रविष्टि में 1 फ़ोटो) | <a href="https://dayoneapp.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">उनका पेज</a> |
+| Silver | $49.99 हर साल | <a href="https://dayoneapp.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">उनका पेज</a> |
+| Gold | $74.99 हर साल | <a href="https://dayoneapp.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">उनका पेज</a> |
 
-LifeWell के प्लान और उनकी सीमाएँ [प्लान पृष्ठ](https://lifewellapp.com/plans) पर हैं।
+LifeWell के प्लान अपनी सीमाओं के साथ [प्लान पेज](https://lifewellapp.com/plans) पर लिखे हैं।
 
-Day One की कीमतों का स्रोत: <a href="https://dayoneapp.com/" target="_blank" rel="noopener noreferrer nofollow">Day One वेबसाइट</a>।
+Day One की अपनी कीमतें: <a href="https://dayoneapp.com/" target="_blank" rel="noopener noreferrer nofollow">Day One की वेबसाइट</a>।

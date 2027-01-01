@@ -1,76 +1,79 @@
 ---
-title: "O painel de administração: papéis, limites e auditoria"
-description: Dez telas, três funções, um histórico de auditoria que ninguém altera diretamente e controles para mudar limites de planos e indicações sem lançar uma nova versão.
-keywords: [administração LifeWell, painel administrativo, administração da plataforma, auditoria, moderação, contas]
+title: "O painel administrativo: funções, limites e auditoria"
+description: "Onze telas, três funções, um registro de auditoria em que ninguém escreve diretamente e controles que mudam limites e indicações sem uma nova versão."
+keywords: [administração do LifeWell, painel administrativo, administração da plataforma, registro de auditoria, moderação, gestão de usuários]
 topics: [admin]
 sidebar_position: 9
-sidebar_label: "Painel administrativo"
+sidebar_label: "O painel administrativo"
 ---
 
-# Painel administrativo
+# O painel administrativo
 
-`/admin` não faz parte do aplicativo usado por membros. Está documentado aqui porque suas escolhas chegam até eles: limites dos planos, resultados da moderação e o que um administrador pode ou não ver sobre uma conta.
+`/admin`. Não faz parte do produto que as pessoas usam e está documentado aqui porque decide coisas que elas sentem: os limites dos planos, o resultado da moderação e o que um administrador pode ou não ver sobre uma conta.
 
 ## As três funções
 
-| Função | Acesso |
+| Função | O que alcança |
 |---|---|
-| **Moderador** | Fila de moderação, somente leitura, e listas disponíveis à equipe |
+| **Moderador** | A fila de moderação, para leitura. Nenhuma outra tela do painel |
 | **Administrador** | Tudo o que aparece abaixo |
-| **Superadministrador** | O mesmo, além da concessão de funções |
+| **Superadministrador** | O mesmo, além de tornar alguém administrador ou retirar essa função |
 
-Ler a fila de moderação e decidir sobre uma denúncia são **duas permissões diferentes de propósito**. Um moderador pode trabalhar na fila sem decidir seu resultado. Conceder de uma vez uma função e o poder de ocultar publicações deixaria uma pessoa sem revisão decidir o que outras podem dizer.
+Ler a fila de moderação e responder a ela são **duas permissões diferentes, de propósito**. Um moderador pode ler a fila, mas não decidir. Criar uma função e dar a ela, na mesma mudança, o poder de ocultar publicações é como uma função que ninguém revisou acaba decidindo o que outras pessoas podem dizer.
 
-## As dez telas
+## As onze telas \{#the-ten-screens}
 
 | Tela | O que faz |
 |---|---|
-| `/admin` | Visão geral |
-| `/admin/users` | Lista contas, concede ou revoga funções, suspende, reativa ou exclui contas, altera limites de uma conta específica |
-| `/admin/plans` | Cria, edita ou retira planos; resolve solicitações de plano; concede um plano com prazo; gerencia meios de pagamento, vínculo com produtos Play e compras feitas em dispositivos |
-| `/admin/moderation` | Mostra a fila e a decisão de cada denúncia |
-| `/admin/verifications` | Aprova ou recusa conferências de registros profissionais |
-| `/admin/inbox` | Reúne mensagens de participação |
-| `/admin/announcements` | Redige, publica e encerra avisos, inclusive divulgações de outros produtos |
-| `/admin/content` | Gerencia o catálogo de bem-estar e os tipos de acompanhamento do sistema |
-| `/admin/settings` | Ajusta configurações da plataforma, modo de manutenção, indicadores de recursos, dois controles de pagamento, números de indicações e endereço de contato |
-| `/admin/audit` | Mostra o histórico |
+| `/admin` | A visão geral |
+| `/admin/users` | Listar contas, dar ou retirar uma função, mudar um plano, suspender, reintegrar, excluir e alterar os limites de uma única conta |
+| `/admin/plans` | Criar, editar ou retirar de oferta um plano; resolver um pedido de plano; conceder um plano com data de término ou por um link; vagas do plano Family; formas de pagamento; o que foi comprado com cartão e em um dispositivo |
+| `/admin/moderation` | A fila de denúncias e a decisão sobre cada uma; os convites que as pessoas enviaram; encerrar um link compartilhado |
+| `/admin/verifications` | As consultas a cadastros profissionais, os documentos de identidade das próprias pessoas e os que alguém adicionou para outra pessoa |
+| `/admin/inbox` | As mensagens de quem quer participar |
+| `/admin/announcements` | Escrever, publicar e encerrar avisos, inclusive divulgações de outros produtos |
+| `/admin/content` | O catálogo de bem-estar e os tipos de acompanhamento do sistema |
+| `/admin/settings` | Configurações da plataforma, modo de manutenção, botões que ativam ou desativam recursos, os dois botões de pagamento, os números das indicações, quanto tempo um pedido de consulta espera, o endereço de contato |
+| `/admin/releases` | A versão que todas as pessoas precisam usar e o motivo |
+| `/admin/audit` | O registro de auditoria |
 
-Cada uma das 32 operações administrativas por trás dessas telas recusa um usuário comum. A verificação executa cada operação como não administrador; não depende apenas de ler o código.
+Todas as operações administrativas por trás dessas telas recusam um usuário comum, e quem recusa é o servidor, não a tela.
 
 ## O que um administrador não pode ver
 
-**Seus registros.** A lista e o detalhe das contas retornam apenas uma lista permitida de colunas, sem dados de saúde. Administrar uma conta não dá acesso ao diário da pessoa.
+**Seu registro.** A lista de contas e os detalhes de uma conta devolvem um conjunto fixo de colunas permitidas, e nenhuma delas é de saúde. Administrar uma conta nunca significa ler um diário.
 
-Há mais dois pontos deliberadamente fora de alcance:
+O que um administrador vê é o que foi entregue para ser visto: uma publicação que alguém denunciou, um comprovante de pagamento, as fotos de um documento de identidade. Cada abertura de um documento ou de um comprovante fica no registro de auditoria. Um link compartilhado é identificado ali só pelos oito primeiros caracteres do endereço, então ninguém pode abri-lo a partir do painel.
 
-- **O token de uma compra Play e o recibo bruto** não estão nas colunas que o painel pode ler. Um deles é uma credencial perante o Google; o outro é o recibo inteiro. Nenhum é necessário para responder *quando o plano termina*.
-- **Não é possível listar todas as indicações.** A política de leitura permite a cada pessoa ver apenas suas próprias linhas, inclusive se ela for administradora. Hoje, o painel não permite identificar um círculo de indicações suspeito. Essa é uma limitação real, não um recurso.
+Mais duas coisas que ele não vê, de propósito:
 
-## O histórico de auditoria
+- **O token de uma compra no Google Play e o recibo bruto** ficam fora das colunas que o painel pode ler. Um é uma credencial perante o Google; o outro é o recibo inteiro, e nenhum dos dois responde *quando isto termina*.
+- **As indicações não podem ser listadas de forma alguma.** A única regra de leitura vale para as linhas da própria pessoa, então um administrador não pode percorrê-las.
 
-`/admin/audit` recebe linhas **somente** das funções do servidor que executam uma ação. Ninguém tem permissão direta para inserir, alterar ou excluir linhas. Se o autor da ação pudesse escrever ou apagar o histórico, poderia forjá-lo.
+## O registro de auditoria
 
-Duas consequências:
+`/admin/audit`. As linhas chegam **somente** das funções do servidor que realizam uma ação. Ninguém tem permissão para inserir, alterar ou excluir: um registro em que o autor da ação pode escrever é um registro que ele pode falsificar, e um registro que ele pode excluir não é um registro.
 
-- A exclusão de uma conta escreve primeiro a linha de auditoria. Se isso falhar, a exclusão é recusada.
-- As linhas de auditoria continuam depois da exclusão da conta descrita. Elas identificam uma ação, não o conteúdo do registro afetado.
+Duas consequências que vale dizer:
 
-## O que o painel faz e chega até os membros
+- Excluir uma conta grava **primeiro** a linha de auditoria e recusa a exclusão se essa gravação falhar.
+- As linhas de auditoria duram mais do que a conta que descrevem. Elas indicam uma ação, não o registro sobre o qual ela foi feita.
 
-- **Limites dos planos são dados, não código.** É possível mudá-los sem lançar uma versão, e um novo plano é inserido como uma linha. O painel recusa salvar um plano pago pior que o Gratuito; o banco confere isso na mesma transação.
-- **Uma concessão de plano tem data de término e motivo.** Uma concessão já vencida é recusada, pois não apareceria nas telas nem produziria um erro visível.
-- **Toda decisão de moderação tem uma nota.** O autor da publicação lê uma versão; quem denunciou lê outra.
-- **Toda conferência identifica a entidade de registro consultada.** Uma declaração sem entidade só pode ser recusada.
-- **Toda alteração de limite de uma conta inclui uma nota.** Sem uma explicação, ninguém saberia se deve removê-la.
+## O que o painel faz e as pessoas sentem
 
-## Dois controles com alcance limitado
+- **Os limites dos planos são linhas, não código.** Um limite pode mudar sem uma nova versão, e um plano novo também. O painel se recusa a salvar um plano pago que seja pior que o Free, e essa verificação acontece no banco de dados, na mesma transação.
+- **A concessão de um plano leva uma data de término e um motivo**, e uma concessão que já venceu é recusada, porque ficaria invisível em todas as telas e não informaria nenhum erro.
+- **Uma decisão de moderação sempre traz um motivo por escrito.** Ele fica guardado com a denúncia e no registro de auditoria.
+- **Uma verificação indica o cadastro em que foi feita**, e uma afirmação que não indica nenhum cadastro só pode ser recusada.
+- **Uma exceção nos limites de uma conta leva uma nota**, porque uma exceção que ninguém consegue explicar é uma que ninguém ousa remover.
 
-Vale dizê-lo claramente, porque é fácil atribuir a esses controles mais poder do que têm:
+## Dois controles que fazem menos do que parecem
 
-- **Desligar um indicador de recurso não bloqueia gravações.** Ele tira a opção do menu e a tela; muda a apresentação, não a proteção.
-- **O modo de manutenção é um aviso, não uma barreira.** Muda o que o produto mostra, mas não fecha o banco de dados.
+Ditos aqui, e não escondidos, porque é fácil esperar demais dos dois:
 
-## A ação sem tela
+- **Desativar um recurso não bloqueia nenhuma gravação.** Isso tira a entrada do menu e a tela. É apresentação, nunca proteção.
+- **O modo de manutenção é uma cortesia, não uma barreira.** Ele muda o que o produto mostra; não fecha o banco de dados.
 
-Anular uma indicação é uma função do servidor sem interface. Por isso, é executada diretamente no banco. A função exige um motivo; ninguém deve anular algo sem poder explicar por quê.
+## A única coisa sem tela
+
+Anular uma indicação é uma função do servidor sem interface, então isso é feito diretamente no banco de dados. Ela recusa se não houver um motivo, porque uma anulação que ninguém consegue explicar é uma que ninguém ousa desfazer.

@@ -1,47 +1,47 @@
 ---
 sidebar_position: 27
 title: Bearable से LifeWell पर आना
-description: "Bearable से LifeWell पर कैसे आएँ, दोनों में क्या अंतर है और उनकी कीमत क्या है। जाँच की तारीख: 2026-12-20। Bearable महीनों तक लक्षण दर्ज करता है; LifeWell लोगों को पहले रखता है।"
+description: "Bearable से LifeWell पर कैसे आएँ और किसकी कीमत कितनी है, जाँच 2026-12-31 को। Bearable महीनों के लक्षण दिखाता है, LifeWell लोगों से शुरू करता है।"
 topics: [comparison]
 last_update:
-  date: 2026-12-20
+  date: 2026-12-31
   author: LifeWell टीम
 ---
 
 # Bearable से LifeWell पर आना
 
-लंबे समय से चली आ रही स्वास्थ्य समस्याओं के लिए Bearable दिखाता है कि महीनों के दौरान लक्षण, मनोदशा, नींद और दवाओं में किस तरह बदलाव साथ-साथ हुए। इसकी ज़्यादातर सुविधाएँ मुफ़्त हैं। ऐप के भीतर से आप पूरा डेटा डाउनलोड और मिटा भी सकते हैं।
+Bearable लंबे समय की बीमारियों वाले लोगों को दिखाता है कि महीनों के दौरान लक्षण, मूड, नींद और दवाएँ साथ-साथ कैसे बदलती हैं। उसका ज़्यादातर हिस्सा मुफ़्त है, और ऐप के अंदर से ही सब कुछ एक्सपोर्ट किया और मिटाया जा सकता है।
 
-LifeWell स्वास्थ्य रिकॉर्ड को जीवन की बाकी बातों — लोगों, यादों और मुलाक़ातों — के साथ रखता है।
+LifeWell स्वास्थ्य रिकॉर्ड को बाकी जीवन के साथ रखता है: लोग, यादें और मुलाक़ातें।
 
-पिछली जाँच 2026-12-20 को हुई थी। दोनों का एक पृष्ठ पर मिलान देखें: [LifeWell और Bearable](https://lifewellapp.com/compare/bearable)।
+पिछली जाँच 2026-12-31 को हुई। Bearable और LifeWell एक ही पेज पर: [LifeWell और Bearable](https://lifewellapp.com/compare/bearable)।
 
-## Bearable छोड़ने से पहले अपना इतिहास साथ लें
+## अपना इतिहास साथ लेकर Bearable से निकलना \{#leaving-bearable-with-your-history}
 
-1. किसी और काम से पहले Bearable के भीतर से अपना डेटा डाउनलोड करें।
+1. सबसे पहले Bearable के अंदर से अपना डेटा एक्सपोर्ट करें।
 2. [साइन इन करें](/getting-started/first-run)।
-3. मनोदशा और नींद के ट्रैकर [स्वास्थ्य](/domains/health) में हैं। किसी दिन की सबसे हाल की प्रविष्टि उस दिन के लिए मान्य होती है। दवाएँ दवाओं के पृष्ठ पर दर्ज करें।
-4. हर स्वास्थ्य समस्या का स्थायी रिकॉर्ड बनाएँ और उससे जुड़ा हर दौर उसके नीचे दर्ज करें।
-5. मुलाक़ातें [कैलेंडर](/features/calendar-and-appointments) में रखें। साथ में उन बातों की जाँच-सूची बनाएँ जिन्हें डॉक्टर से पूछना है।
-6. मुलाक़ातों में ले जाने वाली रिपोर्ट के लिए Bearable जारी रखें। LifeWell चिकित्सकीय सलाह नहीं देता।
+3. नींद [स्वास्थ्य](/domains/health) का एक ट्रैकर है, और मूड का [मन](/domains/mind) में अपना पेज है। दोनों में दिन की सबसे नई प्रविष्टि मानी जाती है। दवाएँ “दवाएँ” पेज पर जाती हैं।
+4. हर स्वास्थ्य स्थिति को एक स्थायी रिकॉर्ड के रूप में बनाएँ, और उसका हर दौर उसी के नीचे दर्ज करें।
+5. मुलाक़ातें [कैलेंडर](/features/calendar-and-appointments) में रखें, और साथ में उन बातों की सूची जो वहाँ उठानी हैं।
+6. मुलाक़ातों में साथ ले जाने वाली रिपोर्टों के लिए Bearable रखें। LifeWell चिकित्सा सलाह नहीं है।
 
-## Bearable और LifeWell की तुलना
+## Bearable और LifeWell \{#bearable-and-lifewell}
 
 | सुविधा | LifeWell | Bearable |
 |---|---|---|
-| दवाएँ, बीमारियाँ और जाँच के नतीजे रखना | हाँ | आंशिक रूप से (<a href="https://bearable.app/" target="_blank" rel="noopener noreferrer nofollow">उनका पृष्ठ</a>) |
-| अपना डेटा डाउनलोड करना | हाँ | हाँ (<a href="https://bearable.app/" target="_blank" rel="noopener noreferrer nofollow">उनका पृष्ठ</a>) |
-| स्थायी मुफ़्त प्लान | हाँ | हाँ (<a href="https://bearable.app/pricing" target="_blank" rel="noopener noreferrer nofollow">उनका पृष्ठ</a>) |
+| दवाएँ, स्वास्थ्य स्थितियाँ और जाँच के नतीजे रखना | हाँ | कुछ हद तक (<a href="https://bearable.app/" target="_blank" rel="noopener noreferrer nofollow">उनका पेज</a>) |
+| अपना डेटा डाउनलोड करना | हाँ | हाँ (<a href="https://bearable.app/" target="_blank" rel="noopener noreferrer nofollow">उनका पेज</a>) |
+| मुफ़्त प्लान, जो मुफ़्त ही रहे | हाँ | हाँ (<a href="https://bearable.app/pricing" target="_blank" rel="noopener noreferrer nofollow">उनका पेज</a>) |
 
-Bearable के पृष्ठों पर हर व्यक्ति का अलग रिकॉर्ड, वंशवृक्ष, यादें, बोलकर दर्ज करना, साझा लिंक, मुलाक़ातें, नोट्स, Android ऐप या पूरे परिवार का प्लान नहीं बताया गया था।
+Bearable के पेजों पर हर व्यक्ति के अलग रिकॉर्ड, परिवार वृक्ष, यादों, बोलकर दर्ज करने, साझा लिंक, मुलाक़ातों, नोट, Android ऐप या पूरे घर के लिए एक प्लान के बारे में कुछ नहीं लिखा था।
 
 ## Bearable की कीमतें
 
 | प्लान | कीमत | स्रोत |
 |---|---|---|
-| Free | मुफ़्त, ज़्यादातर सुविधाओं के साथ | <a href="https://bearable.app/pricing" target="_blank" rel="noopener noreferrer nofollow">उनका पृष्ठ</a> |
-| Subscription | $34.99 सालाना या $6.99 प्रति माह; सालाना दाम अक्सर घटाकर $18.99 किया जाता है | <a href="https://bearable.app/pricing" target="_blank" rel="noopener noreferrer nofollow">उनका पृष्ठ</a> |
+| Free | मुफ़्त (ज़्यादातर सुविधाएँ) | <a href="https://bearable.app/pricing" target="_blank" rel="noopener noreferrer nofollow">उनका पेज</a> |
+| सदस्यता | $34.99 हर साल (या $6.99 हर महीने। साल की कीमत अक्सर छूट के साथ $18.99 रहती है) | <a href="https://bearable.app/pricing" target="_blank" rel="noopener noreferrer nofollow">उनका पेज</a> |
 
-LifeWell की कीमतें [प्लान पृष्ठ](https://lifewellapp.com/plans) पर हैं।
+LifeWell की कीमतें: [प्लान पेज](https://lifewellapp.com/plans)।
 
-Bearable की कीमतों का स्रोत: <a href="https://bearable.app/" target="_blank" rel="noopener noreferrer nofollow">Bearable वेबसाइट</a>।
+Bearable की कीमतें: <a href="https://bearable.app/" target="_blank" rel="noopener noreferrer nofollow">Bearable की वेबसाइट</a>।

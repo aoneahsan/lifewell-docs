@@ -1,53 +1,53 @@
 ---
 sidebar_position: 7
 title: Переход с Day One на LifeWell
-description: "Как перейти с Day One на LifeWell, чем они различаются и сколько стоят. Проверено 20 декабря 2026 г. Day One это дневник на каждый день; LifeWell хранит людей вокруг него."
+description: "Как перейти с Day One на LifeWell и сколько стоят оба. Проверено 31 декабря 2026 г. Day One — дневник на каждый день; LifeWell — о людях вокруг него."
 topics: [comparison]
 last_update:
-  date: 2026-12-20
+  date: 2026-12-31
   author: Команда LifeWell
 ---
 
 # Переход с Day One на LifeWell
 
-Day One — ежедневный дневник со сквозным шифрованием, вопросами-подсказками, звуком, местами и печатными книгами из записей. Если вы пишете каждый день, он создан для этой привычки.
+Day One — дневник на каждый день: со сквозным шифрованием, подсказками, о чём написать, звуком, местом и печатными книгами из ваших записей. Если вы пишете каждый день, он сделан для вас.
 
-LifeWell связывает воспоминание с людьми, к которым оно относится, а его бесплатный план не ограничивается одной фотографией.
+LifeWell связывает воспоминание с людьми на его фото, и бесплатный план не заканчивается на одном фото.
 
-Последняя проверка: 20 декабря 2026 г. Сравнение: [LifeWell и Day One](https://lifewellapp.com/compare/day-one).
+Последняя проверка: 31 декабря 2026 г. Посмотреть оба на одной странице: [LifeWell и Day One](https://lifewellapp.com/compare/day-one).
 
-## От дневниковых записей к воспоминаниям
+## Как превратить записи дневника в воспоминания
 
-1. Сначала экспортируйте дневник из Day One. Выгрузка CSV и JSON сохранит полный текст во время перехода; LifeWell не умеет импортировать эти файлы.
+1. Сначала экспортируйте дневник из Day One. Экспорт в CSV и JSON сохранит весь текст, пока вы переезжаете; импортировать его LifeWell не умеет.
 2. [Войдите в LifeWell](/getting-started/first-run).
-3. Добавьте людей, которые часто появляются в дневнике, в раздел [«Люди»](/domains/people).
-4. Переносите важные записи по одной как [воспоминания](/domains/memories): снимок, дата, название места и люди рядом.
-5. Когда удобнее рассказать, чем печатать, Speak it запишет ваши слова и попросит подтвердить результат.
+3. Добавьте в разделе [Люди](/domains/people) тех, к кому ваши записи всё время возвращаются.
+4. Записи, которые стоит сохранить, перенесите по одной как [воспоминания](/domains/memories): фото, дата, место и кто на нём.
+5. В дни, когда легче сказать, чем напечатать, есть «Сказать вслух»: LifeWell записывает то, что вы говорите, и просит подтвердить.
 6. Оставьте Day One для ежедневных записей и печатной книги.
 
 ## Day One и LifeWell
 
 | Возможность | LifeWell | Day One |
 |---|---|---|
-| Воспоминания с фотографией, датой и местом | Да | Да (<a href="https://dayoneapp.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">страница цен</a>) |
-| Сказать вслух, чтобы сохранилась запись | Да | Да (<a href="https://dayoneapp.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">страница цен</a>) |
-| Доступ к странице человеку без учётной записи | Да | Частично (<a href="https://dayoneapp.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">страница цен</a>) |
-| Скачивание своих данных | Да | Да (<a href="https://dayoneapp.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">страница цен</a>) |
-| Приложение Android | Да | Да (<a href="https://dayoneapp.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">страница цен</a>) |
-| Бесплатный план без срока окончания | Да | Да (<a href="https://dayoneapp.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">страница цен</a>) |
+| Воспоминания с фото, датой и местом | Да | Да (<a href="https://dayoneapp.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">страница продукта</a>) |
+| Скажите вслух, и это запишется | Да | Да (<a href="https://dayoneapp.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">страница продукта</a>) |
+| Поделиться страницей с тем, у кого нет аккаунта | Да | Частично (<a href="https://dayoneapp.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">страница продукта</a>) |
+| Скачать свои данные | Да | Да (<a href="https://dayoneapp.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">страница продукта</a>) |
+| Приложение для Android | Да | Да (<a href="https://dayoneapp.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">страница продукта</a>) |
+| Бесплатный план, который остаётся бесплатным | Да | Да (<a href="https://dayoneapp.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">страница продукта</a>) |
 
-На странице цен Day One не упоминались отдельный журнал для каждого человека, семейное дерево, встречи, сведения о здоровье, заметки или семейный план.
+На странице цен Day One ничего не сказано о записях о каждом человеке, семейном дереве, встречах, записях о здоровье, заметках и плане на всю семью.
 
-Записи звука, переданные Speak it, доступны только вам до удаления. Приложения iPhone нет: на iPhone LifeWell работает в Safari ([iOS](/platforms/ios)).
+Аудиозаписи «Сказать вслух» остаются только у вас, пока вы их не удалите. Приложения для iPhone нет — на iPhone LifeWell работает в Safari ([iOS](/platforms/ios)).
 
 ## Планы Day One
 
 | План | Цена | Источник |
 |---|---|---|
-| Basic | Бесплатно, одна фотография на запись | <a href="https://dayoneapp.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">страница цен</a> |
-| Silver | $49.99 в год | <a href="https://dayoneapp.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">страница цен</a> |
-| Gold | $74.99 в год | <a href="https://dayoneapp.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">страница цен</a> |
+| Basic | Бесплатно (1 фото на запись) | <a href="https://dayoneapp.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">страница продукта</a> |
+| Silver | 49,99 $ в год | <a href="https://dayoneapp.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">страница продукта</a> |
+| Gold | 74,99 $ в год | <a href="https://dayoneapp.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">страница продукта</a> |
 
-Планы LifeWell с пределами описаны на [странице планов](https://lifewellapp.com/plans).
+Планы LifeWell с их пределами перечислены на [странице планов](https://lifewellapp.com/plans).
 
-Страница Day One: <a href="https://dayoneapp.com/" target="_blank" rel="noopener noreferrer nofollow">dayoneapp.com</a>.
+Цены самого Day One: <a href="https://dayoneapp.com/" target="_blank" rel="noopener noreferrer nofollow">dayoneapp.com</a>.

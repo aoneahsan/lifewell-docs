@@ -1,6 +1,6 @@
 ---
 title: "The LifeWell browser extension"
-description: "The LifeWell companion for Chrome and Firefox is built but not yet in either store. What it keeps in your browser, and how it connects to your LifeWell account."
+description: "LifeWell once had a browser extension for Chrome, Firefox and Edge. It was never published, and this is what it did and what to use in its place."
 keywords: [lifewell extension, browser extension, chrome extension, quick tracking]
 topics: [platforms, extension]
 sidebar_position: 4
@@ -9,31 +9,32 @@ sidebar_label: "Browser extension"
 
 # Browser extension
 
-**Built for Chrome and Firefox. Not yet published in either store.**
+LifeWell once had a browser extension for Chrome, Firefox and Edge. **It was never published, so there is nothing to
+install.**
 
-## Where this stands
+## What it was for
 
-An older extension folder was left behind during the 3.0.0 rebuild. The current companion is a separate WXT
-extension with Chrome and Firefox builds. It has not been submitted to either store, so there is no store
-listing to install from today.
+If you work at a computer, much of your day happens in a browser. The extension was meant to sit there, so a glass of
+water or a short break could be noted without opening the app.
 
-## What the extension keeps close
+## What it did
 
-The popup offers water and break reminders, sourced general food preparation facts and appointments while you browse. Local wellness
-entries and appointment details stay in browser storage. Connecting your LifeWell account does not upload
-them into your LifeWell record.
+- **Water reminders.** It reminded you to drink at an interval you chose, and each reminder let you note a glass from the
+  notification itself.
+- **Movement breaks.** It suggested standing to stretch every 45 to 60 minutes, a few desk exercises, a short walk, or a
+  rest for your eyes.
+- **Quick notes from the toolbar.** Water, a mood, a medication dose, or a short note, from the toolbar button.
+- **A daily summary.** A small popup showed the day so far: water against your goal, doses taken against those planned,
+  the next reminder, and a link to the full app.
 
-## Connecting your account
+## What to use in its place
 
-The extension starts the connection and opens the LifeWell website. Compare the short code in both places
-before you approve this browser. The extension then receives its own account session and reads your profile
-language. You can disconnect it from the extension.
+- **A glass of water or a mood** is logged in the [web app](./web.md), which opens in any current browser and can be
+  [added to your home screen](./web.md#adding-it-to-a-home-screen).
+- **A break from sitting** is in [Desk wellness](../domains/mind.md#desk-wellness).
 
-The popup can show other Zaions products. Those first-party promotions count as ads in the store listing.
+Do not sign in to an extension that claims to be LifeWell. None in any browser store is ours.
 
 ## The address
 
-This page keeps its address so older links to extension instructions land on the current facts. It will link
-to the store listings after publication.
-
-The [web app](./web.md) is available in the meantime.
+This page keeps its address so older links to extension instructions land on the current facts.

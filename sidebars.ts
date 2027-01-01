@@ -24,7 +24,7 @@ const sidebars: SidebarsConfig = {
       link: {
         type: 'generated-index',
         title: 'Get started with LifeWell',
-        description: 'Open LifeWell, sign in with Google, and know what the first five screens are asking, on the web or Android, plus a short tour and the page walkthrough.',
+        description: 'Open LifeWell, sign in with Google, and know what the first six screens are asking, on the web or Android, plus a short tour and the page walkthrough.',
       },
       items: [
         'getting-started/install-web',
@@ -115,7 +115,7 @@ const sidebars: SidebarsConfig = {
       link: {
         type: 'generated-index',
         title: 'Platforms: web, Android and more',
-        description: 'Where LifeWell runs: the web app in current browsers, Android from Google Play, the built but unpublished browser extension, and why the iOS app was removed.',
+        description: 'Where LifeWell runs: the web app in current browsers, Android from Google Play, the browser extension that was never published, and why the iOS app was removed.',
       },
       items: [
         'platforms/web',
@@ -131,7 +131,7 @@ const sidebars: SidebarsConfig = {
       link: {
         type: 'generated-index',
         title: 'Reference: exports, addresses, services',
-        description: 'Reference for LifeWell: the export file format, the ninety-nine frozen public addresses and their redirects, and every outside service the app talks to.',
+        description: 'Reference for LifeWell: the export file format, the public addresses that do not move and their redirects, and every outside service the app talks to.',
       },
       items: [
         'reference/export-format',

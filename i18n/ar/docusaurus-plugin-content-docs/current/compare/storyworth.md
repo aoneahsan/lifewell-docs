@@ -1,51 +1,51 @@
 ---
 sidebar_position: 8
 title: "الانتقال من Storyworth إلى LifeWell"
-description: "حفظ قصص Storyworth في LifeWell، والفروق والتكلفة. روجعت في 2026-12-20. يجمع Storyworth إجابات أحد الوالدين على مدار عام في كتاب مجلد."
+description: "كيفية الانتقال من Storyworth إلى LifeWell، وتكلفة كل منهما في 31 ديسمبر 2026. يجمع Storyworth إجابات عام من أحد الوالدين في كتاب بغلاف مقوّى."
 topics: [comparison]
 last_update:
-  date: 2026-12-20
+  date: 2026-12-31
   author: فريق LifeWell
 ---
 
 # الانتقال من Storyworth إلى LifeWell
 
-يرسل Storyworth إلى أحد الوالدين أو الأجداد سؤالاً أسبوعياً عبر البريد أو الهاتف، ويجمع إجابات السنة في كتاب بغلاف صلب. إنها هدية لها نهاية وكتاب في ختامها.
+يرسل Storyworth إلى أحد الوالدين أو الأجداد سؤالًا واحدًا كل أسبوع، بالبريد أو الهاتف، ثم يجمع إجابات العام في كتاب بغلاف مقوّى. إنه هدية لها موعد نهاية، وفي نهايتها كتاب.
 
-يحفظ LifeWell القصص عند سماعها، مجاناً وتحت اسم من رواها، طوال احتفاظك بالسجل.
+يحفظ LifeWell الحكايات فور سماعها، مجانًا، إلى جانب من رواها، ما دام سجلك موجودًا.
 
-آخر مراجعة في 2026-12-20. [مقارنة LifeWell وStoryworth](https://lifewellapp.com/compare/storyworth).
+آخر تحقق: 31 ديسمبر 2026. المقارنة جنبًا إلى جنب في [LifeWell وStoryworth](https://lifewellapp.com/compare/storyworth).
 
-## حفظ القصص بعد الكتاب \{#keeping-the-stories-after-the-book}
+## حفظ الحكايات بعد الكتاب \{#keeping-the-stories-after-the-book}
 
-1. نزّل الكتاب الإلكتروني المجاني للقصص المسجلة حتى الآن، لتبقى لديك نسخة.
-2. [سجّل الدخول إلى LifeWell](/getting-started/first-run) وأضف راوي القصة إلى [الأشخاص](/domains/people) مع صلته بك.
-3. انقل القصص المهمة إلى [الذكريات](/domains/memories)، مع تاريخ ومكان وأشخاص كل منها.
-4. في المرة المقبلة التي تروى فيها قصة حول الطاولة، استخدم Speak. يكتب الكلام ولا يحفظ شيئاً حتى تؤكده.
-5. اترك الأسئلة الأسبوعية والكتاب المطبوع في Storyworth ما دامت خطته سارية.
+1. يُنزَّل الكتاب الإلكتروني المجاني للحكايات المكتوبة حتى الآن. فتلك النسخة لك مهما كانت الخطوة التالية.
+2. [تسجيل الدخول إلى LifeWell](/getting-started/first-run)، ثم إضافة راوي الحكايات في [الأشخاص](/domains/people)، مع صلته بك.
+3. تُنقل الحكايات المهمة إلى [الذكريات](/domains/memories)، كل منها بتاريخها ومكانها والأشخاص الذين فيها.
+4. في المرة القادمة التي تُروى فيها حكاية على المائدة، يكفي «إدخال بالصوت». فهو يكتب ما قيل، ولا يُحفظ شيء قبل تأكيدك.
+5. تبقى الأسئلة الأسبوعية والكتاب المطبوع مع Storyworth ما دامت الخطة سارية.
 
 ## Storyworth وLifeWell \{#storyworth-and-lifewell}
 
 | الميزة | LifeWell | Storyworth |
 |---|---|---|
-| ذكريات بصورة وتاريخ ومكان | نعم | جزئياً (<a href="https://welcome.storyworth.com/faq" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a>) |
-| تتحدث فيُكتب كلامك | نعم | نعم (<a href="https://welcome.storyworth.com/faq" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a>) |
-| تنزيل بياناتك | نعم | جزئياً (<a href="https://welcome.storyworth.com/faq" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a>) |
-| خطة واحدة للأسرة | نعم | جزئياً (<a href="https://welcome.storyworth.com/faq" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a>) |
+| ذكريات مع صورة وتاريخ ومكان | نعم | جزئيًا (<a href="https://welcome.storyworth.com/faq" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a>) |
+| كلام بصوتك يُكتب لك | نعم | نعم (<a href="https://welcome.storyworth.com/faq" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a>) |
+| تنزيل بياناتك | نعم | جزئيًا (<a href="https://welcome.storyworth.com/faq" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a>) |
+| خطة واحدة لأهل البيت | نعم | جزئيًا (<a href="https://welcome.storyworth.com/faq" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a>) |
 
-لم تغطّ صفحات Storyworth التي راجعناها سجلاً لكل شخص أو شجرة عائلة أو روابط مشاركة أو مواعيد أو سجلات صحية أو ملاحظات أو تطبيق Android أو خطة مجانية.
+لم تتناول صفحات Storyworth التي قرأناها سجلًا لكل شخص، ولا شجرة عائلة، ولا روابط مشاركة، ولا مواعيد، ولا سجلات صحية، ولا ملاحظات، ولا تطبيق Android، ولا خطة مجانية.
 
-يحفظ LifeWell تسجيل Speak خاصاً بك حتى تحذفه. لا يطبع كتاباً أو شجرة.
+يحفظ LifeWell كل تسجيل من «إدخال بالصوت» لك وحدك إلى حين حذفه. ولا يطبع شيئًا: لا كتابًا ولا شجرة.
 
 ## تكلفة Storyworth \{#what-storyworth-costs}
 
 | الخطة | السعر | المصدر |
 |---|---|---|
-| Basic | ‎$69 لسنة من الأسئلة الأسبوعية وكتاب واحد بغلاف صلب بالأبيض والأسود | <a href="https://welcome.storyworth.com/" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
-| Color | عرض العطلات الحالي ‎$89 بدلاً من ‎$99، مع كتاب واحد ملون بغلاف صلب | <a href="https://welcome.storyworth.com/" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
-| Unlimited | عرض العطلات الحالي ‎$179 بدلاً من ‎$199، مع كتابين ملونين لراويين أو أكثر | <a href="https://welcome.storyworth.com/" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
-| Extra colour book, up to 300 pages | ‎$79 مرة واحدة | <a href="https://welcome.storyworth.com/faq" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
+| Basic | ‎$69 لعام من الأسئلة الأسبوعية وكتاب واحد بغلاف مقوّى بالأبيض والأسود | <a href="https://welcome.storyworth.com/" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
+| Color | عرض العطلات الحالي ‎$89 (المعتاد ‎$99)، مع كتاب واحد ملون بغلاف مقوّى | <a href="https://welcome.storyworth.com/" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
+| Unlimited | عرض العطلات الحالي ‎$179 (المعتاد ‎$199)، مع كتابين ملونين لشخصين أو أكثر يروون الحكايات | <a href="https://welcome.storyworth.com/" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
+| كتاب ملون إضافي، حتى 300 صفحة | ‎$79 مرة واحدة | <a href="https://welcome.storyworth.com/faq" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
 
-أسعار LifeWell في [صفحة الخطط](https://lifewellapp.com/plans).
+أسعار LifeWell: [صفحة الخطط](https://lifewellapp.com/plans).
 
-خطط Storyworth: <a href="https://welcome.storyworth.com/" target="_blank" rel="noopener noreferrer nofollow">موقع Storyworth</a>.
+خطط Storyworth بكلماتهم: <a href="https://welcome.storyworth.com/" target="_blank" rel="noopener noreferrer nofollow">موقع Storyworth</a>.

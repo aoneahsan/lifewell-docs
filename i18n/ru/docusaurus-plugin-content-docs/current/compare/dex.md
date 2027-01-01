@@ -1,52 +1,52 @@
 ---
 sidebar_position: 15
 title: Переход с Dex на LifeWell
-description: "Как перейти с Dex на LifeWell, чем они различаются и сколько стоят. Проверено 20 декабря 2026 г. Dex синхронизирует LinkedIn и почту; LifeWell хранит тех, кого вы хорошо знаете."
+description: "Как перейти с Dex на LifeWell и сколько стоят оба. Проверено 31 декабря 2026 г. Dex собирает LinkedIn и почту; LifeWell хранит тех, кого вы хорошо знаете."
 topics: [comparison]
 last_update:
-  date: 2026-12-20
+  date: 2026-12-31
   author: Команда LifeWell
 ---
 
 # Переход с Dex на LifeWell
 
-Dex — цифровая картотека контактов. Она собирает LinkedIn, почту и календарь в один список, готовит краткие справки о людях и напоминает поддерживать связь.
+Dex — цифровая картотека. Она собирает LinkedIn, почту и календарь в один список контактов, пишет справки о людях и напоминает не терять связь.
 
-LifeWell — бесплатный журнал о важных вам людях: рядом с каждым именем могут быть семейное дерево, сведения о здоровье и встречи.
+LifeWell — это бесплатные записи о людях, которые вам важны, с семейным деревом, а рядом с каждым именем — лекарства и встречи.
 
-Последняя проверка: 20 декабря 2026 г. Сравнение: [LifeWell и Dex](https://lifewellapp.com/compare/dex).
+Последняя проверка: 31 декабря 2026 г. Оба на одной странице: [LifeWell и Dex](https://lifewellapp.com/compare/dex).
 
-## От картотеки к журналу
+## От картотеки к записям о людях
 
 1. [Войдите в LifeWell](/getting-started/first-run).
-2. Если у вас есть контакты в CSV или `.vcf`, страница импорта раздела [«Люди»](/domains/people) прочитает имена. Остальные поля файла не переносятся.
-3. Заметки о каждом человеке внесите в его карточку или в [заметки](/domains/everyday).
-4. Даты, когда хотите снова связаться, добавьте в [календарь](/features/calendar-and-appointments) с [напоминанием](/features/reminders).
-5. Если вы пользовались голосовым режимом Dex, в LifeWell для записи голосом есть Speak it. Прочитайте результат и подтвердите.
-6. Оставьте Dex для синхронизации LinkedIn и почты.
+2. Если контакты есть у вас в файле CSV или .vcf, страница импорта в разделе [Люди](/domains/people) прочитает из него имена. Больше ничего из файла не переносится.
+3. Заметки о каждом человеке перепишите на его страницу или в [заметки](/domains/everyday).
+4. Даты, когда пора снова связаться, превратите в события [календаря](/features/calendar-and-appointments) с [напоминанием](/features/reminders).
+5. Если вы пользовались голосовым режимом Dex, в LifeWell для голоса есть «Сказать вслух». Вы читаете, что получилось, и подтверждаете.
+6. Оставьте Dex для синхронизации с LinkedIn и почтой.
 
 ## Dex и LifeWell
 
 | Возможность | LifeWell | Dex |
 |---|---|---|
-| Отдельная запись о каждом человеке | Да | Да (<a href="https://getdex.com/pricing" target="_blank" rel="noopener noreferrer nofollow">страница цен</a>) |
-| Сказать вслух, чтобы сохранилась запись | Да | Частично (<a href="https://getdex.com/pricing" target="_blank" rel="noopener noreferrer nofollow">страница цен</a>) |
-| Встречи с напоминанием | Да | Частично (<a href="https://getdex.com/pricing" target="_blank" rel="noopener noreferrer nofollow">страница цен</a>) |
-| Заметки | Да | Да (<a href="https://getdex.com/pricing" target="_blank" rel="noopener noreferrer nofollow">страница цен</a>) |
-| Приложение Android | Да | Частично (<a href="https://getdex.com/pricing" target="_blank" rel="noopener noreferrer nofollow">страница цен</a>) |
+| Записи о каждом человеке в вашей жизни | Да | Да (<a href="https://getdex.com/pricing" target="_blank" rel="noopener noreferrer nofollow">страница продукта</a>) |
+| Скажите вслух, и это запишется | Да | Частично (<a href="https://getdex.com/pricing" target="_blank" rel="noopener noreferrer nofollow">страница продукта</a>) |
+| Встречи с напоминанием | Да | Частично (<a href="https://getdex.com/pricing" target="_blank" rel="noopener noreferrer nofollow">страница продукта</a>) |
+| Заметки | Да | Да (<a href="https://getdex.com/pricing" target="_blank" rel="noopener noreferrer nofollow">страница продукта</a>) |
+| Приложение для Android | Да | Частично (<a href="https://getdex.com/pricing" target="_blank" rel="noopener noreferrer nofollow">страница продукта</a>) |
 
-На странице цен Dex не были заявлены семейное дерево, воспоминания, общие ссылки, сведения о здоровье, скачивание данных, бесплатный или семейный план.
+На странице цен Dex ничего не сказано о семейном дереве, воспоминаниях, ссылках для других, записях о здоровье, скачивании своих данных, бесплатном плане и плане на всю семью.
 
-Каждая запись Speak it принадлежит только вам и хранится, пока вы её не удалите. Приложения iPhone нет.
+Каждая аудиозапись «Сказать вслух» доступна только вам и хранится, пока вы её не удалите. Приложения для iPhone у LifeWell нет.
 
 ## Планы Dex
 
 | План | Цена | Источник |
 |---|---|---|
-| Premium | $12 в месяц при оплате за год; $16 при оплате за квартал, $20 при помесячной оплате | <a href="https://getdex.com/pricing" target="_blank" rel="noopener noreferrer nofollow">страница цен</a> |
-| Professional | $20 в месяц при оплате за год; $27 при оплате за квартал, $34 при помесячной оплате | <a href="https://getdex.com/pricing" target="_blank" rel="noopener noreferrer nofollow">страница цен</a> |
-| Team | $39 в месяц за место при оплате за год ($468 в год); $49 при помесячной оплате | <a href="https://getdex.com/pricing" target="_blank" rel="noopener noreferrer nofollow">страница цен</a> |
+| Premium | 12 $ в месяц (оплата за год; при оплате за квартал 16 $ в месяц, помесячно 20 $) | <a href="https://getdex.com/pricing" target="_blank" rel="noopener noreferrer nofollow">страница продукта</a> |
+| Professional | 20 $ в месяц (оплата за год; при оплате за квартал 27 $ в месяц, помесячно 34 $) | <a href="https://getdex.com/pricing" target="_blank" rel="noopener noreferrer nofollow">страница продукта</a> |
+| Team | 39 $ в месяц (за место, оплата за год — 468 $ в год; помесячно 49 $ за место) | <a href="https://getdex.com/pricing" target="_blank" rel="noopener noreferrer nofollow">страница продукта</a> |
 
 Цены LifeWell — на [странице планов](https://lifewellapp.com/plans).
 
-Страница Dex: <a href="https://getdex.com/" target="_blank" rel="noopener noreferrer nofollow">getdex.com</a>.
+Страница цен Dex: <a href="https://getdex.com/" target="_blank" rel="noopener noreferrer nofollow">getdex.com</a>.

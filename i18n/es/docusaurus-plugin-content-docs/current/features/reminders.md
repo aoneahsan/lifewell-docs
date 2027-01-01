@@ -1,6 +1,6 @@
 ---
 title: "Recordatorios: interruptores y horas de silencio"
-description: Qué puede enviarte LifeWell, cuándo y en qué dispositivo. Tres controles generales, horas de silencio y por qué la aplicación no solicita alarmas exactas en Android.
+description: "Qué puede enviarte LifeWell, cuándo y en qué dispositivo: tres interruptores generales, horas de silencio y por qué nunca pide alarmas exactas a Android."
 keywords: [recordatorios de lifewell, recordatorio de medicación, recordatorio de citas, horas de silencio, notificaciones de android]
 topics: [features, everyday]
 sidebar_position: 2
@@ -9,43 +9,97 @@ sidebar_label: "Recordatorios"
 
 # Recordatorios \{#reminders}
 
-Puedes configurarlos en `/profile/reminders` o en el mismo panel de `/settings`.
+**Ajustes → Recordatorios** los reúne todos. La dirección `/profile/reminders` también lleva allí.
 
-## Los tres controles generales \{#the-three-master-switches}
+## Los tres interruptores generales \{#the-three-master-switches}
 
-| Control | Valor inicial | Qué cubre |
+| Interruptor | Al empezar | Qué cubre |
 |---|---|---|
-| Recordatorios de medicamentos | **Activado** | Avisos en la bandeja de LifeWell por dosis pendientes sin marcar cuando abres la lista de medicamentos en este dispositivo |
-| Recordatorios de citas | **Activado** | Eventos con hora y recordatorio configurado; Android puede avisar una hora antes si autorizas las notificaciones |
-| Recordatorios de bienestar | **Desactivado** | Pausas para la vista, movimiento y postura que configuras en sus páginas |
+| Recordatorios de medicamentos | **Activado** | Avisos en la bandeja de entrada por dosis pendientes sin marcar, en este dispositivo |
+| Recordatorios de citas | **Activado** | Entradas del calendario con hora y con *Recordármelo* activado, una hora antes: en tu bandeja de entrada y, en Android, como alerta si permites las notificaciones |
+| Recordatorios de bienestar | **Desactivado** | Descanso para la vista, Levántate y muévete y Revisa tu postura, en los días y las horas que elijas en sus páginas |
 
-Las dos primeras categorías parten de un medicamento o evento que decidiste registrar. Las pausas de bienestar son interrupciones opcionales y empiezan desactivadas. Activar una categoría no crea un evento ni un aviso diario.
+Los dos primeros empiezan activados porque dependen de un medicamento o un evento que elegiste registrar. Las pausas de
+bienestar son interrupciones opcionales y empiezan desactivadas. Activar un interruptor no crea un evento ni un recordatorio
+diario.
 
-Son controles generales. También puedes desactivar el recordatorio de un medicamento concreto. El control de medicamentos decide si este dispositivo solicita avisos de dosis pendientes al abrir la lista; no borra los avisos que ya están en la bandeja.
+Estos son interruptores generales, y cada cosa tiene además el suyo:
+
+- **Un medicamento** tiene *Recuérdame este medicamento*, que empieza desactivado.
+- **Una entrada del calendario** tiene *Recordármelo*, que empieza activado y cuenta en cuanto la entrada tiene hora.
+- **Un aviso de escritorio** se activa en su propia página. Solo llega a tu teléfono mientras **Recordatorios de bienestar**
+  también está activado.
+
+Las dosis y las citas llegan a la bandeja de entrada cuando abres LifeWell o vuelves a la aplicación, no mientras está cerrada.
+Los dos primeros interruptores deciden si este dispositivo pregunta por ellas. No quitan lo que ya está en la bandeja de
+entrada.
 
 ## Horas de silencio \{#quiet-hours}
 
-Las horas de silencio se guardan **en el dispositivo**, no en tu cuenta. El panel lo indica claramente. Quizá quieras recibir avisos del dispositivo en el teléfono que llevas contigo, pero no en la tableta de la cocina. Los avisos de dosis pendientes aparecen en la bandeja de LifeWell, no por ese canal del dispositivo.
+**Mantener el silencio por la noche** está desactivado hasta que lo actives, y para empezar va de las 22:00 a las 07:00. Una
+notificación del dispositivo que caiga dentro de esas horas espera hasta que terminen. Los avisos de dosis pendientes están en
+la bandeja de entrada de LifeWell, así que las horas de silencio no los retienen.
+
+Las horas de silencio se guardan **en el dispositivo**, no en tu cuenta, y el panel lo dice donde puedes leerlo. Es el lugar
+correcto, no solo el más cómodo: la misma persona puede querer las notificaciones en el teléfono que lleva en el bolsillo y no
+en la tableta de la cocina.
 
 ## En Android \{#on-android}
 
-Si permites las notificaciones del dispositivo, Android puede entregar los recordatorios compatibles de eventos y bienestar aunque LifeWell esté cerrado. Los avisos de dosis pendientes aparecen en la bandeja de LifeWell; no envían notificaciones al teléfono ni correos. El seguimiento del agua no programa avisos para beber.
+Si permites las notificaciones del dispositivo, el propio Android puede entregar los recordatorios compatibles de eventos y de
+bienestar, también con LifeWell cerrado. Los avisos de dosis pendientes aparecen en la bandeja de entrada de LifeWell cuando
+hay una dosis pendiente sin marcar; no envían ninguna notificación al teléfono ni ningún correo. El seguimiento del agua no
+programa recordatorios para beber.
 
-:::note[LifeWell no solicita permiso para alarmas exactas]
-Android reserva las alarmas exactas para despertadores y calendarios. El complemento de notificaciones declara ese permiso de forma predeterminada; LifeWell lo elimina de la compilación y programa los avisos sin precisión exacta. Por eso, un recordatorio puede llegar unos minutos antes o después de la hora indicada. Solicitar un permiso que Google no concede a una aplicación de este tipo impediría su aprobación sin mejorar los recordatorios.
+**Vibración de los recordatorios** es una vibración breve cuando llega un recordatorio. Android tiene su propio ajuste de
+vibración para LifeWell, y un recordatorio no vibra si cualquiera de los dos está desactivado.
+
+:::note[LifeWell nunca pide el permiso de alarmas exactas]
+Android reserva las alarmas exactas para los despertadores y los calendarios. El complemento de notificaciones declara ese
+permiso de forma predeterminada; LifeWell lo quita de la compilación y programa cada recordatorio como una alarma inexacta. Por eso un
+recordatorio puede llegar unos minutos tarde. La alternativa era pedir un permiso que Google no concede a una aplicación de este
+tipo, y eso habría terminado en un rechazo en la revisión, no en un recordatorio más puntual.
 :::
 
 ## Notificaciones push \{#push-notifications}
 
-Las notificaciones push y los recordatorios tienen orígenes distintos:
+Una notificación push y un recordatorio son cosas distintas, y vale la pena no confundirlas:
 
-- **Un aviso del dispositivo** se programa a partir de un evento o una indicación de bienestar compatible. Puede llegar con la aplicación cerrada.
-- **Una notificación push** es un aviso que el equipo de LifeWell envía manualmente por OneSignal, por ejemplo, un anuncio. LifeWell no envía mensajes push automáticos por actividad de la cuenta.
+- **Un recordatorio del dispositivo** viene de una entrada del calendario o de un aviso de escritorio. Puede llegar con la
+  aplicación cerrada.
+- **Una notificación push** es un anuncio que el equipo de LifeWell envía por OneSignal. LifeWell no envía automáticamente
+  mensajes push por lo que ocurre en tu cuenta.
 
-La función push es **solo de recepción**: LifeWell suscribe tu dispositivo y abre el destino al tocar la notificación. Se activa por dispositivo, nunca automáticamente. En la web, solo funciona en el sitio publicado.
+Las notificaciones push son **solo de recepción**: LifeWell suscribe tu dispositivo y te lleva al lugar correcto cuando tocas
+una. Se activan en cada dispositivo, nunca automáticamente.
 
-Dar permiso para las notificaciones no significa que el dispositivo esté suscrito. La configuración muestra el estado de la suscripción; en la web, solo se puede suscribir desde la dirección publicada de LifeWell. El equipo decide cuándo enviar un aviso, así que activar push no promete mensajes periódicos.
+El permiso por sí solo no significa que el dispositivo esté suscrito. **Notificaciones push en este dispositivo** dice cuál de
+las dos cosas tienes; en la web, un dispositivo solo puede suscribirse en `lifewellapp.com`. El equipo decide cuándo se envía un
+anuncio, así que activar las notificaciones push no promete que llegue un mensaje con regularidad.
 
 ## Qué muestra un recordatorio \{#what-a-reminder-shows}
 
-Los avisos de dosis pendientes permanecen en la bandeja de LifeWell. En Android, un recordatorio de evento compatible puede mostrar su título en la pantalla bloqueada, donde alguien cercano podría leerlo. Si te preocupa, Android permite ocultar el contenido hasta que desbloquees el teléfono. Ese ajuste pertenece al sistema, no a LifeWell.
+El aviso de una dosis pendiente se queda en la bandeja de entrada de LifeWell. En Android, un recordatorio de evento compatible
+puede mostrar su título en la pantalla bloqueada, donde podría leerlo quien esté al lado. Los ajustes de notificaciones de tu
+teléfono pueden ocultar el contenido hasta que lo desbloquees; ese control es de Android, no de LifeWell.
+
+## Tus notificaciones \{#your-notifications}
+
+**Notificaciones**, debajo de Hoy en el menú, es donde LifeWell te habla dentro de la aplicación. Esto es lo que llega allí:
+
+| Tipo | Qué te dice |
+|---|---|
+| Recordatorios | Una dosis pendiente, una cita una hora antes |
+| Familia y trabajo | Lo que alguien compartió contigo, una solicitud de conexión y su respuesta, una invitación tuya que termina en tres días, una plaza del plan Family |
+| Logros | Una insignia que obtuviste, una sola vez |
+| Comunidad | Respuestas a tu pregunta, en los grupos donde lo activaste |
+| Sistema | Un inicio de sesión en un dispositivo que tu cuenta no había usado, una exportación o una grabación que está lista, lo que decidió un moderador, una consulta o una solicitud de sangre y su respuesta, un mes de plan que ganaste |
+| Resumen del domingo | Los siete días que terminaron el sábado, si lo activas |
+
+Las notificaciones leídas se borran después de treinta días. Borrar una nunca elimina nada de tu registro: el medicamento, la
+cita y la foto siguen donde estaban.
+
+**Mostrar un resumen semanal el domingo**, en **Ajustes → Preferencias**, está desactivado hasta que lo actives. Muestra cada
+cosa que registraste y en cuántos de los siete días que terminaron el sábado, y después lo que tienes en el calendario para la
+próxima semana. Te espera desde las 06:00 del domingo como una tarjeta al principio de Hoy y una línea en tus notificaciones.
+No lleva ninguna puntuación, ninguna racha ni ninguna comparación; nunca se envía por correo y no hace vibrar tu teléfono.

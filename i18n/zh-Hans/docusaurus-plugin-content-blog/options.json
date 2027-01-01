@@ -4,7 +4,7 @@
     "description": "The title for the blog used in SEO"
   },
   "description": {
-    "message": "LifeWell 团队的动态和版本说明：应用和这份文档改了什么、为什么改，以及这对您保存的记录意味着什么。",
+    "message": "LifeWell 团队的消息和版本说明：应用和这份文档改了什么、为什么改，以及这对您保存的记录意味着什么。",
     "description": "The description for the blog used in SEO"
   },
   "sidebar.title": {

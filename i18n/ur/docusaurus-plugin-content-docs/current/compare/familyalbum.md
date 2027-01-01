@@ -1,49 +1,49 @@
 ---
 sidebar_position: 10
-title: FamilyAlbum سے LifeWell پر آنا
-description: "FamilyAlbum سے LifeWell پر تصویریں کیسے لائیں، دونوں میں کیا فرق ہے اور قیمت کیا ہے۔ 2026-12-20 کو جانچا گیا۔ FamilyAlbum ایک بچے کی تصاویر شیئر کرتا ہے؛ LifeWell انہیں ریکارڈ میں رکھتا ہے۔"
+title: "‏FamilyAlbum سے LifeWell پر آنا"
+description: "FamilyAlbum سے LifeWell پر آنے کا طریقہ اور دونوں کی قیمت، 31 دسمبر 2026 کو جانچی ہوئی۔ FamilyAlbum بچے کی تصویروں کا ہے؛ LifeWell پورے ریکارڈ کا۔"
 topics: [comparison]
 last_update:
-  date: 2026-12-20
-  author: LifeWell ٹیم
+  date: 2026-12-31
+  author: LifeWell کی ٹیم
 ---
 
 # FamilyAlbum سے LifeWell پر آنا
 
-FamilyAlbum بچے کی تصاویر اور ویڈیوز کا مفت، غیر محدود البم ہے۔ یہ مہینے کے حساب سے ترتیب پاتا ہے، رشتے داروں سے شیئر ہو سکتا ہے، اور تصاویر یا کتابیں چھپوانے کی سہولت بھی خریدی جا سکتی ہے۔
+FamilyAlbum بچے کی تصویروں اور ویڈیوز کا مفت اور لامحدود البم ہے، مہینوں کی ترتیب سے، رشتے داروں کے ساتھ شیئر۔ پرنٹ کی ہوئی تصویریں اور فوٹو بکس خریدی جا سکتی ہیں۔
 
-LifeWell میں البم پورے خاندان کے ریکارڈ کا حصہ ہے۔ تصاویر کے ساتھ شجرہ، صحت کے نوٹس اور ملاقاتیں بھی رہتی ہیں۔
+LifeWell تصویروں کو پورے خاندان کے ریکارڈ کے اندر رکھتا ہے۔ شجرہ، صحت کے نوٹس اور ملاقاتیں انہی کے ساتھ ہوتی ہیں۔
 
-آخری جانچ 2026-12-20 کو ہوئی۔ مکمل موازنہ: [LifeWell اور FamilyAlbum](https://lifewellapp.com/compare/familyalbum)۔
+آخری جانچ: 31 دسمبر 2026۔ پورا موازنہ: [LifeWell اور FamilyAlbum](https://lifewellapp.com/compare/familyalbum)۔
 
-## بچے کا البم ساتھ لانا {/* #bringing-a-childs-album-across */}
+## بچے کا البم ساتھ لانا \{#bringing-a-childs-album-across}
 
-1. [سائن اِن کریں](/getting-started/first-run) اور [لوگوں](/domains/people) میں اپنے بچے، خود کو اور وہ رشتے دار شامل کریں جو البم دیکھتے ہیں۔
-2. کہانی سنانے والی تصویریں چنیں، جیسے پہلا دن یا پہلی چھٹی، اور انہیں تاریخ اور جگہ کے ساتھ [یادوں](/domains/memories) میں رکھیں۔ ہر فائل آپ کے اپنے Google Drive میں جاتی ہے۔
-3. ہر تصویر میں موجود لوگوں کو نشان زد کریں، تاکہ یاد ان کے ریکارڈ میں بھی نظر آئے۔
-4. وہ چیزیں بھی شامل کریں جو تصویری البم میں نہیں تھیں: بچے کی ویکسین اور دوائیں [صحت](/domains/health) میں، اور ملاقاتیں [کیلنڈر](/features/calendar-and-appointments) پر۔
-5. رشتے داروں کے ساتھ تصاویر شیئر کرنے کے لیے FamilyAlbum جاری رکھیں۔ LifeWell کا لنک شجرہ، ٹریکر یا دوائیں دکھا سکتا ہے، البم نہیں ([شیئرنگ](/domains/sharing))۔
+1. [سائن اِن کریں](/getting-started/first-run)، پھر اپنے بچے کو اور البم دیکھنے والے رشتے داروں کو [لوگ](/domains/people) میں شامل کریں۔ آپ خود شروع ہی سے شجرے میں ہیں۔
+2. وہ تصویریں چنیں جو کہانی سناتی ہیں — پہلا دن، پہلی چھٹیاں — اور انہیں تاریخ اور جگہ کے ساتھ [یادیں](/domains/memories) بنا کر شامل کریں۔ ہر فائل آپ کی اپنی Google Drive میں جاتی ہے۔
+3. بتائیں کہ ہر تصویر میں کون کون ہے، تاکہ وہ یاد اُس شخص کے ریکارڈ میں بھی نظر آئے۔
+4. وہ بھی شامل کریں جو البم میں کبھی تھا ہی نہیں: بچے کی دوائیں [صحت](/domains/health) میں، نشوونما اور اہم مراحل [زندگی کے مراحل](/domains/stages) میں، اور ملاقاتیں [کیلنڈر](/features/calendar-and-appointments) پر۔
+5. رشتے داروں کے ساتھ تصویریں شیئر کرنے کے لیے FamilyAlbum رہنے دیں۔ LifeWell کے لنک میں شجرہ، ٹریکر یا دوائیں ہو سکتی ہیں، البم نہیں ([شیئرنگ](/domains/sharing))۔
 
-## FamilyAlbum اور LifeWell {/* #familyalbum-beside-lifewell */}
+## FamilyAlbum اور LifeWell \{#familyalbum-beside-lifewell}
 
-| خصوصیت | LifeWell | FamilyAlbum |
+| سہولت | LifeWell | FamilyAlbum |
 |---|---|---|
-| تصویر، تاریخ اور جگہ والی یادیں | ہاں | ہاں (<a href="https://family-album.com/" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a>) |
-| نوٹس | ہاں | جزوی طور پر (<a href="https://family-album.com/premium" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a>) |
-| ہمیشہ مفت رہنے والا پلان | ہاں | ہاں (<a href="https://family-album.com/" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a>) |
-| گھرانے کے لیے ایک پلان | ہاں | ہاں (<a href="https://family-album.com/premium" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a>) |
+| تصویر، تاریخ اور جگہ کے ساتھ یادیں | ہاں | ہاں (<a href="https://family-album.com/" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a>) |
+| نوٹس | ہاں | کسی حد تک (<a href="https://family-album.com/premium" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a>) |
+| مفت پلان، جو مفت ہی رہتا ہے | ہاں | ہاں (<a href="https://family-album.com/" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a>) |
+| پورے گھر کے لیے ایک پلان | ہاں | ہاں (<a href="https://family-album.com/premium" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a>) |
 
-FamilyAlbum کے صفحات پر ہر شخص کا الگ ریکارڈ، خاندانی شجرہ، بول کر اندراج، شیئر لنکس، ملاقاتیں، صحت کا ریکارڈ، اپنا ڈیٹا ڈاؤن لوڈ کرنا یا Android ایپ درج نہیں تھی۔
+FamilyAlbum کے صفحوں پر ان باتوں کا ذکر نہیں تھا: ہر شخص کا اپنا ریکارڈ، خاندانی شجرہ، بول کر اندراج، شیئر کرنے کے لنکس، ملاقاتیں، صحت کا ریکارڈ، اپنا ڈیٹا ڈاؤن لوڈ کرنا، اور Android ایپ۔
 
-## FamilyAlbum کے پلان {/* #familyalbums-plans */}
+## FamilyAlbum کے پلانز \{#familyalbums-plans}
 
 | پلان | قیمت | ماخذ |
 |---|---|---|
-| Free | مفت (غیر محدود ذخیرہ) | <a href="https://family-album.com/" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
-| Premium One | ‎$2.99 ماہانہ (صرف رکن کے لیے) | <a href="https://family-album.com/premium" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
+| Free | مفت (لامحدود جگہ) | <a href="https://family-album.com/" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
+| Premium One | ‎$2.99 ماہانہ (صرف سبسکرپشن لینے والے کے لیے) | <a href="https://family-album.com/premium" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
 | Premium Family | ‎$5.99 ماہانہ (یا ‎$59 سالانہ) | <a href="https://family-album.com/premium" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
 | Premium Family Pro | ‎$10.99 ماہانہ (یا ‎$109 سالانہ) | <a href="https://family-album.com/premium" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
 
-LifeWell کے Free، Pro اور Family پلانز کی تفصیل [پلانز کے صفحے](https://lifewellapp.com/plans) پر ہے۔
+Free،‏ Pro اور Family میں کیا کیا ملتا ہے، یہ LifeWell کے [پلانز والے صفحے](https://lifewellapp.com/plans) پر ہے۔
 
-FamilyAlbum کی ویب سائٹ: <a href="https://family-album.com/" target="_blank" rel="noopener noreferrer nofollow">FamilyAlbum</a>۔
+FamilyAlbum کی سائٹ: <a href="https://family-album.com/" target="_blank" rel="noopener noreferrer nofollow">FamilyAlbum کی ویب سائٹ</a>۔

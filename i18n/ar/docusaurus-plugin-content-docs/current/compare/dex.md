@@ -1,52 +1,52 @@
 ---
 sidebar_position: 15
 title: "الانتقال من Dex إلى LifeWell"
-description: "نقل جهات الاتصال الشخصية من Dex إلى LifeWell، والفروق والأسعار. روجعت في 2026-12-20. يزامن Dex لينكدإن والبريد، أما LifeWell فيحفظ من تعرفهم جيداً."
+description: "كيفية الانتقال من Dex إلى LifeWell، وتكلفة كل منهما في 31 ديسمبر 2026. يزامن Dex LinkedIn والبريد، ويحفظ LifeWell المقرّبين منك."
 topics: [comparison]
 last_update:
-  date: 2026-12-20
+  date: 2026-12-31
   author: فريق LifeWell
 ---
 
 # الانتقال من Dex إلى LifeWell
 
-Dex دفتر جهات اتصال رقمي. يجمع LinkedIn والبريد والتقويم في قائمة واحدة، ويكتب ملخصات ويذكّرك بالتواصل.
+Dex دفتر جهات اتصال رقمي. يزامن LinkedIn والبريد والتقويم في قائمة جهات اتصال واحدة، ويكتب ملخصات، ويذكّرك بالبقاء على تواصل.
 
-LifeWell سجل مجاني للأشخاص المهمين في حياتك، مع شجرة العائلة وصحتهم ومواعيدهم بجانب كل اسم.
+LifeWell سجل مجاني لمن يهمّونك، مع شجرة عائلة، وأدويتهم ومواعيدهم إلى جانب كل اسم.
 
-آخر مراجعة في 2026-12-20. [Dex وLifeWell في مقارنة واحدة](https://lifewellapp.com/compare/dex).
+آخر تحقق: 31 ديسمبر 2026. Dex وLifeWell في صفحة واحدة: [LifeWell وDex](https://lifewellapp.com/compare/dex).
 
-## من دفتر جهات الاتصال إلى سجل شخصي \{#from-a-rolodex-to-a-record}
+## من دفتر جهات اتصال إلى سجل \{#from-a-rolodex-to-a-record}
 
-1. [سجّل الدخول إلى LifeWell](/getting-started/first-run).
-2. إذا كانت جهات اتصالك في CSV أو `.vcf`، تقرأ صفحة الاستيراد في [الأشخاص](/domains/people) أسماءها. لا ينتقل شيء آخر من الملف.
-3. انقل ملاحظات كل شخص إلى سجله أو إلى [الملاحظات](/domains/everyday).
-4. حوّل تواريخ التواصل إلى إدخالات في [التقويم](/features/calendar-and-appointments) مع [تذكير](/features/reminders).
-5. إن استخدمت الوضع الصوتي في Dex، أدخل المعلومات صوتياً عبر Speak في LifeWell، ثم اقرأ النص وأكّده.
-6. احتفظ بـDex لمزامنة LinkedIn والبريد.
+1. [تسجيل الدخول إلى LifeWell](/getting-started/first-run).
+2. إذا كانت جهات اتصالك في ملف CSV أو في ملف جهات اتصال (‎.vcf)، تقرأ منه صفحة الاستيراد في [الأشخاص](/domains/people) الأسماء. ولا ينتقل أي شيء آخر من الملف.
+3. تُنسخ ملاحظاتك عن كل شخص إلى سجله أو إلى [الملاحظات](/domains/everyday).
+4. تتحول تواريخ البقاء على تواصل إلى إدخالات في [التقويم](/features/calendar-and-appointments) مع [تذكير](/features/reminders).
+5. إذا سبق لك استخدام الوضع الصوتي في Dex، فالإضافة بالصوت في LifeWell عبر «إدخال بالصوت»، ثم مراجعة النص وتأكيده.
+6. يبقى Dex لمزامنة LinkedIn وصندوق البريد.
 
 ## Dex وLifeWell \{#dex-and-lifewell}
 
 | الميزة | LifeWell | Dex |
 |---|---|---|
 | سجل لكل شخص في حياتك | نعم | نعم (<a href="https://getdex.com/pricing" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a>) |
-| تتحدث فيُكتب كلامك | نعم | جزئياً (<a href="https://getdex.com/pricing" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a>) |
-| مواعيد مع تذكير | نعم | جزئياً (<a href="https://getdex.com/pricing" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a>) |
+| كلام بصوتك يُكتب لك | نعم | جزئيًا (<a href="https://getdex.com/pricing" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a>) |
+| مواعيد مع تذكير | نعم | جزئيًا (<a href="https://getdex.com/pricing" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a>) |
 | ملاحظات | نعم | نعم (<a href="https://getdex.com/pricing" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a>) |
-| تطبيق Android | نعم | جزئياً (<a href="https://getdex.com/pricing" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a>) |
+| تطبيق Android | نعم | جزئيًا (<a href="https://getdex.com/pricing" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a>) |
 
-لم تذكر صفحة أسعار Dex شجرة عائلة أو ذكريات أو روابط مشاركة أو سجلات صحية أو تنزيل البيانات أو خطة مجانية أو خطة للأسرة.
+لم تذكر صفحة أسعار Dex شجرة عائلة، ولا ذكريات، ولا روابط مشاركة، ولا سجلات صحية، ولا تنزيل بياناتك، ولا خطة مجانية، ولا خطة لأهل البيت.
 
-كل تسجيل في Speak لك وحدك حتى تحذفه. لا يوجد تطبيق iPhone.
+كل تسجيل من «إدخال بالصوت» لك وحدك، ويبقى إلى حين حذفه. ولا يوجد تطبيق iPhone من LifeWell.
 
 ## خطط Dex \{#dexs-plans}
 
 | الخطة | السعر | المصدر |
 |---|---|---|
-| Premium | ‎$12 شهرياً بفوترة سنوية؛ ‎$16 بفوترة كل ثلاثة أشهر و‎$20 بفوترة شهرية | <a href="https://getdex.com/pricing" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
-| Professional | ‎$20 شهرياً بفوترة سنوية؛ ‎$27 بفوترة كل ثلاثة أشهر و‎$34 بفوترة شهرية | <a href="https://getdex.com/pricing" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
-| Team | ‎$39 شهرياً للمستخدم بفوترة سنوية (‎$468 في السنة)؛ ‎$49 بفوترة شهرية | <a href="https://getdex.com/pricing" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
+| Premium | ‎$12 شهريًا (يُحصّل سنويًا؛ ‎$16 شهريًا عند الدفع كل ثلاثة أشهر، و‎$20 عند الدفع الشهري) | <a href="https://getdex.com/pricing" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
+| Professional | ‎$20 شهريًا (يُحصّل سنويًا؛ ‎$27 شهريًا عند الدفع كل ثلاثة أشهر، و‎$34 عند الدفع الشهري) | <a href="https://getdex.com/pricing" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
+| Team | ‎$39 شهريًا (لكل مستخدم، يُحصّل سنويًا بمبلغ ‎$468 في السنة؛ و‎$49 لكل مستخدم عند الدفع الشهري) | <a href="https://getdex.com/pricing" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
 
 أسعار LifeWell في [صفحة الخطط](https://lifewellapp.com/plans).
 
-مصدر أسعار Dex: <a href="https://getdex.com/" target="_blank" rel="noopener noreferrer nofollow">موقع Dex</a>.
+صفحة أسعار Dex: <a href="https://getdex.com/" target="_blank" rel="noopener noreferrer nofollow">موقع Dex</a>.

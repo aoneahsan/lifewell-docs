@@ -8,6 +8,9 @@ import type {SitePage, SitePagesData} from './site-pages';
 const RSS_WAIT_MS = 30_000;
 const RSS_POLL_MS = 25;
 
+/** The file that describes the API, the same in every language. */
+const OPENAPI_FILE = 'https://mednqghfhaazsikbmtiz.supabase.co/functions/v1/api/v1/openapi.json';
+
 /**
  * Whether an error is a missing file's.
  *
@@ -77,7 +80,8 @@ export async function writeLocalizedMachinePages({
     if (!value) throw new Error(`site-pages: ${locale} is missing ${key} for machine-readable output`);
     return value;
   };
-  const absolute = (permalink: string): string => new URL(`/${locale}${stripLocale(new URL(permalink, siteUrl).pathname)}`, siteUrl).href;
+  // The address as the site serves it, closing slash included: without it a reader goes through a redirect first.
+  const absolute = (permalink: string): string => new URL(`/${locale}${stripLocale(new URL(permalink, siteUrl).pathname).replace(/\/$/, '')}/`, siteUrl).href;
   const line = (page: SitePage): string => `- [${page.title}](${absolute(page.permalink)}): ${page.description}`;
   const all = pages.groups.flatMap((group) => group.pages);
   const featured = new Set([
@@ -87,7 +91,7 @@ export async function writeLocalizedMachinePages({
   ]);
   const selected = all.filter((page) => featured.has(stripLocale(new URL(page.permalink, siteUrl).pathname)));
   if (selected.length !== featured.size) throw new Error(`site-pages: ${locale} machine index is missing a featured route`);
-  const summary = `# LifeWell\n\n> ${message('home.description')}\n\n## ${message('docs.sitemap.group.docs')}\n\n${selected.map(line).join('\n')}\n\n- [${message('docs.sitemap.title')}](${absolute(`/${locale}/sitemap`)})\n- [${message('docs.feed.title')}](${absolute(`/${locale}/feed`)})\n`;
+  const summary = `# LifeWell\n\n> ${message('home.description')}\n\n## ${message('docs.sitemap.group.docs')}\n\n${selected.map(line).join('\n')}\n\n- [${message('docs.sitemap.title')}](${absolute(`/${locale}/sitemap`)})\n- [${message('docs.feed.title')}](${absolute(`/${locale}/feed`)})\n- [openapi.json](${OPENAPI_FILE}): ${message('docs.machine.openapi')}\n`;
   const full = `# LifeWell\n\n> ${message('home.description')}\n\n${pages.groups.map((group) => `## ${group.kind === 'category' ? group.label : message('docs.sitemap.group.docs')}\n\n${group.pages.map(line).join('\n')}`).join('\n\n')}\n\n## ${message('docs.sitemap.group.posts')}\n\n${pages.posts.map(line).join('\n')}\n`;
   const plansSource = await readFile(path.join(siteDir, 'i18n', locale, 'docusaurus-plugin-content-docs', 'current', 'plans.md'), 'utf8');
   const plans = plansSource.replace(/^---\s*\n[\s\S]*?\n---\s*\n/, '').trim()
@@ -149,7 +153,7 @@ export async function localizeFeedMetadata({outDir, siteDir, locale, blogPath}: 
   const footer = JSON.parse(readFileSync(path.join(siteDir, 'i18n', locale, 'docusaurus-theme-classic', 'footer.json'), 'utf8')) as Record<string, {message: string}>;
   const title = `LifeWell · ${options.title?.message ?? ''}`;
   const description = options.description?.message;
-  const copyright = load(footer.copyright?.message ?? '').text();
+  const copyright = load(footer.copyright?.message ?? '').text().replace('{year}', String(new Date().getFullYear()));
   if (!description || title === 'LifeWell · ' || !copyright) throw new Error(`site-pages: ${locale} blog feed metadata is missing`);
   const replaceHead = (xml: string, subtitleTag: string, copyrightTag: string): string => xml
     .replace(/(<title>)[^<]*(<\/title>)/, `$1${escapeXmlAttribute(title)}$2`)

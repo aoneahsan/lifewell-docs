@@ -1,53 +1,53 @@
 ---
 sidebar_position: 4
 title: MyHeritageからLifeWellへ移る
-description: "MyHeritageからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。MyHeritage は何世代もさかのぼり、LifeWell は今を生きる人を残します。"
+description: "MyHeritageからLifeWellへ移る手順と料金。2026年12月31日確認。世代をさかのぼる家系図から、今いる人たちの記録へ。"
 topics: [comparison]
 last_update:
-  date: 2026-12-20
-  author: The LifeWell team
+  date: 2026-12-31
+  author: LifeWellチーム
 ---
 
 # MyHeritageからLifeWellへ移る
 
-MyHeritageは先祖をたどる大きな家系図を作れます。250人までは無料で、記録との一致、写真の修復と着色、DNAの一致を年額プランで提供します。何世代も過去へさかのぼるためのサービスです。
+MyHeritageでは、先祖まで広がる大きな家系図を、250人まで無料で作れます。資料の照合、写真の修復とカラー化、DNAの照合は、年払いのプランで販売しています。世代をさかのぼるために作られたサービスです。
 
-LifeWellは今を生きる世代のためのものです。その人たちの思い出、健康、予定を家系図と同じ記録に置けます。
+LifeWellは、今いる世代のために作っています。その人たちの思い出、薬、予定が、家系図と同じ記録に入ります。
 
-最終確認日：2026-12-20。同じ事実をアプリ上で並べた[LifeWellとMyHeritage](https://lifewellapp.com/compare/myheritage)をご覧ください。
+最終確認：2026年12月31日。同じ事実をアプリで並べたもの：[LifeWellとMyHeritage](https://lifewellapp.com/compare/myheritage)。
 
-## 今も話す人たちを移す
+## 今も話をする人たちを移す
 
-1. [LifeWellにサインイン](/getting-started/first-run)します。
-2. MyHeritageの家系図で今いる人を確認し、[人](/domains/people)に追加します。MyHeritageからのインポートはないため、短い一覧から始めるとよいでしょう。
-3. 人物同士を結び付けると[家系図](/domains/people)が描かれます。
-4. 古い家族写真は日付と場所を付けて[思い出](/domains/memories)に入れます。ファイル本体はLifeWellのサーバーではなく自分のGoogle Driveに保存されます。
-5. 記録の一致候補やDNAの結果はMyHeritageに残します。
+1. [LifeWellにログイン](/getting-started/first-run)します。
+2. MyHeritageの家系図を見ていき、今いる人に印を付けます。その人たちを[人物](/domains/people)に追加してください。MyHeritageから取り込めるものはないので、まず短い一覧から始めてください。
+3. それぞれの人が自分とどういう関係かを選ぶと、[家系図](/domains/people)が自動で描かれます。
+4. 古い家族写真は、日付と場所を添えて[思い出](/domains/memories)に入れます。ファイルそのものは、LifeWellのサーバーではなく、自分のGoogle Driveに残ります。
+5. 照合の結果、資料の手がかり、DNAの結果は、MyHeritageに残ります。
 
-## 両者の機能
+## 二つを並べると
 
 | 機能 | LifeWell | MyHeritage |
 |---|---|---|
-| 家系図を描く | あり | あり（<a href="https://www.myheritage.com/pricing" target="_blank" rel="noopener noreferrer nofollow">出典</a>） |
-| 写真、日付、場所を添えた思い出 | あり | 一部あり（<a href="https://www.myheritage.com/pricing" target="_blank" rel="noopener noreferrer nofollow">出典</a>） |
-| Androidアプリ | あり | 一部あり（<a href="https://www.myheritage.com/pricing" target="_blank" rel="noopener noreferrer nofollow">出典</a>） |
-| ずっと無料で使えるプラン | あり | あり（<a href="https://www.myheritage.com/pricing" target="_blank" rel="noopener noreferrer nofollow">出典</a>） |
+| 家系図を描ける | あり | あり（<a href="https://www.myheritage.com/pricing" target="_blank" rel="noopener noreferrer nofollow">相手のページ</a>） |
+| 写真・日付・場所を付けて残す思い出 | あり | 一部あり（<a href="https://www.myheritage.com/pricing" target="_blank" rel="noopener noreferrer nofollow">相手のページ</a>） |
+| Androidアプリ | あり | 一部あり（<a href="https://www.myheritage.com/pricing" target="_blank" rel="noopener noreferrer nofollow">相手のページ</a>） |
+| ずっと無料で使えるプラン | あり | あり（<a href="https://www.myheritage.com/pricing" target="_blank" rel="noopener noreferrer nofollow">相手のページ</a>） |
 
-MyHeritageの価格ページには、人物ごとの記録、声での入力、共有リンク、予定、健康記録、メモ、データのダウンロード、家族向けプランへの記載がありませんでした。
+MyHeritageの料金ページは、一人ひとりの記録、声での記録、共有リンク、予定、健康の記録、メモ、データのダウンロード、家族向けのプランを扱っていませんでした。
 
-LifeWellの家系図は画面で表示でき、印刷はできません。
+LifeWellは、家系図を画面に表示し、印刷はできません。
 
-## MyHeritageの年額プラン
+## MyHeritageの年払いのプラン
 
-| プラン | 価格 | 出典 |
+| プラン | 料金 | 出典 |
 |---|---|---|
-| Free | 無料（家系図は最大250人） | <a href="https://www.myheritage.com/pricing" target="_blank" rel="noopener noreferrer nofollow">出典</a> |
-| Premium | 年額$129（初年度$89。家系図は最大2,500人） | <a href="https://www.myheritage.com/pricing" target="_blank" rel="noopener noreferrer nofollow">出典</a> |
-| PremiumPlus | 年額$209（初年度$149） | <a href="https://www.myheritage.com/pricing" target="_blank" rel="noopener noreferrer nofollow">出典</a> |
-| Data | 年額$189（初年度$129） | <a href="https://www.myheritage.com/pricing" target="_blank" rel="noopener noreferrer nofollow">出典</a> |
-| Complete | 年額$299（初年度$199） | <a href="https://www.myheritage.com/pricing" target="_blank" rel="noopener noreferrer nofollow">出典</a> |
-| Omni | 年額$399（初年度$239） | <a href="https://www.myheritage.com/pricing" target="_blank" rel="noopener noreferrer nofollow">出典</a> |
+| Free | 無料（家系図は250人まで） | <a href="https://www.myheritage.com/pricing" target="_blank" rel="noopener noreferrer nofollow">相手のページ</a> |
+| Premium | 年$129（初年度$89。家系図は2,500人まで） | <a href="https://www.myheritage.com/pricing" target="_blank" rel="noopener noreferrer nofollow">相手のページ</a> |
+| PremiumPlus | 年$209（初年度$149） | <a href="https://www.myheritage.com/pricing" target="_blank" rel="noopener noreferrer nofollow">相手のページ</a> |
+| Data | 年$189（初年度$129） | <a href="https://www.myheritage.com/pricing" target="_blank" rel="noopener noreferrer nofollow">相手のページ</a> |
+| Complete | 年$299（初年度$199） | <a href="https://www.myheritage.com/pricing" target="_blank" rel="noopener noreferrer nofollow">相手のページ</a> |
+| Omni | 年$399（初年度$239） | <a href="https://www.myheritage.com/pricing" target="_blank" rel="noopener noreferrer nofollow">相手のページ</a> |
 
-LifeWellの料金は[プランページ](https://lifewellapp.com/plans)をご覧ください。
+LifeWellについては、[プランのページ](https://lifewellapp.com/plans)をご覧ください。
 
-初年度の価格はMyHeritage自身の特別価格です。<a href="https://www.myheritage.com/" target="_blank" rel="noopener noreferrer nofollow">MyHeritageのWebサイト</a>で確認してください。
+初年度の料金は、MyHeritage自身の提供価格です。ここで確かめてください：<a href="https://www.myheritage.com/" target="_blank" rel="noopener noreferrer nofollow">MyHeritageのサイト</a>。

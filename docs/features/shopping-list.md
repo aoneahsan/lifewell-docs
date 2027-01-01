@@ -1,6 +1,6 @@
 ---
-title: "The shopping list from meals and recipes"
-description: "A shopping list built from your meal plan, a saved meal or recipe, or written by hand, ticked off in the shop and shared as plain text that needs no account."
+title: "The shopping list from your meal plan"
+description: "A shopping list built from the meals you planned for the week, with what you add by hand, ticked off in the shop and shared as plain text that needs no account."
 keywords: [lifewell shopping list, meal planner shopping list, share shopping list]
 topics: [features, everyday, health]
 sidebar_position: 9
@@ -9,19 +9,25 @@ sidebar_label: "The shopping list"
 
 # The shopping list
 
-Reachable from the food and meals area, `/diet-plan`.
+**Build a shopping list from the plan** stands with the week in the food and meals area, `/diet-plan`. Each week has its
+own list.
 
 ## Where a list comes from
 
-- **From the meal planner.** Plan a week and the ingredients become a list.
-- **From a saved meal or a recipe.**
-- **By hand**, for the things no planner knows about.
+- **From the meal planner.** Every meal planned for the week is on it, and one planned three times is one line with
+  *× 3* beside it. LifeWell keeps what you eat, not instructions for cooking it, so a meal is not split into its
+  ingredients.
+- **By hand**, for the things no planner knows about, once at least one meal is planned. **Remove** takes such a line off
+  again. A line from a meal goes when the meal does.
 
-Items can be ticked off in the shop. The list is yours and stays in your record until you clear it.
+A line you tick moves to *In the basket*, and you can untick it. Change a meal and the list recounts; anything already
+ticked stays ticked, and what you added by hand stays too. Each tick is saved to your account, and that needs a
+connection. If the shop has no signal, copy the list before you go.
 
 ## Getting it out of the app
 
-Two ways, and which one you get is decided when you press the button rather than when the page loads:
+**Copy the list** puts it on the clipboard. **Share** opens one of two things, decided when you press the button rather
+than when the page loads:
 
 | Where | What happens |
 |---|---|

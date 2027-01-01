@@ -1,39 +1,39 @@
 ---
 sidebar_position: 29
 title: Переход с MyChart на LifeWell
-description: "Как перейти с MyChart на LifeWell, чем они различаются и сколько стоят. Проверено 26 ноября 2026 г. MyChart показывает карту одной клиники на Epic; LifeWell хранит вашу собственную."
+description: "Как перейти с MyChart на LifeWell и сколько стоят оба. Проверено 31 декабря 2026 г. MyChart — карта одной клиники на Epic; LifeWell — ваши записи."
 topics: [comparison]
 last_update:
-  date: 2026-12-22
+  date: 2026-12-31
   author: Команда LifeWell
 ---
 
 # Переход с MyChart на LifeWell
 
-MyChart — портал пациента больницы или клиники, которая использует Epic. Там появляются результаты анализов, лекарства, счета и сообщения именно этой клиники.
+MyChart — портал пациента, который предлагает ваша больница или клиника, если она работает на Epic. Туда приходят результаты анализов, лекарства, счета и сообщения от этой клиники.
 
-LifeWell — журнал, который ведёте вы сами, независимо от клиники, рядом со сведениями о людях и воспоминаниями вашей жизни.
+LifeWell — это записи, которые вы ведёте своими руками, обо всех клиниках сразу и рядом с людьми и воспоминаниями вашей жизни.
 
-Последняя проверка: 26 ноября 2026 г. Сравнение: [LifeWell и MyChart](https://lifewellapp.com/compare/mychart).
+Последняя проверка: 31 декабря 2026 г. Посмотреть оба: [LifeWell и MyChart](https://lifewellapp.com/compare/mychart).
 
-## Своя копия рядом с MyChart
+## Как вести свои записи рядом с MyChart
 
-1. Сохраните MyChart. Данные от клиники поступают от неё; LifeWell к MyChart не подключается.
+1. Оставьте MyChart. То, что присылает клиника, приходит туда, а LifeWell к нему не подключается.
 2. [Войдите в LifeWell](/getting-started/first-run).
-3. Результаты, которые хотите сохранить, внесите в результаты анализов, а действующие лекарства — в список лекарств раздела [«Здоровье»](/domains/health).
-4. Добавьте каждый визит как [встречу](/features/calendar-and-appointments) со списком вопросов, которые хотите задать.
-5. Если вы ведёте записи о лечении ребёнка, его лекарства хранятся отдельно от взрослых доз. LifeWell не даёт медицинских советов.
+3. Результаты, которые хотите сохранить, перепишите на страницу «Результаты анализов», а лекарства, которые принимаете сейчас, — на страницу «Лекарства»: обе в разделе [Здоровье](/domains/health).
+4. Каждый визит записывается как [встреча](/features/calendar-and-appointments), а вопросы, которые вы собираетесь задать, — в списке к ней.
+5. Если вы ведёте лечение ребёнка, выберите его у каждого лекарства в поле *Кто принимает*, и оно останется в его записях, а не в ваших. LifeWell не даёт медицинских советов.
 
 ## MyChart и LifeWell
 
 | Возможность | LifeWell | MyChart |
 |---|---|---|
-| Доступ к странице человеку без учётной записи | Да | Частично (<a href="https://www.mychart.org/l/en-us/" target="_blank" rel="noopener noreferrer nofollow">страница сервиса</a>) |
-| Встречи с напоминанием | Да | Частично (<a href="https://www.mychart.org/l/en-us/" target="_blank" rel="noopener noreferrer nofollow">страница сервиса</a>) |
-| Хранение лекарств, состояний и результатов | Да | Да (<a href="https://www.mychart.org/l/en-us/" target="_blank" rel="noopener noreferrer nofollow">страница сервиса</a>) |
-| Приложение Android | Да | Частично (<a href="https://www.mychart.org/l/en-us/" target="_blank" rel="noopener noreferrer nofollow">страница сервиса</a>) |
-| Один план для семьи | Да | Частично (<a href="https://www.mychart.org/l/en-us/" target="_blank" rel="noopener noreferrer nofollow">страница сервиса</a>) |
+| Поделиться страницей с тем, у кого нет аккаунта | Да | Частично (<a href="https://www.mychart.org/l/en-us/" target="_blank" rel="noopener noreferrer nofollow">страница продукта</a>) |
+| Встречи с напоминанием | Да | Частично (<a href="https://www.mychart.org/l/en-us/" target="_blank" rel="noopener noreferrer nofollow">страница продукта</a>) |
+| Лекарства, заболевания и результаты анализов | Да | Да (<a href="https://www.mychart.org/l/en-us/" target="_blank" rel="noopener noreferrer nofollow">страница продукта</a>) |
+| Приложение для Android | Да | Частично (<a href="https://www.mychart.org/l/en-us/" target="_blank" rel="noopener noreferrer nofollow">страница продукта</a>) |
+| Один план на всю семью | Да | Частично (<a href="https://www.mychart.org/l/en-us/" target="_blank" rel="noopener noreferrer nofollow">страница продукта</a>) |
 
-На странице MyChart не было указано цены, отдельного журнала для каждого человека, семейного дерева, записи голосом, воспоминаний, заметок, скачивания данных или бесплатного плана.
+На странице MyChart не было цены и ничего не сказано о записях о каждом человеке, семейном дереве, воспоминаниях, вводе голосом, заметках, скачивании своих данных и бесплатном плане.
 
-Сайт MyChart: <a href="https://www.mychart.org/l/en-us/" target="_blank" rel="noopener noreferrer nofollow">mychart.org</a>.
+Сайт самого MyChart: <a href="https://www.mychart.org/l/en-us/" target="_blank" rel="noopener noreferrer nofollow">mychart.org</a>.

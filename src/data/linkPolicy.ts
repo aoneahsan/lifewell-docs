@@ -28,6 +28,9 @@ export function isOwnedDestination(href: string, releasedElsewhere: readonly str
   const url = new URL(href);
   return isOnOwnHost(url) || releasedElsewhere.some((value) => {
     const owned = new URL(value);
-    return owned.origin === url.origin && (owned.pathname === '/' || url.pathname === owned.pathname || url.pathname.startsWith(`${owned.pathname.replace(/\/$/, '')}/`));
+    /* On Google Play every app has the same path: only its `id` says whose page it is. */
+    const app = owned.searchParams.get('id');
+    return owned.origin === url.origin && (app === null || app === url.searchParams.get('id')) &&
+      (owned.pathname === '/' || url.pathname === owned.pathname || url.pathname.startsWith(`${owned.pathname.replace(/\/$/, '')}/`));
   });
 }

@@ -1,7 +1,7 @@
 ---
-title: "Le panneau d’administration : rôles, limites et journal"
-description: Dix écrans, trois rôles, un journal d’audit auquel personne ne peut écrire directement, et des réglages qui changent les limites des offres et le parrainage sans nouvelle version.
-keywords: [administration LifeWell, panneau d’administration, journal d’audit, modération, gestion des comptes]
+title: "Le panneau d’administration : rôles, limites et journal"
+description: Onze écrans, trois rôles, un journal d’audit où personne n’écrit directement, et de quoi changer limites et parrainage sans nouvelle version.
+keywords: [administration LifeWell, panneau d’administration, administration de la plateforme, journal d’audit, modération, gestion des comptes]
 topics: [admin]
 sidebar_position: 9
 sidebar_label: "Le panneau d’administration"
@@ -9,68 +9,71 @@ sidebar_label: "Le panneau d’administration"
 
 # Le panneau d’administration
 
-`/admin` ne fait pas partie du produit utilisé par les membres. Il est documenté ici parce qu’il détermine des choses qu’ils ressentent : limites des offres, résultats de la modération et informations qu’une personne chargée de l’administration peut voir sur un compte.
+`/admin`. Ce n’est pas une partie du produit que les membres utilisent. Elle est décrite ici parce qu’elle décide de choses qu’ils ressentent — les limites des offres, l’issue de la modération, et ce qu’une personne de l’administration peut voir ou non d’un compte.
 
-## Trois rôles \{#the-three-roles}
+## Les trois rôles \{#the-three-roles}
 
 | Rôle | Accès |
 |---|---|
-| **Modérateur** | File de modération en lecture seule et listes accessibles au personnel |
-| **Administrateur** | Tous les éléments ci-dessous |
-| **Superadministrateur** | Les mêmes, plus l’attribution des rôles |
+| **Modérateur** | La file de modération, en lecture. Aucun autre écran du panneau |
+| **Administrateur** | Tout ce qui suit |
+| **Superadministrateur** | La même chose, et en plus le droit de nommer un administrateur ou de lui retirer ce rôle |
 
-Lire la file de modération et y prendre une décision sont **deux autorisations distinctes**. Un modérateur peut traiter la file sans trancher. Ajouter un rôle en lui donnant immédiatement le pouvoir de masquer des publications laisserait une personne non examinée décider de ce que les autres peuvent dire.
+Lire la file de modération et y répondre sont **deux permissions distinctes, et c’est voulu**. Un modérateur peut lire la file, mais pas trancher. Ajouter un rôle et lui donner dans le même changement le pouvoir de masquer des publications, voilà comment un rôle que personne n’a examiné finit par décider de ce que les autres peuvent dire.
 
-## Dix écrans \{#the-ten-screens}
+## Les onze écrans \{#the-ten-screens}
 
 | Écran | Rôle |
 |---|---|
 | `/admin` | Vue d’ensemble |
-| `/admin/users` | Lister les comptes, attribuer ou retirer un rôle, suspendre, rétablir, supprimer ou modifier les limites d’un compte |
-| `/admin/plans` | Créer, modifier ou retirer une offre ; régler une demande de plan ; accorder une offre jusqu’à une date ; gérer modes de paiement, correspondance des produits Play et achats effectués par un appareil |
-| `/admin/moderation` | File des signalements et décision pour chacun |
-| `/admin/verifications` | Vérifications dans les registres professionnels : approuver ou refuser |
-| `/admin/inbox` | Messages de participation |
-| `/admin/announcements` | Rédiger, publier et retirer des annonces, y compris pour d’autres produits |
-| `/admin/content` | Catalogue de bien-être et types de suivis système |
-| `/admin/settings` | Réglages de la plateforme, maintenance, indicateurs de fonctions, deux interrupteurs de paiement, chiffres du parrainage et adresse de contact |
-| `/admin/audit` | Journal d’audit |
+| `/admin/users` | Lister les comptes, donner ou retirer un rôle, changer d’offre, suspendre, rétablir, supprimer, fixer des limites propres à un compte |
+| `/admin/plans` | Créer, modifier ou retirer une offre ; traiter une déclaration de paiement ; accorder une offre jusqu’à une date, ou par un lien ; les places Family ; les moyens de paiement ; ce qui a été acheté par carte et sur un appareil |
+| `/admin/moderation` | La file des signalements et la décision pour chacun ; les invitations envoyées par les membres ; la révocation d’un lien partagé |
+| `/admin/verifications` | Les vérifications dans les registres professionnels, les cartes d’identité des membres, et celles que des personnes ont ajoutées pour quelqu’un d’autre |
+| `/admin/inbox` | Les messages du formulaire Participer |
+| `/admin/announcements` | Rédiger, publier et terminer des annonces, y compris des promotions pour d’autres produits |
+| `/admin/content` | Le catalogue de bien-être et les types de suivi du système |
+| `/admin/settings` | Les paramètres de la plateforme, le mode maintenance, les fonctions à activer ou non, les deux interrupteurs de paiement, les chiffres du parrainage, la durée d’attente d’une demande de consultation, l’adresse de contact |
+| `/admin/releases` | La version que chacun doit installer, et pourquoi |
+| `/admin/audit` | Le journal d’audit |
 
-Chacune des trente-deux opérations administratives derrière ces écrans refuse un compte ordinaire. La vérification consiste à les exécuter comme une personne sans rôle d’administration, pas seulement à lire le code.
+Chaque opération d’administration derrière ces écrans refuse un compte ordinaire, et c’est le serveur qui refuse, pas l’écran.
 
 ## Ce qu’un administrateur ne peut pas voir \{#what-an-administrator-cannot-see}
 
-**Votre dossier.** Les listes et détails de comptes renvoient un ensemble limité de colonnes, sans aucune colonne de santé. Administrer un compte ne signifie jamais lire son journal personnel.
+**Votre dossier.** La liste des comptes et le détail d’un compte ne renvoient que des colonnes autorisées, et aucune colonne de santé n’y figure. Administrer un compte, ce n’est jamais lire un journal.
 
-Deux autres limites délibérées :
+Ce qu’un administrateur voit, c’est ce qui a été remis pour être examiné : une publication signalée, un reçu de paiement, les photos d’une carte d’identité. Chaque ouverture d’une carte ou d’un reçu est inscrite au journal d’audit. Un lien partagé n’y est connu que par les huit premiers caractères de son adresse : personne ne peut donc l’ouvrir depuis le panneau.
 
-- **Le jeton d’achat Google Play et le reçu brut** ne figurent pas parmi les colonnes lisibles par le panneau. L’un est un identifiant auprès de Google, l’autre un reçu complet ; aucun ne répond à la question « quand cette période prend-elle fin ? »
-- **Les parrainages ne peuvent pas être listés.** La seule règle de lecture limite une personne à ses propres lignes. Un administrateur ne peut donc pas les parcourir. C’est une véritable limite : le panneau ne permet actuellement pas de repérer un réseau de parrainages abusifs.
+Deux autres angles morts, voulus eux aussi :
+
+- **Le jeton d’un achat Google Play et le reçu brut** ne font pas partie des colonnes que le panneau peut lire. L’un est une clé active auprès de Google ; l’autre est le reçu entier, et aucun des deux ne répond à la question *quand cela prend-il fin ?*
+- **Les parrainages ne peuvent pas du tout être listés.** La seule règle de lecture limite chaque personne à ses propres lignes : un administrateur ne peut donc pas les parcourir.
 
 ## Journal d’audit \{#the-audit-log}
 
-`/admin/audit`. Seules les fonctions serveur qui effectuent une action y ajoutent des lignes. Personne n’a de droit direct d’insertion, de modification ou de suppression : un auteur capable d’écrire dans son propre journal pourrait le falsifier, et s’il pouvait l’effacer, ce ne serait plus un journal.
+`/admin/audit`. Les lignes y arrivent **uniquement** par les fonctions du serveur qui effectuent une action. Personne n’a de permission d’insertion, de modification ni de suppression — un journal que l’auteur d’une action peut écrire est un journal qu’il peut falsifier, et un journal qu’il peut effacer n’est pas un journal.
 
-Deux conséquences :
+Deux conséquences à noter :
 
-- La suppression d’un compte inscrit **d’abord** la ligne d’audit et refuse de continuer si l’écriture échoue.
-- Les lignes d’audit subsistent après le compte qu’elles décrivent. Elles nomment une action, pas le contenu du dossier concerné.
+- Supprimer un compte inscrit **d’abord** la ligne d’audit, et la suppression est refusée si cette écriture échoue.
+- Les lignes d’audit survivent au compte qu’elles décrivent. Elles nomment une action, pas l’élément du dossier sur lequel elle a porté.
 
-## Effets visibles pour les membres \{#things-the-panel-does-that-a-member-feels}
+## Ce que fait le panneau et que les membres ressentent \{#things-the-panel-does-that-a-member-feels}
 
-- **Les limites des offres sont des lignes, pas du code.** Elles peuvent changer sans nouvelle version, et une offre s’ajoute par une insertion. Le panneau refuse d’enregistrer une offre payante moins avantageuse que Free ; la base le vérifie dans la même transaction.
-- **Une attribution d’offre porte une date de fin et une raison.** Une attribution déjà expirée est refusée, car elle serait invisible partout sans produire d’erreur.
-- **Chaque décision de modération comporte une note.** L’auteur et la personne qui a signalé lisent chacun la version qui les concerne.
-- **Une vérification nomme le registre consulté.** Une affirmation sans registre ne peut être que refusée.
-- **Une dérogation aux limites d’un compte comporte une note.** Sans explication, personne n’oserait la retirer.
+- **Les limites des offres sont des lignes, pas du code.** Une limite peut changer sans nouvelle version, et une offre peut s’ajouter de même. Le panneau refuse d’enregistrer une offre payante moins avantageuse que Free, et cette vérification a lieu dans la base de données, dans la même transaction.
+- **Une offre accordée porte une date de fin et un motif**, et une offre dont la date est déjà passée est refusée, car elle serait invisible sur chaque écran et ne signalerait aucune erreur.
+- **Une décision de modération porte toujours un motif écrit.** Il est conservé avec le signalement et dans le journal d’audit.
+- **Une vérification nomme le registre consulté**, et une demande qui n’en nomme aucun ne peut être que refusée.
+- **Une dérogation sur un compte porte une note**, car personne n’ose retirer une dérogation que personne ne peut expliquer.
 
-## Deux commandes aux effets plus limités qu’il n’y paraît \{#two-controls-that-do-less-than-they-look-like}
+## Deux commandes qui font moins qu’il n’y paraît \{#two-controls-that-do-less-than-they-look-like}
 
-Ces limites figurent ici, là où elles seront lues :
+Mieux vaut le dire ici que l’enfouir, car il est facile de leur prêter plus d’effet qu’elles n’en ont :
 
-- **Désactiver un indicateur de fonction ne bloque aucune écriture.** Cela retire l’entrée du menu et l’écran ; c’est une présentation, pas une protection.
-- **Le mode maintenance est un avis, pas une frontière d’accès.** Il modifie l’affichage, mais ne ferme pas la base de données.
+- **Une fonction désactivée ne bloque aucune écriture.** Son entrée de menu et son écran disparaissent. C’est de la présentation, jamais une protection.
+- **Le mode maintenance est une politesse, pas une barrière.** Il change ce que le produit montre ; il ne ferme pas la base de données.
 
-## Une action sans écran \{#the-one-thing-with-no-screen}
+## La seule chose sans écran \{#the-one-thing-with-no-screen}
 
-Annuler un parrainage est une fonction serveur sans interface ; l’opération se fait directement dans la base. Elle exige une raison : sans explication, personne n’oserait revenir sur cette annulation.
+Annuler un parrainage est une fonction du serveur sans interface : cela se fait donc directement dans la base de données. Elle refuse sans motif — personne n’ose revenir sur une annulation que personne ne peut expliquer.

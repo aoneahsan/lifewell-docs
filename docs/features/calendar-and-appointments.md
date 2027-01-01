@@ -1,6 +1,6 @@
 ---
 title: Calendar and appointments
-description: "Keep dated events and appointments in one calendar, with a checklist on each appointment for the questions you meant to ask and the results to collect."
+description: "One calendar for appointments, reminders, birthdays, cycle days and medication, with the questions you meant to ask at an appointment and what came of it."
 keywords: [lifewell calendar, appointment tracker, appointment checklist, health appointments]
 topics: [features, everyday]
 sidebar_position: 1
@@ -10,35 +10,57 @@ sidebar_position: 1
 
 ## The calendar
 
-`/calendar` is a month view over everything dated in your record. It is one calendar rather than a medical
-one beside a personal one, because the week does not arrive in two halves.
+`/calendar` is a month view of appointments, reminders, birthdays, cycle days and medication. It is one calendar
+rather than a medical one beside a personal one, because the week does not arrive in two halves. On a phone, the next
+three days take the place of the month.
+
+**Add something** makes an entry, with a repeat if it happens again every day, week, month or year. Birthdays come from
+your people list, a child's milestones from their own record and doses from your medicines, so you do not type them
+twice. An expected period is an estimate from your last six cycles, not a fact.
 
 ## Appointments
 
-`/appointments` is the same events, listed rather than gridded, and filtered to the ones that are
-appointments.
+`/appointments` holds only the appointments: the next 400 days, nearest first. The calendar tells you what is on a day;
+this tells you how ready you are.
 
-An appointment carries:
+An open appointment carries:
 
-- when and where it is;
-- who it is with;
-- **a checklist** — the questions you meant to ask, and the results you meant to bring home.
+- when and where it is, and who it is with;
+- **What you meant to ask** and **What to take with you**, two lists you can add to and tick;
+- **Notes**, for anything else you want in front of you on the day. A bulleted list in the notes becomes the questions
+  to ask.
 
-The checklist is the part that is usually written on the back of an envelope and lost between the car park
-and the consulting room. It stays with the appointment afterwards, so the answer sits next to the question.
+The lists are the part that is usually written on the back of an envelope and lost between the car park and the
+consulting room. They stay with the appointment afterwards, beside what came of it.
+
+## Afterwards
+
+From the day of the appointment on, **Write up afterwards** opens one field, **What came of it**. Only you see this:
+not somebody you share your calendar with, not the calendar feed, not the API and not a webhook.
+[Search](./search.md) finds it.
+
+Past appointments from the last 400 days are folded away at the end of `/appointments`.
+
+## Changing an entry, or deleting it
+
+**Edit** changes any part of an entry. One that repeats changes on every date, and its dates share one write-up.
+
+**Delete it** asks first. The entry is gone for good, with everything you wrote on it, and one that repeats goes with
+every date, the past ones too.
+
+LifeWell did not book any of these and cannot change them. Moving an appointment means telephoning whoever holds it, and
+then changing the date here yourself.
 
 ## Reminders
 
 The form offers a reminder one hour before a timed appointment. On Android, a device alert can arrive when
-notifications are available and allowed. On the web, the appointment is saved but the browser cannot alert
-you after the tab is closed. See [Reminders](./reminders.md).
+notifications are available and allowed. The web saves the event without a device alert. See [Reminders](./reminders.md).
 
 ## What is in the export
 
-Calendar events export as **Calendar**, and their checklists as **Appointment notes**. Both appear in JSON
-and CSV exports; appointment notes are not in the PDF summary. Events are dated, so narrowing the date
-range on an export narrows them. See
-[the export format](../reference/export-format.md).
+Calendar entries export as **Calendar**, with their notes and what came of them. The two lists export as **Appointment
+notes**. Both appear in JSON and CSV exports; the lists are not in the PDF summary. Entries are dated, so narrowing the
+date range on an export narrows them. See [the export format](../reference/export-format.md).
 
 ## What this is not
 

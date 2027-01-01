@@ -1,18 +1,18 @@
 ---
 sidebar_position: 1
-title: दूसरे ऐप से LifeWell पर आएँ
-description: "32 फ़ैमिली ट्री, ऑर्गनाइज़र और हेल्थ रिकॉर्ड प्रोडक्ट से LifeWell पर आने की कदम-दर-कदम गाइड, हर एक उसी प्रोडक्ट के अपने पेजों से बनी और तारीख़ के साथ।"
+title: किसी दूसरे ऐप से LifeWell पर आना
+description: "परिवार वृक्ष, जीवन सँभालने और स्वास्थ्य रिकॉर्ड के 32 ऐप से LifeWell पर आने के चरण, हर पेज उसी उत्पाद के अपने पेजों से और जाँच की तारीख़ के साथ।"
 topics: [comparison]
 last_update:
   date: 2026-11-26
   author: LifeWell टीम
 ---
 
-# दूसरे ऐप से LifeWell पर आएँ
+# किसी दूसरे ऐप से LifeWell पर आना
 
-**अभी जो उत्पाद इस्तेमाल करते हैं उसे चुनें और उसके चरण अपनाएँ।** हर मार्गदर्शिका में दिए तथ्य उस उत्पाद के अपने पेजों से लिए गए हैं और उनकी जाँच की तारीख़ दर्ज है। साथ-साथ तुलना [तुलना केंद्र](https://lifewellapp.com/compare) पर है।
+**अभी जो ऐप इस्तेमाल में है, उसे चुनें और उसके चरणों पर चलें।** हर पेज की बातें उसी उत्पाद के अपने पेजों से ली गई हैं, और साथ में जाँच की तारीख़ लिखी है। आमने-सामने की तुलना [तुलना वाले पेज](https://lifewellapp.com/compare) पर है।
 
-## पारिवारिक यादें और परिवार वृक्ष
+## परिवार की यादें और परिवार वृक्ष \{#family-memories-and-family-tree}
 
 - [FamilySearch](/compare/familysearch)
 - [Ancestry](/compare/ancestry)
@@ -26,7 +26,7 @@ last_update:
 - [Journey](/compare/journey)
 - [Tinybeans](/compare/tinybeans)
 
-## अपनी ज़िंदगी के लोग और दिन व्यवस्थित रखें
+## जीवन के लोग और दिन, सलीके से \{#the-people-and-days-of-your-life-organised}
 
 - [Monica](/compare/monica)
 - [Mesh](/compare/mesh)
@@ -40,7 +40,7 @@ last_update:
 - [Any.do](/compare/any-do)
 - [Obsidian](/compare/obsidian)
 
-## स्वास्थ्य रिकॉर्ड और अपॉइंटमेंट
+## स्वास्थ्य रिकॉर्ड और मुलाक़ातें \{#health-records-and-appointments}
 
 - [Medisafe](/compare/medisafe)
 - [MyTherapy](/compare/mytherapy)

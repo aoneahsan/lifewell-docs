@@ -1,6 +1,6 @@
 ---
 title: "Appearance: theme, colour, text and motion"
-description: One icon and one panel for theme, colour, corner radius, density, text size, typeface, surface style and motion. Applied before the first paint.
+description: One icon and one panel for theme, colour, corners, spacing, text size, typeface, panels and motion. Your choice is in place before the first paint.
 keywords: [lifewell theme, dark mode, appearance settings, accessibility text size, reduced motion]
 topics: [concepts, appearance]
 sidebar_position: 5
@@ -13,16 +13,18 @@ One icon in the top bar. One panel. Every appearance setting in it, on every scr
 
 ## The eight settings
 
-| Setting | What it changes |
-|---|---|
-| Theme | Light, dark, or follow the system |
-| Colour | The accent and the neutrals around it |
-| Corner radius | How rounded everything is |
-| Density | How much room each row takes |
-| Text size | The whole type scale, not just body text |
-| Typeface | The font the app is set in |
-| Surface style | How panels sit against the page |
-| Motion | Full, or reduced |
+| Setting | Choices | What it changes |
+|---|---|---|
+| **Theme** | Dark, Light, System | Dark or light, or whichever your device is set to |
+| **Colour** | Dusk, Ocean, Moss | The accent and the neutrals around it |
+| **Corners** | Square, Slight, Soft, Round | How rounded everything is |
+| **Spacing** | Cozy, Comfortable, Roomy | How much room each row takes |
+| **Text size** | Small, Medium, Large | The whole type scale, not just body text |
+| **Typeface** | Editorial, Plain | The font the app is set in. Both are already on your device |
+| **Panels** | Solid, Translucent | How panels sit against the page |
+| **Motion** | System, Full, Reduced | How much moves |
+
+Changes apply as you make them, and **Reset to defaults** is at the foot of the panel.
 
 ## Applied before the first paint
 
@@ -37,17 +39,17 @@ failure mode the single control exists to prevent.
 
 **Motion never carries meaning.** Reduced motion removes animation without removing information.
 
-The setting holds a resolved value rather than the word *system*, and that detail matters: a bare
+*System* follows your device. The page is given the answer rather than the word *System*, and that detail matters: a bare
 `prefers-reduced-motion` media query would beat any setting, so somebody whose operating system asks for
-reduced motion could not choose full motion in the app. Resolving it once means *full* means full.
+reduced motion could not choose full motion in the app. Resolving it once means *Full* means full.
 
 ## Where it is kept
 
-Your choices are kept on this device. When **Carry my appearance across devices** is on in the same panel,
-they are also saved to your account and can follow you to another signed-in device. Turn it off if you want a
-different appearance on your laptop and phone; that device keeps its own choice.
+Your choices are kept on this device. While **Carry my appearance across devices** is on, in **Settings → Preferences**,
+they follow your account too: change one on a device and the others match the next time they open. It starts on. Turn it
+off if you want a different appearance on your laptop and phone, and each device keeps its own.
 
 ## Contrast and targets
 
 AA contrast and a 44-pixel minimum touch target are the floors every screen is built to, along with visible
-focus, full keyboard operation and a layout that holds from 320 to 1920 pixels wide.
+focus, full keyboard operation and a layout that holds from 320 to 2560 pixels wide.

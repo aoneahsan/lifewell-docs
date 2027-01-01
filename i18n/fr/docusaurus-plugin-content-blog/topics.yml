@@ -16,7 +16,7 @@ docs:
 release:
   label: Version
   permalink: /release
-  description: Nouvelles versions de LifeWell sur le Web, Android et dans l’extension de navigateur.
+  description: Nouvelles versions de LifeWell sur le Web et Android.
 
 privacy:
   label: Confidentialité

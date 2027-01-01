@@ -1,7 +1,7 @@
 ---
 title: プラットフォームごとの提供内容
-description: "LifeWell のホワイトラベルライセンスでウェブと Android に届くもの。あなたのドメイン、名前、ロゴ、色、ホスティングと更新、そして私たちが必要とするもの。"
-keywords: [lifewell white-label web app, lifewell white-label android, white-label ios, プラットフォーム]
+description: "ホワイトラベルのライセンスで、ウェブとAndroidに届くもの。ドメイン、名前、ロゴ、色、ホスティング、アップデートと、用意していただくもの。"
+keywords: [lifewell white-label web app, lifewell white-label android, white-label ios, ホワイトラベル]
 topics: [white-label]
 sidebar_position: 2
 last_update:
@@ -11,26 +11,26 @@ last_update:
 
 # プラットフォームごとの提供内容
 
-ライセンスが対象とするのは、料金を支払ったプラットフォームです。現在公開されているのは2つで、提供対象もその2つです。
+ライセンスの対象は、支払い済みのプラットフォームです。LifeWellが今出しているのは二つで、提供しているのも、その二つだけです。
 
 ## ウェブアプリ
 
-- 組織のドメインで公開するLifeWell。証明書の発行と更新は私たちが行います。
-- すべての画面、ブラウザーのタブ、ログインページ、送信メールに組織の名前、ロゴ、色を使います。
-- 更新期間中のホスティング、公開、すべての更新。
+- 指定のドメインから届けるLifeWell。証明書の発行と更新は、私たちが行います。
+- どの画面にも、ブラウザーのタブにも、ログインのページにも、送られるメールにも入る、名前、ロゴ、色。
+- ホスティング、公開の作業、アップデートの期間中のすべてのアップデート。
 
-**用意していただくもの：** ドメインまたはサブドメイン、表示したい名前、ロゴ（SVGを推奨）、色です。
+**用意していただくもの**：ドメイン（お持ちのドメインのサブドメインでもかまいません）、表示する名前、ロゴ（SVGがいちばん向いています）、色。
 
-## AndroidとiOSのアプリ
+## Android・iOSアプリ
 
-- 組織の名前でビルドし、組織**自身の**Google Play開発者アカウントで公開するAndroidアプリ。
-- Apple Developerアカウントを提供するか、その費用を負担していただいた場合に作るiOSビルド。それまでは、モバイルライセンスからAndroid版を提供します。
+- その組織の名前で作り、組織**自身の**Google Playの開発者アカウントで公開するAndroidアプリ。
+- Apple開発者アカウントを用意していただくか、その費用を負担していただいたときに作るiOS版。それまでは、モバイルのライセンスで届くのはAndroidアプリです。
 
-**用意していただくもの：** Google Play開発者アカウントへのアクセス。iOSが必要になった場合は、その後Appleのアカウントも必要です。
+**用意していただくもの**：Google Playの開発者アカウントへのアクセス。iOS版が必要になったら、Appleのアカウントも。
 
-## すべてのライセンス版に含まれるもの
+## ライセンスを受けた、どの版にも
 
-- ライセンスキーと`/.well-known/lifewell-white-label-license.json`のライセンスファイル。誰でも[確認](./verify-a-licence.md)できます。
-- 購入日から6か月間の更新（[更新と期間延長](./updates-and-renewals.md)）。
+- ライセンスキーと、`/.well-known/lifewell-white-label-license.json`に置くライセンスファイル。誰でも[確認](./verify-a-licence.md)できます。
+- 購入の日から6か月のアップデート（[アップデートと更新](./updates-and-renewals.md)）。
 
-プラットフォームごとの料金は[料金ページ](https://lifewellapp.com/white-label/pricing)をご覧ください。
+プラットフォームごとの料金は、[料金のページ](https://lifewellapp.com/white-label/pricing)にあります。

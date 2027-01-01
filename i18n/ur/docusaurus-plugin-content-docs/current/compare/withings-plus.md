@@ -1,47 +1,47 @@
 ---
 sidebar_position: 30
-title: Withings+ سے LifeWell کی طرف
-description: "Withings+ سے LifeWell پر آنے کا طریقہ، فرق اور قیمتیں۔ 2026-12-20 کو جانچ کی گئی۔ Withings+ Withings ترازو اور گھڑیوں کی ریڈنگز کو روزانہ کے اسکور میں بدلتا ہے۔"
+title: "‏Withings+‎ سے LifeWell پر آنا"
+description: "Withings+‎ سے LifeWell پر آنے کا طریقہ اور دونوں کی قیمت، 31 دسمبر 2026 کو جانچی ہوئی۔ Withings+‎ ترازو اور گھڑی کی پیمائشوں سے روز کے اسکور بناتا ہے۔"
 topics: [comparison]
 last_update:
-  date: 2026-12-20
+  date: 2026-12-31
   author: LifeWell کی ٹیم
 ---
 
-# Withings+ سے LifeWell کی طرف
+# Withings+‎ سے LifeWell پر آنا
 
-Withings+، Withings کی وزن ناپنے والی مشینوں اور گھڑیوں کے ساتھ کام کرتا ہے۔ ان کی پیمائشوں سے روزانہ کے اسکور بناتا ہے، صحت کا معاون دیتا ہے اور دور سے طبی ملاقات کے لیے PDF تیار کرتا ہے۔
+Withings+‎ اُس سبسکرپشن کا نام ہے جو Withings کے ترازو اور گھڑیوں کے ساتھ لی جاتی ہے۔ یہ ان کی پیمائشوں سے روز کے اسکور بناتی ہے، صحت کا ایک معاون شامل کرتی ہے، اور ویڈیو ملاقات کے لیے PDF تیار کرتی ہے۔
 
-LifeWell ان لوگوں کے لیے ہے جو ریکارڈ خود لکھتے ہیں اور یہ آلات نہیں رکھتے۔ صحت کو زندگی کے لوگوں اور یادداشتوں کے ساتھ رکھا جاتا ہے۔
+LifeWell اُن کے لیے ہے جو ہاتھ سے اندراج کریں اور جن کے پاس یہ ڈیوائسز نہ ہوں؛ صحت یہاں ان کی زندگی کے لوگوں اور یادوں کے ساتھ رہتی ہے۔
 
-آخری جانچ 2026-12-20 کو ہوئی۔ موازنہ [LifeWell اور Withings+](https://lifewellapp.com/compare/withings-plus) پر ہے۔
+آخری جانچ: 31 دسمبر 2026۔ دونوں کا موازنہ: [LifeWell اور Withings+‎](https://lifewellapp.com/compare/withings-plus)۔
 
-## اگر آلات استعمال کرنا چھوڑ رہے ہیں
+## اگر ڈیوائسز چھوڑنی ہوں \{#if-you-are-moving-off-the-devices}
 
-1. پہلے Withings سے صحت کی PDF رپورٹ ڈاؤن لوڈ کریں، تاکہ پیمائشیں آپ کے پاس رہیں۔
+1. پہلے Withings سے صحت کی رپورٹ کا PDF ڈاؤن لوڈ کریں، تاکہ آپ کی پیمائشیں محفوظ رہیں۔
 2. [سائن اِن کریں](/getting-started/first-run)۔
-3. مطلوبہ پیمائشیں خود درج کریں۔ وزن، بلڈ پریشر اور دل کی دھڑکن کے الگ ٹریکر [صحت](/domains/health) میں ہیں۔ LifeWell مشین یا گھڑی سے کچھ نہیں پڑھتا۔
-4. دور سے طبی ملاقات بھی دوسری ملاقاتوں کی طرح [کیلنڈر](/features/calendar-and-appointments) میں آتی ہے۔
-5. آلات اب بھی استعمال کرتے ہیں تو مفت Withings ایپ برقرار رکھیں۔ LifeWell طبی مشورہ نہیں دیتا۔
+3. جو پیمائشیں اہم ہیں، انہیں ہاتھ سے درج کریں۔ وزن، بلڈ پریشر اور دل کی دھڑکن، ہر ایک کا [صحت](/domains/health) میں اپنا ٹریکر ہے، اور LifeWell کسی ترازو یا گھڑی سے کچھ نہیں پڑھتا۔
+4. ویڈیو ملاقات [کیلنڈر](/features/calendar-and-appointments) پر اسی طرح جاتی ہے جیسے کوئی اور ملاقات۔
+5. ڈیوائسز اب بھی استعمال میں ہیں؟ Withings کی مفت ایپ رہنے دیں۔ LifeWell طبی مشورہ نہیں ہے۔
 
-## Withings+ اور LifeWell
+## Withings+‎ اور LifeWell \{#withings-beside-lifewell}
 
-| سہولت | LifeWell | Withings+ |
+| سہولت | LifeWell | Withings+‎ |
 |---|---|---|
-| دواؤں، طبی حالتوں اور نتائج کا ریکارڈ | ہاں | جزوی طور پر (<a href="https://www.withings.com/us/en/withings-plus" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a>) |
-| اپنا ڈیٹا ڈاؤن لوڈ کرنا | ہاں | جزوی طور پر (<a href="https://www.withings.com/us/en/withings-plus" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a>) |
-| ہمیشہ مفت رہنے والا منصوبہ | ہاں | ہاں (<a href="https://www.withings.com/us/en/withings-plus" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a>) |
-| گھر والوں کے لیے ایک منصوبہ | ہاں | جزوی طور پر (<a href="https://www.withings.com/us/en/withings-plus" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a>) |
+| دواؤں، بیماریوں اور نتائج کا ریکارڈ | ہاں | کسی حد تک (<a href="https://www.withings.com/us/en/withings-plus" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a>) |
+| اپنا ڈیٹا ڈاؤن لوڈ کریں | ہاں | کسی حد تک (<a href="https://www.withings.com/us/en/withings-plus" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a>) |
+| مفت پلان، جو مفت ہی رہتا ہے | ہاں | ہاں (<a href="https://www.withings.com/us/en/withings-plus" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a>) |
+| پورے گھر کے لیے ایک پلان | ہاں | ہاں (<a href="https://www.withings.com/us/en/withings-plus" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a>) |
 
-Withings+ کے صفحے میں ہر شخص کا ریکارڈ، خاندانی شجرہ، یادداشتیں، بول کر اندراج، مشترک لنک، ملاقاتیں، نوٹس یا اینڈرائیڈ ایپ کا ذکر نہیں تھا۔
+Withings+‎ کے صفحے پر ان باتوں کا ذکر نہیں تھا: ہر شخص کا اپنا ریکارڈ، خاندانی شجرہ، یادیں، بول کر اندراج، شیئر کرنے کے لنکس، ملاقاتیں، نوٹس، اور Android ایپ۔
 
-## Withings کی قیمت
+## Withings کی قیمتیں \{#what-withings-charges}
 
-| منصوبہ | قیمت | ماخذ |
+| پلان | قیمت | ماخذ |
 |---|---|---|
-| Withings ایپ | مفت (موازنہ جدول میں مفت سطح دکھائی گئی ہے) | <a href="https://www.withings.com/us/en/withings-plus" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
-| Withings+ | ‎$9.95 ماہانہ (یا ‎$99.50 سالانہ؛ نئے صارفین کے لیے پہلا مہینہ مفت) | <a href="https://www.withings.com/us/en/withings-plus" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
+| Withings ایپ | مفت (موازنے کی جدول میں مفت درجہ دکھایا گیا ہے) | <a href="https://www.withings.com/us/en/withings-plus" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
+| Withings+‎ | ‎$9.95 ماہانہ (یا ‎$99.50 سالانہ؛ نئی سبسکرپشن کا پہلا مہینہ مفت) | <a href="https://www.withings.com/us/en/withings-plus" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
 
-LifeWell کے لیے کوئی آلہ خریدنے کی ضرورت نہیں۔ منصوبے [یہاں](https://lifewellapp.com/plans) ہیں۔
+LifeWell کے لیے کوئی ڈیوائس نہیں خریدنی پڑتی۔ اس کے پلانز: [پلانز کا صفحہ](https://lifewellapp.com/plans)۔
 
-Withings+ کا اپنا صفحہ: <a href="https://www.withings.com/us/en/withings-plus" target="_blank" rel="noopener noreferrer nofollow">Withings+</a>۔
+Withings+‎ کا صفحہ: <a href="https://www.withings.com/us/en/withings-plus" target="_blank" rel="noopener noreferrer nofollow">Withings+‎ کی ویب سائٹ</a>۔

@@ -28,7 +28,7 @@
     "description": "The label of footer link with label=Google Play linking to https://play.google.com/store/apps/details?id=com.aoneahsan.lifewell"
   },
   "link.item.label.All apps": {
-    "message": "全部应用",
+    "message": "所有应用",
     "description": "The label of footer link with label=All apps linking to /apps"
   },
   "link.item.label.Get started": {
@@ -68,7 +68,7 @@
     "description": "The label of footer link with label=The LifeWell project page linking to https://aoneahsan.com/projects/com.aoneahsan.lifewell"
   },
   "link.item.label.Changelog": {
-    "message": "更新日志",
+    "message": "更新记录",
     "description": "The label of footer link with label=Changelog linking to /about/changelog"
   },
   "link.item.label.GitHub": {
@@ -76,7 +76,7 @@
     "description": "The label of footer link with label=GitHub linking to https://github.com/aoneahsan/lifewell-docs"
   },
   "link.item.label.Who builds LifeWell": {
-    "message": "谁创建了 LifeWell",
+    "message": "谁在做 LifeWell",
     "description": "The label of footer link with label=Who builds LifeWell linking to /about/the-developer"
   },
   "link.item.label.Contact the team": {
@@ -84,7 +84,7 @@
     "description": "The label of footer link with label=Contact the team linking to https://lifewellapp.com/contact"
   },
   "link.item.label.Tours and the walkthrough": {
-    "message": "页面导览与操作演示",
+    "message": "页面导览和“LifeWell 怎么用”",
     "description": "The label of footer link with label=Tours and the walkthrough linking to /getting-started/tours-and-walkthrough"
   },
   "link.item.label.Sitemap": {
@@ -92,7 +92,7 @@
     "description": "The label of footer link with label=Sitemap linking to /sitemap"
   },
   "link.item.label.Feed": {
-    "message": "动态",
+    "message": "订阅源",
     "description": "The label of footer link with label=Feed linking to /feed"
   },
   "link.item.label.Blog archive": {
@@ -100,7 +100,7 @@
     "description": "The label of footer link with label=Blog archive linking to /blog/archive"
   },
   "copyright": {
-    "message": "© 2026 LifeWell · LifeWell — 由 <a href=\"https://zaions.com\" target=\"_blank\" rel=\"noopener\">Zaions 团队</a>倾心开发。文档采用 CC BY 4.0 许可。",
+    "message": "© {year} LifeWell · LifeWell — 由 <a href=\"https://zaions.com\" target=\"_blank\" rel=\"noopener\">Zaions 团队</a>用心开发。文档采用 CC BY 4.0 许可。",
     "description": "The footer copyright"
   },
   "logo.alt": {

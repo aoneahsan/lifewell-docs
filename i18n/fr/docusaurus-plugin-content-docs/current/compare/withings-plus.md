@@ -1,10 +1,10 @@
 ---
 sidebar_position: 30
 title: Passer de Withings+ à LifeWell
-description: "Comment passer de Withings+ à LifeWell, ce qui les distingue et ce qu'ils coûtent. Vérifié le 20 décembre 2026. Withings+ transforme les mesures des balances et montres Withings en scores quotidiens."
+description: "Passer de Withings+ à LifeWell, et ce que chacun coûte au 31 décembre 2026. Withings+ tire des scores quotidiens des balances et montres Withings."
 topics: [comparison]
 last_update:
-  date: 2026-12-20
+  date: 2026-12-31
   author: L’équipe LifeWell
 ---
 
@@ -14,7 +14,7 @@ Withings+ complète les balances et les montres Withings. Il transforme leurs me
 
 LifeWell s’adresse aux personnes qui saisissent leurs mesures à la main, sans posséder ces appareils, et gardent leur santé à côté des personnes et des souvenirs de leur vie.
 
-Dernière vérification le 20 décembre 2026. Comparez les deux produits dans [LifeWell et Withings+](https://lifewellapp.com/compare/withings-plus).
+Dernière vérification le 31 décembre 2026. Comparez les deux produits sur [LifeWell et Withings+](https://lifewellapp.com/compare/withings-plus).
 
 ## Si vous cessez d’utiliser ces appareils \{#if-you-are-moving-off-the-devices}
 
@@ -28,20 +28,20 @@ Dernière vérification le 20 décembre 2026. Comparez les deux produits dans [L
 
 | Fonction | LifeWell | Withings+ |
 |---|---|---|
-| Médicaments, affections et résultats conservés | Oui | En partie (<a href="https://www.withings.com/us/en/withings-plus" target="_blank" rel="noopener noreferrer nofollow">leur page</a>) |
-| Télécharger ses propres données | Oui | En partie (<a href="https://www.withings.com/us/en/withings-plus" target="_blank" rel="noopener noreferrer nofollow">leur page</a>) |
-| Une formule gratuite qui le reste | Oui | Oui (<a href="https://www.withings.com/us/en/withings-plus" target="_blank" rel="noopener noreferrer nofollow">leur page</a>) |
-| Un forfait pour le foyer | Oui | En partie (<a href="https://www.withings.com/us/en/withings-plus" target="_blank" rel="noopener noreferrer nofollow">leur page</a>) |
+| Médicaments, maladies et résultats conservés | Oui | En partie (<a href="https://www.withings.com/us/en/withings-plus" target="_blank" rel="noopener noreferrer nofollow">page du produit</a>) |
+| Téléchargement de vos propres données | Oui | En partie (<a href="https://www.withings.com/us/en/withings-plus" target="_blank" rel="noopener noreferrer nofollow">page du produit</a>) |
+| Une offre gratuite qui le reste | Oui | Oui (<a href="https://www.withings.com/us/en/withings-plus" target="_blank" rel="noopener noreferrer nofollow">page du produit</a>) |
+| Une seule offre pour tout le foyer | Oui | Oui (<a href="https://www.withings.com/us/en/withings-plus" target="_blank" rel="noopener noreferrer nofollow">page du produit</a>) |
 
-La page de Withings+ ne mentionnait ni dossier par personne, ni arbre familial, souvenirs, entrée dictée, liens de partage, rendez-vous, notes ou application Android.
+La page de Withings+ ne mentionnait pas de dossier par personne, d’arbre familial, de souvenirs, de dictée d’une entrée, de liens de partage, de rendez-vous, de notes ni d’application Android.
 
 ## Ce que coûte Withings \{#what-withings-charges}
 
-| Formule | Prix | Source |
+| Offre | Prix | Source |
 |---|---|---|
-| Withings app | Gratuit (formule gratuite indiquée dans le tableau comparatif) | <a href="https://www.withings.com/us/en/withings-plus" target="_blank" rel="noopener noreferrer nofollow">leur page</a> |
-| Withings+ | $9.95 par mois (ou $99.50 par an ; premier mois gratuit pour les nouveaux abonnés) | <a href="https://www.withings.com/us/en/withings-plus" target="_blank" rel="noopener noreferrer nofollow">leur page</a> |
+| Application Withings | Gratuit (offre gratuite présentée dans le tableau comparatif) | <a href="https://www.withings.com/us/en/withings-plus" target="_blank" rel="noopener noreferrer nofollow">page du produit</a> |
+| Withings+ | 9,95 $ par mois (ou 99,50 $ par an ; premier mois gratuit pour les nouveaux abonnés) | <a href="https://www.withings.com/us/en/withings-plus" target="_blank" rel="noopener noreferrer nofollow">page du produit</a> |
 
-LifeWell ne demande aucun achat d’appareil. Ses formules sont sur la [page des tarifs](https://lifewellapp.com/plans).
+LifeWell ne demande aucun achat d’appareil. Ses offres figurent sur la [page des offres](https://lifewellapp.com/plans).
 
-Page de Withings+ : <a href="https://www.withings.com/us/en/withings-plus" target="_blank" rel="noopener noreferrer nofollow">site de Withings+</a>.
+La page de Withings+ : <a href="https://www.withings.com/us/en/withings-plus" target="_blank" rel="noopener noreferrer nofollow">site de Withings+</a>.

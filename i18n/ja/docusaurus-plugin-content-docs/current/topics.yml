@@ -8,40 +8,40 @@ features:
   label: "機能"
   permalink: /features
 concepts:
-  label: "基本事項"
+  label: "仕組み"
   permalink: /concepts
 developers:
   label: "開発者向け"
   permalink: /developers
 domains:
-  label: "生活の領域"
+  label: "分野"
   permalink: /domains
 white-label:
   label: "ホワイトラベル"
   permalink: /white-label
 people:
-  label: "人"
+  label: "人物"
   permalink: /people
 privacy:
   label: "プライバシー"
   permalink: /privacy
 reference:
-  label: "参考資料"
+  label: "リファレンス"
   permalink: /reference
 your-data:
-  label: "自分の記録"
+  label: "あなたの記録"
   permalink: /your-data
 everyday:
-  label: "日々の暮らし"
+  label: "日常"
   permalink: /everyday
 platforms:
-  label: "対応環境"
+  label: "プラットフォーム"
   permalink: /platforms
 api:
   label: "API"
   permalink: /api
 about:
-  label: "このサイトについて"
+  label: "LifeWellについて"
   permalink: /about
 plans:
   label: "プラン"
@@ -50,7 +50,7 @@ faq:
   label: "よくある質問"
   permalink: /faq
 architecture:
-  label: "構成"
+  label: "アーキテクチャ"
   permalink: /architecture
 android:
   label: "Android"
@@ -59,7 +59,7 @@ web:
   label: "ウェブ"
   permalink: /web
 changelog:
-  label: "変更履歴"
+  label: "更新履歴"
   permalink: /changelog
 security:
   label: "セキュリティ"
@@ -80,7 +80,7 @@ account:
   label: "アカウント"
   permalink: /account
 appearance:
-  label: "外観"
+  label: "表示設定"
   permalink: /appearance
 i18n:
   label: "言語"
@@ -101,19 +101,19 @@ calendar:
   label: "カレンダー"
   permalink: /calendar
 webhooks:
-  label: "ウェブフック"
+  label: "Webhook"
   permalink: /webhooks
 mind:
   label: "心"
   permalink: /mind
 stages:
-  label: "人生の段階"
+  label: "ライフステージ"
   permalink: /stages
 sharing:
   label: "共有"
   permalink: /sharing
 seo:
-  label: "検索最適化"
+  label: "検索エンジン最適化"
   permalink: /seo
 tools:
   label: "ツール"

@@ -5,9 +5,9 @@ authors:
   - name: "The LifeWell team"
     title: "The people who build and maintain LifeWell"
     url: https://lifewellapp.com
-    image_url: /img/logo.svg
+    image_url: /img/icon-robin.svg
 topics: [lifewell, release]
-description: "Since 19 November 2026 your LifeWell record can reach other apps: calendar feeds, access tokens for the API, an MCP server for AI assistants, and webhooks."
+description: "Since 19 November 2026 your LifeWell record can reach other apps: calendar feeds, access keys for the API, an MCP server for AI assistants, and webhooks."
 ---
 
 On 19 November 2026 LifeWell switched on four ways for something outside the app to reach your record, along with
@@ -22,12 +22,12 @@ All four live under **Settings → Other apps**.
 - **Calendar feeds.** A read-only address your calendar app subscribes to, so LifeWell's events show beside the rest
   of your week in Google Calendar, Apple Calendar or Outlook. The calendar app cannot change them.
   [Calendar feeds](/developers/calendar-feeds).
-- **Access tokens and the API.** A token you create, with the scopes you choose and the expiry date you choose, lets
-  a script read or change your record through the `/v1` API. An OpenAPI file describes every route.
+- **Access keys and the API.** A key you make, with the permissions you tick and the end you choose, lets a script read
+  or change your record through the `/v1` API. An OpenAPI file describes every route.
   [The LifeWell API](/developers/api).
 - **An AI assistant, through MCP.** Claude, ChatGPT, Claude Code or Cursor can read and change your record when you
-  ask it to. You sign in to LifeWell and choose on a consent page what it may do; deletes are confirmed first.
-  [Connect an AI assistant](/developers/mcp).
+  ask it to. You sign in to LifeWell and choose on a consent page what it may do; a delete waits until you confirm it in
+  LifeWell. [Connect an AI assistant](/developers/mcp).
 - **Webhooks.** A signed message to an address you own each time something in your record changes, retried for just
   over a day if your server does not answer. [Webhooks](/developers/webhooks).
 

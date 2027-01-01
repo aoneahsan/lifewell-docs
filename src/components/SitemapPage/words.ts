@@ -48,7 +48,7 @@ export function sitemapWords() {
       label: translate({ id: 'docs.sitemap.file.llms.label', message: 'llms.txt' }),
       hint: translate({
         id: 'docs.sitemap.file.llms.hint',
-        message: 'A plain-text summary of the docs, with a link to every page.',
+        message: 'A plain-text summary of the docs, with links to the main guides.',
       }),
     },
     searchLabel: translate({ id: 'docs.sitemap.search.label', message: 'Search pages' }),

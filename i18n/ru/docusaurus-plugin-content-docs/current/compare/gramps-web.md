@@ -1,51 +1,51 @@
 ---
 sidebar_position: 6
 title: Переход с Gramps Web на LifeWell
-description: "Как перейти с Gramps Web на LifeWell, чем они отличаются и сколько стоят. Проверено 20 декабря 2026 г. Gramps Web это генеалогия на своём сервере; LifeWell хранит живую семью."
+description: "Как перейти с Gramps Web на LifeWell и сколько стоят оба. Проверено 31 декабря 2026 г. Gramps Web — генеалогия на своём сервере; LifeWell — живая семья."
 topics: [comparison]
 last_update:
-  date: 2026-12-20
+  date: 2026-12-31
   author: Команда LifeWell
 ---
 
 # Переход с Gramps Web на LifeWell
 
-Gramps Web — бесплатный генеалогический проект с открытым исходным кодом, который вы размещаете на собственном сервере. Он читает и записывает GEDCOM, строит интерактивные схемы и создаёт PDF-книги о семейном дереве.
+Gramps Web — бесплатная система для генеалогии с открытым кодом, которую вы держите на своём сервере. Она читает и записывает GEDCOM, рисует интерактивные схемы и составляет о дереве книги-отчёты в PDF.
 
-LifeWell подойдёт, если вы не хотите обслуживать сервер. Сервис размещён для вас, у него есть приложение для Android, а рядом с людьми в записях живут воспоминания, встречи и данные о здоровье.
+LifeWell — для тех, кому не хочется заниматься сервером. Он уже размещён, у него есть приложение для Android, а рядом с теми же людьми хранятся воспоминания, встречи и лекарства.
 
-Последняя проверка — 20 декабря 2026 г. Сравнение с источниками: [LifeWell и Gramps Web](https://lifewellapp.com/compare/gramps-web).
+Последняя проверка: 31 декабря 2026 г. Сравнение с источниками — на странице [LifeWell и Gramps Web](https://lifewellapp.com/compare/gramps-web).
 
 ## Если вы уходите со своего сервера
 
-1. Сохраните полную выгрузку данных Gramps Web. LifeWell не читает GEDCOM, поэтому этот файл останется полной копией ваших генеалогических исследований.
+1. Сохраните полный экспорт своих данных из Gramps Web. LifeWell не читает GEDCOM, поэтому полной копией ваших поисков остаётся этот файл.
 2. [Войдите в LifeWell](/getting-started/first-run).
-3. Если список имён под рукой, вставьте их на странице импорта в разделе [«Люди»](/domains/people), по одному имени в строке. Перед сохранением LifeWell покажет всех найденных людей. Переносятся только имена; даты и связи нужно добавить самостоятельно.
-4. Укажите связи между людьми. По ним строится [дерево](/domains/people).
-5. Добавьте важные фотографии в [воспоминания](/domains/memories) и отметьте людей на каждой — как при привязке людей к снимкам в Gramps Web.
-6. Сохраните сервер Gramps, если вам нужны PDF-книги или полная база исследований.
+3. Если имена у вас под рукой, вставьте их на странице импорта в разделе [Люди](/domains/people), по одному в строке. Она показывает всех, кого нашла, прежде чем что-либо сохранится. Переносятся только имена — даты и связи добавляете вы.
+4. Укажите, кем вам приходится каждый. По этому и рисуется [дерево](/domains/people); экран, на котором двоих из них можно было бы соединить друг с другом, не сделан.
+5. Фотографии, которые вам дороги, добавьте как [воспоминания](/domains/memories) и отметьте, кто на каждой, — так же, как отмечали людей в Gramps Web.
+6. Оставьте сервер Gramps, если вам нужны его книги-отчёты в PDF или полная база поисков.
 
-## Gramps Web и LifeWell рядом
+## Gramps Web рядом с LifeWell
 
 | Возможность | LifeWell | Gramps Web |
 |---|---|---|
-| Отдельная запись о каждом человеке в вашей жизни | Да | Да (<a href="https://www.grampsweb.org/features/" target="_blank" rel="noopener noreferrer nofollow">страница проекта</a>) |
-| Семейное дерево | Да | Да (<a href="https://www.grampsweb.org/features/" target="_blank" rel="noopener noreferrer nofollow">страница проекта</a>) |
-| Воспоминания с фотографией, датой и местом | Да | Частично (<a href="https://www.grampsweb.org/features/" target="_blank" rel="noopener noreferrer nofollow">страница проекта</a>) |
-| Ссылка для человека без аккаунта | Да | Частично (<a href="https://www.grampsweb.org/features/" target="_blank" rel="noopener noreferrer nofollow">страница проекта</a>) |
-| Выгрузка собственных данных | Да | Да (<a href="https://www.grampsweb.org/features/" target="_blank" rel="noopener noreferrer nofollow">страница проекта</a>) |
-| Постоянный бесплатный план | Да | Да (<a href="https://www.grampsweb.org/" target="_blank" rel="noopener noreferrer nofollow">страница проекта</a>) |
+| Записи о каждом человеке в вашей жизни | Да | Да (<a href="https://www.grampsweb.org/features/" target="_blank" rel="noopener noreferrer nofollow">страница продукта</a>) |
+| Рисует ваше семейное дерево | Да | Да (<a href="https://www.grampsweb.org/features/" target="_blank" rel="noopener noreferrer nofollow">страница продукта</a>) |
+| Воспоминания с фото, датой и местом | Да | Частично (<a href="https://www.grampsweb.org/features/" target="_blank" rel="noopener noreferrer nofollow">страница продукта</a>) |
+| Поделиться страницей с тем, у кого нет аккаунта | Да | Частично (<a href="https://www.grampsweb.org/features/" target="_blank" rel="noopener noreferrer nofollow">страница продукта</a>) |
+| Скачать свои данные | Да | Да (<a href="https://www.grampsweb.org/features/" target="_blank" rel="noopener noreferrer nofollow">страница продукта</a>) |
+| Бесплатный план, который остаётся бесплатным | Да | Да (<a href="https://www.grampsweb.org/" target="_blank" rel="noopener noreferrer nofollow">страница продукта</a>) |
 
-На страницах Gramps Web не упоминаются голосовой ввод записей, встречи, данные о здоровье, заметки, приложение для Android и семейный план.
+На страницах Gramps Web ничего не сказано о вводе голосом, встречах, записях о здоровье, заметках, приложении для Android и плане на всю семью.
 
-LifeWell не умеет печатать дерево и не создаёт книги о нём.
+Напечатать своё дерево LifeWell не может, и книг-отчётов он не составляет.
 
 ## Цена
 
-| Вариант | Цена | Источник |
+| План | Цена | Источник |
 |---|---|---|
-| Размещение на своём сервере | Бесплатно (проект бесплатный и с открытым исходным кодом; сервер предоставляете вы) | <a href="https://www.grampsweb.org/" target="_blank" rel="noopener noreferrer nofollow">страница проекта</a> |
+| На своём сервере | Бесплатно (с открытым кодом; сервер ваш) | <a href="https://www.grampsweb.org/" target="_blank" rel="noopener noreferrer nofollow">страница продукта</a> |
 
-LifeWell размещён для вас. Бесплатный и платные планы описаны на [странице планов](https://lifewellapp.com/plans).
+LifeWell уже размещён; бесплатный план и платные — на [странице планов](https://lifewellapp.com/plans).
 
-О проекте Gramps Web: <a href="https://www.grampsweb.org/" target="_blank" rel="noopener noreferrer nofollow">сайт Gramps Web</a>.
+Проект Gramps Web: <a href="https://www.grampsweb.org/" target="_blank" rel="noopener noreferrer nofollow">grampsweb.org</a>.

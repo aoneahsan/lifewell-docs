@@ -1,6 +1,6 @@
 /**
  * Landing-page hero styling.
- * The brand's gradient, emerald to cyan, in the deeper steps that white words can be read on.
+ * The app's evening: its rose, the dark plum behind the robin and a little of its blue, all deep enough for white words.
  */
 
 .heroBanner {
@@ -9,7 +9,7 @@
   position: relative;
   overflow: hidden;
   color: #ffffff;
-  background: linear-gradient(135deg, #047857 0%, #0e7490 100%);
+  background: linear-gradient(135deg, #aa206e 0%, #341122 60%, #016881 130%);
 }
 
 .heroBanner::before {
@@ -50,6 +50,17 @@
   }
 }
 
+/* A phone's title is as large as its longest word allows. At 320 pixels "Documentation" dropped its last letter to a line of
+   its own, and the Japanese title, one long word to the browser, did so up to 400. */
+@media screen and (max-width: 480px) {
+  .heroBanner :global(.hero__title) {
+    font-size: clamp(1.5rem, 9.4vw, 2.25rem);
+  }
+  :global(html[lang='ja']) .heroBanner :global(.hero__title) {
+    font-size: clamp(1.5rem, 8.2vw, 2.25rem);
+  }
+}
+
 .buttons {
   display: flex;
   align-items: center;
@@ -60,7 +71,7 @@
 
 /* On the gradient the first button is the white one; with the gradient of its own it melted into the banner. */
 .buttons :global(.button--primary) {
-  color: #065f46;
+  color: #90005a;
   background: #ffffff;
 }
 .buttons :global(.button--secondary) {
@@ -87,10 +98,10 @@
 /* Hero "also on" row: every other released surface, small, above the fold (2026-11-20). */
 .also { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: .4rem 1rem; margin: 1.25rem 0 0; }
 .also a { color: #ffffff; text-decoration: underline; min-height: 2.75rem; display: inline-flex; align-items: center; }
-/* AMENDMENT 344: the definition under the tagline, quieter than it. */
+/* The definition under the tagline, quieter than it. */
 .definition { max-width: 640px; margin: -1rem auto 2rem; font-size: 1rem; }
 
-/* The home's reading column (AMENDMENT 342): intro, start here, popular guides, questions, last updated. */
+/* The home's reading column: intro, start here, popular guides, questions, last updated. */
 .home { max-width: 52rem; padding-block: 3rem 4rem; }
 .home section { margin-block-end: 2.75rem; }
 /* The room under a section is its own, so a waiting section and a finished one are the same height. */
@@ -99,7 +110,7 @@
 .links { display: flex; flex-wrap: wrap; align-items: center; gap: .25rem .5rem; }
 .links a { min-height: 2.75rem; display: inline-flex; align-items: center; }
 .guides { padding-inline-start: 1.25rem; }
-.guides li { margin-block-end: .6rem; line-height: 1.6; }
+.guides li { margin-block-end: .6rem; }
 .guides a { font-weight: 700; }
 .faq dt { font-weight: 700; margin-block-start: 1.25rem; }
 .faq dd { margin-inline-start: 0; margin-block-start: .35rem; color: var(--ifm-color-emphasis-800); }

@@ -2,7 +2,7 @@ overview:
   label: "نظرة عامة"
   permalink: /overview
 getting-started:
-  label: "ابدأ"
+  label: "البدء"
   permalink: /getting-started
 features:
   label: "الميزات"
@@ -14,10 +14,10 @@ developers:
   label: "المطوّرون"
   permalink: /developers
 domains:
-  label: "مجالات الحياة"
+  label: "المجالات"
   permalink: /domains
 white-label:
-  label: "الترخيص بعلامة أخرى"
+  label: "الترخيص بعلامتك"
   permalink: /white-label
 people:
   label: "الأشخاص"
@@ -32,7 +32,7 @@ your-data:
   label: "سجلك"
   permalink: /your-data
 everyday:
-  label: "اليوميات"
+  label: "الحياة اليومية"
   permalink: /everyday
 platforms:
   label: "المنصات"
@@ -89,7 +89,7 @@ accessibility:
   label: "إمكانية الوصول"
   permalink: /accessibility
 offline:
-  label: "دون اتصال"
+  label: "العمل دون اتصال"
   permalink: /offline
 mcp:
   label: "MCP"
@@ -101,7 +101,7 @@ calendar:
   label: "التقويم"
   permalink: /calendar
 webhooks:
-  label: "إشعارات الويب"
+  label: "Webhooks"
   permalink: /webhooks
 mind:
   label: "الذهن"
@@ -113,7 +113,7 @@ sharing:
   label: "المشاركة"
   permalink: /sharing
 seo:
-  label: "تحسين البحث"
+  label: "تحسين محركات البحث"
   permalink: /seo
 tools:
   label: "الأدوات"

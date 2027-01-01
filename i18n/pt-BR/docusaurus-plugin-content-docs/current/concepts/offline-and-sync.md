@@ -1,41 +1,45 @@
 ---
-title: "Offline e sincronização: quando a conexão cai"
-description: "O LifeWell pausa o aplicativo quando a conexão cai e continua sem recarregar quando ela volta, com uma opção para guardar registros rápidos neste aparelho até lá."
-keywords: [LifeWell offline, sincronização, sem internet, funciona offline]
+title: "Uso sem conexão e sincronização"
+description: "O LifeWell pausa quando a conexão cai e continua sem recarregar quando ela volta, com uma opção para guardar registros rápidos neste dispositivo."
+keywords: [LifeWell sem conexão, registrar sem conexão, sincronização, sem internet, continuar registrando sem conexão]
 topics: [concepts, offline]
 sidebar_position: 4
-sidebar_label: "Uso offline e sincronização"
+sidebar_label: "Uso sem conexão e sincronização"
 ---
 
-# Uso offline e sincronização
+# Uso sem conexão e sincronização
 
-O LifeWell confere se consegue concluir uma solicitação real. Quando a conexão cai, uma mensagem em tela cheia mantém a página atual parada. Ela desaparece depois que a conexão volta e uma nova solicitação funciona; a página continua sem recarregar.
+O LifeWell confere se uma solicitação de verdade consegue chegar ao aplicativo. Quando a conexão cai, uma mensagem em tela cheia mantém a página atual no lugar. Ela sai quando a conexão volta e uma nova solicitação funciona; a página continua sem recarregar.
 
 ## O que funciona sem sinal
 
-Se **Continuar trabalhando offline** estiver ativo nas configurações do dispositivo, a mensagem de conexão oferece **Continuar registrando offline**. Isso abre a página atual com uma faixa discreta informando a falta de conexão. Medições compatíveis, mudanças no dia do ciclo e episódios de sintomas podem esperar no dispositivo e ser enviados quando a conexão volta. A fila tem limite e informa quando não pode guardar uma alteração. Ela nunca apresenta uma gravação rejeitada pelo servidor como concluída.
+**Continuar registrando sem conexão**, em **Configurações → Preferências**, fica ativado até você desativar. Com essa opção ativada, a mensagem de conexão oferece um botão com o mesmo nome, que devolve a página com uma faixa discreta acima dela. Água, humor e passos podem então esperar neste dispositivo, assim como um dia do ciclo e um episódio de uma condição, cada um a partir da própria página. Eles são enviados quando a conexão volta.
 
-Um lembrete Android já agendado no dispositivo também pode chegar sem conexão.
+As entradas que esperam aparecem como salvas neste dispositivo e ainda não sincronizadas, com **Tentar sincronizar agora** ao lado. Confira isso antes de contar com uma delas. Um dispositivo guarda até 1.000 entradas à espera e recusa a seguinte com uma mensagem, então nada do que já estava esperando é descartado.
+
+Sair da conta envia primeiro o que está esperando, se a sua conexão permitir. O que não puder ser enviado é removido do dispositivo junto com todos os outros dados seus.
+
+Um lembrete do Android já programado no dispositivo ainda pode chegar sem conexão.
 
 ## O que não funciona
 
-- **Páginas novas e arquivos não carregados.** O service worker não salva páginas nem intercepta solicitações. Abrir uma página ainda não carregada exige conexão.
-- **Leituras do servidor e outras gravações.** Mensagens, comunidade, compartilhamentos, fotos, compromissos e acesso à conta precisam do serviço. A fila local aceita apenas os tipos de registro mencionados acima.
-- **A primeira abertura sem internet.** O LifeWell não tem uma estrutura offline que permita iniciar o aplicativo de uma aba fechada sem conexão.
+- **Páginas novas e arquivos que não estão em cache.** O service worker não salva páginas nem intercepta solicitações. Abrir uma página que você ainda não carregou exige conexão.
+- **Todo o resto que você lê ou grava.** Notas, entradas do diário, medicamentos, todos os outros acompanhamentos, mensagens, comunidade, compartilhamentos, fotos, compromissos e o acesso à conta precisam do serviço. Só as entradas citadas acima podem esperar.
+- **Uma primeira abertura sem conexão.** Na web, o LifeWell não consegue iniciar a partir de uma aba fechada sem conexão. O aplicativo Android abre e mostra a mesma mensagem.
 
 ## Como um conflito é resolvido
 
-As alterações na fila são enviadas quando uma conexão real volta. Cada operação traz uma identificação que permite repetir a tentativa sem duplicá-la. O acompanhamento de destino ainda aplica sua própria regra:
+As entradas à espera são enviadas quando uma conexão de verdade volta, e cada uma leva identificação suficiente para ser enviada duas vezes sem ser registrada duas vezes. O acompanhamento continua aplicando a própria regra:
 
-- Um acompanhamento que **soma** trata a segunda entrada como outra medição.
-- Um acompanhamento que usa o **valor mais recente** trata a segunda como correção.
+- Um acompanhamento que **soma** trata a segunda entrada como mais uma medição.
+- Um acompanhamento que fica com o valor **mais recente** a trata como uma correção.
 
-Duas anotações de água continuam sendo duas anotações; um acompanhamento que guarda o valor mais recente processa a correção conforme sua regra. Uma alteração na fila só aparece em outro dispositivo depois de aceita pelo servidor.
+Dois copos de água continuam sendo duas entradas. Um segundo humor no mesmo dia toma o lugar do primeiro. Uma entrada pertence ao dia em que você a fez, não ao dia em que foi enviada, e só aparece em outro dispositivo depois do envio.
 
-## A faixa de conexão
+## A faixa
 
-Por padrão, a mensagem bloqueia o aplicativo e oferece uma nova tentativa. Ela só pode ser ignorada pela opção **Continuar registrando offline**, quando essa preferência estiver ativa no dispositivo. A faixa discreta mantém o estado offline visível. Ao reconectar, o LifeWell envia as gravações pendentes e atualiza as leituras abertas, sem recarregar a página.
+A mensagem de conexão cobre a página e oferece **Tentar novamente**. **Continuar registrando sem conexão** é o único jeito de passar por ela, e só enquanto essa configuração está ativada e você está na sua conta. A faixa discreta mantém então à vista que você está sem conexão. Quando a conexão volta, o LifeWell envia o que está esperando e atualiza a página sem recarregá-la.
 
-## O que não foi construído
+## O que não foi construído, de propósito
 
-Não há uma cópia offline em cache do aplicativo inteiro nem sincronização em segundo plano com a aba fechada. A fila de registros rápidos é uma solução limitada para pequenas anotações durante uma interrupção temporária da conexão.
+Não há uma cópia do aplicativo inteiro para usar sem conexão, e nada é enviado enquanto o LifeWell está fechado. Deixar algumas entradas pequenas esperando é uma forma limitada de não perdê-las em uma queda curta da conexão.

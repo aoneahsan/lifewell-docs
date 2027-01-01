@@ -24,11 +24,14 @@ Browser / Android WebView
         │
         └──────────────► Edge functions, on Deno          (only what a browser must not hold)
                           · the two public forms, behind a bot check
-                          · resolving a read-only share link
+                          · opening a shared link
                           · the Google Drive token exchange
-                          · the AI estimate, and your own AI key
+                          · the AI features, and your own AI key
                           · scheduled exports
-                          · Play purchase verification
+                          · payments, by card and through Google Play
+                          · the API, the MCP server and webhooks
+                          · recovery codes for two-step sign-in
+                          · deleting an account
                           · administrative user actions
 ```
 
@@ -60,13 +63,13 @@ with the rules applying.
 | Routing | File-based routes with typed search parameters |
 | Server state | TanStack Query |
 | Client state | Zustand — never React context for application state |
-| Forms | React Hook Form and Zod, and the same Zod schemas validate the edge functions |
+| Forms | React Hook Form and Zod, and the edge functions check what they are sent with Zod too |
 | Accessibility | React Aria Components owns the DOM, ARIA wiring and keyboard behaviour of every widget |
 | Styling | Tailwind v4, configured in CSS rather than a config file |
 | Charts | D3 |
-| Rich text | Tiptap — there is no plain textarea in the product |
+| Rich text | Tiptap |
 | Local storage | One library, which is the only thing allowed to touch browser storage |
-| Android | Capacitor 8 |
+| Android | Capacitor 9 |
 
 ## Not Firebase
 

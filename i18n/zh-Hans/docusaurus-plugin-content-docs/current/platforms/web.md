@@ -1,6 +1,6 @@
 ---
-title: "网页版 LifeWell：浏览器与限制"
-description: "在新版 Chrome、Edge、Firefox 或 Safari 中使用 LifeWell，账号与 Android 相同，并了解提醒、共享和离线模式在浏览器里如何工作。"
+title: "网页版 LifeWell：浏览器和限制"
+description: "在较新的 Chrome、Edge、Firefox 或 Safari 里使用，和 Android 是同一个账户；提醒、分享和离线会怎样。"
 keywords: [lifewell 网页应用, 浏览器支持, 渐进式网页应用, pwa]
 topics: [platforms, web]
 sidebar_position: 1
@@ -9,29 +9,31 @@ sidebar_label: "网页版"
 
 # 网页版
 
-[lifewellapp.com](https://lifewellapp.com) 可在浏览器中打开 LifeWell。Android 应用使用同一账号和记录；设备通知及分享方式则取决于使用的平台。
+[lifewellapp.com](https://lifewellapp.com) 在浏览器里打开 LifeWell。Android 应用用的是同一个账户、同一份记录；通知和分享怎样运作，要看各个平台允许什么。
 
 ## 浏览器
 
-支持当前版本的 Chrome、Edge、Firefox 和 Safari。浏览器过旧、无法运行应用时，启动页面会明确说明，不会显示一个损坏的界面。
+Chrome、Edge、Firefox 和 Safari 的较新版本都可以。应用需要 JavaScript；公开页面没有它也能读。
 
-## 网页版缺少什么
+## 网页版没有什么 \{#what-the-web-build-does-not-have}
 
-部分操作取决于浏览器和操作系统：
+有些操作，要看浏览器和操作系统：
 
-- **应用关闭后送达的本地提醒。** 获支持的日程和健康提醒会在允许通知时由 Android 安排。浏览器标签页关闭后无法送达这类设备提醒；打开用药清单时，到期剂量的提示会出现在 LifeWell 收件箱中。
-- **系统分享面板。** 在网页上分享[购物清单](../features/shopping-list.md)时，应用内分享视图会提供明确的复制操作，而不会打开系统面板。
+- **应用关着也会到的设备提醒。** 您允许通知之后，支持的事项提醒和工间休息提醒由 Android 安排。关掉的浏览器标签页，送不来这种设备提醒。到点的用药提示，两边是一样的：都出现在 LifeWell 收件箱里。
+- **系统的分享面板。** 在网页上分享[购物清单](../features/shopping-list.md)，打开的是应用自己的分享窗口，里面有明确的“复制到剪贴板”，不是系统的面板。
+- **记录您去过哪里。** [位置历史](../features/maps.md#location-history)由 Android 应用记录。
+- **从手机的联系人里选号码。** [联系人按钮](../domains/people.md#choosing-a-number-from-your-contacts)在 Android 应用里。
 
-两个平台可以访问同一账号和已保存的记录。各项功能的送达方式与权限要求请查阅对应指南。
+两个平台上，都是同一个账户、同一份保存好的记录。每项功能怎样送达、要什么权限，请看它自己的说明。
 
-## 添加到主屏幕
+## 添加到主屏幕 \{#adding-it-to-a-home-screen}
 
-多数浏览器会提供安装选项，让应用以图标和无地址栏窗口的形式打开。它不会额外下载内容，也不会改变应用本身；这是浏览器提供的功能。
+多数浏览器会问您要不要安装；装了以后，会有一个图标，和一个没有地址栏的窗口。**设置 → 偏好设置**里，浏览器允许的话会有**安装 LifeWell**，还有在 iPhone 或 iPad 的 Safari 里要做的三步。它还是同一个网页应用，会自己更新到最新。
 
-## 离线使用
+## 离线
 
-连接中断时，网页版会遮挡当前页面。如果开启了**保持离线记录**，您可以选择将受支持的快捷记录暂存在这台设备上；其他记录仍需连接服务器。应用不会缓存页面供离线打开。参阅[离线与同步](../concepts/offline-and-sync.md)。
+断网时，网页应用会遮住当前的页面。开启**离线时继续记录**后，您可以选择让支持的快速记录先在这台设备上排队；记录的其余部分，仍然需要服务器。应用不缓存页面，没办法离线打开。见[离线与同步](../concepts/offline-and-sync.md)。
 
 ## 公开页面
 
-有些地址无需账号即可访问：[工具](../features/tools.md)、婴儿名字浏览器、献血者名录、博客、功能介绍页，以及四个法律页面。它们是普通网页，直接渲染为真实 HTML，而不是加载后才由 JavaScript 拼出内容。因此，搜索引擎和 AI 抓取程序读到的文字与您看到的一样。
+有些地址完全不用账户就能看：[工具](../features/tools.md)、宝宝名字、献血者名录、博客、功能页面、产品对比、更新记录，以及四个法律页面。它们是普通的网页，本身就是真正的 HTML，不是加载之后才用 JavaScript 拼出来的，所以搜索引擎或 AI 爬虫读到的文字，和您读到的一样。

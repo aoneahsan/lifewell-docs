@@ -1,10 +1,10 @@
 ---
 sidebar_position: 31
 title: Moving from Evergreen Life to LifeWell
-description: "How to move from Evergreen Life to LifeWell, and what each one costs, checked 2026-12-20. Evergreen Life links an English GP record and repeat prescriptions."
+description: "How to move from Evergreen Life to LifeWell, and what each one costs, checked 2026-12-31. Evergreen Life links an English GP record and repeat prescriptions."
 topics: [comparison]
 last_update:
-  date: 2026-12-20
+  date: 2026-12-31
   author: The LifeWell team
 ---
 
@@ -14,11 +14,11 @@ Evergreen Life is a free UK app for people registered with a GP in England. It p
 
 LifeWell suits someone outside England, or anyone who wants a record they write themselves for every person they care for, with memories and the tree beside it.
 
-Last checked 2026-12-20. Both, row by row: [LifeWell and Evergreen Life](https://lifewellapp.com/compare/evergreen-life).
+Last checked 2026-12-31. Both, row by row: [LifeWell and Evergreen Life](https://lifewellapp.com/compare/evergreen-life).
 
 ## Using it alongside your GP record
 
-1. Download your GP medical record from Evergreen Life and keep the file.
+1. Keep your GP medical record open in Evergreen Life while you copy.
 2. [Sign in to LifeWell](/getting-started/first-run).
 3. Copy the parts you want in your own record — conditions, medications, vaccinations — into [health](/domains/health).
 4. Add the people you care for in [People](/domains/people), and their appointments to the [calendar](/features/calendar-and-appointments) with a [reminder](/features/reminders).
@@ -30,11 +30,10 @@ Last checked 2026-12-20. Both, row by row: [LifeWell and Evergreen Life](https:/
 |---|---|---|
 | Appointments with a reminder | Yes | Partly (<a href="https://www.evergreen-life.co.uk/" target="_blank" rel="noopener noreferrer nofollow">their page</a>) |
 | Medications, conditions and results kept | Yes | Yes (<a href="https://www.evergreen-life.co.uk/" target="_blank" rel="noopener noreferrer nofollow">their page</a>) |
-| Download your own data | Yes | Partly (<a href="https://www.evergreen-life.co.uk/" target="_blank" rel="noopener noreferrer nofollow">their page</a>) |
-| Android app | Yes | Yes (<a href="https://www.evergreen-life.co.uk/" target="_blank" rel="noopener noreferrer nofollow">their page</a>) |
+| Android app | Yes | Partly (<a href="https://www.evergreen-life.co.uk/" target="_blank" rel="noopener noreferrer nofollow">their page</a>) |
 | A free plan that stays free | Yes | Yes (<a href="https://www.evergreen-life.co.uk/" target="_blank" rel="noopener noreferrer nofollow">their page</a>) |
 
-Evergreen Life's home page did not state a record per person, a family tree, memories, speaking an entry, share links, notes or a household plan.
+Evergreen Life's home page did not state a record per person, a family tree, memories, speaking an entry, share links, notes, downloading your data or a household plan.
 
 ## Price
 

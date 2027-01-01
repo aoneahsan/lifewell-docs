@@ -1,7 +1,7 @@
 ---
 title: "Exporter une copie de votre dossier LifeWell"
-description: "Exportez une période de votre dossier LifeWell en JSON ou en archive CSV, ou créez un résumé PDF. Chaque table est limitée à 5 000 lignes par fichier d’export."
-keywords: [export LifeWell, exporter mes informations, télécharger mes données, export JSON CSV PDF]
+description: "Exportez une période de votre dossier LifeWell en JSON ou en archive CSV, ou créez un résumé PDF. Chaque table est limitée à 5 000 lignes par export."
+keywords: [export LifeWell, exporter ses données de santé, télécharger mes données, export JSON CSV PDF]
 topics: [your-data, export]
 sidebar_position: 1
 sidebar_label: "Exporter une copie"
@@ -9,51 +9,55 @@ sidebar_label: "Exporter une copie"
 
 # Exporter une copie
 
-Ouvrez `/health/export` ou choisissez **Exporter une copie** dans le menu principal.
+Ouvrez `/health/export`, ou choisissez **Exporter une copie** vers le bas du menu.
 
-Un dossier que vous ne pouvez pas relire n’en est pas un. Cette page vous permet d’en obtenir une copie.
+Un dossier que vous ne pouvez pas relire n’est pas un dossier. Cette page est là pour que vous puissiez toujours relire le vôtre. Vous pouvez créer une copie à tout moment, avec n’importe quelle offre et aussi souvent que vous le souhaitez.
 
 ## Les trois formats \{#the-three-formats}
 
-| Format | Fichier | Contenu | Pour quoi faire |
+| Format | Fichier | Contenu | Utile pour |
 |---|---|---|---|
-| **JSON** | `lifewell-export-<date>.json` | Période choisie ; 5 000 lignes par table | Relire les données incluses dans la copie |
-| **CSV** | `lifewell-export-<date>.zip` | Période choisie ; 5 000 lignes par table | Ouvrir les données dans un tableur |
-| **PDF** | `lifewell-export-<date>.pdf` | Résumé succinct, sans tous les champs | Emporter un résumé à un rendez-vous |
+| **JSON** | `lifewell-export-<date>.json` | Période choisie ; 5 000 lignes par table | Garder le plus de détails, ou passer à un autre programme |
+| **CSV** | `lifewell-export-<date>.zip` | Période choisie ; 5 000 lignes par table | Un tableur |
+| **PDF** | `lifewell-export-<date>.pdf` | Un résumé lisible, pas tout | Un rendez-vous |
 
-Le PDF laisse volontairement certains éléments de côté. Le JSON et le CSV peuvent aussi exclure les lignes datées hors de la période choisie, celles qui dépassent le plafond d’une table et les octets des fichiers téléversés. Vous trouverez le détail champ par champ dans [Le format des fichiers d’export](../reference/export-format.md).
+Le PDF laisse volontairement des choses de côté, dont votre journal. JSON et CSV laissent de côté les lignes datées d’avant ou d’après la période choisie, celles qui dépassent la limite d’une table, et les fichiers photo et vidéo eux-mêmes. Le détail, table par table, se trouve dans [Le format du fichier d’export](../reference/export-format.md).
 
-## Un fichier immédiat créé sur votre appareil \{#an-immediate-file-is-built-on-your-device}
+## Le fichier est créé sur votre appareil \{#an-immediate-file-is-built-on-your-device}
 
-L’export immédiat est créé dans votre navigateur à partir d’une lecture authentifiée de votre dossier LifeWell. Le navigateur assemble le téléchargement ; cet export manuel ne laisse pas de fichier supplémentaire stocké sur le serveur.
+**Télécharger votre dossier** lit votre dossier dans la page ouverte et y crée le fichier. Aucune copie de ce fichier n’est conservée de notre côté.
 
-Ce travail s’effectue dans l’onglet : si vous quittez la page, l’export immédiat est annulé. Une copie programmée est une tâche distincte effectuée sur le serveur, décrite plus bas.
+Restez sur la page pendant la création : la quitter annule l’opération. Une copie programmée se fait autrement, comme décrit plus bas.
 
 ## Choisir une période \{#choosing-a-date-range}
 
-Certaines lignes correspondent à un jour ; d’autres expliquent ce que ces lignes signifient.
+Tout, cette année, les 12 derniers mois, ou entre deux dates de votre choix.
 
-- **Lignes datées** — mesure, repas, prise de médicament, événement du calendrier — respectent la période choisie.
-- **Lignes de référence** — médicament, affection, repas enregistré, objectif d’un suivi — sont toujours incluses, même si elles ont été créées avant cette période.
+Certaines lignes appartiennent à un jour, et d’autres disent ce que ces lignes signifient.
 
-Sans les lignes de référence, vous pourriez exporter des prises sans les médicaments correspondants ; le dossier semblerait avoir perdu des informations.
+- **Les lignes datées** — une mesure, un repas, une dose, un événement du calendrier — respectent la période choisie.
+- **Les lignes de référence** — un médicament, une maladie, un repas enregistré, l’objectif d’un suivi — sont toujours incluses, même si elles ont été créées avant cette période.
 
-## Limite de lignes \{#the-row-ceiling}
+Sans les lignes de référence, l’export contiendrait des doses sans aucun médicament, ce qui ressemblerait à une perte de données.
 
-Chaque table exporte au plus **5 000 lignes**. Si elle atteint ce plafond, le fichier l’indique dans son en-tête. Choisissez d’autres périodes si vous avez besoin de davantage de lignes.
+## La limite de lignes \{#the-row-ceiling}
 
-## Exportations programmées \{#scheduled-exports}
+Chaque table exporte au plus **5 000 lignes**. Si une table atteint cette limite, le fichier JSON la nomme dans son propre en-tête, au lieu que l’on découvre un an plus tard qu’il en manque. Dans l’archive CSV, une table de 5 000 lignes est une table qui l’a atteinte. Pour un très long dossier, exportez une année à la fois.
 
-Avec une offre admissible, `/health/export` peut lancer chaque dimanche ou mercredi une copie créée sur le serveur. Le fichier reste disponible sept jours, puis est supprimé ; la ligne d’historique peut rester visible après son expiration. Pour obtenir une copie aujourd’hui, utilisez un export immédiat dans le navigateur.
+## Exports programmés \{#scheduled-exports}
 
-Les exportations précédentes figurent sur la page avec leur format, leur taille et leur nombre de lignes.
+Avec Pro et Family, **M’envoyer une copie chaque semaine** en crée une sans vous. Vous choisissez à quel rythme : chaque dimanche soir, chaque mercredi soir, le premier du mois ou tous les trois mois. C’est toujours du JSON, et la copie contient toujours tout, quelle que soit la dernière période choisie sur la page.
 
-## Tâches \{#jobs}
+LifeWell crée ce fichier de son côté, le garde sept jours et vous envoie un lien par e-mail. Le lien ouvre LifeWell plutôt que le fichier, et personne d’autre que vous, dans ce compte, ne peut y télécharger la copie. S’il vous faut une copie aujourd’hui, passez par la page elle-même.
 
-Chaque exportation figure aussi dans `/jobs`, accessible au bas du menu près d’*Exporter une copie*. Vous y trouvez également les enregistrements que Speak est en train de traiter. Chaque ligne porte l’état **En cours**, **Prête** ou **Non terminée**, et propose **Ouvrir** ou **Réessayer**.
+**Exports précédents**, sur la même page, a une ligne pour chaque copie : son format, son jour et le nombre d’entrées qu’elle contenait. Tant que le fichier d’une copie programmée est encore là, **L’enregistrer de nouveau** le télécharge ; sur toute autre ligne, **Recréer cette copie** crée un nouveau fichier avec les mêmes options. **Lignes à conserver** détermine combien de copies programmées la liste garde en mémoire.
 
-Une notification vous avertit quand l’exportation est prête. **Ouvrir** mène directement au fichier. Une exportation qui échoue n’envoie pas de notification ; elle apparaît comme **Non terminée** dans Tâches.
+## Tâches en cours \{#jobs}
 
-## Supprimer plutôt \{#deleting-instead}
+`/jobs`, à côté d’*Exporter une copie* vers le bas du menu, présente vos exports et les enregistrements que Speak est en train de lire, chacun avec une seule action : *Ouvrir* ou *Réessayer*. La tâche d’un enregistrement porte l’état **En cours** jusqu’à la fin de la lecture, puis **Prête** ou **Non terminée**. Un export apparaît une fois son fichier créé.
 
-Exporter et supprimer se trouvent sur le même écran, dans cet ordre voulu. Voir [Supprimer votre dossier](./delete.md).
+Quand un export est prêt, une notification arrive, et **Ouvrir** y mène à la page d’export. Si une copie programmée échoue, aucune notification n’est envoyée ; Tâches en cours l’affiche comme *Non terminée*. Un export que vous créez vous-même échoue sous vos yeux, sur la page, et le fichier incomplet est supprimé.
+
+## Si vous préférez supprimer \{#deleting-instead}
+
+Dans **Paramètres → Vos données**, exporter et supprimer se trouvent sur le même écran, dans cet ordre, et c’est voulu. Voir [Supprimer votre dossier](./delete.md).

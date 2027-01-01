@@ -5,33 +5,33 @@ import Link from '@docusaurus/Link';
 import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
 import Layout from '@theme/Layout';
 import Heading from '@theme/Heading';
-import {translate} from '@docusaurus/Translate';
+import Translate, {translate} from '@docusaurus/Translate';
 
 import {OTHER_PLATFORMS, PRIMARY_PLATFORM} from '@site/src/data/platforms';
 import {HOME_DEFINITION} from '@site/src/data/home-guide';
 import HomeGuide, {later} from '@site/src/components/HomeGuide';
 import styles from './index.module.css';
 
-/** The day these words last changed (AMENDMENT 342 and 344, `docs-home.html`). Bump it with any edit below. */
-const LAST_UPDATED = '2026-12-22';
+/** The day these words last changed. Bump it with any edit below. */
+const LAST_UPDATED = '2026-12-26';
 const PORTFOLIO_PROJECT_URL = 'https://aoneahsan.com/projects/com.aoneahsan.lifewell';
 
-/* 🔴 Every `message` here is the dummy's word, verbatim (`lifewell-click-dummy/docs-home.html`). */
+/* Every `message` here is an approved word, with its twin in `i18n/en/code.json`: change both together. */
 const START = [
   {to: '/intro', label: translate({id: 'home.start.intro.label', message: 'What LifeWell is'}), line: translate({id: 'home.start.intro.line', message: 'the seven areas around you, on one page.'})},
   {to: '/getting-started/install-web', label: translate({id: 'home.start.web.label', message: 'Use it on the web'}), line: translate({id: 'home.start.web.line', message: 'any current browser, a Google sign-in, nothing to install.'})},
   {to: '/getting-started/install-android', label: translate({id: 'home.start.android.label', message: 'Install on Android'}), line: translate({id: 'home.start.android.line', message: 'the same record, from Google Play.'})},
-  {to: '/getting-started/first-run', label: translate({id: 'home.start.firstRun.label', message: 'The first run'}), line: translate({id: 'home.start.firstRun.line', message: 'five short steps, most of them skippable.'})},
+  {to: '/getting-started/first-run', label: translate({id: 'home.start.firstRun.label', message: 'The first run'}), line: translate({id: 'home.start.firstRun.line', message: 'six short steps, none of them required.'})},
 ];
 
 const POPULAR = [
   {to: '/domains/people', label: translate({id: 'home.popular.people.label', message: 'People'}), line: translate({id: 'home.popular.people.line', message: 'you, the people who matter, and the family and work trees.'})},
-  {to: '/domains/memories', label: translate({id: 'home.popular.memories.label', message: 'Memories'}), line: translate({id: 'home.popular.memories.line', message: 'photos, albums and captions, with the files in your own Google Drive.'})},
+  {to: '/domains/memories', label: translate({id: 'home.popular.memories.label', message: 'Memories'}), line: translate({id: 'home.popular.memories.line', message: 'photos, captions and scrapbook pages, with the files in your own Google Drive.'})},
   {to: '/domains/everyday', label: translate({id: 'home.popular.everyday.label', message: 'Everyday'}), line: translate({id: 'home.popular.everyday.line', message: 'calendar, appointments, notes, reminders and the shopping list.'})},
   {to: '/domains/sharing', label: translate({id: 'home.popular.sharing.label', message: 'Sharing'}), line: translate({id: 'home.popular.sharing.line', message: 'what a link carries, who sees it and how to end it.'})},
   {to: '/your-data/export', label: translate({id: 'home.popular.export.label', message: 'Export a copy'}), line: translate({id: 'home.popular.export.line', message: 'JSON, CSV or a PDF summary, capped at 5,000 rows a table.'})},
   {to: '/your-data/delete', label: translate({id: 'home.popular.delete.label', message: 'Delete your record'}), line: translate({id: 'home.popular.delete.line', message: 'the whole account, or one area while the rest stays.'})},
-  {to: '/your-data/where-it-lives', label: translate({id: 'home.popular.where.label', message: 'Where your record lives'}), line: translate({id: 'home.popular.where.line', message: 'the database, your Google Drive and the device, named plainly.'})},
+  {to: '/your-data/where-it-lives', label: translate({id: 'home.popular.where.label', message: 'Where your record lives'}), line: translate({id: 'home.popular.where.line', message: 'the database, your Google Drive, our own storage and the device, named plainly.'})},
   {to: '/concepts/privacy-and-security', label: translate({id: 'home.popular.privacy.label', message: 'Privacy and security'}), line: translate({id: 'home.popular.privacy.line', message: 'what leaves your device, and the claims LifeWell does not make.'})},
   {to: '/concepts/offline-and-sync', label: translate({id: 'home.popular.offline.label', message: 'Offline and sync'}), line: translate({id: 'home.popular.offline.line', message: 'what keeps working without a connection, and what waits for one.'})},
   {to: '/plans', label: translate({id: 'home.popular.plans.label', message: 'Plans'}), line: translate({id: 'home.popular.plans.line', message: 'Free, Pro and Family, priced in US dollars.'})},
@@ -56,7 +56,7 @@ function HomepageHeader(): ReactNode {
           {translate({id: 'site.name', message: 'LifeWell Documentation'})}
         </Heading>
         <p className="hero__subtitle">{translate({id: 'home.tagline', message: 'Keep the people and moments of your life in one place — and everything around them.'})}</p>
-        {/* AMENDMENT 344: the definition, word for word as the app and the facts file say it, right under the title. */}
+        {/* The definition, word for word as the app and the facts file say it, right under the title. */}
         <p className={styles.definition}>{translate({id: HOME_DEFINITION.id, message: HOME_DEFINITION.message})}</p>
         <div className={styles.buttons}>
           <Link className="button button--primary button--lg" to="/intro">
@@ -74,8 +74,10 @@ function HomepageHeader(): ReactNode {
           <Link to="/apps">{translate({id: 'home.all_apps', message: 'All apps →'})}</Link>
         </p>
         <p className={styles.builtBy}>
-          {translate({id: 'home.built_by', message: 'Built and maintained by'})}{' '}
-          <Link to="/about/the-developer">{translate({id: 'home.team', message: 'the LifeWell team'})}</Link>. {translate({id: 'home.licence', message: 'Documentation licensed CC BY 4.0.'})}
+          <Translate id="home.built_by_sentence" values={{team: <Link to="/about/the-developer">{translate({id: 'home.team', message: 'the LifeWell team'})}</Link>}}>
+            {'Built and maintained by {team}.'}
+          </Translate>{' '}
+          {translate({id: 'home.licence', message: 'Documentation licensed CC BY 4.0.'})}
         </p>
       </div>
     </header>
@@ -95,7 +97,7 @@ function GuideList({items, ordered}: {items: typeof START; ordered?: boolean}): 
 }
 
 /**
- * The docs home (AMENDMENT 342, `docs-home.html`): what the guides are for, where to start, the guides people
+ * The docs home: what the guides are for, where to start, the guides people
  * open most, the questions asked about the docs themselves, and the date the page last changed. Its FAQPage
  * JSON-LD repeats the visible questions word for word; `plugins/seo-contract.ts` fails a build where they drift.
  */
@@ -123,10 +125,8 @@ export default function Home(): ReactNode {
           <p>{translate({id: 'home.intro.p2', message: 'The guides are written for three kinds of reader. If you are new, they take you from signing in to your first person and your first memory. If you already keep a record, they explain each of the seven areas, what a shared link actually shows, and how export and deletion work, limits included. If you build software, the developer pages cover calendar feeds, the API, webhooks and the MCP server.'})}</p>
           <p>{translate({id: 'home.intro.p3', message: 'Nothing here needs an account. Each guide says what LifeWell does and also what it does not do, and each one shows the date it last changed. When a guide and the app disagree, the app is right and the guide is wrong.'})}</p>
           <p className={styles.links}>
-            <Link href={PRIMARY_PLATFORM.href}>{translate({id: 'home.links.app', message: 'Go to the LifeWell app'})}</Link>
-            {' · '}
-            <Link href={`${PRIMARY_PLATFORM.href}/plans`}>{translate({id: 'home.links.plans', message: 'LifeWell plans and prices'})}</Link>
-            {' · '}
+            <span><Link href={PRIMARY_PLATFORM.href}>{translate({id: 'home.links.app', message: 'Go to the LifeWell app'})}</Link>{' ·'}</span>
+            <span><Link href={`${PRIMARY_PLATFORM.href}/plans`}>{translate({id: 'home.links.plans', message: 'LifeWell plans and prices'})}</Link>{' ·'}</span>
             <Link href={PORTFOLIO_PROJECT_URL}>{translate({id: 'home.links.project', message: 'The LifeWell project page'})}</Link>
           </p>
         </section>

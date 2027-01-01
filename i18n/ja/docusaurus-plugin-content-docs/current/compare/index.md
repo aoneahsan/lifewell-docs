@@ -1,16 +1,16 @@
 ---
 sidebar_position: 1
 title: ほかのアプリからLifeWellへ移る
-description: "家系図、整理アプリ、健康記録の 32 製品から LifeWell へ移るための手順ガイド。どれも各製品自身のページをもとにまとめ、確認日を記しています。"
+description: "家系図、暮らしの整理、健康の記録の32の製品から、LifeWellへ移る手順です。どれも、その製品自身のページをもとに、確認した日付を添えています。"
 topics: [comparison]
 last_update:
   date: 2026-11-26
-  author: The LifeWell team
+  author: LifeWellチーム
 ---
 
 # ほかのアプリからLifeWellへ移る
 
-**今使っているアプリを選び、手順に沿って進めてください。** 各ガイドの事実はその製品自身のページを出典とし、確認日を記載しています。機能を並べた比較は[比較ハブ](https://lifewellapp.com/compare)で確認できます。
+**今使っているものを選び、その手順に沿って進めてください**。どのガイドの事実も、その製品自身のページから取り、確認した日付を添えています。並べて比べるページは、[比較の一覧](https://lifewellapp.com/compare)にあります。
 
 ## 家族の思い出と家系図
 
@@ -26,7 +26,7 @@ last_update:
 - [Journey](/compare/journey)
 - [Tinybeans](/compare/tinybeans)
 
-## 人と日々の予定を整理する
+## 人と日々を整理する
 
 - [Monica](/compare/monica)
 - [Mesh](/compare/mesh)
@@ -40,7 +40,7 @@ last_update:
 - [Any.do](/compare/any-do)
 - [Obsidian](/compare/obsidian)
 
-## 健康記録と予定
+## 健康の記録と予定
 
 - [Medisafe](/compare/medisafe)
 - [MyTherapy](/compare/mytherapy)

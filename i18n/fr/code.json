@@ -48,7 +48,7 @@
     "message": "Plan du site"
   },
   "docs.sitemap.meta.description": {
-    "message": "Toutes les pages de la documentation LifeWell, regroupées et consultables au même endroit : premiers pas, sept espaces, fonctions, vos informations, offres et historique des versions."
+    "message": "Toutes les pages de la documentation LifeWell au même endroit, regroupées et avec une recherche : premiers pas, les sept domaines, fonctions, vos données, offres et historique des versions."
   },
   "docs.sitemap.intro": {
     "message": "Toutes les pages de la documentation LifeWell, regroupées et consultables."
@@ -84,13 +84,17 @@
     "message": "llms.txt"
   },
   "docs.sitemap.file.llms.hint": {
-    "message": "Un résumé de la documentation en texte brut, avec un lien vers chaque page."
+    "message": "Un résumé de la documentation en texte brut, avec des liens vers les guides principaux."
+  },
+  "docs.machine.openapi": {
+    "message": "Toutes les routes de l’API, pour les outils qui les lisent",
+    "description": "In llms.txt, beside the link to the file that describes the API"
   },
   "docs.sitemap.search.label": {
     "message": "Rechercher des pages"
   },
   "docs.sitemap.search.placeholder": {
-    "message": "Essayez « exportation » ou « proches »"
+    "message": "Essayez « export » ou « personnes »"
   },
   "docs.sitemap.search.count": {
     "message": "1 page|{count} pages|{count} pages"
@@ -393,7 +397,7 @@
     "description": "To prompt users to load the full image. sizeMessage is a parenthesized size figure."
   },
   "theme.IdealImageMessage.offline": {
-    "message": "Votre navigateur est hors ligne. L’image n’a pas été chargée.",
+    "message": "Votre navigateur est hors connexion. L’image n’a pas été chargée.",
     "description": "When the user is viewing an offline document"
   },
   "theme.IdealImageMessage.404error": {
@@ -535,7 +539,7 @@
     "message": "19 septembre 2026"
   },
   "about.timeline.2026_09.event": {
-    "message": "la version reconstruite de l’application Web a été vérifiée en ligne par rapport à sa compilation."
+    "message": "la version reconstruite de l’application web a été vérifiée en ligne par rapport à sa compilation."
   },
   "about.timeline.2026_10.date": {
     "message": "25 octobre 2026"
@@ -547,13 +551,13 @@
     "message": "20 novembre 2026"
   },
   "about.timeline.2026_11.event": {
-    "message": "les accès publiés au Web, à Android et à la documentation ont été réunis sur la page Obtenir LifeWell."
+    "message": "les accès publiés au web, à Android et à la documentation ont été réunis sur la page Obtenir LifeWell."
   },
   "about.build.heading": {
     "message": "Comment est-il construit ?"
   },
   "about.build.body": {
-    "message": "LifeWell est une application React et TypeScript pour le Web et Android. Si vous activez la saisie hors ligne, quelques types de notes rapides peuvent attendre sur votre appareil le retour de la connexion. Vous décidez du partage pour chaque élément et pouvez exporter votre dossier."
+    "message": "LifeWell est une application React et TypeScript pour le web et Android. Tant que les saisies hors connexion sont activées, un petit ensemble de saisies rapides peut attendre sur votre appareil jusqu’au retour de la connexion. Le partage est un choix que vous faites pour chaque élément, et le dossier reste à vous : vous pouvez l’exporter."
   },
   "about.other.heading": {
     "message": "Où trouver les autres projets ?"
@@ -562,13 +566,10 @@
     "message": "Voir les autres produits de Zaions"
   },
   "about.other.projects": {
-    "message": "Les projets d’Ahsan"
+    "message": "les projets d’Ahsan"
   },
   "about.contact.heading": {
     "message": "Comment contacter l’équipe ?"
-  },
-  "about.contact.prefix": {
-    "message": "Utilisez"
   },
   "about.contact.link": {
     "message": "la page de contact LifeWell"
@@ -586,7 +587,7 @@
     "message": "Dans votre navigateur"
   },
   "apps.web.text": {
-    "message": "Retrouvez vos proches, souvenirs, notes et calendrier sur n’importe quel ordinateur. Connectez-vous avec Google et reprenez là où vous vous étiez arrêté sur le téléphone."
+    "message": "Vos personnes, vos souvenirs, vos notes et votre calendrier sur n’importe quel ordinateur. Connectez-vous avec Google et reprenez là où vous en étiez sur le téléphone."
   },
   "apps.web.cta": {
     "message": "Ouvrir LifeWell"
@@ -595,7 +596,7 @@
     "message": "Sur votre téléphone Android"
   },
   "apps.android.text": {
-    "message": "Notez un moment ou prenez des nouvelles d’un proche où que vous soyez. Le même compte reste synchronisé avec l’application Web."
+    "message": "Notez un moment ou prenez des nouvelles de quelqu’un, où que vous soyez. C’est le même compte, synchronisé avec l’application web."
   },
   "apps.android.cta": {
     "message": "Obtenir sur Google Play"
@@ -604,7 +605,7 @@
     "message": "Cette documentation"
   },
   "apps.docs.text": {
-    "message": "Découvrez les sept espaces, l’exportation de votre dossier et les informations que LifeWell garde privées."
+    "message": "Comment fonctionne chacun des sept domaines, comment exporter votre dossier et ce que LifeWell garde privé."
   },
   "apps.docs.cta": {
     "message": "Lire la documentation"
@@ -616,7 +617,7 @@
     "message": "Tous les endroits où LifeWell est disponible aujourd’hui : l’application web dans un navigateur récent, l’application Android sur Google Play, et cette documentation en dix langues."
   },
   "apps.intro": {
-    "message": "Un seul compte, où que vous soyez. Commencez sur le Web, retrouvez-le sur votre téléphone et gardez ces guides à portée de main."
+    "message": "Un seul compte, où que vous soyez. Commencez sur le web, continuez sur votre téléphone et gardez ces guides à portée de main."
   },
   "apps.here": {
     "message": "Vous la consultez actuellement"
@@ -632,9 +633,6 @@
   },
   "home.all_apps": {
     "message": "Tous les accès →"
-  },
-  "home.built_by": {
-    "message": "Créé et entretenu par"
   },
   "home.team": {
     "message": "l’équipe LifeWell"
@@ -670,7 +668,7 @@
     "message": "Le premier lancement"
   },
   "home.start.firstRun.line": {
-    "message": "cinq étapes courtes, la plupart facultatives."
+    "message": "six étapes courtes, aucune obligatoire."
   },
   "home.popular.people.label": {
     "message": "Personnes"
@@ -682,13 +680,13 @@
     "message": "Souvenirs"
   },
   "home.popular.memories.line": {
-    "message": "photos, albums et légendes, avec les fichiers dans votre propre Google Drive."
+    "message": "photos, légendes et pages du carnet de souvenirs, avec les fichiers dans votre propre Google Drive."
   },
   "home.popular.everyday.label": {
     "message": "Quotidien"
   },
   "home.popular.everyday.line": {
-    "message": "agenda, rendez-vous, notes, rappels et liste de courses."
+    "message": "calendrier, rendez-vous, notes, rappels et liste de courses."
   },
   "home.popular.sharing.label": {
     "message": "Partage"
@@ -712,7 +710,7 @@
     "message": "Où vit votre dossier"
   },
   "home.popular.where.line": {
-    "message": "la base de données, votre Google Drive et l’appareil, nommés clairement."
+    "message": "la base de données, votre Google Drive, notre propre stockage et l’appareil, nommés clairement."
   },
   "home.popular.privacy.label": {
     "message": "Confidentialité et sécurité"
@@ -721,22 +719,22 @@
     "message": "ce qui quitte votre appareil, et les affirmations que LifeWell ne fait pas."
   },
   "home.popular.offline.label": {
-    "message": "Hors ligne et synchronisation"
+    "message": "Hors connexion et synchronisation"
   },
   "home.popular.offline.line": {
     "message": "ce qui marche sans connexion, et ce qui l’attend."
   },
   "home.popular.plans.label": {
-    "message": "Formules"
+    "message": "Offres"
   },
   "home.popular.plans.line": {
-    "message": "Gratuite, Pro et Famille, aux prix en dollars américains."
+    "message": "Free, Pro et Family, aux prix en dollars américains."
   },
   "home.popular.feeds.label": {
-    "message": "Flux d’agenda"
+    "message": "Flux de calendrier"
   },
   "home.popular.feeds.line": {
-    "message": "un flux en lecture seule pour Google Agenda, Apple Calendrier ou Outlook."
+    "message": "un flux en lecture seule pour Google Agenda, Calendrier d’Apple ou Outlook."
   },
   "home.popular.compare.label": {
     "message": "Venir d’une autre application"
@@ -760,7 +758,7 @@
     "message": "Combien coûte LifeWell ?"
   },
   "home.faq.cost.a": {
-    "message": "La formule Gratuite est permanente. Pro et Famille sont des formules payantes aux prix en dollars américains, au mois ou à l’année, et le guide des formules liste ce que chacune comprend."
+    "message": "L’offre Free est permanente. Pro et Family sont des offres payantes aux prix en dollars américains, au mois ou à l’année, et le guide des offres indique ce que chacune comprend."
   },
   "home.faq.export.q": {
     "message": "Puis-je récupérer mon dossier ?"
@@ -787,7 +785,7 @@
     "message": "Voici les guides publics de LifeWell, une application sur le web et Android pour garder en un seul endroit les personnes et les moments de votre vie. LifeWell commence par vous et les personnes qui comptent, donne une page à chacune, et garde photos, notes et rendez-vous avec les personnes et les jours auxquels ils appartiennent. Le bien-être, l’esprit et les étapes de la vie s’ajoutent autour pour qui le souhaite."
   },
   "home.intro.p2": {
-    "message": "Les guides s’adressent à trois sortes de lecteurs. Si vous débutez, ils vous mènent de la connexion à votre première personne et à votre premier souvenir. Si vous tenez déjà un dossier, ils expliquent chacun des sept domaines, ce que montre vraiment un lien partagé, et comment fonctionnent l’export et la suppression, limites comprises. Si vous développez des logiciels, les pages développeurs couvrent les flux d’agenda, l’API, les webhooks et le serveur MCP."
+    "message": "Les guides s’adressent à trois sortes de lecteurs. Si vous débutez, ils vous mènent de la connexion à votre première personne et à votre premier souvenir. Si vous tenez déjà un dossier, ils expliquent chacun des sept domaines, ce que montre vraiment un lien partagé, et comment fonctionnent l’export et la suppression, limites comprises. Si vous développez des logiciels, les pages pour les développeurs couvrent les flux de calendrier, l’API, les webhooks et le serveur MCP."
   },
   "home.intro.p3": {
     "message": "Rien ici ne demande de compte. Chaque guide dit ce que LifeWell fait et aussi ce qu’il ne fait pas, et chacun indique la date de sa dernière modification. Quand un guide et l’application ne disent pas la même chose, c’est l’application qui a raison et le guide qui a tort."
@@ -796,7 +794,7 @@
     "message": "Aller à l’application LifeWell"
   },
   "home.links.plans": {
-    "message": "Formules et prix de LifeWell"
+    "message": "Offres et prix de LifeWell"
   },
   "home.links.project": {
     "message": "La page du projet LifeWell"
@@ -928,13 +926,13 @@
     "message": "Documentation publique de LifeWell. Retrouvez au même endroit votre famille, vos amis, ce que vous savez d’eux, vos souvenirs et vos projets, avec le bien-être, l’esprit et les étapes de la vie autour. Rédigée par l’équipe LifeWell."
   },
   "apps.web.name": {
-    "message": "Application Web LifeWell"
+    "message": "Application web LifeWell"
   },
   "apps.docs.name": {
     "message": "Guides LifeWell"
   },
   "ecosystem.category.web_app": {
-    "message": "Application Web"
+    "message": "Application web"
   },
   "ecosystem.category.developer": {
     "message": "Développeur"
@@ -946,13 +944,13 @@
     "message": "Bibliothèque logicielle"
   },
   "ecosystem.category.wordpress_plugin_saas": {
-    "message": "Extension WordPress et application Web"
+    "message": "Extension WordPress et application web"
   },
   "ecosystem.category.desktop_app_cli": {
     "message": "Application de bureau et outil en ligne de commande"
   },
   "ecosystem.category.saas_package": {
-    "message": "Application Web et package"
+    "message": "Application web et package"
   },
   "ecosystem.category.browser_extension": {
     "message": "Extension de navigateur"
@@ -979,10 +977,10 @@
     "message": "Ouvrez l’application dans un navigateur récent ou installez-la depuis Google Play. Google est la seule porte d’entrée : aucun mot de passe à choisir, et aucun que LifeWell devrait garder."
   },
   "home.guide.first-hour.setup.label": {
-    "message": "Répondez aux cinq étapes de configuration"
+    "message": "Répondez aux six étapes de la configuration"
   },
   "home.guide.first-hour.setup.body": {
-    "message": "Un accueil, quelques mots sur vous, les domaines voulus, les rappels que vous pourriez autoriser, puis c’est terminé. La plupart des étapes se passent et chaque réponse se modifie plus tard."
+    "message": "Un accueil, quelques mots sur vous, votre numéro de téléphone, les domaines que vous voulez, les rappels que vous pourriez autoriser, et c’est fini. Aucune étape n’est obligatoire, et chaque réponse se modifie plus tard."
   },
   "home.guide.first-hour.person.label": {
     "message": "Ajoutez une personne"
@@ -994,7 +992,7 @@
     "message": "Gardez un souvenir"
   },
   "home.guide.first-hour.memory.body": {
-    "message": "Écrivez ce qui s’est passé, avec la date et les personnes présentes. Connectez Google Drive avant de joindre une photo, car le fichier va dans votre propre Drive."
+    "message": "Écrivez ce qui s’est passé, avec la date et le lieu. Connectez Google Drive avant de joindre une photo, car le fichier va dans votre propre Drive."
   },
   "home.guide.first-hour.tour.label": {
     "message": "Suivez la visite, si vous voulez"
@@ -1027,16 +1025,16 @@
     "message": "Un guide pour chaque partie de la vie que garde LifeWell, avec ce que fait chaque écran et ce qu’il laisse de côté."
   },
   "home.guide.sections.features.label": {
-    "message": "Fonctionnalités"
+    "message": "Fonctions"
   },
   "home.guide.sections.features.body": {
-    "message": "Les outils communs à plusieurs domaines : l’agenda et les rendez-vous, les rappels, la recherche, les cartes, la liste de courses et le parrainage."
+    "message": "Les outils communs à plusieurs domaines : le calendrier et les rendez-vous, les rappels, la recherche, les cartes, la liste de courses et le parrainage."
   },
   "home.guide.sections.concepts.label": {
     "message": "Notions"
   },
   "home.guide.sections.concepts.body": {
-    "message": "Comment LifeWell est construit : le modèle de données, la confidentialité et la sécurité, le fonctionnement hors ligne, l’apparence, les langues et les unités."
+    "message": "Comment LifeWell est construit : le modèle de données, la confidentialité et la sécurité, le fonctionnement hors connexion, l’apparence, les langues et les unités."
   },
   "home.guide.sections.data.label": {
     "message": "Vos données"
@@ -1045,16 +1043,16 @@
     "message": "Où chaque type d’entrée est stocké, comment l’exporter, et ce que supprime l’effacement d’un domaine ou du compte entier."
   },
   "home.guide.sections.plans.label": {
-    "message": "Formules et plateformes"
+    "message": "Offres et plateformes"
   },
   "home.guide.sections.plans.body": {
-    "message": "Gratuite, Pro et Famille avec chaque limite écrite en toutes lettres, et ce qui fonctionne sur le web, sur Android et là où il n’y a pas d’application."
+    "message": "Free, Pro et Family avec chaque limite écrite en toutes lettres, et ce qui fonctionne sur le web, sur Android et là où il n’y a pas d’application."
   },
   "home.guide.sections.developers.label": {
     "message": "Développeurs"
   },
   "home.guide.sections.developers.body": {
-    "message": "L’API, les clés d’accès, les webhooks, les flux d’agenda et le serveur MCP pour Claude et ChatGPT, chacun avec ses limites."
+    "message": "L’API, les clés d’accès, les webhooks, les flux de calendrier et le serveur MCP pour Claude et ChatGPT, chacun avec ses limites."
   },
   "home.guide.sections.compare.label": {
     "message": "Comparaisons"
@@ -1066,7 +1064,7 @@
     "message": "Les sept domaines, en bref"
   },
   "home.guide.areas.lede": {
-    "message": "Six ont un interrupteur dans les réglages. Le partage n’en a pas, car ce que vous avez montré à d’autres doit rester visible pour vous."
+    "message": "Six ont un interrupteur dans les paramètres. Le partage n’en a pas, car ce que vous avez montré à d’autres doit rester visible pour vous."
   },
   "home.guide.areas.people.label": {
     "message": "Personnes"
@@ -1078,25 +1076,25 @@
     "message": "Souvenirs"
   },
   "home.guide.areas.memories.body": {
-    "message": "Des entrées datées, avec vos mots, les personnes et le lieu. Photos et vidéos restent dans votre Google Drive, avec une autorisation limitée aux fichiers créés par LifeWell."
+    "message": "Des entrées datées, avec vos mots, le lieu et les personnes que vous identifiez sur une photo. Les photos et les vidéos restent dans votre Google Drive, avec une autorisation qui n’atteint que les fichiers créés par LifeWell."
   },
   "home.guide.areas.everyday.label": {
     "message": "Quotidien"
   },
   "home.guide.areas.everyday.body": {
-    "message": "Un agenda pour les dates déjà présentes dans votre dossier, des rendez-vous qui gardent vos questions, des notes dans des dossiers à un niveau, des rappels et une liste de courses."
+    "message": "Un seul calendrier pour les dates déjà présentes dans votre dossier, des rendez-vous qui gardent vos questions, des notes dans des dossiers à un seul niveau, des rappels et une liste de courses."
   },
   "home.guide.areas.sharing.label": {
     "message": "Partage"
   },
   "home.guide.areas.sharing.body": {
-    "message": "Une connexion entre deux comptes ne transporte rien tant que vous ne choisissez pas un élément. Un lien peut contenir un suivi, vos médicaments ou un arbre, et chaque partage a son propre bouton Révoquer."
+    "message": "Une relation entre deux comptes ne transporte rien tant que vous ne choisissez pas un élément. Un lien peut porter un suivi, vos médicaments ou un arbre, et chaque lien a son propre bouton Révoquer."
   },
   "home.guide.areas.health.label": {
     "message": "Santé"
   },
   "home.guide.areas.health.body": {
-    "message": "Les relevés que vous saisissez, les médicaments avec rappels dans la boîte de réception, l’eau et l’alimentation. Une plage de référence fixée par vous peut figurer à côté d’un relevé ; l’application ne décide jamais si un résultat est sûr."
+    "message": "Les mesures que vous saisissez, les médicaments avec un rappel dans la boîte de réception, l’eau et l’alimentation. Un objectif fixé par vous peut figurer à côté d’un suivi ; l’application ne décide jamais si un résultat est sans danger."
   },
   "home.guide.areas.mind.label": {
     "message": "Esprit"
@@ -1108,7 +1106,7 @@
     "message": "Étapes de la vie"
   },
   "home.guide.areas.stages.body": {
-    "message": "Les dates du cycle avec une estimation qui peut se tromper quand les cycles varient, la grossesse semaine après semaine, et les repas, le sommeil, les couches et la croissance du bébé à côté des courbes de référence de l’OMS."
+    "message": "Les dates du cycle, avec une estimation qui peut se tromper quand les cycles varient, et les repas, le sommeil, les couches et la croissance d’un bébé, à côté des courbes de référence de l’OMS."
   },
   "home.guide.platforms.title": {
     "message": "L’application web et l’application Android"
@@ -1120,7 +1118,7 @@
     "message": "Sur le web"
   },
   "home.guide.platforms.web.body": {
-    "message": "Les versions récentes de Chrome, Edge, Firefox et Safari. Un navigateur trop ancien le signale à l’écran de démarrage au lieu d’afficher une page cassée."
+    "message": "Les versions récentes de Chrome, Edge, Firefox et Safari. L’application a besoin de JavaScript ; ses pages publiques peuvent se lire sans lui."
   },
   "home.guide.platforms.android.label": {
     "message": "Sur Android"
@@ -1132,25 +1130,25 @@
     "message": "Des rappels application fermée"
   },
   "home.guide.platforms.reminders.body": {
-    "message": "Android peut délivrer un rappel programmé même quand l’application est fermée et le téléphone hors ligne. Un onglet fermé ne le peut pas : sur le web, les rappels de médicaments attendent dans la boîte de réception."
+    "message": "Android peut afficher un rappel de calendrier ou de bien-être au bureau même quand l’application est fermée et le téléphone hors connexion. Un onglet de navigateur fermé ne le peut pas. Les rappels de médicaments attendent dans la boîte de réception LifeWell, dans les deux cas."
   },
   "home.guide.platforms.permissions.label": {
     "message": "Les autorisations sur Android"
   },
   "home.guide.platforms.permissions.body": {
-    "message": "Chacune est demandée la première fois que vous utilisez ce qui en a besoin, jamais au démarrage. Refusez le micro et vous pouvez toujours écrire ; refusez l’appareil photo et vous pouvez toujours choisir une photo."
+    "message": "Android demande une autorisation la première fois que vous utilisez ce qui en a besoin, jamais au démarrage. Refusez le micro et vous pouvez toujours écrire ; refusez l’appareil photo et vous pouvez toujours choisir une photo."
   },
   "home.guide.record.title": {
     "message": "Où vit votre dossier"
   },
   "home.guide.record.lede": {
-    "message": "Trois endroits en gardent des parties. Les guides ci-dessous nomment chacun d’eux et disent ce que LifeWell ne prétend pas."
+    "message": "Quatre endroits en gardent des parties. Les guides ci-dessous nomment chacun d’eux et disent ce que LifeWell n’affirme pas."
   },
   "home.guide.record.where.label": {
-    "message": "La base de données, votre Drive et l’appareil"
+    "message": "La base de données, votre Drive, notre stockage et l’appareil"
   },
   "home.guide.record.where.body": {
-    "message": "Les entrées vivent dans la base de données, chiffrées en transit et au repos par son fournisseur et lues en votre nom. Les photos vivent dans votre propre Drive. Le verrouillage et quelques saisies rapides restent sur l’appareil. Rien de cela n’est chiffré de bout en bout."
+    "message": "Les entrées sont dans la base de données, chiffrées en transit et au repos par son fournisseur, et lues en votre nom. Les photos sont dans votre propre Drive, et un enregistrement fait avec Dicter est dans notre propre stockage. Le verrouillage de l’application et les saisies rapides qui attendent une connexion restent sur l’appareil. Rien de tout cela n’est chiffré de bout en bout."
   },
   "home.guide.record.privacy.label": {
     "message": "Confidentialité et sécurité"
@@ -1159,22 +1157,22 @@
     "message": "La connexion uniquement par Google, la connexion en deux étapes facultative, le verrouillage de l’appareil et ses limites, et les services qui traitent quoi que ce soit, nommés."
   },
   "home.guide.record.offline.label": {
-    "message": "Hors ligne"
+    "message": "Hors connexion"
   },
   "home.guide.record.offline.body": {
-    "message": "Quand la connexion tombe, un message plein écran maintient la page. Avec la saisie hors ligne activée, certains relevés, jours du cycle et symptômes attendent sur l’appareil et partent à son retour ; tout le reste a besoin du service."
+    "message": "Quand la connexion tombe, un message plein écran fige la page ouverte. Quand Continuer hors connexion est activé, l’eau, l’humeur, les pas, un jour du cycle et un épisode d’une maladie peuvent attendre sur l’appareil et partent au retour de la connexion ; tout le reste a besoin du service."
   },
   "home.guide.record.export.label": {
     "message": "Exporter"
   },
   "home.guide.record.export.body": {
-    "message": "Une période choisie en JSON ou en CSV, ou un résumé PDF. Chaque table est limitée à 5 000 lignes par export, et le fichier le signale quand une table atteint la limite."
+    "message": "Une période choisie en JSON ou en CSV, ou un résumé PDF. Chaque table est limitée à 5 000 lignes par export, et un fichier JSON nomme chaque table qui a atteint cette limite."
   },
   "home.guide.record.delete.label": {
     "message": "Supprimer"
   },
   "home.guide.record.delete.body": {
-    "message": "Retirez un domaine et gardez le reste, ou supprimez tout le compte actif. Les sauvegardes manuelles chiffrées peuvent conserver une copie plus ancienne jusqu’à leur rotation."
+    "message": "Retirez un domaine et gardez le reste, ou supprimez tout le compte actif. Les sauvegardes manuelles chiffrées peuvent conserver une copie plus ancienne jusqu’à leur remplacement."
   },
   "home.guide.problems.title": {
     "message": "Si quelque chose ne marche pas"
@@ -1189,19 +1187,19 @@
     "message": "Les photos ont besoin de Google Drive connecté au préalable. Si la connexion a été retirée dans votre compte Google, reconnectez-la depuis l’écran des souvenirs."
   },
   "home.guide.problems.feed.label": {
-    "message": "Une date manque dans mon agenda"
+    "message": "Une date manque dans mon application de calendrier"
   },
   "home.guide.problems.feed.body": {
-    "message": "C’est votre application d’agenda qui décide quand elle consulte un flux, et Google Agenda peut mettre des heures. Une modification dans LifeWell y apparaît à sa consultation suivante."
+    "message": "C’est votre application de calendrier qui décide quand elle consulte un flux, et Google Agenda peut mettre des heures. Une modification dans LifeWell y apparaît à la consultation suivante."
   },
   "home.guide.problems.link.label": {
-    "message": "Un lien de partage ne s’ouvre plus"
+    "message": "Un lien partagé ne s’ouvre plus"
   },
   "home.guide.problems.link.body": {
-    "message": "Un lien fonctionne jusqu’à ce qu’on y mette fin. Cherchez-le dans les contrôles de partage, où chaque personne et chaque élément figurent dans une même liste avec un Révoquer à côté."
+    "message": "Un lien s’arrête le dernier jour que vous lui avez donné, ou quand vous le révoquez. Ouvrez Liens, sous Partage : un lien terminé y figure, avec la date à laquelle il s’est arrêté."
   },
   "home.guide.problems.offline.label": {
-    "message": "L’application dit être hors ligne"
+    "message": "L’application dit qu’elle est hors connexion"
   },
   "home.guide.problems.offline.body": {
     "message": "Le message disparaît de lui-même dès qu’une vraie requête atteint de nouveau l’application, et la page continue sans se recharger."
@@ -1210,7 +1208,7 @@
     "message": "La langue ou les unités ne conviennent pas"
   },
   "home.guide.problems.language.body": {
-    "message": "La langue et les unités sont des réglages séparés. Changez la langue depuis le menu en haut de n’importe quelle page, et les unités dans votre profil."
+    "message": "La langue et les unités sont des paramètres séparés. Changez la langue depuis le menu en haut de n’importe quelle page, et les unités dans Paramètres, sous Préférences."
   },
   "home.guide.problems.export.label": {
     "message": "Un export semble incomplet"
@@ -1225,13 +1223,13 @@
     "message": "Écrivez via la page de contact du site LifeWell. Dites sur quoi vous avez appuyé et ce que vous attendiez, et laissez de côté tout ce qui est privé."
   },
   "home.guide.plans.title": {
-    "message": "Les formules, en bref"
+    "message": "Les offres, en bref"
   },
   "home.guide.plans.lede": {
-    "message": "Chaque formule comprend les sept domaines et des entrées illimitées. Les prix sont en dollars américains, au mois ou à l’année, et c’est le serveur qui applique les limites."
+    "message": "Chaque offre comprend les sept domaines et des entrées illimitées. Les prix sont en dollars américains, au mois ou à l’année, et c’est le serveur qui applique les limites."
   },
   "home.guide.plans.free.label": {
-    "message": "Gratuite"
+    "message": "Free"
   },
   "home.guide.plans.free.body": {
     "message": "Permanente, ce n’est pas un essai : 50 personnes, 5 Go pour les photos et fichiers, l’export à tout moment et le partage en lecture seule avec un médecin ou un proche."
@@ -1240,10 +1238,10 @@
     "message": "Pro"
   },
   "home.guide.plans.pro.body": {
-    "message": "9,99 $ par mois ou 99,90 $ par an pour une personne : personnes illimitées, 50 Go, et une copie de votre dossier envoyée par e-mail chaque semaine."
+    "message": "9,99 $ par mois ou 99,90 $ par an pour une personne : un nombre illimité de personnes dans votre dossier, 50 Go, et une copie de votre dossier créée pour vous chaque semaine, avec le lien dans un e-mail."
   },
   "home.guide.plans.family.label": {
-    "message": "Famille"
+    "message": "Family"
   },
   "home.guide.plans.family.body": {
     "message": "8,99 $ par place et par mois ou 89,90 $ par place et par an, à partir de trois places, avec 200 Go à partager. Chaque place garde son propre dossier privé."
@@ -1258,7 +1256,7 @@
     "message": "Si vous arrêtez de payer"
   },
   "home.guide.plans.stop.body": {
-    "message": "Votre dossier reste. Vous revenez aux limites de la formule Gratuite : rien de nouveau ne peut être ajouté au-delà, mais rien de ce qui est déjà enregistré n’est supprimé ni masqué."
+    "message": "Votre dossier reste. Vous revenez aux limites de l’offre Free : rien de nouveau ne peut être ajouté au-delà, mais rien de ce qui est déjà enregistré n’est supprimé ni masqué."
   },
   "home.guide.languages.title": {
     "message": "Dix langues"
@@ -1282,7 +1280,7 @@
     "message": "Unités"
   },
   "home.guide.languages.units.body": {
-    "message": "Métrique ou impérial se choisit dans votre profil, à part de la langue : lire en anglais ne décide jamais de la façon dont vous vous pesez."
+    "message": "Métrique ou impérial se choisit dans Paramètres, sous Préférences, à part de la langue : lire en anglais ne décide jamais de la façon dont vous vous pesez."
   },
   "home.guide.limits.title": {
     "message": "Ce que LifeWell ne fait pas"
@@ -1300,7 +1298,7 @@
     "message": "Aucun diagnostic"
   },
   "home.guide.limits.diagnosis.body": {
-    "message": "LifeWell enregistre ce que vous saisissez. Il ne pose aucun diagnostic, ne décide pas si un relevé est sûr et ne donne pas de conseil médical."
+    "message": "LifeWell enregistre ce que vous saisissez. Il ne pose aucun diagnostic, ne décide pas si une mesure est sans danger et ne donne aucun avis médical."
   },
   "home.guide.limits.relatives.label": {
     "message": "Aucune recherche de parents"
@@ -1321,10 +1319,10 @@
     "message": "Un rendez-vous garde ce que vous avez organisé ailleurs, avec vos questions et ce qu’il faut apporter. LifeWell ne réserve rien à votre place."
   },
   "home.guide.limits.cache.label": {
-    "message": "Pas d’application hors ligne"
+    "message": "Pas d’application hors connexion"
   },
   "home.guide.limits.cache.body": {
-    "message": "Les pages ne sont pas enregistrées sur l’appareil. Une page jamais ouverte a besoin d’une connexion, tout comme un premier démarrage."
+    "message": "Les pages ne sont pas enregistrées sur l’appareil. Sur le web, un onglet fermé a besoin d’une connexion pour se rouvrir ; l’application Android s’ouvre sans connexion et dit qu’elle est hors connexion."
   },
   "home.guide.tasks.title": {
     "message": "Les tâches courantes, et où les trouver dans l’application"
@@ -1333,40 +1331,40 @@
     "message": "Les chemins ci-dessous sont ceux qu’emploient les guides. Chaque guide parcourt l’écran en entier, y compris ce qui se passe quand quelque chose échoue."
   },
   "home.guide.tasks.feed.label": {
-    "message": "Mettre vos dates dans un autre agenda"
+    "message": "Mettre vos dates dans un autre calendrier"
   },
   "home.guide.tasks.feed.body": {
-    "message": "Ouvrez Réglages, puis Autres applications, puis Flux d’agenda, et choisissez Nouveau flux. Copiez l’adresse et abonnez-vous depuis Google Agenda, Apple Calendrier ou Outlook."
+    "message": "Ouvrez Paramètres, puis Autres applications, puis Flux de calendrier, et choisissez Créer un flux. Copiez l’adresse et abonnez-vous-y depuis Google Agenda, Calendrier d’Apple ou Outlook."
   },
   "home.guide.tasks.medications.label": {
     "message": "Montrer vos médicaments à un médecin"
   },
   "home.guide.tasks.medications.body": {
-    "message": "Créez un lien depuis la page des médicaments elle-même, ou depuis la page des liens de partage dans Personnes. Le médecin ouvre une page en lecture seule, et vous mettez fin au lien après la consultation."
+    "message": "Créez un lien depuis la page des médicaments elle-même, ou depuis Liens, sous Partage. Le médecin ouvre une page en lecture seule, et vous mettez fin au lien après la consultation."
   },
   "home.guide.tasks.revoke.label": {
     "message": "Voir tout ce que vous avez partagé"
   },
   "home.guide.tasks.revoke.body": {
-    "message": "La page des contrôles de partage, dans Personnes, réunit chaque personne et chaque élément au même endroit, avec un Révoquer à côté de chacun."
+    "message": "Ouvrez Partage. Sa première page réunit au même endroit chaque personne en relation avec vous et chaque lien ouvert, et Réglages du partage affiche un bouton Révoquer à côté de chaque lien."
   },
   "home.guide.tasks.twoStep.label": {
     "message": "Activer la connexion en deux étapes"
   },
   "home.guide.tasks.twoStep.body": {
-    "message": "Ouvrez Réglages, puis Sécurité, puis Connexion en deux étapes, et scannez le code avec une application d’authentification. Rangez les codes de récupération ailleurs que sur le téléphone."
+    "message": "Ouvrez Paramètres, puis Sécurité, puis Connexion en deux étapes, et scannez le code avec une application d’authentification. Rangez les codes de récupération ailleurs que sur le téléphone."
   },
   "home.guide.tasks.assistant.label": {
     "message": "Connecter Claude ou ChatGPT"
   },
   "home.guide.tasks.assistant.body": {
-    "message": "Ouvrez Réglages, puis Autres applications, puis Connecter un assistant IA. L’adresse a un bouton de copie, et vous choisissez quelles parties de votre dossier l’assistant peut lire."
+    "message": "Ouvrez Paramètres, puis Autres applications, puis Assistants IA. L’adresse a un bouton de copie, et vous choisissez quelles parties de votre dossier l’assistant peut lire ou modifier."
   },
   "home.guide.tasks.deleteArea.label": {
     "message": "Retirer un domaine"
   },
   "home.guide.tasks.deleteArea.body": {
-    "message": "Ouvrez Réglages, puis Vos données. L’export se trouve au-dessus de la suppression sur cet écran, à dessein, pour qu’une copie soit à portée de main avant que rien ne parte."
+    "message": "Ouvrez Paramètres, puis Vos données. L’export se trouve au-dessus de la suppression sur cet écran, à dessein, pour qu’une copie soit à portée de main avant que rien ne parte."
   },
   "home.guide.tasks.deleteAll.label": {
     "message": "Supprimer tout le compte"
@@ -1390,7 +1388,7 @@
     "message": "Entrée"
   },
   "home.guide.words.entry.body": {
-    "message": "Une chose notée : un relevé, une note, un souvenir, une humeur."
+    "message": "Une chose notée : une mesure, une note, un souvenir, une humeur."
   },
   "home.guide.words.area.term": {
     "message": "Domaine"
@@ -1399,46 +1397,46 @@
     "message": "L’une des sept parties d’une vie que garde LifeWell. Six peuvent être désactivées."
   },
   "home.guide.words.connection.term": {
-    "message": "Connexion"
+    "message": "Relation"
   },
   "home.guide.words.connection.body": {
-    "message": "Un lien entre deux comptes, créé sur invitation. Il ne transporte rien tant que vous n’y partagez pas un élément."
+    "message": "Un lien entre deux comptes, créé sur invitation. Une relation ne transporte rien tant que vous n’y partagez pas un élément."
   },
   "home.guide.words.shareLink.term": {
     "message": "Lien de partage"
   },
   "home.guide.words.shareLink.body": {
-    "message": "Une adresse longue et impossible à deviner pour un suivi, vos médicaments ou un arbre. Quiconque la détient peut l’ouvrir jusqu’à ce que vous y mettiez fin."
+    "message": "Une longue adresse impossible à deviner, pour un suivi, vos médicaments ou un arbre. Quiconque la détient peut l’ouvrir jusqu’à son dernier jour, ou jusqu’à ce que vous y mettiez fin."
   },
   "home.guide.words.speakIt.term": {
     "message": "Dicter"
   },
   "home.guide.words.speakIt.body": {
-    "message": "Dire quelque chose à voix haute pour que LifeWell en propose des entrées. Rien n’est enregistré avant que vous ayez relu les propositions et appuyé sur Enregistrer."
+    "message": "Dire quelque chose à voix haute pour que LifeWell en propose des fiches. Rien n’entre dans votre dossier avant que vous les ayez lues et que vous ayez appuyé sur Enregistrer ma sélection."
   },
   "home.guide.words.seat.term": {
     "message": "Place"
   },
   "home.guide.words.seat.body": {
-    "message": "La place d’une personne dans une formule Famille, avec son propre dossier privé que le payeur ne peut pas lire."
+    "message": "La place d’une personne dans une offre Family, avec son propre dossier privé que la personne qui paie ne peut pas lire."
   },
   "home.guide.words.scope.term": {
     "message": "Portée"
   },
   "home.guide.words.scope.body": {
-    "message": "La partie de votre dossier qu’une clé d’accès, un assistant ou un flux peut lire. Vous la choisissez à la création, et vous pouvez arrêter chacun séparément."
+    "message": "La partie de votre dossier qu’une clé d’accès, un assistant ou un flux peut lire, et si la clé ou l’assistant peut aussi y changer quelque chose. Vous le choisissez à la création, et vous pouvez arrêter chacun séparément."
   },
   "home.guide.developers.title": {
     "message": "Pour les développeurs"
   },
   "home.guide.developers.lede": {
-    "message": "LifeWell a une plateforme ouverte. Tout ce qui s’y trouve agit au nom d’une personne connectée, n’atteint que ce qu’elle a autorisé, et a des limites écrites sur la page des formules."
+    "message": "LifeWell a une plateforme ouverte. Tout ce qui s’y trouve agit au nom d’une personne connectée, n’atteint que ce qu’elle a autorisé, et a des limites écrites sur la page des offres."
   },
   "home.guide.developers.api.label": {
     "message": "L’API"
   },
   "home.guide.developers.api.body": {
-    "message": "Lisez et écrivez votre propre dossier en HTTPS avec une clé d’accès. Le guide liste chaque point d’accès, la forme des réponses et les limites de requêtes par jour."
+    "message": "Lisez et modifiez votre propre dossier en HTTPS avec une clé d’accès. Le guide explique l’adresse, la pagination et les limites de requêtes par jour, et un fichier OpenAPI décrit chaque route."
   },
   "home.guide.developers.auth.label": {
     "message": "Clés d’accès"
@@ -1492,7 +1490,7 @@
     "message": "Pour les assistants d’IA"
   },
   "home.guide.reading.llms.body": {
-    "message": "Certains assistants d’IA lisent les fichiers texte llms.txt et llms-full.txt, qui listent ces guides avec une ligne pour chacun. Ils ne changent rien à la recherche Google ni à l’application."
+    "message": "Certains assistants IA lisent deux fichiers en texte brut : llms.txt est une courte liste de ces guides, et llms-full.txt contient leur texte complet. Ils ne changent rien à la recherche Google ni à l’application."
   },
   "home.guide.keeping.title": {
     "message": "Comment ces guides sont tenus"
@@ -1519,5 +1517,14 @@
   "nav.language.menu": {
     "message": "Choisir une langue",
     "description": "The name of the list of the ten languages"
+  },
+  "about.other.sentence": {
+    "message": "{products}, {projects}, {github} ou {linkedin}."
+  },
+  "about.contact.sentence": {
+    "message": "Utilisez {link}."
+  },
+  "home.built_by_sentence": {
+    "message": "Créé et entretenu par {team}."
   }
 }

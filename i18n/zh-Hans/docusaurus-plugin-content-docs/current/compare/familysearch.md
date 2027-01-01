@@ -1,48 +1,49 @@
 ---
 sidebar_position: 2
 title: 从 FamilySearch 转到 LifeWell
-description: "了解如何从 FamilySearch 转到 LifeWell、两者的区别和费用。核查日期：2026-12-20。FamilySearch 是全球共享的家谱；LifeWell 保存您自己的亲人。"
+description: "从 FamilySearch 转到 LifeWell 的步骤和价格，2026-12-31 核对。前者是共有的世界家谱；LifeWell 记下您的亲友。"
 topics: [comparison]
 last_update:
-  date: 2026-12-20
+  date: 2026-12-31
   author: LifeWell 团队
 ---
 
 # 从 FamilySearch 转到 LifeWell
 
-FamilySearch 是非营利机构运营的免费家族史网站，拥有一棵全球共用的家族树和数十亿份历史记录。想在教区登记册里寻找曾祖母，可以从这里查起；当地中心还提供面对面帮助。
+FamilySearch 是免费、非营利的家族史网站，有一份大家共同维护的世界家谱和数十亿条历史档案。要在教区登记里找曾祖母，就去那里；当地的中心还有人当面帮忙。
 
-LifeWell 保存的是您现在还能打电话联系的家人。家族树由您私下保管，同一批人物名下还有回忆、预约和健康记录。
+LifeWell 留给还能打电话找到的家人。家谱由您私下保存，同样这些人，身边还有他们的回忆、预约和用药。
 
-最后核查：2026-12-20。逐项附来源的对比见 [LifeWell 与 FamilySearch](https://lifewellapp.com/compare/familysearch)。
+上次核对：2026-12-31。两者并排对照，附有每一处来源：[LifeWell 与 FamilySearch](https://lifewellapp.com/compare/familysearch)。
 
-## 把自己的家族分支带过来
+## 把您这一支搬过来
 
-1. [登录 LifeWell](/getting-started/first-run)，先加入自己。其他关系都从您开始。
-2. 同时打开 FamilySearch，复制您家族分支中仍在世的人：父母、祖父母、兄弟姐妹和子女。LifeWell 不会读取 FamilySearch 家族树，每个人都需手动加入[人物](/domains/people)。
-3. 填写他们与您的关系。[家族树](/domains/people)便会根据这些关系绘制，一代占一层。
-4. 把您已经知道的故事放进[回忆](/domains/memories)：照片、日期、地点和在场的人。
-5. 祖先、历史档案和全球共用家族树继续留在 FamilySearch，那里仍可免费研究。
+1. [登录 LifeWell](/getting-started/first-run)。您自己从一开始就在家谱里，每一层关系都从您这里连出去。
+2. 在旁边打开 FamilySearch，把您这一支里在世的部分抄过来：父母、祖父母、兄弟姐妹、孩子。LifeWell 不读取 FamilySearch 的家谱，所以每个人都要在[人物](/domains/people)里手动录入。
+3. 写明每个人和您的关系。[家谱](/domains/people)就照着这些画出来，一代人一层。
+4. 您已经知道的故事，在[回忆](/domains/memories)里给它们一个家：一张照片、日期、地点、里面有谁。
+5. 祖先、历史档案和共有的世界家谱，留在 FamilySearch。那边的研究仍然免费。
 
-## FamilySearch 与 LifeWell，逐项对比
+## FamilySearch 与 LifeWell，逐行对照
 
 | 功能 | LifeWell | FamilySearch |
 |---|---|---|
-| 绘制家族树 | 有 | 有（<a href="https://www.familysearch.org/en/" target="_blank" rel="noopener noreferrer nofollow">来源</a>） |
-| 带照片、日期和地点的回忆 | 有 | 有（<a href="https://www.familysearch.org/en/home/about" target="_blank" rel="noopener noreferrer nofollow">来源</a>） |
-| Android 应用 | 有 | 部分支持（<a href="https://www.familysearch.org/en/home/about" target="_blank" rel="noopener noreferrer nofollow">来源</a>） |
-| 长期免费的方案 | 有 | 有（<a href="https://www.familysearch.org/en/home/about" target="_blank" rel="noopener noreferrer nofollow">来源</a>） |
+| 画出您的家谱 | 有 | 有（<a href="https://www.familysearch.org/en/" target="_blank" rel="noopener noreferrer nofollow">对方页面</a>） |
+| 回忆带照片、日期和地点 | 有 | 有（<a href="https://www.familysearch.org/en/memories/" target="_blank" rel="noopener noreferrer nofollow">对方页面</a>） |
+| 说出来，就写下来了 | 有 | 有一部分（<a href="https://www.familysearch.org/en/memories/" target="_blank" rel="noopener noreferrer nofollow">对方页面</a>） |
+| Android 应用 | 有 | 有（<a href="https://www.familysearch.org/en/memories/" target="_blank" rel="noopener noreferrer nofollow">对方页面</a>） |
+| 始终免费的方案 | 有 | 有（<a href="https://www.familysearch.org/en/" target="_blank" rel="noopener noreferrer nofollow">对方页面</a>） |
 
-我们查看的 FamilySearch 页面没有说明是否支持每人一份记录、语音写入、分享链接、预约、健康记录、笔记、下载数据或家庭方案，因此未列出这些行。
+我们看过的 FamilySearch 页面没有提到：每个人一份记录、分享链接、预约、健康记录、笔记、下载自己的数据、全家共用的方案。所以这几行没有列出来。它的回忆里可以放录音；但没有哪里说，会替您写成文字。
 
-LifeWell 只能在屏幕上绘制家族树，不能打印成挂在墙上的版本。
+LifeWell 的家谱只画在屏幕上，不能打印出来挂在墙上。
 
 ## 价格
 
 | 方案 | 价格 | 来源 |
 |---|---|---|
-| FamilySearch | 免费（面向所有人，由教会资助） | <a href="https://www.familysearch.org/en/home/about" target="_blank" rel="noopener noreferrer nofollow">来源</a> |
+| FamilySearch | 免费（对所有人免费，由一个教会资助） | <a href="https://www.familysearch.org/en/" target="_blank" rel="noopener noreferrer nofollow">对方页面</a> |
 
-FamilySearch 不收费，LifeWell 也有免费方案。Pro 和 Family 见[方案页面](https://lifewellapp.com/plans)。
+FamilySearch 不收费，LifeWell 也有免费方案。Pro 和 Family 列在[方案页面](https://lifewellapp.com/plans)。
 
-FamilySearch 官方页面：<a href="https://www.familysearch.org/" target="_blank" rel="noopener noreferrer nofollow">FamilySearch</a>。
+FamilySearch 自己的页面：<a href="https://www.familysearch.org/" target="_blank" rel="noopener noreferrer nofollow">FamilySearch 网站</a>。

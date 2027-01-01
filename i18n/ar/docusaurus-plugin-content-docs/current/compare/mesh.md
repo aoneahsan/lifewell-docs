@@ -1,49 +1,50 @@
 ---
 sidebar_position: 14
 title: "الانتقال من Mesh إلى LifeWell"
-description: "اختيار العائلة والأصدقاء من Mesh لسجل LifeWell، والفروق والأسعار. روجعت في 2026-12-20. يُبقي Mesh شبكة كبيرة حيّة، أما LifeWell فيحفظ المقرّبين منك."
+description: "كيفية الانتقال من Mesh إلى LifeWell، وتكلفة كل منهما في 31 ديسمبر 2026. يبقيك Mesh على صلة بشبكة كبيرة، ويحفظ LifeWell المقرّبين منك."
 topics: [comparison]
 last_update:
-  date: 2026-12-20
+  date: 2026-12-31
   author: فريق LifeWell
 ---
 
 # الانتقال من Mesh إلى LifeWell
 
-يساعد Mesh على إبقاء شبكة مهنية كبيرة على تواصل. يستورد جهات الاتصال من البريد وLinkedIn والتقويم، ويراقب أخبار الأشخاص ويذكّرك بإعادة التواصل، وله تطبيقات macOS وWindows وiOS.
+يبقيك Mesh على صلة بشبكة مهنية كبيرة. يستورد جهات الاتصال من البريد وLinkedIn والتقويم، ويتابع مستجدات أصحابها، ويخبرك بموعد معاودة التواصل، مع تطبيقات لأنظمة macOS وWindows وAndroid وiOS.
 
-LifeWell للعائلة والأصدقاء أكثر من الشبكات المهنية؛ تبقى ذكريات كل شخص وصحته معه، ولا تتطلب الخطة المجانية بطاقة دفع.
+LifeWell للعائلة والأصدقاء لا لشبكة عمل. فالذكريات والأدوية والمواعيد مع كل شخص، ولا تحتاج الخطة المجانية إلى بطاقة دفع.
 
-آخر مراجعة في 2026-12-20. [LifeWell وMesh جنباً إلى جنب](https://lifewellapp.com/compare/mesh).
+آخر تحقق: 31 ديسمبر 2026. الاثنان جنبًا إلى جنب في [LifeWell وMesh](https://lifewellapp.com/compare/mesh).
 
 ## اختيار العائلة والأصدقاء من Mesh \{#picking-family-and-friends-out-of-mesh}
 
-1. [سجّل الدخول](/getting-started/first-run).
-2. اختر من جهات اتصال Mesh أفراد العائلة والأصدقاء المقربين فقط، وأضفهم في [الأشخاص](/domains/people).
-3. ضع التواريخ المهمة لهم في [التقويم](/features/calendar-and-appointments)، ولكل منها [تذكير](/features/reminders).
-4. اترك الشبكة المهنية في Mesh. لا يقرأ LifeWell بريدك أو LinkedIn ولا يتصل بتقويم خارجي.
+1. [تسجيل الدخول](/getting-started/first-run).
+2. من جهات الاتصال المحفوظة في Mesh، يُختار أفراد العائلة والأصدقاء المقرّبون فقط، ويُضافون في [الأشخاص](/domains/people).
+3. توضع التواريخ المهمة لهم في [التقويم](/features/calendar-and-appointments)، ولكل منها [تذكير](/features/reminders).
+4. تبقى الشبكة المهنية في Mesh. ولا يقرأ LifeWell شيئًا من بريدك أو من LinkedIn، ولا يتصل بأي تقويم خارجي.
 
-## Mesh بجانب LifeWell \{#mesh-beside-lifewell}
+## Mesh إلى جانب LifeWell \{#mesh-beside-lifewell}
 
 | الميزة | LifeWell | Mesh |
 |---|---|---|
 | سجل لكل شخص في حياتك | نعم | نعم (<a href="https://me.sh/pricing" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a>) |
-| مواعيد مع تذكير | نعم | جزئياً (<a href="https://me.sh/pricing" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a>) |
-| خطة مجانية دائمة | نعم | نعم (<a href="https://me.sh/pricing" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a>) |
+| مواعيد مع تذكير | نعم | جزئيًا (<a href="https://me.sh/pricing" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a>) |
+| تطبيق Android | نعم | نعم (<a href="https://me.sh/" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a>) |
+| خطة مجانية تبقى مجانية | نعم | نعم (<a href="https://me.sh/pricing" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a>) |
 
-لم تذكر صفحة أسعار Mesh شجرة عائلة أو ذكريات أو إدخالاً صوتياً أو روابط مشاركة أو سجلات صحية أو ملاحظات أو تنزيل البيانات أو تطبيق Android أو خطة للأسرة.
+لم تذكر صفحات Mesh شجرة عائلة، ولا ذكريات، ولا إدخالًا بالصوت، ولا روابط مشاركة، ولا سجلات صحية، ولا ملاحظات، ولا تنزيل بياناتك، ولا خطة لأهل البيت.
 
-لدى Mesh تطبيق iOS؛ لا يوجد لدى LifeWell تطبيق مستقل له، ويعمل على iPhone في Safari.
+لدى Mesh تطبيق iOS. وليس لدى LifeWell مثله؛ فهو يعمل على iPhone في Safari.
 
-## رسوم Mesh \{#what-mesh-charges}
+## تكلفة Mesh \{#what-mesh-charges}
 
 | الخطة | السعر | المصدر |
 |---|---|---|
-| Personal | مجاني مع بطاقة دفع، حتى 1,000 جهة اتصال | <a href="https://me.sh/pricing" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
-| Pro | ‎$10 شهرياً (مع خصم معروض بنسبة 50%) | <a href="https://me.sh/pricing" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
-| Team | ‎$40 شهرياً للمقعد؛ يظهر خصم 18% | <a href="https://me.sh/pricing" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
-| Enterprise | غير مذكور؛ السعر بعرض مخصص | <a href="https://me.sh/pricing" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
+| Personal | مجاني (مع بطاقة دفع؛ حتى 1,000 جهة اتصال) | <a href="https://me.sh/pricing" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
+| Pro | ‎$10 شهريًا (يُحصّل سنويًا؛ ‎$20 شهريًا عند الدفع الشهري) | <a href="https://me.sh/pricing" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
+| Team | ‎$40 شهريًا (لكل مستخدم، يُحصّل سنويًا؛ ‎$49 لكل مستخدم عند الدفع الشهري) | <a href="https://me.sh/pricing" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
+| Enterprise | لم يُذكر السعر (السعر عند الطلب فقط) | <a href="https://me.sh/pricing" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
 
-لا تتطلب مجانية LifeWell بطاقة؛ تجد الخطط المدفوعة في [صفحة الخطط](https://lifewellapp.com/plans).
+لا يطلب LifeWell بطاقة دفع في خطة Free. والخطط المدفوعة: [صفحة الخطط](https://lifewellapp.com/plans).
 
-مصدر أسعار Mesh: <a href="https://me.sh/" target="_blank" rel="noopener noreferrer nofollow">موقع Mesh</a>.
+أسعار Mesh من المصدر: <a href="https://me.sh/" target="_blank" rel="noopener noreferrer nofollow">موقع Mesh</a>.

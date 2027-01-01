@@ -17,21 +17,21 @@ unfinished: we never see or store a password, because there is no password to st
 
 1. Open [lifewellapp.com](https://lifewellapp.com).
 2. Choose **Continue with Google**.
-3. Pick the Google account you want the record kept under.
+3. Pick the Google account you want the record kept under. Google cannot normally be reached from mainland China, so
+   signing in does not work there on an ordinary connection.
 
 The account you pick is the account the record belongs to. Changing it later means a different record, not a
 renamed one.
 
 ## What happens next
 
-The first sign-in opens a short setup — five steps, and you can leave most of them blank. It is described in
+The first sign-in opens a short setup — six steps, and none of the questions in it is required. It is described in
 [The first run](./first-run.md).
 
 ## Browser support
 
-LifeWell targets current versions of Chrome, Edge, Firefox and Safari. There is no support matrix beyond
-that, and no polyfill layer for older engines: a browser that cannot run the app says so at the boot screen
-rather than rendering something broken.
+LifeWell targets current versions of Chrome, Edge, Firefox and Safari. There is no support matrix beyond that, and no
+polyfill layer for older engines, so bring an older browser up to date first.
 
 ## Adding it to your home screen
 

@@ -5,7 +5,7 @@ keywords: [lifewell webhooks, standard webhooks, webhook signature verification,
 topics: [developers, webhooks]
 sidebar_position: 5
 last_update:
-  date: 2026-11-19
+  date: 2026-12-26
   author: The LifeWell team
 sidebar_label: "Webhooks"
 ---
@@ -13,26 +13,32 @@ sidebar_label: "Webhooks"
 # Webhooks
 
 A LifeWell webhook is a signed `POST` to an address you own, sent when something in your record changes.
-You add the address in **Settings → Other apps → Webhooks**, choose which events it receives, and check the
-signature on every request so you know it came from LifeWell.
+You choose **Add an address** under **Settings → Other apps → Webhooks**, tick what it should be told about, and check
+the signature on every request so you know it came from LifeWell. LifeWell emails you whenever an address is added.
 
 ## Which events are there?
 
-Events are named `resource.verb` — the part of your record, then what happened to it. The full catalogue,
-with every event's payload, lives in the [OpenAPI file](./api.md#where-is-the-full-reference); this page does
-not repeat it, so it cannot fall behind.
+Events are named after a part of your record and what happened to it, such as `person.created` or `event.deleted`.
+You tick them part by part — people, appointments, memories, notes, shopping lists, what you track, medicines and a
+child's firsts — for what is added, changed or removed. The Markdown version of the
+[OpenAPI file](./api.md#where-is-the-full-reference) lists every one beside its part; this page does not repeat the
+list, so it cannot fall behind.
 
-One event is always there: `webhook.test`, sent when you press **Send test event**.
+One event is always there: `webhook.test`, sent when you press **Send a test message**.
 
 ## Which addresses are accepted?
 
 - `https://` only, on port 443 or 8443, with no user name or password in the address.
 - Never a private or local address — `localhost`, `127.0.0.1`, `10.x.x.x`, `192.168.x.x`, link-local
   addresses, or a name that resolves to any of them. The check runs when you save the address and again
-  before every send, and a redirect to a private address is refused too.
+  before every send. Redirects are not followed, so give the address your server answers on.
 - Your server has 10 seconds to answer.
 
 ## What does a request carry?
+
+The body is JSON with three fields: `type`, the name of the event; `timestamp`, when it happened; and `data`. For most
+parts `data` holds the same fields the API sends. For what you track and for medicines, and for anything removed, it
+holds only the `id`.
 
 LifeWell follows the [Standard Webhooks](https://www.standardwebhooks.com/) specification. Each request has
 three headers:
@@ -44,7 +50,7 @@ three headers:
 | `webhook-signature` | `v1,` and a base64 HMAC-SHA256 signature; there may be more than one, separated by spaces |
 
 The signing secret starts `whsec_`. You can see it again under the same
-[10-minute rule](./authentication.md#can-i-see-a-token-again) as a token. **Rotate** issues a new secret and
+[10-minute rule](./authentication.md#can-i-see-a-token-again) as a key. **Replace the secret** makes a new one and
 signs with both for 24 hours, so a receiver that accepts either keeps working while you swap it in.
 
 ## How do I verify a request?
@@ -100,8 +106,8 @@ $payload = $wh->verify(file_get_contents('php://input'), getallheaders());
 
 ## What happens when my server does not answer?
 
-Any `2xx` counts as delivered. Anything else — another status, a timeout, a refused address — is a failed
-attempt, and LifeWell tries again on this schedule:
+Any `2xx` counts as delivered. Anything else — another status, a redirect, a timeout, a refused address — is a
+failed attempt, and LifeWell tries again on this schedule:
 
 | Attempt | Sent |
 |---|---|
@@ -114,19 +120,18 @@ attempt, and LifeWell tries again on this schedule:
 | 7 | 10 hours later |
 | 8 | 10 hours later |
 
-Three things turn an address off:
+A message that has used all eight attempts is marked **Failed** and stays in the list, and you can send it again
+yourself. The address stays on.
 
-- **`410 Gone`**, at once. Answer with it when you have retired the address on purpose.
-- **All eight attempts failing** for one event.
-- **5 days of continuous failure** on the address.
+If nothing gets through for five days, or your server answers that the address is gone, LifeWell turns it off and
+emails you the last error with a way to turn it back on. Nothing in your record is lost. Your server says the address
+is gone with `410 Gone`, and that turns it off at once: answer with it when you have retired the address on purpose.
 
-When an address is turned off, LifeWell emails you the last error with a link to turn it back on.
+## How do I test, and send something again? \{#how-do-i-test-and-replay}
 
-## How do I test and replay?
-
-- **Send test event** sends `webhook.test` to the address now.
-- The **delivery log** on each address lists every attempt — status, attempt number, the response code, how
-  long it took, and when the next retry is due. It updates as deliveries happen, without reloading.
-- **Replay** sends one delivery again, with the same `webhook-id`. To catch up after an outage, replay every
-  failed delivery since a time you choose, up to 1,000 at once.
-- **Pause** stops sending to an address until you resume it.
+- **Send a test message** sends `webhook.test` to the address now.
+- **What was sent**, on each address, lists every message: its result, which try it is on, your server's answer, how
+  long it took, and when the next try is due. It updates as messages go out, without reloading.
+- **Send again** sends one message again, with the same `webhook-id`.
+- **Pause** stops sending to an address until you press **Resume**. What changes in the meantime is not sent
+  afterwards, and neither is what changed while an address was turned off.

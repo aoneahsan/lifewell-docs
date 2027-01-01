@@ -1,5 +1,5 @@
 {
-  "card": "网页或 Capacitor 开发者想让本地数据在每个平台都走同一个接口时,装的就是它。",
+  "card": "网页或 Capacitor 开发者想让本地数据在每个平台都走同一个接口时，装的就是它。",
   "title": "Strata Storage：应用的存储接口",
   "intro": "Strata Storage 为开发者提供一套跨多层存储的 API，从 localStorage 和 IndexedDB 到 iOS 与 Android 的原生存储，没有任何依赖。",
   "sections": [

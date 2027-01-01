@@ -1,39 +1,39 @@
 ---
 sidebar_position: 29
 title: MyChartからLifeWellへ移る
-description: "MyChartからLifeWellへ移る方法、両者の違いと費用。2026-12-22確認。MyChart は Epic を使う一つの病院の記録を見せ、LifeWell は自分の記録を残します。"
+description: "MyChartからLifeWellへ移る手順と料金。2026年12月31日確認。Epicを使う一つの医療機関の記録から、自分で持つ記録へ。"
 topics: [comparison]
 last_update:
-  date: 2026-12-22
-  author: The LifeWell team
+  date: 2026-12-31
+  author: LifeWellチーム
 ---
 
 # MyChartからLifeWellへ移る
 
-MyChartはEpicを使う病院やクリニックが提供する患者向けポータルです。その医療機関からの検査結果、薬、請求、メッセージが届きます。
+MyChartは、Epicを使っている病院や診療所が提供する、患者向けのサイトです。その医療機関の検査結果、薬、請求、メッセージが届きます。
 
-LifeWellは、医療機関をまたいで自分で保管する記録です。生活に関わる人や思い出も一緒に置けます。
+LifeWellは、どの医療機関にかかっても続く、自分で残す記録です。大切な人と思い出が、そのそばにあります。
 
-最終確認日：2026-12-22。[LifeWellとMyChart](https://lifewellapp.com/compare/mychart)で比較できます。
+最終確認：2026年12月31日。両方を見るには：[LifeWellとMyChart](https://lifewellapp.com/compare/mychart)。
 
-## MyChartの横に自分のコピーを残す
+## MyChartの隣に、自分の写しを残す
 
-1. MyChartは使い続けてください。医療機関から届く情報はそこで確認できます。LifeWellは接続しません。
-2. [LifeWellにサインイン](/getting-started/first-run)します。
-3. 残したい検査結果と現在の薬を、[健康](/domains/health)の検査結果と薬のページに転記します。
-4. 受診ごとに[予定](/features/calendar-and-appointments)を作り、聞きたいことをチェックリストに入れます。
-5. 子どもの健康を管理する場合、薬は大人の用量と別の子ども用一覧に置きます。LifeWellは医療上の助言を提供しません。
+1. MyChartは、残しておいてください。医療機関が送るものはそこに届き、LifeWellはそこにつながりません。
+2. [LifeWellにログイン](/getting-started/first-run)します。
+3. 残しておきたい検査結果と、今飲んでいる薬を、[健康](/domains/health)の検査結果と薬のページに書き写します。
+4. 受診は、1回ずつ[予定](/features/calendar-and-appointments)として入れ、聞こうと思っていることをリストに書いておきます。
+5. 子どもの世話をしているなら、それぞれの薬の「飲む人」でその子を選びます。薬は、あなたではなく、その子の記録に残ります。LifeWellは医療上の助言ではありません。
 
-## MyChartとLifeWellの比較
+## MyChartとLifeWell
 
 | 機能 | LifeWell | MyChart |
 |---|---|---|
-| アカウントのない人へページを共有 | あり | 一部あり（<a href="https://www.mychart.org/l/en-us/" target="_blank" rel="noopener noreferrer nofollow">出典</a>） |
-| リマインダー付きの予定 | あり | 一部あり（<a href="https://www.mychart.org/l/en-us/" target="_blank" rel="noopener noreferrer nofollow">出典</a>） |
-| 薬、健康状態、検査結果の記録 | あり | あり（<a href="https://www.mychart.org/l/en-us/" target="_blank" rel="noopener noreferrer nofollow">出典</a>） |
-| Androidアプリ | あり | 一部あり（<a href="https://www.mychart.org/l/en-us/" target="_blank" rel="noopener noreferrer nofollow">出典</a>） |
-| 家族で使う1つのプラン | あり | 一部あり（<a href="https://www.mychart.org/l/en-us/" target="_blank" rel="noopener noreferrer nofollow">出典</a>） |
+| アカウントのない人ともページを共有できる | あり | 一部あり（<a href="https://www.mychart.org/l/en-us/" target="_blank" rel="noopener noreferrer nofollow">相手のページ</a>） |
+| リマインダー付きの予定 | あり | 一部あり（<a href="https://www.mychart.org/l/en-us/" target="_blank" rel="noopener noreferrer nofollow">相手のページ</a>） |
+| 薬、病気、検査結果の記録 | あり | あり（<a href="https://www.mychart.org/l/en-us/" target="_blank" rel="noopener noreferrer nofollow">相手のページ</a>） |
+| Androidアプリ | あり | 一部あり（<a href="https://www.mychart.org/l/en-us/" target="_blank" rel="noopener noreferrer nofollow">相手のページ</a>） |
+| 家族で使う一つのプラン | あり | 一部あり（<a href="https://www.mychart.org/l/en-us/" target="_blank" rel="noopener noreferrer nofollow">相手のページ</a>） |
 
-MyChartのページに価格はなく、人物ごとの記録、家系図、思い出、声での入力、メモ、データのダウンロード、無料プランへの記載もありませんでした。
+MyChartのページには料金の表示がなく、一人ひとりの記録、家系図、思い出、声での記録、メモ、データのダウンロード、無料プランの記載もありませんでした。
 
-MyChartのページ：<a href="https://www.mychart.org/l/en-us/" target="_blank" rel="noopener noreferrer nofollow">MyChartのWebサイト</a>。
+MyChartについては、<a href="https://www.mychart.org/l/en-us/" target="_blank" rel="noopener noreferrer nofollow">MyChartのサイト</a>をご覧ください。

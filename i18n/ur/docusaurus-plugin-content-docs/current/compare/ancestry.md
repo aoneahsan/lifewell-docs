@@ -1,53 +1,53 @@
 ---
 sidebar_position: 3
-title: Ancestry سے LifeWell کی طرف
-description: "Ancestry سے LifeWell پر آنے کا طریقہ، دونوں میں فرق اور قیمتیں۔ 2026-12-20 کو جانچ کی گئی۔ Ancestry تاریخی ریکارڈ تلاش کرتا ہے؛ LifeWell ان لوگوں کو رکھتا ہے جنہیں آپ جانتے ہیں۔"
+title: "‏Ancestry سے LifeWell پر آنا"
+description: "Ancestry سے LifeWell پر آنے کا طریقہ اور دونوں کی قیمت، 20 دسمبر 2026 کو جانچی ہوئی۔ Ancestry تاریخی ریکارڈ میں تلاش کرتا ہے؛ LifeWell آپ کے اپنوں کا ہے۔"
 topics: [comparison]
 last_update:
-  date: 2026-12-20
+  date: 2026-12-26
   author: LifeWell کی ٹیم
 ---
 
-# Ancestry سے LifeWell کی طرف
+# Ancestry سے LifeWell پر آنا
 
-Ancestry خاندانی تاریخ کی تحقیق کی ادا شدہ سروس ہے۔ اس کی خاصیت ریکارڈ کا ذخیرہ ہے: ریکارڈ سے ملنے والے اشارے، DNA کی مماثلتیں اور 80 سے زیادہ ملکوں کے دستاویزات، ماہانہ سبسکرپشن کے ساتھ۔ اگر آپ اپنے خاندان کے ماضی کی تحقیق کر رہے ہیں تو اس مقصد کے لیے یہی اوزار ہے۔
+Ancestry تحقیق کی بامعاوضہ سروس ہے۔ اس کی اصل خوبی اس کا ذخیرہ ہے — ریکارڈ کے اشارے، DNA کے ملان، اور 80 سے زیادہ ملکوں کے ریکارڈ — ماہانہ سبسکرپشن پر۔ اگر یہ کھوج ہے کہ آپ کے خاندان میں پہلے کون کون تھا، تو یہ کام اسی کا ہے۔
 
-LifeWell تاریخی تحقیق نہیں کرتا۔ یہ ان لوگوں کا مفت ریکارڈ رکھتا ہے جنہیں آپ واقعی جانتے ہیں، ان کی یادداشتوں اور ملاقاتوں سمیت۔
+LifeWell تاریخی تحقیق بالکل نہیں کرتا۔ یہ اُن لوگوں کا مفت ریکارڈ رکھتا ہے جن سے آپ کی سچ مچ جان پہچان ہے، ان کی یادوں اور ملاقاتوں کے ساتھ۔
 
-آخری جانچ 2026-12-20 کو ہوئی۔ نیچے ہر قطار کا لنک اس کے ماخذ تک جاتا ہے۔ مکمل موازنہ [LifeWell اور Ancestry](https://lifewellapp.com/compare/ancestry) پر ہے۔
+آخری جانچ: 20 دسمبر 2026۔ نیچے ہر قطار کا لنک اُسی صفحے پر جاتا ہے جہاں سے وہ بات لی گئی، اور پورا موازنہ یہاں ہے: [LifeWell اور Ancestry](https://lifewellapp.com/compare/ancestry)۔
 
-## Ancestry کے شجرے سے LifeWell کے ریکارڈ تک
+## Ancestry کے شجرے سے LifeWell کے ریکارڈ تک \{#from-an-ancestry-tree-to-a-lifewell-record}
 
-1. [سائن اِن کریں](/getting-started/first-run) اور اپنا اندراج پہلے کریں۔
-2. Ancestry کے شجرے میں سے پہلے ان زندہ لوگوں کو چنیں جن کی سالگرہ آپ کو یاد ہے۔ ہر شخص کو [لوگ](/domains/people) میں شامل کریں۔ Ancestry سے براہِ راست درآمد نہیں ہوتی۔
-3. افراد کو رشتوں سے جوڑیں۔ LifeWell کا [خاندانی شجرہ](/domains/people) صرف آپ کے درج کردہ لوگ دکھاتا ہے، اس لیے یہ آپ کے جاننے والے خاندان تک محدود رہتا ہے۔ ان کی تصاویر تاریخ اور جگہ کے ساتھ [یادداشتوں](/domains/memories) میں رکھیں۔
-4. اگر آپ Ancestry میں صوتی یادداشتیں بناتے تھے تو LifeWell میں Speak it سے کہانی بول کر درج کریں: آپ بولیں، متن لکھا جائے، پھر محفوظ ہونے سے پہلے آپ اس کی تصدیق کریں۔
-5. جب تک تحقیق جاری ہے، Ancestry کی سبسکرپشن برقرار رکھیں۔ ریکارڈ کے اشارے، دستاویزی مجموعے اور DNA کی مماثلتیں وہیں رہتی ہیں؛ LifeWell ان کا متبادل نہیں۔
+1. [سائن اِن کریں](/getting-started/first-run) اور شروعات اپنے آپ سے کریں۔
+2. Ancestry والے شجرے میں سے پہلے زندہ لوگ چنیں — وہ جن کی سالگرہ آپ کو یاد ہے۔ ہر ایک کو [لوگ](/domains/people) میں شامل کریں۔ Ancestry سے درآمد کا کوئی راستہ نہیں۔
+3. بتائیں کہ ہر شخص آپ کا کیا لگتا ہے، اور وہ [خاندانی شجرے](/domains/people) میں نظر آنے لگتا ہے۔ اس میں صرف وہی لوگ ہوتے ہیں جو آپ نے درج کیے، اس لیے یہ اُتنا ہی بڑا رہتا ہے جتنا وہ خاندان جسے آپ خود پہچانتے ہوں۔ ان کی تصویریں [یادیں](/domains/memories) میں جاتی ہیں، تاریخ اور جگہ کے ساتھ۔
+4. Ancestry کی ایپ میں آواز کے نوٹ رکھے ہوں، تو LifeWell میں آواز سے قصہ رکھنے کا راستہ ’بول کر درج کریں‘ ہے: آپ بولیں، وہ لکھا جاتا ہے، اور آپ کی تصدیق سے پہلے کچھ محفوظ نہیں ہوتا۔
+5. جب تک تحقیق جاری ہے، سبسکرپشن رہنے دیں۔ اشارے، ریکارڈ کے ذخیرے اور DNA کے ملان Ancestry ہی میں رہتے ہیں، اور LifeWell ان میں سے کسی کی جگہ نہیں لیتا۔
 
-## ساتھ رکھ کر دیکھیں
+## آمنے سامنے \{#side-by-side}
 
 | سہولت | LifeWell | Ancestry |
 |---|---|---|
-| خاندانی شجرہ بناتا ہے | ہاں | ہاں (<a href="https://www.ancestry.com/offers/subscribe" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a>) |
-| بولی ہوئی بات لکھتا ہے | ہاں | جزوی طور پر (<a href="https://www.ancestry.com/offers/subscribe" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a>) |
-| اکاؤنٹ کے بغیر کسی کو صفحہ دکھانے کا لنک | ہاں | جزوی طور پر (<a href="https://www.ancestry.com/offers/subscribe" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a>) |
-| نوٹس | ہاں | جزوی طور پر (<a href="https://www.ancestry.com/offers/subscribe" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a>) |
-| اینڈرائیڈ ایپ | ہاں | جزوی طور پر (<a href="https://www.ancestry.com/offers/subscribe" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a>) |
-| ہمیشہ مفت رہنے والا منصوبہ | ہاں | جزوی طور پر (<a href="https://www.ancestry.com/offers/subscribe" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a>) |
-| گھر والوں کے لیے ایک منصوبہ | ہاں | ہاں (<a href="https://www.ancestry.com/offers/subscribe" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a>) |
+| آپ کا خاندانی شجرہ بناتا ہے | ہاں | ہاں (<a href="https://www.ancestry.com/offers/subscribe" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a>) |
+| آپ بولیں، اور وہ لکھا جائے | ہاں | کسی حد تک (<a href="https://www.ancestry.com/offers/subscribe" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a>) |
+| ایسے شخص کے ساتھ صفحہ شیئر کریں جس کا اکاؤنٹ نہیں | ہاں | کسی حد تک (<a href="https://www.ancestry.com/offers/subscribe" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a>) |
+| نوٹس | ہاں | کسی حد تک (<a href="https://www.ancestry.com/offers/subscribe" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a>) |
+| Android ایپ | ہاں | کسی حد تک (<a href="https://www.ancestry.com/offers/subscribe" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a>) |
+| مفت پلان، جو مفت ہی رہتا ہے | ہاں | کسی حد تک (<a href="https://www.ancestry.com/offers/subscribe" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a>) |
+| پورے گھر کے لیے ایک پلان | ہاں | ہاں (<a href="https://www.ancestry.com/offers/subscribe" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a>) |
 
-Ancestry کے سبسکرپشن صفحے میں ہر شخص کا الگ ریکارڈ، تاریخ اور جگہ والی یادداشتیں، ملاقاتیں، صحت کے ریکارڈ یا اپنا ڈیٹا ڈاؤن لوڈ کرنے کا ذکر نہیں تھا؛ اس لیے وہ قطاریں یہاں نہیں دکھائی گئیں۔
+Ancestry کے سبسکرپشن والے صفحے پر ان باتوں کا ذکر نہیں تھا، اس لیے ان کی قطاریں یہاں نہیں ہیں: ہر شخص کا اپنا ریکارڈ، تاریخ اور جگہ کے ساتھ یادیں، ملاقاتیں، صحت کا ریکارڈ، اور اپنا ڈیٹا ڈاؤن لوڈ کرنا۔
 
-Speak it کی ریکارڈنگ آپ کے لیے نجی رکھی جاتی ہے اور آپ کے حذف کرنے پر ہٹ جاتی ہے۔ LifeWell میں شجرہ چھاپنے کا طریقہ اور iPhone ایپ موجود نہیں۔
+’بول کر درج کریں‘ کی ریکارڈنگ صرف آپ کے لیے، نجی رکھی جاتی ہے، اور آپ حذف کریں تو چلی جاتی ہے۔ LifeWell شجرہ نہیں چھاپ سکتا، اور اس کی iPhone ایپ نہیں ہے۔
 
-## Ancestry کی قیمت
+## Ancestry کی قیمتیں \{#what-ancestry-charges}
 
-| منصوبہ | قیمت | ماخذ |
+| پلان | قیمت | ماخذ |
 |---|---|---|
-| U.S. Discovery | ‎$24.99 ماہانہ؛ چھ ماہ کا اختیار ‎$21.99 ماہانہ، ہر ماہ بل کے ساتھ چھ ماہ کی پابندی | <a href="https://www.ancestry.com/offers/subscribe" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
-| World Explorer | ‎$39.99 ماہانہ؛ چھ ماہ کی پیشکش ‎$24.83 ماہانہ، ہر ماہ بل کے ساتھ چھ ماہ کی پابندی (عام قیمت ‎$32.99) | <a href="https://www.ancestry.com/offers/subscribe" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
-| All Access | موجودہ ماہانہ پیشکش ‎$54.99 (عام قیمت ‎$59.99)؛ چھ ماہ کی پیشکش ‎$39.83 ماہانہ (عام قیمت ‎$49.99)، ہر ماہ بل کے ساتھ چھ ماہ کی پابندی | <a href="https://www.ancestry.com/offers/subscribe" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
+| U.S. Discovery | ‎$24.99 ماہانہ؛ چھ مہینے والا پلان ‎$21.99 ماہانہ، بل ہر مہینے، چھ مہینے کی پابندی کے ساتھ | <a href="https://www.ancestry.com/offers/subscribe" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
+| World Explorer | ‎$39.99 ماہانہ؛ چھ مہینے کی پیشکش ‎$24.83 ماہانہ، بل ہر مہینے، چھ مہینے کی پابندی کے ساتھ (عام قیمت ‎$32.99) | <a href="https://www.ancestry.com/offers/subscribe" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
+| All Access | اس وقت کی ماہانہ پیشکش ‎$54.99 (عام قیمت ‎$59.99)؛ چھ مہینے کی پیشکش ‎$39.83 ماہانہ (عام قیمت ‎$49.99)، بل ہر مہینے، چھ مہینے کی پابندی کے ساتھ | <a href="https://www.ancestry.com/offers/subscribe" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
 
-LifeWell کی اپنی قیمتیں، مفت منصوبے سمیت، [منصوبوں کے صفحے](https://lifewellapp.com/plans) پر ہیں۔
+LifeWell کی اپنی قیمتیں، مفت پلان سمیت، [پلانز کے صفحے](https://lifewellapp.com/plans) پر ہیں۔
 
-Ancestry اپنی پیشکشیں اکثر بدلتا ہے۔ تازہ تفصیل ماخذ پر دیکھیں: <a href="https://www.ancestry.com/" target="_blank" rel="noopener noreferrer nofollow">Ancestry کی ویب سائٹ</a>۔
+Ancestry کی پیشکشیں اکثر بدلتی رہتی ہیں۔ انہیں وہیں دیکھیں جہاں سے وہ آتی ہیں: <a href="https://www.ancestry.com/" target="_blank" rel="noopener noreferrer nofollow">Ancestry کی ویب سائٹ</a>۔

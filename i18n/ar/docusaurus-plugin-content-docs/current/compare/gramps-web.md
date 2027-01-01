@@ -1,51 +1,51 @@
 ---
 sidebar_position: 6
 title: "الانتقال من Gramps Web إلى LifeWell"
-description: "نقل جزء من شجرتك من Gramps Web إلى LifeWell، والفروق والتكلفة. روجعت في 2026-12-20. Gramps Web علم أنساب تستضيفه بنفسك، أما LifeWell فيحفظ العائلة الحية."
+description: "كيفية الانتقال من Gramps Web إلى LifeWell، وتكلفة كل منهما في 31 ديسمبر 2026. Gramps Web للأنساب على خادمك الخاص، ويحفظ LifeWell العائلة الحية."
 topics: [comparison]
 last_update:
-  date: 2026-12-20
+  date: 2026-12-31
   author: فريق LifeWell
 ---
 
 # الانتقال من Gramps Web إلى LifeWell
 
-Gramps Web أداة مجانية مفتوحة المصدر لعلم الأنساب تشغّلها على خادمك. تقرأ GEDCOM وتكتبه، وترسم مخططات تفاعلية وتنتج تقارير كتب PDF للشجرة.
+Gramps Web نظام أنساب مجاني ومفتوح المصدر يعمل على خادمك الخاص. يقرأ GEDCOM ويكتبه، ويرسم مخططات تفاعلية، ويُعدّ للشجرة تقارير PDF في شكل كتاب.
 
-LifeWell لمن لا يريد إدارة خادم. إنه مستضاف وله تطبيق Android، ويحمل الأشخاص أنفسهم ذكرياتهم ومواعيدهم وسجلاتهم الصحية.
+LifeWell لمن يفضّل ألا يعتني بخادم. فهو مستضاف، وله تطبيق Android، والأشخاص أنفسهم معهم الذكريات والمواعيد والأدوية.
 
-آخر مراجعة في 2026-12-20. [مقارنة LifeWell وGramps Web بالمصادر](https://lifewellapp.com/compare/gramps-web).
+آخر تحقق: 31 ديسمبر 2026. المقارنة بمصادرها في [LifeWell وGramps Web](https://lifewellapp.com/compare/gramps-web).
 
-## مغادرة الخادم الذي تديره \{#leaving-a-server-you-look-after}
+## مغادرة خادم في عهدتك \{#leaving-a-server-you-look-after}
 
-1. احتفظ بتنزيل كامل لبيانات Gramps Web. لا يقرأ LifeWell صيغة GEDCOM، فيظل الملف نسختك البحثية الكاملة.
-2. [سجّل الدخول إلى LifeWell](/getting-started/first-run).
-3. إن كانت الأسماء أمامك، الصقها في صفحة الاستيراد في [الأشخاص](/domains/people)، اسماً في كل سطر. تُعرض القائمة قبل الحفظ. تنتقل الأسماء فقط؛ تضيف التواريخ والعلاقات بنفسك.
-4. اربط الأشخاص، فتُرسم [الشجرة](/domains/people) من الروابط.
-5. أضف الصور المهمة [ذكريات](/domains/memories) وحدد من يظهر فيها، كما تصنّف الأشخاص في Gramps Web.
-6. احتفظ بخادم Gramps إذا احتجت كتب PDF أو قاعدة الأبحاث الكاملة.
+1. يُستحسن الاحتفاظ بتنزيل كامل لبياناتك في Gramps Web. فلا يقرأ LifeWell صيغة GEDCOM، ويبقى ذلك الملف نسختك البحثية الكاملة.
+2. [تسجيل الدخول إلى LifeWell](/getting-started/first-run).
+3. إذا كانت الأسماء بين يديك، تُلصق في صفحة الاستيراد ضمن [الأشخاص](/domains/people)، اسم في كل سطر. وتعرض الصفحة كل من وجدته قبل حفظ أي شيء. ولا تنتقل إلا الأسماء، أما التواريخ والصلات فتُضاف يدويًا.
+4. تُحدَّد صلة كل شخص بك، ومنها تُرسم [الشجرة](/domains/people). أما شاشة لربط اثنين منهم أحدهما بالآخر فلم تُبنَ.
+5. تُضاف الصور المهمة لك إلى [الذكريات](/domains/memories) ويُحدَّد من في كل منها، وهو العمل نفسه الذي تؤديه وسوم الأشخاص في Gramps Web.
+6. يبقى خادم Gramps إذا كانت تلزمك تقارير PDF في شكل كتاب أو قاعدة البحث الكاملة.
 
-## Gramps Web بجانب LifeWell \{#gramps-web-beside-lifewell}
+## Gramps Web إلى جانب LifeWell \{#gramps-web-beside-lifewell}
 
 | الميزة | LifeWell | Gramps Web |
 |---|---|---|
 | سجل لكل شخص في حياتك | نعم | نعم (<a href="https://www.grampsweb.org/features/" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a>) |
 | رسم شجرة عائلتك | نعم | نعم (<a href="https://www.grampsweb.org/features/" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a>) |
-| ذكريات بصورة وتاريخ ومكان | نعم | جزئياً (<a href="https://www.grampsweb.org/features/" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a>) |
-| مشاركة صفحة مع شخص بلا حساب | نعم | جزئياً (<a href="https://www.grampsweb.org/features/" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a>) |
+| ذكريات مع صورة وتاريخ ومكان | نعم | جزئيًا (<a href="https://www.grampsweb.org/features/" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a>) |
+| مشاركة صفحة مع شخص بلا حساب | نعم | جزئيًا (<a href="https://www.grampsweb.org/features/" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a>) |
 | تنزيل بياناتك | نعم | نعم (<a href="https://www.grampsweb.org/features/" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a>) |
-| خطة مجانية دائمة | نعم | نعم (<a href="https://www.grampsweb.org/" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a>) |
+| خطة مجانية تبقى مجانية | نعم | نعم (<a href="https://www.grampsweb.org/" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a>) |
 
-لم تذكر صفحات Gramps Web إدخالاً صوتياً أو مواعيد أو سجلات صحية أو ملاحظات أو تطبيق Android أو خطة للأسرة.
+لم تذكر صفحات Gramps Web إدخالًا بالصوت، ولا مواعيد، ولا سجلات صحية، ولا ملاحظات، ولا تطبيق Android، ولا خطة لأهل البيت.
 
-لا يطبع LifeWell شجرته ولا ينتج تقريراً في صورة كتاب.
+لا يستطيع LifeWell طباعة شجرته، ولا يُعدّ تقريرًا في شكل كتاب.
 
 ## السعر \{#price}
 
 | الخطة | السعر | المصدر |
 |---|---|---|
-| استضافة ذاتية | مجاني ومفتوح المصدر؛ توفر الخادم بنفسك | <a href="https://www.grampsweb.org/" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
+| استضافة ذاتية | مجاني (ومفتوح المصدر؛ والخادم من عندك) | <a href="https://www.grampsweb.org/" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
 
-LifeWell مستضاف وله خطة مجانية وخطط مدفوعة في [صفحة الخطط](https://lifewellapp.com/plans).
+LifeWell مستضاف، وله خطة مجانية وخطط مدفوعة في [صفحة الخطط](https://lifewellapp.com/plans).
 
 مشروع Gramps Web: <a href="https://www.grampsweb.org/" target="_blank" rel="noopener noreferrer nofollow">موقع Gramps Web</a>.

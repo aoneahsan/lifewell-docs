@@ -1,0 +1,139 @@
+/* How the words of a page are set: the direction of code, the room between lines for each script, where a title and a table
+   may break, and how large a title is on a phone. It comes after `custom.css`. */
+
+/* Code keeps its own direction inside Arabic and Urdu sentences. Without this the last bracket of `<token>` jumps to the front.
+   Never `direction: ltr` here: the right-to-left build mirrors every `direction`, so it would arrive as `rtl`. */
+[dir='rtl'] :not(pre) > code {
+  unicode-bidi: plaintext;
+}
+
+/* The room between two lines, by script. Nastaliq hangs from line to line: with a Latin page's spacing its letters met, and
+   the rule under a heading ran through them. Its letters are also smaller for the same size. */
+html[lang='ur'] {
+  --ifm-line-height-base: 2;
+  --ifm-heading-line-height: 1.9;
+}
+
+html[lang='ur'] .markdown {
+  font-size: 1.125rem;
+}
+
+/* These places cut whatever is taller than their line: the site's name, the side menu and the cards of a section. */
+html[lang='ur'] :is(.navbar__title, .menu__link) {
+  line-height: 2.1;
+}
+
+/* The name in the bar: one line on most phones, two flatter ones on the smallest, which stay inside the bar. */
+@media (max-width: 374px) {
+  html[lang='ur'] .navbar__title {
+    font-size: 0.9375rem;
+  }
+}
+
+@media (max-width: 359px) {
+  html[lang='ur'] .navbar__title {
+    font-size: 0.875rem;
+    line-height: 1.75;
+  }
+}
+
+html[lang='ur'] .text--truncate {
+  line-height: 2.35;
+}
+
+html[lang='ur'] .menu__link {
+  padding-block: 0.125rem;
+}
+
+html[lang='ar'] :is(.navbar__title, .menu__link, .text--truncate) {
+  line-height: 1.95;
+}
+
+html[lang='ar'] .menu__link {
+  padding-block: 0.15rem;
+}
+
+html[lang='hi'] :is(.navbar__title, .menu__link) {
+  line-height: 1.5;
+}
+
+html[lang='ar'] {
+  --ifm-line-height-base: 1.8;
+  --ifm-heading-line-height: 1.45;
+}
+
+html:is([lang='hi'], [lang='ja'], [lang='zh-Hans']) {
+  --ifm-line-height-base: 1.75;
+  --ifm-heading-line-height: 1.4;
+}
+
+/* A Japanese heading breaks between words, not inside one, where the browser knows them. One it cannot break still never
+   makes the page wider. */
+html[lang='ja'] :is(h1, h2, h3) {
+  overflow-wrap: anywhere;
+  word-break: auto-phrase;
+}
+
+/* The theme gives the first page of a section and the blog's archive the title of a wide screen on a phone too: 48 pixels
+   beside the 32 of every other page. */
+@media (max-width: 480px) {
+  main h1,
+  .hero__title {
+    font-size: 2rem;
+  }
+}
+
+/* On the smallest phones a title is small enough for its longest word. "Конфиденциальность" and "documentation" dropped their
+   last letters to a line of their own. */
+@media (max-width: 359px) {
+  main h1,
+  .hero__title {
+    font-size: 1.55rem;
+    hyphens: auto;
+  }
+}
+
+/* A product's title in Japanese is one long word to the browser. On a phone it is small enough to stand on one line. */
+@media (max-width: 480px) {
+  html[lang='ja'] .eco-detail-head h1 {
+    font-size: clamp(1.5rem, 8.4vw, 2.25rem);
+  }
+}
+
+/* The theme's hidden "#" and its arrow stay with the last word before them. Alone they fell to a line of their own, and
+   under a heading that line looked empty. */
+.hash-link::before {
+  content: '\2060#';
+}
+.pagination-nav__link--next .pagination-nav__label::after {
+  content: '\00a0»';
+}
+
+/* No heading ends in a line of one short word, where the browser can help it. */
+.markdown :is(h1, h2, h3) {
+  text-wrap: pretty;
+}
+
+/* Nor does the sentence under the site's name. */
+.hero__subtitle {
+  text-wrap: balance;
+}
+
+/* A phone gives a table's words the room its cells took at the sides: the plans, the kinds of sharing and the API's files
+   fit without a sideways scroll. */
+@media (max-width: 480px) {
+  .markdown :is(th, td) {
+    padding-inline: .4rem;
+  }
+
+  /* Japanese and Chinese break after any letter, so a column of short names shrank to one letter a line. Three letters stay
+     together. A table of four columns has no room for that and keeps its narrow ones. */
+  html:is([lang='ja'], [lang='zh-Hans']) .markdown table:not(:has(tr > :nth-child(4))) :is(th, td) {
+    min-inline-size: 3.8em;
+  }
+}
+
+/* A table of plain pairs has no words in its head, so the head would be an empty grey bar. */
+.markdown thead:not(:has(:is(th, td):not(:empty))) {
+  display: none;
+}

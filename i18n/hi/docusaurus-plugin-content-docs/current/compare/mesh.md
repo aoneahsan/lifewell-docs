@@ -1,49 +1,50 @@
 ---
 sidebar_position: 14
 title: Mesh से LifeWell पर आना
-description: "Mesh से LifeWell पर कैसे आएँ, दोनों में क्या अंतर है और उनकी कीमत क्या है। जाँच की तारीख: 2026-12-20। Mesh एक बड़े नेटवर्क को सक्रिय रखता है; LifeWell आपके करीबी लोगों को रखता है।"
+description: "Mesh से LifeWell पर कैसे आएँ और किसकी कीमत कितनी है, जाँच 2026-12-31 को। Mesh कामकाज के बड़े दायरे के लिए है, LifeWell आपके करीबी लोगों के लिए।"
 topics: [comparison]
 last_update:
-  date: 2026-12-20
+  date: 2026-12-31
   author: LifeWell टीम
 ---
 
 # Mesh से LifeWell पर आना
 
-Mesh बड़े पेशेवर संपर्क समूह से जुड़े रहने में मदद करता है। यह ईमेल, LinkedIn और कैलेंडर से संपर्क लाता है, जीवन के बदलावों पर नज़र रखता है और दोबारा संपर्क करने का समय बताता है। इसके macOS, Windows और iOS ऐप हैं।
+Mesh कामकाज के बहुत सारे लोगों से संपर्क बनाए रखता है। वह ईमेल, LinkedIn और कैलेंडर से संपर्क इंपोर्ट करता है, लोगों के जीवन के बदलावों पर नज़र रखता है और बताता है कि फिर से बात कब करनी है। उसके ऐप macOS, Windows, Android और iOS पर हैं।
 
-LifeWell पेशेवर नेटवर्क की जगह परिवार और दोस्तों के लिए है। हर व्यक्ति के साथ यादें और स्वास्थ्य जानकारी रहती हैं। मुफ़्त प्लान के लिए कार्ड की ज़रूरत नहीं है।
+LifeWell कामकाज के संपर्कों के लिए नहीं, परिवार और दोस्तों के लिए है। यादें, दवाएँ और मुलाक़ातें हर व्यक्ति के साथ रहती हैं, और मुफ़्त प्लान के लिए कार्ड नहीं चाहिए।
 
-पिछली जाँच 2026-12-20 को हुई थी। दोनों की तुलना [LifeWell और Mesh](https://lifewellapp.com/compare/mesh) पर देखें।
+पिछली जाँच 2026-12-31 को हुई। दोनों को आमने-सामने [LifeWell और Mesh](https://lifewellapp.com/compare/mesh) पर देखें।
 
-## Mesh से परिवार और दोस्त चुनना
+## Mesh में से परिवार और दोस्तों को चुनना \{#picking-family-and-friends-out-of-mesh}
 
 1. [साइन इन करें](/getting-started/first-run)।
-2. Mesh के संपर्कों में से केवल परिवार और करीबी दोस्तों को चुनकर [लोग](/domains/people) में जोड़ें।
-3. उनके लिए महत्वपूर्ण तारीखें [कैलेंडर](/features/calendar-and-appointments) में रखें और हर एक पर [रिमाइंडर](/features/reminders) लगाएँ।
-4. पेशेवर नेटवर्क Mesh में ही रखें। LifeWell आपके ईमेल या LinkedIn से कुछ नहीं पढ़ता और किसी बाहरी कैलेंडर से नहीं जुड़ता।
+2. Mesh के संपर्कों में से केवल परिवार और करीबी दोस्तों को चुनें, और उन्हें [लोग](/domains/people) में जोड़ें।
+3. उनके लिए ज़रूरी तारीख़ें [कैलेंडर](/features/calendar-and-appointments) में जाती हैं, हर एक अपने [रिमाइंडर](/features/reminders) के साथ।
+4. कामकाज के संपर्क Mesh में ही रहने दें। LifeWell आपके ईमेल या LinkedIn से कुछ नहीं पढ़ता, और किसी बाहरी कैलेंडर से नहीं जुड़ता।
 
-## Mesh और LifeWell की तुलना
+## Mesh और LifeWell साथ-साथ \{#mesh-beside-lifewell}
 
 | सुविधा | LifeWell | Mesh |
 |---|---|---|
-| जीवन के हर व्यक्ति का अलग रिकॉर्ड | हाँ | हाँ (<a href="https://me.sh/pricing" target="_blank" rel="noopener noreferrer nofollow">उनका पृष्ठ</a>) |
-| रिमाइंडर के साथ मुलाक़ातें | हाँ | आंशिक रूप से (<a href="https://me.sh/pricing" target="_blank" rel="noopener noreferrer nofollow">उनका पृष्ठ</a>) |
-| स्थायी मुफ़्त प्लान | हाँ | हाँ (<a href="https://me.sh/pricing" target="_blank" rel="noopener noreferrer nofollow">उनका पृष्ठ</a>) |
+| जीवन के हर व्यक्ति का अलग रिकॉर्ड | हाँ | हाँ (<a href="https://me.sh/pricing" target="_blank" rel="noopener noreferrer nofollow">उनका पेज</a>) |
+| रिमाइंडर के साथ मुलाक़ातें | हाँ | कुछ हद तक (<a href="https://me.sh/pricing" target="_blank" rel="noopener noreferrer nofollow">उनका पेज</a>) |
+| Android ऐप | हाँ | हाँ (<a href="https://me.sh/" target="_blank" rel="noopener noreferrer nofollow">उनका पेज</a>) |
+| मुफ़्त प्लान, जो मुफ़्त ही रहे | हाँ | हाँ (<a href="https://me.sh/pricing" target="_blank" rel="noopener noreferrer nofollow">उनका पेज</a>) |
 
-Mesh के कीमत वाले पृष्ठ पर वंशवृक्ष, यादें, बोलकर दर्ज करना, साझा लिंक, स्वास्थ्य रिकॉर्ड, नोट्स, अपना डेटा डाउनलोड करना, Android ऐप या पूरे परिवार का प्लान नहीं बताया गया था।
+Mesh के पेजों पर परिवार वृक्ष, यादों, बोलकर दर्ज करने, साझा लिंक, स्वास्थ्य रिकॉर्ड, नोट, अपना डेटा डाउनलोड करने या पूरे घर के लिए एक प्लान के बारे में कुछ नहीं लिखा था।
 
-Mesh का iOS ऐप है। LifeWell का नहीं; iPhone पर यह Safari में चलता है।
+Mesh का iOS ऐप है। LifeWell का नहीं है, iPhone पर वह Safari में चलता है।
 
-## Mesh की कीमत
+## Mesh कितने पैसे लेता है \{#what-mesh-charges}
 
 | प्लान | कीमत | स्रोत |
 |---|---|---|
-| Personal | मुफ़्त, लेकिन क्रेडिट कार्ड के साथ; अधिकतम 1,000 संपर्क | <a href="https://me.sh/pricing" target="_blank" rel="noopener noreferrer nofollow">उनका पृष्ठ</a> |
-| Pro | $10 प्रति माह; 50% छूट के साथ दिखाया गया था | <a href="https://me.sh/pricing" target="_blank" rel="noopener noreferrer nofollow">उनका पृष्ठ</a> |
-| Team | प्रति उपयोगकर्ता $40 प्रति माह; 18% छूट के साथ दिखाया गया था | <a href="https://me.sh/pricing" target="_blank" rel="noopener noreferrer nofollow">उनका पृष्ठ</a> |
-| Enterprise | दाम नहीं बताया गया; कोटेशन लेना पड़ता है | <a href="https://me.sh/pricing" target="_blank" rel="noopener noreferrer nofollow">उनका पृष्ठ</a> |
+| Personal | मुफ़्त (क्रेडिट कार्ड देने पर, 1,000 संपर्कों तक) | <a href="https://me.sh/pricing" target="_blank" rel="noopener noreferrer nofollow">उनका पेज</a> |
+| Pro | $10 हर महीने (साल का बिल एक साथ। महीने के बिल पर $20 हर महीने) | <a href="https://me.sh/pricing" target="_blank" rel="noopener noreferrer nofollow">उनका पेज</a> |
+| Team | $40 हर महीने (हर सीट, साल का बिल एक साथ। महीने के बिल पर हर सीट $49) | <a href="https://me.sh/pricing" target="_blank" rel="noopener noreferrer nofollow">उनका पेज</a> |
+| Enterprise | कीमत नहीं लिखी (केवल पूछने पर) | <a href="https://me.sh/pricing" target="_blank" rel="noopener noreferrer nofollow">उनका पेज</a> |
 
-LifeWell के मुफ़्त प्लान के लिए कार्ड नहीं चाहिए। सशुल्क प्लान [प्लान पृष्ठ](https://lifewellapp.com/plans) पर हैं।
+LifeWell के Free प्लान पर कार्ड नहीं माँगा जाता। भुगतान वाले प्लान: [प्लान पेज](https://lifewellapp.com/plans)।
 
-Mesh की कीमतों का स्रोत: <a href="https://me.sh/" target="_blank" rel="noopener noreferrer nofollow">Mesh वेबसाइट</a>।
+Mesh की कीमतें, सीधे वहीं: <a href="https://me.sh/" target="_blank" rel="noopener noreferrer nofollow">Mesh की वेबसाइट</a>।

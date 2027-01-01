@@ -1,52 +1,52 @@
 ---
 sidebar_position: 15
 title: Migrar do Dex para o LifeWell
-description: "Como migrar do Dex para o LifeWell, as diferenças e os preços de cada um. Conferido em 20/12/2026. O Dex sincroniza LinkedIn e e-mail; o LifeWell guarda quem você conhece bem."
+description: "Como migrar do Dex para o LifeWell e os preços de cada um, conferidos em 31/12/2026. O Dex sincroniza LinkedIn e e-mail; aqui fica quem você conhece bem."
 topics: [comparison]
 last_update:
-  date: 2026-12-20
+  date: 2026-12-31
   author: Equipe LifeWell
 ---
 
 # Migrar do Dex para o LifeWell
 
-O Dex é uma agenda de contatos digital. Reúne LinkedIn, e-mail e calendário numa lista, prepara resumos e lembra você de manter contato.
+O Dex é uma agenda de contatos digital. Ele sincroniza LinkedIn, e-mail e calendário em uma só lista de contatos, escreve resumos e lembra você de manter o contato.
 
-O LifeWell guarda gratuitamente as pessoas importantes para você, com árvore de família e informações de saúde e compromissos ao lado de cada nome.
+O LifeWell é um registro gratuito das pessoas que importam, com uma árvore genealógica e os medicamentos e compromissos delas ao lado de cada nome.
 
-Última conferência: 20/12/2026. Veja [Dex e LifeWell lado a lado](https://lifewellapp.com/compare/dex).
+Conferido pela última vez em 31/12/2026. Dex e LifeWell em uma só página: [LifeWell e Dex](https://lifewellapp.com/compare/dex).
 
-## Da agenda de contatos aos registros
+## De uma agenda de contatos a um registro
 
 1. [Entre no LifeWell](/getting-started/first-run).
-2. Se seus contatos estão num arquivo CSV ou `.vcf`, a importação em [Pessoas](/domains/people) lê os nomes. Nenhum outro dado do arquivo é transferido.
-3. Copie as notas sobre cada pessoa para o registro dela ou para [Notas](/domains/everyday).
-4. Coloque as datas de contato no [calendário](/features/calendar-and-appointments) e acrescente um [lembrete](/features/reminders).
-5. Se usava o modo de voz do Dex, o Speak permite registrar algo por voz no LifeWell. Leia a transcrição e confirme.
-6. Mantenha o Dex para sincronizar LinkedIn e caixa de entrada.
+2. Se você tem seus contatos em um arquivo CSV ou .vcf, a página de importação em [Pessoas](/domains/people) lê os nomes dele. Nada mais do arquivo vem junto.
+3. Copie as notas que você mantém sobre cada pessoa para o registro dela ou para as [notas](/domains/everyday).
+4. Transforme as datas de manter contato em itens do [calendário](/features/calendar-and-appointments), com um [lembrete](/features/reminders).
+5. Se você usava o modo de voz do Dex, o Fale e registre é como você adiciona algo por voz no LifeWell. Você lê o que foi escrito e confirma.
+6. Mantenha o Dex para a sincronização do LinkedIn e da caixa de entrada.
 
 ## Dex e LifeWell
 
 | Recurso | LifeWell | Dex |
 |---|---|---|
-| Um registro para cada pessoa da sua vida | Sim | Sim (<a href="https://getdex.com/pricing" target="_blank" rel="noopener noreferrer nofollow">página oficial</a>) |
-| Transcreve o que você fala | Sim | Parcialmente (<a href="https://getdex.com/pricing" target="_blank" rel="noopener noreferrer nofollow">página oficial</a>) |
-| Compromissos com lembrete | Sim | Parcialmente (<a href="https://getdex.com/pricing" target="_blank" rel="noopener noreferrer nofollow">página oficial</a>) |
-| Notas | Sim | Sim (<a href="https://getdex.com/pricing" target="_blank" rel="noopener noreferrer nofollow">página oficial</a>) |
-| Aplicativo Android | Sim | Parcialmente (<a href="https://getdex.com/pricing" target="_blank" rel="noopener noreferrer nofollow">página oficial</a>) |
+| Um registro para cada pessoa da sua vida | Sim | Sim (<a href="https://getdex.com/pricing" target="_blank" rel="noopener noreferrer nofollow">página do produto</a>) |
+| Você fala, e fica escrito | Sim | Em parte (<a href="https://getdex.com/pricing" target="_blank" rel="noopener noreferrer nofollow">página do produto</a>) |
+| Compromissos com lembrete | Sim | Em parte (<a href="https://getdex.com/pricing" target="_blank" rel="noopener noreferrer nofollow">página do produto</a>) |
+| Notas | Sim | Sim (<a href="https://getdex.com/pricing" target="_blank" rel="noopener noreferrer nofollow">página do produto</a>) |
+| Aplicativo Android | Sim | Em parte (<a href="https://getdex.com/pricing" target="_blank" rel="noopener noreferrer nofollow">página do produto</a>) |
 
-A página de preços do Dex não mencionava árvore de família, memórias, links de compartilhamento, dados de saúde, download dos seus dados, plano gratuito ou familiar.
+A página de preços do Dex não mencionava uma árvore genealógica, memórias, links de compartilhamento, registros de saúde, o download dos seus dados, um plano gratuito ou um plano para a família.
 
-As gravações do Speak ficam privadas até você excluí-las. O LifeWell não tem aplicativo para iPhone.
+Cada gravação do Fale e registre é só sua e fica guardada até você excluí-la. O LifeWell não tem aplicativo para iPhone.
 
-## Planos do Dex
+## Os planos do Dex
 
 | Plano | Preço | Fonte |
 |---|---|---|
-| Premium | US$ 12 por mês na cobrança anual; US$ 16 na trimestral e US$ 20 na mensal | <a href="https://getdex.com/pricing" target="_blank" rel="noopener noreferrer nofollow">página oficial</a> |
-| Professional | US$ 20 por mês na cobrança anual; US$ 27 na trimestral e US$ 34 na mensal | <a href="https://getdex.com/pricing" target="_blank" rel="noopener noreferrer nofollow">página oficial</a> |
-| Team | US$ 39 por mês por vaga, na cobrança anual (US$ 468 por ano); US$ 49 na mensal | <a href="https://getdex.com/pricing" target="_blank" rel="noopener noreferrer nofollow">página oficial</a> |
+| Premium | US$ 12 por mês (cobrado anualmente; US$ 16/mês na cobrança trimestral, US$ 20/mês na cobrança mensal) | <a href="https://getdex.com/pricing" target="_blank" rel="noopener noreferrer nofollow">página do produto</a> |
+| Professional | US$ 20 por mês (cobrado anualmente; US$ 27/mês na cobrança trimestral, US$ 34/mês na cobrança mensal) | <a href="https://getdex.com/pricing" target="_blank" rel="noopener noreferrer nofollow">página do produto</a> |
+| Team | US$ 39 por mês (por licença, cobrado anualmente a US$ 468 por ano; US$ 49 por licença na cobrança mensal) | <a href="https://getdex.com/pricing" target="_blank" rel="noopener noreferrer nofollow">página do produto</a> |
 
 Os preços do LifeWell estão na [página de planos](https://lifewellapp.com/plans).
 
-Confira os valores atuais: <a href="https://getdex.com/" target="_blank" rel="noopener noreferrer nofollow">site do Dex</a>.
+A página de preços do Dex: <a href="https://getdex.com/" target="_blank" rel="noopener noreferrer nofollow">site do Dex</a>.

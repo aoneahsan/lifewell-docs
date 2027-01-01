@@ -1,40 +1,40 @@
 ---
 title: Conecte o LifeWell a outros aplicativos
-description: "Quatro formas de algo de fora alcançar seu registro no LifeWell: feeds de calendário, tokens de acesso, um assistente de IA via MCP e webhooks, cada uma aberta por você."
-keywords: [conectar LifeWell a outros aplicativos, API LifeWell, MCP LifeWell, webhooks LifeWell, calendário LifeWell]
+description: "Quatro formas de algo de fora chegar ao seu registro no LifeWell: feeds de calendário, chaves de acesso, um assistente de IA pelo MCP e webhooks."
+keywords: [conectar o LifeWell a outros aplicativos, API do LifeWell, MCP do LifeWell, webhooks do LifeWell, feed de calendário do LifeWell]
 topics: [developers, api]
 sidebar_position: 1
 last_update:
-  date: 2026-11-19
+  date: 2026-12-26
   author: Equipe LifeWell
 ---
 
 # Conecte o LifeWell a outros aplicativos
 
-Há quatro caminhos para acessar seus dados fora do LifeWell: um **aplicativo de calendário** por um feed, um **programa** com um token de acesso, um **assistente de IA** por MCP e **outro aplicativo** por webhooks. Você abre cada caminho em **Configurações → Outros aplicativos** e pode fechá-lo na mesma página.
+Quatro coisas de fora do LifeWell podem chegar ao seu registro, e cada uma entra por sua própria porta: um **aplicativo de calendário**, por um feed; um **script**, por uma chave de acesso; um **assistente de IA**, pelo MCP; e **outro aplicativo**, por webhooks. É você quem abre cada porta, em **Configurações → Outros aplicativos**, e pode fechá-la na mesma página.
 
-## Para que serve?
+## Para que serve isto?
 
-Principalmente para uma vontade simples: ver o que está no LifeWell sem precisar abri-lo. Sua árvore genealógica em outro aplicativo que você já usa. Seus compromissos no calendário do celular, ao lado das reuniões de trabalho, em vez de um segundo calendário que você precisa se lembrar de consultar.
+Em geral, para um desejo bem comum: ver o que o LifeWell guarda sem abrir o LifeWell. Sua árvore genealógica em outro aplicativo que você já usa. Seus compromissos no calendário do celular, ao lado das reuniões de trabalho, e não em um segundo calendário que você precisa se lembrar de consultar.
 
-## Qual caminho escolher?
+## De qual porta eu preciso?
 
-| Você quer | Use | Pode fazer | Comece por aqui |
+| Você quer | Use | Ela pode | Comece aqui |
 |---|---|---|---|
-| Ver o calendário LifeWell no Google Calendar, Apple Calendar ou Outlook | Um feed de calendário | Ler seu calendário, nada mais | [Feeds de calendário](./calendar-feeds.md) |
-| Ler ou alterar seus registros pelo seu próprio código | Um token de acesso e a API | O que os escopos do token permitirem | [Autenticação](./authentication.md), depois [a API](./api.md) |
-| Perguntar ao Claude, ChatGPT, Claude Code ou Cursor sobre seus registros | O servidor MCP | O que você autorizou na página de consentimento | [Assistentes de IA (MCP)](./mcp.md) |
-| Avisar outro aplicativo quando algo mudar | Webhooks | Receber eventos, sem acesso para ler outros dados | [Webhooks](./webhooks.md) |
+| Levar o calendário do LifeWell para o Google Agenda, o Calendário da Apple ou o Outlook | Um feed de calendário | Ler seu calendário, e mais nada | [Feeds de calendário](./calendar-feeds.md) |
+| Ler ou alterar seu registro com seu próprio código | Uma chave de acesso e a API | O que você marcou ao criar a chave | [Chaves de acesso e autenticação](./authentication.md), depois [a API](./api.md) |
+| Perguntar ao Claude, ao ChatGPT, ao Claude Code ou ao Cursor sobre seu registro | O servidor MCP | O que você marcou na página de conexão | [Assistentes de IA (MCP)](./mcp.md) |
+| Avisar outro aplicativo no momento em que algo muda | Webhooks | Receber eventos; não pode ler mais nada | [Webhooks](./webhooks.md) |
 
-## O que vale para todos os caminhos?
+## O que vale para qualquer uma das portas?
 
-- **Nada se abre sem você.** Uma conta nova não tem token, feed, conexão nem webhook.
-- **Excluir exige uma permissão própria.** Você pode conceder leitura e escrita; a exclusão fica desligada até que você a marque. Um assistente de IA não pode excluir nada sem sua confirmação no LifeWell.
-- **Você vê todos os acessos.** Configurações → Outros aplicativos lista tokens, aplicativos conectados, webhooks e feeds, com a data do último uso.
-- **Seus dados continuam sendo seus.** Cada solicitação segue as mesmas regras que controlam o que você vê no aplicativo. Nenhum caminho alcança o registro de outra pessoa.
+- **Nada fica aberto até você abrir.** Uma conta nova não tem chave, feed, conexão nem webhook.
+- **A exclusão nunca vem junto.** Excluir é uma permissão separada, desmarcada até você marcar. Uma chave que tem essa permissão exclui na hora; um aplicativo ou um assistente de IA não pode excluir nada sem que você confirme dentro do LifeWell.
+- **Você vê tudo o que tem como entrar.** Configurações → Outros aplicativos lista todas as chaves, aplicativos conectados, webhooks e feeds e diz quando cada chave e cada aplicativo foi usado pela última vez.
+- **Seu registro continua sendo só seu.** Cada solicitação é respondida em seu nome, pelas mesmas regras que decidem o que você pode ver no aplicativo. Nada chega ao registro de outra pessoa.
 
-A autenticação em duas etapas protege esses acessos: quando ativada, mostrar um token novamente ou autorizar uma nova conexão pede um código. Veja [Autenticação em duas etapas](./two-step-sign-in.md).
+O acesso em duas etapas protege tudo isso: com ele ativado, criar uma chave, mostrá-la de novo ou deixar um aplicativo alterar qualquer coisa exige um código do seu celular. Veja [Acesso em duas etapas](./two-step-sign-in.md).
 
 ## O que mudou?
 
-As mudanças na API, no servidor MCP, nos webhooks e nos feeds aparecem no [histórico para desenvolvedores](./changelog.md).
+Toda mudança na API, no servidor MCP, nos webhooks e nos feeds está no [histórico de mudanças para desenvolvedores](./changelog.md).

@@ -1,136 +1,161 @@
 ---
-title: "Partage : qui peut lire quoi, et jusqu’à quand"
-description: '« Le seul domaine sans interrupteur : ce qu’un lien peut contenir, qui peut l’ouvrir, ce que cette personne voit, comment y mettre fin et ce qui reste dans votre dossier. »'
-keywords: [partage LifeWell, partager un arbre familial, partager des médicaments, partager un suivi, lien en lecture seule, partage avec les proches, paramètres de partage]
+title: "Partage : qui peut lire quoi, et jusqu’à quand"
+description: "Le seul domaine sans interrupteur : le niveau d’une personne en relation avec vous, ce qu’un lien peut contenir, comment y mettre fin, ce qui reste à vous."
+keywords: [partage LifeWell, partager un arbre familial, partager des médicaments, partager un suivi, lien en lecture seule, partage avec un proche, réglages du partage]
 topics: [domains, sharing]
 sidebar_position: 5
-sidebar_label: "Le partage"
+sidebar_label: "Partage"
 ---
 
-# Le partage
+# Partage
 
 Rien n’est partagé par défaut.
 
-Le partage est le seul domaine sans interrupteur. Il ne contient pas de dossier propre : il rassemble vos décisions concernant les six autres domaines — qui peut lire quoi, et jusqu’à quand. Chaque partage peut être arrêté séparément.
+Le partage est le seul domaine sans interrupteur, et il n’a pas de dossier à lui. Ce qu’il contient, ce sont vos décisions sur les six autres — qui peut lire quoi, et jusqu’à quand — et chacune peut être arrêtée séparément.
 
 | Élément du menu | Adresse | À quoi il sert |
 |---|---|---|
-| Vue d’ensemble | `/sharing` | Ce qui est partagé actuellement, les liens actifs et les réponses en attente |
-| Partage avec les proches | `/people/connections` | Les personnes qui ont leur propre compte LifeWell et sont en relation avec vous |
-| Liens | `/people/share-links` | Tous les liens créés et les réponses reçues par leur intermédiaire |
-| Paramètres de partage | `/people/data-sharing` | Chaque personne et chaque élément dans une même liste, avec une action Révoquer pour chacun |
+| Vue d’ensemble | `/sharing` | Ce qui est partagé en ce moment, ce que d’autres partagent avec vous, et une seule liste de toutes les personnes en relation avec vous et de tous les liens ouverts |
+| Partage avec un proche | `/people/connections` | Les personnes qui ont leur propre compte LifeWell et sont en relation avec vous |
+| Liens | `/people/share-links` | Tous les liens que vous avez créés, et les réponses reçues par leur intermédiaire |
+| Réglages du partage | `/people/data-sharing` | Ce que montre chacun de vos liens, avec **Révoquer** à côté de chaque lien ouvert |
 
-Les liens sont disponibles avec toutes les formules, y compris la formule Free.
+Les liens sont compris dans toutes les offres, y compris Free.
 
 ## Pourquoi il n’a pas d’interrupteur \{#why-it-has-no-switch}
 
-Les six autres domaines peuvent être désactivés. Celui-ci ne le peut pas : ce que vous avez autorisé d’autres personnes à lire doit rester visible pour vous. `/settings?tab=domains` l’affiche donc sans commande. Si vous ne partagez rien, la page est simplement vide.
+Les six autres domaines peuvent être désactivés. Celui-ci ne le peut pas : ce que vous avez laissé d’autres personnes lire doit rester visible pour vous. `/settings?tab=domains` le montre sur une ligne sans interrupteur — vous pouvez ne rien partager, et ce n’est alors qu’une page vide.
 
-[Supprimer ce domaine](../your-data/delete.md#people-and-sharing-are-deleted-separately) est une autre action : elle met fin à tous les liens et toutes les relations d’un coup, tout en conservant vos personnes.
+[Supprimer ce domaine](../your-data/delete.md#people-and-sharing-are-deleted-separately) est autre chose : tous les liens et toutes les relations prennent fin d’un coup, et les personnes de votre dossier restent.
 
-## Trois types de liens \{#three-kinds-of-link}
+## Un niveau pour une personne en relation avec vous \{#a-level-for-a-connected-person}
 
-| Type | Fonctionnement |
+Quelqu’un qui a son propre compte LifeWell, en relation avec le vôtre, n’a pas besoin de lien. Ouvrez sa page sous **Partage avec un proche** et choisissez un niveau pour chaque partie de votre dossier. Il y a 29 parties dans les six domaines.
+
+| Niveau | Ce qu’il veut dire |
 |---|---|
-| **Lien de lecture** | Une personne ouvre les éléments que vous avez choisis. Elle peut seulement les lire. |
-| **Lien de collecte** | Vous demandez des renseignements. La personne transmet son nom et, si elle le souhaite, son lien avec vous, sa date de naissance et une adresse e-mail pour que vous puissiez la recontacter. Elle peut ajouter jusqu’à vingt autres personnes dans la même réponse. |
-| **Contribution à un lien de lecture** | Un lien de lecture contenant un arbre peut recevoir des ajouts. Cochez *Ils peuvent ajouter une personne manquante* : quiconque ouvre le lien peut proposer une personne, rattachée uniquement à quelqu’un que le lien lui a déjà montré. |
+| **Non partagé** | Cette personne ne peut pas voir l’élément. Chaque partie commence ainsi |
+| **Lecture seule** | Cette personne peut voir l’élément, et rien de plus |
+| **Lire et commenter** | Cette personne peut voir l’élément et laisser un commentaire sur une entrée. Un commentaire est visible par vous et par elle, et par personne d’autre |
+| **Lire et modifier** | Cette personne peut ajouter des entrées, et modifier ou retirer celles qu’elle a ajoutées. Tout ce qu’elle ajoute ou modifie porte son nom |
 
-Rien de ce qu’une autre personne envoie n’entre automatiquement dans votre dossier. Sa réponse attend que vous l’examiniez et décidiez.
+**Lire et modifier** est proposé pour les neuf parties que deux personnes peuvent tenir ensemble : le programme de médicaments, les doses prises, le suivi d’un bébé, les courbes de croissance, l’arbre familial, l’arbre professionnel, les notes, le calendrier et les rendez-vous. Personne d’autre que vous n’ajoute d’entrées sur votre corps et votre esprit.
 
-Créez un lien depuis `/people/share-links` ou depuis l’élément concerné : chaque page de suivi et la page des médicaments proposent **Partager ceci**, et les deux arbres proposent **Partager cet arbre**. La même fenêtre s’ouvre, avec l’élément déjà coché.
+**Chaque partie s’ouvre de son côté**, sur la page de votre relation, une à la fois et sous la forme qu’elle a chez vous : un suivi avec ses chiffres, son graphique et ses mesures, le programme de médicaments, un arbre, les photos. Un appui sur une entrée ouvre tout ce qu’elle contient.
+
+- Les **Commentaires** se trouvent sous une entrée, là où vous les avez autorisés. Ce que la personne a écrit vous attend sur la même page, sous ce qu’elle peut voir, avec **Répondre** à côté de chaque commentaire.
+- **Ce que la personne a ajouté** se reconnaît sur vos propres pages : *Ajouté par*, suivi de son nom.
+- **Deux notes restent à vous, à tous les niveaux :** celle qui accompagne une humeur, et celle d’un jour de votre cycle. C’est aussi le cas d’une note que vous avez écrite sur une personne d’un arbre.
+- LifeWell montre votre dossier à la personne chaque fois qu’elle le consulte et ne le copie jamais dans le sien : elle n’y a plus accès dès que vous abaissez le niveau ou que la relation prend fin.
+- Ce que vous commencerez à tenir plus tard ne sera pas partagé tant que vous ne l’aurez pas choisi à son tour.
+- À aucun niveau, cette personne ne peut transmettre quoi que ce soit à quelqu’un d’autre ni supprimer ce que vous avez écrit.
+- Mettre fin à la relation met fin à tous les niveaux d’un coup, dans les deux sens. La personne apprend que vous y avez mis fin, et rien d’autre. Aucun des deux dossiers n’est supprimé.
+
+## Trois sortes de liens \{#three-kinds-of-link}
+
+| Sorte | Ce qui se passe |
+|---|---|
+| **Un lien pour lire** | Quelqu’un ouvre ce que vous avez choisi. C’est en lecture seule |
+| **Un lien pour demander** | Vous demandez quelque chose à quelqu’un. Cette personne envoie son nom et, si elle le souhaite, son lien avec vous, une date de naissance et une adresse e-mail pour que vous puissiez la recontacter — et jusqu’à vingt autres personnes dans une même réponse |
+| **Une contribution à un lien pour lire** | Un lien pour lire qui contient un arbre peut recevoir des ajouts. Cochez *La personne peut ajouter quelqu’un qui manque*, et toute personne qui l’ouvre peut proposer quelqu’un, rattaché uniquement à une personne que le lien lui a déjà montrée |
+
+Rien de ce que quelqu’un envoie n’entre de lui-même dans votre dossier. Une réponse attend que vous la lisiez et que vous décidiez.
+
+Créez un lien depuis `/people/share-links`, ou depuis l’élément lui-même : la page d’un suivi et celle des médicaments ont un bouton **Partager**, et la page d’un arbre a **Partager cet arbre**. Chacun ouvre la même fenêtre, avec cet élément déjà coché.
 
 ## À qui s’adresse un lien \{#who-a-link-is-for}
 
-**À toute personne qui possède l’adresse.** L’adresse est longue et impossible à deviner en pratique, mais c’est bien sa seule protection. Le lien expire donc au bout de 7 jours, sauf si vous choisissez 30 jours ou *Jusqu’à révocation*. Envoyez-le avec la même prudence qu’un mot de passe. Un lien que personne ne révoque peut encore fonctionner trois ans plus tard.
+**Toute personne qui a l’adresse.** Un lien est une longue adresse impossible à deviner, et c’est vraiment tout ce qui le protège. Il expire donc — au bout de 7 jours, sauf si vous choisissez 30 jours ou *Jusqu’à sa révocation* — et il se transmet comme on transmettrait un mot de passe. Un lien valable jusqu’à sa révocation fonctionnera encore dans trois ans.
 
-**À une personne en relation avec vous.** Choisissez une personne déjà en relation avec vous : aucune adresse n’est créée. Elle trouve le partage sous *Partagé avec vous* sur sa page de partage, et le consulte en étant connectée à son compte. Mettre fin à la relation met aussi fin au partage. Vous pouvez changer son contenu ou le révoquer à tout moment, sans qu’elle en soit informée.
+**Pour quelqu’un avec qui vous n’êtes pas en relation.** Une personne en relation avec vous n’a pas besoin de lien : elle a [un niveau sur sa propre page](#a-level-for-a-connected-person), sans adresse à envoyer ni date d’expiration.
 
 ## Ce qu’un lien peut contenir \{#what-a-link-can-carry}
 
-Trois choses, et seulement trois : un suivi, vos médicaments ou un arbre. Un lien peut en contenir plusieurs ; chacun apparaît dans son propre onglet. Avec un seul élément, aucun onglet n’est affiché.
+Trois choses, et la liste s’arrête là : un suivi, vos médicaments ou un arbre. Un même lien peut en contenir plusieurs, et chacune arrive dans son propre onglet — un onglet par chose partagée. Un lien qui n’en contient qu’une n’affiche pas d’onglets.
 
 ### Un suivi \{#a-tracker}
 
-Uniquement un suivi que vous utilisez réellement. Son onglet reprend la page du suivi : graphique sur les 7, 14 ou 90 derniers jours, chiffres à côté et tableau des relevés — **Date et heure · Valeur · Unité · Note** — du plus récent au plus ancien. Chaque relevé apparaît tel que vous l’avez saisi, note comprise.
+Tension artérielle, glycémie, fréquence cardiaque, poids, cholestérol, pas, marche, eau, calories, humeur, sommeil, énergie et température basale. Chaque onglet est fait comme la page du suivi : le graphique des 7, 14 ou 90 derniers jours, les chiffres à côté et le tableau des mesures — **Quand · Valeur · Unité · Note** — de la plus récente à la plus ancienne, chacune telle que vous l’avez notée, dans les unités qu’utilise la personne qui lit, note comprise.
 
-La tension artérielle donne deux graphiques, pour la valeur haute et la valeur basse, sans ligne d’objectif. Une ligne indiquant qu’un relevé a « atteint » une cible serait un jugement sur votre corps montré à quelqu’un d’autre. LifeWell n’en émet pas.
+La tension artérielle arrive en deux graphiques, le chiffre du haut et celui du bas, sans ligne d’objectif. Une ligne indiquant qu’une mesure atteint un objectif serait un verdict sur votre corps montré à quelqu’un d’autre, et LifeWell n’en rend pas.
 
 ### Médicaments \{#medications}
 
-Le programme en cours — les médicaments pris actuellement — avec le nom, le dosage, la dose, les horaires et la note de chaque médicament, en lecture seule.
+Le programme — ce qui est pris en ce moment — avec le nom de chaque médicament, son dosage, sa dose, ses heures et sa note, en lecture seule.
 
-Les prises effectuées ne sont transmises que si vous cochez *Indiquer aussi si les doses ont été prises au cours des 14 derniers jours* pour ce lien précis. Le lecteur voit alors la proportion de doses que vous avez marquées comme prises, ainsi que le nombre de doses prises, ignorées ou manquées par jour et par médicament. Il ne voit ni l’heure d’un marquage, ni vos notes sur une dose, ni les données antérieures à 14 jours. Si la case reste décochée, le lien indique qu’il ne contient pas ces informations.
+Les doses prises ou non ne sont transmises que si vous cochez *Aussi les doses prises ou non, sur les 14 derniers jours* pour ce lien précis. Si la case est cochée, la personne qui lit le lien voit aussi la part marquée comme prise, et combien de doses ont été prises, non prises ou non renseignées chaque jour et pour chaque médicament. Elle ne voit ni l’heure d’une mention, ni ce que vous avez écrit à propos d’une dose, ni rien qui date de plus de 14 jours. Si la case n’est pas cochée, le lien dit qu’il ne contient pas ces informations.
 
-Ce pourcentage compte les marquages, pas les comprimés. Une dose prise mais jamais marquée n’y figure pas.
+Ce pourcentage compte les mentions, pas les comprimés. Une dose prise mais jamais marquée n’y figure pas.
 
 ### Un arbre familial ou professionnel \{#a-family-or-work-tree}
 
-Un arbre parle aussi d’autres personnes vivantes, qui n’ont pas choisi de figurer dans votre lien. Chaque lien vers un arbre vous demande donc quelle quantité d’informations transmettre :
+Un arbre est un document sur d’autres personnes vivantes, et aucune d’elles n’a choisi de figurer dans votre lien. Chaque lien vers un arbre demande donc quelle part de l’arbre il contient :
 
-| Niveau | Contenu transmis |
+| Niveau | Ce qu’il contient |
 |---|---|
-| **Seulement la structure** | Le nom que vous donnez à chaque personne et les liens entre elles |
-| **L’arbre tel que vous le tenez** — coché au départ | Ces deux éléments, plus le lien de chaque personne avec vous et l’indication des personnes décédées |
-| **Un dossier familial de travail** | Les six champs : les quatre précédents, plus les dates de naissance et les noms inscrits dans les dossiers officiels |
-| **Choisir vous-même les champs** | Ces mêmes six champs, cochés par vous |
+| **Seulement la forme** | Le nom que vous donnez à chaque personne, et les traits qui les relient |
+| **L’arbre tel que vous le tenez** — coché au départ | Ces deux éléments, plus le lien de chaque personne avec vous et l’indication de celles qui ne sont plus en vie |
+| **Un dossier familial complet** | Les six champs : les quatre ci-dessus, plus les dates de naissance et leur nom officiel |
+| **Choisir les champs vous-même** | Les mêmes six, cochés par vous |
 
-- **Le nom inscrit dans les dossiers officiels**, celui qu’utiliserait un cabinet médical ou une banque, n’est transmis qu’au niveau le plus détaillé ou si vous le cochez. Un nom complet associé à une date de naissance complète peut suffire à ouvrir un compte au nom de quelqu’un d’autre.
-- **Les dates de naissance** sont transmises en entier ou pas du tout. Une année seule, à côté d’un nom complet, paraît précise alors qu’elle ne l’est pas.
-- **Vos notes sur une personne ne sont jamais transmises**, quel que soit le niveau ou le lien.
+- **Leur nom officiel** — celui qu’utiliserait un cabinet médical ou une banque — n’est transmis qu’au niveau le plus large, ou quand vous le cochez. Un nom complet à côté d’une date de naissance complète suffit pour ouvrir un compte au nom de quelqu’un d’autre.
+- **Les dates de naissance** sont transmises en entier ou pas du tout. Une année seule à côté d’un nom complet paraît précise et ne l’est pas.
+- **Ce que vous avez écrit sur une personne n’est jamais transmis**, à aucun niveau, par aucun lien.
 
-La fenêtre vous montre, avant de créer le lien, la phrase que l’autre personne verra. Vous pouvez ensuite élargir ou réduire le niveau, mais une réduction n’efface pas ce qui a déjà été lu.
+La fenêtre montre la phrase que la personne verra, avant que le lien soit créé. Vous pouvez changer le niveau plus tard, l’élargir ou le réduire — mais le réduire ne reprend pas ce qui a déjà été lu.
 
 ## Ce que voit l’autre personne \{#what-the-other-person-sees}
 
-La page indique votre nom, le nombre d’éléments partagés, la date de fin du lien et votre possibilité d’y mettre fin plus tôt. Un lien vers un arbre ajoute **Ce que ce lien ne contient pas**, pour expliquer à une personne présente dans l’arbre quelles données ne sont pas exposées.
+La page donne votre nom, dit ce que vous avez partagé ou combien d’éléments, et indique quand le lien cessera de fonctionner et que vous pouvez y mettre fin avant. Un lien vers un arbre ajoute **Ce que ce lien ne contient pas**, qui dit à une personne de l’arbre ce que le fait d’y figurer ne révèle pas d’elle.
 
-Le lecteur n’est pas connecté. Aucune information le concernant n’est conservée, hormis l’ouverture du lien : votre liste affiche le nombre d’ouvertures et la date de la dernière. La page n’est pas indexée par les moteurs de recherche.
+La personne qui lit n’est pas connectée, et rien n’est enregistré à son sujet, sauf que le lien a été ouvert — votre liste indique combien de fois, et la dernière. La page n’est pas indexée par les moteurs de recherche.
 
-**Voir ce qu’ils voient**, sur chaque lien de votre liste, affiche la même page à partir de votre propre dossier :
+**Voir ce que voit la personne**, à côté de chaque lien de votre liste, vous montre la même page, faite à partir de votre propre dossier :
 
-> **Voici ce que montre le lien.** Vous consultez votre propre dossier, et personne d’autre ne le voit ici. Cette consultation ne compte pas comme une ouverture du lien et vous ne pouvez rien envoyer depuis cet aperçu.
+> **Voici ce que montre le lien.** Vous voyez votre propre dossier, et personne d’autre ne le voit. Regarder ici ne compte pas comme une ouverture du lien, et rien ne peut être envoyé depuis cette page.
 
-## Réponses et « Conserver » \{#replies-and-keep-this}
+## Les réponses, et Garder cette proposition \{#replies-and-keep-this}
 
-Les réponses à un lien de collecte ou les contributions attendent sous **Réponses en attente**. Aucune ne fait encore partie de votre dossier.
+Ce qui revient par un lien pour demander ou par une contribution attend sous **Réponses qui vous attendent**. Rien de tout cela n’est encore dans votre dossier.
 
-- **Conserver** ajoute les personnes reçues à votre dossier. Rien n’y entre avant que vous appuyiez dessus.
-- **Refuser** laisse votre dossier tel quel. L’expéditeur n’est informé d’aucune des deux décisions : le lien ne lui promettait pas de réponse.
+- **Garder cette proposition** ajoute à votre dossier les personnes qu’elle contient. Rien n’y entre tant que vous n’avez pas appuyé dessus.
+- **Refuser** laisse votre dossier comme il était. Dans un cas comme dans l’autre, la personne qui l’a envoyée n’en est pas informée, car le lien ne lui a jamais promis de réponse.
 
-Une contribution ne demande pas de nom. Sa réponse apparaît donc comme *Réponse sans nom*, avec le lien par lequel elle est arrivée.
+Une contribution ne demande pas de nom : sa réponse s’affiche donc comme *Une réponse sans nom*, avec le lien par lequel elle est arrivée.
 
 ## Mettre fin à un lien \{#ending-a-link}
 
-| Action | Effet |
+| Action | Ce qu’elle fait |
 |---|---|
-| **Révoquer** | L’adresse cesse immédiatement de fonctionner. La personne qui la détient voit que le lien est terminé. |
-| **Modifier** | Change le nom du lien, son contenu, son niveau, son expiration et la possibilité d’y ajouter quelqu’un. Une nouvelle durée d’expiration commence aujourd’hui. |
-| **Partager à nouveau** | Pour un lien terminé : crée un nouveau lien avec les mêmes éléments et une nouvelle adresse, qu’il vous faut envoyer. Une adresse révoquée ne redevient jamais active. |
-| **Supprimer** | Efface la trace d’un lien terminé. Si le lien demandait des renseignements, toutes les réponses reçues par son intermédiaire disparaissent aussi, lues ou non. |
+| **Révoquer** | L’adresse cesse aussitôt de fonctionner. La personne qui l’a voit que le lien a pris fin |
+| **Modifier** | Change son nom, ce qu’il contient, le niveau, la durée et la possibilité d’y ajouter quelqu’un. Une nouvelle durée se compte à partir d’aujourd’hui |
+| **Partager de nouveau** | Sur un lien terminé : un nouveau lien avec les mêmes éléments et une nouvelle adresse, qu’il vous faudra envoyer. Une adresse révoquée ne revient jamais |
+| **Supprimer** | Retire la trace d’un lien terminé. Pour un lien qui demandait quelque chose, toutes les réponses reçues par son intermédiaire disparaissent aussi, lues ou non |
 
-Révoquer un lien n’efface pas ce qui a déjà été lu ; rien ne peut le faire. Une page déjà ouverte peut rester ouverte, et une capture d’écran reste une capture d’écran.
+Révoquer ne reprend pas ce que quelqu’un a déjà lu, et rien ne le peut. Une page déjà ouverte reste ouverte, et une capture d’écran est une capture d’écran.
 
 ## Copier et envoyer une adresse \{#copying-and-sending-an-address}
 
-L’adresse ne révèle rien à elle seule. Elle compte 64 caractères aléatoires ; ni nom, ni arbre, ni indication de son contenu n’y figurent. Une personne qui la voit dans un message n’apprend donc rien avant de l’ouvrir. Elle utilise l’adresse web de LifeWell, et non celle de l’appareil où vous l’avez copiée : il n’existe qu’une adresse par lien, pas une version web et une version Android. Copiée depuis l’application ou le navigateur, elle reste identique et ouvre la page partagée dans un navigateur, où que vous l’envoyiez.
+L’adresse elle-même ne dit rien. Ce sont 64 caractères aléatoires, sans nom, sans arbre et sans rien sur ce que contient le lien : quelqu’un qui la voit dans un message n’apprend rien avant de l’ouvrir. Elle est faite à partir de l’adresse web de LifeWell, et non de l’appareil où vous l’avez copiée : il y a donc une seule adresse par lien, et non une pour le web et une pour Android. Que vous la copiiez dans l’application ou dans un navigateur, vous envoyez la même, et elle ouvre la page partagée dans un navigateur, où que vous l’envoyiez.
 
-LifeWell ne conserve qu’une empreinte de chaque adresse — une forme dont l’adresse ne peut être retrouvée — et ses huit premiers caractères, pour distinguer deux liens. L’adresse complète est créée sur votre appareil et ne nous est jamais envoyée. Elle ne peut donc être recopiée ou renvoyée que depuis l’appareil qui l’a créée.
+LifeWell ne garde qu’une empreinte brouillée de chaque adresse — une forme à partir de laquelle l’adresse ne peut pas être retrouvée — et ses huit premiers caractères, pour que vous puissiez distinguer deux liens. L’adresse elle-même est créée sur votre appareil et ne nous est jamais envoyée : elle ne peut donc être copiée ou envoyée de nouveau que depuis l’appareil qui l’a créée.
 
-Sur cet appareil, la ligne propose **Copier le lien** et **Partager** :
+Sur cet appareil, la ligne propose **Copier le lien** et **Partager** :
 
-> L’adresse commence par `8f3c…` · cet appareil l’a créée et conserve l’adresse complète. Vous pouvez donc la recopier ou la renvoyer depuis ici. Elle ne nous a jamais été envoyée.
+> L’adresse commence par `8f3c…` · c’est cet appareil qui l’a créée et il la garde en entier : vous pouvez donc la copier ou la renvoyer d’ici. Elle ne nous a jamais été envoyée.
 
-Sur un autre appareil :
+Sur un autre appareil :
 
-> L’adresse commence par `5d0e…` · cet appareil ne détient pas l’adresse complète. Seul l’appareil qui a créé le lien la conserve, et s’y déconnecter l’efface. Révoquez ce lien et créez-en un autre pour obtenir une adresse à envoyer depuis ici.
+> L’adresse commence par `5d0e…` · cet appareil ne l’a pas en entier. Seul l’appareil qui a créé un lien garde son adresse, et s’y déconnecter l’efface. Révoquez celui-ci et créez-en un autre pour avoir une adresse à envoyer d’ici.
 
-Révoquer ou terminer un lien efface aussi son adresse de l’appareil : une adresse inactive ne peut plus être renvoyée. Un partage destiné à une seule personne en relation avec vous n’a pas d’adresse à copier. **Partager** ouvre la fenêtre de partage de LifeWell sur le web et la feuille de partage du téléphone dans l’application Android.
+Révoquer un lien, ou y mettre fin, retire aussi son adresse de l’appareil : une adresse morte ne peut donc pas être envoyée de nouveau. **Partager** ouvre la fenêtre de partage de LifeWell sur le web, et celle du téléphone dans l’application Android.
 
 ## Ce qui ne sort jamais \{#what-never-leaves}
 
-- **Tout ce que le lien ne nomme pas.** Il contient un suivi, vos médicaments ou un arbre. Votre journal, vos souvenirs, photos, notes, calendrier et position ne peuvent pas être placés derrière une adresse : la base de données ne prévoit aucun partage pour eux.
-- **Le reste de votre dossier.** Une page partagée ne donne accès à rien d’autre parmi vos données.
-- **L’utilisation de LifeWell par une personne de votre arbre.** Aucun niveau ne révèle cette information.
+- **Tout ce qu’un lien ne nomme pas.** Un lien contient un suivi, vos médicaments ou un arbre. Votre journal, vos souvenirs, vos photos, vos notes, votre calendrier et votre position ne peuvent pas se trouver derrière une adresse : la base de données n’a aucun endroit où inscrire un tel partage.
+- **Votre historique de localisation.** Il ne figure pas non plus parmi les 29 parties : aucun niveau n’y donne donc accès.
+- **Une note que vous avez écrite sur quelqu’un**, et son adresse e-mail, son numéro de téléphone ou sa carte d’identité. Un arbre n’en contient rien, à aucun niveau.
+- **Le reste de votre dossier.** Aucun chemin ne mène d’une page partagée à autre chose que vous gardez.
+- **Le fait qu’une personne de votre arbre utilise LifeWell.** Aucun niveau ne le montre.
 
-Ce que chaque niveau d’arbre et la case des médicaments excluent est détaillé dans [Ce qu’un lien peut contenir](#what-a-link-can-carry).
+Ce que chaque niveau d’un arbre et la case des médicaments laissent de côté est indiqué dans [Ce qu’un lien peut contenir](#what-a-link-can-carry).

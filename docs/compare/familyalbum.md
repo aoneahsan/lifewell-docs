@@ -1,10 +1,10 @@
 ---
 sidebar_position: 10
 title: Moving from FamilyAlbum to LifeWell
-description: "How to move from FamilyAlbum to LifeWell, and what each one costs, checked 2026-12-20. FamilyAlbum shares a child's photos; LifeWell keeps them in a record."
+description: "How to move from FamilyAlbum to LifeWell, and what each one costs, checked 2026-12-31. FamilyAlbum shares a child's photos; LifeWell keeps them in a record."
 topics: [comparison]
 last_update:
-  date: 2026-12-20
+  date: 2026-12-31
   author: The LifeWell team
 ---
 
@@ -12,16 +12,16 @@ last_update:
 
 FamilyAlbum is a free, unlimited photo and video album for a child, sorted by month and shared with relatives, with prints and photobooks to buy.
 
-LifeWell puts the album inside a record of the whole family. The tree, the health notes and the appointments sit beside the photos.
+LifeWell keeps the photos inside a record of the whole family. The tree, the health notes and the appointments sit beside them.
 
-Last checked 2026-12-20. The full comparison: [LifeWell and FamilyAlbum](https://lifewellapp.com/compare/familyalbum).
+Last checked 2026-12-31. The full comparison: [LifeWell and FamilyAlbum](https://lifewellapp.com/compare/familyalbum).
 
 ## Bringing a child's album across
 
-1. [Sign in](/getting-started/first-run) and add your child, yourself and the relatives who follow the album in [People](/domains/people).
+1. [Sign in](/getting-started/first-run) and add your child and the relatives who follow the album in [People](/domains/people). You are in the tree from the start.
 2. Choose the photos that tell the story — the first day, the first holiday — and add them as [memories](/domains/memories) with a date and a place. Each file goes to your own Google Drive.
 3. Mark who is in each photo, so the memory shows on that person's record.
-4. Add what an album never held: the child's vaccinations and medicines in [health](/domains/health), and their appointments on the [calendar](/features/calendar-and-appointments).
+4. Add what an album never held: the child's medicines in [health](/domains/health), their growth and milestones in [life stages](/domains/stages), and their appointments on the [calendar](/features/calendar-and-appointments).
 5. Keep FamilyAlbum for sharing photos with relatives. A LifeWell link can carry a tree, a tracker or medications, not an album ([sharing](/domains/sharing)).
 
 ## FamilyAlbum beside LifeWell

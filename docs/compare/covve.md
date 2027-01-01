@@ -1,10 +1,10 @@
 ---
 sidebar_position: 16
 title: Moving from Covve to LifeWell
-description: "How to move from Covve to LifeWell, and what each one costs, checked 2026-12-20. Covve scans business cards; LifeWell keeps family and friends."
+description: "How to move from Covve to LifeWell, and what each one costs, checked 2026-12-31. Covve scans business cards; LifeWell keeps family and friends."
 topics: [comparison]
 last_update:
-  date: 2026-12-20
+  date: 2026-12-31
   author: The LifeWell team
 ---
 
@@ -12,9 +12,9 @@ last_update:
 
 Covve is for people who come home from events with a stack of business cards. It scans them, tags them and exports them, with monthly and annual per-seat prices.
 
-LifeWell is for the people who are not leads. Family and friends, with their memories, tree and health in one free record.
+LifeWell is for the people who are not leads. Family and friends, with their memories, their tree and their medicines in one free record.
 
-Last checked 2026-12-20. The full comparison is on [LifeWell and Covve](https://lifewellapp.com/compare/covve).
+Last checked 2026-12-31. The full comparison is on [LifeWell and Covve](https://lifewellapp.com/compare/covve).
 
 ## Taking the personal contacts out of Covve
 

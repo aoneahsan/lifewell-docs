@@ -1,7 +1,7 @@
 ---
 title: "A extensão de navegador do LifeWell"
-description: "O companheiro do LifeWell para Chrome e Firefox está pronto, mas ainda não foi publicado em nenhuma loja. O que ele guarda no navegador e como se conecta à sua conta."
-keywords: [extensão lifewell, extensão de navegador, extensão chrome, registro rápido]
+description: "O LifeWell já teve uma extensão para Chrome, Firefox e Edge. Ela nunca foi publicada; aqui está o que ela fazia e o que usar no lugar."
+keywords: [extensão LifeWell, extensão de navegador, extensão para Chrome, registro rápido]
 topics: [platforms, extension]
 sidebar_position: 4
 sidebar_label: "Extensão de navegador"
@@ -9,24 +9,26 @@ sidebar_label: "Extensão de navegador"
 
 # Extensão de navegador
 
-**Criada para Chrome e Firefox. Ainda não publicada em nenhuma das duas lojas.**
+O LifeWell já teve uma extensão de navegador para Chrome, Firefox e Edge. **Ela nunca foi publicada, então não há nada para instalar.**
 
-## Situação atual
+## Para que ela servia \{#what-it-was-for}
 
-Uma pasta de uma extensão antiga permaneceu depois da reconstrução da versão 3.0.0. O complemento atual é uma extensão WXT separada, compilada para Chrome e Firefox. Ele ainda não foi enviado às lojas, portanto não há uma página de instalação nelas.
+Se você trabalha no computador, boa parte do seu dia acontece em um navegador. A ideia era que a extensão ficasse ali, para que um copo de água ou uma pausa curta pudesse ser anotado sem abrir o aplicativo.
 
-## O que a extensão mantém por perto
+## O que ela fazia \{#what-it-did}
 
-A janela oferece lembretes de água e pausas, informações gerais sobre preparo de alimentos com fontes citadas e compromissos enquanto você navega. Registros locais de bem-estar e detalhes de compromissos ficam no armazenamento do navegador. Conectar sua conta LifeWell não envia esses itens ao seu registro no aplicativo.
+- **Lembretes de água.** Ela lembrava você de beber água no intervalo que você escolhesse, e cada lembrete permitia anotar um copo na própria notificação.
+- **Pausas para se movimentar.** Ela sugeria levantar para se alongar a cada 45 a 60 minutos, alguns exercícios na mesa, uma caminhada curta ou um descanso para os olhos.
+- **Registros rápidos na barra de ferramentas.** Água, um humor, uma dose de medicamento ou uma nota curta, a partir do botão na barra.
+- **Um resumo do dia.** Uma janela pequena mostrava o dia até ali: a água em relação à sua meta, as doses tomadas em relação às previstas, o próximo lembrete e um link para o aplicativo completo.
 
-## Conectar a conta
+## O que usar no lugar dela \{#what-to-use-in-its-place}
 
-A extensão inicia a conexão e abre o site LifeWell. Compare o código curto nos dois lugares antes de autorizar este navegador. Depois, a extensão recebe sua própria sessão e lê o idioma do perfil. Você pode desconectá-la pela extensão.
+- **Um copo de água ou um humor** é registrado no [aplicativo web](./web.md), que abre em qualquer navegador atual e pode ser [adicionado à tela inicial](./web.md#adding-it-to-a-home-screen).
+- **Uma pausa para sair da cadeira** está em [Bem-estar no trabalho](../domains/mind.md#desk-wellness).
 
-A janela também pode mostrar outros produtos da Zaions. Essas promoções próprias contam como anúncios na descrição da loja.
+Não entre na sua conta em uma extensão que diga ser do LifeWell. Nenhuma, em nenhuma loja de navegador, é nossa.
 
-## Este endereço
+## O endereço
 
-Esta página mantém seu endereço para que links antigos com instruções da extensão cheguem aos fatos atuais. Depois da publicação, ela apontará para as páginas das lojas.
-
-Enquanto isso, o [aplicativo web](./web.md) está disponível.
+Esta página mantém o endereço para que links antigos com instruções da extensão cheguem aos fatos atuais.

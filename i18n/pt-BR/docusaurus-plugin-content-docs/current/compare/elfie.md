@@ -1,45 +1,45 @@
 ---
 sidebar_position: 32
 title: Migrar do Elfie para o LifeWell
-description: "Como migrar do Elfie para o LifeWell, as diferenças e os preços de cada um. Conferido em 20/12/2026. O Elfie dá moedas por hábitos saudáveis; o LifeWell guarda um registro simples."
+description: "Como migrar do Elfie para o LifeWell e os preços de cada um, conferidos em 31/12/2026. O Elfie paga moedas por ações saudáveis; aqui é um registro simples."
 topics: [comparison]
 last_update:
-  date: 2026-12-20
+  date: 2026-12-31
   author: Equipe LifeWell
 ---
 
 # Migrar do Elfie para o LifeWell
 
-O Elfie é um aplicativo gratuito para acompanhar sinais vitais e medicamentos que oferece moedas por ações saudáveis. Se as recompensas ajudam você a manter as medições em dia, esse é um motivo válido para usá-lo.
+O Elfie é um aplicativo gratuito para sinais vitais e medicamentos que paga moedas por cada ação saudável. Se são as recompensas que fazem você continuar medindo, esse é um bom motivo para usá-lo.
 
-O LifeWell não oferece moedas nem recompensa sequências de ações de saúde. Ele guarda essas informações sem julgamentos, junto das pessoas, memórias e compromissos da sua vida. Os pontos opcionais de indicação são separados do acompanhamento de saúde.
+O LifeWell não dá moedas nem conta sequências por ações de saúde. Ele guarda um registro de saúde tranquilo junto das pessoas, das memórias e dos compromissos da sua vida. Os pontos de indicação, opcionais, são separados do acompanhamento da saúde.
 
-Última conferência: 20/12/2026. Veja [LifeWell e Elfie](https://lifewellapp.com/compare/elfie).
+Conferido pela última vez em 31/12/2026. A comparação do próprio aplicativo: [LifeWell e Elfie](https://lifewellapp.com/compare/elfie).
 
 ## Levar suas medições
 
-1. [Entre no LifeWell](/getting-started/first-run).
-2. Pressão arterial é um acompanhamento em [Saúde](/domains/health). Digite as medições que queira guardar; uma segunda medição no mesmo dia substitui a primeira.
-3. Cadastre os medicamentos e horários. Os [lembretes](/features/reminders) de medicamentos começam ativos.
-4. Você cuida de um familiar? Um compromisso registra com quem é a consulta, para que fique claro no seu [calendário](/features/calendar-and-appointments).
-5. Continue usando o Elfie se as moedas ajudam sua rotina. O LifeWell não oferece aconselhamento médico.
+1. [Entre na sua conta](/getting-started/first-run).
+2. A pressão arterial é um acompanhamento em [Saúde](/domains/health). Digite as medições que você quer guardar; uma segunda medição no mesmo dia substitui a primeira.
+3. Adicione seus medicamentos com os horários. Para receber um aviso na caixa de entrada do LifeWell, marque *Quero lembretes deste medicamento* no medicamento: [a opção começa desativada](/features/reminders).
+4. Você cuida do seu pai ou da sua mãe? Escreva o nome no título do compromisso, e o check-up dessa pessoa fica claro no seu [calendário](/features/calendar-and-appointments).
+5. Mantenha o Elfie se são as moedas que fazem você continuar. O LifeWell não é aconselhamento médico.
 
 ## Elfie ao lado do LifeWell
 
 | Recurso | LifeWell | Elfie |
 |---|---|---|
-| Medicamentos, condições e resultados guardados | Sim | Parcialmente (<a href="https://www.elfie.co/" target="_blank" rel="noopener noreferrer nofollow">página oficial</a>) |
-| Plano gratuito permanente | Sim | Sim (<a href="https://www.elfie.co/" target="_blank" rel="noopener noreferrer nofollow">página oficial</a>) |
-| Um plano para a família | Sim | Parcialmente (<a href="https://www.elfie.co/" target="_blank" rel="noopener noreferrer nofollow">página oficial</a>) |
+| Guarda medicamentos, condições e resultados | Sim | Em parte (<a href="https://www.elfie.co/" target="_blank" rel="noopener noreferrer nofollow">página do produto</a>) |
+| Um plano grátis que continua grátis | Sim | Sim (<a href="https://www.elfie.co/" target="_blank" rel="noopener noreferrer nofollow">página do produto</a>) |
+| Um plano para a família | Sim | Em parte (<a href="https://www.elfie.co/" target="_blank" rel="noopener noreferrer nofollow">página do produto</a>) |
 
-A página inicial do Elfie não mencionava registro por pessoa, árvore genealógica, memórias, entrada por voz, links de compartilhamento, compromissos, notas, download dos seus dados nem aplicativo Android.
+A página inicial do Elfie não mencionava um registro por pessoa, uma árvore genealógica, memórias, registro por voz, links de compartilhamento, compromissos, notas, o download dos seus dados ou um aplicativo Android.
 
 ## Preço
 
 | Plano | Preço | Fonte |
 |---|---|---|
-| Elfie | Gratuito para todos os usuários e familiares | <a href="https://www.elfie.co/" target="_blank" rel="noopener noreferrer nofollow">página oficial</a> |
+| Elfie | Grátis (para todos os usuários e familiares) | <a href="https://www.elfie.co/" target="_blank" rel="noopener noreferrer nofollow">página do produto</a> |
 
-Veja os planos do LifeWell na [página de planos](https://lifewellapp.com/plans).
+Os planos do LifeWell: a [página de planos](https://lifewellapp.com/plans).
 
-Fonte: <a href="https://www.elfie.co/" target="_blank" rel="noopener noreferrer nofollow">site do Elfie</a>.
+Na fonte: <a href="https://www.elfie.co/" target="_blank" rel="noopener noreferrer nofollow">site do Elfie</a>.

@@ -3,13 +3,13 @@
     "message": "Publicado el {published_date}"
   },
   "docs.feed.title": {
-    "message": "Novedades"
+    "message": "Canal RSS"
   },
   "docs.feed.meta.description": {
-    "message": "Todas las entradas del blog de la documentación de LifeWell, de la más reciente a la más antigua, con enlaces RSS y Atom para tu lector y un breve resumen de cada una."
+    "message": "Todas las publicaciones del blog de la documentación de LifeWell, de la más reciente a la más antigua, con enlaces RSS y Atom y un resumen de cada una."
   },
   "docs.feed.intro": {
-    "message": "Todas las publicaciones del blog de documentación de LifeWell, de la más reciente a la más antigua."
+    "message": "Todas las publicaciones del blog de la documentación de LifeWell, de la más reciente a la más antigua."
   },
   "docs.feed.rss.heading": {
     "message": "Sigue las novedades por RSS"
@@ -48,7 +48,7 @@
     "message": "Mapa del sitio"
   },
   "docs.sitemap.meta.description": {
-    "message": "Todas las páginas de la documentación de LifeWell en un solo lugar, agrupadas y con búsqueda: primeros pasos, las siete áreas, funciones, tu información, planes e historial de cambios."
+    "message": "Todas las páginas de la documentación de LifeWell, agrupadas y con búsqueda: primeros pasos, las siete áreas, funciones, tus datos, planes y cambios."
   },
   "docs.sitemap.intro": {
     "message": "Todas las páginas de la documentación de LifeWell, agrupadas y con búsqueda."
@@ -84,7 +84,11 @@
     "message": "llms.txt"
   },
   "docs.sitemap.file.llms.hint": {
-    "message": "Un resumen de la documentación en texto sencillo, con un enlace a cada página."
+    "message": "Un resumen de la documentación en texto sencillo, con enlaces a las guías principales."
+  },
+  "docs.machine.openapi": {
+    "message": "Todas las rutas de la API, para las herramientas que las leen",
+    "description": "In llms.txt, beside the link to the file that describes the API"
   },
   "docs.sitemap.search.label": {
     "message": "Buscar páginas"
@@ -114,7 +118,7 @@
     "message": "Borrar búsqueda"
   },
   "theme.ErrorPageContent.title": {
-    "message": "La página dejó de funcionar.",
+    "message": "Esta página dejó de funcionar.",
     "description": "The title of the fallback page when the page crashed"
   },
   "theme.BackToTopButton.buttonAriaLabel": {
@@ -122,11 +126,11 @@
     "description": "The ARIA label for the back to top button"
   },
   "theme.blog.archive.title": {
-    "message": "Todas las entradas de la documentación de LifeWell",
+    "message": "Todas las publicaciones de la documentación de LifeWell",
     "description": "The page & hero title of the blog archive page"
   },
   "theme.blog.archive.description": {
-    "message": "Todas las entradas del blog de la documentación de LifeWell, por año de la más reciente a la más antigua, desde las notas de versión hasta la reescritura de la documentación para la 3.0.0.",
+    "message": "Las publicaciones del blog de la documentación de LifeWell, por año y de la más reciente a la más antigua: notas de versión y la reescritura para la 3.0.0.",
     "description": "The page & hero description of the blog archive page"
   },
   "theme.blog.paginator.navAriaLabel": {
@@ -499,28 +503,28 @@
     "message": "Creado por Ahsan Mahmood"
   },
   "about.description": {
-    "message": "Por qué Ahsan Mahmood creó LifeWell, los hitos fechados que lo trajeron hasta aquí, cómo está construido y dónde ver su otro trabajo con Zaions y en aoneahsan.com."
+    "message": "Por qué Ahsan Mahmood creó LifeWell, los hitos que lo trajeron hasta aquí, cómo está hecho y dónde ver sus demás proyectos en Zaions y en aoneahsan.com."
   },
   "about.kicker": {
     "message": "Acerca del desarrollador"
   },
   "about.lede": {
-    "message": "Ahsan creó LifeWell después de escuchar a sus padres contar las historias de sus vidas. Quería conservar esos momentos en un lugar al que la familia pudiera volver."
+    "message": "Ahsan creó LifeWell después de escuchar a sus padres contar las historias de sus vidas. Quería conservar esos momentos en un lugar al que una familia pudiera volver."
   },
   "about.portfolio": {
-    "message": "Visita el portafolio de Ahsan"
+    "message": "Visitar el portafolio de Ahsan"
   },
   "about.zaions": {
-    "message": "Visita Zaions"
+    "message": "Visitar Zaions"
   },
   "about.why.heading": {
     "message": "¿Por qué creó LifeWell?"
   },
   "about.why.first": {
-    "message": "Su padre le contaba historias. Su madre también. Ahsan quería conservar esas conversaciones y a las personas detrás de ellas. De ese deseo nació LifeWell: un lugar para las relaciones, los recuerdos y las cosas cotidianas que los acompañan."
+    "message": "Su padre le contaba historias. Su madre también. Ahsan quería conservar aquellas conversaciones y a las personas detrás de ellas. De ese deseo nació LifeWell: un lugar para las relaciones, los recuerdos y las cosas cotidianas que los acompañan."
   },
   "about.why.second": {
-    "message": "La visión más amplia es un regalo que pueda pasar de una generación a otra. Algunas partes de esa visión siguen en construcción. Hoy, la aplicación guarda un registro al que puedes volver y te deja decidir qué compartes."
+    "message": "La visión más amplia es un regalo que pueda pasar de una generación a otra. Algunas partes aún se están construyendo. Hoy la aplicación guarda un registro al que puedes volver, con opciones para compartir bajo tu control."
   },
   "about.timeline.heading": {
     "message": "¿Cómo llegó hasta aquí?"
@@ -529,46 +533,43 @@
     "message": "25 de agosto de 2025"
   },
   "about.timeline.2025.event": {
-    "message": "el primer commit del repositorio de la aplicación LifeWell."
+    "message": "el primer cambio registrado en el repositorio de la aplicación LifeWell."
   },
   "about.timeline.2026_09.date": {
     "message": "19 de septiembre de 2026"
   },
   "about.timeline.2026_09.event": {
-    "message": "se comprobó que la aplicación web reconstruida funcionaba en producción con su versión compilada."
+    "message": "se comprobó que la nueva aplicación web, ya en línea, era la misma que se había compilado."
   },
   "about.timeline.2026_10.date": {
     "message": "25 de octubre de 2026"
   },
   "about.timeline.2026_10.event": {
-    "message": "el propietario confirmó que la versión 3.25.0 estaba publicada en Google Play."
+    "message": "el propietario confirmó que la versión 3.25.0 estaba disponible en Google Play."
   },
   "about.timeline.2026_11.date": {
     "message": "20 de noviembre de 2026"
   },
   "about.timeline.2026_11.event": {
-    "message": "las versiones publicadas de la web, Android y la documentación se reunieron en Consigue LifeWell."
+    "message": "las rutas publicadas para web, Android y documentación se reunieron en “Obtén LifeWell”."
   },
   "about.build.heading": {
-    "message": "¿Cómo está hecha?"
+    "message": "¿Cómo está hecho?"
   },
   "about.build.body": {
-    "message": "LifeWell es una aplicación de React y TypeScript para la web y Android. Si activas el registro sin conexión, unas pocas entradas rápidas pueden esperar en tu dispositivo hasta que vuelva la conexión. Tú decides qué compartir, elemento por elemento, y puedes exportar tu registro."
+    "message": "LifeWell es una aplicación de React y TypeScript para la web y Android. Con el registro sin conexión activado, unas pocas entradas rápidas pueden esperar en tu dispositivo hasta que vuelva la conexión. Tú decides qué compartir, una cosa a la vez, y siempre puedes exportar tu registro, porque es tuyo."
   },
   "about.other.heading": {
-    "message": "¿Dónde puedes encontrar los otros proyectos?"
+    "message": "¿Dónde puedes encontrar los demás proyectos?"
   },
   "about.other.ecosystem": {
     "message": "Conoce los otros productos de Zaions"
   },
   "about.other.projects": {
-    "message": "Los proyectos de Ahsan"
+    "message": "los proyectos de Ahsan"
   },
   "about.contact.heading": {
-    "message": "¿Cómo puedes contactar al equipo?"
-  },
-  "about.contact.prefix": {
-    "message": "Usa"
+    "message": "¿Cómo puedes contactar con el equipo?"
   },
   "about.contact.link": {
     "message": "la página de contacto de LifeWell"
@@ -580,7 +581,7 @@
     "message": "Las personas y los momentos de tu vida, guardados en un solo lugar."
   },
   "about.aside.link": {
-    "message": "Acerca de LifeWell"
+    "message": "Sobre LifeWell"
   },
   "apps.web.title": {
     "message": "En tu navegador"
@@ -595,10 +596,10 @@
     "message": "En tu teléfono Android"
   },
   "apps.android.text": {
-    "message": "Anota un momento o consulta el registro de alguien desde tu bolsillo. La misma cuenta, sincronizada con la aplicación web."
+    "message": "Anota un momento o mira cómo está alguien desde tu bolsillo. La misma cuenta, sincronizada con la aplicación web."
   },
   "apps.android.cta": {
-    "message": "Consíguelo en Google Play"
+    "message": "Descargar en Google Play"
   },
   "apps.docs.title": {
     "message": "Esta documentación"
@@ -610,10 +611,10 @@
     "message": "Leer la documentación"
   },
   "apps.title": {
-    "message": "Consigue LifeWell"
+    "message": "Obtén LifeWell"
   },
   "apps.description": {
-    "message": "Todos los lugares donde LifeWell está disponible hoy: la app web en cualquier navegador actual, la app de Android en Google Play y esta documentación en diez idiomas."
+    "message": "Todos los lugares donde LifeWell está disponible hoy: la aplicación web, la aplicación para Android en Google Play y esta documentación, en diez idiomas."
   },
   "apps.intro": {
     "message": "Una cuenta, estés donde estés. Empieza en la web, llévala en el teléfono y ten estas guías a una pestaña de distancia."
@@ -633,11 +634,8 @@
   "home.all_apps": {
     "message": "Todas las aplicaciones →"
   },
-  "home.built_by": {
-    "message": "Creado y mantenido por"
-  },
   "home.team": {
-    "message": "el equipo LifeWell"
+    "message": "el equipo de LifeWell"
   },
   "home.licence": {
     "message": "Documentación bajo licencia CC BY 4.0."
@@ -646,7 +644,7 @@
     "message": "Las personas y los momentos de tu vida"
   },
   "home.description": {
-    "message": "Documentación pública de LifeWell, que guarda las personas y los momentos de tu vida en un solo lugar: familia, amigos, recuerdos y planes, en la web y en Android."
+    "message": "Guías públicas de LifeWell, que reúne a las personas y los momentos de tu vida en un solo lugar: familia, amigos, recuerdos y planes, en la web y Android."
   },
   "home.start.intro.label": {
     "message": "Qué es LifeWell"
@@ -667,10 +665,10 @@
     "message": "el mismo registro, desde Google Play."
   },
   "home.start.firstRun.label": {
-    "message": "El primer inicio"
+    "message": "El primer uso"
   },
   "home.start.firstRun.line": {
-    "message": "cinco pasos cortos, casi todos opcionales."
+    "message": "seis pasos cortos, ninguno obligatorio."
   },
   "home.popular.people.label": {
     "message": "Personas"
@@ -682,7 +680,7 @@
     "message": "Recuerdos"
   },
   "home.popular.memories.line": {
-    "message": "fotos, álbumes y leyendas, con los archivos en tu propio Google Drive."
+    "message": "fotos, descripciones y páginas del álbum de recortes, con los archivos en tu propio Google Drive."
   },
   "home.popular.everyday.label": {
     "message": "Día a día"
@@ -700,10 +698,10 @@
     "message": "Exportar una copia"
   },
   "home.popular.export.line": {
-    "message": "JSON, CSV o un resumen en PDF, con un tope de 5.000 filas por tabla."
+    "message": "JSON, CSV o un resumen en PDF, con un máximo de 5000 filas por tabla."
   },
   "home.popular.delete.label": {
-    "message": "Borrar tu registro"
+    "message": "Eliminar tu registro"
   },
   "home.popular.delete.line": {
     "message": "la cuenta entera, o un área mientras el resto se queda."
@@ -712,13 +710,13 @@
     "message": "Dónde vive tu registro"
   },
   "home.popular.where.line": {
-    "message": "la base de datos, tu Google Drive y el dispositivo, nombrados con claridad."
+    "message": "la base de datos, tu Google Drive, nuestro propio almacenamiento y el dispositivo, dicho con claridad."
   },
   "home.popular.privacy.label": {
     "message": "Privacidad y seguridad"
   },
   "home.popular.privacy.line": {
-    "message": "qué sale de tu dispositivo, y las afirmaciones que LifeWell no hace."
+    "message": "qué sale de tu dispositivo, y lo que LifeWell no afirma."
   },
   "home.popular.offline.label": {
     "message": "Sin conexión y sincronización"
@@ -730,52 +728,52 @@
     "message": "Planes"
   },
   "home.popular.plans.line": {
-    "message": "Gratis, Pro y Familia, con precios en dólares estadounidenses."
+    "message": "Free, Pro y Family, con precios en dólares estadounidenses."
   },
   "home.popular.feeds.label": {
-    "message": "Feeds de calendario"
+    "message": "Calendarios compartidos"
   },
   "home.popular.feeds.line": {
-    "message": "un feed de solo lectura para Google Calendar, Apple Calendar u Outlook."
+    "message": "un calendario de solo lectura para Google Calendar, Apple Calendar u Outlook."
   },
   "home.popular.compare.label": {
-    "message": "Venir de otra app"
+    "message": "Pasar desde otra aplicación"
   },
   "home.popular.compare.line": {
-    "message": "guías fechadas para los productos de árbol genealógico, organización e historial de salud que la gente deja."
+    "message": "guías con fecha para los productos de árbol familiar, organización y registro de salud que la gente deja."
   },
   "home.faq.account.q": {
     "message": "¿Necesito una cuenta para leer estas guías?"
   },
   "home.faq.account.a": {
-    "message": "No. Cada página aquí es pública. Solo necesitas una cuenta para usar LifeWell, y es un inicio de sesión con Google en la web o en la app de Android."
+    "message": "No. Todas estas páginas son públicas. Solo necesitas una cuenta para usar LifeWell, y es un inicio de sesión con Google en la web o en la aplicación para Android."
   },
   "home.faq.health.q": {
-    "message": "¿LifeWell es una app de seguimiento de salud?"
+    "message": "¿LifeWell es una aplicación de seguimiento de la salud?"
   },
   "home.faq.health.a": {
-    "message": "No. Empieza contigo y con las personas de tu vida. La salud es una de siete áreas, disponible si la quieres, y LifeWell no diagnostica nada ni da consejo médico."
+    "message": "No. Empieza contigo y con las personas de tu vida. La salud es una de las siete áreas, disponible si la quieres, y LifeWell no diagnostica nada ni ofrece consejo médico."
   },
   "home.faq.cost.q": {
     "message": "¿Cuánto cuesta LifeWell?"
   },
   "home.faq.cost.a": {
-    "message": "Gratis es permanente. Pro y Familia son planes de pago con precios en dólares estadounidenses, mensuales o anuales, y la guía de planes enumera lo que incluye cada uno."
+    "message": "Free es permanente. Pro y Family son planes de pago con precios en dólares estadounidenses, al mes o al año, y la guía de planes enumera lo que incluye cada uno."
   },
   "home.faq.export.q": {
-    "message": "¿Puedo sacar mi registro?"
+    "message": "¿Puedo llevarme mi registro?"
   },
   "home.faq.export.a": {
-    "message": "Sí. Exporta un rango de fechas en JSON o CSV, o genera un resumen en PDF. Cada tabla tiene un tope de 5.000 filas por exportación, así que un historial largo puede necesitar más de una."
+    "message": "Sí. Exporta el intervalo de fechas que elijas en JSON o CSV, o crea un resumen en PDF. Cada tabla tiene un máximo de 5000 filas por exportación, así que un historial largo puede necesitar más de una."
   },
   "home.faq.iphone.q": {
-    "message": "¿Hay app para iPhone?"
+    "message": "¿Hay una aplicación para iPhone?"
   },
   "home.faq.iphone.a": {
-    "message": "No. LifeWell funciona en un navegador web actual y como app de Android en Google Play."
+    "message": "No. LifeWell funciona en un navegador web actual y como aplicación para Android en Google Play."
   },
   "home.faq.mistake.q": {
-    "message": "¿Dónde informo de un error en una guía?"
+    "message": "¿Dónde aviso de un error en una guía?"
   },
   "home.faq.mistake.a": {
     "message": "Escribe desde la página de contacto del sitio de LifeWell. Cada guía enlaza además a su propio código en GitHub, donde se puede editar el texto."
@@ -784,16 +782,16 @@
     "message": "Para qué sirven estas guías"
   },
   "home.intro.p1": {
-    "message": "Estas son las guías públicas de LifeWell, una app en la web y Android para guardar en un solo lugar a las personas y los momentos de tu vida. LifeWell empieza contigo y con las personas que importan, da a cada una su página y guarda fotos, notas y citas con las personas y los días a los que pertenecen. El bienestar, la mente y las etapas de la vida están alrededor para quien los quiera."
+    "message": "Estas son las guías públicas de LifeWell, una aplicación para la web y Android que reúne en un solo lugar a las personas y los momentos de tu vida. LifeWell empieza contigo y con las personas que importan, le da a cada una su página y guarda las fotos, las notas y las citas con las personas y los días a los que pertenecen. El bienestar, la mente y las etapas de la vida están alrededor para quien los quiera."
   },
   "home.intro.p2": {
-    "message": "Las guías están escritas para tres tipos de lector. Si eres nuevo, te llevan desde el inicio de sesión hasta tu primera persona y tu primer recuerdo. Si ya llevas un registro, explican cada una de las siete áreas, qué muestra de verdad un enlace compartido y cómo funcionan la exportación y el borrado, con sus límites. Si desarrollas software, las páginas para desarrolladores cubren los feeds de calendario, la API, los webhooks y el servidor MCP."
+    "message": "Las guías están escritas para tres tipos de lector. Si acabas de llegar, te llevan desde el inicio de sesión hasta tu primera persona y tu primer recuerdo. Si ya llevas un registro, explican cada una de las siete áreas, qué muestra de verdad un enlace compartido y cómo funcionan la exportación y la eliminación, con sus límites. Si desarrollas software, las páginas para desarrolladores explican los calendarios compartidos, la API, los webhooks y el servidor MCP."
   },
   "home.intro.p3": {
-    "message": "Nada de esto necesita una cuenta. Cada guía dice lo que LifeWell hace y también lo que no hace, y cada una muestra la fecha de su último cambio. Cuando una guía y la app no coinciden, la app tiene razón y la guía se equivoca."
+    "message": "Nada de esto necesita una cuenta. Cada guía dice lo que LifeWell hace y también lo que no hace, y cada una muestra la fecha de su último cambio. Cuando una guía y la aplicación no coinciden, la aplicación tiene razón y la guía se equivoca."
   },
   "home.links.app": {
-    "message": "Ir a la app LifeWell"
+    "message": "Ir a la aplicación LifeWell"
   },
   "home.links.plans": {
     "message": "Planes y precios de LifeWell"
@@ -805,7 +803,7 @@
     "message": "Empieza aquí"
   },
   "home.popular.title": {
-    "message": "Guías más leídas"
+    "message": "Guías populares"
   },
   "home.faq.title": {
     "message": "Preguntas sobre esta documentación"
@@ -829,16 +827,16 @@
     "message": "Productos de Zaions"
   },
   "ecosystem.meta": {
-    "message": "Los otros productos que Ahsan Mahmood crea en Zaions, desde juegos y mensajería hasta herramientas de limpieza y paquetes para desarrolladores, cada uno con su enlace."
+    "message": "Los demás productos que Ahsan Mahmood crea en Zaions, de juegos y mensajería a herramientas de limpieza y paquetes para desarrolladores, con su enlace."
   },
   "ecosystem.kicker": {
-    "message": "Otros lugares"
+    "message": "Otros espacios"
   },
   "ecosystem.showcase": {
     "message": "Más de Zaions"
   },
   "ecosystem.intro": {
-    "message": "Ahsan Mahmood crea otros productos además de LifeWell. Cada uno tiene su propio propósito. Encuentra el que buscabas o mira los demás."
+    "message": "LifeWell no es lo único que hace Ahsan Mahmood. Cada uno de estos productos de Zaions tiene su propia tarea. Busca el que necesitas o echa un vistazo."
   },
   "ecosystem.all": {
     "message": "Ver todos los productos de Zaions"
@@ -865,7 +863,7 @@
     "message": "Documentación de LifeWell"
   },
   "ecosystem.choose_view": {
-    "message": "Elige una vista"
+    "message": "Elegir vista"
   },
   "ecosystem.view.grid": {
     "message": "Cuadrícula"
@@ -922,10 +920,10 @@
     "message": "Documentación de LifeWell"
   },
   "home.tagline": {
-    "message": "Guarda a las personas y los momentos de tu vida en un solo lugar, junto a todo lo que los rodea."
+    "message": "Reúne a las personas y los momentos de tu vida en un solo lugar, con todo lo que los rodea."
   },
   "site.description": {
-    "message": "Documentación pública de LifeWell, que guarda en un solo lugar a las personas y los momentos de tu vida: familiares y amistades, lo que sabes de ellos, tus recuerdos y planes, con el bienestar, la mente y las etapas de la vida alrededor. Escrita por el equipo LifeWell."
+    "message": "Documentación pública de LifeWell, que reúne a las personas y los momentos de tu vida en un solo lugar: tu familia y tus amigos, lo que sabes de ellos, tus recuerdos y tus planes, con el bienestar, la mente y las etapas de la vida alrededor. Escrita por el equipo de LifeWell."
   },
   "apps.web.name": {
     "message": "Aplicación web de LifeWell"
@@ -937,7 +935,7 @@
     "message": "Aplicación web"
   },
   "ecosystem.category.developer": {
-    "message": "Desarrollador"
+    "message": "Para desarrolladores"
   },
   "ecosystem.category.mobile_app": {
     "message": "Aplicación móvil"
@@ -955,16 +953,16 @@
     "message": "Aplicación web y paquete"
   },
   "ecosystem.category.browser_extension": {
-    "message": "Extensión para navegador"
+    "message": "Extensión de navegador"
   },
   "ecosystem.platform.chrome_web_store": {
     "message": "Chrome Web Store (extensiones)"
   },
   "site.keywords": {
-    "message": "LifeWell, Ahsan Mahmood, aoneahsan, Zaions, árbol familiar, personas, recuerdos, familia y amistades, notas, calendario, bienestar, aplicación Android"
+    "message": "LifeWell, Ahsan Mahmood, aoneahsan, Zaions, árbol familiar, personas, recuerdos, familia y amistades, notas, calendario, bienestar, aplicación para Android"
   },
   "home.definition": {
-    "message": "LifeWell guarda a las personas y los momentos de tu vida en un solo lugar. Estas son sus guías públicas, para la app web y la app de Android, y se leen sin cuenta."
+    "message": "LifeWell reúne a las personas y los momentos de tu vida en un solo lugar. Estas son sus guías públicas, para la aplicación web y la aplicación para Android, y se leen gratis y sin cuenta."
   },
   "home.guide.first-hour.title": {
     "message": "Tu primera hora, con la guía de cada paso"
@@ -973,40 +971,40 @@
     "message": "El orden que sigue la mayoría el primer día. Cada paso nombra la guía que lo explica, así que puedes parar en cualquier punto y volver después."
   },
   "home.guide.first-hour.signIn.label": {
-    "message": "Entra con Google"
+    "message": "Inicia sesión con Google"
   },
   "home.guide.first-hour.signIn.body": {
-    "message": "Abre la app en un navegador actual o instálala desde Google Play. Google es la única forma de entrar, así que no hay contraseña que elegir ni ninguna que LifeWell deba guardar."
+    "message": "Abre la aplicación en un navegador actual o instálala desde Google Play. Google es la única forma de entrar, así que no hay contraseña que elegir ni ninguna que LifeWell deba guardar."
   },
   "home.guide.first-hour.setup.label": {
-    "message": "Responde los cinco pasos de configuración"
+    "message": "Completa los seis pasos de la configuración inicial"
   },
   "home.guide.first-hour.setup.body": {
-    "message": "Una bienvenida, unas palabras sobre ti, las áreas que quieres, los recordatorios que podrías permitir, y listo. Casi todos los pasos se pueden saltar y cualquier respuesta se cambia después."
+    "message": "Una bienvenida, unas palabras sobre ti, tu número de teléfono, las áreas que quieres, los recordatorios que quizá permitas, y listo. Ninguno es obligatorio, y todas las respuestas se pueden cambiar después."
   },
   "home.guide.first-hour.person.label": {
     "message": "Añade a una persona"
   },
   "home.guide.first-hour.person.body": {
-    "message": "Basta con un nombre y la relación que tiene contigo. Importar contactos trae solo los nombres, y añadir a alguien nunca le avisa."
+    "message": "Basta con un nombre y el lugar que ocupa en tu vida. Importar contactos trae solo los nombres, y la persona que añades nunca recibe un aviso por ello."
   },
   "home.guide.first-hour.memory.label": {
     "message": "Guarda un recuerdo"
   },
   "home.guide.first-hour.memory.body": {
-    "message": "Escribe lo que pasó, con la fecha y las personas que estaban. Conecta Google Drive antes de adjuntar una foto, porque el archivo va a tu propio Drive."
+    "message": "Escribe lo que pasó, con la fecha y el lugar. Conecta Google Drive antes de adjuntar una foto, porque el archivo va a tu propio Drive."
   },
   "home.guide.first-hour.tour.label": {
     "message": "Haz el recorrido, si quieres"
   },
   "home.guide.first-hour.tour.body": {
-    "message": "Las páginas importantes traen un recorrido corto que puedes empezar, saltar o cerrar. La página de recorrido guiado muestra lo mismo con pantallas reales."
+    "message": "Las páginas importantes tienen un recorrido breve que puedes empezar, omitir o cerrar. La página Cómo funciona LifeWell muestra lo mismo con pantallas reales."
   },
   "home.guide.first-hour.copy.label": {
     "message": "Llévate una primera copia"
   },
   "home.guide.first-hour.copy.body": {
-    "message": "Exporta un rango de fechas en JSON o CSV, o genera un resumen en PDF, para saber desde el primer día que tu registro se va contigo."
+    "message": "Exporta un intervalo de fechas en JSON o CSV, o crea un resumen en PDF, para saber desde el primer día que tu registro se va contigo."
   },
   "home.guide.sections.title": {
     "message": "Cómo están ordenadas las guías"
@@ -1018,7 +1016,7 @@
     "message": "Primeros pasos"
   },
   "home.guide.sections.start.body": {
-    "message": "Entrar en la web y en Android, el primer inicio y los recorridos. Se leen una vez y ya no hacen falta."
+    "message": "Iniciar sesión en la web y en Android, el primer uso y los recorridos. Se leen una vez y ya no hacen falta."
   },
   "home.guide.sections.domains.label": {
     "message": "Las siete áreas"
@@ -1030,7 +1028,7 @@
     "message": "Funciones"
   },
   "home.guide.sections.features.body": {
-    "message": "Las herramientas que cruzan áreas: el calendario y las citas, los recordatorios, la búsqueda, los mapas, la lista de la compra y las invitaciones."
+    "message": "Las herramientas que sirven a varias áreas: el calendario y las citas, los recordatorios, la búsqueda, los mapas, la lista de compras y las invitaciones."
   },
   "home.guide.sections.concepts.label": {
     "message": "Conceptos"
@@ -1042,64 +1040,64 @@
     "message": "Tus datos"
   },
   "home.guide.sections.data.body": {
-    "message": "Dónde se guarda cada tipo de registro, cómo exportarlo y qué se elimina al borrar un área o la cuenta entera."
+    "message": "Dónde se guarda cada tipo de registro, cómo exportarlo y qué se quita al eliminar un área o la cuenta entera."
   },
   "home.guide.sections.plans.label": {
     "message": "Planes y plataformas"
   },
   "home.guide.sections.plans.body": {
-    "message": "Gratis, Pro y Familia con cada límite por escrito, y qué funciona en la web, en Android y dónde no hay app."
+    "message": "Free, Pro y Family, con cada límite por escrito, y qué funciona en la web, en Android y dónde no hay aplicación."
   },
   "home.guide.sections.developers.label": {
     "message": "Desarrolladores"
   },
   "home.guide.sections.developers.body": {
-    "message": "La API, las claves de acceso, los webhooks, los feeds de calendario y el servidor MCP para Claude y ChatGPT, cada uno con sus límites."
+    "message": "La API, las claves de acceso, los webhooks, los calendarios compartidos y el servidor MCP para Claude y ChatGPT, cada uno con sus límites."
   },
   "home.guide.sections.compare.label": {
-    "message": "Comparativas"
+    "message": "Comparaciones"
   },
   "home.guide.sections.compare.body": {
-    "message": "Páginas con fecha sobre cómo queda LifeWell junto a las apps que la gente ya usa, con fuentes y los casos en que la otra app te conviene más."
+    "message": "Páginas con fecha sobre cómo queda LifeWell junto a las aplicaciones que la gente ya usa, con fuentes y los casos en que la otra aplicación te conviene más."
   },
   "home.guide.areas.title": {
     "message": "Las siete áreas, en breve"
   },
   "home.guide.areas.lede": {
-    "message": "Seis tienen un interruptor en los ajustes. Compartir no tiene, porque lo que has mostrado a otras personas debe seguir a tu vista."
+    "message": "Seis tienen un interruptor en Ajustes. Compartir no lo tiene, porque lo que has mostrado a otras personas debe seguir a tu vista."
   },
   "home.guide.areas.people.label": {
     "message": "Personas"
   },
   "home.guide.areas.people.body": {
-    "message": "Primero tú, luego las personas que importan, cada una con una página para lo que te contó y lo que le gusta. El árbol familiar y el árbol de trabajo salen de las relaciones que introduces; ninguno busca parientes."
+    "message": "Primero tú, luego las personas que importan, cada una con una página para lo que te contó y lo que le gusta. El árbol familiar y el árbol laboral se dibujan con las relaciones que añades; ninguno busca parientes."
   },
   "home.guide.areas.memories.label": {
     "message": "Recuerdos"
   },
   "home.guide.areas.memories.body": {
-    "message": "Entradas con fecha, con tus palabras, las personas y el lugar. Fotos y vídeos quedan en tu Google Drive con un permiso que solo llega a los archivos creados por LifeWell."
+    "message": "Entradas con fecha, con tus palabras, el lugar y las personas que etiquetas en una foto. Las fotos y los videos viven en tu Google Drive, con un permiso que solo alcanza los archivos creados por LifeWell."
   },
   "home.guide.areas.everyday.label": {
-    "message": "Vida diaria"
+    "message": "Día a día"
   },
   "home.guide.areas.everyday.body": {
-    "message": "Un calendario para las fechas que ya están en tu registro, citas que guardan tus preguntas, notas en carpetas de un nivel, recordatorios y una lista de la compra."
+    "message": "Un calendario para las fechas que ya están en tu registro, citas que guardan tus preguntas, notas en carpetas de un nivel, recordatorios y una lista de compras."
   },
   "home.guide.areas.sharing.label": {
     "message": "Compartir"
   },
   "home.guide.areas.sharing.body": {
-    "message": "Una conexión entre dos cuentas no lleva nada hasta que eliges algo. Un enlace puede llevar un registro de seguimiento, tus medicinas o un árbol, y cada cosa compartida tiene su propio botón Revocar."
+    "message": "Una conexión entre dos cuentas no lleva nada hasta que eliges qué compartir. Un enlace puede llevar un seguimiento, tus medicamentos o un árbol, y cada enlace tiene su propio Revocar."
   },
   "home.guide.areas.health.label": {
     "message": "Salud"
   },
   "home.guide.areas.health.body": {
-    "message": "Lecturas que introduces tú, medicinas con avisos en la bandeja de entrada, agua y comida. Un rango de referencia que fijes puede ir junto a una lectura; la app nunca decide si un resultado es seguro."
+    "message": "Mediciones que anotas tú, medicamentos con avisos en la bandeja de entrada, agua y comida. Un objetivo que fijes puede ir junto a un seguimiento; la aplicación nunca decide si un resultado es seguro."
   },
   "home.guide.areas.mind.label": {
-    "message": "Bienestar emocional"
+    "message": "Mente"
   },
   "home.guide.areas.mind.body": {
     "message": "El ánimo en cinco palabras sencillas, un diario, gratitud, sesiones de respiración y el sueño. Los días vacíos se quedan vacíos y no te cuestan nada."
@@ -1108,10 +1106,10 @@
     "message": "Etapas de la vida"
   },
   "home.guide.areas.stages.body": {
-    "message": "Fechas del ciclo con una estimación que puede fallar si los ciclos varían, el embarazo semana a semana, y las tomas, el sueño, los pañales y el crecimiento del bebé junto a las curvas de referencia de la OMS."
+    "message": "Fechas del ciclo, con una estimación que puede fallar cuando los ciclos varían, y las tomas, el sueño, los pañales y el crecimiento de un bebé junto a las curvas de referencia de la OMS."
   },
   "home.guide.platforms.title": {
-    "message": "La app web y la app de Android"
+    "message": "La aplicación web y la aplicación para Android"
   },
   "home.guide.platforms.lede": {
     "message": "Son la misma aplicación, con la misma cuenta y el mismo registro. Algunas cosas cambian porque un teléfono puede hacer lo que una pestaña del navegador no puede."
@@ -1120,61 +1118,61 @@
     "message": "En la web"
   },
   "home.guide.platforms.web.body": {
-    "message": "Versiones actuales de Chrome, Edge, Firefox y Safari. Un navegador demasiado antiguo lo dice en la pantalla de inicio en lugar de mostrar algo roto."
+    "message": "Versiones actuales de Chrome, Edge, Firefox y Safari. La aplicación necesita JavaScript; sus páginas públicas se pueden leer sin él."
   },
   "home.guide.platforms.android.label": {
     "message": "En Android"
   },
   "home.guide.platforms.android.body": {
-    "message": "Android 9 o posterior, desde Google Play. Un dispositivo por debajo no puede instalar la app, y Play oculta la ficha en lugar de explicar por qué."
+    "message": "Android 9 o posterior, desde Google Play. Un dispositivo con una versión anterior no puede instalar la aplicación, y Play oculta la ficha en lugar de explicar por qué."
   },
   "home.guide.platforms.reminders.label": {
-    "message": "Recordatorios con la app cerrada"
+    "message": "Recordatorios con la aplicación cerrada"
   },
   "home.guide.platforms.reminders.body": {
-    "message": "Android puede entregar un recordatorio que hayas programado aunque la app esté cerrada y el teléfono sin conexión. Una pestaña cerrada no puede, así que en la web los avisos de medicinas esperan en la bandeja de entrada."
+    "message": "Android puede entregar un recordatorio del calendario o de una pausa en el escritorio aunque la aplicación esté cerrada y el teléfono no tenga conexión. Una pestaña cerrada del navegador no puede. Los avisos de medicamentos esperan en la bandeja de entrada de LifeWell en los dos casos."
   },
   "home.guide.platforms.permissions.label": {
     "message": "Permisos en Android"
   },
   "home.guide.platforms.permissions.body": {
-    "message": "Cada uno se pide la primera vez que usas lo que lo necesita, nunca al abrir. Si rechazas el micrófono puedes seguir escribiendo; si rechazas la cámara puedes seguir eligiendo una foto."
+    "message": "Android pide cada uno la primera vez que usas algo que lo necesita, nunca al abrir la aplicación. Si rechazas el micrófono, todavía puedes escribir; si rechazas la cámara, todavía puedes elegir una foto."
   },
   "home.guide.record.title": {
     "message": "Dónde vive tu registro"
   },
   "home.guide.record.lede": {
-    "message": "Tres lugares guardan partes de él. Las guías de abajo nombran cada uno y dicen lo que LifeWell no afirma."
+    "message": "Cuatro lugares guardan partes de él. Las guías de abajo nombran cada uno y dicen qué no afirma LifeWell."
   },
   "home.guide.record.where.label": {
-    "message": "La base de datos, tu Drive y el dispositivo"
+    "message": "La base de datos, tu Drive, nuestro almacenamiento y el dispositivo"
   },
   "home.guide.record.where.body": {
-    "message": "Las entradas viven en la base de datos, cifradas en tránsito y en reposo por su proveedor y leídas como tú. Las fotos viven en tu propio Drive. El bloqueo de la app y algunos registros rápidos se quedan en el dispositivo. Nada de esto tiene cifrado de extremo a extremo."
+    "message": "Las entradas viven en la base de datos, cifradas en tránsito y en reposo por su proveedor, y se leen con tu identidad. Las fotos viven en tu propio Drive, y una grabación de Cuéntalo, en nuestro propio almacenamiento. El bloqueo de la aplicación y los registros rápidos que esperan una conexión se quedan en el dispositivo. Nada de esto tiene cifrado de extremo a extremo."
   },
   "home.guide.record.privacy.label": {
     "message": "Privacidad y seguridad"
   },
   "home.guide.record.privacy.body": {
-    "message": "Inicio de sesión solo con Google, inicio de sesión en dos pasos opcional, el bloqueo del dispositivo y sus límites, y los servicios que procesan algo, con su nombre."
+    "message": "Inicio de sesión solo con Google, verificación en dos pasos opcional, el bloqueo en el dispositivo y sus límites, y los servicios que procesan algo, con su nombre."
   },
   "home.guide.record.offline.label": {
     "message": "Sin conexión"
   },
   "home.guide.record.offline.body": {
-    "message": "Cuando se corta la conexión, un mensaje a pantalla completa sostiene la página. Con el registro sin conexión activado, algunas lecturas, días del ciclo y síntomas esperan en el dispositivo y se envían al volver; todo lo demás necesita el servicio."
+    "message": "Cuando se corta la conexión, un mensaje a pantalla completa ocupa la página. Con Seguir trabajando sin conexión activado, el agua, el estado de ánimo, los pasos, un día del ciclo y un episodio de una afección pueden esperar en el dispositivo y se envían cuando vuelve la conexión; todo lo demás necesita el servicio."
   },
   "home.guide.record.export.label": {
     "message": "Exportar"
   },
   "home.guide.record.export.body": {
-    "message": "Un rango de fechas elegido en JSON o CSV, o un resumen en PDF. Cada tabla llega como máximo a 5.000 filas por exportación, y el archivo lo indica cuando una tabla alcanza el límite."
+    "message": "El intervalo de fechas que elijas, en JSON o CSV, o un resumen en PDF. Cada tabla tiene un máximo de 5000 filas por exportación, y un archivo JSON nombra todas las tablas que lo alcanzaron."
   },
   "home.guide.record.delete.label": {
-    "message": "Borrar"
+    "message": "Eliminar"
   },
   "home.guide.record.delete.body": {
-    "message": "Elimina un área y conserva el resto, o borra la cuenta activa entera. Las copias de seguridad manuales cifradas pueden conservar una copia anterior hasta su rotación."
+    "message": "Quita un área y conserva el resto, o elimina la cuenta activa entera. Las copias de seguridad manuales cifradas pueden conservar una copia anterior hasta su rotación."
   },
   "home.guide.problems.title": {
     "message": "Si algo no funciona"
@@ -1186,37 +1184,37 @@
     "message": "Una foto no se adjunta"
   },
   "home.guide.problems.photo.body": {
-    "message": "Las fotos necesitan Google Drive conectado antes. Si la conexión se quitó en tu cuenta de Google, vuelve a conectarla desde la pantalla de recuerdos."
+    "message": "Para añadir fotos, Google Drive tiene que estar conectado antes. Si la conexión se quitó en tu cuenta de Google, vuelve a conectarla desde la página Recuerdos."
   },
   "home.guide.problems.feed.label": {
-    "message": "Falta una fecha en mi app de calendario"
+    "message": "Falta una fecha en mi aplicación de calendario"
   },
   "home.guide.problems.feed.body": {
-    "message": "Tu app de calendario decide cuándo consulta un feed, y Google Calendar puede tardar horas. Un cambio en LifeWell aparece allí en su siguiente consulta."
+    "message": "Tu aplicación de calendario decide cuándo consulta un calendario compartido, y Google Calendar puede tardar horas. Un cambio en LifeWell aparece allí en su siguiente consulta."
   },
   "home.guide.problems.link.label": {
     "message": "Un enlace compartido dejó de abrir"
   },
   "home.guide.problems.link.body": {
-    "message": "Un enlace funciona hasta que se termina. Búscalo en los controles para compartir, donde cada persona y cada cosa están en una sola lista con un Revocar al lado."
+    "message": "Un enlace termina el último día que le diste, o cuando lo revocas. Abre Enlaces, en Compartir: los que ya terminaron figuran ahí, con la fecha en que dejaron de funcionar."
   },
   "home.guide.problems.offline.label": {
-    "message": "La app dice que no hay conexión"
+    "message": "La aplicación dice que no hay conexión"
   },
   "home.guide.problems.offline.body": {
-    "message": "El mensaje se quita solo en cuanto una solicitud real vuelve a llegar a la app, y la página sigue sin recargarse."
+    "message": "El mensaje se quita solo en cuanto una solicitud real vuelve a llegar a la aplicación, y la página sigue sin recargarse."
   },
   "home.guide.problems.language.label": {
     "message": "El idioma o las unidades no son los correctos"
   },
   "home.guide.problems.language.body": {
-    "message": "El idioma y las unidades son ajustes separados. Cambia el idioma desde el menú de arriba de cualquier página, y las unidades en tu perfil."
+    "message": "El idioma y las unidades son ajustes separados. Cambia el idioma desde el menú de la parte superior de cualquier página, y las unidades en Ajustes, en Preferencias."
   },
   "home.guide.problems.export.label": {
     "message": "Una exportación parece corta"
   },
   "home.guide.problems.export.body": {
-    "message": "Una tabla se detiene en 5.000 filas por exportación. Exporta un rango de fechas más corto, o varios, para sacar completo un historial largo."
+    "message": "Una tabla se detiene en 5000 filas por exportación. Exporta un intervalo de fechas más corto, o varios, para sacar completo un historial largo."
   },
   "home.guide.problems.contact.label": {
     "message": "Otra cosa"
@@ -1231,7 +1229,7 @@
     "message": "Todos los planes tienen las siete áreas y entradas ilimitadas. Los precios están en dólares estadounidenses, al mes o al año, y los límites los aplica el servidor."
   },
   "home.guide.plans.free.label": {
-    "message": "Gratis"
+    "message": "Free"
   },
   "home.guide.plans.free.body": {
     "message": "Permanente, no es una prueba: 50 personas, 5 GB para fotos y archivos, exportar cuando quieras y compartir en solo lectura con un médico o un familiar."
@@ -1240,49 +1238,49 @@
     "message": "Pro"
   },
   "home.guide.plans.pro.body": {
-    "message": "9,99 $ al mes o 99,90 $ al año para una persona: personas ilimitadas, 50 GB y una copia de tu registro por correo cada semana."
+    "message": "$9.99 al mes o $99.90 al año para una persona: personas ilimitadas, 50 GB y una copia de tu registro preparada cada semana, con el enlace en un correo."
   },
   "home.guide.plans.family.label": {
-    "message": "Familia"
+    "message": "Family"
   },
   "home.guide.plans.family.body": {
-    "message": "8,99 $ por plaza al mes o 89,90 $ por plaza al año, desde tres plazas, con 200 GB entre todas. Cada plaza conserva su propio registro privado."
+    "message": "$8.99 por plaza al mes o $89.90 por plaza al año, desde tres plazas, con 200 GB entre todas. Cada plaza conserva su propio registro privado."
   },
   "home.guide.plans.paying.label": {
     "message": "Cómo se paga"
   },
   "home.guide.plans.paying.body": {
-    "message": "En la web el pago con tarjeta pasa por Polar como revendedor; LifeWell nunca ve el número de la tarjeta. Cuando la app de Android ofrece una suscripción, la gestiona Google Play."
+    "message": "En la web el pago con tarjeta pasa por Polar como revendedor; LifeWell nunca ve el número de la tarjeta. Donde la aplicación para Android ofrece una suscripción, la gestiona Google Play."
   },
   "home.guide.plans.stop.label": {
     "message": "Si dejas de pagar"
   },
   "home.guide.plans.stop.body": {
-    "message": "Tu registro se queda. Vuelves a los límites de Gratis, así que no se puede añadir nada nuevo por encima de ellos, pero nada de lo ya registrado se borra ni se oculta."
+    "message": "Tu registro se queda. Vuelves a los límites de Free, así que no se puede añadir nada nuevo por encima de ellos, pero nada de lo ya registrado se elimina ni se oculta."
   },
   "home.guide.languages.title": {
     "message": "Diez idiomas"
   },
   "home.guide.languages.lede": {
-    "message": "La app, su sitio y estas guías están en inglés, chino simplificado, hindi, español, árabe, francés, portugués de Brasil, ruso, japonés y urdu."
+    "message": "La aplicación, su sitio y estas guías están en inglés, chino simplificado, hindi, español, árabe, francés, portugués de Brasil, ruso, japonés y urdu."
   },
   "home.guide.languages.choose.label": {
     "message": "Elegir un idioma"
   },
   "home.guide.languages.choose.body": {
-    "message": "Usa el menú Idioma de arriba de cualquier página. La elección se recuerda y va con tu cuenta."
+    "message": "Usa el menú Idioma, en la parte superior de cualquier página. La elección se recuerda y va con tu cuenta."
   },
   "home.guide.languages.direction.label": {
     "message": "De derecha a izquierda"
   },
   "home.guide.languages.direction.body": {
-    "message": "El árabe y el urdu se leen de derecha a izquierda, y todo el diseño gira con ellos, no solo el texto."
+    "message": "El árabe y el urdu se leen de derecha a izquierda, y toda la página se invierte para acompañarlos, no solo el texto."
   },
   "home.guide.languages.units.label": {
     "message": "Unidades"
   },
   "home.guide.languages.units.body": {
-    "message": "Métrico o imperial es una elección de tu perfil, separada del idioma, así que leer en inglés nunca decide cómo te pesas."
+    "message": "Las unidades métricas o imperiales se eligen en Ajustes, en Preferencias, aparte del idioma, así que leer en inglés nunca decide en qué unidades te pesas."
   },
   "home.guide.limits.title": {
     "message": "Lo que LifeWell no hace"
@@ -1291,16 +1289,16 @@
     "message": "Se dice aquí una vez, para que ninguna guía tenga que esconderlo. Cada línea enlaza con la guía que explica el límite."
   },
   "home.guide.limits.iphone.label": {
-    "message": "Sin app para iPhone"
+    "message": "Sin aplicación para iPhone"
   },
   "home.guide.limits.iphone.body": {
-    "message": "iOS se retiró en julio de 2026. En un iPhone, la app web en Safari es la misma aplicación."
+    "message": "iOS se retiró en julio de 2026. En un iPhone, la aplicación web en Safari es la misma aplicación."
   },
   "home.guide.limits.diagnosis.label": {
     "message": "Sin diagnósticos"
   },
   "home.guide.limits.diagnosis.body": {
-    "message": "LifeWell registra lo que introduces. No diagnostica nada, no decide si una lectura es segura ni da consejo médico."
+    "message": "LifeWell guarda lo que anotas. No diagnostica nada, no decide si una medición es segura y no ofrece consejo médico."
   },
   "home.guide.limits.relatives.label": {
     "message": "No busca parientes"
@@ -1312,7 +1310,7 @@
     "message": "Sin cifrado de extremo a extremo"
   },
   "home.guide.limits.encryption.body": {
-    "message": "Tu registro va cifrado en tránsito y en reposo por el proveedor de la base de datos, y cada lectura se hace como tú. No tiene cifrado de extremo a extremo."
+    "message": "El proveedor de la base de datos cifra tu registro en tránsito y en reposo, y cada lectura se hace con tu propia identidad. No tiene cifrado de extremo a extremo."
   },
   "home.guide.limits.booking.label": {
     "message": "No reserva citas"
@@ -1321,13 +1319,13 @@
     "message": "Una cita guarda lo que acordaste en otro sitio, con tus preguntas y lo que hay que llevar. LifeWell no reserva nada por ti."
   },
   "home.guide.limits.cache.label": {
-    "message": "No funciona como app sin conexión"
+    "message": "No hay versión sin conexión"
   },
   "home.guide.limits.cache.body": {
-    "message": "Las páginas no se guardan en el dispositivo. Una página que no has abierto necesita conexión, y también el primer inicio."
+    "message": "Las páginas no se guardan en el dispositivo. En la web, una pestaña cerrada necesita conexión para volver a abrirse; la aplicación para Android se abre sin ella y dice que no hay conexión."
   },
   "home.guide.tasks.title": {
-    "message": "Tareas habituales, y dónde están en la app"
+    "message": "Tareas habituales, y dónde están en la aplicación"
   },
   "home.guide.tasks.lede": {
     "message": "Las rutas de abajo son las que usan las guías. Cada guía recorre la pantalla entera, incluido lo que pasa cuando algo sale mal."
@@ -1336,43 +1334,43 @@
     "message": "Llevar tus fechas a otro calendario"
   },
   "home.guide.tasks.feed.body": {
-    "message": "Abre Ajustes, luego Otras apps, luego Feeds de calendario, y elige Nuevo feed. Copia la dirección y suscríbete desde Google Calendar, Apple Calendar u Outlook."
+    "message": "Abre Ajustes, luego Otras aplicaciones, luego Calendarios compartidos, y elige Crear un calendario compartido. Copia la dirección y suscríbete a ella desde Google Calendar, Apple Calendar u Outlook."
   },
   "home.guide.tasks.medications.label": {
-    "message": "Enseñar tus medicinas a un médico"
+    "message": "Mostrar tus medicamentos a un médico"
   },
   "home.guide.tasks.medications.body": {
-    "message": "Crea un enlace desde la propia página de medicinas, o desde la página de enlaces compartidos en Personas. El médico abre una página de solo lectura, y tú terminas el enlace cuando acaba la consulta."
+    "message": "Crea un enlace desde la propia página de medicamentos, o desde Enlaces, en Compartir. El médico abre una página de solo lectura, y tú terminas el enlace cuando acaba la consulta."
   },
   "home.guide.tasks.revoke.label": {
     "message": "Ver todo lo que has compartido"
   },
   "home.guide.tasks.revoke.body": {
-    "message": "La página de controles para compartir en Personas muestra cada persona y cada cosa en un solo lugar, con un Revocar al lado de cada una."
+    "message": "Abre Compartir. Su primera página reúne en un solo lugar a todas las personas conectadas y todos los enlaces abiertos, y Opciones para compartir tiene un Revocar junto a cada enlace."
   },
   "home.guide.tasks.twoStep.label": {
-    "message": "Activar el inicio de sesión en dos pasos"
+    "message": "Activar la verificación en dos pasos"
   },
   "home.guide.tasks.twoStep.body": {
-    "message": "Abre Ajustes, luego Seguridad, luego Inicio de sesión en dos pasos, y escanea el código con una app de autenticación. Guarda los códigos de recuperación en un sitio que no sea el teléfono."
+    "message": "Abre Ajustes, luego Seguridad, luego Verificación en dos pasos, y escanea el código con una aplicación de autenticación. Guarda los códigos de recuperación en un lugar que no sea el teléfono."
   },
   "home.guide.tasks.assistant.label": {
     "message": "Conectar Claude o ChatGPT"
   },
   "home.guide.tasks.assistant.body": {
-    "message": "Abre Ajustes, luego Otras apps, luego Conectar un asistente de IA. La dirección tiene un botón para copiarla, y tú eliges qué partes de tu registro puede leer el asistente."
+    "message": "Abre Ajustes, luego Otras aplicaciones, luego Asistentes de IA. La dirección tiene un botón para copiarla, y tú eliges qué partes de tu registro puede leer o cambiar el asistente."
   },
   "home.guide.tasks.deleteArea.label": {
     "message": "Eliminar un área"
   },
   "home.guide.tasks.deleteArea.body": {
-    "message": "Abre Ajustes, luego Tus datos. Exportar está encima de borrar en esa pantalla, a propósito, para que una copia quede a un toque antes de que se vaya nada."
+    "message": "Abre Ajustes, luego Tus datos. Exportar está encima de eliminar en esa pantalla, a propósito, para que tengas una copia a un toque antes de que se vaya nada."
   },
   "home.guide.tasks.deleteAll.label": {
-    "message": "Borrar la cuenta entera"
+    "message": "Eliminar la cuenta entera"
   },
   "home.guide.tasks.deleteAll.body": {
-    "message": "Desde Tus datos, haz primero una copia, luego elige Borrar cuenta y escribe DELETE para confirmar. Se cierra tu sesión cuando termina."
+    "message": "Desde Tus datos, haz primero una copia, luego elige Eliminar cuenta y escribe DELETE para confirmar. Cuando termina, tu sesión se cierra."
   },
   "home.guide.words.title": {
     "message": "Palabras que usan las guías"
@@ -1384,13 +1382,13 @@
     "message": "Registro"
   },
   "home.guide.words.record.body": {
-    "message": "Todo lo que has apuntado en LifeWell, en todas las áreas. Es tu propio registro, no una historia clínica."
+    "message": "Todo lo que anotaste en LifeWell, en todas las áreas. Es tu propio registro, no una historia clínica."
   },
   "home.guide.words.entry.term": {
     "message": "Entrada"
   },
   "home.guide.words.entry.body": {
-    "message": "Una cosa apuntada: una lectura, una nota, un recuerdo, un estado de ánimo."
+    "message": "Una cosa apuntada: una medición, una nota, un recuerdo, un estado de ánimo."
   },
   "home.guide.words.area.term": {
     "message": "Área"
@@ -1402,31 +1400,31 @@
     "message": "Conexión"
   },
   "home.guide.words.connection.body": {
-    "message": "Un vínculo entre dos cuentas, creado por invitación. No lleva nada hasta que compartes algo a través de él."
+    "message": "Lo que une dos cuentas, creado por invitación. No lleva nada hasta que compartes algo a través de ella."
   },
   "home.guide.words.shareLink.term": {
     "message": "Enlace compartido"
   },
   "home.guide.words.shareLink.body": {
-    "message": "Una dirección larga e imposible de adivinar para un registro de seguimiento, tus medicinas o un árbol. Quien la tenga puede abrirla hasta que la termines."
+    "message": "Una dirección larga e imposible de adivinar para un seguimiento, tus medicamentos o un árbol. Quien la tenga puede abrirla hasta su último día, o hasta que termines el enlace."
   },
   "home.guide.words.speakIt.term": {
     "message": "Cuéntalo"
   },
   "home.guide.words.speakIt.body": {
-    "message": "Decir algo en voz alta para que LifeWell proponga registros a partir de ello. No se guarda nada hasta que lees las propuestas y pulsas Guardar."
+    "message": "Decir algo en voz alta para que LifeWell proponga registros a partir de eso. Nada entra en tu registro hasta que lees las propuestas y pulsas Guardar lo que elegí."
   },
   "home.guide.words.seat.term": {
     "message": "Plaza"
   },
   "home.guide.words.seat.body": {
-    "message": "El lugar de una persona en un plan Familia, con un registro privado propio que quien paga no puede leer."
+    "message": "El lugar de una persona en un plan Family, con un registro privado propio que quien paga no puede leer."
   },
   "home.guide.words.scope.term": {
-    "message": "Alcance"
+    "message": "Permiso"
   },
   "home.guide.words.scope.body": {
-    "message": "La parte de tu registro que puede leer una clave de acceso, un asistente o un feed. La eliges al crearlo, y puedes detener cada uno por separado."
+    "message": "La parte de tu registro que puede leer una clave de acceso, un asistente o un calendario compartido, y si la clave o el asistente también pueden cambiar algo en ella. Lo eliges al crearlo, y puedes detener cada uno por separado."
   },
   "home.guide.developers.title": {
     "message": "Para desarrolladores"
@@ -1438,19 +1436,19 @@
     "message": "La API"
   },
   "home.guide.developers.api.body": {
-    "message": "Lee y escribe tu propio registro por HTTPS con una clave de acceso. La guía recoge cada endpoint, la forma de las respuestas y los límites diarios de solicitudes."
+    "message": "Lee y escribe tu propio registro por HTTPS con una clave de acceso. La guía explica la dirección, la paginación y los límites diarios de solicitudes, y un archivo OpenAPI enumera todas las rutas."
   },
   "home.guide.developers.auth.label": {
     "message": "Claves de acceso"
   },
   "home.guide.developers.auth.body": {
-    "message": "Cómo se crea y se acota una clave, por qué escribir nunca implica borrar, y la regla de los 10 minutos para volver a ver una clave."
+    "message": "Cómo se crea y se acota una clave, por qué escribir nunca implica eliminar, y la regla de los 10 minutos para volver a ver una clave."
   },
   "home.guide.developers.webhooks.label": {
-    "message": "Webhooks firmados"
+    "message": "Webhooks"
   },
   "home.guide.developers.webhooks.body": {
-    "message": "Mensajes firmados a tu propio servidor cuando algo cambia en tu registro, con reintentos y un registro de entregas."
+    "message": "Mensajes firmados a tu propio servidor cuando algo cambia en tu registro, con reintentos y un historial de envíos."
   },
   "home.guide.developers.mcp.label": {
     "message": "El servidor MCP"
@@ -1459,10 +1457,10 @@
     "message": "Conecta Claude o ChatGPT en la propia página de conexión de LifeWell y pregunta por tu registro con tus palabras."
   },
   "home.guide.developers.twoStep.label": {
-    "message": "Inicio de sesión en dos pasos"
+    "message": "Verificación en dos pasos"
   },
   "home.guide.developers.twoStep.body": {
-    "message": "Un código de seis dígitos de una app de autenticación además de Google, códigos de recuperación y qué hacer al cambiar de teléfono."
+    "message": "Un código de seis dígitos de una aplicación de autenticación además de Google, códigos de recuperación y qué hacer al cambiar de teléfono."
   },
   "home.guide.reading.title": {
     "message": "Cómo orientarse en estas guías"
@@ -1474,38 +1472,38 @@
     "message": "Buscar"
   },
   "home.guide.reading.search.body": {
-    "message": "La caja de búsqueda de arriba recorre las guías, el blog y estas páginas en su navegador, y abre la página que elija con sus palabras resaltadas."
+    "message": "El cuadro de búsqueda de arriba recorre las guías, el blog y estas páginas en tu navegador, y abre la página que elijas con tus palabras resaltadas."
   },
   "home.guide.reading.sitemap.label": {
     "message": "Todas las páginas en una lista"
   },
   "home.guide.reading.sitemap.body": {
-    "message": "La página del mapa del sitio reúne cada guía, comparación y entrada en un solo lugar, útil cuando sabe más o menos lo que necesita pero no dónde está."
+    "message": "La página del mapa del sitio reúne todas las guías, comparaciones y publicaciones en un solo lugar, útil cuando sabes más o menos lo que necesitas pero no dónde está."
   },
   "home.guide.reading.blog.label": {
     "message": "El blog y su canal"
   },
   "home.guide.reading.blog.body": {
-    "message": "Textos más largos sobre por qué LifeWell funciona como funciona. El canal RSS lleva cada entrada nueva al lector de canales que ya use."
+    "message": "Textos más largos sobre por qué LifeWell funciona como funciona. El canal RSS lleva cada publicación nueva al lector que ya uses."
   },
   "home.guide.reading.llms.label": {
     "message": "Para asistentes de IA"
   },
   "home.guide.reading.llms.body": {
-    "message": "Algunos asistentes de IA leen los archivos de texto llms.txt y llms-full.txt, que enumeran estas guías con una línea para cada una. No influyen en la búsqueda de Google ni cambian nada en la aplicación."
+    "message": "Algunos asistentes de IA leen dos archivos de texto sencillo: llms.txt es una lista breve de estas guías, y llms-full.txt contiene su texto completo. No influyen en la búsqueda de Google ni cambian nada en la aplicación."
   },
   "home.guide.keeping.title": {
     "message": "Cómo se mantienen estas guías"
   },
   "home.guide.keeping.body": {
-    "message": "Las guías las escribe el equipo de LifeWell en diez idiomas y se publican con licencia CC BY 4.0. Cada página muestra la fecha de su último cambio y enlaza con su propio código en GitHub, donde se puede proponer una corrección. Cuando una guía y la app no coinciden, la app tiene razón, y la guía es la que hay que corregir."
+    "message": "Las guías las escribe el equipo de LifeWell en diez idiomas y se publican con licencia CC BY 4.0. Cada página muestra la fecha de su último cambio y enlaza con su propio código en GitHub, donde se puede proponer una corrección. Cuando una guía y la aplicación no coinciden, la aplicación tiene razón, y la guía es la que hay que corregir."
   },
   "apps.meta.title": {
-    "message": "Consigue LifeWell: web, Android y documentación",
+    "message": "Obtén LifeWell: web, Android y esta documentación",
     "description": "The <title> of the page, longer than its h1"
   },
   "docs.feed.meta.title": {
-    "message": "Feed: todas las entradas de la documentación",
+    "message": "Canal RSS: todas las publicaciones de la documentación",
     "description": "The <title> of the page, longer than its h1"
   },
   "docs.sitemap.meta.title": {
@@ -1519,5 +1517,14 @@
   "nav.language.menu": {
     "message": "Elegir idioma",
     "description": "The name of the list of the ten languages"
+  },
+  "about.other.sentence": {
+    "message": "{products}, {projects}, {github} o {linkedin}."
+  },
+  "about.contact.sentence": {
+    "message": "Usa {link}."
+  },
+  "home.built_by_sentence": {
+    "message": "Creado y mantenido por {team}."
   }
 }

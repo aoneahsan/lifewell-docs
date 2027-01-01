@@ -22,7 +22,7 @@ to help your life go well. Health is one of them. It is not the point of the app
 |---|---|---|
 | [People](./people.md) | Family and work | People, trees, places, messages, community, professionals, blood donors |
 | [Memories](./memories.md) | Memories | Photos and memories, notes |
-| [Everyday](./everyday.md) | Everyday | Calendar |
+| [Everyday](./everyday.md) | Everyday | Calendar, appointments |
 | [Sharing](./sharing.md) | Sharing | What you have let other people read — links, partner sharing, the replies that come back |
 | [Health](./health.md) | Health | Trackers, medications, food and meals, exercise, conditions |
 | [Mind](./mind.md) | Mind | Journal, breathing and sleep, desk wellness |
@@ -45,12 +45,14 @@ An area is a product idea. A prefix is a historical fact. Never read one as the 
 no switch: what you have let other people read has to stay visible to you. See
 [Sharing](./sharing.md#why-it-has-no-switch).
 
-**Off means quiet, and all three halves of that are real:**
+**Off means quiet, and all three parts of that are real:**
 
 - the menu stops listing it;
 - anything you recorded is kept — nothing is deleted, now or later;
 - any page in it still opens if you go to it directly, with one line at the top saying why it is not in the
   menu.
+
+Switching one off does not stop a reminder you already set, and does not remove anything from an export.
 
 There is no Save button on that panel. A switch that needs a Save is lying about what it did, so each flip
 writes immediately and the switch itself is the acknowledgement. If a write fails, the switch moves back and
@@ -70,10 +72,13 @@ you type the words.
 
 ## What decides which screens appear
 
-Two answers, and nothing else:
+Two answers:
 
 1. **Which areas you have on** — the six switches above.
 2. **Who you are** — one profile field that decides whether six life-stage screens are listed. See
    [The first run](../getting-started/first-run.md#the-one-answer-that-changes-what-you-see).
 
 A person meeting both finds the same sentence in both places, which is deliberate.
+
+One preference does the same for a single page: turn off **Show achievements** in Settings → Preferences, and
+*Achievements* leaves the menu. While it is off, no badge is announced in your notifications either.

@@ -1,53 +1,53 @@
 ---
 sidebar_position: 13
 title: Переход с Monica на LifeWell
-description: "Как перейти с Monica на LifeWell, чем они отличаются и сколько стоят. Проверено 20 декабря 2026 г. Monica это личная CRM на своём сервере; LifeWell добавляет воспоминания и здоровье."
+description: "Как перейти с Monica на LifeWell и сколько стоят обе программы. Проверено 31 декабря 2026 г. Monica — CRM на своём сервере; в LifeWell есть и здоровье."
 topics: [comparison]
 last_update:
-  date: 2026-12-20
+  date: 2026-12-31
   author: Команда LifeWell
 ---
 
 # Переход с Monica на LifeWell
 
-Monica — персональная CRM с открытым исходным кодом. Её можно бесплатно запустить на своём сервере или пользоваться размещённой версией. В ней хранятся записи о людях, отношениях, разговорах и напоминания вроде «позвонить маме».
+Monica — личная CRM с открытым кодом: на собственном сервере она бесплатна, есть и размещённая версия. Это простые записи о людях, связях и разговорах и напоминания вроде «позвонить маме».
 
-LifeWell размещён для вас и доступен сейчас на Android и в браузере. К записям о тех же людях он добавляет воспоминания, семейное дерево и данные о здоровье.
+LifeWell — готовое приложение, которым можно пользоваться уже сегодня, на Android или в браузере. Рядом с теми же людьми в нём хранятся воспоминания, семейное дерево, лекарства и встречи.
 
-Последняя проверка — 20 декабря 2026 г. Сравнение с источниками: [LifeWell и Monica](https://lifewellapp.com/compare/monica).
+Последняя проверка: 31 декабря 2026 г. Обе программы, с источниками: [LifeWell и Monica](https://lifewellapp.com/compare/monica).
 
-## Перенесите людей из Monica
+## Как перенести своих людей из Monica
 
 1. [Войдите в LifeWell](/getting-started/first-run).
-2. Если у вас есть список имён или файл контактов (.vcf), вставьте список или выберите файл на странице импорта в разделе [«Люди»](/domains/people). Импортируются только имена; перед сохранением можно проверить всех найденных людей.
-3. Дополните каждую запись вручную: кем вам приходится человек и какие сведения о нём вы вели в Monica.
-4. Напоминания из Monica перенесите как [события](/features/calendar-and-appointments), установив для каждого [напоминание](/features/reminders).
-5. Записи о человеке можно сохранить в [заметках](/domains/everyday), разложив по папкам.
-6. Не отключайте сервер Monica, пока не перенесёте всё нужное.
+2. Если имена есть у вас списком или в файле контактов (.vcf), вставьте список или выберите файл на странице импорта в разделе [Люди](/domains/people). Она читает только имена и показывает всех, кого нашла, прежде чем сохранить.
+3. Остальное о каждом заполните вручную: кем вам приходится человек и те подробности, которые вы хранили в Monica.
+4. Напоминания из Monica становятся [встречами](/features/calendar-and-appointments), и у каждой — своё [напоминание](/features/reminders).
+5. То, что вы писали о человеке, идёт в [заметки](/domains/everyday), по папкам.
+6. Не выключайте сервер Monica, пока не перенесёте всё, что вам нужно.
 
 ## Monica и LifeWell
 
 | Возможность | LifeWell | Monica |
 |---|---|---|
-| Отдельная запись о каждом человеке в вашей жизни | Да | Да (<a href="https://www.monicahq.com/" target="_blank" rel="noopener noreferrer nofollow">страница сервиса</a>) |
-| Семейное дерево | Да | Частично (<a href="https://www.monicahq.com/" target="_blank" rel="noopener noreferrer nofollow">страница сервиса</a>) |
-| Встречи с напоминаниями | Да | Частично (<a href="https://www.monicahq.com/" target="_blank" rel="noopener noreferrer nofollow">страница сервиса</a>) |
-| Заметки | Да | Да (<a href="https://www.monicahq.com/" target="_blank" rel="noopener noreferrer nofollow">страница сервиса</a>) |
-| Выгрузка собственных данных | Да | Да (<a href="https://www.monicahq.com/" target="_blank" rel="noopener noreferrer nofollow">страница сервиса</a>) |
-| Постоянный бесплатный план | Да | Да (<a href="https://www.monicahq.com/" target="_blank" rel="noopener noreferrer nofollow">страница сервиса</a>) |
+| Записи о каждом человеке в вашей жизни | Да | Да (<a href="https://www.monicahq.com/" target="_blank" rel="noopener noreferrer nofollow">страница продукта</a>) |
+| Рисует ваше семейное дерево | Да | Частично (<a href="https://www.monicahq.com/" target="_blank" rel="noopener noreferrer nofollow">страница продукта</a>) |
+| Встречи с напоминанием | Да | Частично (<a href="https://www.monicahq.com/" target="_blank" rel="noopener noreferrer nofollow">страница продукта</a>) |
+| Заметки | Да | Да (<a href="https://www.monicahq.com/" target="_blank" rel="noopener noreferrer nofollow">страница продукта</a>) |
+| Скачать свои данные | Да | Да (<a href="https://www.monicahq.com/en/pricing/" target="_blank" rel="noopener noreferrer nofollow">страница продукта</a>) |
+| Бесплатный план, который остаётся бесплатным | Да | Да (<a href="https://www.monicahq.com/en/pricing/" target="_blank" rel="noopener noreferrer nofollow">страница продукта</a>) |
 
-На страницах Monica не указаны воспоминания, голосовой ввод записей, ссылки для совместного доступа, данные о здоровье, приложение для Android и семейный план.
+На страницах Monica ничего не сказано о воспоминаниях, вводе голосом, ссылках для других, записях о здоровье, приложении для Android и плане на всю семью.
 
-У LifeWell нет приложения для iPhone.
+Приложения LifeWell для iPhone нет.
 
-## Цены Monica
+## Сколько стоит Monica
 
-| Вариант | Цена | Источник |
+| План | Цена | Источник |
 |---|---|---|
-| Размещение на своём сервере | Бесплатно; сервер предоставляете вы | <a href="https://www.monicahq.com/" target="_blank" rel="noopener noreferrer nofollow">страница сервиса</a> |
-| Hosted | $9 в месяц или $90 в год, без ограничений по числу контактов и напоминаний | <a href="https://www.monicahq.com/en/pricing/" target="_blank" rel="noopener noreferrer nofollow">страница сервиса</a> |
-| Lifetime | $250 единовременно за доступ к размещённой версии | <a href="https://www.monicahq.com/en/pricing/" target="_blank" rel="noopener noreferrer nofollow">страница сервиса</a> |
+| На своём сервере | Бесплатно; сервер ваш | <a href="https://www.monicahq.com/en/pricing/" target="_blank" rel="noopener noreferrer nofollow">страница продукта</a> |
+| Размещённая версия | 9 $ в месяц или 90 $ в год, за любое число контактов и напоминаний | <a href="https://www.monicahq.com/en/pricing/" target="_blank" rel="noopener noreferrer nofollow">страница продукта</a> |
+| Lifetime | 250 $ один раз за доступ к размещённой версии | <a href="https://www.monicahq.com/en/pricing/" target="_blank" rel="noopener noreferrer nofollow">страница продукта</a> |
 
 Планы LifeWell — на [странице планов](https://lifewellapp.com/plans).
 
-Сайт Monica: <a href="https://www.monicahq.com/" target="_blank" rel="noopener noreferrer nofollow">Monica</a>.
+Сайт самой Monica: <a href="https://www.monicahq.com/" target="_blank" rel="noopener noreferrer nofollow">monicahq.com</a>.

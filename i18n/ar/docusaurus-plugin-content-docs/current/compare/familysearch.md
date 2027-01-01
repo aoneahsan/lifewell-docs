@@ -1,48 +1,49 @@
 ---
 sidebar_position: 2
 title: "الانتقال من FamilySearch إلى LifeWell"
-description: "تدوين عائلتك القريبة من FamilySearch في LifeWell، والفروق والتكلفة. روجعت في 2026-12-20. FamilySearch شجرة عالمية مشتركة، أما LifeWell فيحفظ أهلك أنت."
+description: "كيفية الانتقال من FamilySearch إلى LifeWell، وتكلفة كل منهما في 31 ديسمبر 2026. FamilySearch شجرة عالمية مشتركة، ويحفظ LifeWell من في حياتك."
 topics: [comparison]
 last_update:
-  date: 2026-12-20
+  date: 2026-12-31
   author: فريق LifeWell
 ---
 
 # الانتقال من FamilySearch إلى LifeWell
 
-FamilySearch موقع مجاني غير ربحي لتاريخ العائلات، يضم شجرة عالمية مشتركة ومليارات السجلات التاريخية. تبحث فيه عن جدة بعيدة في سجل قديم، وتجد مساعدة حضورية في مراكز محلية.
+FamilySearch موقع مجاني لتاريخ العائلة، تديره جهة غير ربحية، وفيه شجرة واحدة مشتركة للعالم ومليارات السجلات التاريخية. هو المكان المناسب للبحث عن جدة كبرى في سجل كنيسة، وفي المراكز المحلية مساعدة حضورية.
 
-LifeWell للعائلة التي ما زلت تستطيع الاتصال بها. تحفظ شجرتها بخصوصية، ومع الأشخاص أنفسهم ذكرياتهم ومواعيدهم وسجلاتهم الصحية.
+LifeWell للعائلة التي لا يزال بإمكانك الاتصال بها. الشجرة محفوظة لك على نحو خاص، والأشخاص أنفسهم معهم ذكرياتهم ومواعيدهم وأدويتهم.
 
-آخر مراجعة في 2026-12-20. [مقارنة LifeWell وFamilySearch مع المصادر](https://lifewellapp.com/compare/familysearch).
+آخر تحقق: 31 ديسمبر 2026. الاثنان جنبًا إلى جنب، مع كل مصدر: [LifeWell وFamilySearch](https://lifewellapp.com/compare/familysearch).
 
-## نقل فرعك القريب \{#bringing-your-branch-across}
+## نقل فرعك من الشجرة \{#bringing-your-branch-across}
 
-1. [سجّل الدخول إلى LifeWell](/getting-started/first-run) وأضف نفسك أولاً؛ ترتبط العلاقات بك.
-2. افتح FamilySearch بجانبه وانقل الجزء الحي من فرعك: الوالدين والأجداد والإخوة والأبناء. لا يقرأ LifeWell شجرته؛ أدخل كل شخص في [الأشخاص](/domains/people).
-3. حدد صلة كل واحد بك؛ تُرسم [شجرة العائلة](/domains/people) من هذه الروابط، جيل في كل مستوى.
-4. ضع القصص التي تعرفها في [الذكريات](/domains/memories): صورة وتاريخ ومكان ومن فيها.
-5. اترك الأسلاف والسجلات التاريخية والشجرة العالمية المشتركة في FamilySearch؛ يبقى البحث فيها مجانياً.
+1. [تسجيل الدخول إلى LifeWell](/getting-started/first-run). أنت في الشجرة منذ البداية، وكل صلة تتفرع منك.
+2. يُفتح FamilySearch إلى جانبه، ويُنقل الجزء الحي من فرعك: الوالدان والأجداد والإخوة والأخوات والأبناء. ولا يقرأ LifeWell شجرة FamilySearch، ولذلك يُكتب كل شخص في [الأشخاص](/domains/people).
+3. تُحدَّد صلة كل واحد بك. ومنها تُرسم [شجرة العائلة](/domains/people)، ولكل جيل مستوى.
+4. للحكايات التي في ذاكرتك مكان في [الذكريات](/domains/memories): صورة، والتاريخ، والمكان، ومن فيها.
+5. يبقى الأسلاف والسجلات التاريخية والشجرة العالمية المشتركة في FamilySearch. فذلك البحث لا يزال مجانيًا هناك.
 
-## FamilySearch وLifeWell صفاً بصف \{#familysearch-and-lifewell-row-by-row}
+## FamilySearch وLifeWell صفًا بصف \{#familysearch-and-lifewell-row-by-row}
 
 | الميزة | LifeWell | FamilySearch |
 |---|---|---|
 | رسم شجرة عائلتك | نعم | نعم (<a href="https://www.familysearch.org/en/" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a>) |
-| ذكريات بصورة وتاريخ ومكان | نعم | نعم (<a href="https://www.familysearch.org/en/home/about" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a>) |
-| تطبيق Android | نعم | جزئياً (<a href="https://www.familysearch.org/en/home/about" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a>) |
-| خطة مجانية دائمة | نعم | نعم (<a href="https://www.familysearch.org/en/home/about" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a>) |
+| ذكريات مع صورة وتاريخ ومكان | نعم | نعم (<a href="https://www.familysearch.org/en/memories/" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a>) |
+| كلام بصوتك يُكتب لك | نعم | جزئيًا (<a href="https://www.familysearch.org/en/memories/" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a>) |
+| تطبيق Android | نعم | نعم (<a href="https://www.familysearch.org/en/memories/" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a>) |
+| خطة مجانية تبقى مجانية | نعم | نعم (<a href="https://www.familysearch.org/en/" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a>) |
 
-لم تذكر صفحات FamilySearch التي راجعناها سجلاً لكل شخص أو إدخالاً صوتياً أو روابط مشاركة أو مواعيد أو سجلات صحية أو ملاحظات أو تنزيل بياناتك أو خطة للأسرة؛ لذا لم نعرض صفوفاً لها.
+لم تقل صفحات FamilySearch، كما قرأناها، شيئًا عن سجل لكل شخص، ولا روابط مشاركة، ولا مواعيد، ولا سجلات صحية، ولا ملاحظات، ولا تنزيل بياناتك، ولا خطة لأهل البيت، ولذلك تُركت هذه الصفوف. ويمكن أن تحمل الذكريات فيه تسجيلات صوتية، ولا شيء هناك يقول إنها تُكتب لك.
 
-يرسم LifeWell شجرته على الشاشة فقط، ولا يطبعها لتعلقها على الحائط.
+يرسم LifeWell شجرته على الشاشة فقط. ولا يمكنه طباعة شجرة لتُعلَّق على الحائط.
 
 ## السعر \{#price}
 
 | الخطة | السعر | المصدر |
 |---|---|---|
-| FamilySearch | مجاني للجميع، بتمويل من كنيسة | <a href="https://www.familysearch.org/en/home/about" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
+| FamilySearch | مجاني (للجميع، تموله كنيسة) | <a href="https://www.familysearch.org/en/" target="_blank" rel="noopener noreferrer nofollow">صفحتهم</a> |
 
-FamilySearch مجاني، ولدى LifeWell خطة مجانية أيضاً. تظهر Pro وFamily في [صفحة الخطط](https://lifewellapp.com/plans).
+لا يكلف FamilySearch شيئًا، وفي LifeWell خطة مجانية أيضًا. أما Pro وFamily ففي [صفحة الخطط](https://lifewellapp.com/plans).
 
-صفحات FamilySearch: <a href="https://www.familysearch.org/" target="_blank" rel="noopener noreferrer nofollow">موقع FamilySearch</a>.
+صفحات FamilySearch نفسه: <a href="https://www.familysearch.org/" target="_blank" rel="noopener noreferrer nofollow">موقع FamilySearch</a>.

@@ -1,18 +1,18 @@
 ---
 sidebar_position: 1
-title: Migrar para o LifeWell de outro aplicativo
-description: "Guias passo a passo para migrar para o LifeWell a partir de 32 produtos de árvore genealógica, organização e histórico de saúde, cada um feito com as páginas do próprio produto e datado."
+title: Migrar de outro aplicativo para o LifeWell
+description: "Guias passo a passo para migrar para o LifeWell a partir de 32 produtos de árvore genealógica, organização e saúde, feitos com as páginas de cada um."
 topics: [comparison]
 last_update:
   date: 2026-11-26
   author: Equipe LifeWell
 ---
 
-# Migrar para o LifeWell de outro aplicativo
+# Migrar de outro aplicativo para o LifeWell
 
-**Escolha o aplicativo que usa hoje e siga as etapas.** Os fatos de cada guia vêm das páginas do próprio produto, com a data em que foram conferidos. A comparação lado a lado está na [central de comparações](https://lifewellapp.com/compare).
+**Escolha o que você usa hoje e siga os passos.** Os fatos de cada guia vêm das páginas do próprio produto e trazem a data em que os conferimos. A versão lado a lado está na [central de comparações](https://lifewellapp.com/compare).
 
-## Memórias e árvores de família
+## Memórias da família e árvore genealógica
 
 - [FamilySearch](/compare/familysearch)
 - [Ancestry](/compare/ancestry)
@@ -26,7 +26,7 @@ last_update:
 - [Journey](/compare/journey)
 - [Tinybeans](/compare/tinybeans)
 
-## Pessoas e rotina organizadas
+## As pessoas e os dias da sua vida, organizados
 
 - [Monica](/compare/monica)
 - [Mesh](/compare/mesh)
@@ -40,7 +40,7 @@ last_update:
 - [Any.do](/compare/any-do)
 - [Obsidian](/compare/obsidian)
 
-## Registros de saúde e consultas
+## Registros de saúde e compromissos
 
 - [Medisafe](/compare/medisafe)
 - [MyTherapy](/compare/mytherapy)

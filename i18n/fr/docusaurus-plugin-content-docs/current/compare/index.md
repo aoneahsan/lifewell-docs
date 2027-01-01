@@ -1,7 +1,7 @@
 ---
 sidebar_position: 1
 title: Passer à LifeWell depuis une autre application
-description: "Des guides pas à pas pour passer à LifeWell depuis 32 produits d’arbre généalogique, d’organisation ou de dossier santé, chacun établi à partir des pages du produit et daté."
+description: "Guides pas à pas pour passer à LifeWell depuis 32 produits de généalogie, d’organisation ou de santé, établis d’après leurs propres pages et datés."
 topics: [comparison]
 last_update:
   date: 2026-11-26
@@ -10,9 +10,9 @@ last_update:
 
 # Passer à LifeWell depuis une autre application
 
-**Choisissez l’application que vous utilisez aujourd’hui et suivez les étapes.** Chaque guide s’appuie sur les pages du produit concerné et indique la date de vérification. Vous trouverez les tableaux côte à côte dans le [centre de comparaison](https://lifewellapp.com/compare).
+**Choisissez ce que vous utilisez aujourd’hui et suivez ses étapes.** Les faits de chaque guide viennent des pages du produit lui-même et portent la date de notre vérification. La version côte à côte se trouve sur la page [Comparer LifeWell](https://lifewellapp.com/compare).
 
-## Souvenirs et arbre généalogique \{#family-memories-and-family-tree}
+## Souvenirs de famille et arbre généalogique \{#family-memories-and-family-tree}
 
 - [FamilySearch](/compare/familysearch)
 - [Ancestry](/compare/ancestry)

@@ -21,15 +21,23 @@ Prices are in US dollars.
 | Seats | 1 | 1 | 3 or more, no upper limit |
 | People you can record | 50 | Unlimited | Unlimited |
 | Entries | Unlimited | Unlimited | Unlimited |
-| Storage | 5 GB | 50 GB | 200 GB |
+| Storage | 5 GB | 50 GB | 200 GB, shared between them |
 | Export a selected date range, up to 5,000 rows per table | Yes | Yes | Yes |
 | Read-only share links | Yes | Yes | Yes |
 | Scheduled exports | — | Yes | Yes |
-| Active consultations | Up to 10 | Unlimited | Unlimited |
-| AI estimates a month | 50 | 1,000 | 1,500 |
+| Consultation requests waiting for an answer | Up to 10 | Unlimited | Unlimited |
+| AI food estimates a month | 50 | 1,000 | 1,500 each |
+| AI notes on your readings a month | 10 | 100 | 150 each |
+| Speak it recordings made into records a month | 20 | 200 | 300 each |
+| How the AI thinks | Spark, quick and light | Pulse, sharper reasoning | Surge, the deepest thinking |
+| Access keys for programs of your own | 5 | 25 | 25 |
+| Requests from other apps a day | 5,000 | 50,000 | 50,000 |
+| Webhook addresses | 3 | 20 | 20 |
+| Connected apps, such as Claude or ChatGPT | 3 | 10 | 10 |
+| Calendar feeds | 3 | 10 | 10 |
 
 Family starts at three seats — $26.97 a month for three. You choose the number when you buy, and hand the
-seats out afterwards.
+seats out afterwards. Pro has Surge as well once you have been on it for three months in a row.
 
 ## Family seats
 
@@ -51,8 +59,9 @@ run**:
 - A row in a table costs nothing, so Free is generous with it — 50 people, unlimited entries, read-only share
   links on.
 - Storage costs real money but not per use, so it is smaller on Free rather than absent.
-- An AI estimate is money out on every press, so it is the one thing limited tightest — and
-  **bringing your own key removes that limit on every tier, including Free**.
+- An AI estimate, a note on your readings and a Speak it recording are money out on every press, so they are limited
+  tightest — and **bringing your own key removes those limits on every tier, including Free**. When your key is not
+  accepted, LifeWell says so and leads you to **Settings → AI**; it never turns to another key in its place.
 - A job we run on a timer is recurring work nobody asked for at that moment, so scheduled exports are a paid
   capability.
 
@@ -100,8 +109,17 @@ A [referral reward](./features/referrals.md) extends a paid plan rather than rep
   plan until the end of the period you paid for. A payment by bank transfer buys one period and does not renew
   by itself — the plan steps back down on the date shown, unless you pay for another one.
 - **Android** — manage or cancel the subscription in Google Play, which is where the transaction lives.
+  Cancelling there keeps the plan running until the period you have already paid for ends.
   LifeWell has no cancel control of its own, because Google holds the transaction and a button
   wired to nothing is worse than no button.
+
+With a card subscription, `/profile/premium` has the rest under **Your subscription**:
+
+- **Pay yearly instead**, **Pay monthly instead** and the number of Family seats. A change is charged or credited for
+  the rest of this period. Seats cannot go below the people already seated; take a seat back first.
+- **Cancel renewal**, and **Keep my plan** to turn renewal back on before the period ends.
+- To go from Family to Pro, cancel renewal, and press **Upgrade to Pro** on its card once Family has ended.
+- **Payment method and invoices**. A paused subscription is started again there, and everything in your record stays.
 
 Nothing about your record changes when a plan ends. You drop to Free limits for new writes; what you already
 recorded stays, and [export](./your-data/export.md) is on every tier.

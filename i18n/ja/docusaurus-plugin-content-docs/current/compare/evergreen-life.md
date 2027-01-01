@@ -1,47 +1,46 @@
 ---
 sidebar_position: 31
 title: Evergreen LifeからLifeWellへ移る
-description: "Evergreen LifeからLifeWellへ移る方法、両者の違いと費用。2026-12-20確認。Evergreen Life はイングランドの GP 記録と定期処方をつなぎます。"
+description: "Evergreen LifeからLifeWellへ移る手順と料金。2026年12月31日確認。GPの記録と処方を扱うアプリから、自分で書く記録へ。"
 topics: [comparison]
 last_update:
-  date: 2026-12-20
-  author: The LifeWell team
+  date: 2026-12-31
+  author: LifeWellチーム
 ---
 
 # Evergreen LifeからLifeWellへ移る
 
-Evergreen Lifeは、イングランドのかかりつけ医に登録している人向けの無料アプリです。医療記録を取り込み、診療予約やNHSの定期処方薬の注文ができます。
+Evergreen Lifeは、イングランドのかかりつけ医（GP）に登録している人のための、英国の無料アプリです。GPの記録を取り込み、GPの予約を取り、NHSの継続の処方薬を注文できます。
 
-LifeWellはイングランド以外に住む人や、自分で記録を書き、大切な人それぞれの情報を思い出や家系図とともに置きたい人に向いています。
+LifeWellが合うのは、イングランドの外にいる人、または、世話をしている一人ひとりについて自分で書く記録がほしくて、思い出と家系図もそばに置きたい人です。
 
-最終確認日：2026-12-20。項目ごとの比較は[LifeWellとEvergreen Life](https://lifewellapp.com/compare/evergreen-life)をご覧ください。
+最終確認：2026年12月31日。両方を一行ずつ：[LifeWellとEvergreen Life](https://lifewellapp.com/compare/evergreen-life)。
 
-## かかりつけ医の記録と併用する
+## GPの記録と一緒に使う
 
-1. Evergreen Lifeから医療記録をダウンロードし、ファイルを保管します。
-2. [LifeWellにサインイン](/getting-started/first-run)します。
-3. 自分の記録に残したい健康状態、薬、予防接種を[健康](/domains/health)に転記します。
-4. 支えている人を[人](/domains/people)に追加し、その人の予定を[リマインダー](/features/reminders)とともに[カレンダー](/features/calendar-and-appointments)へ入れます。
-5. 診療予約と処方薬の注文には引き続きEvergreen Lifeを使ってください。LifeWellはNHSやかかりつけ医に接続せず、医療上の助言も提供しません。
+1. 書き写す間、Evergreen LifeでGPの診療記録を開いておきます。
+2. [LifeWellにログイン](/getting-started/first-run)します。
+3. 自分の記録に入れたいもの（病気、薬、予防接種）を、[健康](/domains/health)に書き写します。
+4. 世話をしている人を[人物](/domains/people)に追加し、その人たちの予定を[カレンダー](/features/calendar-and-appointments)に入れて、[リマインダー](/features/reminders)を付けます。
+5. GPの予約と処方薬の注文は、これからもEvergreen Lifeで行ってください。LifeWellはNHSにもGPにもつながらず、医療上の助言でもありません。
 
-## Evergreen LifeとLifeWellの比較
+## Evergreen LifeとLifeWell
 
 | 機能 | LifeWell | Evergreen Life |
 |---|---|---|
-| リマインダー付きの予定 | あり | 一部あり（<a href="https://www.evergreen-life.co.uk/" target="_blank" rel="noopener noreferrer nofollow">出典</a>） |
-| 薬、健康状態、検査結果の記録 | あり | あり（<a href="https://www.evergreen-life.co.uk/" target="_blank" rel="noopener noreferrer nofollow">出典</a>） |
-| 自分のデータをダウンロード | あり | 一部あり（<a href="https://www.evergreen-life.co.uk/" target="_blank" rel="noopener noreferrer nofollow">出典</a>） |
-| Androidアプリ | あり | あり（<a href="https://www.evergreen-life.co.uk/" target="_blank" rel="noopener noreferrer nofollow">出典</a>） |
-| ずっと無料で使えるプラン | あり | あり（<a href="https://www.evergreen-life.co.uk/" target="_blank" rel="noopener noreferrer nofollow">出典</a>） |
+| リマインダー付きの予定 | あり | 一部あり（<a href="https://www.evergreen-life.co.uk/" target="_blank" rel="noopener noreferrer nofollow">相手のページ</a>） |
+| 薬、病気、検査結果の記録 | あり | あり（<a href="https://www.evergreen-life.co.uk/" target="_blank" rel="noopener noreferrer nofollow">相手のページ</a>） |
+| Androidアプリ | あり | 一部あり（<a href="https://www.evergreen-life.co.uk/" target="_blank" rel="noopener noreferrer nofollow">相手のページ</a>） |
+| ずっと無料で使えるプラン | あり | あり（<a href="https://www.evergreen-life.co.uk/" target="_blank" rel="noopener noreferrer nofollow">相手のページ</a>） |
 
-Evergreen Lifeのホームページには、人物ごとの記録、家系図、思い出、声での入力、共有リンク、メモ、家族向けプランへの記載がありませんでした。
+Evergreen Lifeのトップページには、一人ひとりの記録、家系図、思い出、声での記録、共有リンク、メモ、データのダウンロード、家族向けのプランの記載がありませんでした。
 
 ## 料金
 
-| プラン | 価格 | 出典 |
+| プラン | 料金 | 出典 |
 |---|---|---|
-| Evergreen Lifeアプリ | 無料（無料アプリと明記） | <a href="https://www.evergreen-life.co.uk/" target="_blank" rel="noopener noreferrer nofollow">出典</a> |
+| Evergreen Lifeアプリ | 無料（「無料のEvergreen Lifeアプリ」と説明） | <a href="https://www.evergreen-life.co.uk/" target="_blank" rel="noopener noreferrer nofollow">相手のページ</a> |
 
-LifeWellは無料で始められます。ProとFamilyは[プランページ](https://lifewellapp.com/plans)で説明しています。
+LifeWellは、無料で始められます。ProとFamilyについては、[プランのページ](https://lifewellapp.com/plans)で説明しています。
 
-Evergreen Lifeのページ：<a href="https://www.evergreen-life.co.uk/" target="_blank" rel="noopener noreferrer nofollow">Evergreen LifeのWebサイト</a>。
+Evergreen Lifeについては、<a href="https://www.evergreen-life.co.uk/" target="_blank" rel="noopener noreferrer nofollow">Evergreen Lifeのサイト</a>をご覧ください。

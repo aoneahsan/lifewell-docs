@@ -1,49 +1,49 @@
 ---
 sidebar_position: 5
 title: 从 Findmypast 转到 LifeWell
-description: "了解如何从 Findmypast 转到 LifeWell、两者的区别和费用。核查日期：2026-12-22。Findmypast 搜索英国和爱尔兰档案；LifeWell 不做档案检索。"
+description: "从 Findmypast 转到 LifeWell 的步骤和价格，2026-12-22 核对。前者查英国和爱尔兰的档案；LifeWell 不做历史研究。"
 topics: [comparison]
 last_update:
-  date: 2026-12-22
+  date: 2026-12-26
   author: LifeWell 团队
 ---
 
 # 从 Findmypast 转到 LifeWell
 
-Findmypast 是以英国和爱尔兰为中心的家谱订阅服务，收录人口普查、教区登记册和报纸。如果家族历史藏在这些资料中，它适合用来查找。
+Findmypast 是以英国和爱尔兰为主的家谱订阅服务：人口普查、教区登记和报纸。您的家族渊源如果就在这些档案里，就去那里查。
 
-LifeWell 不搜索档案。它用免费方案记录您现在的家人，家族树只显示您亲手加入的人。
+LifeWell 不查任何档案。它用免费方案就能记下您现在的家人，家谱里只有您放进去的人。
 
-最后核查：2026-12-22。两款产品的对比见 [LifeWell 与 Findmypast](https://lifewellapp.com/compare/findmypast)。
+上次核对：2026-12-22。两种产品放在一页上：[LifeWell 与 Findmypast](https://lifewellapp.com/compare/findmypast)。
 
-## 从 Findmypast 家族树开始
+## 从 Findmypast 的家谱开始
 
-1. [登录](/getting-started/first-run)，先加入自己。
-2. 从 Findmypast 家族树中挑出最近几代，在[人物](/domains/people)中逐一加入。LifeWell 不提供直接导入。
-3. 连起人物间的关系，[家族树](/domains/people)就会随之呈现。
-4. 档案说不出的故事，例如婚礼照片或街角的老房子，可连同日期、地点写入[回忆](/domains/memories)。
-5. 人口普查、教区登记和报纸资料继续留在 Findmypast 订阅中。
+1. [登录](/getting-started/first-run)。您自己从一开始就在家谱里。
+2. 从 Findmypast 的家谱里取最近的几代人，添加到[人物](/domains/people)里。LifeWell 不读取家谱文件；“导入名单”页面只收名字，不收别的内容。
+3. 写明每个人和您的关系，[家谱](/domains/people)就有了。
+4. 档案里查不到的，比如那张结婚照、街角的老房子，放进[回忆](/domains/memories)，写上日期和地点。
+5. 人口普查、教区登记和报纸，仍然靠 Findmypast 的订阅。
 
-## 两款产品各提供什么
+## 各自有什么
 
 | 功能 | LifeWell | Findmypast |
 |---|---|---|
-| 绘制家族树 | 有 | 有（<a href="https://www.findmypast.co.uk/subscribe" target="_blank" rel="noopener noreferrer nofollow">来源</a>） |
-| 向没有账号的人分享页面 | 有 | 部分支持（<a href="https://www.findmypast.co.uk/family-tree" target="_blank" rel="noopener noreferrer nofollow">来源</a>） |
-| Android 应用 | 有 | 部分支持（<a href="https://www.findmypast.co.uk/subscribe" target="_blank" rel="noopener noreferrer nofollow">来源</a>） |
+| 画出您的家谱 | 有 | 有（<a href="https://www.findmypast.co.uk/subscribe" target="_blank" rel="noopener noreferrer nofollow">对方页面</a>） |
+| 把一个页面分享给没有账户的人 | 有 | 有一部分（<a href="https://www.findmypast.co.uk/family-tree" target="_blank" rel="noopener noreferrer nofollow">对方页面</a>） |
+| Android 应用 | 有 | 有一部分（<a href="https://www.findmypast.co.uk/subscribe" target="_blank" rel="noopener noreferrer nofollow">对方页面</a>） |
 
-Findmypast 订阅页没有说明是否支持每人一份记录、回忆、语音写入、预约、健康记录、笔记、下载数据、免费方案或家庭方案。
+Findmypast 的订阅页面没有提到：每个人一份记录、回忆、说出来记一条、预约、健康记录、笔记、下载自己的数据、免费方案、全家共用的方案。
 
-LifeWell 不能打印它绘制的家族树。
+LifeWell 画出的家谱不能打印。
 
-## Findmypast 的订阅方案
+## Findmypast 的订阅
 
 | 方案 | 价格 | 来源 |
 |---|---|---|
-| Discover | 每月 £9.99 | <a href="https://www.findmypast.co.uk/subscribe" target="_blank" rel="noopener noreferrer nofollow">来源</a> |
-| Explore | 每月 £10.83 起（按半年付款折算的月费） | <a href="https://www.findmypast.co.uk/subscribe" target="_blank" rel="noopener noreferrer nofollow">来源</a> |
-| Everything | 每月 £14.16 起，为按年付款折算的月费 | <a href="https://www.findmypast.co.uk/subscribe" target="_blank" rel="noopener noreferrer nofollow">来源</a> |
+| Discover | 每月 £9.99 | <a href="https://www.findmypast.co.uk/subscribe" target="_blank" rel="noopener noreferrer nofollow">对方页面</a> |
+| Explore | 每月 £10.83 起（按半年付费，折合到每月） | <a href="https://www.findmypast.co.uk/subscribe" target="_blank" rel="noopener noreferrer nofollow">对方页面</a> |
+| Everything | 每月 £14.16 起（按年付费，折合到每月） | <a href="https://www.findmypast.co.uk/subscribe" target="_blank" rel="noopener noreferrer nofollow">对方页面</a> |
 
-LifeWell 从免费方案起的费用见[方案页面](https://lifewellapp.com/plans)。
+LifeWell 要多少钱，从免费方案说起，见[方案页面](https://lifewellapp.com/plans)。
 
-Findmypast 官方页面：<a href="https://www.findmypast.co.uk/" target="_blank" rel="noopener noreferrer nofollow">Findmypast</a>。
+Findmypast 自己的页面：<a href="https://www.findmypast.co.uk/" target="_blank" rel="noopener noreferrer nofollow">Findmypast 网站</a>。

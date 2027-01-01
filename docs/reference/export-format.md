@@ -24,15 +24,18 @@ It is not a LifeWell format. JSON is JSON, and the archive is an ordinary zip of
 The date is your own local day, not a server day. The name stays ASCII and the same shape in every language,
 because it is something you will search a downloads folder for.
 
+A [scheduled copy](../your-data/export.md#scheduled-exports) is always JSON, and it is the same document. It is made on
+our side rather than on your device, so the day in its name is the day in UTC.
+
 ## The JSON document
 
 One object. A small header, then one key per table, each holding an array of rows.
 
 ```json
 {
-  "exportedAt": "2026-09-08T11:04:22.417Z",
+  "exportedAt": "2026-12-26T11:04:22Z",
   "schema": 1,
-  "range": { "from": "2026-01-01", "to": "2026-09-08" },
+  "range": { "from": "2026-01-01", "to": "2026-12-26" },
   "rowCap": 5000,
   "truncated": ["metric_entries"],
   "profile": { "id": "…", "display_name": "…" },
@@ -45,9 +48,9 @@ One object. A small header, then one key per table, each holding an array of row
 |---|---|---|
 | `exportedAt` | ISO 8601 string, UTC | When the file was made |
 | `schema` | number | The format version. Currently **1** |
-| `range.from` / `range.to` | ISO date or `null` | The window you chose. `null` means open-ended |
+| `range.from` / `range.to` | ISO date | The window you chose. An open end reads `1900-01-01` or `9999-12-31`, and **Everything** has both |
 | `rowCap` | number | The per-table ceiling that was applied — **5000** |
-| `truncated` | array of table names | Tables that hit the ceiling. Empty means nothing was cut |
+| `truncated` | array of table names | Tables that reached the ceiling. Empty means nothing was cut |
 | `profile` | object or `null` | Your profile row, carried whole rather than as a one-row array |
 
 Three things worth knowing before you write a reader:
@@ -61,7 +64,8 @@ Three things worth knowing before you write a reader:
 
 ## The CSV archive
 
-A zip holding **one `.csv` per table**, named `<table>.csv`. The columns are the table's own columns.
+A zip holding **one `.csv` per table**, named `<table>.csv`. The columns are the table's own columns. There is no
+header file: a table with 5,000 rows in it is one that reached the ceiling.
 
 | Detail | Value |
 |---|---|
@@ -73,24 +77,30 @@ A zip holding **one `.csv` per table**, named `<table>.csv`. The columns are the
 
 Two deliberate choices that will otherwise look like bugs:
 
-- **A table with no rows still gets a file**, carrying only its header row. A missing file is
-  indistinguishable from a failed export; a header alone proves the table was considered.
+- **A table with no rows still gets a file**, with `id` for its only heading. A missing file is
+  indistinguishable from a failed export; a heading alone proves the table was considered.
 - **A cell whose text begins `=`, `+`, `-`, `@`, a tab or a carriage return is prefixed with an
-  apostrophe.** Spreadsheets treat those characters as the start of a formula. Your data is your own, so this
-  is not protection from a stranger — it is protection for whoever you hand the file to, who on this page is
-  often a doctor. Strip the leading apostrophe if you are parsing rather than opening.
+  apostrophe.** Spreadsheets treat those characters as the start of a formula. You wrote what is in the file, so
+  this is not protection from a stranger — it is protection for whoever you hand it to, who is often a doctor. Strip the
+  leading apostrophe if you are parsing rather than opening.
 
 The byte-order mark is there because Excel on Windows reads an unmarked UTF-8 file as the local code page,
 which mangles any name with an accent in exactly the tool this format exists for.
 
 ## Every table in the file
 
-Sixty-five tables, grouped by the area they belong to.
+Seventy-two tables, grouped and named as the export page has them. In the JSON file your profile stands under
+`profile` and not under `profiles`.
 
 - **Range** — *Dated* rows honour the date window you chose. *Standing* rows are always included, because a
   dose with no medicine attached reads as data loss.
-- **In the PDF** — *Listed in full* prints the rows. *Counted, not listed* prints the count and the span but
-  not the rows. *Not in the PDF* means exactly that.
+- **In the PDF** — *Listed in full* prints the rows. *Counted, not listed* prints how many there are and not the rows.
+  *Not in the PDF* means exactly that.
+
+A few columns are left out of their table: the fingerprint LifeWell keeps of a sharing link's address, the photographs
+of an identity card, the account of somebody you invited, the payment provider's own numbers for a card subscription,
+and which of our staff decided something. `voice_notes` holds the words of a recording; the recording itself stays in
+your account.
 
 ### Health
 
@@ -130,7 +140,7 @@ Sixty-five tables, grouped by the area they belong to.
 | `baby_logs` | Baby logs | Dated | Counted, not listed |
 | `baby_milestones` | Milestones | Standing | Listed in full |
 
-### People
+### Family and work \{#people}
 
 | Table | What it holds | Range | In the PDF |
 |---|---|---|---|
@@ -140,6 +150,8 @@ Sixty-five tables, grouped by the area they belong to.
 | `connection_prefs` | Connection settings | Standing | Not in the PDF |
 | `share_links` | Shares | Standing | Listed in full |
 | `share_submissions` | Sent through a share link | Standing | Not in the PDF |
+| `connection_grants` | Who can see what | Standing | Not in the PDF |
+| `access_comments` | Comments you wrote | Standing | Not in the PDF |
 | `community_members` | Groups you joined | Standing | Not in the PDF |
 | `posts` | Community posts | Standing | Listed in full |
 | `post_replies` | Community replies | Standing | Not in the PDF |
@@ -172,6 +184,7 @@ Sixty-five tables, grouped by the area they belong to.
 | Table | What it holds | Range | In the PDF |
 |---|---|---|---|
 | `notes` | Notes | Standing | Not in the PDF |
+| `voice_notes` | Voice notes | Standing | Not in the PDF |
 | `note_folders` | Note folders | Standing | Not in the PDF |
 | `location_points` | Saved places | Standing | Counted, not listed |
 | `location_settings` | Location settings | Standing | Listed in full |
@@ -179,7 +192,7 @@ Sixty-five tables, grouped by the area they belong to.
 | `event_checklist_items` | Appointment notes | Standing | Not in the PDF |
 | `reminder_schedules` | Reminders | Standing | Listed in full |
 
-### Your account
+### Your profile and settings \{#your-account}
 
 | Table | What it holds | Range | In the PDF |
 |---|---|---|---|
@@ -188,25 +201,29 @@ Sixty-five tables, grouped by the area they belong to.
 | `export_runs` | Earlier exports | Standing | Not in the PDF |
 | `export_schedules` | Scheduled exports | Standing | Not in the PDF |
 | `plan_grant_requests` | Plan requests | Standing | Not in the PDF |
+| `user_activity_days` | Daily activity totals | Standing | Not in the PDF |
+| `campaign_attributions` | Where you signed up from | Standing | Not in the PDF |
+| `billing_subscriptions` | Card subscription | Standing | Not in the PDF |
 | `referrals` | People you invited | Standing | Not in the PDF |
 | `referral_rewards` | What your invitations earned | Standing | Not in the PDF |
 | `account_audit` | Changes to your account | Dated | Not in the PDF |
+| `national_ids` | National identity card | Standing | Not in the PDF |
 
 ## What each format leaves out
 
-**JSON and CSV include the supported tables for the selected range.** Dated rows outside that range are
-omitted, and any table over 5,000 rows is capped and named in the header. The formats are for reading or
-moving included data; LifeWell does not currently offer an account restore from these files.
+**JSON and CSV hold every table above for the range you chose.** Dated rows outside it are left out, and a table stops
+at 5,000 rows. Neither file can be uploaded to restore a LifeWell account.
 
-**The PDF is not, and that is the point of it.** A PDF is a document people print, hand to a receptionist and
-leave on a desk. So it carries what a clinician actually reads and nothing else:
+**The PDF is a summary, and that is the point of it.** A PDF is a document people print, hand to a receptionist and
+leave on a desk. So it carries what a clinician actually reads, in the language and the units you use LifeWell in:
 
-- **Listed in full** — the standing records: conditions, medications, tracker types and targets, children,
-  growth measurements, milestones, people, connections, shares, calendar, reminders, your profile.
-- **Counted, not listed** — the high-volume dated ones: tracker readings, medication doses, meals, workouts,
-  cycle days, baby logs, guided sessions, media items, saved places. Forty rows out of four thousand is a
-  sample, and a sample in a document labelled *your record* misleads the one reader it exists for. A listed
-  table prints at most **60 rows**.
+- **Listed in full** — what you keep once and look up again: conditions and their episodes, medications, tracker types
+  and settings, your fasting window, children, growth measurements, milestones, people, connections, shares, community
+  posts, your professional listing, your blood donor listing, blood requests you sent, albums, tags, location settings,
+  calendar, reminders, your profile. A table prints at most **60 rows** and then says that there are more.
+- **Counted, not listed** — what grows every day: tracker readings, medication doses, meals, workouts, cycle days, baby
+  logs, guided sessions, media items, saved places. Forty rows out of four thousand is a sample, and a sample in a
+  document labelled *your record* misleads the one reader it exists for.
 - **Not in the PDF at all** — the journal, memories, notes, scrapbook items, messages, community replies, and
   everything else somebody wrote for themselves.
 
@@ -218,31 +235,34 @@ files you open yourself.
 
 ## What no format ever contains
 
-Seven things are absent from **every** export. The selected date range and table cap can exclude more rows.
+Eight things, and the reason for each.
 
 | Absent | Why |
 |---|---|
-| **Media files themselves** | The images live in your own Google Drive. The export carries the reference, the caption and the date — the bytes were never ours to hand over |
-| **Anything shared *with* you** | Somebody else's record, lent to you. It leaves when they revoke it, which a copy in your file would not |
-| **Deleted rows** | Deletion is deletion. There is no recycle bin behind the export |
-| **Operational logs** | Rate-limit counters, dismissed notices and similar. Interface state, not your record |
-| **Your password** | There is not one. Sign-in is Google, and we never see or store a password |
-| **Your AI provider key** | Held encrypted, and it is a live credential. Writing it into a plain file you are about to email yourself would be a leak wearing the costume of completeness |
-| **AI usage metering** | The meter a limit is counted from, not something you wrote |
+| **The photo and video files themselves** | They live on your own Google Drive, not on our servers. The file carries every caption, date, album and a link |
+| **Anything another person shared with you** | Somebody else's record is theirs. You can see it while they allow it; you cannot take a copy away |
+| **Things you have deleted** | The file is a copy of your record as it stands. Older encrypted backups are kept apart from it and are not included |
+| **Our operational logs** | Sign-in times, device types, crash reports and rate-limit counters. They are about the service rather than about your life. You can still ask for them: the [privacy notice](https://lifewellapp.com/privacy) says how |
+| **A password** | There is not one. You sign in with Google |
+| **The address of a sharing link** | Whoever has it can open what you shared. The file says which links you made, what each one shows and when it was last opened |
+| **Your own AI key** | It is stored encrypted, and a working credential does not belong in a file you leave in a downloads folder |
+| **How much AI you have used** | The monthly counter is metering for a service. It is not part of your record |
 
-Five further tables are held back for the same class of reason, each of them a credential or somebody else's
-record:
+A few more things are held back. Most of them are a credential, or somebody else's.
 
 | Held back | Why |
 |---|---|
-| Reports you made about a post | Nobody can read that table back, including you. A moderation queue that leaks through a download is the same leak with an extra step |
-| A blood donor's released contact details | Given once, to one person, and withdrawable. A row in a file is neither |
+| Your access keys, connected apps, webhook addresses, calendar feeds, recovery codes and remembered browsers | Each one is a way into your record. You manage them in **Settings** |
 | Your Google Drive connection | It holds a live refresh token |
-| A Play purchase record | It holds a purchase token Google will honour. Your entitlement is already in the file, on your profile |
-| Dismissed announcements | Which notices you closed. Interface state |
+| A Google Play purchase | It holds a purchase token Google will honour. The plan it gave you is on your profile |
+| The other people on a Family plan | They are other people's accounts |
+| A blood donor's contact details | Given once, to one person, and the donor can take them back. A row in a file is neither |
+| Photographs of an identity card you added for somebody | They are kept for a check by LifeWell administrators, and the app does not show them to you again either |
+| Reports you made about a post | Nobody can read them back, including you. A moderation queue that leaks through a download is the same leak with an extra step |
+| Notices you closed | They say which announcement you closed, and hold nothing you wrote |
 
-And four tables are shared reference data rather than yours: the plan list, the community catalogue, the food
-database, and one internal table used by a keep-alive check.
+The list of plans, the community groups and the food database are the same for everybody, so they are not in the file
+either.
 
 ## Reading it back
 
@@ -251,14 +271,14 @@ There is no import. Nothing in LifeWell reads one of these files back in.
 The format is documented so that **something else** can — a script, a spreadsheet, another application, or
 you in five years with a text editor. Two properties make that practical, and both are deliberate:
 
-1. Every identifier in the file is the database's own column name, so a column means the same thing in the
+1. Every identifier in the file is the database's own name for it, so a table or a column means the same thing in the
    JSON, the CSV and this page.
-2. The header names its own limits. A partial file says it is partial in its first ten lines.
+2. The JSON header names its own limits. A partial file says that it is partial.
 
 ## When this page changes
 
-Every wave that adds a table adds its row above, and a test asserts the list here matches the schema in both
-directions — a table in one and not the other fails the build rather than shipping a silent gap.
+When LifeWell gets a new table, a test in the app fails until that table is either in the file or named with the reason
+it is not. This page follows by hand; it was last compared with the app on 26 December 2026.
 
 If you are writing a reader, key off `schema`. It is `1` today, and it will increase before anything in the
 shape above changes meaning.

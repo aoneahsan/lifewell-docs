@@ -1,51 +1,51 @@
 ---
 sidebar_position: 8
 title: Migrar do Storyworth para o LifeWell
-description: "Como migrar do Storyworth para o LifeWell, as diferenças entre eles e quanto custam. Verificado em 2026-12-20. O Storyworth encaderna um ano de respostas de um pai ou mãe em capa dura."
+description: "Como migrar do Storyworth para o LifeWell e os preços de cada um, conferidos em 31/12/2026. Nele, um ano de respostas dos pais vira um livro de capa dura."
 topics: [comparison]
 last_update:
-  date: 2026-12-20
+  date: 2026-12-31
   author: Equipe LifeWell
 ---
 
 # Migrar do Storyworth para o LifeWell
 
-O Storyworth envia a um pai, mãe, avô ou avó uma pergunta por semana, por e-mail ou telefone, e reúne as respostas do ano em um livro de capa dura. É um presente com data para terminar e um livro no final.
+O Storyworth envia a um pai, uma mãe, um avô ou uma avó uma pergunta por semana, por e-mail ou telefone, e encaderna as respostas do ano em um livro de capa dura. É um presente com data para acabar e um livro no fim.
 
-O LifeWell guarda as histórias conforme você as ouve, gratuitamente, organizadas pela pessoa que as contou, enquanto você mantiver o registro.
+O LifeWell guarda as histórias conforme você as ouve, de graça, junto da pessoa que as contou, enquanto você mantiver o registro.
 
-Última verificação: 2026-12-20. Veja a comparação lado a lado em [LifeWell e Storyworth](https://lifewellapp.com/compare/storyworth).
+Conferido pela última vez em 31/12/2026. A comparação lado a lado está em [LifeWell e Storyworth](https://lifewellapp.com/compare/storyworth).
 
 ## Guardar as histórias depois do livro
 
-1. Baixe o e-book gratuito com as histórias registradas até agora. Essa cópia é sua, independentemente do que fizer depois.
-2. [Entre no LifeWell](/getting-started/first-run) e adicione quem contou as histórias em [Pessoas](/domains/people), indicando o parentesco de vocês.
-3. Traga as histórias importantes como [memórias](/domains/memories), cada uma com data, lugar e pessoas presentes.
-4. Na próxima vez que uma história for contada à mesa, use o recurso de ditado. Ele transcreve o que foi dito, e nada é salvo até você confirmar.
-5. Mantenha as perguntas semanais e o livro impresso no Storyworth enquanto o plano estiver ativo.
+1. Baixe o e-book gratuito com as histórias até agora. Essa cópia é sua, não importa o que você faça depois.
+2. [Entre no LifeWell](/getting-started/first-run) e adicione em [Pessoas](/domains/people) quem contou as histórias, com a relação dessa pessoa com você.
+3. Traga as histórias que importam como [memórias](/domains/memories), cada uma com a data, o lugar e as pessoas que aparecem nela.
+4. Na próxima vez que uma história for contada à mesa, use o Fale e registre. Ele escreve o que foi dito, e nada é salvo até você confirmar.
+5. Deixe as perguntas semanais e o livro impresso com o Storyworth enquanto o plano durar.
 
 ## Storyworth e LifeWell
 
 | Recurso | LifeWell | Storyworth |
 |---|---|---|
-| Memórias com foto, data e lugar | Sim | Parcialmente (<a href="https://welcome.storyworth.com/faq" target="_blank" rel="noopener noreferrer nofollow">página deles</a>) |
-| Ditar e ter o texto transcrito | Sim | Sim (<a href="https://welcome.storyworth.com/faq" target="_blank" rel="noopener noreferrer nofollow">página deles</a>) |
-| Baixar seus próprios dados | Sim | Parcialmente (<a href="https://welcome.storyworth.com/faq" target="_blank" rel="noopener noreferrer nofollow">página deles</a>) |
-| Um plano para a família | Sim | Parcialmente (<a href="https://welcome.storyworth.com/faq" target="_blank" rel="noopener noreferrer nofollow">página deles</a>) |
+| Memórias com foto, data e lugar | Sim | Em parte (<a href="https://welcome.storyworth.com/faq" target="_blank" rel="noopener noreferrer nofollow">página do produto</a>) |
+| Você fala, e fica escrito | Sim | Sim (<a href="https://welcome.storyworth.com/faq" target="_blank" rel="noopener noreferrer nofollow">página do produto</a>) |
+| Permite baixar seus próprios dados | Sim | Em parte (<a href="https://welcome.storyworth.com/faq" target="_blank" rel="noopener noreferrer nofollow">página do produto</a>) |
+| Um plano para a família | Sim | Em parte (<a href="https://welcome.storyworth.com/faq" target="_blank" rel="noopener noreferrer nofollow">página do produto</a>) |
 
-As páginas do Storyworth que consultamos não abordavam um registro por pessoa, árvore genealógica, links de compartilhamento, compromissos, registros de saúde, notas, aplicativo para Android ou plano gratuito.
+As páginas do Storyworth que lemos não tratavam de um registro por pessoa, uma árvore genealógica, links de compartilhamento, compromissos, registros de saúde, notas, um aplicativo Android ou um plano gratuito.
 
-O LifeWell mantém cada gravação feita pelo recurso de ditado em privado até você excluí-la. Ele não imprime nada: nem livro, nem árvore.
+O LifeWell guarda cada gravação do Fale e registre de forma privada até você excluí-la. Ele não imprime nada: nem livro, nem árvore.
 
 ## Quanto custa o Storyworth
 
 | Plano | Preço | Fonte |
 |---|---|---|
-| Basic | US$ 69 por um ano de perguntas semanais e um livro de capa dura em preto e branco | <a href="https://welcome.storyworth.com/" target="_blank" rel="noopener noreferrer nofollow">página deles</a> |
-| Color | Oferta atual de fim de ano: US$ 89 (preço habitual: US$ 99), com um livro de capa dura colorido | <a href="https://welcome.storyworth.com/" target="_blank" rel="noopener noreferrer nofollow">página deles</a> |
-| Unlimited | Oferta atual de fim de ano: US$ 179 (preço habitual: US$ 199), com dois livros coloridos para duas ou mais pessoas que contam histórias | <a href="https://welcome.storyworth.com/" target="_blank" rel="noopener noreferrer nofollow">página deles</a> |
-| Livro colorido extra, de até 300 páginas | US$ 79, pagamento único | <a href="https://welcome.storyworth.com/faq" target="_blank" rel="noopener noreferrer nofollow">página deles</a> |
+| Basic | US$ 69 por um ano de perguntas semanais e um livro de capa dura em preto e branco | <a href="https://welcome.storyworth.com/" target="_blank" rel="noopener noreferrer nofollow">página do produto</a> |
+| Color | Oferta de fim de ano atual: US$ 89 (preço habitual: US$ 99), com um livro de capa dura totalmente colorido | <a href="https://welcome.storyworth.com/" target="_blank" rel="noopener noreferrer nofollow">página do produto</a> |
+| Unlimited | Oferta de fim de ano atual: US$ 179 (preço habitual: US$ 199), com dois livros coloridos para dois ou mais narradores | <a href="https://welcome.storyworth.com/" target="_blank" rel="noopener noreferrer nofollow">página do produto</a> |
+| Livro colorido extra, até 300 páginas | US$ 79 em pagamento único | <a href="https://welcome.storyworth.com/faq" target="_blank" rel="noopener noreferrer nofollow">página do produto</a> |
 
-Preços do LifeWell: [página de planos](https://lifewellapp.com/plans).
+Os preços do LifeWell: a [página de planos](https://lifewellapp.com/plans).
 
-Os planos do Storyworth, nas palavras da própria empresa: <a href="https://welcome.storyworth.com/" target="_blank" rel="noopener noreferrer nofollow">site do Storyworth</a>.
+Os planos do Storyworth nas palavras deles: <a href="https://welcome.storyworth.com/" target="_blank" rel="noopener noreferrer nofollow">site do Storyworth</a>.

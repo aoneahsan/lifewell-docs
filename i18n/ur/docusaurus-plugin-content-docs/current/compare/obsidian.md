@@ -1,52 +1,52 @@
 ---
 sidebar_position: 23
-title: Obsidian سے LifeWell کی طرف
-description: "Obsidian سے LifeWell پر آنے کا طریقہ، فرق اور قیمتیں۔ 2026-12-20 کو جانچ کی گئی۔ Obsidian سادہ نوٹ فائلیں رکھتا ہے؛ LifeWell ایک منظم ریکارڈ رکھتا ہے۔"
+title: "‏Obsidian سے LifeWell پر آنا"
+description: "Obsidian سے LifeWell پر آنے کا طریقہ اور دونوں کی قیمت، 31 دسمبر 2026 کو جانچی ہوئی۔ Obsidian میں نوٹس سادہ فائلیں ہیں؛ LifeWell میں ترتیب والا ریکارڈ۔"
 topics: [comparison]
 last_update:
-  date: 2026-12-20
+  date: 2026-12-31
   author: LifeWell کی ٹیم
 ---
 
-# Obsidian سے LifeWell کی طرف
+# Obsidian سے LifeWell پر آنا
 
-Obsidian نوٹس کو آپ کے اپنے آلے پر سادہ فائلوں کی صورت میں رکھتا ہے، مفت اور بغیر حد کے۔ ہم آہنگی اور اشاعت کی سہولتیں ادا شدہ ہیں۔
+Obsidian نوٹس سادہ فائلوں کی شکل میں آپ کی اپنی ڈیوائس پر رکھتا ہے، کسی حد کے بغیر مفت؛ سنک اور اشاعت بامعاوضہ ہیں۔
 
-LifeWell پہلے سے بنی ہوئی ترتیب دیتا ہے، جسے آپ کو خود ڈیزائن نہیں کرنا پڑتا۔ لوگ، شجرہ، یادداشتیں، صحت اور ملاقاتیں پہلے ہی ایک دوسرے سے جڑی ہوتی ہیں۔
+LifeWell ایسی ترتیب دیتا ہے جو آپ کو خود نہیں بنانی پڑتی۔ لوگ، شجرہ، یادیں، صحت اور ملاقاتیں پہلے سے جڑی ہوئی ملتی ہیں۔
 
-آخری جانچ 2026-12-20 کو ہوئی۔ موازنہ [LifeWell اور Obsidian](https://lifewellapp.com/compare/obsidian) پر ہے۔
+آخری جانچ: 31 دسمبر 2026۔ موازنہ یہاں دیکھیں: [LifeWell اور Obsidian](https://lifewellapp.com/compare/obsidian)۔
 
-## فائلوں کے مجموعے سے ریکارڈ تک
+## Obsidian کے ذخیرے سے ریکارڈ تک \{#from-a-vault-to-a-record}
 
 1. [سائن اِن کریں](/getting-started/first-run)۔
-2. اگر ہر شخص کا الگ نوٹ ہے تو اس کے نام [لوگ](/domains/people) کے درآمدی صفحے پر چسپاں کریں، ہر سطر میں ایک نام۔ محفوظ کرنے سے پہلے ملنے والے تمام لوگ دکھائے جائیں گے۔
-3. ہر شخص کے نوٹ کا متن اس کے ریکارڈ یا [نوٹس](/domains/everyday) میں نقل کریں؛ یہاں مفصل متن لکھ سکتے ہیں۔
-4. تاریخ والے نوٹس، مثلاً طبی معائنہ یا سالگرہ، [کیلنڈر](/features/calendar-and-appointments) میں [یاد دہانی](/features/reminders) کے ساتھ رکھیں۔
-5. اپنا Obsidian مجموعہ محفوظ رکھیں۔ LifeWell میں جو بھی کریں، Markdown فائلیں آپ کے آلے پر رہتی ہیں۔
+2. آپ کے ذخیرے (vault) میں ہر شخص کا الگ نوٹ ہو، تو ان کے نام [لوگ](/domains/people) کے درآمد والے صفحے پر چسپاں کریں، ہر سطر میں ایک۔ محفوظ ہونے سے پہلے سب ملے ہوئے نام دکھائے جاتے ہیں۔
+3. ہر شخص کے نوٹ کا متن اس کے ریکارڈ میں، یا [نوٹس](/domains/everyday) میں نقل کریں، جن میں فارمیٹنگ ہو سکتی ہے۔
+4. تاریخ والے نوٹس — معائنہ، شادی کی سالگرہ — [کیلنڈر](/features/calendar-and-appointments) پر جاتے ہیں، [یاد دہانی](/features/reminders) کے ساتھ۔
+5. ذخیرہ رہنے دیں۔ LifeWell میں آپ جو بھی کریں، آپ کی Markdown فائلیں آپ کی ڈیوائس ہی پر رہتی ہیں۔
 
-## Obsidian اور LifeWell
+## Obsidian اور LifeWell \{#obsidian-beside-lifewell}
 
 | سہولت | LifeWell | Obsidian |
 |---|---|---|
-| اکاؤنٹ کے بغیر کسی کو صفحہ دکھانے کا لنک | ہاں | جزوی طور پر (<a href="https://obsidian.md/pricing" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a>) |
+| ایسے شخص کے ساتھ صفحہ شیئر کریں جس کا اکاؤنٹ نہیں | ہاں | کسی حد تک (<a href="https://obsidian.md/pricing" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a>) |
 | نوٹس | ہاں | ہاں (<a href="https://obsidian.md/pricing" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a>) |
-| اینڈرائیڈ ایپ | ہاں | جزوی طور پر (<a href="https://obsidian.md/pricing" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a>) |
-| ہمیشہ مفت رہنے والا منصوبہ | ہاں | ہاں (<a href="https://obsidian.md/pricing" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a>) |
+| Android ایپ | ہاں | کسی حد تک (<a href="https://obsidian.md/pricing" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a>) |
+| مفت پلان، جو مفت ہی رہتا ہے | ہاں | ہاں (<a href="https://obsidian.md/pricing" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a>) |
 
-Obsidian کے قیمتوں والے صفحے میں ہر شخص کا ریکارڈ، خاندانی شجرہ، یادداشتیں، بول کر اندراج، ملاقاتیں، صحت کے ریکارڈ، اپنا ڈیٹا ڈاؤن لوڈ کرنے یا گھر والوں کے منصوبے کا ذکر نہیں تھا۔
+Obsidian کے قیمتوں والے صفحے پر ان باتوں کا ذکر نہیں تھا: ہر شخص کا اپنا ریکارڈ، خاندانی شجرہ، یادیں، بول کر اندراج، ملاقاتیں، صحت کا ریکارڈ، اپنا ڈیٹا ڈاؤن لوڈ کرنا، اور پورے گھر کا پلان۔
 
-آپ کا LifeWell ریکارڈ اس کے ڈیٹابیس میں ہے، آلے پر الگ فائلوں کی شکل میں نہیں۔ منتخب دورانیے کی [برآمد](/your-data/export) JSON یا CSV میں کر سکتے ہیں؛ ہر جدول سے زیادہ سے زیادہ 5,000 قطاریں آتی ہیں۔ PDF کا خلاصہ بھی ڈاؤن لوڈ کر سکتے ہیں۔ مزید ریکارڈ چاہیے تو دوسرے دورانیے منتخب کریں۔
+LifeWell میں آپ کا ریکارڈ اس کے ڈیٹابیس میں رہتا ہے، آپ کی ڈیوائس پر فائلوں کی شکل میں نہیں۔ چنی ہوئی مدت کا ریکارڈ JSON یا CSV میں [برآمد](/your-data/export) ہو سکتا ہے، ہر جدول سے زیادہ سے زیادہ 5,000 قطاریں، یا PDF خلاصہ ڈاؤن لوڈ کیا جا سکتا ہے۔ ریکارڈ کا اور حصہ چاہیے ہو تو دوسری مدتیں چنیں۔
 
-## Obsidian کی قیمتیں
+## Obsidian کی قیمتیں \{#what-obsidian-charges}
 
-| منصوبہ | قیمت | ماخذ |
+| پلان | قیمت | ماخذ |
 |---|---|---|
-| Obsidian | مفت (بغیر حد، رجسٹریشن کے بغیر) | <a href="https://obsidian.md/pricing" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
-| Sync | ‎$4 ماہانہ فی صارف، سالانہ بل | <a href="https://obsidian.md/pricing" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
-| Publish | ‎$8 ماہانہ فی ویب سائٹ، سالانہ بل | <a href="https://obsidian.md/pricing" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
-| Catalyst | ایک بار ‎$25 | <a href="https://obsidian.md/pricing" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
-| Commercial | ‎$50 سالانہ فی صارف | <a href="https://obsidian.md/pricing" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
+| Obsidian | مفت (کسی حد کے بغیر، اکاؤنٹ بھی نہیں چاہیے) | <a href="https://obsidian.md/pricing" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
+| Sync | ‎$4 ماہانہ (فی صارف، بل سال میں ایک بار) | <a href="https://obsidian.md/pricing" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
+| Publish | ‎$8 ماہانہ (فی سائٹ، بل سال میں ایک بار) | <a href="https://obsidian.md/pricing" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
+| Catalyst | ‎$25، ایک ہی بار | <a href="https://obsidian.md/pricing" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
+| Commercial | ‎$50 سالانہ (فی صارف) | <a href="https://obsidian.md/pricing" target="_blank" rel="noopener noreferrer nofollow">ان کا صفحہ</a> |
 
-LifeWell کے Free، Pro اور Family منصوبے [یہاں](https://lifewellapp.com/plans) ہیں۔
+LifeWell کے Free،‏ Pro اور Family پلانز: [پلانز کا صفحہ](https://lifewellapp.com/plans)۔
 
-Obsidian کی اپنی ویب سائٹ: <a href="https://obsidian.md/" target="_blank" rel="noopener noreferrer nofollow">Obsidian</a>۔
+Obsidian کا قیمتوں والا صفحہ: <a href="https://obsidian.md/" target="_blank" rel="noopener noreferrer nofollow">Obsidian کی ویب سائٹ</a>۔

@@ -16,11 +16,11 @@
     "description": "The generated-index page title for category 'Get started' in sidebar 'docsSidebar'"
   },
   "sidebar.docsSidebar.category.Get started.link.generated-index.description": {
-    "message": "Ouvrez LifeWell, connectez-vous avec Google et comprenez ce que demandent les cinq premiers écrans, sur le web ou Android, avec une courte visite et la présentation des pages.",
+    "message": "Ouvrez LifeWell, connectez-vous avec Google et sachez ce que demandent les six premiers écrans, sur le web ou Android, avec une courte visite guidée et le parcours de découverte.",
     "description": "The generated-index page description for category 'Get started' in sidebar 'docsSidebar'"
   },
   "sidebar.docsSidebar.category.The seven areas": {
-    "message": "Les sept espaces",
+    "message": "Les sept domaines",
     "description": "The label for category 'The seven areas' in sidebar 'docsSidebar'"
   },
   "sidebar.docsSidebar.category.Features": {
@@ -32,7 +32,7 @@
     "description": "The generated-index page title for category 'Features' in sidebar 'docsSidebar'"
   },
   "sidebar.docsSidebar.category.Features.link.generated-index.description": {
-    "message": "Les fonctions de LifeWell qui traversent plusieurs domaines : calendrier, rappels, recherche, discussions, annuaires, parrainage, liste de courses, cartes et outils.",
+    "message": "Les fonctions de LifeWell qui traversent plusieurs domaines : calendrier, rappels, recherche, conversations, annuaires, parrainage, liste de courses, cartes et outils.",
     "description": "The generated-index page description for category 'Features' in sidebar 'docsSidebar'"
   },
   "sidebar.docsSidebar.category.White-label & licensing": {
@@ -40,7 +40,7 @@
     "description": "The label for category 'White-label & licensing' in sidebar 'docsSidebar'"
   },
   "sidebar.docsSidebar.category.Your data": {
-    "message": "Vos informations",
+    "message": "Vos données",
     "description": "The label for category 'Your data' in sidebar 'docsSidebar'"
   },
   "sidebar.docsSidebar.category.Your data.link.generated-index.title": {
@@ -60,7 +60,7 @@
     "description": "The generated-index page title for category 'How it works' in sidebar 'docsSidebar'"
   },
   "sidebar.docsSidebar.category.How it works.link.generated-index.description": {
-    "message": "Comment LifeWell fonctionne en coulisses : l’architecture, le modèle de données, la confidentialité et la sécurité, le mode hors ligne, l’apparence, la langue et les unités.",
+    "message": "Comment LifeWell fonctionne en coulisses : l’architecture, le modèle de données, la confidentialité et la sécurité, le fonctionnement hors connexion, l’apparence, la langue et les unités.",
     "description": "The generated-index page description for category 'How it works' in sidebar 'docsSidebar'"
   },
   "sidebar.docsSidebar.category.Platforms": {
@@ -72,7 +72,7 @@
     "description": "The generated-index page title for category 'Platforms' in sidebar 'docsSidebar'"
   },
   "sidebar.docsSidebar.category.Platforms.link.generated-index.description": {
-    "message": "Où LifeWell fonctionne : l’application web dans les navigateurs récents, Android via Google Play, l’extension construite mais non publiée, et pourquoi l’application iOS a été retirée.",
+    "message": "Où LifeWell fonctionne : l’application web dans les navigateurs récents, Android depuis Google Play, l’extension de navigateur qui n’a jamais été publiée, et pourquoi l’application iOS a été retirée.",
     "description": "The generated-index page description for category 'Platforms' in sidebar 'docsSidebar'"
   },
   "sidebar.docsSidebar.category.Reference": {
@@ -84,7 +84,7 @@
     "description": "The generated-index page title for category 'Reference' in sidebar 'docsSidebar'"
   },
   "sidebar.docsSidebar.category.Reference.link.generated-index.description": {
-    "message": "Référence de LifeWell : le format du fichier d’export, les quatre-vingt-dix-neuf adresses publiques figées et leurs redirections, et chaque service extérieur utilisé.",
+    "message": "Référence de LifeWell : le format du fichier d’export, les adresses publiques qui ne bougent pas et leurs redirections, et chaque service extérieur auquel l’application fait appel.",
     "description": "The generated-index page description for category 'Reference' in sidebar 'docsSidebar'"
   },
   "sidebar.docsSidebar.category.Developers": {

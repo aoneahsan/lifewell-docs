@@ -1,45 +1,45 @@
 ---
 sidebar_position: 32
 title: Passer d’Elfie à LifeWell
-description: "Comment passer d’Elfie à LifeWell, ce qui les distingue et ce qu'ils coûtent. Vérifié le 20 décembre 2026. Elfie offre des pièces pour chaque geste santé ; LifeWell tient un dossier sobre."
+description: "Passer d’Elfie à LifeWell, et ce que chacun coûte au 31 décembre 2026. Elfie donne des pièces pour les gestes de santé ; LifeWell tient un simple dossier."
 topics: [comparison]
 last_update:
-  date: 2026-12-20
+  date: 2026-12-31
   author: L’équipe LifeWell
 ---
 
 # Passer d’Elfie à LifeWell
 
-Elfie est une application gratuite pour noter ses mesures et ses médicaments. Elle attribue des pièces à chaque geste de santé. Si ces récompenses vous aident à continuer les relevés, c’est une bonne raison de la garder.
+Elfie est une application gratuite de suivi des constantes et des médicaments, qui donne des pièces pour chaque geste de santé. Si ces récompenses vous aident à continuer vos mesures, c’est une bonne raison de l’utiliser.
 
-LifeWell n’attribue ni pièces ni récompenses pour les séries d’actions de santé. C’est un dossier de santé discret, conservé avec les personnes, les souvenirs et les rendez-vous de votre vie. Ses points de parrainage facultatifs sont distincts du suivi de santé.
+LifeWell ne donne ni pièces ni séries pour les gestes de santé. Il garde un dossier de santé discret, avec les personnes, les souvenirs et les rendez-vous de votre vie. Ses points de parrainage facultatifs sont distincts du suivi de santé.
 
-Dernière vérification le 20 décembre 2026. Le tableau dans l’application : [LifeWell et Elfie](https://lifewellapp.com/compare/elfie).
+Dernière vérification le 31 décembre 2026. Le tableau dans l’application : [LifeWell et Elfie](https://lifewellapp.com/compare/elfie).
 
 ## Reprendre vos mesures \{#moving-your-readings}
 
 1. [Connectez-vous](/getting-started/first-run).
 2. La tension artérielle a son suivi dans [Santé](/domains/health). Saisissez les mesures que vous souhaitez garder ; une deuxième mesure le même jour remplace la première.
-3. Ajoutez vos médicaments et leur calendrier de prise. Leurs [rappels](/features/reminders) sont activés par défaut.
-4. Vous vous occupez d’un parent ? Un rendez-vous conserve le nom de la personne concernée ; sa visite de contrôle reste claire dans votre [calendrier](/features/calendar-and-appointments).
+3. Ajoutez vos médicaments avec leur horaire. Pour recevoir un rappel dans la boîte de réception LifeWell, cochez *Me rappeler ce médicament* sur le médicament : [au départ, la case n’est pas cochée](/features/reminders).
+4. Vous vous occupez d’un parent ? Écrivez son nom dans le titre du rendez-vous : dans votre [calendrier](/features/calendar-and-appointments), on voit tout de suite pour qui est la visite de contrôle.
 5. Gardez Elfie si ses pièces vous donnent envie de poursuivre. LifeWell ne donne aucun avis médical.
 
 ## Elfie à côté de LifeWell \{#elfie-beside-lifewell}
 
 | Fonction | LifeWell | Elfie |
 |---|---|---|
-| Médicaments, affections et résultats conservés | Oui | En partie (<a href="https://www.elfie.co/" target="_blank" rel="noopener noreferrer nofollow">leur page</a>) |
-| Une formule gratuite qui le reste | Oui | Oui (<a href="https://www.elfie.co/" target="_blank" rel="noopener noreferrer nofollow">leur page</a>) |
-| Un forfait pour le foyer | Oui | En partie (<a href="https://www.elfie.co/" target="_blank" rel="noopener noreferrer nofollow">leur page</a>) |
+| Médicaments, maladies et résultats conservés | Oui | En partie (<a href="https://www.elfie.co/" target="_blank" rel="noopener noreferrer nofollow">page du produit</a>) |
+| Une offre gratuite qui le reste | Oui | Oui (<a href="https://www.elfie.co/" target="_blank" rel="noopener noreferrer nofollow">page du produit</a>) |
+| Une seule offre pour tout le foyer | Oui | En partie (<a href="https://www.elfie.co/" target="_blank" rel="noopener noreferrer nofollow">page du produit</a>) |
 
-La page d’accueil d’Elfie ne mentionnait ni dossier par personne, ni arbre familial, souvenirs, entrée dictée, liens de partage, rendez-vous, notes, export des données ou application Android.
+La page d’accueil d’Elfie ne mentionnait pas de dossier par personne, d’arbre familial, de souvenirs, de dictée d’une entrée, de liens de partage, de rendez-vous, de notes, de téléchargement de vos données ni d’application Android.
 
 ## Tarif \{#price}
 
-| Formule | Prix | Source |
+| Offre | Prix | Source |
 |---|---|---|
-| Elfie | Gratuit (pour tous les utilisateurs et les membres de leur famille) | <a href="https://www.elfie.co/" target="_blank" rel="noopener noreferrer nofollow">leur page</a> |
+| Elfie | Gratuit (pour tous les utilisateurs et les membres de leur famille) | <a href="https://www.elfie.co/" target="_blank" rel="noopener noreferrer nofollow">page du produit</a> |
 
-Les formules de LifeWell figurent sur la [page des tarifs](https://lifewellapp.com/plans).
+Les offres de LifeWell figurent sur la [page des offres](https://lifewellapp.com/plans).
 
-Site d’Elfie : <a href="https://www.elfie.co/" target="_blank" rel="noopener noreferrer nofollow">site d’Elfie</a>.
+Le site d’Elfie : <a href="https://www.elfie.co/" target="_blank" rel="noopener noreferrer nofollow">site d’Elfie</a>.

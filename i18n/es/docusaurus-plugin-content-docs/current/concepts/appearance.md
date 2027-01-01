@@ -1,7 +1,7 @@
 ---
 title: "Apariencia: tema, color, texto y movimiento"
-description: Un icono y un panel para tema, color, redondez, densidad, tamaño de texto, tipografía, superficies y movimiento. Todo se aplica antes de mostrar la página.
-keywords: [tema lifewell, modo oscuro, ajustes de apariencia, tamaño del texto, movimiento reducido]
+description: "Un icono y un panel para tema, color, esquinas, espaciado, tamaño del texto, tipo de letra, paneles y movimiento. Se aplican antes de que aparezca nada."
+keywords: [tema de lifewell, modo oscuro, ajustes de apariencia, tamaño del texto, movimiento reducido]
 topics: [concepts, appearance]
 sidebar_position: 5
 sidebar_label: "Apariencia"
@@ -14,16 +14,18 @@ pantallas, tanto si iniciaste sesión como si no.
 
 ## Los ocho ajustes \{#the-eight-settings}
 
-| Ajuste | Qué cambia |
-|---|---|
-| Tema | Claro, oscuro o según el sistema |
-| Color | El color de acento y los tonos neutros que lo rodean |
-| Redondez | Cuánto se redondean las esquinas |
-| Densidad | El espacio que ocupa cada fila |
-| Tamaño de texto | Toda la escala tipográfica, no solo el cuerpo |
-| Tipografía | La familia de letra de la aplicación |
-| Estilo de superficie | Cómo se separan los paneles del fondo |
-| Movimiento | Completo o reducido |
+| Ajuste | Opciones | Qué cambia |
+|---|---|---|
+| **Tema** | Oscuro, Claro, Sistema | Oscuro o claro, o lo que tenga tu dispositivo |
+| **Color** | Atardecer, Océano, Musgo | El color de acento y los tonos neutros que lo rodean |
+| **Esquinas** | Cuadradas, Ligeras, Suaves, Redondeadas | Cuánto se redondea todo |
+| **Espaciado** | Compacto, Cómodo, Amplio | Cuánto espacio ocupa cada fila |
+| **Tamaño del texto** | Pequeño, Mediano, Grande | Toda la escala de tamaños, no solo el texto corrido |
+| **Tipo de letra** | Editorial, Sencilla | La letra en que está compuesta la aplicación. Las dos ya están en tu dispositivo |
+| **Paneles** | Sólidos, Translúcidos | Cómo se ven los paneles sobre la página |
+| **Movimiento** | Sistema, Completo, Reducido | Cuánto se mueve |
+
+Los cambios se aplican al elegirlos, y **Restablecer valores iniciales** está al pie del panel.
 
 ## Antes de mostrar la primera pantalla \{#applied-before-the-first-paint}
 
@@ -38,18 +40,18 @@ color o una redondez fijados directamente en un componente quedan fuera del alca
 
 **El movimiento nunca es la única forma de comunicar algo.** Reducirlo elimina las animaciones sin quitar información.
 
-El ajuste guarda un valor resuelto, no la palabra *sistema*. Importa porque una regla general de
-`prefers-reduced-motion` podría imponerse sobre la elección dentro de la aplicación. Una persona cuyo
-sistema pide menos movimiento aún puede elegir movimiento completo aquí.
+*Sistema* sigue a tu dispositivo. La página recibe la respuesta, no la palabra *Sistema*, y ese detalle importa: una regla
+`prefers-reduced-motion` por sí sola se impondría a cualquier ajuste, así que quien tiene un sistema operativo que pide menos
+movimiento no podría elegir el movimiento completo en la aplicación. Resolverlo una sola vez hace que *Completo* sea completo.
 
 ## Dónde se guarda \{#where-it-is-kept}
 
-Tus elecciones se conservan en este dispositivo. Si activas **Llevar mi apariencia a otros dispositivos**
-en el mismo panel, también se guardan en tu cuenta y pueden aparecer en otro dispositivo donde hayas iniciado
-sesión. Desactívalo si prefieres una apariencia distinta en el teléfono y la computadora: cada uno conservará
-su propia elección.
+Tus elecciones se guardan en este dispositivo. Mientras **Sincronizar mi apariencia entre dispositivos** está activado, en
+**Ajustes → Preferencias**, también siguen a tu cuenta: cambia una en un dispositivo y los demás la adoptan la próxima vez que se
+abran. Empieza activado. Desactívalo si quieres una apariencia distinta en la computadora y en el teléfono, y cada dispositivo
+conservará la suya.
 
 ## Contraste y tamaño de los controles \{#contrast-and-targets}
 
-Cada pantalla se construye con contraste AA, controles táctiles de al menos 44 píxeles, foco visible, uso
-completo con teclado y un diseño que se adapta desde 320 hasta 1920 píxeles de ancho.
+El contraste AA y un mínimo de 44 píxeles para todo lo que se toca son la base con la que se construye cada pantalla, junto con un
+foco visible, el uso completo con teclado y un diseño que funciona de 320 a 2560 píxeles de ancho.

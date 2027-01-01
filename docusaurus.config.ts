@@ -26,7 +26,7 @@ const ROSTER_PAGES_OF_DECEMBER = new Set(['/ecosystem', '/ecosystem/aoneahsan-po
 const config: Config = {
   title: 'LifeWell',
   tagline: 'Keep the people and moments of your life in one place — and everything around them.',
-  favicon: 'img/favicon.ico',
+  favicon: 'img/favicon-robin.ico',
 
   future: {
     v4: true,
@@ -100,8 +100,8 @@ const config: Config = {
           {to: '/domains/people', from: ['/docs/family/overview']},
           {to: '/domains/memories', from: ['/docs/memories-and-notes/memories']},
           {to: '/domains/everyday', from: ['/docs/memories-and-notes/notes']},
-          // Sharing became the seventh AREA in 3.22.0 (OD-80), so it moved out of
-          // /features. Both its old addresses come here rather than 404ing (OD-90 A6):
+          // Sharing became the seventh AREA in 3.22.0, so it moved out of
+          // /features. Both its old addresses come here rather than 404ing:
           // the 3.0.0 one, and the 2.x /docs/ form of it.
           {to: '/domains/sharing', from: ['/docs/family/data-sharing', '/docs/profile-and-settings/data-sharing', '/docs/community/partner-features', '/features/sharing', '/docs/features/sharing']},
           {to: '/features/maps', from: ['/docs/maps/overview']},
@@ -220,7 +220,7 @@ const config: Config = {
           onUntruncatedBlogPosts: 'warn',
         },
         theme: {
-          customCss: ['./src/css/custom.css', ...(LOCALES_WITH_A_FACE.includes(LOCALE) ? [`./src/css/faces/${LOCALE}.css`] : [])],
+          customCss: ['./src/css/custom.css', './src/css/reading.css', ...(LOCALES_WITH_A_FACE.includes(LOCALE) ? [`./src/css/faces/${LOCALE}.css`] : [])],
         },
         sitemap: {
           // Every URL carries a truthful lastmod and nothing else: search engines ignore changefreq and priority.
@@ -246,7 +246,10 @@ const config: Config = {
   ],
 
   themeConfig: {
-    image: 'img/social-card.png',
+    // A browser and a share preview keep a picture by its name, so a new picture gets a new one. The names from before
+    // (logo.svg, social-card.png, apple-touch-icon.png, favicon.ico) stay in static/img and hold the new pictures: pages
+    // that were shared or indexed still ask for them, and GitHub Pages sends no picture on to another address.
+    image: 'img/social-card-robin.png',
     metadata: [
       {name: 'twitter:card', content: 'summary_large_image'},
       {name: 'og:type', content: 'website'},
@@ -264,9 +267,10 @@ const config: Config = {
       title: 'LifeWell Docs',
       logo: {
         alt: 'LifeWell logo',
-        src: 'img/logo.svg',
-        // The navbar draws it at 2rem; stated so the image box is reserved before the file arrives.
-        width: 32,
+        src: 'img/logo-robin.svg',
+        srcDark: 'img/logo-robin-dark.svg',
+        // The navbar draws it 2rem high; stated so the image box is reserved before the file arrives.
+        width: 40,
         height: 32,
       },
       items: [
@@ -300,8 +304,8 @@ const config: Config = {
       style: 'dark',
       logo: {
         alt: 'LifeWell logo',
-        src: 'img/logo.svg',
-        width: 48,
+        src: 'img/logo-robin-footer.svg',
+        width: 60,
         height: 48,
       },
       links: [
@@ -328,7 +332,7 @@ const config: Config = {
             {label: 'About this site', to: '/about/the-developer'},
             {label: 'Products from Zaions', to: '/ecosystem'},
             {label: 'About the developer', to: '/about-developer'},
-            /* The owner's portfolio page for LifeWell, do-follow, on every page in every locale (AMENDMENT 342). */
+            /* The portfolio page for LifeWell, do-follow, on every page in every locale. */
             {label: 'The LifeWell project page', href: 'https://aoneahsan.com/projects/com.aoneahsan.lifewell'},
             {label: 'Changelog', to: '/about/changelog'},
             {label: 'GitHub', href: GITHUB_REPO},
@@ -351,7 +355,7 @@ const config: Config = {
           ],
         },
       ],
-      copyright: `© ${new Date().getFullYear()} LifeWell · LifeWell — developed with love by the <a href="https://zaions.com" target="_blank" rel="noopener">Zaions team</a>. Documentation licensed CC BY 4.0.`,
+      copyright: '© {year} LifeWell · LifeWell — developed with love by the <a href="https://zaions.com" target="_blank" rel="noopener">Zaions team</a>. Documentation licensed CC BY 4.0.',
     },
     prism: {
       theme: lightCodeTheme,

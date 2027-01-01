@@ -1,10 +1,10 @@
 ---
 sidebar_position: 7
 title: Moving from Day One to LifeWell
-description: "How to move from Day One to LifeWell, and what each one costs, checked 2026-12-20. Day One is a daily journal; LifeWell holds the people around it."
+description: "How to move from Day One to LifeWell, and what each one costs, checked 2026-12-31. Day One is a daily journal; LifeWell holds the people around it."
 topics: [comparison]
 last_update:
-  date: 2026-12-20
+  date: 2026-12-31
   author: The LifeWell team
 ---
 
@@ -12,16 +12,16 @@ last_update:
 
 Day One is a daily journal — encrypted end to end, with prompts, audio, location and printed books of your entries. If you write every day, it is built for you.
 
-LifeWell files a memory under the people it belongs to, and its free plan does not stop at one photo.
+LifeWell ties a memory to the people in its photos, and its free plan does not stop at one photo.
 
-Last checked 2026-12-20. See both on one page: [LifeWell and Day One](https://lifewellapp.com/compare/day-one).
+Last checked 2026-12-31. See both on one page: [LifeWell and Day One](https://lifewellapp.com/compare/day-one).
 
 ## Turning journal entries into memories
 
 1. Export your journal from Day One first. Its CSV and JSON export keeps the full text safe while you move, and LifeWell does not import it.
 2. [Sign in to LifeWell](/getting-started/first-run).
 3. Add the people your entries keep coming back to in [People](/domains/people).
-4. Bring the entries worth keeping across one at a time as [memories](/domains/memories): the photo, the date, the place, and who was there.
+4. Bring the entries worth keeping across one at a time as [memories](/domains/memories): the photo, the date, the place, and who is in it.
 5. For the days you would rather say it than type it, Speak it writes down what you say and asks you to confirm.
 6. Keep Day One for the daily writing and the printed book.
 
