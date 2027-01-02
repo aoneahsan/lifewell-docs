@@ -1,6 +1,6 @@
 {
   "card": "想和别人聊天又不想给出电话号码时，就打开它。",
-  "title": "AchatAI：联系您选择的人",
+  "title": "AChat：联系您选择的人",
   "intro": "AChat 让对话留在您选择的人身边。用户名、邀请链接或二维码就可能足以找到对方，不需要电话号码。",
   "sections": [
     {
@@ -16,7 +16,7 @@
       "body": "可以。任何人注册账号之前，就能开设匿名聊天室。"
     },
     {
-      "heading": "AchatAI 与 LifeWell 有什么关系？",
+      "heading": "AChat 与 LifeWell 有什么关系？",
       "body": "LifeWell 保存您对人与共同经历的记录。AChat 用来与选择的人交谈，也支持无需账号的聊天室。"
     }
   ],

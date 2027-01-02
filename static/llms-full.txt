@@ -13,7 +13,7 @@ LifeWell keeps the people and moments of your life in one place. Ahsan Mahmood b
 - [Video Controls Plus](https://docs.lifewellapp.com/ecosystem/video-controls-plus/): Change the pace of an HTML5 video. Official site: https://vcpeai.aoneahsan.com
 - [ZTools](https://docs.lifewellapp.com/ecosystem/ztools/): Find a utility and run it in your browser. Official site: https://ztools.zaions.com
 - [windowsweep](https://docs.lifewellapp.com/ecosystem/windowsweep/): Read the Windows cleanup list before removing anything. Official site: https://windowsweep.aoneahsan.com
-- [AchatAI](https://docs.lifewellapp.com/ecosystem/achat/): Find someone without asking for their number. Official site: https://achat.aoneahsan.com
+- [AChat](https://docs.lifewellapp.com/ecosystem/achat/): Find someone without asking for their number. Official site: https://achat.aoneahsan.com
 - [ClearHire](https://docs.lifewellapp.com/ecosystem/clearhire/): Put your work history into a structured resume. Official site: https://clearhire.aoneahsan.com
 - [NetCage](https://docs.lifewellapp.com/ecosystem/netcage/): Choose which Android apps can use the network. Official site: https://netcage.aoneahsan.com
 - [HabitForge](https://docs.lifewellapp.com/ecosystem/habitforge/): A check-in becomes a rope you can see. Official site: https://habitforge.aoneahsan.com

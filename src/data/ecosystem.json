@@ -1,11 +1,11 @@
 {
-  "sourceCommit": "b516cbf97cd0ab76a6b17bb430f4f0a01253c185",
-  "vendoredOn": "2027-01-01",
+  "sourceCommit": "f35f72aeadd50972e2e17126840547ae2c722c86",
+  "vendoredOn": "2027-01-02",
   "note": "Vendored from the record repo ecosystem/products.json: showcase rows only, LifeWell removed, private source paths stripped. mainOrder is the owner's order for the carousel; SlackVault's category is written as web-app.",
   "products": [
     {
       "id": "achat",
-      "name": "AchatAI",
+      "name": "AChat",
       "category": "web-app",
       "mainOrder": 9,
       "liveUrl": "https://achat.aoneahsan.com",

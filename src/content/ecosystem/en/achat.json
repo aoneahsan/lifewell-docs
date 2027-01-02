@@ -1,6 +1,6 @@
 {
   "card": "It's the one you open when you want to talk to someone without giving them your phone number.",
-  "title": "AchatAI for chosen people",
+  "title": "AChat for chosen people",
   "intro": "AChat keeps a conversation close to the people you choose. A username, invite link or QR code can be enough to find them, with no phone number needed.",
   "sections": [
     {
@@ -16,7 +16,7 @@
       "body": "An anonymous room can be opened before anyone makes an account."
     },
     {
-      "heading": "Where does AchatAI fit beside LifeWell?",
+      "heading": "Where does AChat fit beside LifeWell?",
       "body": "LifeWell keeps your own notes about people and moments. AChat is for talking with chosen people, including a room opened without an account."
     }
   ],

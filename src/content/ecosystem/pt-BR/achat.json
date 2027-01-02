@@ -1,6 +1,6 @@
 {
   "card": "É o que você abre quando quer falar com alguém sem passar seu número de telefone.",
-  "title": "AchatAI para as pessoas que você escolhe",
+  "title": "AChat para as pessoas que você escolhe",
   "intro": "O AChat mantém a conversa perto das pessoas que você escolhe. Um nome de usuário, um link de convite ou um QR code pode bastar para encontrá-las, sem número de telefone.",
   "sections": [
     {
@@ -16,7 +16,7 @@
       "body": "É possível abrir uma sala anônima antes que alguém crie uma conta."
     },
     {
-      "heading": "Como o AchatAI se relaciona com o LifeWell?",
+      "heading": "Como o AChat se relaciona com o LifeWell?",
       "body": "O LifeWell guarda suas notas sobre pessoas e momentos. O AChat serve para conversar com pessoas escolhidas, inclusive em uma sala aberta sem conta."
     }
   ],
