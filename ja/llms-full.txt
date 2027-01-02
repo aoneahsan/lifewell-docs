@@ -148,7 +148,7 @@
 - [ウェブ動画のためのVideo Controls Plus](https://docs.lifewellapp.com/ja/ecosystem/video-controls-plus/): 動画をゆっくりにしたり、繰り返したり、正確な時刻にメモを付けたりしたいときに入れるのが、これです。
 - [今必要な小さなツールのためのZTools](https://docs.lifewellapp.com/ja/ecosystem/ztools/): 手早く変換したいとき、入力がブラウザの外に出るかどうかも知りたいならブックマークしておくのが、これです。
 - [ディスク整理の前に使うwindowsweep](https://docs.lifewellapp.com/ja/ecosystem/windowsweep/): Windows のディスクがいつの間にか減っていて、まずすべてのパスを確かめたいときに実行するのが、これです。
-- [選んだ相手と話すためのAchatAI](https://docs.lifewellapp.com/ja/ecosystem/achat/): 電話番号を教えずに誰かと話したいときに開くのが、これです。
+- [選んだ相手と話すためのAChat](https://docs.lifewellapp.com/ja/ecosystem/achat/): 電話番号を教えずに誰かと話したいときに開くのが、これです。
 - [次の履歴書を作るClearHire](https://docs.lifewellapp.com/ja/ecosystem/clearhire/): 以前の勤務先に役職と期間を保証してほしいとき、採用担当者に見せるのが、これです。
 - [通信を止めたいアプリのためのNetCage](https://docs.lifewellapp.com/ja/ecosystem/netcage/): ひとつの Android アプリだけインターネットから切り離し、ほかはそのままにしたいときに使うのが、これです。
 - [続けた形が見えるHabitForge](https://docs.lifewellapp.com/ja/ecosystem/habitforge/): どこで続けられて、どこで止まったかを一目で見たいときに開いておくのが、これです。

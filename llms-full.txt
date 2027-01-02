@@ -13,7 +13,7 @@ LifeWell keeps the people and moments of your life in one place. Ahsan Mahmood b
 - [Video Controls Plus](https://docs.lifewellapp.com/ecosystem/video-controls-plus/): Change the pace of an HTML5 video. Official site: https://vcpeai.aoneahsan.com
 - [ZTools](https://docs.lifewellapp.com/ecosystem/ztools/): Find a utility and run it in your browser. Official site: https://ztools.zaions.com
 - [windowsweep](https://docs.lifewellapp.com/ecosystem/windowsweep/): Read the Windows cleanup list before removing anything. Official site: https://windowsweep.aoneahsan.com
-- [AchatAI](https://docs.lifewellapp.com/ecosystem/achat/): Find someone without asking for their number. Official site: https://achat.aoneahsan.com
+- [AChat](https://docs.lifewellapp.com/ecosystem/achat/): Find someone without asking for their number. Official site: https://achat.aoneahsan.com
 - [ClearHire](https://docs.lifewellapp.com/ecosystem/clearhire/): Put your work history into a structured resume. Official site: https://clearhire.aoneahsan.com
 - [NetCage](https://docs.lifewellapp.com/ecosystem/netcage/): Choose which Android apps can use the network. Official site: https://netcage.aoneahsan.com
 - [HabitForge](https://docs.lifewellapp.com/ecosystem/habitforge/): A check-in becomes a rope you can see. Official site: https://habitforge.aoneahsan.com
@@ -566,7 +566,7 @@ somebody's record in it.
 - Internal planning, roadmaps or task queues.
 
 Edit this page
-Last updated on Dec 26, 2026
+Last updated on Jan 1, 2027
 
 ---
 
@@ -603,7 +603,7 @@ see Contributing .
 
 The app itself is closed source.
 Edit this page
-Last updated on Dec 26, 2026
+Last updated on Jan 1, 2027
 
 ---
 
@@ -690,7 +690,7 @@ the database.
 Voiding a referral is a server function with no interface, so it is done directly against the database. It
 refuses without a reason attached — a void nobody can explain is one nobody dares undo.
 Edit this page
-Last updated on Dec 31, 2026
+Last updated on Jan 1, 2027
 
 ---
 
@@ -809,7 +809,7 @@ walks through it.
 
 Every change to these four is listed, newest first, in the developer changelog .
 Edit this page
-Last updated on Dec 26, 2026
+Last updated on Jan 1, 2027
 
 ---
 
@@ -932,7 +932,7 @@ allowance. Nothing extra is granted or charged.
 
 The full list, with the fixes from 27 to 29 October, is in the changelog .
 Edit this page
-Last updated on Dec 26, 2026
+Last updated on Jan 1, 2027
 
 ---
 
@@ -2626,7 +2626,7 @@ Modals, tabs, filters, sorting, pagination and search terms live in the address 
 state. Refreshing a page does not lose your place, and a link to what you are looking at is a link to what you
 are looking at.
 Edit this page
-Last updated on Dec 26, 2026
+Last updated on Jan 1, 2027
 
 ---
 
@@ -2704,7 +2704,7 @@ and go stale on the first change.
 medications and trees — and none of them is location.
 
 Edit this page
-Last updated on Dec 31, 2026
+Last updated on Jan 1, 2027
 
 ---
 
@@ -2760,7 +2760,7 @@ reduced-motion setting that removes animation without removing information.
 
 Charts carry a readable table of the same numbers, so a chart is never the only way to reach a value.
 Edit this page
-Last updated on Dec 26, 2026
+Last updated on Jan 1, 2027
 
 ---
 
@@ -2822,7 +2822,7 @@ connection returns, LifeWell sends what is waiting and brings the page up to dat
 There is no offline copy of the whole app, and nothing is sent while LifeWell is closed. Letting a few small entries wait
 is a narrow way to keep them through a short loss of connection.
 Edit this page
-Last updated on Dec 26, 2026
+Last updated on Jan 1, 2027
 
 ---
 
@@ -2974,7 +2974,7 @@ Where your record lives .
 The legal pages are /privacy and
 /terms . They are written to be read, not to be survived.
 Edit this page
-Last updated on Dec 26, 2026
+Last updated on Jan 1, 2027
 
 ---
 
@@ -3823,7 +3823,7 @@ You can include health records from a selected date range in an export . JSON an
 CSV include the supported table fields, with a 5,000-row cap per table. The PDF is a shorter summary for an
 appointment; it leaves out some private fields and high-volume rows.
 Edit this page
-Last updated on Dec 31, 2026
+Last updated on Jan 1, 2027
 
 ---
 
@@ -3882,7 +3882,7 @@ there is no second geographic copy.
 
 To see how a memory connects to its people, date and place, read Maps and places .
 Edit this page
-Last updated on Dec 26, 2026
+Last updated on Jan 1, 2027
 
 ---
 
@@ -4014,7 +4014,7 @@ A person meeting both finds the same sentence in both places, which is deliberat
 One preference does the same for a single page: turn off Show achievements in Settings → Preferences, and
 Achievements leaves the menu. While it is off, no badge is announced in your notifications either.
 Edit this page
-Last updated on Dec 31, 2026
+Last updated on Jan 1, 2027
 
 ---
 
@@ -4360,7 +4360,7 @@ none of them, at any level.
 
 What each tree level and the medication box leave out is listed in What a link can carry .
 Edit this page
-Last updated on Dec 31, 2026
+Last updated on Jan 1, 2027
 
 ---
 
@@ -4420,7 +4420,7 @@ the cycle, the basal temperature, a baby's log or the growth charts. They open i
 note on a day of your cycle is never in it. That is a sharing decision rather than a life-stage one — see
 Sharing .
 Edit this page
-Last updated on Dec 31, 2026
+Last updated on Jan 1, 2027
 
 ---
 
@@ -4466,9 +4466,9 @@ Desktop app and CLI
 It's the one to run when a Windows machine has quietly lost disk space and you want each path named first. Visit windowsweep Details
 Web app
 
-## AchatAI
+## AChat
 
-It's the one you open when you want to talk to someone without giving them your phone number. Visit AchatAI Details
+It's the one you open when you want to talk to someone without giving them your phone number. Visit AChat Details
 Web app
 
 ## ClearHire
@@ -4559,7 +4559,7 @@ Who built LifeWell
 
 ---
 
-# AchatAI for chosen people
+# AChat for chosen people
 
 Source: https://docs.lifewellapp.com/ecosystem/achat/
 
@@ -4577,15 +4577,15 @@ A username works. So does an invite link or a QR code — no phone number is nee
 
 An anonymous room can be opened before anyone makes an account.
 
-## Where does AchatAI fit beside LifeWell?
+## Where does AChat fit beside LifeWell?
 
 LifeWell keeps your own notes about people and moments. AChat is for talking with chosen people, including a room opened without an account.
-Visit AchatAI See all products from Zaions
+Visit AChat See all products from Zaions
 
 ## At a glance
 
-AchatAI Web app Source checked 25 November 2026
-Read AchatAI docs
+AChat Web app Source checked 25 November 2026
+Read AChat docs
 
 ---
 
@@ -5515,7 +5515,7 @@ else's number is not.
 LifeWell does not arrange donations, verify eligibility, or contact a blood service. It is a directory and a
 way to ask. Everything after that happens between two people and a hospital.
 Edit this page
-Last updated on Dec 31, 2026
+Last updated on Jan 1, 2027
 
 ---
 
@@ -5587,7 +5587,7 @@ and nothing is written to one. An appointment in LifeWell is in LifeWell.
 What you can do is subscribe from one of them: a read-only LifeWell calendar feed shows your dates there, and nothing
 comes back the other way.
 Edit this page
-Last updated on Dec 26, 2026
+Last updated on Jan 1, 2027
 
 ---
 
@@ -5744,7 +5744,7 @@ location scope, and that is a fact about the database rather than a screen that 
 The positions your account holds are in JSON and CSV under Saved places , with your location settings beside them. The
 PDF counts the positions instead of printing a list of coordinates. Points kept only on your phone are not in an export.
 Edit this page
-Last updated on Dec 26, 2026
+Last updated on Jan 1, 2027
 
 ---
 
@@ -5844,7 +5844,7 @@ Plans .
 Your own listing, what you told us about yourself, the times you offered, and the register checks against
 you. Somebody else's listing is somebody else's record.
 Edit this page
-Last updated on Dec 31, 2026
+Last updated on Jan 1, 2027
 
 ---
 
@@ -5915,7 +5915,7 @@ the badge you earned for them stays earned.
 What you invited and what it earned are in the export as People you
 invited and What your invitations earned .
 Edit this page
-Last updated on Dec 26, 2026
+Last updated on Jan 1, 2027
 
 ---
 
@@ -6004,7 +6004,7 @@ logged, and on how many of the seven days that ended on Saturday, then what your
 waits for you from 06:00 on Sunday as a card at the top of Today and a line in your notifications. There is no score, no
 streak and no comparison in it, it is never emailed, and it does not buzz your phone.
 Edit this page
-Last updated on Dec 31, 2026
+Last updated on Jan 1, 2027
 
 ---
 
@@ -6082,7 +6082,7 @@ Shopping lists and their items are in the export , in the JSON and CSV
 formats. They are not in the PDF: a PDF is a document you hand to a clinician, and a shopping list is not for
 that reader.
 Edit this page
-Last updated on Dec 31, 2026
+Last updated on Jan 1, 2027
 
 ---
 
@@ -6181,7 +6181,7 @@ Everything the setup asked lives in two places once you are through it:
 
 Nothing in the setup is a one-time decision that cannot be revisited.
 Edit this page
-Last updated on Dec 31, 2026
+Last updated on Jan 1, 2027
 
 ---
 
@@ -6229,7 +6229,7 @@ Google Play supplies native app updates. Compatible installs can also receive si
 for web assets. The in-app release notice tells you when a newer version requires an update. See
 Over-the-air updates .
 Edit this page
-Last updated on Dec 26, 2026
+Last updated on Jan 1, 2027
 
 ---
 
@@ -6275,7 +6275,7 @@ choose Add to Home Screen , tap Add .
 If you want the Android build instead, with local reminders and the platform's own notification handling, see
 Install on Android .
 Edit this page
-Last updated on Dec 31, 2026
+Last updated on Jan 1, 2027
 
 ---
 
@@ -6345,7 +6345,7 @@ Four public pages carry the things people ask before they trust an app with a li
 They are written to be read, not to be survived — no defined terms in capital letters, no clause numbering,
 no sentence that needs a second reading.
 Edit this page
-Last updated on Dec 31, 2026
+Last updated on Jan 1, 2027
 
 ---
 
@@ -6463,7 +6463,7 @@ delete · the export file format
 - To connect LifeWell to a calendar app, a script or an AI assistant: Developers
 
 Edit this page
-Last updated on Dec 31, 2026
+Last updated on Jan 1, 2027
 
 ---
 
@@ -6576,7 +6576,7 @@ the rest of this period. Seats cannot go below the people already seated; take a
 Nothing about your record changes when a plan ends. You drop to Free limits for new writes; what you already
 recorded stays, and export is on every tier.
 Edit this page
-Last updated on Dec 31, 2026
+Last updated on Jan 1, 2027
 
 ---
 
@@ -6676,7 +6676,7 @@ version requires an update.
 
 Removed on 2026-07-16.
 Edit this page
-Last updated on Dec 26, 2026
+Last updated on Jan 1, 2027
 
 ---
 
@@ -6718,7 +6718,7 @@ Do not sign in to an extension that claims to be LifeWell. None in any browser s
 
 This page keeps its address so older links to extension instructions land on the current facts.
 Edit this page
-Last updated on Dec 26, 2026
+Last updated on Jan 1, 2027
 
 ---
 
@@ -6755,7 +6755,7 @@ account is ever set up, this page will say so and will name the version it lande
 Until then, treat any other mention of iOS support — in an old article, an old screenshot, or an earlier
 version of this documentation — as out of date.
 Edit this page
-Last updated on Dec 26, 2026
+Last updated on Jan 1, 2027
 
 ---
 
@@ -6808,7 +6808,7 @@ blood donor directory, the blog, the feature pages, the comparisons, the changel
 ordinary pages, rendered as real HTML rather than assembled by JavaScript after loading, so a search engine or an AI
 crawler reads the same words you do.
 Edit this page
-Last updated on Dec 31, 2026
+Last updated on Jan 1, 2027
 
 ---
 
@@ -6883,7 +6883,7 @@ about the area, and it stays wrong on purpose — see The seven areas .
 person's own records: there is nothing there for a crawler, and a search page in a search index is an
 invitation to probe it.
 Edit this page
-Last updated on Dec 26, 2026
+Last updated on Jan 1, 2027
 
 ---
 
@@ -7441,7 +7441,7 @@ and posts you wrote do go.
 outlive the account they describe, and they name an action rather than your record.
 
 Edit this page
-Last updated on Dec 31, 2026
+Last updated on Jan 1, 2027
 
 ---
 

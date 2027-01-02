@@ -148,7 +148,7 @@
 - [ویب ویڈیوز کے لیے Video Controls Plus](https://docs.lifewellapp.com/ur/ecosystem/video-controls-plus/): یہ وہ ہے جسے تب انسٹال کریں جب کسی ویڈیو کو آہستہ کرنا، دہرانا اور ٹھیک وقت پر نوٹس لگانا ہو۔
 - [اس وقت کے کام کے لیے ZTools](https://docs.lifewellapp.com/ur/ecosystem/ztools/): یہ وہ ہے جسے بُک مارک کریں جب جلدی کا کنورٹر چاہیے اور جاننا ہو کہ آپ کا متن براؤزر سے باہر جاتا ہے یا نہیں۔
 - [ڈسک صاف کرنے سے پہلے windowsweep](https://docs.lifewellapp.com/ur/ecosystem/windowsweep/): یہ وہ ہے جسے تب چلائیں جب Windows مشین نے خاموشی سے ڈسک کی جگہ کھو دی ہو اور پہلے ہر راستے کا نام چاہیے۔
-- [اپنے منتخب لوگوں کے لیے AchatAI](https://docs.lifewellapp.com/ur/ecosystem/achat/): یہ وہ ہے جسے آپ تب کھولتے ہیں جب کسی سے بات کرنی ہو مگر اسے اپنا فون نمبر نہ دینا ہو۔
+- [اپنے منتخب لوگوں کے لیے AChat](https://docs.lifewellapp.com/ur/ecosystem/achat/): یہ وہ ہے جسے آپ تب کھولتے ہیں جب کسی سے بات کرنی ہو مگر اسے اپنا فون نمبر نہ دینا ہو۔
 - [آپ کے اگلے ریزیومے کے لیے ClearHire](https://docs.lifewellapp.com/ur/ecosystem/clearhire/): یہ وہ ہے جس کی طرف ریکروٹر کو بھیجیں جب آپ چاہیں کہ پرانا آجر آپ کے عہدے اور تاریخوں کی تصدیق کرے۔
 - [کسی ایپ کو آف لائن رکھنے کے لیے NetCage](https://docs.lifewellapp.com/ur/ecosystem/netcage/): یہ وہ ہے جس کی طرف آپ تب جاتے ہیں جب صرف ایک Android ایپ کا انٹرنیٹ بند ہونا ہو اور کچھ نہیں۔
 - [HabitForge اور نظر آنے والی رسی](https://docs.lifewellapp.com/ur/ecosystem/habitforge/): یہ وہ ہے جسے کھلا رکھیں تاکہ ایک نظر میں دکھے کہ آپ کہاں جمے رہے اور کہاں رک گئے۔

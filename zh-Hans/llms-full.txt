@@ -148,7 +148,7 @@
 - [Video Controls Plus：掌控网页视频](https://docs.lifewellapp.com/zh-Hans/ecosystem/video-controls-plus/): 当视频需要放慢、循环播放并在精确时间点加笔记时，装的就是它。
 - [ZTools：随手用的小工具](https://docs.lifewellapp.com/zh-Hans/ecosystem/ztools/): 需要一个快速转换工具，又想知道文字是否离开浏览器时，就把它加入书签。
 - [windowsweep：清理磁盘前先预览](https://docs.lifewellapp.com/zh-Hans/ecosystem/windowsweep/): Windows 电脑悄悄丢了磁盘空间、又想先看到每条路径时，运行的就是它。
-- [AchatAI：联系您选择的人](https://docs.lifewellapp.com/zh-Hans/ecosystem/achat/): 想和别人聊天又不想给出电话号码时，就打开它。
+- [AChat：联系您选择的人](https://docs.lifewellapp.com/zh-Hans/ecosystem/achat/): 想和别人聊天又不想给出电话号码时，就打开它。
 - [ClearHire：准备下一份简历](https://docs.lifewellapp.com/zh-Hans/ecosystem/clearhire/): 想让前雇主为您的职位和日期作证时，把招聘方指向的就是它。
 - [NetCage：让指定应用保持离线](https://docs.lifewellapp.com/zh-Hans/ecosystem/netcage/): 只想让某一个 Android 应用断网、其他都不受影响时，找的就是它。
 - [HabitForge：看得见的绳索](https://docs.lifewellapp.com/zh-Hans/ecosystem/habitforge/): 想一眼看出自己在哪里坚持了、在哪里停下了，就让它一直开着。

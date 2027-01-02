@@ -148,7 +148,7 @@
 - [Video Controls Plus للفيديو على الويب](https://docs.lifewellapp.com/ar/ecosystem/video-controls-plus/): هي ما تثبّته حين يحتاج فيديو إلى الإبطاء والتكرار وملاحظات مثبتة عند لحظات دقيقة.
 - [ZTools للأداة الصغيرة التي تحتاجها الآن](https://docs.lifewellapp.com/ar/ecosystem/ztools/): هي ما تضيفه إلى المفضلة حين تحتاج محوّلاً سريعاً وتريد أن تعرف إن كان نصك يغادر المتصفح.
 - [windowsweep قبل تنظيف القرص](https://docs.lifewellapp.com/ar/ecosystem/windowsweep/): هو ما تشغّله حين يفقد جهاز Windows مساحة القرص بصمت وتريد أن يُسمّى كل مسار أولاً.
-- [AchatAI للتواصل مع من تختار](https://docs.lifewellapp.com/ar/ecosystem/achat/): هو التطبيق الذي تفتحه حين تريد أن تتحدث مع شخص دون أن تعطيه رقم هاتفك.
+- [AChat للتواصل مع من تختار](https://docs.lifewellapp.com/ar/ecosystem/achat/): هو التطبيق الذي تفتحه حين تريد أن تتحدث مع شخص دون أن تعطيه رقم هاتفك.
 - [ClearHire لسيرتك الذاتية التالية](https://docs.lifewellapp.com/ar/ecosystem/clearhire/): هو ما توجّه إليه مسؤول التوظيف حين تريد أن يشهد صاحب عمل سابق على مسماك الوظيفي وتواريخك.
 - [NetCage للتطبيق الذي تريد إبقاءه بلا اتصال](https://docs.lifewellapp.com/ar/ecosystem/netcage/): هو ما تلجأ إليه حين يجب أن يفقد تطبيق Android واحد اتصاله بالإنترنت ولا شيء غيره.
 - [HabitForge والحبل المرئي](https://docs.lifewellapp.com/ar/ecosystem/habitforge/): هو ما تبقيه مفتوحاً لترى بنظرة أين واصلت وأين توقفت.
